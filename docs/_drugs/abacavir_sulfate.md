@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB01048
 monitor_inn: "Abacavir"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Abacavir Sulfate: 예측 신규 적응증 고양이 후천성 면역결핍 증후군 (feline acquired immunodeficiency syndrome) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
 ---
 
@@ -51,8 +51,8 @@ TxGNN 모델은 **고양이 후천성 면역결핍 증후군(feline acquired imm
 | 예측 신규 적응증 | 고양이 후천성 면역결핍 증후군 (feline acquired immunodeficiency syndrome) |
 | TxGNN 예측 점수 | 0.9979 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 3건 / 전체 3건) |
-| 허가증 수 | 3건 (유효 3건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 2건 / 전체 3건) |
+| 허가증 수 | 3건 (유효 2건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -80,7 +80,7 @@ Abacavir는 세포 내에서 carbovir triphosphate로 전환된 뒤 바이러스
 | 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
 |------|------|------|------|------|------|
 | 201003860 | 지아겐정300밀리그램(아바카비르황산염) | 노랑색의 양면이 볼록한 타원형 필름코팅 정제 | (주)글락소스미스클라인 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201003860/EE) | 유효 |
-| 201104756 | 키벡사정 | 주황색의 장방형 필름코팅정제 | (주)글락소스미스클라인 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201104756/EE) | 유효 |
+| 201104756 | 키벡사정 | 주황색의 장방형 필름코팅정제 | (주)글락소스미스클라인 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201104756/EE) | 취하 |
 | 201503689 | 트리멕정 | 보라색의 양면이 볼록한 타원형 필름코팅정 | (주)글락소스미스클라인 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201503689/EE) | 유효 |
 
 <!-- licenses:end -->

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Tobramycin"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Tobramycin: 예측 신규 적응증 노출성 각막염 (근거 수준 L5). 기존 적응증: ○ 유효균종 포도구균(황색포도구균, 표피포도구균, 페니실린 내성균 포함), 연쇄구균(일부 그룹…"
 ---
 
@@ -50,7 +50,7 @@ TxGNN 모델은 **노출성 각막염(Exposure keratitis)**에 효과가 있을 
 | 예측 신규 적응증 | 노출성 각막염 |
 | TxGNN 예측 점수 | 0.9993 |
 | 근거 수준 | L5 (이 질환을 직접 연구한 시험·문헌 없음) |
-| 한국 시판 현황 | 시판 중 (유효 허가 최소 19건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 18건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
@@ -90,7 +90,7 @@ TxGNN 모델은 **노출성 각막염(Exposure keratitis)**에 효과가 있을 
 | 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
 |------|------|------|------|------|------|
 | 201803990 | 토브점안액(토브라마이신) | 무색 내지 미황색의 투명한 액이 무색투명한 플라스틱용기에 든 점안제 | 한국휴텍스제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201803990/EE) | 유효 |
-| 201403504 | 태극토브라마이신점안액(수출용) | 무색 투명한 액을 함유한 점안액 | 태극제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201403504/EE) | 유효 |
+| 201403504 | 태극토브라마이신점안액(수출용) | 무색 투명한 액을 함유한 점안액 | 태극제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201403504/EE) | 취하 |
 | 200401647 | 토프라신주(토브라마이신)(바이알) | 무색의 액이 들어있는 무색투명한 바이알 | 한국유니온제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200401647/EE) | 유효 |
 | 201504139 | 토브카디점안액(수출용) | 투명 플라스틱 용기에 든 흰색의 현탁성 점안액 | (주)오스코리아제약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201504139/EE) | 유효 |
 | 199904140 | 대한뉴팜황산토브라마이신주(수출용) | 무색 투명한 액체가 들어있는 앰플주사제 | 대한뉴팜(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199904140/EE) | 유효 |

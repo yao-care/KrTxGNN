@@ -2574,17 +2574,6 @@
     "x": 10
    },
    {
-    "t": "Tobramycin",
-    "u": "/drugs/tobramycin/",
-    "l": "L5",
-    "i": "exposure keratitis",
-    "lt": 0,
-    "lv": 19,
-    "r": 1,
-    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-    "x": 0
-   },
-   {
     "t": "Triamcinolone",
     "u": "/drugs/triamcinolone/",
     "l": "L5",
@@ -2846,6 +2835,17 @@
     "lv": 18,
     "r": 2,
     "rs": "허가 건수: “이 중 2건은 수출용입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
+    "x": 0
+   },
+   {
+    "t": "Tobramycin",
+    "u": "/drugs/tobramycin/",
+    "l": "L5",
+    "i": "exposure keratitis",
+    "lt": 0,
+    "lv": 18,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
    },
    {
@@ -3586,17 +3586,6 @@
     "x": 0
    },
    {
-    "t": "Lamivudine",
-    "u": "/drugs/lamivudine/",
-    "l": "L5",
-    "i": "simian immunodeficiency virus infection",
-    "lt": 10,
-    "lv": 8,
-    "r": 1,
-    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-    "x": 0
-   },
-   {
     "t": "Methoxy Polyethylene Glycol-Epoetin Beta",
     "u": "/drugs/methoxy-polyethylene-glycol-epoetin-beta/",
     "l": "L5",
@@ -3748,6 +3737,17 @@
     "lv": 7,
     "r": 3,
     "rs": "단일·복합 표기: “알려진 정보에 따르면 L-Glutamine은 소화기 증상과 식욕감퇴 관련…” → 허가 품목의 주성분명 기준으로 복합제임을 명시",
+    "x": 0
+   },
+   {
+    "t": "Lamivudine",
+    "u": "/drugs/lamivudine/",
+    "l": "L5",
+    "i": "simian immunodeficiency virus infection",
+    "lt": 10,
+    "lv": 7,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
    },
    {
@@ -4224,17 +4224,6 @@
     "x": 0
    },
    {
-    "t": "Pyrazinamide",
-    "u": "/drugs/pyrazinamide/",
-    "l": "L5",
-    "i": "감염성 중이염",
-    "lt": 5,
-    "lv": 5,
-    "r": 1,
-    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-    "x": 0
-   },
-   {
     "t": "Ramipril",
     "u": "/drugs/ramipril/",
     "l": "L5",
@@ -4510,6 +4499,17 @@
     "x": 0
    },
    {
+    "t": "Pyrazinamide",
+    "u": "/drugs/pyrazinamide/",
+    "l": "L5",
+    "i": "감염성 중이염",
+    "lt": 5,
+    "lv": 4,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
     "t": "Rifaximin",
     "u": "/drugs/rifaximin/",
     "l": "L5",
@@ -4628,17 +4628,6 @@
     "lv": 4,
     "r": 1,
     "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-    "x": 0
-   },
-   {
-    "t": "Abacavir Sulfate",
-    "u": "/drugs/abacavir-sulfate/",
-    "l": "L5",
-    "i": "고양이 후천성 면역결핍 증후군",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "\"이 보고서를 위해 수집한 데이터에는 상세한 작용 기전 자료가 없습니다. 위 기전은 NRTI 계열의 일반적인 약리 지식에 따른 설명입니다\" replaced with a sourced…",
     "x": 0
    },
    {
@@ -5035,6 +5024,17 @@
     "lv": 3,
     "r": 2,
     "rs": "단일·복합 표기: “Venetoclax는 BCL-2를 선택적으로 억제하는 경구 항종양제로, …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표)",
+    "x": 0
+   },
+   {
+    "t": "Abacavir Sulfate",
+    "u": "/drugs/abacavir-sulfate/",
+    "l": "L5",
+    "i": "고양이 후천성 면역결핍 증후군",
+    "lt": 3,
+    "lv": 2,
+    "r": 1,
+    "rs": "\"이 보고서를 위해 수집한 데이터에는 상세한 작용 기전 자료가 없습니다. 위 기전은 NRTI 계열의 일반적인 약리 지식에 따른 설명입니다\" replaced with a sourced…",
     "x": 0
    },
    {
