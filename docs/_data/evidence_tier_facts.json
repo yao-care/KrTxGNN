@@ -1108,7 +1108,7 @@
   "with_current": 569,
   "none_current": 3,
   "without_data": 165,
-  "with_reviews": 498,
+  "with_reviews": 499,
   "rows": [
    {
     "t": "Acetylsalicylic Acid",
@@ -2261,8 +2261,8 @@
     "i": "선천성 프로트롬빈 결핍증",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "기존 적응증은 비타민 A를 포함한 복합 비타민제의 효능·효과",
     "x": 0
    },
    {
@@ -3911,8 +3911,8 @@
     "i": "migraine disorder",
     "lt": 12,
     "lv": 6,
-    "r": 2,
-    "rs": "허가 건수: “위 5건 외에 6건의 단일제 허가가 더 있습니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표)",
+    "r": 4,
+    "rs": "description 기존 적응증: 국내 허가 효능·효과로 정정",
     "x": 0
    },
    {
@@ -4285,8 +4285,8 @@
     "i": "duodenal ulcer (disease)",
     "lt": 6,
     "lv": 5,
-    "r": 1,
-    "rs": "\"다만 허가 정보에 기재된 상세 작용 기전은 이번 데이터에 없습니다. 위 내용은 수용체 표적 정보에 근거한 것입니다\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "description 기존 적응증: 허가 효능·효과로 정정",
     "x": 0
    },
    {

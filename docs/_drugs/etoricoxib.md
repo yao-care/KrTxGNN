@@ -5,8 +5,8 @@ parent: 모델 예측만 (L5)
 nav_order: 330
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
-description: "Etoricoxib: 예측 신규 적응증 편두통 (Migraine Disorder) (근거 수준 L5). 기존 적응증: 류마티스 관절염, 골관절염, 만성 요통, 강직성 척추염, 급성 통증, 통풍 (약리학 자료 기준)"
+last_modified_at: 2026-12-01
+description: "Etoricoxib: 예측 신규 적응증 편두통 (Migraine Disorder) (근거 수준 L5). 기존 적응증: 골관절염(퇴행관절염)의 증상이나 징후의 완화"
 monitor_inn: "Etoricoxib"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis", "pulmonary hypertension", "benign prostatic hyperplasia (disease)", "kyphoscoliotic heart disease", "headache disorder", "trigeminal autonomic cephalalgia"]
 ---
@@ -45,13 +45,19 @@ TxGNN 모델은 **편두통(Migraine Disorder)**에 효과가 있을 수 있다�
 
 | 항목 | 내용 |
 |------|------|
-| 기존 적응증 | 류마티스 관절염, 골관절염, 만성 요통, 강직성 척추염, 급성 통증, 통풍 (약리학 자료 기준) |
+| 기존 적응증 | 골관절염(퇴행관절염)의 증상이나 징후의 완화 ([MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202102595/EE)) |
 | 예측 신규 적응증 | 편두통 (Migraine Disorder) |
 | TxGNN 예측 점수 | 0.9990 |
 | 근거 수준 | L5 |
 | 한국 시판 현황 | 시판 중 (유효 허가 6건 / 전체 12건) |
 | 허가증 수 | 12건 (유효 6건) |
 | 권장 결정 | Hold (연구 질문 단계) |
+
+<!-- review:begin kr-lic-20261201x-etoricoxib-1 -->
+
+> **검토 정정 (2026-12-01)**: 원래 문장: “기존 적응증 / 류마티스 관절염, 골관절염, 만성 요통, 강직성 척추염, 급성 통증, 통풍 (약리학 자료 기준)” 원래 칸은 약리학 자료 기준의 해외 적응증 목록이었습니다. 식품의약품안전처 허가사항(효능·효과)을 확인할 수 있는 국내 에토리콕시브 품목은 모두 「골관절염(퇴행관절염)의 증상이나 징후의 완화」입니다. 류마티스 관절염, 강직성 척추염, 급성 통증, 통풍 등은 국내 허가 효능·효과에 없습니다. 근거: [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 202102595](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202102595/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201406032](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201406032/EE).
+
+<!-- review:end kr-lic-20261201x-etoricoxib-1 -->
 
 ## 이 예측이 타당한 이유는?
 
@@ -144,6 +150,8 @@ ChEMBL(EMBL-EBI)에 등록된 Etoricoxib의 작용 기전(비공식 번역): “
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL416146 (etoricoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416146) |
 | 2026-11-24 | 허가 건수: “위 5건 외에 6건의 단일제 허가가 더 있습니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | 기존 적응증: 해외 적응증 목록 → 국내 허가 효능·효과(골관절염) | 정정 | [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 202102595](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202102595/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201406032](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201406032/EE) |
+| 2026-12-01 | description 기존 적응증: 국내 허가 효능·효과로 정정 | 정정 | [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 202102595](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202102595/EE) |
 
 <!-- review:end log -->
 

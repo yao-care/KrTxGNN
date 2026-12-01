@@ -5,8 +5,8 @@ parent: 모델 예측만 (L5)
 nav_order: 729
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
-description: "Teriparatide: 예측 신규 적응증 십이지장궤양 (Duodenal Ulcer) (근거 수준 L5). 기존 적응증: 골다공증 (골절 고위험 환자)"
+last_modified_at: 2026-12-01
+description: "Teriparatide: 예측 신규 적응증 십이지장궤양 (Duodenal Ulcer) (근거 수준 L5). 기존 적응증: 폐경기 이후 여성 및 골절 위험이 높은 남성의 골다공증, 글루코코르티코이드 요법 관련 골다공증의 치료"
 monitor_inn: "TERIPARATIDE"
 predicted_indications: ["duodenal ulcer (disease)", "non-syndromic esophageal malformation", "duodenal obstruction", "duodenogastric reflux", "esophageal disease", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "succinyl-CoA:3-ketoacid CoA transferase deficiency", "amenorrhea (disease)"]
 ---
@@ -45,13 +45,19 @@ TxGNN 모델은 **십이지장궤양(Duodenal Ulcer)**에 효과가 있을 수 �
 
 | 항목 | 내용 |
 |------|------|
-| 기존 적응증 | 골다공증 (골절 고위험 환자) |
+| 기존 적응증 | 폐경기 이후 여성 및 골절의 위험이 높은 남성에 대한 골다공증의 치료; 골절의 위험이 높은 여성 및 남성에 있어서 지속적인 글루코코르티코이드 요법과 관련된 골다공증의 치료 ([MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE)) |
 | 예측 신규 적응증 | 십이지장궤양 (Duodenal Ulcer) |
 | TxGNN 예측 점수 | 0.9986 |
 | 근거 수준 | L5 |
 | 한국 시판 현황 | 시판 중 (유효 허가 5건 / 전체 6건) |
 | 허가증 수 | 6건 (유효 5건) |
 | 권장 결정 | Hold |
+
+<!-- review:begin kr-lic-20261201x-teriparatide-1 -->
+
+> **검토 정정 (2026-12-01)**: 원래 문장: “기존 적응증 / 골다공증 (골절 고위험 환자)” 원래 칸은 요약이라 폐경기 이후 여성과 글루코코르티코이드 관련 골다공증이 빠져 있었습니다. 식품의약품안전처 허가사항(효능·효과) 원문으로 고쳤습니다(일부 품목은 「골절의 위험이 높은 폐경 후 여성의 골다공증 치료」만 허가). 근거: [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201907542](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 200209623](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200209623/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201507697](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201507697/EE).
+
+<!-- review:end kr-lic-20261201x-teriparatide-1 -->
 
 > 기존 적응증은 허가 문서 본문이 아니라 약리 데이터의 임상 용도 설명을 기준으로 기재했습니다. 허가증에는 적응증 본문 대신 문서 링크만 확인됩니다.
 
@@ -110,11 +116,13 @@ Teriparatide는 PTH1 수용체(PTH1R)와 PTH2 수용체(PTH2R)에 결합하는 �
 
 ## 검토 기록
 
-아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다.
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-11-20 | "다만 허가 정보에 기재된 상세 작용 기전은 이번 데이터에 없습니다. 위 내용은 수용체 표적 정보에 근거한 것입니다" replaced with a sourced mechanism-of-action statement | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
+| 2026-12-01 | 기존 적응증: 요약 → 허가 효능·효과 원문 | 정정 | [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201907542](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 200209623](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200209623/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201507697](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201507697/EE) |
+| 2026-12-01 | description 기존 적응증: 허가 효능·효과로 정정 | 정정 | [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201907542](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE) |
 
 <!-- review:end log -->
 

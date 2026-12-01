@@ -5,38 +5,55 @@
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "etoricoxib",
    "file": "etoricoxib.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "류마티스 관절염, 골관절염, 만성 요통, 강직성 척추염, 급성 통증, 통풍 (약리학 자료 기준)",
    "foreign_phrases": [
     "류마티스 관절염",
     "골관절염",
     "강직성 척추염"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "錯：格內是國外適應症；國內品目 MFDS 효능·효과 全是骨關節炎，格與 description 已更正",
+   "record_ids": [
+    "kr-lic-20261201x-etoricoxib-1",
+    "kr-lic-20261201x-etoricoxib-2"
+   ]
   },
   {
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "teriparatide",
    "file": "teriparatide.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "골다공증 (골절 고위험 환자)",
    "foreign_phrases": [
     "골다공증"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "錯（不完整）：格只摘要一部分，已改成 MFDS 효능·효과原文",
+   "record_ids": [
+    "kr-lic-20261201x-teriparatide-1",
+    "kr-lic-20261201x-teriparatide-2"
+   ]
   },
   {
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "vitamin_a",
    "file": "vitamin_a.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감 완화, 야맹증, 피부염·구내염 증상 완화 등",
    "foreign_phrases": [
     "체력 저하 시 비타민 a",
     "c 보급",
     "눈의 건조감 완화"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "對但需註明：格是含維生素 A 複方的 MFDS 효능·효과摘要（存下的品目依주성분명全是複方），已加註",
+   "record_ids": [
+    "kr-lic-20261201x-vitamin_a-1"
+   ]
   },
   {
    "source": "正文許可證張數程式改寫判斷不了的句子（scripts/rewrite_license_counts.py）",

@@ -29563,6 +29563,122 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "kr-lic-20261201x-etoricoxib-1",
+   "drug": "etoricoxib",
+   "file": "etoricoxib.md",
+   "action": "correct",
+   "claim": "| 기존 적응증 | 류마티스 관절염, 골관절염, 만성 요통, 강직성 척추염, 급성 통증, 통풍 (약리학 자료 기준) |",
+   "replacement": "| 기존 적응증 | 골관절염(퇴행관절염)의 증상이나 징후의 완화 ([MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202102595/EE)) |",
+   "summary": "기존 적응증: 해외 적응증 목록 → 국내 허가 효능·효과(골관절염)",
+   "note": "원래 칸은 약리학 자료 기준의 해외 적응증 목록이었습니다. 식품의약품안전처 허가사항(효능·효과)을 확인할 수 있는 국내 에토리콕시브 품목은 모두 「골관절염(퇴행관절염)의 증상이나 징후의 완화」입니다. 류마티스 관절염, 강직성 척추염, 급성 통증, 통풍 등은 국내 허가 효능·효과에 없습니다.",
+   "finding": "기존 적응증 칸이 국내 허가가 아닌 해외 적응증이었음",
+   "sources": [
+    {
+     "title": "식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 202102595",
+     "url": "https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202102595/EE",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201406032",
+     "url": "https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201406032/EE",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：對證據包本藥品目的 MFDS 효능·효과（EE PDF 轉出的文字，母目錄 .claude/cache/kr_mfds_ee）查證",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "kr-lic-20261201x-etoricoxib-2",
+   "drug": "etoricoxib",
+   "file": "etoricoxib.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "기존 적응증: 류마티스 관절염, 골관절염, 만성 요통, 강직성 척추염, 급성 통증, 통풍 (약리학 자료 기준)",
+   "replacement": "기존 적응증: 골관절염(퇴행관절염)의 증상이나 징후의 완화",
+   "summary": "description 기존 적응증: 국내 허가 효능·효과로 정정",
+   "note": "페이지 설명(description)도 빠른 개요(kr-lic-20261201x-etoricoxib-1)와 같이 정정했습니다.",
+   "finding": "description이 같은 해외 적응증 목록이었음",
+   "sources": [
+    {
+     "title": "식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 202102595",
+     "url": "https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202102595/EE",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：對證據包本藥品目的 MFDS 효능·효과（EE PDF 轉出的文字，母目錄 .claude/cache/kr_mfds_ee）查證",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "kr-lic-20261201x-teriparatide-1",
+   "drug": "teriparatide",
+   "file": "teriparatide.md",
+   "action": "correct",
+   "claim": "| 기존 적응증 | 골다공증 (골절 고위험 환자) |",
+   "replacement": "| 기존 적응증 | 폐경기 이후 여성 및 골절의 위험이 높은 남성에 대한 골다공증의 치료; 골절의 위험이 높은 여성 및 남성에 있어서 지속적인 글루코코르티코이드 요법과 관련된 골다공증의 치료 ([MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE)) |",
+   "summary": "기존 적응증: 요약 → 허가 효능·효과 원문",
+   "note": "원래 칸은 요약이라 폐경기 이후 여성과 글루코코르티코이드 관련 골다공증이 빠져 있었습니다. 식품의약품안전처 허가사항(효능·효과) 원문으로 고쳤습니다(일부 품목은 「골절의 위험이 높은 폐경 후 여성의 골다공증 치료」만 허가).",
+   "finding": "기존 적응증 칸이 허가 효능·효과의 일부만 요약",
+   "sources": [
+    {
+     "title": "식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201907542",
+     "url": "https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 200209623",
+     "url": "https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200209623/EE",
+     "accessed": "2026-12-01"
+    },
+    {
+     "title": "식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201507697",
+     "url": "https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201507697/EE",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：對證據包本藥品目的 MFDS 효능·효과（EE PDF 轉出的文字，母目錄 .claude/cache/kr_mfds_ee）查證",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "kr-lic-20261201x-teriparatide-2",
+   "drug": "teriparatide",
+   "file": "teriparatide.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "기존 적응증: 골다공증 (골절 고위험 환자)",
+   "replacement": "기존 적응증: 폐경기 이후 여성 및 골절 위험이 높은 남성의 골다공증, 글루코코르티코이드 요법 관련 골다공증의 치료",
+   "summary": "description 기존 적응증: 허가 효능·효과로 정정",
+   "note": "페이지 설명(description)도 빠른 개요(kr-lic-20261201x-teriparatide-1)와 같이 정정했습니다.",
+   "finding": "description이 같은 요약이었음",
+   "sources": [
+    {
+     "title": "식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201907542",
+     "url": "https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：對證據包本藥品目的 MFDS 효능·효과（EE PDF 轉出的文字，母目錄 .claude/cache/kr_mfds_ee）查證",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "kr-lic-20261201x-vitamin_a-1",
+   "drug": "vitamin_a",
+   "file": "vitamin_a.md",
+   "action": "annotate",
+   "anchor": "| 기존 적응증 | 육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감 완화, 야맹증, 피부염·구내염 증상 완화 등 |",
+   "summary": "기존 적응증은 비타민 A를 포함한 복합 비타민제의 효능·효과",
+   "note": "이 칸은 비타민 A를 포함한 복합 비타민제의 식품의약품안전처 허가 효능·효과를 요약한 것입니다. 이 자료에 저장된 비타민 A 품목은 주성분명 기준으로 모두 복합제이며, 비타민 A 단일 성분 품목의 효능·효과가 아닙니다.",
+   "finding": "단일 성분이 아닌 복합제 효능·효과",
+   "sources": [
+    {
+     "title": "식품의약품안전처 의약품 품목허가 상세 자료(ItemPermitDetail, 2026-03) 주성분명",
+     "url": "https://nedrug.mfds.go.kr/searchDrug",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：對證據包本藥品目的 MFDS 효능·효과（EE PDF 轉出的文字，母目錄 .claude/cache/kr_mfds_ee）查證",
+   "checked": "2026-12-01"
   }
  ]
 }

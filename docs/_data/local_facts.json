@@ -21,11 +21,12 @@
   "items_current": 2105
  },
  "reviews": {
-  "records": 982,
-  "pages": 612,
-  "public_pages_with_records": 572,
+  "records": 987,
+  "pages": 613,
+  "public_pages_with_records": 573,
   "by_action": {
-   "correct": 539,
+   "annotate": 1,
+   "correct": 543,
    "mechanism": 443
   }
  },
@@ -166,6 +167,15 @@
    "i": "Hodgkins lymphoma"
   },
   {
+   "t": "Etoricoxib",
+   "u": "/drugs/etoricoxib/",
+   "l": "L5",
+   "lt": 12,
+   "lv": 6,
+   "r": 4,
+   "i": "migraine disorder"
+  },
+  {
    "t": "Mometasone",
    "u": "/drugs/mometasone/",
    "l": "L5",
@@ -182,15 +192,6 @@
    "lv": 20,
    "r": 4,
    "i": "nasal cavity disease"
-  },
-  {
-   "t": "Ropinirole Hydrochloride",
-   "u": "/drugs/ropinirole-hydrochloride/",
-   "l": "L3",
-   "lt": 0,
-   "lv": 20,
-   "r": 4,
-   "i": "주의력결핍 과잉행동장애"
   }
  ],
  "example": {
@@ -203,6 +204,24 @@
   "i": "eye disease"
  },
  "recent_reviews": [
+  {
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "기존 적응증은 비타민 A를 포함한 복합 비타민제의 효능·효과",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Teriparatide",
+   "u": "/drugs/teriparatide/",
+   "s": "description 기존 적응증: 허가 효능·효과로 정정",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Etoricoxib",
+   "u": "/drugs/etoricoxib/",
+   "s": "description 기존 적응증: 국내 허가 효능·효과로 정정",
+   "d": "2026-12-01"
+  },
   {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
@@ -328,27 +347,27 @@
    "u": "/drugs/sacituzumab-govitecan/",
    "s": "„허가를 받아 시판 중“ → 표 안내",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Ropeginterferon Alfa-2B",
-   "u": "/drugs/ropeginterferon-alfa-2b/",
-   "s": "„허가되어 시판 중“ → 허가 자료의 제품",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Reslizumab",
-   "u": "/drugs/reslizumab/",
-   "s": "„허가되어 시판 중“ → 허가 자료의 제품명",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Remdesivir",
-   "u": "/drugs/remdesivir/",
-   "s": "„허가되어 있음“ → 허가 자료의 제품",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "기존 적응증은 비타민 A를 포함한 복합 비타민제의 효능·효과",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Teriparatide",
+   "u": "/drugs/teriparatide/",
+   "s": "description 기존 적응증: 허가 효능·효과로 정정",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Etoricoxib",
+   "u": "/drugs/etoricoxib/",
+   "s": "description 기존 적응증: 국내 허가 효능·효과로 정정",
+   "d": "2026-12-01"
+  },
   {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
@@ -377,24 +396,6 @@
    "t": "Ustekinumab",
    "u": "/drugs/ustekinumab/",
    "s": "„3개 제품, 총 8건 유효“ → 에피즈텍 제품도 있음",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tropicamide",
-   "u": "/drugs/tropicamide/",
-   "s": "„단일 성분제로 유효한 허가 상태“ → 단일 성분제 + 표 안내",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trimethoprim",
-   "u": "/drugs/trimethoprim/",
-   "s": "„한국 허가 제형은 경구 정제뿐“ → 위 표 참조",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trastuzumab Deruxtecan",
-   "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "„엔허투주로 시판“ → 허가 자료의 제품명",
    "d": "2026-12-01"
   }
  ],

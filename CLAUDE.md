@@ -711,3 +711,11 @@ reviewer/drug_evidence_pack.py 的 kind 改成 undetermined、不給 valid_singl
 - `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
 - `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
 - 2026-12-01 套用：695 個藥中 509 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 56 個）。頁面沒有改。
+
+## 待查清單原適應症交叉驗證 3 項收尾（2026-12-01）
+
+用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目，對證據包本藥品目的 MFDS 효능·효과（EE PDF 文字快取）查證：
+- etoricoxib：格是國外適應症（류마티스 관절염、강직성 척추염、통풍…），國內品目全是「골관절염(퇴행관절염)의 증상이나 징후의 완화」，格與 description 以 `kr-lic-20261201x-etoricoxib-1`、`-2` 更正（正文「원래 … 통풍 등의 치료에 사용」講的是國際用途，未改）。
+- teriparatide：格只摘要一部分，改成 MFDS 原文（停經後女性與高骨折風險男性、類固醇相關骨質疏鬆），`kr-lic-20261201x-teriparatide-1`、`-2`。
+- vitamin_a：格是含維生素 A 複方的 MFDS 효능·효과摘要（存下的品目依주성분명全是複方），內容照原文，以 `kr-lic-20261201x-vitamin_a-1` 加註。
+- `scripts/apply_drug_reviews.py` 加 correct＋`field: "description"`（比照 CH／Hk／Jp）。

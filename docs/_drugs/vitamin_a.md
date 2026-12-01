@@ -5,7 +5,7 @@ parent: 모델 예측만 (L5)
 nav_order: 786
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Vitamin A: 예측 신규 적응증 선천성 프로트롬빈 결핍증 (congenital prothrombin deficiency) (근거 수준 L5). 기존 적응증: 육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감 완화, 야맹증, 피부염·구내염 증상 완화 등"
 monitor_inn: "Vitamin A"
 predicted_indications: ["congenital prothrombin deficiency", "biotin metabolic disease", "non-syndromic esophageal malformation", "injury", "cell proliferation disorder", "segmental odontomaxillary dysplasia", "florid cemento-osseous dysplasia", "perinatal disease", "disease by subcellular system affected", "radiation or chemically induced disorder"]
@@ -52,6 +52,12 @@ TxGNN 모델은 **선천성 프로트롬빈 결핍증(congenital prothrombin def
 | 한국 시판 현황 | 시판 중 (유효 허가 최소 20건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
+
+<!-- review:begin kr-lic-20261201x-vitamin_a-1 -->
+
+> **검토 주석 (2026-12-01)**: 이 칸은 비타민 A를 포함한 복합 비타민제의 식품의약품안전처 허가 효능·효과를 요약한 것입니다. 이 자료에 저장된 비타민 A 품목은 주성분명 기준으로 모두 복합제이며, 비타민 A 단일 성분 품목의 효능·효과가 아닙니다. 근거: [식품의약품안전처 의약품 품목허가 상세 자료(ItemPermitDetail, 2026-03) 주성분명](https://nedrug.mfds.go.kr/searchDrug).
+
+<!-- review:end kr-lic-20261201x-vitamin_a-1 -->
 
 ## 이 예측이 타당한 이유는?
 
@@ -102,6 +108,19 @@ TxGNN 모델은 **선천성 프로트롬빈 결핍증(congenital prothrombin def
 - 허가사항의 경고·금기 정보 확보 및 안전성 검토 (간독성, 과다복용, 임신 시 催奇形性 위험 포함)
 - 작용 기전(MOA) 데이터 보완
 - 이 약의 다른 예측 후보 중에는 근거가 더 풍부한 것이 있습니다. 예를 들어 '주산기 질환'(저체중 출생아의 기관지폐이형성증 예방 관련 Cochrane 체계적 문헌고찰)이 있어, 우선순위 재검토를 권고합니다.
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-01 | 기존 적응증은 비타민 A를 포함한 복합 비타민제의 효능·효과 | 주석 추가 | [식품의약품안전처 의약품 품목허가 상세 자료(ItemPermitDetail, 2026-03) 주성분명](https://nedrug.mfds.go.kr/searchDrug) |
+
+<!-- review:end log -->
+
 ## 면책 조항
 
 본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
