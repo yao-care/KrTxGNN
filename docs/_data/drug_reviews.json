@@ -3353,25 +3353,23 @@
    "file": "abacavir_sulfate.md",
    "action": "mechanism",
    "claim": "이 보고서를 위해 수집한 데이터에는 상세한 작용 기전 자료가 없습니다. 위 기전은 NRTI 계열의 일반적인 약리 지식에 따른 설명입니다.",
-   "replacement": "위 기전은 NRTI 계열의 일반적인 약리 지식에 따른 설명입니다. 미국 FDA가 승인한 abacavir and lamivudine(Abacavir Sulfate 함유 복합제) 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “아바카비르 및 라미부딘은 HIV-1에 대한 활성을 가진 항레트로바이러스제이다.” 영어 원문: \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), 버전 2026-09-18; 확인일 2026-11-19).",
-   "summary": "\"이 보고서를 위해 수집한 데이터에는 상세한 작용 기전 자료가 없습니다. 위 기전은 NRTI 계열의 일반적인 약리 지식에 따른 설명입니다\" replaced with a sourced mechanism-of-action statement",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "위 기전은 NRTI 계열의 일반적인 약리 지식에 따른 설명입니다. ChEMBL(EMBL-EBI)에 등록된 Abacavir Sulfate의 작용 기전(비공식 번역): “제1형 인간 면역결핍 바이러스 역전사효소 억제제”. 영어 원문: \"Human immunodeficiency virus type 1 reverse transcriptase inhibitor\" ([ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
-     "accessed": "2026-11-19",
-     "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
-     "label_version": "2026-09-18",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c",
-     "translation": "아바카비르 및 라미부딘은 HIV-1에 대한 활성을 가진 항레트로바이러스제이다.",
+     "title": "ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 reverse transcriptase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL4303288",
+     "translation": "제1형 인간 면역결핍 바이러스 역전사효소 억제제",
      "translation_lang": "ko",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
    "history": [
     {
@@ -3402,6 +3400,35 @@
      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
      "retired": "2026-11-20",
      "reason": "節錄後面接著 AI 說明「上面描述的依據」的句子，會讀成美國仿單的出處；那句移到節錄前面（原文不改，只換順序）"
+    },
+    {
+     "id": "kr-moa-20261119-abacavir_sulfate-1",
+     "drug": "abacavir_sulfate",
+     "file": "abacavir_sulfate.md",
+     "action": "mechanism",
+     "claim": "이 보고서를 위해 수집한 데이터에는 상세한 작용 기전 자료가 없습니다. 위 기전은 NRTI 계열의 일반적인 약리 지식에 따른 설명입니다.",
+     "replacement": "위 기전은 NRTI 계열의 일반적인 약리 지식에 따른 설명입니다. 미국 FDA가 승인한 abacavir and lamivudine(Abacavir Sulfate 함유 복합제) 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “아바카비르 및 라미부딘은 HIV-1에 대한 활성을 가진 항레트로바이러스제이다.” 영어 원문: \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), 버전 2026-09-18; 확인일 2026-11-19).",
+     "summary": "\"이 보고서를 위해 수집한 데이터에는 상세한 작용 기전 자료가 없습니다. 위 기전은 NRTI 계열의 일반적인 약리 지식에 따른 설명입니다\" replaced with a sourced mechanism-of-action statement",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
+       "accessed": "2026-11-19",
+       "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
+       "label_version": "2026-09-18",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c",
+       "translation": "아바카비르 및 라미부딘은 HIV-1에 대한 활성을 가진 항레트로바이러스제이다.",
+       "translation_lang": "ko",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-20",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
     }
    ]
   },
@@ -6908,26 +6935,55 @@
    "file": "desonide.md",
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
-   "replacement": "미국 FDA가 승인한 Desonide 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “데소나이드의 작용기전은 알려져 있지 않다.” 영어 원문: \"The mechanism of action of desonide is unknown.\" ([DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96), 버전 2020-07-31; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Desonide의 작용 기전(비공식 번역): “글루코코르티코이드 수용체 작용제”. 영어 원문: \"Glucocorticoid receptor agonist\" ([ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: desonide prescribing information, Cintex Services, LLC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of desonide is unknown.",
-     "label_version": "2020-07-31",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "a6192416-09b4-47fa-e053-2a95a90add96",
-     "translation": "데소나이드의 작용기전은 알려져 있지 않다.",
+     "title": "ChEMBL CHEMBL1201109 (desonide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109",
+     "accessed": "2026-12-01",
+     "excerpt": "Glucocorticoid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201109",
+     "translation": "글루코코르티코이드 수용체 작용제",
      "translation_lang": "ko",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "kr-moa-20261119-desonide-1",
+     "drug": "desonide",
+     "file": "desonide.md",
+     "action": "mechanism",
+     "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+     "replacement": "미국 FDA가 승인한 Desonide 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “데소나이드의 작용기전은 알려져 있지 않다.” 영어 원문: \"The mechanism of action of desonide is unknown.\" ([DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96), 버전 2020-07-31; 확인일 2026-11-19).",
+     "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: desonide prescribing information, Cintex Services, LLC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of desonide is unknown.",
+       "label_version": "2020-07-31",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "a6192416-09b4-47fa-e053-2a95a90add96",
+       "translation": "데소나이드의 작용기전은 알려져 있지 않다.",
+       "translation_lang": "ko",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "kr-moa-20261119-desoximetasone-1",
@@ -7672,26 +7728,55 @@
    "file": "elvitegravir.md",
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
-   "replacement": "미국 FDA가 승인한 elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate(Elvitegravir 함유 복합제) 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “STRIBILD는 항레트로바이러스 약물인 엘비테그라비르(CYP3A 억제제인 코비시스타트로 부스팅), 엠트리시타빈 및 TDF의 고정용량 복합제이다.” 영어 원문: \"STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.\" ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), 버전 2025-02-04; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Elvitegravir의 작용 기전(비공식 번역): “제1형 인간 면역결핍 바이러스 인테그라제 억제제”. 영어 원문: \"Human immunodeficiency virus type 1 integrase inhibitor\" ([ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee",
-     "accessed": "2026-11-19",
-     "excerpt": "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.",
-     "label_version": "2025-02-04",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "74ae2a93-b267-444c-8f0f-a2a6522260ee",
-     "translation": "STRIBILD는 항레트로바이러스 약물인 엘비테그라비르(CYP3A 억제제인 코비시스타트로 부스팅), 엠트리시타빈 및 TDF의 고정용량 복합제이다.",
+     "title": "ChEMBL CHEMBL204656 (elvitegravir): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 integrase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL204656",
+     "translation": "제1형 인간 면역결핍 바이러스 인테그라제 억제제",
      "translation_lang": "ko",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "kr-moa-20261119-elvitegravir-1",
+     "drug": "elvitegravir",
+     "file": "elvitegravir.md",
+     "action": "mechanism",
+     "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+     "replacement": "미국 FDA가 승인한 elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate(Elvitegravir 함유 복합제) 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “STRIBILD는 항레트로바이러스 약물인 엘비테그라비르(CYP3A 억제제인 코비시스타트로 부스팅), 엠트리시타빈 및 TDF의 고정용량 복합제이다.” 영어 원문: \"STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.\" ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), 버전 2025-02-04; 확인일 2026-11-19).",
+     "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee",
+       "accessed": "2026-11-19",
+       "excerpt": "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.",
+       "label_version": "2025-02-04",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "74ae2a93-b267-444c-8f0f-a2a6522260ee",
+       "translation": "STRIBILD는 항레트로바이러스 약물인 엘비테그라비르(CYP3A 억제제인 코비시스타트로 부스팅), 엠트리시타빈 및 TDF의 고정용량 복합제이다.",
+       "translation_lang": "ko",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "kr-moa-20261119-emicizumab-1",
@@ -10761,26 +10846,55 @@
    "file": "lithium_carbonate.md",
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
-   "replacement": "미국 FDA가 승인한 Lithium Carbonate 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “기분 안정제로서 lithium의 작용기전은 알려져 있지 않다.” 영어 원문: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544), 버전 2022-11-03; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Lithium Carbonate의 작용 기전(비공식 번역): “이노시톨-1(또는 4)-모노포스파타제 1 억제제; 글리코겐 합성효소 키나아제-3 억제제”. 영어 원문: \"Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor\" ([ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
-     "label_version": "2022-11-03",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "4ca2b977-b94c-4232-9b7e-835db97c9544",
-     "translation": "기분 안정제로서 lithium의 작용기전은 알려져 있지 않다.",
+     "title": "ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826",
+     "accessed": "2026-12-01",
+     "excerpt": "Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200826",
+     "translation": "이노시톨-1(또는 4)-모노포스파타제 1 억제제; 글리코겐 합성효소 키나아제-3 억제제",
      "translation_lang": "ko",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "kr-moa-20261119-lithium_carbonate-1",
+     "drug": "lithium_carbonate",
+     "file": "lithium_carbonate.md",
+     "action": "mechanism",
+     "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+     "replacement": "미국 FDA가 승인한 Lithium Carbonate 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “기분 안정제로서 lithium의 작용기전은 알려져 있지 않다.” 영어 원문: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544), 버전 2022-11-03; 확인일 2026-11-19).",
+     "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
+       "label_version": "2022-11-03",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "4ca2b977-b94c-4232-9b7e-835db97c9544",
+       "translation": "기분 안정제로서 lithium의 작용기전은 알려져 있지 않다.",
+       "translation_lang": "ko",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "kr-moa-20261119-lonoctocog_alfa-1",
@@ -13337,26 +13451,55 @@
    "file": "riluzole.md",
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
-   "replacement": "미국 FDA가 승인한 Riluzole 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “ALS 환자에서 릴루졸이 치료 효과를 나타내는 기전은 알려져 있지 않다.” 영어 원문: \"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\" ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), 버전 2026-07-27; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Riluzole의 작용 기전(비공식 번역): “나트륨 채널 알파 소단위 차단제”. 영어 원문: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
-     "label_version": "2026-07-27",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
-     "translation": "ALS 환자에서 릴루졸이 치료 효과를 나타내는 기전은 알려져 있지 않다.",
+     "title": "ChEMBL CHEMBL744 (riluzole): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL744",
+     "translation": "나트륨 채널 알파 소단위 차단제",
      "translation_lang": "ko",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "kr-moa-20261119-riluzole-1",
+     "drug": "riluzole",
+     "file": "riluzole.md",
+     "action": "mechanism",
+     "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+     "replacement": "미국 FDA가 승인한 Riluzole 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “ALS 환자에서 릴루졸이 치료 효과를 나타내는 기전은 알려져 있지 않다.” 영어 원문: \"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\" ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), 버전 2026-07-27; 확인일 2026-11-19).",
+     "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
+       "label_version": "2026-07-27",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
+       "translation": "ALS 환자에서 릴루졸이 치료 효과를 나타내는 기전은 알려져 있지 않다.",
+       "translation_lang": "ko",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "kr-moa-20261119-rimegepant-1",
@@ -15450,26 +15593,55 @@
    "file": "zinc_oxide.md",
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
-   "replacement": "미국 FDA가 승인한 miconazole nitrate, zinc oxide, white petrolatum(Zinc Oxide 함유 복합제) 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “기저귀 피부염의 보조 치료에서 백색 바셀린 및 산화아연의 작용기전은 알려져 있지 않다.” 영어 원문: \"The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.\" ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c), 버전 2018-08-15; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Zinc Oxide의 작용 기전(비공식 번역): “자외선 차단제/피부 보호제”. 영어 원문: \"Sunscreen/skin protectant\" ([ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.",
-     "label_version": "2018-08-15",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "b44b452d-3630-4cb5-8ed1-1f8edac4690c",
-     "translation": "기저귀 피부염의 보조 치료에서 백색 바셀린 및 산화아연의 작용기전은 알려져 있지 않다.",
+     "title": "ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900",
+     "accessed": "2026-12-01",
+     "excerpt": "Sunscreen/skin protectant",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3988900",
+     "translation": "자외선 차단제/피부 보호제",
      "translation_lang": "ko",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "kr-moa-20261119-zinc_oxide-1",
+     "drug": "zinc_oxide",
+     "file": "zinc_oxide.md",
+     "action": "mechanism",
+     "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+     "replacement": "미국 FDA가 승인한 miconazole nitrate, zinc oxide, white petrolatum(Zinc Oxide 함유 복합제) 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “기저귀 피부염의 보조 치료에서 백색 바셀린 및 산화아연의 작용기전은 알려져 있지 않다.” 영어 원문: \"The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.\" ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c), 버전 2018-08-15; 확인일 2026-11-19).",
+     "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.",
+       "label_version": "2018-08-15",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "b44b452d-3630-4cb5-8ed1-1f8edac4690c",
+       "translation": "기저귀 피부염의 보조 치료에서 백색 바셀린 및 산화아연의 작용기전은 알려져 있지 않다.",
+       "translation_lang": "ko",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "kr-moa-20261119-zolmitriptan-1",
@@ -15790,25 +15962,23 @@
    "file": "riluzole.md",
    "action": "mechanism",
    "claim": "Riluzole은 일반적으로 글루탐산 신호를 조절하는 약물로 알려져 있으나, 이 보고서에 사용된 데이터에서는 기전이 확인되지 않았습니다.",
-   "replacement": "작용 기전은 출처와 함께 위에 인용되어 있습니다 ([DailyMed](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857)).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Riluzole의 작용 기전(비공식 번역): “나트륨 채널 알파 소단위 차단제”. 영어 원문: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
-     "accessed": "2026-11-20",
-     "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
-     "label_version": "2026-07-27",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
-     "translation": "ALS 환자에서 릴루졸이 치료 효과를 나타내는 기전은 알려져 있지 않다.",
+     "title": "ChEMBL CHEMBL744 (riluzole): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL744",
+     "translation": "나트륨 채널 알파 소단위 차단제",
      "translation_lang": "ko",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
    "history": [
     {
@@ -15839,6 +16009,35 @@
      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
      "retired": "2026-11-20",
      "reason": "同頁已有同一段節錄（較上方那筆），重複引用改成指向上方節錄的一句"
+    },
+    {
+     "id": "kr-moa-20261120-riluzole-2",
+     "drug": "riluzole",
+     "file": "riluzole.md",
+     "action": "mechanism",
+     "claim": "Riluzole은 일반적으로 글루탐산 신호를 조절하는 약물로 알려져 있으나, 이 보고서에 사용된 데이터에서는 기전이 확인되지 않았습니다.",
+     "replacement": "작용 기전은 출처와 함께 위에 인용되어 있습니다 ([DailyMed](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857)).",
+     "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
+       "accessed": "2026-11-20",
+       "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
+       "label_version": "2026-07-27",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
+       "translation": "ALS 환자에서 릴루졸이 치료 효과를 나타내는 기전은 알려져 있지 않다.",
+       "translation_lang": "ko",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-20",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
     }
    ]
   },

@@ -54,7 +54,7 @@ Desonide는 한국에서 크림과 로션 형태의 외용제로 허가된 저�
 
 ## 이 예측이 타당한 이유는?
 
-미국 FDA가 승인한 Desonide 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “데소나이드의 작용기전은 알려져 있지 않다.” 영어 원문: "The mechanism of action of desonide is unknown." ([DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96), 버전 2020-07-31; 확인일 2026-11-19). 알려진 정보에 따르면 Desonide는 항염 작용을 가진 저역가 국소 코르티코스테로이드입니다. 성대 용종은 만성 염증과 부종과 관련이 있어, 원리상 글루코코르티코이드 효과를 기대할 수 있습니다.
+ChEMBL(EMBL-EBI)에 등록된 Desonide의 작용 기전(비공식 번역): “글루코코르티코이드 수용체 작용제”. 영어 원문: "Glucocorticoid receptor agonist" ([ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109), CC BY-SA 3.0; 확인일 2026-12-01). 알려진 정보에 따르면 Desonide는 항염 작용을 가진 저역가 국소 코르티코스테로이드입니다. 성대 용종은 만성 염증과 부종과 관련이 있어, 원리상 글루코코르티코이드 효과를 기대할 수 있습니다.
 
 그러나 크림과 로션 같은 피부용 제형은 성대에 도달할 수 없습니다. 이 성분을 성대 용종에 사용한 임상시험이나 문헌도 확인되지 않았습니다. 0.999라는 높은 점수는 모델 예측일 뿐이며, 실제 효과를 뒷받침하는 근거로 볼 수 없습니다.
 
@@ -127,11 +127,11 @@ Desonide는 한국에서 크림과 로션 형태의 외용제로 허가된 저�
 
 ## 검토 기록
 
-이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다.
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다.
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
-| 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96) |
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-12-01 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109) |
 | 2026-11-24 | 단일·복합 표기: “전체 허가는 16건이며, 모두 단일 성분 제제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
