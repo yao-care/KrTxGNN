@@ -3925,7 +3925,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Anagliptin의 작용 기전(비공식 번역): “디펩티딜 펩티다아제 IV 저해제”. 영어 원문: \"Dipeptidyl peptidase IV inhibitor\" ([ChEMBL CHEMBL1929396 (anagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1929396), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -4146,7 +4146,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Artemether의 작용 기전(비공식 번역): “페리프로토포르피린 IX 억제제”. 영어 원문: \"Ferriprotoporphyrin IX inhibitor\" ([ChEMBL CHEMBL566534 (artemether): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL566534), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -4367,7 +4367,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Azathioprine의 작용 기전(비공식 번역): “아미도포스포리보실전달효소 억제제; DNA 억제제”. 영어 원문: \"Amidophosphoribosyltransferase inhibitor; DNA inhibitor\" ([ChEMBL CHEMBL1542 (azathioprine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1542), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -4426,7 +4426,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Bacitracin의 작용 기전(비공식 번역): “C55-이소프레닐 피로인산 저해제”. 영어 원문: \"C55-isoprenyl pyrophosphate inhibitor\" ([ChEMBL CHEMBL1200558 (bacitracin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200558), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -4647,7 +4647,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Benzbromarone의 작용 기전(비공식 번역): “용질 운반체 계열 22 구성원 12 억제제”. 영어 원문: \"Solute carrier family 22 member 12 inhibitor\" ([ChEMBL CHEMBL388590 (benzbromarone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL388590), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -4787,7 +4787,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Bismuth Subsalicylate의 작용 기전(비공식 번역): “사이클로옥시게나제 억제제”. 영어 원문: \"Cyclooxygenase inhibitor\" ([ChEMBL CHEMBL1120 (bismuth subsalicylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1120), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -4819,7 +4819,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Blonanserin의 작용 기전(비공식 번역): “세로토닌 2a(5-HT2a) 수용체 길항제; 도파민 D2 수용체 길항제; 도파민 D3 수용체 길항제”. 영어 원문: \"Serotonin 2a (5-HT2a) receptor antagonist; Dopamine D2 receptor antagonist; Dopamine D3 receptor antagonist\" ([ChEMBL CHEMBL178803 (blonanserin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL178803), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -4932,7 +4932,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Bromazepam의 작용 기전(비공식 번역): “GABA 수용체 알파-2 소단위 양성 알로스테릭 조절제”. 영어 원문: \"GABA receptor alpha-2 subunit positive allosteric modulator\" ([ChEMBL CHEMBL277062 (bromazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL277062), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -4964,7 +4964,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Bromperidol의 작용 기전(비공식 번역): “도파민 D2 수용체 길항제”. 영어 원문: \"Dopamine D2 receptor antagonist\" ([ChEMBL CHEMBL28218 (bromperidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL28218), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -5347,7 +5347,7 @@
    "action": "mechanism",
    "claim": "이 보고서를 위해 수집된 데이터에는 상세한 작용 기전 정보가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Carbetocin의 작용 기전(비공식 번역): “옥시토신 수용체 작용제”. 영어 원문: \"Oxytocin receptor agonist\" ([ChEMBL CHEMBL3301668 (carbetocin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301668), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -5379,7 +5379,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Carbimazole의 작용 기전(비공식 번역): “갑상선 과산화효소 억제제”. 영어 원문: \"Thyroid peroxidase inhibitor\" ([ChEMBL CHEMBL508102 (carbimazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL508102), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -5492,7 +5492,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Cefamandole Nafate의 작용 기전(비공식 번역): “세균 페니실린 결합 단백질 억제제”. 영어 원문: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1618 (cefamandole nafate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1618), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -5524,7 +5524,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Cefpodoxime의 작용 기전(비공식 번역): “세균 페니실린 결합 단백질 억제제”. 영어 원문: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1672 (cefpodoxime): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1672), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -5799,7 +5799,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Cholecalciferol의 작용 기전(비공식 번역): “비타민 D 수용체 작용제”. 영어 원문: \"Vitamin D receptor agonist\" ([ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -5858,7 +5858,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Cilazapril의 작용 기전(비공식 번역): “안지오텐신 전환효소 억제제”. 영어 원문: \"Angiotensin-converting enzyme inhibitor\" ([ChEMBL CHEMBL515606 (cilazapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL515606), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -6295,7 +6295,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Cyclofenil의 작용 기전(비공식 번역): “에스트로겐 수용체 조절제”. 영어 원문: \"Estrogen receptor modulator\" ([ChEMBL CHEMBL141305 (cyclofenil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL141305), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -6435,7 +6435,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Dacarbazine의 작용 기전(비공식 번역): “DNA 억제제”. 영어 원문: \"DNA inhibitor\" ([ChEMBL CHEMBL476 (dacarbazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL476), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -6764,7 +6764,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Delamanid의 작용 기전(비공식 번역): “Mycobacterium tuberculosis H37Rv 억제제”. 영어 원문: \"Mycobacterium tuberculosis H37Rv inhibitor\" ([ChEMBL CHEMBL218650 (delamanid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL218650), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -6877,7 +6877,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Desogestrel의 작용 기전(비공식 번역): “프로게스테론 수용체 작용제”. 영어 원문: \"Progesterone receptor agonist\" ([ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7017,7 +7017,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Dexibuprofen의 작용 기전(비공식 번역): “사이클로옥시게나제 억제제”. 영어 원문: \"Cyclooxygenase inhibitor\" ([ChEMBL CHEMBL175 (dexibuprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL175), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7049,7 +7049,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터는 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Dexketoprofen의 작용 기전(비공식 번역): “사이클로옥시게나제 억제제”. 영어 원문: \"Cyclooxygenase inhibitor\" ([ChEMBL CHEMBL75435 (dexketoprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL75435), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7162,7 +7162,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Dienogest의 작용 기전(비공식 번역): “알려지지 않음”. 영어 원문: \"Unknown\" ([ChEMBL CHEMBL1201864 (dienogest): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201864), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7248,7 +7248,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Diosmin의 작용 기전(비공식 번역): “알려지지 않음”. 영어 원문: \"Unknown\" ([ChEMBL CHEMBL231884 (diosmin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL231884), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7361,7 +7361,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터는 허가 정보에 포함되어 있지 않습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Domperidone의 작용 기전(비공식 번역): “도파민 D2 수용체 길항제”. 영어 원문: \"Dopamine D2 receptor antagonist\" ([ChEMBL CHEMBL219916 (domperidone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL219916), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7447,7 +7447,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Doripenem의 작용 기전(비공식 번역): “세균 페니실린 결합 단백질 억제제”. 영어 원문: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL491571 (doripenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL491571), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7560,7 +7560,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Ebastine의 작용 기전(비공식 번역): “히스타민 H1 수용체 역작용제”. 영어 원문: \"Histamine H1 receptor inverse agonist\" ([ChEMBL CHEMBL305660 (ebastine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL305660), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7970,7 +7970,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Estriol의 작용 기전(비공식 번역): “에스트로겐 수용체 조절제”. 영어 원문: \"Estrogen receptor modulator\" ([ChEMBL CHEMBL193482 (estriol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL193482), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -8110,7 +8110,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터는 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Etoricoxib의 작용 기전(비공식 번역): “사이클로옥시게나제-2 억제제”. 영어 원문: \"Cyclooxygenase-2 inhibitor\" ([ChEMBL CHEMBL416146 (etoricoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416146), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -8493,7 +8493,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Flunitrazepam의 작용 기전(비공식 번역): “GABA-A 수용체; 음이온 채널 양성 알로스테릭 조절제”. 영어 원문: \"GABA-A receptor; anion channel positive allosteric modulator\" ([ChEMBL CHEMBL13280 (flunitrazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL13280), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -8822,7 +8822,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Fusidic Acid의 작용 기전(비공식 번역): “신장인자 G 억제제”. 영어 원문: \"Elongation factor G inhibitor\" ([ChEMBL CHEMBL374975 (fusidic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL374975), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -9043,7 +9043,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Guaifenesin의 작용 기전(비공식 번역): “알려지지 않음”. 영어 원문: \"Unknown\" ([ChEMBL CHEMBL980 (guaifenesin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL980), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -9210,7 +9210,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Hydrocortisone Probutate의 작용 기전(비공식 번역): “글루코코르티코이드 수용체 작용제”. 영어 원문: \"Glucocorticoid receptor agonist\" ([ChEMBL CHEMBL1200953 (hydrocortisone probutate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200953), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -9323,7 +9323,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Idebenone의 작용 기전(비공식 번역): “항산화제 및 미토콘드리아 전자 전달체”. 영어 원문: \"Antioxidant and mitochondrial electron carrier\" ([ChEMBL CHEMBL252556 (idebenone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL252556), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -9463,7 +9463,7 @@
    "action": "mechanism",
    "claim": "이 보고서를 위해 수집한 데이터에는 상세한 작용 기전 항목이 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Imipenem의 작용 기전(비공식 번역): “세균 페니실린 결합 단백질 억제제”. 영어 원문: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL43708 (imipenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43708), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -9873,7 +9873,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Isoflurane의 작용 기전(비공식 번역): “글리신 수용체(alpha-1/beta) 양성 조절제; GABA-A 수용체; 음이온 채널 양성 알로스테릭 조절제; 칼륨 채널 하위계열 K 구성원 10 개방제; 칼륨 채널 하위계열 K 구성원 18 개방제”. 영어 원문: \"Glycine receptor (alpha-1/beta) positive modulator; GABA-A receptor; anion channel positive allosteric modulator; Potassium channel subfamily K member 10 opener; Potassium channel subfamily K member 18 opener\" ([ChEMBL CHEMBL1256 (isoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10175,7 +10175,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Lactic Acid의 작용 기전(비공식 번역): “pH 저하제”. 영어 원문: \"pH lowering agent\" ([ChEMBL CHEMBL1200559 (lactic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200559), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10396,7 +10396,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Lenograstim의 작용 기전(비공식 번역): “과립구 집락 자극 인자 수용체 효능제”. 영어 원문: \"Granulocyte colony stimulating factor receptor agonist\" ([ChEMBL CHEMBL2109128 (lenograstim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109128), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10644,7 +10644,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 이번 보고서용으로 수집된 자료에 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Lindane의 작용 기전(비공식 번역): “GABA-A 수용체 음성 알로스테릭 조절제”. 영어 원문: \"GABA-A receptor negative allosteric modulator\" ([ChEMBL CHEMBL15891 (lindane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL15891), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10703,7 +10703,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Lipegfilgrastim의 작용 기전(비공식 번역): “과립구 집락 자극 인자 수용체 효능제”. 영어 원문: \"Granulocyte colony stimulating factor receptor agonist\" ([ChEMBL CHEMBL4594230 (lipegfilgrastim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594230), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10789,7 +10789,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Lonoctocog Alfa의 작용 기전(비공식 번역): “혈액응고인자 VIII 외인성 단백질”. 영어 원문: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL4594603 (lonoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594603), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -11334,7 +11334,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Minoxidil의 작용 기전(비공식 번역): “Sulfonylurea 수용체 2, Kir6.2 개방제”. 영어 원문: \"Sulfonylurea receptor 2, Kir6.2 opener\" ([ChEMBL CHEMBL802 (minoxidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL802), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -11420,7 +11420,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Mizolastine의 작용 기전(비공식 번역): “Histamine H1 수용체 길항제”. 영어 원문: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL94454 (mizolastine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL94454), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -11560,7 +11560,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Nabumetone의 작용 기전(비공식 번역): “사이클로옥시게나제-2 억제제”. 영어 원문: \"Cyclooxygenase-2 inhibitor\" ([ChEMBL CHEMBL1070 (nabumetone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1070), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -11619,7 +11619,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Naftopidil의 작용 기전(비공식 번역): “Alpha-1d 아드레날린 수용체 길항제”. 영어 원문: \"Alpha-1d adrenergic receptor antagonist\" ([ChEMBL CHEMBL142635 (naftopidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142635), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -11840,7 +11840,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터는 보고서 작성에 사용한 자료에 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Norfloxacin의 작용 기전(비공식 번역): “토포이소머라제 IV 억제제; 세균 DNA 자이레이스 억제제”. 영어 원문: \"Topoisomerase IV inhibitor; Bacterial DNA gyrase inhibitor\" ([ChEMBL CHEMBL9 (norfloxacin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL9), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -12115,7 +12115,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Oxymetholone의 작용 기전(비공식 번역): “안드로겐 수용체 작용제”. 영어 원문: \"Androgen Receptor agonist\" ([ChEMBL CHEMBL1200585 (oxymetholone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200585), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -12147,7 +12147,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터는 DrugBank에 확인되지 않았습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Ozenoxacin의 작용 기전(비공식 번역): “DNA 자이레이스 억제제; 토포이소머라제 IV 억제제; DNA 토포이소머라제 IV 억제제”. 영어 원문: \"DNA gyrase inhibitor; Topoisomerase IV inhibitor; DNA topoisomerase IV inhibitor\" ([ChEMBL CHEMBL3990047 (ozenoxacin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3990047), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -12260,7 +12260,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터는 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Palivizumab의 작용 기전(비공식 번역): “융합 당단백질 F0 억제제”. 영어 원문: \"Fusion glycoprotein F0 inhibitor\" ([ChEMBL CHEMBL1201586 (palivizumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201586), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -12292,7 +12292,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Pancrelipase의 작용 기전(비공식 번역): “지방산 가수분해 효소; 전분 가수분해 효소; 폴리펩타이드 가수분해 효소”. 영어 원문: \"Fatty acids hydrolytic enzyme; Starch hydrolytic enzyme; Polypeptides hydrolytic enzyme\" ([ChEMBL CHEMBL2108074 (pancrelipase): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108074), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -12486,7 +12486,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Pentobarbital의 작용 기전(비공식 번역): “GABA-A 수용체; 음이온 채널 양성 알로스테릭 조절제”. 영어 원문: \"GABA-A receptor; anion channel positive allosteric modulator\" ([ChEMBL CHEMBL448 (pentobarbital): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL448), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -12869,7 +12869,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Prednicarbate의 작용 기전(비공식 번역): “글루코코르티코이드 수용체 작용제”. 영어 원문: \"Glucocorticoid receptor agonist\" ([ChEMBL CHEMBL1200386 (prednicarbate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200386), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -13063,7 +13063,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Pyrazinamide의 작용 기전(비공식 번역): “지방산 합성효소 억제제; 70S 리보솜 억제제”. 영어 원문: \"Fatty acid synthase inhibitor; 70S ribosome inhibitor\" ([ChEMBL CHEMBL614 (pyrazinamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL614), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -14121,7 +14121,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Streptokinase의 작용 기전(비공식 번역): “플라스미노겐 활성화제”. 영어 원문: \"Plasminogen activator\" ([ChEMBL CHEMBL2108147 (streptokinase): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108147), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -14180,7 +14180,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터는 확인되지 않았습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Sulfamethoxazole의 작용 기전(비공식 번역): “세균 디히드로프테로산 합성효소 억제제”. 영어 원문: \"Bacterial dihydropteroate synthase inhibitor\" ([ChEMBL CHEMBL443 (sulfamethoxazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL443), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -14239,7 +14239,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Sulindac의 작용 기전(비공식 번역): “사이클로옥시게나제 억제제”. 영어 원문: \"Cyclooxygenase inhibitor\" ([ChEMBL CHEMBL15770 (sulindac): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL15770), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -14379,7 +14379,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Tegafur의 작용 기전(비공식 번역): “RNA 억제제; 티미딜산 합성효소 억제제; DNA 억제제”. 영어 원문: \"RNA inhibitor; Thymidylate synthase inhibitor; DNA inhibitor\" ([ChEMBL CHEMBL20883 (tegafur): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL20883), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -15306,7 +15306,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Verteporfin의 작용 기전(비공식 번역): “DNA 억제제”. 영어 원문: \"DNA inhibitor\" ([ChEMBL CHEMBL5314346 (verteporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314346), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -15365,7 +15365,7 @@
    "action": "mechanism",
    "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
    "replacement": "ChEMBL(EMBL-EBI)에 등록된 Voglibose의 작용 기전(비공식 번역): “알파 글루코시다아제 억제제”. 영어 원문: \"Alpha glucosidase inhibitor\" ([ChEMBL CHEMBL476960 (voglibose): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL476960), CC BY-SA 3.0; 확인일 2026-11-19).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -15563,7 +15563,7 @@
    "action": "mechanism",
    "claim": "그러나 이 보고서를 위해 수집된 데이터에는 기전 정보가 확인되지 않았습니다.",
    "replacement": "작용 기전은 출처와 함께 위에 인용되어 있습니다 ([ChEMBL](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1672)).",
-   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
