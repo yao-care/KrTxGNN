@@ -39,9 +39,15 @@ predicted_indications: ["iris disease"]
 
 ## 한 문장 요약
 
-Hydrocortisone Probutate는 국소용 코르티코스테roid로, 한국에서 크림제로 시판되고 있습니다.
+Hydrocortisone Probutate는 국소용 코르티코스테roid로, 한국 허가 자료의 제품은 크림제입니다(허가 건수와 상태는 빠른 개요와 「한국 시판 정보」의 표 참조).
 TxGNN 모델은 **홍채 질환(Iris Disease)**에 효과가 있을 수 있다고 예측하지만,
 현재 이를 지지하는 **임상시험은 0건**, **문헌도 0편**으로 모델 예측만 존재하는 단계입니다.
+
+<!-- review:begin kr-lic-20261201s-hydrocortisone_probutate-1 -->
+
+> **검토 정정 (2026-12-01)**: 원래 문장: “Hydrocortisone Probutate는 국소용 코르티코스테roid로, 한국에서 크림제로 시판되고 있습니다.” 정정: 원래 문장은 허가 건수나 허가 상태를 고정해서 적었습니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료는 매주 갱신되어 이런 문장은 사실과 달라질 수 있으므로, 건수와 상태를 쓰지 않도록 고쳤습니다(2026-12-01 검토). 최신 허가 건수와 각 허가의 상태는 빠른 개요와 「한국 시판 정보」의 표에 있습니다. 근거: [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug).
+
+<!-- review:end kr-lic-20261201s-hydrocortisone_probutate-1 -->
 
 ## 빠른 개요
 
@@ -110,6 +116,7 @@ ChEMBL(EMBL-EBI)에 등록된 Hydrocortisone Probutate의 작용 기전(비공�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL1200953 (hydrocortisone probutate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200953) |
 | 2026-11-24 | 단일·복합 표기: “- 허가 유형: 단일제, 유효 상태” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | „크림제로 시판“ → 허가 자료의 제품 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

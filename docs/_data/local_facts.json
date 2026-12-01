@@ -21,11 +21,11 @@
   "items_current": 2105
  },
  "reviews": {
-  "records": 828,
-  "pages": 561,
-  "public_pages_with_records": 530,
+  "records": 964,
+  "pages": 610,
+  "public_pages_with_records": 570,
   "by_action": {
-   "correct": 385,
+   "correct": 521,
    "mechanism": 443
   }
  },
@@ -114,7 +114,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "담낭 선편평상피암"
   },
   {
@@ -204,198 +204,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Vildagliptin",
-   "u": "/drugs/vildagliptin/",
-   "s": "허가 건수: “한국에서 총 20건의 허가증이 유효하며(취소 0건),” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "„허가·시판되고 있음“ → 표 안내",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "허가 건수: “한국에는 유효한 허가증이 20건 있으며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "„허가되어 시판 중“ → 표 안내",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ticagrelor",
-   "u": "/drugs/ticagrelor/",
-   "s": "허가 건수: “이 중 2건은 수출용입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "„허가·시판되고 있음“ → 허가 자료의 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tadalafil",
-   "u": "/drugs/tadalafil/",
-   "s": "허가 건수: “허가증 20건 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Vasopressin",
+   "u": "/drugs/vasopressin/",
+   "s": "„허가·시판 중인 약물“ → 허가 자료상 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tacrolimus",
-   "u": "/drugs/tacrolimus/",
-   "s": "허가 건수: “타크로리무스는 모두 20건의 허가증이 유효하며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "„3개 제품, 총 8건 유효“ → 에피즈텍 제품도 있음",
+   "d": "2026-12-01"
   },
   {
-   "t": "Salicylic Acid",
-   "u": "/drugs/salicylic-acid/",
-   "s": "허가 건수: “그 외 허가 15건은 경고제, 겔, 연고, 첩부제, 두피 케어액 등이며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Tropicamide",
+   "u": "/drugs/tropicamide/",
+   "s": "„단일 성분제로 유효한 허가 상태“ → 단일 성분제 + 표 안내",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ropinirole Hydrochloride",
-   "u": "/drugs/ropinirole-hydrochloride/",
-   "s": "허가 건수: “허가증 20건이 확인되었으며 모두 유효합니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Trimethoprim",
+   "u": "/drugs/trimethoprim/",
+   "s": "„한국 허가 제형은 경구 정제뿐“ → 위 표 참조",
+   "d": "2026-12-01"
   },
   {
-   "t": "Risperidone",
-   "u": "/drugs/risperidone/",
-   "s": "허가 건수: “전체 20건 중 5건만 표시했습니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "„엔허투주로 시판“ → 허가 자료의 제품명",
+   "d": "2026-12-01"
   },
   {
-   "t": "Pregabalin",
-   "u": "/drugs/pregabalin/",
-   "s": "허가 건수: “전체 20건 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Trabectedin",
+   "u": "/drugs/trabectedin/",
+   "s": "„허가·시판 중“ → 허가 자료의 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Prednicarbate",
-   "u": "/drugs/prednicarbate/",
-   "s": "허가 건수: “허가증 20건 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Tolfenamic Acid",
+   "u": "/drugs/tolfenamic-acid/",
+   "s": "„수출용 캡슐 1건이 허가“ → 허가 자료의 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Olanzapine",
-   "u": "/drugs/olanzapine/",
-   "s": "허가 건수: “허가증 20건 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Tiemonium Iodide",
+   "u": "/drugs/tiemonium-iodide/",
+   "s": "„수출용 앰플제로 허가되어 있음“ → 허가 자료의 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Nizatidine",
-   "u": "/drugs/nizatidine/",
-   "s": "허가 건수: “전체 20건 중 주요 5건만 나열했으며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Tenecteplase",
+   "u": "/drugs/tenecteplase/",
+   "s": "„주사제로 허가되어 있음“ → 허가 자료에 있음",
+   "d": "2026-12-01"
   },
   {
-   "t": "Mirtazapine",
-   "u": "/drugs/mirtazapine/",
-   "s": "허가 건수: “이 외에도 필름코팅정과 구강붕해정을 포함해 총 20건의 유효 허가가 있습니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Temsirolimus",
+   "u": "/drugs/temsirolimus/",
+   "s": "„허가·시판 중인 약물“ → 허가 자료상 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Methotrexate",
-   "u": "/drugs/methotrexate/",
-   "s": "허가 건수: “20건의 허가증 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Sulprostone",
+   "u": "/drugs/sulprostone/",
+   "s": "„주사제로 허가된 약물“ → 허가 자료에 있음",
+   "d": "2026-12-01"
   },
   {
-   "t": "Meloxicam",
-   "u": "/drugs/meloxicam/",
-   "s": "허가 건수: “한국에서 20건의 허가를 받아 시판 중입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Siltuximab",
+   "u": "/drugs/siltuximab/",
+   "s": "„두 허가 모두 유효“ → 삭제, 표 안내",
+   "d": "2026-12-01"
   },
   {
-   "t": "Levonorgestrel",
-   "u": "/drugs/levonorgestrel/",
-   "s": "허가 건수: “전체 허가는 20건이며, 이 중 유효 18건과 취소 2건이 확인됩니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Silodosin",
+   "u": "/drugs/silodosin/",
+   "s": "„유효 허가가 7건 더“ → 품목명만",
+   "d": "2026-12-01"
   },
   {
-   "t": "Levofloxacin",
-   "u": "/drugs/levofloxacin/",
-   "s": "허가 건수: “일부 허가만 발췌한 목록입니다(총 20건).” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Sennosides",
+   "u": "/drugs/sennosides/",
+   "s": "„단일제로 유효 상태“ → 단일제 + 표 안내",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ketoconazole",
-   "u": "/drugs/ketoconazole/",
-   "s": "허가 건수: “이 외에도 수출용 정제·크림·액제 등 다수의 허가가 있으며, 총 20건이 유효합니…” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Selinexor",
+   "u": "/drugs/selinexor/",
+   "s": "„국내에서는 단일제로 허가되어 있음“ → 국내 허가 자료의 제품은 단일제",
+   "d": "2026-12-01"
   },
   {
-   "t": "Isotretinoin",
-   "u": "/drugs/isotretinoin/",
-   "s": "허가 건수: “전체 20건 중 일부이며, 목록은 부분 기록일 수 있습니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Salsalate",
+   "u": "/drugs/salsalate/",
+   "s": "„단일제 정제(수출용)로 허가되어 있음“ → 허가 자료의 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Inositol",
-   "u": "/drugs/inositol/",
-   "s": "허가 건수: “Inositol은 한국에 허가증 1건이 등록되어 있으나,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Safinamide",
+   "u": "/drugs/safinamide/",
+   "s": "„…으로 허가된 약“ → 허가 자료상 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Imatinib",
-   "u": "/drugs/imatinib/",
-   "s": "허가 건수: “한국에서 20건의 허가증이 유효한 상태로 시판되고 있습니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Sacituzumab Govitecan",
+   "u": "/drugs/sacituzumab-govitecan/",
+   "s": "„허가를 받아 시판 중“ → 표 안내",
+   "d": "2026-12-01"
   },
   {
-   "t": "Glycyrrhizic Acid",
-   "u": "/drugs/glycyrrhizic-acid/",
-   "s": "허가 건수: “허가증 20건 중 적응증이 문장으로 기재된 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Ropeginterferon Alfa-2B",
+   "u": "/drugs/ropeginterferon-alfa-2b/",
+   "s": "„허가되어 시판 중“ → 허가 자료의 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Glycine",
-   "u": "/drugs/glycine/",
-   "s": "허가 건수: “한국에서 주사제 5개 제품으로 허가되어 시판 중인” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Reslizumab",
+   "u": "/drugs/reslizumab/",
+   "s": "„허가되어 시판 중“ → 허가 자료의 제품명",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ginseng",
-   "u": "/drugs/ginseng/",
-   "s": "허가 건수: “허가 20건이 확인되었으며, 전체 목록의 일부일 수 있습니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Remdesivir",
+   "u": "/drugs/remdesivir/",
+   "s": "„허가되어 있음“ → 허가 자료의 제품",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Vildagliptin",
-   "u": "/drugs/vildagliptin/",
-   "s": "허가 건수: “한국에서 총 20건의 허가증이 유효하며(취소 0건),” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "„허가·시판되고 있음“ → 표 안내",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "허가 건수: “한국에는 유효한 허가증이 20건 있으며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "„허가되어 시판 중“ → 표 안내",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ticagrelor",
-   "u": "/drugs/ticagrelor/",
-   "s": "허가 건수: “이 중 2건은 수출용입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "„허가·시판되고 있음“ → 허가 자료의 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tadalafil",
-   "u": "/drugs/tadalafil/",
-   "s": "허가 건수: “허가증 20건 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Vasopressin",
+   "u": "/drugs/vasopressin/",
+   "s": "„허가·시판 중인 약물“ → 허가 자료상 제품",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tacrolimus",
-   "u": "/drugs/tacrolimus/",
-   "s": "허가 건수: “타크로리무스는 모두 20건의 허가증이 유효하며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "„3개 제품, 총 8건 유효“ → 에피즈텍 제품도 있음",
+   "d": "2026-12-01"
   },
   {
-   "t": "Salicylic Acid",
-   "u": "/drugs/salicylic-acid/",
-   "s": "허가 건수: “그 외 허가 15건은 경고제, 겔, 연고, 첩부제, 두피 케어액 등이며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Tropicamide",
+   "u": "/drugs/tropicamide/",
+   "s": "„단일 성분제로 유효한 허가 상태“ → 단일 성분제 + 표 안내",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ropinirole Hydrochloride",
-   "u": "/drugs/ropinirole-hydrochloride/",
-   "s": "허가 건수: “허가증 20건이 확인되었으며 모두 유효합니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Trimethoprim",
+   "u": "/drugs/trimethoprim/",
+   "s": "„한국 허가 제형은 경구 정제뿐“ → 위 표 참조",
+   "d": "2026-12-01"
   },
   {
-   "t": "Risperidone",
-   "u": "/drugs/risperidone/",
-   "s": "허가 건수: “전체 20건 중 5건만 표시했습니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
-   "d": "2026-11-25"
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "„엔허투주로 시판“ → 허가 자료의 제품명",
+   "d": "2026-12-01"
   }
  ],
  "files": {
