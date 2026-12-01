@@ -7689,7 +7689,8 @@
      "set_id": "19862ae9-d6e1-70e6-e063-6394a90ae749",
      "translation": "에다라본 주사제가 ALS 환자에서 치료 효과를 나타내는 기전은 알려져 있지 않다.",
      "translation_lang": "ko",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: Unknown)"
     }
    ],
    "checked": "2026-11-19",
@@ -12781,7 +12782,8 @@
      "set_id": "2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e",
      "translation": "IPF 치료에서 피르페니돈의 작용기전은 확립되지 않았다.",
      "translation_lang": "ko",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: Unknown)"
     }
    ],
    "checked": "2026-11-19",
