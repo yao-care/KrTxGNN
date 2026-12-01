@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "INOSITOL"
 predicted_indications: ["early-onset familial noncirrhotic portal hypertension", "idiopathic copper-associated cirrhosis", "primitive portal vein thrombosis", "hepatoportal sclerosis", "hepatopulmonary syndrome", "hepatic porphyria", "congestive heart failure", "acute pulmonary heart disease", "glycogen storage disease due to hepatic glycogen synthase deficiency"]
-last_modified_at: 2026-11-25
-description: "Inositol: 예측 신규 적응증 조기발병 가족성 비간경변성 문맥압항진증 (근거 수준 L5). 기존 적응증: 1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), 수족저림, 변비, 눈의 피로 2…"
+last_modified_at: 2026-12-01
+description: "Inositol: 예측 신규 적응증 조기발병 가족성 비간경변성 문맥압항진증 (근거 수준 L5). 식약처 허가: 최소 20건"
 ---
 
 # Inositol
@@ -50,13 +50,19 @@ Inositol은 한국에 허가증이 등록되어 있으나(허가 건수와 상�
 
 | 항목 | 내용 |
 |------|------|
-| 기존 적응증 | 1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), 수족저림, 변비, 눈의 피로 2. 다음 경우의 비타민 B1 보급 : 육체피로, 임신, 수유기, 병중.병후의 체력저하기 ([MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200103581/EE)) |
+| 기존 적응증 | 국내 허가 자료에 적응증 기재 없음 |
 | 예측 신규 적응증 | 조기발병 가족성 비간경변성 문맥압항진증 |
 | TxGNN 예측 점수 | 0.9998 |
 | 근거 수준 | L5 |
 | 한국 시판 현황 | 시판 중 (유효 허가 최소 20건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
+
+<!-- review:begin kr-lic-20261201y-inositol-1 -->
+
+> **검토 정정 (2026-12-01)**: 원래 문장: “기존 적응증 / 1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), 수족저림, 변비, 눈의 피로 2. 다음 경우의 비타민 B1 보급 : 육체피로, 임신, 수유기, 병중.병후의 체력저하기 ([MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200103581/EE))” 이전 문구는 Inositol이(가) 여러 성분 중 하나로 들어 있는 복합제(콘티박스디연질캡슐)의 효능·효과였습니다. 국내 자료에는 이 성분 단독(또는 주성분) 품목의 효능·효과 문구가 없습니다. 근거: [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug).
+
+<!-- review:end kr-lic-20261201y-inositol-1 -->
 
 ## 이 예측이 타당한 이유는?
 
@@ -133,6 +139,8 @@ Inositol은 한국에 허가증이 등록되어 있으나(허가 건수와 상�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-11-25 | 허가 건수: “Inositol은 한국에 허가증 1건이 등록되어 있으나,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | 기존 적응증: «1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), » → «국내 허가 자료에 적응증 기재 없음» | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | description: «1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), » → «국내 허가 자료에 적응증 기재 없음» | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

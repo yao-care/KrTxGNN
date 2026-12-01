@@ -6,7 +6,7 @@ nav_order: 786
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-12-01
-description: "Vitamin A: 예측 신규 적응증 선천성 프로트롬빈 결핍증 (congenital prothrombin deficiency) (근거 수준 L5). 기존 적응증: 육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감 완화, 야맹증, 피부염·구내염 증상 완화 등"
+description: "Vitamin A: 예측 신규 적응증 선천성 프로트롬빈 결핍증 (congenital prothrombin deficiency) (근거 수준 L5). 식약처 허가: 최소 20건"
 monitor_inn: "Vitamin A"
 predicted_indications: ["congenital prothrombin deficiency", "biotin metabolic disease", "non-syndromic esophageal malformation", "injury", "cell proliferation disorder", "segmental odontomaxillary dysplasia", "florid cemento-osseous dysplasia", "perinatal disease", "disease by subcellular system affected", "radiation or chemically induced disorder"]
 ---
@@ -45,7 +45,7 @@ TxGNN 모델은 **선천성 프로트롬빈 결핍증(congenital prothrombin def
 
 | 항목 | 내용 |
 |------|------|
-| 기존 적응증 | 육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감 완화, 야맹증, 피부염·구내염 증상 완화 등 |
+| 기존 적응증 | 국내 허가 자료에 적응증 기재 없음 |
 | 예측 신규 적응증 | 선천성 프로트롬빈 결핍증 (congenital prothrombin deficiency) |
 | TxGNN 예측 점수 | 0.9997 (전체 순위 996위) |
 | 근거 수준 | L5 (모델 예측만 있음) |
@@ -53,11 +53,11 @@ TxGNN 모델은 **선천성 프로트롬빈 결핍증(congenital prothrombin def
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
-<!-- review:begin kr-lic-20261201x-vitamin_a-1 -->
+<!-- review:begin kr-lic-20261201y-vitamin_a-1 -->
 
-> **검토 주석 (2026-12-01)**: 이 칸은 비타민 A를 포함한 복합 비타민제의 식품의약품안전처 허가 효능·효과를 요약한 것입니다. 이 자료에 저장된 비타민 A 품목은 주성분명 기준으로 모두 복합제이며, 비타민 A 단일 성분 품목의 효능·효과가 아닙니다. 근거: [식품의약품안전처 의약품 품목허가 상세 자료(ItemPermitDetail, 2026-03) 주성분명](https://nedrug.mfds.go.kr/searchDrug).
+> **검토 정정 (2026-12-01)**: 원래 문장: “기존 적응증 / 육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감 완화, 야맹증, 피부염·구내염 증상 완화 등” 이전 문구는 Vitamin A이(가) 여러 성분 중 하나로 들어 있는 복합제(톨시렌연질캡슐)의 효능·효과였습니다. 국내 자료에는 이 성분 단독(또는 주성분) 품목의 효능·효과 문구가 없습니다. 근거: [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug).
 
-<!-- review:end kr-lic-20261201x-vitamin_a-1 -->
+<!-- review:end kr-lic-20261201y-vitamin_a-1 -->
 
 ## 이 예측이 타당한 이유는?
 
@@ -117,7 +117,9 @@ TxGNN 모델은 **선천성 프로트롬빈 결핍증(congenital prothrombin def
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
-| 2026-12-01 | 기존 적응증은 비타민 A를 포함한 복합 비타민제의 효능·효과 | 주석 추가 | [식품의약품안전처 의약품 품목허가 상세 자료(ItemPermitDetail, 2026-03) 주성분명](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | 기존 적응증은 비타민 A를 포함한 복합 비타민제의 효능·효과 | 검토 철회(2026-12-01: kr-lic-20261201y-vitamin_a-1 에서 기존 적응증 칸을 직접 정정했으므로 이 주석은 중복; 원래: 주석 추가) | [식품의약품안전처 의약품 품목허가 상세 자료(ItemPermitDetail, 2026-03) 주성분명](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | 기존 적응증: «육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감» → «국내 허가 자료에 적응증 기재 없음» | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | description: «육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감» → «국내 허가 자료에 적응증 기재 없음» | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

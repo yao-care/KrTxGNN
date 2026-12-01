@@ -5,8 +5,8 @@ parent: 모델 예측만 (L5)
 nav_order: 392
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
-description: "Glycyrrhizic Acid: 예측 신규 적응증 다발성 내분비 종양 (multiple endocrine neoplasia) (근거 수준 L5). 기존 적응증: 감기의 여러 증상(콧물, 코막힘, 재채기, 인후통, 오한, 발열, 두통, 관절통, 근육통) 완화"
+last_modified_at: 2026-12-01
+description: "Glycyrrhizic Acid: 예측 신규 적응증 다발성 내분비 종양 (multiple endocrine neoplasia) (근거 수준 L5). 식약처 허가: 최소 20건"
 monitor_inn: "Glycyrrhizic acid"
 predicted_indications: ["multiple endocrine neoplasia"]
 ---
@@ -44,13 +44,19 @@ Glycyrrhizic acid(감초의 주성분)는 국내에서 주로 감기 증상 완�
 
 | 항목 | 내용 |
 |------|------|
-| 기존 적응증 | 감기의 여러 증상(콧물, 코막힘, 재채기, 인후통, 오한, 발열, 두통, 관절통, 근육통) 완화 |
+| 기존 적응증 | 국내 허가 자료에 적응증 기재 없음 |
 | 예측 신규 적응증 | 다발성 내분비 종양 (multiple endocrine neoplasia) |
 | TxGNN 예측 점수 | 0.9928 |
 | 근거 수준 | L5 |
 | 한국 시판 현황 | 시판 중 (유효 허가 최소 19건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
+
+<!-- review:begin kr-lic-20261201y-glycyrrhizic_acid-1 -->
+
+> **검토 정정 (2026-12-01)**: 원래 문장: “기존 적응증 / 감기의 여러 증상(콧물, 코막힘, 재채기, 인후통, 오한, 발열, 두통, 관절통, 근육통) 완화” 이전 문구는 Glycyrrhizic Acid이(가) 여러 성분 중 하나로 들어 있는 복합제(쌍패원노즈액)의 효능·효과였습니다. 국내 자료에는 이 성분 단독(또는 주성분) 품목의 효능·효과 문구가 없습니다. 근거: [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug).
+
+<!-- review:end kr-lic-20261201y-glycyrrhizic_acid-1 -->
 
 ## 이 예측이 타당한 이유는?
 
@@ -115,6 +121,8 @@ TxGNN 점수는 높지만(0.9928) 임상시험과 문헌이 전혀 없고, 유�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-11-25 | 허가 건수: “허가증 20건 중 적응증이 문장으로 기재된 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | 기존 적응증: «감기의 여러 증상(콧물, 코막힘, 재채기, 인후통, 오한, 발열, 두통,» → «국내 허가 자료에 적응증 기재 없음» | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | description: «감기의 여러 증상(콧물, 코막힘, 재채기, 인후통, 오한, 발열, 두통,» → «국내 허가 자료에 적응증 기재 없음» | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

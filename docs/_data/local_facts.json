@@ -21,12 +21,11 @@
   "items_current": 2105
  },
  "reviews": {
-  "records": 994,
+  "records": 999,
   "pages": 617,
   "public_pages_with_records": 577,
   "by_action": {
-   "annotate": 1,
-   "correct": 543,
+   "correct": 549,
    "mechanism": 450
   }
  },
@@ -207,7 +206,19 @@
   {
    "t": "Vitamin A",
    "u": "/drugs/vitamin-a/",
-   "s": "기존 적응증은 비타민 A를 포함한 복합 비타민제의 효능·효과",
+   "s": "description: «육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감» → «국내 허가 자료에 적응증 기재 없음»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Inositol",
+   "u": "/drugs/inositol/",
+   "s": "description: «1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), » → «국내 허가 자료에 적응증 기재 없음»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glycyrrhizic Acid",
+   "u": "/drugs/glycyrrhizic-acid/",
+   "s": "description: «감기의 여러 증상(콧물, 코막힘, 재채기, 인후통, 오한, 발열, 두통,» → «국내 허가 자료에 적응증 기재 없음»",
    "d": "2026-12-01"
   },
   {
@@ -335,25 +346,25 @@
    "u": "/drugs/salsalate/",
    "s": "„단일제 정제(수출용)로 허가되어 있음“ → 허가 자료의 제품",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Safinamide",
-   "u": "/drugs/safinamide/",
-   "s": "„…으로 허가된 약“ → 허가 자료상 제품",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sacituzumab Govitecan",
-   "u": "/drugs/sacituzumab-govitecan/",
-   "s": "„허가를 받아 시판 중“ → 표 안내",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
    "t": "Vitamin A",
    "u": "/drugs/vitamin-a/",
-   "s": "기존 적응증은 비타민 A를 포함한 복합 비타민제의 효능·효과",
+   "s": "description: «육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감» → «국내 허가 자료에 적응증 기재 없음»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Inositol",
+   "u": "/drugs/inositol/",
+   "s": "description: «1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), » → «국내 허가 자료에 적응증 기재 없음»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glycyrrhizic Acid",
+   "u": "/drugs/glycyrrhizic-acid/",
+   "s": "description: «감기의 여러 증상(콧물, 코막힘, 재채기, 인후통, 오한, 발열, 두통,» → «국내 허가 자료에 적응증 기재 없음»",
    "d": "2026-12-01"
   },
   {
@@ -384,18 +395,6 @@
    "t": "Verteporfin",
    "u": "/drugs/verteporfin/",
    "s": "„허가·시판되고 있음“ → 허가 자료의 제품",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vasopressin",
-   "u": "/drugs/vasopressin/",
-   "s": "„허가·시판 중인 약물“ → 허가 자료상 제품",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ustekinumab",
-   "u": "/drugs/ustekinumab/",
-   "s": "„3개 제품, 총 8건 유효“ → 에피즈텍 제품도 있음",
    "d": "2026-12-01"
   }
  ],

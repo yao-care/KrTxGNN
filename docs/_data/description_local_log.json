@@ -5,6 +5,21 @@
       "tail": "식약처 허가: 1건 (유효 0건)",
       "original": "기존 적응증: 국내 허가 자료에 적응증 기재 없음",
       "date": "2026-11-19"
+    },
+    "glycyrrhizic_acid": {
+      "tail": "식약처 허가: 최소 20건",
+      "original": "기존 적응증: 국내 허가 자료에 적응증 기재 없음",
+      "date": "2026-12-01"
+    },
+    "inositol": {
+      "tail": "식약처 허가: 최소 20건",
+      "original": "기존 적응증: 국내 허가 자료에 적응증 기재 없음",
+      "date": "2026-12-01"
+    },
+    "vitamin_a": {
+      "tail": "식약처 허가: 최소 20건",
+      "original": "기존 적응증: 국내 허가 자료에 적응증 기재 없음",
+      "date": "2026-12-01"
     }
   },
   "entries": [
@@ -13,6 +28,27 @@
       "date": "2026-11-19",
       "from": "\"Cemiplimab: 예측 신규 적응증 담낭 선편평상피암 (gallbladder adenosquamous carcinoma) (근거 수준 L5). 기존 적응증: 국내 허가 자료에 적응증 기재 없음\"",
       "to": "\"Cemiplimab: 예측 신규 적응증 담낭 선편평상피암 (gallbladder adenosquamous carcinoma) (근거 수준 L5). 식약처 허가: 1건 (유효 0건)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glycyrrhizic_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Glycyrrhizic Acid: 예측 신규 적응증 다발성 내분비 종양 (multiple endocrine neoplasia) (근거 수준 L5). 기존 적응증: 국내 허가 자료에 적응증 기재 없음\"",
+      "to": "\"Glycyrrhizic Acid: 예측 신규 적응증 다발성 내분비 종양 (multiple endocrine neoplasia) (근거 수준 L5). 식약처 허가: 최소 20건\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/inositol.md",
+      "date": "2026-12-01",
+      "from": "\"Inositol: 예측 신규 적응증 조기발병 가족성 비간경변성 문맥압항진증 (근거 수준 L5). 기존 적응증: 국내 허가 자료에 적응증 기재 없음\"",
+      "to": "\"Inositol: 예측 신규 적응증 조기발병 가족성 비간경변성 문맥압항진증 (근거 수준 L5). 식약처 허가: 최소 20건\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vitamin_a.md",
+      "date": "2026-12-01",
+      "from": "\"Vitamin A: 예측 신규 적응증 선천성 프로트롬빈 결핍증 (congenital prothrombin deficiency) (근거 수준 L5). 기존 적응증: 국내 허가 자료에 적응증 기재 없음\"",
+      "to": "\"Vitamin A: 예측 신규 적응증 선천성 프로트롬빈 결핍증 (congenital prothrombin deficiency) (근거 수준 L5). 식약처 허가: 최소 20건\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
