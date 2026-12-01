@@ -60,7 +60,7 @@ Bacampicillin은 암피실린의 전구약물(prodrug)인 아미노페니실린�
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터는 없습니다. 알려진 정보에 따르면 Bacampicillin은 체내에서 암피실린으로 가수분해되는 전구약물이며, 암피실린은 세포벽 합성을 억제하는 베타락탐계 항생제입니다. 후두개염의 전형적인 원인균인 *Haemophilus influenzae*와 연쇄구균에 활성이 있어 기전상 연관성은 그럴듯합니다.
+ChEMBL(EMBL-EBI)에 등록된 Bacampicillin의 작용 기전(비공식 번역): “세균 페니실린 결합 단백질 억제제”. 영어 원문: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965), CC BY-SA 3.0; 확인일 2026-12-01). 알려진 정보에 따르면 Bacampicillin은 체내에서 암피실린으로 가수분해되는 전구약물이며, 암피실린은 세포벽 합성을 억제하는 베타락탐계 항생제입니다. 후두개염의 전형적인 원인균인 *Haemophilus influenzae*와 연쇄구균에 활성이 있어 기전상 연관성은 그럴듯합니다.
 
 다만 이 연관성은 생물학적 개연성 수준일 뿐 실제 근거는 TxGNN 예측뿐입니다. 현재 표준 치료는 3세대 세파로스포린이나 암피실린-설박탐이며, 베타락타마제 생성 *H. influenzae*가 많아 단독 암피실린 계열은 제한적입니다. 또한 암피실린 계열은 이미 확립된 항균제이므로, 이 예측은 새로운 재창출이라기보다 기존 약물 계열의 용도 범위에 가깝습니다.
 
@@ -120,11 +120,12 @@ Bacampicillin은 암피실린의 전구약물(prodrug)인 아미노페니실린�
 
 ## 검토 기록
 
-이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다.
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다.
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-01 | „수출용 정제로 허가되어 있음“ → 허가 자료에 있음 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965) |
 
 <!-- review:end log -->
 

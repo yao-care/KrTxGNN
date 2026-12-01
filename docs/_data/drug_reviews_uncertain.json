@@ -217,7 +217,7 @@
    "file": "articaine_hydrochloride.md",
    "drug": "articaine_hydrochloride",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -228,7 +228,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'articaine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1093 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'articaine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1093 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'articaine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1093 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "kr-moa-20261201-articaine_hydrochloride-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "azosemide.md",
@@ -251,7 +256,7 @@
    "file": "bacampicillin.md",
    "drug": "bacampicillin",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -262,7 +267,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'bacampicillin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1583 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'bacampicillin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1583 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'bacampicillin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1583 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "kr-moa-20261201-bacampicillin-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "berberine.md",
@@ -319,7 +329,7 @@
    "file": "biperiden.md",
    "drug": "biperiden",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -330,7 +340,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'biperiden' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1101 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'biperiden' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1101 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'biperiden' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1101 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "kr-moa-20261201-biperiden-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "calcipotriol.md",
@@ -406,7 +421,7 @@
    "file": "capreomycin.md",
    "drug": "capreomycin",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -417,7 +432,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'capreomycin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2221250 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'capreomycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2221250 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'capreomycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2221250 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "kr-moa-20261201-capreomycin-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "carbocisteine.md",
@@ -440,7 +460,7 @@
    "file": "cefoperazone.md",
    "drug": "cefoperazone",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -451,7 +471,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'cefoperazone' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL507674 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cefoperazone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL507674 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cefoperazone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL507674 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "kr-moa-20261201-cefoperazone-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "clobetasone.md",
@@ -474,7 +499,7 @@
    "file": "colistin.md",
    "drug": "colistin",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -485,7 +510,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'colistin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL6067481 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'colistin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL6067481 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'colistin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL6067481 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "kr-moa-20261201-colistin-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "cyproterone_acetate.md",
@@ -1294,7 +1324,7 @@
    "file": "procyclidine.md",
    "drug": "procyclidine",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1305,7 +1335,13 @@
    ],
    "reason": "no single-ingredient US prescription label for 'procyclidine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL86715 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'procyclidine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL86715 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'procyclidine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL86715 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "kr-moa-20261201-procyclidine-1",
+    "kr-moa-20261201-procyclidine-2"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "propacetamol.md",
@@ -1430,7 +1466,7 @@
    "file": "streptomycin.md",
    "drug": "streptomycin",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1441,7 +1477,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'streptomycin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL372795 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'streptomycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL372795 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'streptomycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL372795 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "kr-moa-20261201-streptomycin-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "sulprostone.md",
@@ -1515,7 +1556,7 @@
    "file": "thiopental.md",
    "drug": "thiopental",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1526,7 +1567,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'thiopental' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL441 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiopental' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL441 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiopental' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL441 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "kr-moa-20261201-thiopental-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "thymol.md",

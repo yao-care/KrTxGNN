@@ -62,7 +62,7 @@ TxGNN 모델은 **라스무센 아급성 뇌염(Rasmussen subacute encephalitis)
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터가 없습니다. 일반적으로 biperiden은 중추 무스카린 M1 수용체 길항제로 알려져 있으며, 전임상 모델에서 일부 항경련 작용이 보고되었습니다. 다만 이는 이번에 정리된 자료로 확인된 내용은 아니며, 참고용 배경 지식입니다.
+ChEMBL(EMBL-EBI)에 등록된 Biperiden의 작용 기전(비공식 번역): “무스카린성 아세틸콜린 수용체 M1 길항제”. 영어 원문: "Muscarinic acetylcholine receptor M1 antagonist" ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035), CC BY-SA 3.0; 확인일 2026-12-01). 일반적으로 biperiden은 중추 무스카린 M1 수용체 길항제로 알려져 있으며, 전임상 모델에서 일부 항경련 작용이 보고되었습니다. 다만 이는 이번에 정리된 자료로 확인된 내용은 아니며, 참고용 배경 지식입니다.
 
 라스무센 뇌염은 T세포가 매개하는 면역성 질환입니다. 무스카린 길항 작용과 이 질환의 병태생리 사이에 직접적인 기전적 연결고리는 확인되지 않습니다. 높은 예측 점수는 TxGNN 모델(딥러닝)에서 나온 것으로, 관련 질환 간에 모델이 학습한 유사성을 반영할 수 있을 뿐 생물학적 근거는 아니며, 임상적 타당성을 입증하지는 않습니다.
 
@@ -127,12 +127,13 @@ TxGNN 모델은 **라스무센 아급성 뇌염(Rasmussen subacute encephalitis)
 
 ## 검토 기록
 
-이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다.
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다.
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-01 | „허가되어 있으나“ → 허가 자료상 제품 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | „취소 여부 정보가 없어 불명“ → 빠른 개요와 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
 
 <!-- review:end log -->
 

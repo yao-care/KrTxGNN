@@ -30194,6 +30194,266 @@
    "replacement": "국내 허가 자료에 적응증 기재 없음",
    "summary": "description: «1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), » → «국내 허가 자료에 적응증 기재 없음»",
    "note": "이전 문구는 Inositol이(가) 여러 성분 중 하나로 들어 있는 복합제(콘티박스디연질캡슐)의 효능·효과였습니다. 국내 자료에는 이 성분 단독(또는 주성분) 품목의 효능·효과 문구가 없습니다."
+  },
+  {
+   "id": "kr-moa-20261201-articaine_hydrochloride-1",
+   "drug": "articaine_hydrochloride",
+   "file": "articaine_hydrochloride.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Articaine Hydrochloride의 작용 기전(비공식 번역): “나트륨 채널 알파 소단위 차단제”. 영어 원문: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200819",
+     "note": "ChEMBL records this mechanism under the salt form (articaine hydrochloride) of the same active substance",
+     "translation": "나트륨 채널 알파 소단위 차단제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-bacampicillin-1",
+   "drug": "bacampicillin",
+   "file": "bacampicillin.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터는 없습니다.",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Bacampicillin의 작용 기전(비공식 번역): “세균 페니실린 결합 단백질 억제제”. 영어 원문: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200965",
+     "note": "ChEMBL records this mechanism under the salt form (bacampicillin hydrochloride) of the same active substance",
+     "translation": "세균 페니실린 결합 단백질 억제제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-biperiden-1",
+   "drug": "biperiden",
+   "file": "biperiden.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Biperiden의 작용 기전(비공식 번역): “무스카린성 아세틸콜린 수용체 M1 길항제”. 영어 원문: \"Muscarinic acetylcholine receptor M1 antagonist\" ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201035",
+     "note": "ChEMBL records this mechanism under the salt form (biperiden hydrochloride) of the same active substance",
+     "translation": "무스카린성 아세틸콜린 수용체 M1 길항제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-capreomycin-1",
+   "drug": "capreomycin",
+   "file": "capreomycin.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Capreomycin의 작용 기전(비공식 번역): “70S 리보솜 억제제”. 영어 원문: \"70S ribosome inhibitor\" ([ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913",
+     "accessed": "2026-12-01",
+     "excerpt": "70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2218913",
+     "note": "ChEMBL records this mechanism under the salt form (capreomycin sulfate) of the same active substance",
+     "translation": "70S 리보솜 억제제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-cefoperazone-1",
+   "drug": "cefoperazone",
+   "file": "cefoperazone.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터는 없습니다.",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Cefoperazone의 작용 기전(비공식 번역): “세균 페니실린 결합 단백질 억제제”. 영어 원문: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200482",
+     "note": "ChEMBL records this mechanism under the salt form (cefoperazone sodium) of the same active substance",
+     "translation": "세균 페니실린 결합 단백질 억제제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-colistin-1",
+   "drug": "colistin",
+   "file": "colistin.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Colistin의 작용 기전(비공식 번역): “세포 외막 억제제”. 영어 원문: \"Cell outer membrane inhibitor\" ([ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482",
+     "accessed": "2026-12-01",
+     "excerpt": "Cell outer membrane inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL6067482",
+     "note": "ChEMBL records this mechanism under the salt form (colistin sulfate) of the same active substance",
+     "translation": "세포 외막 억제제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-procyclidine-1",
+   "drug": "procyclidine",
+   "file": "procyclidine.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Procyclidine의 작용 기전(비공식 번역): “무스카린성 아세틸콜린 수용체 M1 길항제”. 영어 원문: \"Muscarinic acetylcholine receptor M1 antagonist\" ([ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1761",
+     "note": "ChEMBL records this mechanism under the salt form (procyclidine hydrochloride) of the same active substance",
+     "translation": "무스카린성 아세틸콜린 수용체 M1 길항제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-procyclidine-2",
+   "drug": "procyclidine",
+   "file": "procyclidine.md",
+   "action": "mechanism",
+   "claim": "일반적으로 procyclidine은 중추 신경계에서 무스카린 수용체를 차단하는 항콜린제로 알려져 있으나, 이번 자료에는 공식 기전 정보가 포함되어 있지 않습니다.",
+   "replacement": "작용 기전은 출처와 함께 위에 인용되어 있습니다 ([ChEMBL](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761)).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1761",
+     "note": "ChEMBL records this mechanism under the salt form (procyclidine hydrochloride) of the same active substance",
+     "translation": "무스카린성 아세틸콜린 수용체 M1 길항제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-streptomycin-1",
+   "drug": "streptomycin",
+   "file": "streptomycin.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Streptomycin의 작용 기전(비공식 번역): “세균 70S 리보솜 억제제”. 영어 원문: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3184791",
+     "note": "ChEMBL records this mechanism under the salt form (streptomycin sulfate) of the same active substance",
+     "translation": "세균 70S 리보솜 억제제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-thiopental-1",
+   "drug": "thiopental",
+   "file": "thiopental.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "ChEMBL(EMBL-EBI)에 등록된 Thiopental의 작용 기전(비공식 번역): “GABA-A 수용체; 음이온 채널 양성 알로스테릭 조절제”. 영어 원문: \"GABA-A receptor; anion channel positive allosteric modulator\" ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738), CC BY-SA 3.0; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL738 (thiopental sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738",
+     "accessed": "2026-12-01",
+     "excerpt": "GABA-A receptor; anion channel positive allosteric modulator",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL738",
+     "note": "ChEMBL records this mechanism under the salt form (thiopental sodium) of the same active substance",
+     "translation": "GABA-A 수용체; 음이온 채널 양성 알로스테릭 조절제",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

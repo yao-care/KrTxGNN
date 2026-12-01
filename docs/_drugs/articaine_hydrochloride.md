@@ -55,7 +55,7 @@ Articaine Hydrochloride는 치과 등에서 사용되는 아미드계 국소마�
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터가 없습니다. 일반적으로 articaine은 전압 의존성 나트륨 채널을 차단하는 아미드계 국소마취제로 알려져 있습니다.
+ChEMBL(EMBL-EBI)에 등록된 Articaine Hydrochloride의 작용 기전(비공식 번역): “나트륨 채널 알파 소단위 차단제”. 영어 원문: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; 확인일 2026-12-01). 일반적으로 articaine은 전압 의존성 나트륨 채널을 차단하는 아미드계 국소마취제로 알려져 있습니다.
 
 그러나 이 기전과 요산 대사 또는 통풍성 염증 사이에서 타당한 연결 고리는 제공된 데이터에서 확인되지 않습니다. 국소마취 효과가 급성 통풍 통증을 완화할 수는 있어도 증상 완화 수준에 그치며, 질병 경과를 바꾸는 효과로 보기는 어렵습니다. 높은 예측 점수(0.9958)는 모델 예측일 뿐이며, 이를 지지하는 실제 연구는 없습니다.
 
@@ -89,6 +89,19 @@ Articaine Hydrochloride는 치과 등에서 사용되는 아미드계 국소마�
 - 작용 기전(MOA) 데이터 확보 및 통풍 병태와의 기전적 연관성 검토
 - 허가사항(경고, 금기)의 확보 및 안전성 검토
 - 투여 경로 적합성 평가 (현재 주사제 카트리지 제형만 확인됨)
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
+
+<!-- review:end log -->
+
 ## 면책 조항
 
 본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
