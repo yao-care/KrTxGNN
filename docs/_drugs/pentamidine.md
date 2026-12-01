@@ -5,7 +5,7 @@ parent: 모델 예측만 (L5)
 nav_order: 589
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Pentamidine: 예측 신규 적응증 점상 상피성 각결막염 (Punctate Epithelial Keratoconjunctivitis) (근거 수준 L5). 기존 적응증: 1. 후천성면역결핍증(AIDS) 환자에서의 뉴우모시스티스 카리니 감염의 1차 치료 2. 후천성면역결핍증환자…"
 monitor_inn: "pentamidine"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "neurotrophic keratopathy", "exposure keratitis", "non-human animal disease", "congenital analbuminemia"]
@@ -61,7 +61,7 @@ TxGNN 모델은 **점상 상피성 각결막염(Punctate Epithelial Keratoconjun
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터가 없습니다. Pentamidine은 일반적으로 항원충·항진균 작용을 가진 약물로 알려져 있으며, 이 보고서에 사용된 데이터에서는 기전과 예측 질환 간의 연관성이 확인되지 않았습니다.
+미국 FDA가 승인한 Pentamidine 처방 정보(Prescribing Information)의 “Clinical Pharmacology” 항목에 따르면(비공식 번역): “방향족 디아미딘인 펜타미딘 이세티오네이트는 Pneumocystis carinii에 대해 활성을 나타내는 것으로 알려져 있다. 펜타미딘의 작용 방식은 완전히 규명되지 않았다.” 영어 원문: "Pentamidine isethionate, an aromatic diamidine, is known to have activity against Pneumocystis carinii. The mode of action of pentamidine is not fully understood." ([DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8), 버전 2022-09-13; 확인일 2026-12-01). Pentamidine은 일반적으로 항원충·항진균 작용을 가진 약물로 알려져 있으며, 이 보고서에 사용된 데이터에서는 기전과 예측 질환 간의 연관성이 확인되지 않았습니다.
 
 점상 상피성 각결막염은 흔히 바이러스성 또는 염증성 원인으로 발생합니다. 아칸트아메바 같은 감염성 각막염에서 항미생물 활성이 이론적으로 관련될 수는 있으나, 이는 추측일 뿐 뒷받침하는 자료가 없습니다. 높은 TxGNN 점수(0.9973)는 계산상 예측일 뿐입니다.
 
@@ -114,11 +114,12 @@ TxGNN 모델은 **점상 상피성 각결막염(Punctate Epithelial Keratoconjun
 
 ## 검토 기록
 
-이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다.
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다.
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-01 | „주사용 분말로 시판 중“ → 허가 자료상 제품 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8) |
 
 <!-- review:end log -->
 

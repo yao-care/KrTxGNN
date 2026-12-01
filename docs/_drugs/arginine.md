@@ -5,7 +5,7 @@ parent: 중등도 근거 (L3-L4)
 nav_order: 84
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine: 예측 신규 적응증 위마비 (Gastroparesis) (근거 수준 L4). 기존 적응증: 간질환의 보조 치료"
 monitor_inn: "ARGININE"
 predicted_indications: ["gastroparesis (disease)"]
@@ -55,7 +55,7 @@ TxGNN 모델은 **위마비(Gastroparesis)**에 효과가 있을 수 있다고 �
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터가 없습니다. 다만 알려진 정보에 따르면 Arginine은 아미노산으로서 일산화질소 합성효소(nNOS)의 기질입니다. 장관 신경계의 억제성 뉴런에서 일산화질소(NO) 신호는 위 수용(gastric accommodation)과 유문부 이완을 조절하며, 이 질소성(nitrergic) 신호가 손상되면 위마비와 관련될 수 있습니다.
+미국 FDA가 승인한 Arginine 처방 정보(Prescribing Information)의 “Clinical Pharmacology” 항목에 따르면(비공식 번역): “R-Gene ® 10을 정맥 주입하면 뇌하수체 기능이 정상인 피험자에서 혈장 중 인간 성장호르몬(HGH) 농도가 현저히 상승하는 경우가 많다. 이러한 상승은 이 기능이 손상된 환자에서는 대개 감소되거나 나타나지 않는다.” 영어 원문: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), 버전 2024-04-02; 확인일 2026-12-01). 다만 알려진 정보에 따르면 Arginine은 아미노산으로서 일산화질소 합성효소(nNOS)의 기질입니다. 장관 신경계의 억제성 뉴런에서 일산화질소(NO) 신호는 위 수용(gastric accommodation)과 유문부 이완을 조절하며, 이 질소성(nitrergic) 신호가 손상되면 위마비와 관련될 수 있습니다.
 
 전임상 연구에서 글루코코르티코이드가 L-arginine을 고갈시켜 마우스에 위마비를 유발할 수 있음이 보고되었습니다(PMID 25057793). 또한 파킨슨병 모델 쥐의 유문부 질소성 이완 장애(PMID 35380456)와 당뇨 BB 쥐의 근층신경병증(PMID 18312542)은 L-arginine/NO 경로와 위마비의 연관 가능성을 뒷받침합니다.
 
@@ -129,11 +129,12 @@ TxGNN 모델은 **위마비(Gastroparesis)**에 효과가 있을 수 있다고 �
 
 ## 검토 기록
 
-이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다.
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다.
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-11-24 | 허가 건수: “총 19건의 허가 중 주요 5건을 기재합니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

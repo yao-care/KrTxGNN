@@ -29679,6 +29679,195 @@
    ],
    "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：對證據包本藥品目的 MFDS 효능·효과（EE PDF 轉出的文字，母目錄 .claude/cache/kr_mfds_ee）查證",
    "checked": "2026-12-01"
+  },
+  {
+   "id": "kr-moa-20261201-arginine-1",
+   "drug": "arginine",
+   "file": "arginine.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "미국 FDA가 승인한 Arginine 처방 정보(Prescribing Information)의 “Clinical Pharmacology” 항목에 따르면(비공식 번역): “R-Gene ® 10을 정맥 주입하면 뇌하수체 기능이 정상인 피험자에서 혈장 중 인간 성장호르몬(HGH) 농도가 현저히 상승하는 경우가 많다. 이러한 상승은 이 기능이 손상된 환자에서는 대개 감소되거나 나타나지 않는다.” 영어 원문: \"Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.\" ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), 버전 2024-04-02; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12",
+     "accessed": "2026-12-01",
+     "excerpt": "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.",
+     "label_version": "2024-04-02",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "6accf33f-9841-4327-8923-93c42020ef12",
+     "translation": "R-Gene ® 10을 정맥 주입하면 뇌하수체 기능이 정상인 피험자에서 혈장 중 인간 성장호르몬(HGH) 농도가 현저히 상승하는 경우가 많다. 이러한 상승은 이 기능이 손상된 환자에서는 대개 감소되거나 나타나지 않는다.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-calcipotriol-1",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 이번 보고서용으로 수집된 자료에 없습니다.",
+   "replacement": "미국 FDA가 승인한 Calcipotriol 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “칼시포트리엔은 천연 비타민 D3와 유사한 수용체 결합 친화도를 갖는 합성 비타민 D3 유사체이다. 그러나 건선 치료에서 임상적 유효성에 기여하는 정확한 작용기전은 알려져 있지 않다.” 영어 원문: \"Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.\" ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), 버전 2024-05-09; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "accessed": "2026-12-01",
+     "excerpt": "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.",
+     "label_version": "2024-05-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "translation": "칼시포트리엔은 천연 비타민 D3와 유사한 수용체 결합 친화도를 갖는 합성 비타민 D3 유사체이다. 그러나 건선 치료에서 임상적 유효성에 기여하는 정확한 작용기전은 알려져 있지 않다.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-calcium_acetate-1",
+   "drug": "calcium_acetate",
+   "file": "calcium_acetate.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "미국 FDA가 승인한 Calcium Acetate 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “아세트산칼슘은 식사와 함께 복용하면 식이 인산염과 결합하여 불용성 인산칼슘 복합체를 형성하고, 이는 대변으로 배설되어 혈청 인 농도를 감소시킨다.” 영어 원문: \"Calcium acetate, when taken with meals, combines with dietary phosphate to form an insoluble calcium phosphate complex, which is excreted in the feces, resulting in decreased serum phosphorus concentration.\" ([DailyMed: calcium acetate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2072d9f4-abb1-4699-bde5-6041dd79cad5), 버전 2026-11-11; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: calcium acetate prescribing information, American Health Packaging",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2072d9f4-abb1-4699-bde5-6041dd79cad5",
+     "accessed": "2026-12-01",
+     "excerpt": "Calcium acetate, when taken with meals, combines with dietary phosphate to form an insoluble calcium phosphate complex, which is excreted in the feces, resulting in decreased serum phosphorus concentration.",
+     "label_version": "2026-11-11",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "2072d9f4-abb1-4699-bde5-6041dd79cad5",
+     "translation": "아세트산칼슘은 식사와 함께 복용하면 식이 인산염과 결합하여 불용성 인산칼슘 복합체를 형성하고, 이는 대변으로 배설되어 혈청 인 농도를 감소시킨다.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-olmesartan-1",
+   "drug": "olmesartan",
+   "file": "olmesartan.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "미국 FDA가 승인한 Olmesartan 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “안지오텐신 II는 안지오텐신 전환효소(ACE, kininase II)가 촉매하는 반응에 의해 안지오텐신 I로부터 생성된다. 안지오텐신 II는 레닌-안지오텐신계의 주요 승압 물질로서, 혈관 수축, 알도스테론의 합성 및 분비 촉진, 심장 자극 및 나트륨의 신장 재흡수 등의 작용을 나타낸다. […] 올메사르탄은 혈관 평활근에서 안지오텐신 II가 AT 1 수용체에 결합하는 것을 선택적으로 차단함으로써 안지오텐신 II의 혈관 수축 작용을 차단한다.” 영어 원문: \"Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.\" ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df), 버전 2025-09-23; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df",
+     "accessed": "2026-12-01",
+     "excerpt": "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle.",
+     "label_version": "2025-09-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df",
+     "translation": "안지오텐신 II는 안지오텐신 전환효소(ACE, kininase II)가 촉매하는 반응에 의해 안지오텐신 I로부터 생성된다. 안지오텐신 II는 레닌-안지오텐신계의 주요 승압 물질로서, 혈관 수축, 알도스테론의 합성 및 분비 촉진, 심장 자극 및 나트륨의 신장 재흡수 등의 작용을 나타낸다. […] 올메사르탄은 혈관 평활근에서 안지오텐신 II가 AT 1 수용체에 결합하는 것을 선택적으로 차단함으로써 안지오텐신 II의 혈관 수축 작용을 차단한다.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-pentamidine-1",
+   "drug": "pentamidine",
+   "file": "pentamidine.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "미국 FDA가 승인한 Pentamidine 처방 정보(Prescribing Information)의 “Clinical Pharmacology” 항목에 따르면(비공식 번역): “방향족 디아미딘인 펜타미딘 이세티오네이트는 Pneumocystis carinii에 대해 활성을 나타내는 것으로 알려져 있다. 펜타미딘의 작용 방식은 완전히 규명되지 않았다.” 영어 원문: \"Pentamidine isethionate, an aromatic diamidine, is known to have activity against Pneumocystis carinii. The mode of action of pentamidine is not fully understood.\" ([DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8), 버전 2022-09-13; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8",
+     "accessed": "2026-12-01",
+     "excerpt": "Pentamidine isethionate, an aromatic diamidine, is known to have activity against Pneumocystis carinii. The mode of action of pentamidine is not fully understood.",
+     "label_version": "2022-09-13",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "cc2b635e-4840-4dc3-a177-5484371680e8",
+     "translation": "방향족 디아미딘인 펜타미딘 이세티오네이트는 Pneumocystis carinii에 대해 활성을 나타내는 것으로 알려져 있다. 펜타미딘의 작용 방식은 완전히 규명되지 않았다.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-perindopril-1",
+   "drug": "perindopril",
+   "file": "perindopril.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "미국 FDA가 승인한 Perindopril 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “페린도프릴 에르부민은 페린도프릴라트의 전구약물로서, 페린도프릴라트는 사람과 동물에서 ACE를 억제한다. 페린도프릴라트가 혈압을 낮추는 기전은 주로 ACE 활성 억제에 의한 것으로 여겨진다.” 영어 원문: \"Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity.\" ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), 버전 2024-03-13; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
+     "accessed": "2026-12-01",
+     "excerpt": "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity.",
+     "label_version": "2024-03-13",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "87768fbf-7c63-47da-8925-0316f343d6ef",
+     "translation": "페린도프릴 에르부민은 페린도프릴라트의 전구약물로서, 페린도프릴라트는 사람과 동물에서 ACE를 억제한다. 페린도프릴라트가 혈압을 낮추는 기전은 주로 ACE 활성 억제에 의한 것으로 여겨진다.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261201-potassium_chloride-1",
+   "drug": "potassium_chloride",
+   "file": "potassium_chloride.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "미국 FDA가 승인한 Potassium Chloride 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “칼륨 이온(K + )은 대부분의 체내 조직에서 주요 세포내 양이온이다. 칼륨 이온은 세포내 긴장도 유지, 신경 자극 전달, 심근·골격근 및 평활근의 수축, 정상적인 신장 기능 유지 등 여러 필수적인 생리적 과정에 관여한다.” 영어 원문: \"The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.\" ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), 버전 2026-11-03; 확인일 2026-12-01).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "accessed": "2026-12-01",
+     "excerpt": "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.",
+     "label_version": "2026-11-03",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "translation": "칼륨 이온(K + )은 대부분의 체내 조직에서 주요 세포내 양이온이다. 칼륨 이온은 세포내 긴장도 유지, 신경 자극 전달, 심근·골격근 및 평활근의 수축, 정상적인 신장 기능 유지 등 여러 필수적인 생리적 과정에 관여한다.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

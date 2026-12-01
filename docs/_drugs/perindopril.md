@@ -5,7 +5,7 @@ parent: 모델 예측만 (L5)
 nav_order: 593
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Perindopril: 예측 신규 적응증 악성 고혈압성 신장질환 (Malignant hypertensive renal disease) (근거 수준 L5). 기존 적응증: 1. 고혈압 2. 울혈심부전 : 비칼륨보전이뇨제 및 디기탈리스 투여시의 보조치료제 3. 안정형 관상동맥…"
 monitor_inn: "perindopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
@@ -55,7 +55,7 @@ TxGNN 모델은 **악성 고혈압성 신장질환(Malignant hypertensive renal 
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터가 없습니다. 알려진 정보에 따르면 perindopril은 ACE 억제제 계열 약물이며, 레닌-안지오텐신계(RAS)를 차단하여 혈압을 낮추고 사구체 내압을 감소시킵니다.
+미국 FDA가 승인한 Perindopril 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “페린도프릴 에르부민은 페린도프릴라트의 전구약물로서, 페린도프릴라트는 사람과 동물에서 ACE를 억제한다. 페린도프릴라트가 혈압을 낮추는 기전은 주로 ACE 활성 억제에 의한 것으로 여겨진다.” 영어 원문: "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity." ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), 버전 2024-03-13; 확인일 2026-12-01). 알려진 정보에 따르면 perindopril은 ACE 억제제 계열 약물이며, 레닌-안지오텐신계(RAS)를 차단하여 혈압을 낮추고 사구체 내압을 감소시킵니다.
 
 ACE 억제제는 고혈압성 신장질환과 단백뇨성 신장질환에서 신장 보호 효과가 확립된 약물군입니다. 이 점이 악성 고혈압성 신병증에 대한 간접적인 근거가 될 수 있습니다.
 
@@ -118,6 +118,19 @@ TxGNN 점수(0.9977)는 높지만 해당 적응증에 대한 임상시험이 없
 **참고: 다른 예측 적응증**
 - 악성 신혈관성 고혈압, 다양한 원인의 폐고혈압, Braddock 증후군은 임상시험과 직접 관련 문헌이 없어 근거 수준 L5이며 보류(Hold)가 적절합니다.
 - 저산소증·폐질환에 의한 폐고혈압은 저산소 쥐 모델에서 perindopril이 폐혈관 리모델링을 완화했다는 전임상 근거(PMID 11282121, 10602319)가 있어 L4 수준의 연구 질문으로 볼 수 있으나, 사람에게 적용 가능한지는 입증되지 않았습니다.
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
+
+<!-- review:end log -->
+
 ## 면책 조항
 
 본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.

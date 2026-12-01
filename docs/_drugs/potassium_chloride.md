@@ -5,7 +5,7 @@ parent: 중등도 근거 (L3-L4)
 nav_order: 617
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium Chloride: 예측 신규 적응증 신세뇨관 산증 (Renal Tubular Acidosis) (근거 수준 L4). 기존 적응증: 다음 환자의 지속적 혈액여과 및 혈액투석여과 시 체액대용액으로 사용 및 지속적 혈액투석 및 혈액투석여과시…"
 monitor_inn: "POTASSIUM CHLORIDE"
 predicted_indications: ["renal tubular acidosis"]
@@ -54,7 +54,7 @@ predicted_indications: ["renal tubular acidosis"]
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터가 없습니다. 알려진 정보에 따르면 염화칼륨은 체내 칼륨을 보충하는 전해질 제제이며, 저칼륨혈증 교정에 표준적으로 쓰입니다.
+미국 FDA가 승인한 Potassium Chloride 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “칼륨 이온(K + )은 대부분의 체내 조직에서 주요 세포내 양이온이다. 칼륨 이온은 세포내 긴장도 유지, 신경 자극 전달, 심근·골격근 및 평활근의 수축, 정상적인 신장 기능 유지 등 여러 필수적인 생리적 과정에 관여한다.” 영어 원문: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), 버전 2026-11-03; 확인일 2026-12-01). 알려진 정보에 따르면 염화칼륨은 체내 칼륨을 보충하는 전해질 제제이며, 저칼륨혈증 교정에 표준적으로 쓰입니다.
 
 원위부(1형) 신세뇨관 산증은 소변으로 칼륨이 소실되어 저칼륨혈증을 일으키고, 심하면 저칼륨혈증성 주기성 마비로 이어질 수 있습니다. 임신 중 사례 보고와 쇼그렌 증후군 관련 보고에서도 정맥 또는 경구 염화칼륨으로 칼륨을 교정한 경우가 확인됩니다. 따라서 칼륨 보충이라는 연관성은 생리학적으로 타당합니다.
 
@@ -121,6 +121,19 @@ predicted_indications: ["renal tubular acidosis"]
 - 상세한 약물 작용 기전(MOA) 데이터 확보
 - RTA에서 염화칼륨과 알칼리 요법(구연산칼륨, 중탄산염)의 역할을 구분한 임상 근거 검토
 - 신기능 저하 및 RAAS 억제제 병용 환자에 대한 고칼륨혈증 모니터링 계획
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
+
+<!-- review:end log -->
+
 ## 면책 조항
 
 본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.

@@ -5,7 +5,7 @@ parent: 모델 예측만 (L5)
 nav_order: 562
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Olmesartan: 예측 신규 적응증 프린츠메탈 협심증 (Prinzmetal angina) (근거 수준 L5). 기존 적응증: 암로디핀과 올메사르탄메독소밀의 복합요법으로 혈압이 적절하게 조절되지 않는 본태성 고혈압"
 monitor_inn: "olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
@@ -54,7 +54,7 @@ Olmesartan은 안지오텐신 II 수용체 차단제(ARB)로, 한국에서는 �
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터가 없습니다. 알려진 정보에 따르면 olmesartan은 AT1 수용체 차단제로, 혈관 긴장도를 낮추고 혈관내피 기능 이상을 완화할 수 있어 혈관 연축성 협심증에도 간접적으로 관련될 가능성이 있습니다.
+미국 FDA가 승인한 Olmesartan 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “안지오텐신 II는 안지오텐신 전환효소(ACE, kininase II)가 촉매하는 반응에 의해 안지오텐신 I로부터 생성된다. 안지오텐신 II는 레닌-안지오텐신계의 주요 승압 물질로서, 혈관 수축, 알도스테론의 합성 및 분비 촉진, 심장 자극 및 나트륨의 신장 재흡수 등의 작용을 나타낸다. […] 올메사르탄은 혈관 평활근에서 안지오텐신 II가 AT 1 수용체에 결합하는 것을 선택적으로 차단함으로써 안지오텐신 II의 혈관 수축 작용을 차단한다.” 영어 원문: "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle." ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df), 버전 2025-09-23; 확인일 2026-12-01). 알려진 정보에 따르면 olmesartan은 AT1 수용체 차단제로, 혈관 긴장도를 낮추고 혈관내피 기능 이상을 완화할 수 있어 혈관 연축성 협심증에도 간접적으로 관련될 가능성이 있습니다.
 
 다만 이는 가설 수준입니다. 이번 평가에서 프린츠메탈 협심증에 대한 임상시험이나 문헌이 확인되지 않았으며, 이 질환의 표준 치료는 칼슘채널차단제와 질산염입니다.
 
@@ -113,6 +113,19 @@ Olmesartan은 안지오텐신 II 수용체 차단제(ARB)로, 한국에서는 �
 - 프린츠메탈 협심증에 대한 체계적 문헌 및 임상시험 재검색, 혈관 연축 관련 전임상 근거 확보
 - 편두통을 우선 후보로 검토할 경우, olmesartan 단독 대상의 전향적 연구 설계 및 candesartan 근거와의 비교
 - 한국 허가 적응증 원문 확인
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
+
+<!-- review:end log -->
+
 ## 면책 조항
 
 본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.

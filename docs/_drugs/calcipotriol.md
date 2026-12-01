@@ -5,7 +5,7 @@ parent: 중등도 근거 (L3-L4)
 nav_order: 170
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol: 예측 신규 적응증 지루각화증 (Seborrheic Keratosis) (근거 수준 L3). 기존 적응증: 판상형 건선의 국소치료"
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -55,7 +55,7 @@ TxGNN 모델은 **지루각화증(Seborrheic Keratosis)**에 효과가 있을 �
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터가 이번 보고서용으로 수집된 자료에 없습니다. 다만 Calcipotriol은 비타민 D 수용체를 통해 각질형성세포의 증식을 억제하고, 분화를 촉진하며, 세포자멸사를 유도하는 비타민 D3 유사체로 알려져 있습니다.
+미국 FDA가 승인한 Calcipotriol 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “칼시포트리엔은 천연 비타민 D3와 유사한 수용체 결합 친화도를 갖는 합성 비타민 D3 유사체이다. 그러나 건선 치료에서 임상적 유효성에 기여하는 정확한 작용기전은 알려져 있지 않다.” 영어 원문: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), 버전 2024-05-09; 확인일 2026-12-01). 다만 Calcipotriol은 비타민 D 수용체를 통해 각질형성세포의 증식을 억제하고, 분화를 촉진하며, 세포자멸사를 유도하는 비타민 D3 유사체로 알려져 있습니다.
 
 지루각화증은 표피 각질형성세포가 과증식하는 양성 종양입니다. 따라서 위와 같은 항증식·분화 촉진 효과가 이론적으로 적용될 수 있습니다. 노인성 사마귀(senile wart)에서 활성형 비타민 D3 연고가 세포자멸사를 통해 효과를 보였다는 보고도 이 연결을 뒷받침합니다.
 
@@ -127,11 +127,12 @@ TxGNN 모델은 **지루각화증(Seborrheic Keratosis)**에 효과가 있을 �
 
 ## 검토 기록
 
-이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다.
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다.
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-11-24 | 삭제: “이 외에 3건(칼시베타연고, 다이보넥스연고, 자미올겔)이 더 허가되어 있어 총 8건이 모두 유효한 단일제입니다” | 정정 (2026-11-24 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 

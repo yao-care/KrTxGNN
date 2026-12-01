@@ -5,7 +5,7 @@ parent: 모델 예측만 (L5)
 nav_order: 172
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcium Acetate: 예측 신규 적응증 칼슘-알칼리 증후군 (calcium-alkali syndrome) (근거 수준 L5). 기존 적응증: 말기 신부전환자의 고인산혈증"
 monitor_inn: "CALCIUM ACETATE"
 predicted_indications: ["calcium-alkali syndrome", "primary bone dysplasia with defective bone mineralization"]
@@ -55,7 +55,7 @@ TxGNN 모델은 **칼슘-알칼리 증후군(calcium-alkali syndrome)**에 효�
 
 ## 이 예측이 타당한 이유는?
 
-현재 상세한 작용 기전 데이터가 없습니다. Calcium acetate는 칼슘염이며, 일반적으로 인산염 결합제로 사용되는 약물로 알려져 있습니다. 다만 이 보고서에 정리된 데이터만으로는 허가 적응증을 확인할 수 없습니다.
+미국 FDA가 승인한 Calcium Acetate 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “아세트산칼슘은 식사와 함께 복용하면 식이 인산염과 결합하여 불용성 인산칼슘 복합체를 형성하고, 이는 대변으로 배설되어 혈청 인 농도를 감소시킨다.” 영어 원문: "Calcium acetate, when taken with meals, combines with dietary phosphate to form an insoluble calcium phosphate complex, which is excreted in the feces, resulting in decreased serum phosphorus concentration." ([DailyMed: calcium acetate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2072d9f4-abb1-4699-bde5-6041dd79cad5), 버전 2026-11-11; 확인일 2026-12-01). Calcium acetate는 칼슘염이며, 일반적으로 인산염 결합제로 사용되는 약물로 알려져 있습니다. 다만 이 보고서에 정리된 데이터만으로는 허가 적응증을 확인할 수 없습니다.
 
 칼슘-알칼리 증후군은 칼슘과 흡수 가능한 알칼리를 과다 섭취하여 고칼슘혈증, 대사성 알칼리증, 신장 손상이 나타나는 질환입니다. Calcium acetate는 칼슘 공급원이므로 이 질환을 치료하기보다 **오히려 유발할 수 있는 약물**입니다. 이 점수(0.9990)는 TxGNN 모델(딥러닝)이 산출한 것이며, 모델이 학습한 관련 질환 간 유사성을 반영했을 수 있을 뿐 생물학적 근거는 아닙니다.
 
@@ -99,6 +99,19 @@ TxGNN 모델은 **칼슘-알칼리 증후군(calcium-alkali syndrome)**에 효�
 - 작용 기전(MOA) 데이터 확보
 - 원발성 골이형성증을 계속 검토한다면 구체적인 하위 유형과 기전 가설 설정
 - 관련 임상시험 및 문헌 조사를 통한 근거 확보
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: calcium acetate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2072d9f4-abb1-4699-bde5-6041dd79cad5) |
+
+<!-- review:end log -->
+
 ## 면책 조항
 
 본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
