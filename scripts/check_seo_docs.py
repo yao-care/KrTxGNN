@@ -820,6 +820,14 @@ errors += _count_errors()  # 21) 正文許可證張數＝程式改寫結果
 from link_mfds_pdfs import check_errors as _mfds_errors  # noqa: E402
 errors += _mfds_errors()  # 22) 「기존 적응증」沒有裸露的 MFDS PDF 網址
 
+import importlib.util as _ilso  # noqa: E402
+_spso = _ilso.spec_from_file_location("sync_search_index_originals", Path(__file__).resolve().parent / "sync_search_index_originals.py")
+_msso = _ilso.module_from_spec(_spso)
+_spso.loader.exec_module(_msso)
+_so = _msso.problems()
+if _so:
+    errors.append(f"搜尋索引的原適應症跟頁面不一致 {len(_so)} 個，請跑 python3 scripts/sync_search_index_originals.py：{'；'.join(_so[:5])}")  # 2026-12-01
+
 if errors:
     print(f"docs SEO 守門：✗ {len(errors)} 項")
     for e in errors:

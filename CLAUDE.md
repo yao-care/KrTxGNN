@@ -704,3 +704,10 @@ reviewer/drug_evidence_pack.py 的 kind 改成 undetermined、不給 valid_singl
 - 不成立 19 句以 18 筆 `kr-lic-20261201f-*` 與 1 筆同 id 重發（`kr-lic-20261124c-meloxicam-1`，前版存 history）更正，更正文字不寫張數：fluconazole「경구 캡슐과 정제뿐」（另有注射劑、乾糖漿、乳膏）、meloxicam「전부 캡슐제」（另有口崩錠）、rivastigmine×3「모두 경피 패취제」（리바스티그민타르타르산염 캡슐제另行許可）、talc（另有含滑石的韓藥複方）、glycine 待辦「모두 주사제」、mometasone×2（另有外用劑；判斷理由只拿掉「只有鼻噴劑」前提）、potassium_iodide×2、sodium_acetate、sulfamethoxazole、tacrolimus、thymol×2、epinephrine、sucralfate、methylprednisolone。
 - 查證成立、照留：albendazole（全為錠劑）、crotamiton、prednicarbate、salicylic_acid（全為外用）、latanoprost（全為點眼）、mupirocin（全為軟膏）、ticagrelor（全為 60／90 mg 錠）、polyethylene_glycol（全為口服）、lidocaine、cefazedone、diphenhydramine 待辦等。
 - 驗證：apply --check 0；status_claim_sim 0 句；checker、row-status 0；gate exit 0；full_check.sh 通過（nedrug 從雲端連不到，本機排程照舊沒跑）。
+
+## 搜尋索引的原適應症改讀頁面（2026-12-01）
+
+用戶 2026-12-01 決定「全部改讀頁面」（照 TwTxGNN 第七輪、JpTxGNN 51bc129）：搜尋索引 `docs/data/search-index.json` 的 drugs[].original 以前取自證據包（知識圖譜的英文已知適應症，或收錯品項的適應症），跟頁面對不上，SMART App 與站內搜尋顯示的是這個值。
+- `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
+- `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
+- 2026-12-01 套用：695 個藥中 509 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 56 個）。頁面沒有改。
