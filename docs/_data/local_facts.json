@@ -21,11 +21,11 @@
   "items_current": 2105
  },
  "reviews": {
-  "records": 964,
-  "pages": 610,
-  "public_pages_with_records": 570,
+  "records": 982,
+  "pages": 612,
+  "public_pages_with_records": 572,
   "by_action": {
-   "correct": 521,
+   "correct": 539,
    "mechanism": 443
   }
  },
@@ -139,6 +139,15 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Rivastigmine",
+   "u": "/drugs/rivastigmine/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 20,
+   "r": 5,
+   "i": "glaucoma"
+  },
+  {
    "t": "Ambroxol Hydrochloride",
    "u": "/drugs/ambroxol-hydrochloride/",
    "l": "L5",
@@ -157,6 +166,24 @@
    "i": "Hodgkins lymphoma"
   },
   {
+   "t": "Mometasone",
+   "u": "/drugs/mometasone/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 20,
+   "r": 4,
+   "i": "primary cutaneous T-cell lymphoma"
+  },
+  {
+   "t": "Potassium Iodide",
+   "u": "/drugs/potassium-iodide/",
+   "l": "L4",
+   "lt": 0,
+   "lv": 20,
+   "r": 4,
+   "i": "nasal cavity disease"
+  },
+  {
    "t": "Ropinirole Hydrochloride",
    "u": "/drugs/ropinirole-hydrochloride/",
    "l": "L3",
@@ -164,33 +191,6 @@
    "lv": 20,
    "r": 4,
    "i": "주의력결핍 과잉행동장애"
-  },
-  {
-   "t": "Acetylsalicylic Acid",
-   "u": "/drugs/acetylsalicylic-acid/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 20,
-   "r": 3,
-   "i": "모양 위축피부증"
-  },
-  {
-   "t": "Alfuzosin Hydrochloride",
-   "u": "/drugs/alfuzosin-hydrochloride/",
-   "l": "L5",
-   "lt": 19,
-   "lv": 16,
-   "r": 3,
-   "i": "암브라스형 범발성 선천성 다모증"
-  },
-  {
-   "t": "Amantadine Sulfate",
-   "u": "/drugs/amantadine-sulfate/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 2,
-   "r": 3,
-   "i": "라스무센 아급성 뇌염"
   }
  ],
  "example": {

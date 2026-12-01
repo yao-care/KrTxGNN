@@ -696,3 +696,11 @@ reviewer/drug_evidence_pack.py 的 kind 改成 undetermined、不給 valid_singl
 - 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+
+## 부분 수록 페이지 제형 전칭 설명의 전량 대조（2026-12-01）
+
+用戶 2026-12-01 決定（「有全量資料的站對全量查證後更正」）：部分收錄頁（快照事實層 partial）上講劑型的全稱（모두／만／뿐／유일＋제형）或只列部分劑型的描述句，對同成分全部品目查證：證據包 records＋records_not_stored（原收集規則算進總數的品目），劑型依品目名取 data/raw/mfds_cancel_status.json（現行 nedrug 下載，含品名、成分）與 kr_fda_drugs.json（2026-03）；rivastigmine 另以現行清單主成分查證鹽類不同的同藥品目。
+- 兩支偵測全量掃 210 頁部分收錄頁：全稱字樣＋劑型 53 句、獨立寬掃（허가／시판語境＋劑型）98 句，逐句對照全部品目。
+- 不成立 19 句以 18 筆 `kr-lic-20261201f-*` 與 1 筆同 id 重發（`kr-lic-20261124c-meloxicam-1`，前版存 history）更正，更正文字不寫張數：fluconazole「경구 캡슐과 정제뿐」（另有主射劑、乾糖漿、乳膏）、meloxicam「전부 캡슐제」（另有口崩錠）、rivastigmine×3「모두 경피 패취제」（리바스티그민타르타르산염 캡슐제另行許可）、talc（另有含滑石的韓藥複方）、glycine 待辦「모두 주사제」、mometasone×2（另有外用劑；判斷理由只拿掉「只有鼻噴劑」前提）、potassium_iodide×2、sodium_acetate、sulfamethoxazole、tacrolimus、thymol×2、epinephrine、sucralfate、methylprednisolone。
+- 查證成立、照留：albendazole（全為錠劑）、crotamiton、prednicarbate、salicylic_acid（全為外用）、latanoprost（全為點眼）、mupirocin（全為軟膏）、ticagrelor（全為 60／90 mg 錠）、polyethylene_glycol（全為口服）、lidocaine、cefazedone、diphenhydramine 待辦等。
+- 驗證：apply --check 0；status_claim_sim 0 句；checker、row-status 0；gate exit 0；full_check.sh 通過（nedrug 從雲端連不到，本機排程照舊沒跑）。

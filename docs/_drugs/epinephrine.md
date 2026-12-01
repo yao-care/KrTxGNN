@@ -38,8 +38,14 @@ predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respir
 
 ## 한 문장 요약
 
-Epinephrine(에피네프린)은 비선택적 아드레날린 작용제로, 한국에서 주사제 형태로 허가되어 사용되고 있습니다.
+Epinephrine(에피네프린)은 비선택적 아드레날린 작용제로, 한국에서 주로 주사제 형태로 허가되어 사용되고 있습니다.
 TxGNN 모델은 **폐쇄성 폐질환(Obstructive Lung Disease)**에 효과가 있을 수 있다고 예측하며, 현재 **15건의 임상시험**과 **20편의 문헌**이 이 방향과 관련되어 있습니다. 다만 이 적응증은 해외에서 흡입제(천식 OTC 제품)로 이미 사용되고 있어 엄밀한 의미의 신규 재창출이라기보다 기존 사용에 가깝습니다.
+
+<!-- review:begin kr-lic-20261201f-epinephrine-1 -->
+
+> **검토 정정 (2026-12-01)**: 원래 문장: “한국에서 주사제 형태로 허가되어 사용되고 있습니다.” 정정: 원래 문장은 일부 허가 품목만 보고 제형을 단정하거나 일부 제형만 적었습니다. 같은 성분의 허가 품목 전체(원래 수집 규칙으로 집계된 품목; 식품의약품안전처 품목허가 상세 자료 2026-03과 현행 nedrug 허가 목록)의 제형으로 확인해 고쳤습니다(2026-12-01 검토). 최신 허가 건수와 상태는 빠른 개요와 「한국 시판 정보」의 표에 있습니다. 근거: [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug).
+
+<!-- review:end kr-lic-20261201f-epinephrine-1 -->
 
 ## 빠른 개요
 
@@ -162,6 +168,7 @@ TxGNN 모델은 **폐쇄성 폐질환(Obstructive Lung Disease)**에 효과가 �
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
 | 2026-11-24 | 허가 제형: “한국 허가 제품은 모두 주사제이므로” → 자료 기준으로 수정 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-01 | 「주사제 형태로」→ 주로 주사제 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 
