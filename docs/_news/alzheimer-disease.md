@@ -1,0 +1,112 @@
+---
+layout: default
+title: "치매 (alzheimer disease) 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 3개."
+permalink: /news/alzheimer-disease/
+last_modified_at: 2026-12-03
+---
+
+# 치매 (alzheimer disease) 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="치매 (alzheimer disease) 관련 뉴스는 무엇인가요?">
+<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 3개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 ‘치매’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+</div>
+
+<div class="related-drugs-card">
+<strong>기존 적응증에 이 질환이 언급된 의약품</strong>
+<p>다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:</p>
+<ul>
+<li><a href="{{ '/drugs/donepezil/' | relative_url }}">Donepezil</a></li>
+<li><a href="{{ '/drugs/risperidone/' | relative_url }}">Risperidone</a></li>
+<li><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Rivastigmine</a></li>
+</ul>
+</div>
+
+## 관련 뉴스 (9건)
+
+### [몸 많이 움직여야 건강에 좋다더니 “상식 깨졌다”…日서 나온 연구 결과 보니](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
+
+2026-12-03
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
+
+---
+
+### [‘분홍 소음’, 치매 환자 기억력 높였다…단어 기억 19%↑](https://news.google.com/rss/articles/CBMickFVX3lxTE1EeWEzMGNIdzZPRGVMQi1ZLUFUUzlENThXemNEWDNOUFRJdXh2dDFBVFpiN1pQWnRxaTV4ODBaRjVqaVVHZ2lCTEM5clZ2UEVqNTlDdWVtbGtJV3MzWlBBZy1LajJOazhfY0FCZHZ3Tmpjdw?oc=5)
+
+2026-12-03
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE1EeWEzMGNIdzZPRGVMQi1ZLUFUUzlENThXemNEWDNOUFRJdXh2dDFBVFpiN1pQWnRxaTV4ODBaRjVqaVVHZ2lCTEM5clZ2UEVqNTlDdWVtbGtJV3MzWlBBZy1LajJOazhfY0FCZHZ3Tmpjdw?oc=5)
+
+---
+
+### [피부 조직 3mm로 ‘치매 원인’ 찾을까...알츠하이머병은 ‘아직’](https://news.google.com/rss/articles/CBMickFVX3lxTE41YlVSZUdOXy0xTWdubHB6Ry1QVDJLQ3RfLS11dDk0bS1BaW9FTk5GWXhkWlJLS3puUTFaSy1xeXpGemJweW1zWF9NS3VlcFNWZk5GUExWRjVvbUE3WE1CLTlScE1qeElYdHR3dmhFX0MxQQ?oc=5)
+
+2026-12-02
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE41YlVSZUdOXy0xTWdubHB6Ry1QVDJLQ3RfLS11dDk0bS1BaW9FTk5GWXhkWlJLS3puUTFaSy1xeXpGemJweW1zWF9NS3VlcFNWZk5GUExWRjVvbUE3WE1CLTlScE1qeElYdHR3dmhFX0MxQQ?oc=5)
+
+---
+
+### [치매 초기 증상, 놓치면 안 되는 기억력 변화 세 가지 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5saUNPM181eEx5aEZMampXcXZFeTBnVDk3aXZYNWhobDVVclFhRTB3YjVnQUdOWUo4M0x0TUt3dDZxUXZnSTNkSHVta1dfNUJGcGdZWDMyZ3RvTlJwT3Z2VzdBVjdDNWJXZFBGUDdn?oc=5)
+
+2026-12-01
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5saUNPM181eEx5aEZMampXcXZFeTBnVDk3aXZYNWhobDVVclFhRTB3YjVnQUdOWUo4M0x0TUt3dDZxUXZnSTNkSHVta1dfNUJGcGdZWDMyZ3RvTlJwT3Z2VzdBVjdDNWJXZFBGUDdn?oc=5)
+
+---
+
+### [알츠하이머병 진행될수록 약해지는 ‘뇌 속 청소부’의 면역 신호](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUgxRGNPTnFDdTBlcDZ2TlA0SlJwNnVXY0JZWTh2TVY1U29NbS1seEp0OTZzRVZXRzdTNTBLZWFVOExFVnYxRVRaUkpLbk9yc0xSTXpyLW0tNFVvRlF0dVd2RGQ5TklIREVpODh3UVJYVVF5cUEyUU1vWTRvdDVZSVUyaXBmMHlsOUtwdnpPa2Z0ZE1SbTdWWHF6cFhXR0k5ZE9lWlJuenk5dw?oc=5)
+
+2026-12-01
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUgxRGNPTnFDdTBlcDZ2TlA0SlJwNnVXY0JZWTh2TVY1U29NbS1seEp0OTZzRVZXRzdTNTBLZWFVOExFVnYxRVRaUkpLbk9yc0xSTXpyLW0tNFVvRlF0dVd2RGQ5TklIREVpODh3UVJYVVF5cUEyUU1vWTRvdDVZSVUyaXBmMHlsOUtwdnpPa2Z0ZE1SbTdWWHF6cFhXR0k5ZE9lWlJuenk5dw?oc=5)
+
+---
+
+### [“MRI 속 작은 혈관 손상이 기억력 저하의 원인”](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZE1rUm1sQkVucmNFT2p2Qk93M205WVJWdlJveTZZbjNwOEVGVnZKZF9KRXVfcmFzODBxWVlkNzFGQ0V3Z1h2c25mMGc5eGhLLTBLdHVPT2NfUnNPYkRvUzl5cWJDN09QS1pyN1lB?oc=5)
+
+2026-11-29
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZE1rUm1sQkVucmNFT2p2Qk93M205WVJWdlJveTZZbjNwOEVGVnZKZF9KRXVfcmFzODBxWVlkNzFGQ0V3Z1h2c25mMGc5eGhLLTBLdHVPT2NfUnNPYkRvUzl5cWJDN09QS1pyN1lB?oc=5)
+
+---
+
+### [만성적 외로움, 치매 위험 38% 높이는 것과 연관돼 - 연구 결과](https://news.google.com/rss/articles/CBMinAFBVV95cUxNejI5cGZfMDYwS2tJanBKLW1DdWlIUVJ0Y05XdmgyREFHN0xGaHRwOVFuUmt0eHFqLWpvSnVlVUJLZVpPRXVkdXJuR0ZuWC1nTUtqNlVnSVNsQnI5YUlpenNsNlRlbHJNRFpBdnhOdVJUNGtiN1gtanVFR3Brd21OVXpNdHBSVTd5RVVLQzhQdzNxMkVCMHhLTlZaSUE?oc=5)
+
+2026-11-28
+
+출처: [Mezha.net](https://news.google.com/rss/articles/CBMinAFBVV95cUxNejI5cGZfMDYwS2tJanBKLW1DdWlIUVJ0Y05XdmgyREFHN0xGaHRwOVFuUmt0eHFqLWpvSnVlVUJLZVpPRXVkdXJuR0ZuWC1nTUtqNlVnSVNsQnI5YUlpenNsNlRlbHJNRFpBdnhOdVJUNGtiN1gtanVFR3Brd21OVXpNdHBSVTd5RVVLQzhQdzNxMkVCMHhLTlZaSUE?oc=5)
+
+---
+
+### [수면장애가 곧 치매 위험은 아니지만…수면의 질은 인지기능에 영향](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbjZfMnA3dFFjNXY5c0pyQy05VkVKQVI4NmVuQTdZQkQwZ1RNVnpuMzNHOE1jNkNTb1RJQjRZTDliRTQ1LVNRLVhicHYtOWxrYjBpbkR1d1lQQ0tGM3hSX2o0bVJuWEJXYmZMMFpXRE1WNTI1Yl83c0FxT2Ewam1JMw?oc=5)
+
+2026-11-26
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbjZfMnA3dFFjNXY5c0pyQy05VkVKQVI4NmVuQTdZQkQwZ1RNVnpuMzNHOE1jNkNTb1RJQjRZTDliRTQ1LVNRLVhicHYtOWxrYjBpbkR1d1lQQ0tGM3hSX2o0bVJuWEJXYmZMMFpXRE1WNTI1Yl83c0FxT2Ewam1JMw?oc=5)
+
+---
+
+### [국립보건연구원, 치매·파킨슨병 연구자료 3468명 규모 구축](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TNEwtRnh2V21idmpEdzI3c0xLeUFuRTAxaDdJV3p6T3ZreUh2MkkwSHpGVWtTZHQyWGViQ0tocnZtVVkwZUt4UlhMUjRoS3V3TVRXZWUyNmxKREg2bzlSNTY3d2M?oc=5)
+
+2026-11-26
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TNEwtRnh2V21idmpEdzI3c0xLeUFuRTAxaDdJV3p6T3ZreUh2MkkwSHpGVWtTZHQyWGViQ0tocnZtVVkwZUt4UlhMUjRoS3V3TVRXZWUyNmxKREg2bzlSNTY3d2M?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>

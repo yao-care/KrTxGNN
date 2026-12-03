@@ -1,0 +1,111 @@
+---
+layout: default
+title: "Trihexyphenidyl 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "Trihexyphenidyl 관련 건강 뉴스. 예측 적응증 10개."
+permalink: /news/trihexyphenidyl/
+last_modified_at: 2026-12-03
+---
+
+# Trihexyphenidyl 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Trihexyphenidyl 관련 뉴스는 무엇인가요?">
+<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 10개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Trihexyphenidyl의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L5</li>
+<li><strong>예측 적응증 (10개)</strong>:<ul>
+<li>주의력결핍 과잉행동장애 (attention deficit-hyperactivity disorder)</li>
+<li>안면지생식기 증후군 (faciodigitogenital syndrome)</li>
+<li>ADHD, 부주의형 (attention deficit hyperactivity disorder, inattentive type)</li>
+<li>라스무센 아급성 뇌염 (Rasmussen subacute encephalitis)</li>
+<li>PLA2G6 연관 신경변성 (PLA2G6-associated neurodegeneration)</li>
+<li>푸코실화 결함을 동반한 선천성 당화 이상증 (congenital disorder of glycosylation with defective fucosylation)</li>
+<li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
+<li>망막이영양증 (retinal dystrophy with or without extraocular anomalies)</li>
+<li>척수염 (myelitis)</li>
+<li>Charcot-Marie-Tooth disease, demyelinating, type 1G</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (2건)
+
+### [파킨슨병 치료에서 Amantadine의 역할과 활용](https://news.google.com/rss/articles/CBMia0FVX3lxTFByaVNud3ZzTXRpemZHdmI5d09IQndONHFqTUVIWDZGaFBUbktjWDhtV0tEeWYwUGV3ZXY0Q3lqZGtOelpXem5DbnpIRllUNG1TMFJ0ZG1OYngzaW1DVmxiaTRkRTdEY3dpVlVv?oc=5)
+
+2026-11-27 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFByaVNud3ZzTXRpemZHdmI5d09IQndONHFqTUVIWDZGaFBUbktjWDhtV0tEeWYwUGV3ZXY0Q3lqZGtOelpXem5DbnpIRllUNG1TMFJ0ZG1OYngzaW1DVmxiaTRkRTdEY3dpVlVv?oc=5)
+
+---
+
+### [국립보건연구원, 치매·파킨슨병 연구자료 3468명 규모 구축](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TNEwtRnh2V21idmpEdzI3c0xLeUFuRTAxaDdJV3p6T3ZreUh2MkkwSHpGVWtTZHQyWGViQ0tocnZtVVkwZUt4UlhMUjRoS3V3TVRXZWUyNmxKREg2bzlSNTY3d2M?oc=5)
+
+2026-11-26 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TNEwtRnh2V21idmpEdzI3c0xLeUFuRTAxaDdJV3p6T3ZreUh2MkkwSHpGVWtTZHQyWGViQ0tocnZtVVkwZUt4UlhMUjRoS3V3TVRXZWUyNmxKREg2bzlSNTY3d2M?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

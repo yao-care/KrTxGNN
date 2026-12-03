@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/miglitol/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/miglitol/">
+<meta http-equiv="refresh" content="0; url=/drugs/miglitol/">
+<script>location="/drugs/miglitol/"</script>
+<a href="/drugs/miglitol/">/drugs/miglitol/</a>
+</html>
