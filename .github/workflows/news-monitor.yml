@@ -2,7 +2,7 @@ name: 건강 뉴스 모니터
 
 on:
   schedule:
-    - cron: '0 */6 * * *'  # 6시간마다 실행
+    - cron: '31 */6 * * *'  # 6시간마다 실행
   workflow_dispatch:        # 수동 트리거
   push:                    # 2026-12-04：雲端 session 不能手動觸發 workflow，改 .github/news-request 推到 main 就跑一次
     branches: [main]
