@@ -3,7 +3,7 @@ layout: default
 title: "copd 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "copd 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
+description: "copd 관련 건강 뉴스. 뉴스 3건, 관련 의약품 2개."
 permalink: /news/copd/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="copd 관련 뉴스는 무엇인가요?">
-<strong>copd</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
+<strong>copd</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [COPD 환자, 오피오이드·신경병증성 통증약 처방 시 폐렴 입원 오즈 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mamRfTlFDUTg3VWUyNENIMWQ2dnVMOUpVZ055NUZWd1pVWURiSVN3OUtjZEcyTkYwekJvRlVkeVl1bWNlWWhXVDQ1N0RLbi1nUHJlVElmRFBlQ3d3dFhyb1hidUR1VlFwXzhnVg?oc=5)
+
+2026-12-04
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mamRfTlFDUTg3VWUyNENIMWQ2dnVMOUpVZ055NUZWd1pVWURiSVN3OUtjZEcyTkYwekJvRlVkeVl1bWNlWWhXVDQ1N0RLbi1nUHJlVElmRFBlQ3d3dFhyb1hidUR1VlFwXzhnVg?oc=5)
+
+---
 
 ### [전 세계 사망원인 3위 'COPD'… 치료 패러다임 전환기 맞나 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHhpUE4xMHRZMVVmRExRNTZWMkxLc2g4YzJGLVJGSklWVnhVU0laQkZwSWdxTlQxQWNNbXhFVUlWUEFra2hmOS14MEpWUXRLczV1Tg?oc=5)
 

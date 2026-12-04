@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Naproxen 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/naproxen/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Naproxen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Naproxen 관련 뉴스는 무엇인가요?">
-<strong>Naproxen</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Naproxen</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/naproxen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [[건강] 통풍 식단, 맥주·고기·해산물은 어떻게 먹어야 할까](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQ203UF9IU3c0XzZXZGVkR3JuUVVtVHdlbFJ6UkE5dE5rMm54WlBHRHc0UlRIRjF3V2ZGZUF2REtPZktuMGItbWNHRW9BRDNmTkVxS3p0UU1YQTdvd0VIMWNLTGQ5bjlwalN5OHQ0SQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [강릉뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQ203UF9IU3c0XzZXZGVkR3JuUVVtVHdlbFJ6UkE5dE5rMm54WlBHRHc0UlRIRjF3V2ZGZUF2REtPZktuMGItbWNHRW9BRDNmTkVxS3p0UU1YQTdvd0VIMWNLTGQ5bjlwalN5OHQ0SQ?oc=5)
+
+---
 
 ### [[의료 연구 브리프] 복합 심장판막수술 최소침습 / 비후성 심근증 환자 유전자 / 관절염 치료제와 콜레스테롤](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
 

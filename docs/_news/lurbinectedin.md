@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Lurbinectedin 관련 뉴스는 무엇인가요?">
-<strong>Lurbinectedin</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Lurbinectedin</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (7건)
+
+### [장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계 입증 어렵다고?](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdTJ6WUZ1SWhCNHNDaVFaVm5MeUdGYXJwdTRreTMzcWNZS05hZ21Ta0Q5eWp3MnNybFIxYjl3Y2k2SEFBMkxQcjdCdk5nMlFvam9INkUzMzJOQdIBX0FVX3lxTE5uTmxtNlBTdjlUamtjTzhtR2VLQmpGcEFPdE01eG5GRmxUS0lOcWVBd2w3ZWVaUDI3cW1TeTNaX2Nha2xtX3VRM1RNUmFSU1JRLVZ1Vk9qcHotTXlQSWJj?oc=5)
+
+2026-12-04 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdTJ6WUZ1SWhCNHNDaVFaVm5MeUdGYXJwdTRreTMzcWNZS05hZ21Ta0Q5eWp3MnNybFIxYjl3Y2k2SEFBMkxQcjdCdk5nMlFvam9INkUzMzJOQdIBX0FVX3lxTE5uTmxtNlBTdjlUamtjTzhtR2VLQmpGcEFPdE01eG5GRmxUS0lOcWVBd2w3ZWVaUDI3cW1TeTNaX2Nha2xtX3VRM1RNUmFSU1JRLVZ1Vk9qcHotTXlQSWJj?oc=5)
+
+---
+
+### [“30년 흡연 소세포폐암 위험 54.5배” 담배소송 앞둔 건보공단, 국제ㆍ의학적 근거 총동원](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNUxIYW9nV0VVNk5QMW12MTFnczVTZ3FGUXROd1JSWGNVckY3ekRhdTJPY0JKblZzZjY3dXhRQldObjVvd2pFa041ZVpMNUF3aVQwRGxDQXgza3RDcjZVMTM2Mi1IQmZ6?oc=5)
+
+2026-12-04 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNUxIYW9nV0VVNk5QMW12MTFnczVTZ3FGUXROd1JSWGNVckY3ekRhdTJPY0JKblZzZjY3dXhRQldObjVvd2pFa041ZVpMNUF3aVQwRGxDQXgza3RDcjZVMTM2Mi1IQmZ6?oc=5)
+
+---
+
+### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
+
+2026-12-04 <span class="news-indication-tag">류마티스 관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
+
+---
 
 ### [유엔은 HIV 감염 위험이 다시 증가할 수 있다고 경고했습니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
 

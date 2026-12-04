@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Trihexyphenidyl 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Trihexyphenidyl 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 관련 뉴스는 무엇인가요?">
-<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [유전성 파킨슨병에서 신경세포의 대체 에너지원 활용 원리 규명](https://news.google.com/rss/articles/CBMickFVX3lxTE1mNEhHa2VJUmZrQnluSDJOTG03MS1NN2xwMjIxY0R4X1loTmU3cUZFaTV6a29ZV1BLRVNlQXg0WUVwNTJzRV9rbUFmR2UwVzNUb3FENTdwUWhxbDhtN2dLUEFNY3FkLTgtd2pTdVItUTFfUdIBdkFVX3lxTFBQSkZFSVpTcEN5ck9lZEVSbWpOeTdGMVZ2UjkzbzVTX29fdWM5RXRiLUQ3VlV4OEhVQW5scmd4WkF4UHFsNHFOcmxFaFJBREtVREl5X0NuczdUVkxOZElGN0NtdHE5OWl3cFcyUGx6ejdOcEdwZkE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1mNEhHa2VJUmZrQnluSDJOTG03MS1NN2xwMjIxY0R4X1loTmU3cUZFaTV6a29ZV1BLRVNlQXg0WUVwNTJzRV9rbUFmR2UwVzNUb3FENTdwUWhxbDhtN2dLUEFNY3FkLTgtd2pTdVItUTFfUdIBdkFVX3lxTFBQSkZFSVpTcEN5ck9lZEVSbWpOeTdGMVZ2UjkzbzVTX29fdWM5RXRiLUQ3VlV4OEhVQW5scmd4WkF4UHFsNHFOcmxFaFJBREtVREl5X0NuczdUVkxOZElGN0NtdHE5OWl3cFcyUGx6ejdOcEdwZkE?oc=5)
+
+---
 
 ### [파킨슨병 치료에서 Amantadine의 역할과 활용](https://news.google.com/rss/articles/CBMia0FVX3lxTFByaVNud3ZzTXRpemZHdmI5d09IQndONHFqTUVIWDZGaFBUbktjWDhtV0tEeWYwUGV3ZXY0Q3lqZGtOelpXem5DbnpIRllUNG1TMFJ0ZG1OYngzaW1DVmxiaTRkRTdEY3dpVlVv?oc=5)
 

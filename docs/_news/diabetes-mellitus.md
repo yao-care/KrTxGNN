@@ -3,7 +3,7 @@ layout: default
 title: "당뇨병 (diabetes mellitus) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "당뇨병 (diabetes mellitus) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 19개."
+description: "당뇨병 (diabetes mellitus) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 19개."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="당뇨병 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
-<strong>당뇨병 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 19개입니다.
+<strong>당뇨병 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 19개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,31 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (12건)
+
+### [양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’ 위험도 커진다](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
+
+2026-12-04
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
+
+---
+
+### [12월 4일 건강 뉴스 업데이트: 당뇨병 부담 증가, 조기 예방이 매우 중요합니다.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1VfdEtCZTMxLTMwQmZ2QmVCSVlIT3V5aW9vZVBmd21ta0RoMlZrLUstdk1mTW1oekN4bFpFbUpXRjdIZXVQRTBxbTYwaXJLNkdZbElSc3FLR05xTTViak9jZ3NUR1laZVRBWFFhMDVTSHd5RUEwWlFCa0tiaUI4SHI5MTMxZld2UVRIdWtEOGhJa2JfcktSWEhQRXc4VXBiZ2NIdU01T1F6dVpu?oc=5)
+
+2026-12-04
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1VfdEtCZTMxLTMwQmZ2QmVCSVlIT3V5aW9vZVBmd21ta0RoMlZrLUstdk1mTW1oekN4bFpFbUpXRjdIZXVQRTBxbTYwaXJLNkdZbElSc3FLR05xTTViak9jZ3NUR1laZVRBWFFhMDVTSHd5RUEwWlFCa0tiaUI4SHI5MTMxZld2UVRIdWtEOGhJa2JfcktSWEhQRXc4VXBiZ2NIdU01T1F6dVpu?oc=5)
+
+---
+
+### [덴마크 연구진, 혈액 단백질 13종으로 당뇨 등 만성질환 예측](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
+
+2026-12-04
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
+
+---
 
 ### [[이엠디] 고혈압 위험과도 연관된 잇몸병 예방하려면 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
 
@@ -52,7 +76,7 @@ last_modified_at: 2026-12-04
 
 ---
 
-### [유산소 운동과 근력 운동, 순서보다 먼저 생각할 것](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkMUI0c0FDVklfTUcyRzNQaWV5TXFRODM1OUpHQkRtYi04akVybVdDWWswMjE2VHhvQ1dtVTJLNnZabkxmTUtYbzdJdGdvc1RQRkJTeFA1WDI2VFE3LVBpWUdFRi0?oc=5)
+### [[기고] 유산소 운동과 근력 운동, 순서보다 먼저 생각할 것](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkMUI0c0FDVklfTUcyRzNQaWV5TXFRODM1OUpHQkRtYi04akVybVdDWWswMjE2VHhvQ1dtVTJLNnZabkxmTUtYbzdJdGdvc1RQRkJTeFA1WDI2VFE3LVBpWUdFRi0?oc=5)
 
 2026-12-03
 
@@ -65,6 +89,14 @@ last_modified_at: 2026-12-04
 2026-12-03
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NejQ4ZkdVUmtaVUQ3c25aaWtvZ0YzWlJuQ0VRNmlOS2MxRDFTbEh2aENULXFoMnV5NkRka3pjSzMyYXJkdkZqYXE3WDFmUzYxZWpBemZ3NzkwWTBOZWI0VXJ6eWEzWEduR3otVQ?oc=5)
+
+---
+
+### [몸 많이 움직여야 건강에 좋다더니 “상식 깨졌다”…日서 나온 연구 결과 보니](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
+
+2026-12-03
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
 
 ---
 

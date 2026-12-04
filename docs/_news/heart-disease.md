@@ -3,7 +3,7 @@ layout: default
 title: "심혈관질환 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 19건, 관련 의약품 4개."
+description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 4개."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="심혈관질환 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 관련 의약품은 4개입니다.
+<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,39 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (23건)
+
+### [양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’ 위험도 커진다](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
+
+2026-12-04
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
+
+---
+
+### [고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
+
+2026-12-04
+
+출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
+
+---
+
+### [“잠을 오래 자도 문제”… 심장병 환자, 수면 9시간 넘으면 사망 위험 51% 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTE14bHVIcU5JVWRSdlRPTDV6dGUwZFRlQndSWDkwbFhYU1RucTIyNUVfTjVJY05GWE55ZlJWSzVxT3ZhWUNvV1ZwVTk3MjUwQ1B1WXB5ZGhpRXpTaW9TZUZsdlBrc2FHeFJ0Nmc?oc=5)
+
+2026-12-04
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE14bHVIcU5JVWRSdlRPTDV6dGUwZFRlQndSWDkwbFhYU1RucTIyNUVfTjVJY05GWE55ZlJWSzVxT3ZhWUNvV1ZwVTk3MjUwQ1B1WXB5ZGhpRXpTaW9TZUZsdlBrc2FHeFJ0Nmc?oc=5)
+
+---
+
+### [덴마크 연구진, 혈액 단백질 13종으로 당뇨 등 만성질환 예측](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
+
+2026-12-04
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
+
+---
 
 ### [[이엠디] 고혈압 위험과도 연관된 잇몸병 예방하려면 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
 

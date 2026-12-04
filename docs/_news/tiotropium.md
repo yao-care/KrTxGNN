@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Tiotropium 관련 뉴스는 무엇인가요?">
-<strong>Tiotropium</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Tiotropium</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/tiotropium/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [COPD 환자, 오피오이드·신경병증성 통증약 처방 시 폐렴 입원 오즈 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mamRfTlFDUTg3VWUyNENIMWQ2dnVMOUpVZ055NUZWd1pVWURiSVN3OUtjZEcyTkYwekJvRlVkeVl1bWNlWWhXVDQ1N0RLbi1nUHJlVElmRFBlQ3d3dFhyb1hidUR1VlFwXzhnVg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mamRfTlFDUTg3VWUyNENIMWQ2dnVMOUpVZ055NUZWd1pVWURiSVN3OUtjZEcyTkYwekJvRlVkeVl1bWNlWWhXVDQ1N0RLbi1nUHJlVElmRFBlQ3d3dFhyb1hidUR1VlFwXzhnVg?oc=5)
+
+---
 
 ### [전 세계 사망원인 3위 'COPD'… 치료 패러다임 전환기 맞나 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHhpUE4xMHRZMVVmRExRNTZWMkxLc2g4YzJGLVJGSklWVnhVU0laQkZwSWdxTlQxQWNNbXhFVUlWUEFra2hmOS14MEpWUXRLczV1Tg?oc=5)
 

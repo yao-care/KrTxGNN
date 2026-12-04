@@ -3,7 +3,7 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 4개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 4개."
 permalink: /news/common-cold/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 4개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [독감≠일반감기, 이런 증상 나타나면 버티지 말아야--건강](https://news.google.com/rss/articles/CBMibkFVX3lxTE8yQ0xYMWIwejRnMGJNS0VyTHFvX2hyVWl2MzB6b1lSLVNkY3ZqN29JUzJCZmxwdTlQZFIzZ1o3cUZSTHVGVkQtWGRvUFNPeHN5LXJYVDlUOXZLaG1wYkNjeXFKTDJsbFZYbGJhSGFn?oc=5)
+
+2026-12-04
+
+출처: [인민넷](https://news.google.com/rss/articles/CBMibkFVX3lxTE8yQ0xYMWIwejRnMGJNS0VyTHFvX2hyVWl2MzB6b1lSLVNkY3ZqN29JUzJCZmxwdTlQZFIzZ1o3cUZSTHVGVkQtWGRvUFNPeHN5LXJYVDlUOXZLaG1wYkNjeXFKTDJsbFZYbGJhSGFn?oc=5)
+
+---
 
 ### [때이른 독감에 약국 북적…고열·목 통증 호소 환자 늘어](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IdGtlUEhOX0NFVXIzNFUtcFFGc0Y5TUhPbV9qWGIzbUxyaURjcFdqRzlwc0tYYVlsWnNaM3pIdmdPRWctN09wLTV5ejVCYldVcVE5VDZVcFRUYWlaa0U4SXln?oc=5)
 

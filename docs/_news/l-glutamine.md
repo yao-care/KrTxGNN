@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="L-Glutamine 관련 뉴스는 무엇인가요?">
-<strong>L-Glutamine</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 10개입니다.
+<strong>L-Glutamine</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/l-glutamine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (4건)
+
+### [연말 과식·과음에 소화불량… 증상 따라 소화제도 다르다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1taXJIVGY5dFg4NVpzdEtacXBQT0tpMTdZeng2cC0tbDNZZDEyYnZ1VW9maWlQa25ob1BUcEk5Q3RSRExzR0g5eHFOZGQ0clNTZjFkbnVGMkxSM3RGU2ZyMEQyemttejRpVGc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1taXJIVGY5dFg4NVpzdEtacXBQT0tpMTdZeng2cC0tbDNZZDEyYnZ1VW9maWlQa25ob1BUcEk5Q3RSRExzR0g5eHFOZGQ0clNTZjFkbnVGMkxSM3RGU2ZyMEQyemttejRpVGc?oc=5)
+
+---
+
+### [[ 건강칼럼-담적 ] 내시경검사에도 이상이 없다는데 소화불량이 계속되는 이유..](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5keVZDOWlnTkhYbXNMYmpXZDVhanlvVkEyaElfWnIwQ0tHRWJuNlRkWDNORVg2d0dIbG1zUWJ5eng1WW1mMmtFRHBxTHUxZnpWR0ZB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5keVZDOWlnTkhYbXNMYmpXZDVhanlvVkEyaElfWnIwQ0tHRWJuNlRkWDNORVg2d0dIbG1zUWJ5eng1WW1mMmtFRHBxTHUxZnpWR0ZB?oc=5)
+
+---
 
 ### [J&J, 아토피 피부염 이중항체 ‘JNJ-7528’ 임상2b상 성공…임상3상 추진](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
 

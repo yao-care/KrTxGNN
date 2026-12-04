@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/daunorubicin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Daunorubicin 관련 뉴스"
+parent: 건강 뉴스
 nav_exclude: true
+description: "Daunorubicin 관련 건강 뉴스. 예측 적응증 10개."
+permalink: /news/daunorubicin/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/daunorubicin/">
-<meta http-equiv="refresh" content="0; url=/drugs/daunorubicin/">
-<script>location="/drugs/daunorubicin/"</script>
-<a href="/drugs/daunorubicin/">/drugs/daunorubicin/</a>
-</html>
+
+# Daunorubicin 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Daunorubicin 관련 뉴스는 무엇인가요?">
+<strong>Daunorubicin</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 10개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Daunorubicin의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L5</li>
+<li><strong>예측 적응증 (10개)</strong>:<ul>
+<li>Hodgkins lymphoma</li>
+<li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
+<li>ganglioneuroblastoma (disease)</li>
+<li>신경모세포종 (neuroblastoma)</li>
+<li>ALK-positive large B-cell lymphoma</li>
+<li>adenosarcoma</li>
+<li>retroperitoneal neoplasm</li>
+<li>소세포폐암 (small cell lung carcinoma)</li>
+<li>원발성 폐 림프종 (primary pulmonary lymphoma)</li>
+<li>폐모세포종 (pulmonary blastoma)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (2건)
+
+### [장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계 입증 어렵다고?](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdTJ6WUZ1SWhCNHNDaVFaVm5MeUdGYXJwdTRreTMzcWNZS05hZ21Ta0Q5eWp3MnNybFIxYjl3Y2k2SEFBMkxQcjdCdk5nMlFvam9INkUzMzJOQdIBX0FVX3lxTE5uTmxtNlBTdjlUamtjTzhtR2VLQmpGcEFPdE01eG5GRmxUS0lOcWVBd2w3ZWVaUDI3cW1TeTNaX2Nha2xtX3VRM1RNUmFSU1JRLVZ1Vk9qcHotTXlQSWJj?oc=5)
+
+2026-12-04 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 예측 적응증 ‘소세포폐암 (small cell lung carcinoma)’ (L5)</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdTJ6WUZ1SWhCNHNDaVFaVm5MeUdGYXJwdTRreTMzcWNZS05hZ21Ta0Q5eWp3MnNybFIxYjl3Y2k2SEFBMkxQcjdCdk5nMlFvam9INkUzMzJOQdIBX0FVX3lxTE5uTmxtNlBTdjlUamtjTzhtR2VLQmpGcEFPdE01eG5GRmxUS0lOcWVBd2w3ZWVaUDI3cW1TeTNaX2Nha2xtX3VRM1RNUmFSU1JRLVZ1Vk9qcHotTXlQSWJj?oc=5)
+
+---
+
+### [“30년 흡연 소세포폐암 위험 54.5배” 담배소송 앞둔 건보공단, 국제ㆍ의학적 근거 총동원](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNUxIYW9nV0VVNk5QMW12MTFnczVTZ3FGUXROd1JSWGNVckY3ekRhdTJPY0JKblZzZjY3dXhRQldObjVvd2pFa041ZVpMNUF3aVQwRGxDQXgza3RDcjZVMTM2Mi1IQmZ6?oc=5)
+
+2026-12-04 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 예측 적응증 ‘소세포폐암 (small cell lung carcinoma)’ (L5)</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNUxIYW9nV0VVNk5QMW12MTFnczVTZ3FGUXROd1JSWGNVckY3ekRhdTJPY0JKblZzZjY3dXhRQldObjVvd2pFa041ZVpMNUF3aVQwRGxDQXgza3RDcjZVMTM2Mi1IQmZ6?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

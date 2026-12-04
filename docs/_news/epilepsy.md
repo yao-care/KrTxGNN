@@ -1,0 +1,72 @@
+---
+layout: default
+title: "뇌전증 (epilepsy) 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "뇌전증 (epilepsy) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 24개."
+permalink: /news/epilepsy/
+last_modified_at: 2026-12-04
+---
+
+# 뇌전증 (epilepsy) 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="뇌전증 (epilepsy) 관련 뉴스는 무엇인가요?">
+<strong>뇌전증 (epilepsy)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 24개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 ‘뇌전증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+</div>
+
+<div class="related-drugs-card">
+<strong>기존 적응증에 이 질환이 언급된 의약품</strong>
+<p>다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:</p>
+<ul>
+<li><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Acetazolamide</a></li>
+<li><a href="{{ '/drugs/arginine/' | relative_url }}">Arginine</a></li>
+<li><a href="{{ '/drugs/avatrombopag/' | relative_url }}">Avatrombopag</a></li>
+<li><a href="{{ '/drugs/brivaracetam/' | relative_url }}">Brivaracetam</a></li>
+<li><a href="{{ '/drugs/carbamazepine/' | relative_url }}">Carbamazepine</a></li>
+<li><a href="{{ '/drugs/clonazepam/' | relative_url }}">Clonazepam</a></li>
+<li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
+<li><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Lamotrigine</a></li>
+<li><a href="{{ '/drugs/levetiracetam/' | relative_url }}">Levetiracetam</a></li>
+<li><a href="{{ '/drugs/nimodipine/' | relative_url }}">Nimodipine</a></li>
+<li><a href="{{ '/drugs/oxcarbazepine/' | relative_url }}">Oxcarbazepine</a></li>
+<li><a href="{{ '/drugs/papaverine/' | relative_url }}">Papaverine</a></li>
+<li><a href="{{ '/drugs/pentobarbital/' | relative_url }}">Pentobarbital</a></li>
+<li><a href="{{ '/drugs/perampanel/' | relative_url }}">Perampanel</a></li>
+<li><a href="{{ '/drugs/phenobarbital/' | relative_url }}">Phenobarbital</a></li>
+<li><a href="{{ '/drugs/phenytoin/' | relative_url }}">Phenytoin</a></li>
+<li><a href="{{ '/drugs/pregabalin/' | relative_url }}">Pregabalin</a></li>
+<li><a href="{{ '/drugs/primidone/' | relative_url }}">Primidone</a></li>
+<li><a href="{{ '/drugs/topiramate/' | relative_url }}">Topiramate</a></li>
+</ul>
+</div>
+
+## 관련 뉴스 (2건)
+
+### [[산업ESG]환인제약, 뇌전증치료제 프리렙톨® 캡슐 50mg 발매 - 스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
+
+2026-12-01
+
+출처: [스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
+
+---
+
+### [환인제약, 뇌전증치료제 '프리렙톨' 50mg 출시](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5)
+
+2026-12-01
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5) · [메디팜뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9oRFZ1R3htNkd4NmRobHBIRlJJTTYyY2NiaFJaUDh1akJ3VDB3QWkwaEFTeDZhQnNvUVBNNlhXYk5QWjV2OGNCbWdDZVFOVUsxTk5kQTNrNy1xNzBwNkZfc3dEc2FMYi05a2hoZGN5S3NpZ9IBdkFVX3lxTE1KY29UY2p0MDlwMkpTYnhiWkZxNzZ2NWJJRmZKbDZlNmx2c296MkpabUhlNkhMYTlnT3hPWnFIc1hMeG9salVfVFZwT1JTWjZZWG50cFhyLWU4UU5QNFJMcUVLM1lwMl9rOE84OGtOMGIta29zalE?oc=5) · [약업닷컴](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkRWUFVpY2RrUHc2MVpNbmdkNF91NTE1UkhnVnNCWGY5dndUeWlmUWdpYUpZb0tEUjhqNEZwZm1NMFRyWUVoXzVXOHJEQ19EeHI2TXd5OWduNXNHNWJhcVdTaWRIbHhCcDdPZmdvU3VSNnQwUTFaUGp6X3V4V2pLcE9rT0V3SUtzSjBDdGpwQWl4S0JlUEdhMQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>

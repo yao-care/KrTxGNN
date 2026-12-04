@@ -1,0 +1,65 @@
+---
+layout: default
+title: "통풍 (gout) 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "통풍 (gout) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 16개."
+permalink: /news/gout/
+last_modified_at: 2026-12-04
+---
+
+# 통풍 (gout) 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="통풍 (gout) 관련 뉴스는 무엇인가요?">
+<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 16개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 ‘통풍’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+</div>
+
+<div class="related-drugs-card">
+<strong>예측 적응증이 이 질환과 관련된 의약품</strong>
+<p>다음 의약품의 AI 예측 적응증에 이 질환이 포함됩니다. 예측은 임상적으로 검증되지 않았습니다:</p>
+<ul>
+<li><a href="{{ '/drugs/balsalazide/' | relative_url }}">Balsalazide</a></li>
+<li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
+<li><a href="{{ '/drugs/capreomycin/' | relative_url }}">Capreomycin</a></li>
+<li><a href="{{ '/drugs/carbocisteine/' | relative_url }}">Carbocisteine</a></li>
+<li><a href="{{ '/drugs/cefoperazone/' | relative_url }}">Cefoperazone</a></li>
+<li><a href="{{ '/drugs/daptomycin/' | relative_url }}">Daptomycin</a></li>
+<li><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Nitrofurantoin</a></li>
+<li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>기존 적응증에 이 질환이 언급된 의약품</strong>
+<p>다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:</p>
+<ul>
+<li><a href="{{ '/drugs/allopurinol/' | relative_url }}">Allopurinol</a></li>
+<li><a href="{{ '/drugs/benzbromarone/' | relative_url }}">Benzbromarone</a></li>
+<li><a href="{{ '/drugs/colchicine/' | relative_url }}">Colchicine</a></li>
+<li><a href="{{ '/drugs/febuxostat/' | relative_url }}">Febuxostat</a></li>
+<li><a href="{{ '/drugs/naproxen/' | relative_url }}">Naproxen</a></li>
+</ul>
+</div>
+
+## 관련 뉴스 (1건)
+
+### [[건강] 통풍 식단, 맥주·고기·해산물은 어떻게 먹어야 할까](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQ203UF9IU3c0XzZXZGVkR3JuUVVtVHdlbFJ6UkE5dE5rMm54WlBHRHc0UlRIRjF3V2ZGZUF2REtPZktuMGItbWNHRW9BRDNmTkVxS3p0UU1YQTdvd0VIMWNLTGQ5bjlwalN5OHQ0SQ?oc=5)
+
+2026-12-01
+
+출처: [강릉뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQ203UF9IU3c0XzZXZGVkR3JuUVVtVHdlbFJ6UkE5dE5rMm54WlBHRHc0UlRIRjF3V2ZGZUF2REtPZktuMGItbWNHRW9BRDNmTkVxS3p0UU1YQTdvd0VIMWNLTGQ5bjlwalN5OHQ0SQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
