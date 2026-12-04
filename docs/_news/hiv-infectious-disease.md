@@ -3,9 +3,9 @@ layout: default
 title: "HIV 감염 (hiv infectious disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 26개."
+description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 26개."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # HIV 감염 (hiv infectious disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="HIV 감염 (hiv infectious disease) 관련 뉴스는 무엇인가요?">
-<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 26개입니다.
+<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 26개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [유엔은 HIV 감염 위험이 다시 증가할 수 있다고 경고했습니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
+
+2026-12-03
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
+
+---
 
 ### [영국, HIV 전파 종식 목표 연도 2030 - 자문관은 유럽이 통제력을 잃을 위험이 있다고 경고](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdXWjMwWWxZbVF2WFJaeERjYUVpZks1cWF4MVk5SXNUS0Utd2VSaGpycU1VWWEyNS1naXd3ajB5N0lCUlVMWDJHOWhDLW11eExEQ0xLQUNDMU82bnNZRDBrVTV3YWpCcHRMQkdaVGxnYUdhMTJUUllCdEt1LXFPdkRhNWJTa1ZZd1g5ejcyeXFVXy1jYUwwSm5fMXQ4TUxFaVE?oc=5)
 

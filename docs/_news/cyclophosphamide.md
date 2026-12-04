@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cyclophosphamide 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/cyclophosphamide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Cyclophosphamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Cyclophosphamide 관련 뉴스는 무엇인가요?">
-<strong>Cyclophosphamide</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Cyclophosphamide</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/cyclophosphamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [희귀 질환 및 암 치료 목록에 새로운 약물이 계속 추가되고 있습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">다발골수종</span>
+
+<span class="news-basis">연결 근거: “다발골수종” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
+
+---
 
 ### [싱가포르 국립대, AI로 암 DNA 복구 결함 예측 정확도 2배↑](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fTzdFQ001YUQ2V2I0MWd6QndKRGNiWXJ1Zm1VNGtxT0tNZmFTMTU4MVZkTFFVTUpLcEpDbnA5N1ZDY2NJRkg2dHZ0bmV1WEpjaDlYdW93?oc=5)
 

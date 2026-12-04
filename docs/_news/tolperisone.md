@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tolperisone 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/tolperisone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Tolperisone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Tolperisone 관련 뉴스는 무엇인가요?">
-<strong>Tolperisone</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Tolperisone</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/tolperisone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (19건)
+
+### [[이엠디] 고혈압 위험과도 연관된 잇몸병 예방하려면 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
+
+---
+
+### [GSK 싱그릭스, 대상포진 넘어 심혈관질환 예방 도전](https://news.google.com/rss/articles/CBMickFVX3lxTE9jMGI2QzRwMkhFYlEzNW5MbDYtVnl1TW1KV18zWGVOUm5INS0tcDE1LUVlV0tUcjBoTC1WcE9MV2U0VUNZYmJJY1hzOGJ4b0ZLVnQ4NUZubm9jLXJNclNqNFQtbFBJa1pRWUVwNnllcDN2UQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE9jMGI2QzRwMkhFYlEzNW5MbDYtVnl1TW1KV18zWGVOUm5INS0tcDE1LUVlV0tUcjBoTC1WcE9MV2U0VUNZYmJJY1hzOGJ4b0ZLVnQ4NUZubm9jLXJNclNqNFQtbFBJa1pRWUVwNnllcDN2UQ?oc=5)
+
+---
+
+### [김수현, 심장병 앓았던 과거 고백 "부정맥도…"](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWDBXUEpXWnZKNEVZbUNEX2NIOGViRFRrQnpKaUJ4TEhwQkMyUzM2LU5wV25wOUUxNlE4OENEUFI1YU41UE5odmJQMmZaWGdZWTFRTg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWDBXUEpXWnZKNEVZbUNEX2NIOGViRFRrQnpKaUJ4TEhwQkMyUzM2LU5wV25wOUUxNlE4OENEUFI1YU41UE5odmJQMmZaWGdZWTFRTg?oc=5)
+
+---
 
 ### [몸 많이 움직여야 건강에 좋다더니 “상식 깨졌다”…日서 나온 연구 결과 보니](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
 
@@ -51,6 +81,86 @@ last_modified_at: 2026-12-03
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
+
+---
+
+### [인천세종병원, 몽골 심장병 환자들 위한 의료기술 나눔](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0YTNXaDJVY2FrcURoaFdtWlNGaVE0U29YeFFtSGw4SUNQc0JaWmI4V2dyX1pud2FkQzlCZ1J2UTMtOU80TWRMb3dqbnVqcDVFS0E?oc=5)
+
+2026-12-03 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [노컷뉴스](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0YTNXaDJVY2FrcURoaFdtWlNGaVE0U29YeFFtSGw4SUNQc0JaWmI4V2dyX1pud2FkQzlCZ1J2UTMtOU80TWRMb3dqbnVqcDVFS0E?oc=5)
+
+---
+
+### [가천대 길병원, 몽골 심장병 환아 4명 초청해 건강한 심장 선물](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kMzI2MzZ5WkpWRllqSV94RlY5dlBtWWdwazJrcmlhOVRzQ0ZQX3otUGVBdm5SQmxpSTlhR0JDQVhpajVpUVEtQlVlM1dqZ1d0NEpkY1BnYlpxajNJSnRhQVVSeW5IQjZyMlg3TFVwUEM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [팍스메디컬뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kMzI2MzZ5WkpWRllqSV94RlY5dlBtWWdwazJrcmlhOVRzQ0ZQX3otUGVBdm5SQmxpSTlhR0JDQVhpajVpUVEtQlVlM1dqZ1d0NEpkY1BnYlpxajNJSnRhQVVSeW5IQjZyMlg3TFVwUEM?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE50QmRuVnBuRmlMRzV6MWtiMnJXQnRIRFpSLTFuLUNUSUlmQk9mMmtzZ2VzVm5ibGtxRWQ4UGRpX2puV1pFNUwzRXlzdGZ0WHNLNmdEWUtjS2x3ZWVWallmM3BMUTBBTlVjREE?oc=5)
+
+---
+
+### [울란바타르서 찾은 몽골 심장병 환아 4명, 인천서 수술 마쳐](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84YUhBRzhHckIyUGhPcDBEeG5JV3hYSXUwOFN4ZDEtWTZlVFVxZzhDTjNDY2NFOWRGcGJYWHY0d0JpSzA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84YUhBRzhHckIyUGhPcDBEeG5JV3hYSXUwOFN4ZDEtWTZlVFVxZzhDTjNDY2NFOWRGcGJYWHY0d0JpSzA?oc=5)
+
+---
+
+### [‘Partners’ Day’ 성료… 글로벌 VIP와 함께 심장병 어린이 후원, 두윈그룹](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92RTdyNUIydklpR1BmYURQQ0MwaG02UkpZZ1UtM0NENmlaZ3BFTFZ6SERmWGw5SGd6clRhLUtrUFIzZnI0ZlpkTTI5ZnVBUGtVeVFn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92RTdyNUIydklpR1BmYURQQ0MwaG02UkpZZ1UtM0NENmlaZ3BFTFZ6SERmWGw5SGd6clRhLUtrUFIzZnI0ZlpkTTI5ZnVBUGtVeVFn?oc=5)
+
+---
+
+### [필리핀 심장병 어린이들에게 희망 전해… 두윈그룹, 국제 자선 골프대회 성료](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnYWkzSklRQWhDZ2wzVEtOU1htSk1Lb3pRUExvQWNfLVV3a2p2Z2tsa203WHZhQWNacEFBODFDR1hXNTR3SGU3dU9EMi1OcmtTcDVj?oc=5)
+
+2026-12-02 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnYWkzSklRQWhDZ2wzVEtOU1htSk1Lb3pRUExvQWNfLVV3a2p2Z2tsa203WHZhQWNacEFBODFDR1hXNTR3SGU3dU9EMi1OcmtTcDVj?oc=5)
+
+---
+
+### [두윈그룹, 스포츠 통한 기업 사회공헌 실천… 필리핀 심장병 어린이 치료비 후원](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WMkowV2wwYzdFSGhiekxSTUVHOHJvTnFrS0pLMlQ4UkF6SU01NHZZeVRBUVRsanZhZG5Zcm1sbWdzX3BNMVVrVTlwakw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WMkowV2wwYzdFSGhiekxSTUVHOHJvTnFrS0pLMlQ4UkF6SU01NHZZeVRBUVRsanZhZG5Zcm1sbWdzX3BNMVVrVTlwakw?oc=5)
+
+---
+
+### [인천시, 몽골 심장병 환아 4명 수술 마쳐…아시아권 의료지원 이어가](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FTV9wWU0xNy1NemVOZDNaQnVVTEJjSnpmTTljNW9XNEFtOVJ0YmNxTG15Q2ItcXlwQmpKdDZOT2RVYk9jVkdSYWZlelB0eDZkSGd6MmprdFhCejJLc1paWDY4SGk1TmZVSGc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FTV9wWU0xNy1NemVOZDNaQnVVTEJjSnpmTTljNW9XNEFtOVJ0YmNxTG15Q2ItcXlwQmpKdDZOT2RVYk9jVkdSYWZlelB0eDZkSGd6MmprdFhCejJLc1paWDY4SGk1TmZVSGc?oc=5)
+
+---
+
+### [선천성심장병 환우회 행사 - 서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQTk5RTVTa1JKd01pcWlDNXU2UnB2X0JZX05LUUxPaGpUNTFoVnNKM2hOaUUxcmNjWkRESGE1cHJKLXJwcUNJcEJfM3lJS0wwblhUNEFibFBHVlpickVDaU5OMHFsaDA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQTk5RTVTa1JKd01pcWlDNXU2UnB2X0JZX05LUUxPaGpUNTFoVnNKM2hOaUUxcmNjWkRESGE1cHJKLXJwcUNJcEJfM3lJS0wwblhUNEFibFBHVlpickVDaU5OMHFsaDA?oc=5)
 
 ---
 
@@ -64,6 +174,16 @@ last_modified_at: 2026-12-03
 
 ---
 
+### [“심근경색부터 부정맥까지”… 서울 동부권 심장질환 치료 인프라 강화](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
+
+---
+
 ### [한미약품, ‘로수젯·피도글’ 통한 심혈관질환 장기 위험관리 전략 제시](https://news.google.com/rss/articles/CBMiakFVX3lxTE10UWcxQ3M5REp6cVd5U0pqYUxNYkR5aHA3Tjl4YWxxamMwNmtpZGFmQkNPWTdfZmttWDRiSDJTRy0xTFVJaHhSMEMyTDZOZ05hNDB2a1pOTlI2S2FEanRpYndXTmZwc1hMb3c?oc=5)
 
 2026-12-01 <span class="news-indication-tag">심혈관질환</span>
@@ -71,6 +191,46 @@ last_modified_at: 2026-12-03
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE10UWcxQ3M5REp6cVd5U0pqYUxNYkR5aHA3Tjl4YWxxamMwNmtpZGFmQkNPWTdfZmttWDRiSDJTRy0xTFVJaHhSMEMyTDZOZ05hNDB2a1pOTlI2S2FEanRpYndXTmZwc1hMb3c?oc=5)
+
+---
+
+### [고양이에게 팔뚝 물렸을 뿐인데⋯70대女, 심장병에 골수염까지?](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBTZVhMZVRWeDZzWUxYbDRYZ0Y1OEJNcWIyZ3hPUl9hLTFwWk5DY3F1QTRRQm1aaHZwb1NUZi1zaHdTQQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBTZVhMZVRWeDZzWUxYbDRYZ0Y1OEJNcWIyZ3hPUl9hLTFwWk5DY3F1QTRRQm1aaHZwb1NUZi1zaHdTQQ?oc=5)
+
+---
+
+### [명지병원, 고난도 심혈관질환 치료 경험 공유](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Oa01BLTFQb05DUlR3SGRncGJxU1hYd0JFTElrTGtId1pzRFhrQmxuVnY5eF9MZGhFcUNzOHRhS3RyckVEUTY3UmQ3bWlvVGR1UDdIaTBKOXFsLUxZdVRFNFVvSQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Oa01BLTFQb05DUlR3SGRncGJxU1hYd0JFTElrTGtId1pzRFhrQmxuVnY5eF9MZGhFcUNzOHRhS3RyckVEUTY3UmQ3bWlvVGR1UDdIaTBKOXFsLUxZdVRFNFVvSQ?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LeUp3OHpVakN1bEUyXy1WMlNOX2pLWWZFTUdDRlRRNXU2V0s1SlJoaHdzS1oyQXBrTmxCSmJvY3ExVjdFaEVndTlHLUV6NUNHX2VfcE5WSE10NVZfY3haeFBOS1hCNWlFUWZzTQ?oc=5)
+
+---
+
+### [응급·중증 심혈관질환 어떻게 치료했나…명지병원, 지역 병원 증례 논의](https://news.google.com/rss/articles/CBMibkFVX3lxTE14N25ILVM2ZHRMNnpEbmJaemZCUVVzbUtfbTJUc09TNWtwLUZkdVV0M09va1cwRWxDc3J5U1haZlZqY1M5WEt6NERlQmlXR09CQ19qMi1CTUtUSGxpdjVTVTFQOG5zbVAtcDB2eTl3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE14N25ILVM2ZHRMNnpEbmJaemZCUVVzbUtfbTJUc09TNWtwLUZkdVV0M09va1cwRWxDc3J5U1haZlZqY1M5WEt6NERlQmlXR09CQ19qMi1CTUtUSGxpdjVTVTFQOG5zbVAtcDB2eTl3?oc=5)
+
+---
+
+### [이유 없이 체중 늘고 발목 붓는다면…심장질환 의심해야](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pZmhFLXJpVXQ2TVN3S2pQZWg0OUVleUV4TVJtdV85UWRxR0U4Wk05dVU3enFESzFqOG1DbWY1b3lvQVplUFVOUmpSZjZMSkVXaGQ4OU8wMVh1WVFHSTBqTkNkMkVZZXQ4VXZVWE5n0gFzQVVfeXFMTThqWVdlUllFYWtfYmdDWEtUZWgtdTB6X0NFLWRoTkdmSmFRMzMxLUpZaEtMbl9DcVJ4NDd6N0lVLThKZkRzM3Q3TC1ldDJ0MzY3NUV1ck5YSUFJczBJR2Y1QkJmdm45cmNkRnZoVThTcW1iTQ?oc=5)
+
+2026-11-27 <span class="news-indication-tag">심장질환</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pZmhFLXJpVXQ2TVN3S2pQZWg0OUVleUV4TVJtdV85UWRxR0U4Wk05dVU3enFESzFqOG1DbWY1b3lvQVplUFVOUmpSZjZMSkVXaGQ4OU8wMVh1WVFHSTBqTkNkMkVZZXQ4VXZVWE5n0gFzQVVfeXFMTThqWVdlUllFYWtfYmdDWEtUZWgtdTB6X0NFLWRoTkdmSmFRMzMxLUpZaEtMbl9DcVJ4NDd6N0lVLThKZkRzM3Q3TC1ldDJ0MzY3NUV1ck5YSUFJczBJR2Y1QkJmdm45cmNkRnZoVThTcW1iTQ?oc=5)
 
 ---
 

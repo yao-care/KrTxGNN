@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clozapine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Clozapine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Clozapine 관련 뉴스는 무엇인가요?">
-<strong>Clozapine</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Clozapine</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
 
 ### [“샤워하고 귀찮다고 ‘이것’ 안 발랐다간”…뇌 건강에도 적신호? [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVzJvcHB2UVdTTDIwZTAtR2dGWHdJOVV6enNtM3VMRWpCaWx2SHcwSENXb1RLcGFQSGNkdHJrUVFjdllrU3NPc0hYdGRWcXcxcGfSAVNBVV95cUxNWmRKX2RhZDg4UHF5c0ZIeGM1TXFfUXBNcnZjLTd2aFdCaEY0R25WWHJYMWNlRC1EbmJjSnAtY192X3pPSjRXWWI0VjZKSEgxVWc0WQ?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
 
 출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVzJvcHB2UVdTTDIwZTAtR2dGWHdJOVV6enNtM3VMRWpCaWx2SHcwSENXb1RLcGFQSGNkdHJrUVFjdllrU3NPc0hYdGRWcXcxcGfSAVNBVV95cUxNWmRKX2RhZDg4UHF5c0ZIeGM1TXFfUXBNcnZjLTd2aFdCaEY0R25WWHJYMWNlRC1EbmJjSnAtY192X3pPSjRXWWI0VjZKSEgxVWc0WQ?oc=5)
+
+---
+
+### [기억력 멀쩡한 노인, 우울증 심해진다면…뇌 속 타우 쌓였을 수도](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xbXY0Z29SWjNIdVAtdnR0RHU5YmpGbUtzSWRjNGl6WVAtY1JIR25vN1ZvaTFFSkhQc1RYNF9lMjlaTUFKZ1pyRGV2TENVcW55R18xbWwwVk05SmY4Q1RlbUZR?oc=5)
+
+2026-11-27 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xbXY0Z29SWjNIdVAtdnR0RHU5YmpGbUtzSWRjNGl6WVAtY1JIR25vN1ZvaTFFSkhQc1RYNF9lMjlaTUFKZ1pyRGV2TENVcW55R18xbWwwVk05SmY4Q1RlbUZR?oc=5)
 
 ---
 

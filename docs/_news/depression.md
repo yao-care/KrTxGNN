@@ -3,9 +3,9 @@ layout: default
 title: "우울증 (depression) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "우울증 (depression) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 7개."
+description: "우울증 (depression) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="우울증 (depression) 관련 뉴스는 무엇인가요?">
-<strong>우울증 (depression)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 7개입니다.
+<strong>우울증 (depression)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -43,13 +43,21 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
 
 ### [“샤워하고 귀찮다고 ‘이것’ 안 발랐다간”…뇌 건강에도 적신호? [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVzJvcHB2UVdTTDIwZTAtR2dGWHdJOVV6enNtM3VMRWpCaWx2SHcwSENXb1RLcGFQSGNkdHJrUVFjdllrU3NPc0hYdGRWcXcxcGfSAVNBVV95cUxNWmRKX2RhZDg4UHF5c0ZIeGM1TXFfUXBNcnZjLTd2aFdCaEY0R25WWHJYMWNlRC1EbmJjSnAtY192X3pPSjRXWWI0VjZKSEgxVWc0WQ?oc=5)
 
 2026-11-28
 
 출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVzJvcHB2UVdTTDIwZTAtR2dGWHdJOVV6enNtM3VMRWpCaWx2SHcwSENXb1RLcGFQSGNkdHJrUVFjdllrU3NPc0hYdGRWcXcxcGfSAVNBVV95cUxNWmRKX2RhZDg4UHF5c0ZIeGM1TXFfUXBNcnZjLTd2aFdCaEY0R25WWHJYMWNlRC1EbmJjSnAtY192X3pPSjRXWWI0VjZKSEgxVWc0WQ?oc=5)
+
+---
+
+### [기억력 멀쩡한 노인, 우울증 심해진다면…뇌 속 타우 쌓였을 수도](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xbXY0Z29SWjNIdVAtdnR0RHU5YmpGbUtzSWRjNGl6WVAtY1JIR25vN1ZvaTFFSkhQc1RYNF9lMjlaTUFKZ1pyRGV2TENVcW55R18xbWwwVk05SmY4Q1RlbUZR?oc=5)
+
+2026-11-27
+
+출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xbXY0Z29SWjNIdVAtdnR0RHU5YmpGbUtzSWRjNGl6WVAtY1JIR25vN1ZvaTFFSkhQc1RYNF9lMjlaTUFKZ1pyRGV2TENVcW55R18xbWwwVk05SmY4Q1RlbUZR?oc=5)
 
 ---
 

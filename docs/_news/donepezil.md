@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Donepezil 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Donepezil 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Donepezil 관련 뉴스는 무엇인가요?">
-<strong>Donepezil</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Donepezil</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (12건)
+
+### [[의료칼럼] 성격이 먼저 변하는 치매](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIaXByWE1WdFRVNm43TlVaZTBDOUF1bHVUZFNjZURhVFB3QXh5MVh3S1pKZUt6VGRVaGdKZmpWendfUzNKWklDaHctaEk4RXBhTFJuNDJfUmM0Ujh6em9VdTFJVnpCSU1qTnUxb0lzc9IBc0FVX3lxTE9yaDB6Y3UtRWpoeXB5cERZWFFGMlU1enFGUm1yQkpUOXVieElVYXNMUmREbmRkYlVpNWQ2X2c4ak1pRWl4QWctYVE0ZVNtUEhhcjM2ZENWT1hOOVJ6cWxPUGRlODlfbHFoTFEtWm1mdTl0RFE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [대전일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIaXByWE1WdFRVNm43TlVaZTBDOUF1bHVUZFNjZURhVFB3QXh5MVh3S1pKZUt6VGRVaGdKZmpWendfUzNKWklDaHctaEk4RXBhTFJuNDJfUmM0Ujh6em9VdTFJVnpCSU1qTnUxb0lzc9IBc0FVX3lxTE9yaDB6Y3UtRWpoeXB5cERZWFFGMlU1enFGUm1yQkpUOXVieElVYXNMUmREbmRkYlVpNWQ2X2c4ak1pRWl4QWctYVE0ZVNtUEhhcjM2ZENWT1hOOVJ6cWxPUGRlODlfbHFoTFEtWm1mdTl0RFE?oc=5)
+
+---
 
 ### [몸 많이 움직여야 건강에 좋다더니 “상식 깨졌다”…日서 나온 연구 결과 보니](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
 
@@ -109,6 +119,26 @@ last_modified_at: 2026-12-03
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [Mezha.net](https://news.google.com/rss/articles/CBMinAFBVV95cUxNejI5cGZfMDYwS2tJanBKLW1DdWlIUVJ0Y05XdmgyREFHN0xGaHRwOVFuUmt0eHFqLWpvSnVlVUJLZVpPRXVkdXJuR0ZuWC1nTUtqNlVnSVNsQnI5YUlpenNsNlRlbHJNRFpBdnhOdVJUNGtiN1gtanVFR3Brd21OVXpNdHBSVTd5RVVLQzhQdzNxMkVCMHhLTlZaSUE?oc=5)
+
+---
+
+### [유발 하라리 "AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것"](https://news.google.com/rss/articles/CBMiakFVX3lxTE95RU1PNlNiY0JfcU5aeVZFektZcjFKdkpNQzFsWnBvUDROSmtZRUR2Vnk0TVppU0NXOENDdXhnc2M3Mjd3SUs1ZTBFY1BPNEViZmNjb3lkU0hqRkFjS1Q3WmxIcTNmWURsdkE?oc=5)
+
+2026-11-28 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [AI타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE95RU1PNlNiY0JfcU5aeVZFektZcjFKdkpNQzFsWnBvUDROSmtZRUR2Vnk0TVppU0NXOENDdXhnc2M3Mjd3SUs1ZTBFY1BPNEViZmNjb3lkU0hqRkFjS1Q3WmxIcTNmWURsdkE?oc=5)
+
+---
+
+### [“치매 단백질 없어도 기억력 저하”…뇌 소혈관 손상·인지장애 기전 규명](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ncGRGZ0h4RnlYNEFFUVBMTU85VVB1aHJ4WVA5aDhEc2tKRmNFMWQ2c2s1RXlZeFYwSTVRb0ZISnJhN05qdTFUVTdMNWxvWV9lZ3VBckx3bTZHaDVBanhPTUhBTFZNTlVQNlE?oc=5)
+
+2026-11-27 <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ncGRGZ0h4RnlYNEFFUVBMTU85VVB1aHJ4WVA5aDhEc2tKRmNFMWQ2c2s1RXlZeFYwSTVRb0ZISnJhN05qdTFUVTdMNWxvWV9lZ3VBckx3bTZHaDVBanhPTUhBTFZNTlVQNlE?oc=5)
 
 ---
 

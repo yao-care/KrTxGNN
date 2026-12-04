@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lamivudine 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Lamivudine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Lamivudine 관련 뉴스는 무엇인가요?">
-<strong>Lamivudine</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Lamivudine</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (3건)
+
+### [음주 장수설, 스웨덴 8만 명 연구 제대로 읽기 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5adWw5a3V1SGkzSmExRVhjZWpfN25xUFQ3c1NyZjdBR2tMNjBJaGZQT0hrUXc2SUhuMG5MYUxRVW05TnN6OG1vR1ZDSEM1NXN4dVIxSVBzTDJkY3FMZW4wZzdlQU1OOTZwMXQ3OEZB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5adWw5a3V1SGkzSmExRVhjZWpfN25xUFQ3c1NyZjdBR2tMNjBJaGZQT0hrUXc2SUhuMG5MYUxRVW05TnN6OG1vR1ZDSEM1NXN4dVIxSVBzTDJkY3FMZW4wZzdlQU1OOTZwMXQ3OEZB?oc=5)
+
+---
+
+### ["목소리 나오지 않더니 악성종양에 간염" 박정수, 힘겨웠던 암 투병 전해](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uZ2RnWGEzaGZPZWwyc3hVWHZ3NzhuaHRLN3NaWlZ4Tnl5b0pERnNqX1dHT1JmVlVhRGV5TWUzV0o1ZzNpQ1NyWWFHeHNORmRRbkE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">간염</span>
+
+<span class="news-basis">연결 근거: “간염” → 기존 적응증</span>
+
+출처: [노컷뉴스](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uZ2RnWGEzaGZPZWwyc3hVWHZ3NzhuaHRLN3NaWlZ4Tnl5b0pERnNqX1dHT1JmVlVhRGV5TWUzV0o1ZzNpQ1NyWWFHeHNORmRRbkE?oc=5)
+
+---
 
 ### [적당한 음주, 사망 위험 22% 낮았다…한국 연구는 정반대 [건강팩트체크]](https://news.google.com/rss/articles/CBMib0FVX3lxTE1adkdiZVdkaGhGbFk3Mmx1M19PSE5CTHhodDNNaTNxblVlcUtoaENXZjNTU0xzamxCZUdxeGFuNmRTZEVjeFNNUGJ6b1FXRnNVR29QMFFjczFhTEhnVlJSem1ZejRiR1kwN190d19URdIBZkFVX3lxTE0zUkdZTWRxZV96UkxDRzJUZGJEN2tSTVpzUmUxbXhTdk9GR1d2eXJjSFpSYlZENm9IUDFKalo5OW1zeHF2QklqZWx1Yk9iemdkMDU4TDZrN3lSRVdZVzlPRHNfMEpVdw?oc=5)
 

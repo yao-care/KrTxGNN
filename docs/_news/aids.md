@@ -3,9 +3,9 @@ layout: default
 title: "aids 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "aids 관련 건강 뉴스. 뉴스 1건, 관련 의약품 4개."
+description: "aids 관련 건강 뉴스. 뉴스 2건, 관련 의약품 4개."
 permalink: /news/aids/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # aids 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="aids 관련 뉴스는 무엇인가요?">
-<strong>aids</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 4개입니다.
+<strong>aids</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
 
 ### [논미에서는 올해 첫 9개월 동안 7건의 새로운 HIV 감염 사례가 기록되었습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
 
 2026-12-01
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
+
+---
+
+### [中 펑리위안 여사, WHO ‘2026 세계 에이즈의 날’ 고위급 기념행사에 서면 축사-Xinhua](https://news.google.com/rss/articles/CBMifEFVX3lxTFAzbnZuVW44el9kenNTZWNlcC1IS1Y4YUxDYXVvU3NjR2hQOFV6RUN5aVU2ZUpMR0pWanVEZ2ZKN3N5WTN0ODA4TS1RRk80OW1kMTFua3hwcUJPN2lYM09KU3BtNkNhRE80Mk9zMXBDdmdieGtjbXZEQjlPbEE?oc=5)
+
+2026-12-01
+
+출처: [신화망](https://news.google.com/rss/articles/CBMifEFVX3lxTFAzbnZuVW44el9kenNTZWNlcC1IS1Y4YUxDYXVvU3NjR2hQOFV6RUN5aVU2ZUpMR0pWanVEZ2ZKN3N5WTN0ODA4TS1RRk80OW1kMTFua3hwcUJPN2lYM09KU3BtNkNhRE80Mk9zMXBDdmdieGtjbXZEQjlPbEE?oc=5)
 
 ---
 

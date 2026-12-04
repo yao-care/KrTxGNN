@@ -1,0 +1,95 @@
+---
+layout: default
+title: "고혈압 (hypertension) 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "고혈압 (hypertension) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 27개."
+permalink: /news/hypertension/
+last_modified_at: 2026-12-04
+---
+
+# 고혈압 (hypertension) 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="고혈압 (hypertension) 관련 뉴스는 무엇인가요?">
+<strong>고혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 27개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 ‘고혈압’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+</div>
+
+<div class="related-drugs-card">
+<strong>기존 적응증에 이 질환이 언급된 의약품</strong>
+<p>다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:</p>
+<ul>
+<li><a href="{{ '/drugs/ambrisentan/' | relative_url }}">Ambrisentan</a></li>
+<li><a href="{{ '/drugs/benzbromarone/' | relative_url }}">Benzbromarone</a></li>
+<li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
+<li><a href="{{ '/drugs/captopril/' | relative_url }}">Captopril</a></li>
+<li><a href="{{ '/drugs/carvedilol/' | relative_url }}">Carvedilol</a></li>
+<li><a href="{{ '/drugs/chlorthalidone/' | relative_url }}">Chlorthalidone</a></li>
+<li><a href="{{ '/drugs/cilazapril/' | relative_url }}">Cilazapril</a></li>
+<li><a href="{{ '/drugs/digoxin/' | relative_url }}">Digoxin</a></li>
+<li><a href="{{ '/drugs/felodipine/' | relative_url }}">Felodipine</a></li>
+<li><a href="{{ '/drugs/fimasartan/' | relative_url }}">Fimasartan</a></li>
+<li><a href="{{ '/drugs/iloprost/' | relative_url }}">Iloprost</a></li>
+<li><a href="{{ '/drugs/irbesartan/' | relative_url }}">Irbesartan</a></li>
+<li><a href="{{ '/drugs/lisinopril/' | relative_url }}">Lisinopril</a></li>
+<li><a href="{{ '/drugs/nadolol/' | relative_url }}">Nadolol</a></li>
+<li><a href="{{ '/drugs/nitroprusside/' | relative_url }}">Nitroprusside</a></li>
+<li><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Norepinephrine</a></li>
+<li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
+<li><a href="{{ '/drugs/orlistat/' | relative_url }}">Orlistat</a></li>
+<li><a href="{{ '/drugs/perindopril/' | relative_url }}">Perindopril</a></li>
+<li><a href="{{ '/drugs/phentolamine/' | relative_url }}">Phentolamine</a></li>
+<li><a href="{{ '/drugs/ramipril/' | relative_url }}">Ramipril</a></li>
+<li><a href="{{ '/drugs/sotatercept/' | relative_url }}">Sotatercept</a></li>
+<li><a href="{{ '/drugs/spironolactone/' | relative_url }}">Spironolactone</a></li>
+<li><a href="{{ '/drugs/telmisartan/' | relative_url }}">Telmisartan</a></li>
+<li><a href="{{ '/drugs/treprostinil/' | relative_url }}">Treprostinil</a></li>
+<li><a href="{{ '/drugs/valsartan/' | relative_url }}">Valsartan</a></li>
+</ul>
+</div>
+
+## 관련 뉴스 (4건)
+
+### [[이엠디] 고혈압 위험과도 연관된 잇몸병 예방하려면 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
+
+2026-12-04
+
+출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
+
+---
+
+### [임신 중 고혈압, 출산 후 심혈관 질환 위험 높인다…인종별 장기 추적 결과 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nYVlVX1FCdXVLclhlR1RuRFp0TjVoTE41VzdGdVBiZkxyRDFjeF9ybVpMOW9wdm9OcXdrWVNfSUwySmlTbzdhMC1RSENWZ2Q4alllcw?oc=5)
+
+2026-12-02
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nYVlVX1FCdXVLclhlR1RuRFp0TjVoTE41VzdGdVBiZkxyRDFjeF9ybVpMOW9wdm9OcXdrWVNfSUwySmlTbzdhMC1RSENWZ2Q4alllcw?oc=5)
+
+---
+
+### [임신 중 고혈압 위험한 이유…"이후 주요 심혈관 사건 위험 2배"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZzViVThCUURtbDFTV0tac21xY28xcjBPRWl2OTQzNDNPVnVrNVdKbDlxYml6SzlTWGM4dVlwUFRFemhyOU15Njg3ODd4YmtxekZGQkh0R0VSUQ?oc=5)
+
+2026-12-02
+
+출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZzViVThCUURtbDFTV0tac21xY28xcjBPRWl2OTQzNDNPVnVrNVdKbDlxYml6SzlTWGM4dVlwUFRFemhyOU15Njg3ODd4YmtxekZGQkh0R0VSUQ?oc=5)
+
+---
+
+### [[건강포커스] "임신 중 고혈압 겪은 여성, 이후 주요 심혈관 사건 위험 2배"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
+
+2026-12-02
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>

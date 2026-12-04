@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/dexrazoxane/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Dexrazoxane 관련 뉴스"
+parent: 건강 뉴스
 nav_exclude: true
+description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
+permalink: /news/dexrazoxane/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/dexrazoxane/">
-<meta http-equiv="refresh" content="0; url=/drugs/dexrazoxane/">
-<script>location="/drugs/dexrazoxane/"</script>
-<a href="/drugs/dexrazoxane/">/drugs/dexrazoxane/</a>
-</html>
+
+# Dexrazoxane 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 10개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Dexrazoxane의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L5</li>
+<li><strong>예측 적응증 (10개)</strong>:<ul>
+<li>경화성 담관염 (sclerosing cholangitis)</li>
+<li>기관지염 (bronchitis)</li>
+<li>파라티푸스 (paratyphoid fever)</li>
+<li>결막염 (conjunctivitis)</li>
+<li>후두개염 (epiglottitis)</li>
+<li>peritonitis</li>
+<li>후두염 (laryngitis)</li>
+<li>요로감염 (urinary tract infection (disease))</li>
+<li>신우신염 (pyelonephritis)</li>
+<li>cystitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (1건)
+
+### [[의료/건강] 급성 신우신염](https://news.google.com/rss/articles/CBMibEFVX3lxTE85SVdnTlg4aU9TRUJvMmt5VUdIdzdkdllYdkg5QjVFeVhzcmlkYlczN0hCc1U1Ql9EMHg2SVpneXFJVUY3QmgyNzJKcV91ek5PYzZHa19QQkZjQ21saUwwM1dSM2dpM1JyTUNqS9IBcEFVX3lxTFBjZXR1Z0I0bktSenZzQ0VqRmU4X0V3R2oySDRZUVVOV3BLcnZfZGhkYzU1TnFFZXFDUkVSdng2SnFMTXh5M0c4cnJ3ZF9LUm1GS2trQml4a0Yzc18zczB3WVFYLVNHVkl2akdrVXZBdFQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">급성 신우신염</span>
+
+<span class="news-basis">연결 근거: “급성 신우신염” → 예측 적응증 ‘신우신염 (pyelonephritis)’ (L5)</span>
+
+출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibEFVX3lxTE85SVdnTlg4aU9TRUJvMmt5VUdIdzdkdllYdkg5QjVFeVhzcmlkYlczN0hCc1U1Ql9EMHg2SVpneXFJVUY3QmgyNzJKcV91ek5PYzZHa19QQkZjQ21saUwwM1dSM2dpM1JyTUNqS9IBcEFVX3lxTFBjZXR1Z0I0bktSenZzQ0VqRmU4X0V3R2oySDRZUVVOV3BLcnZfZGhkYzU1TnFFZXFDUkVSdng2SnFMTXh5M0c4cnJ3ZF9LUm1GS2trQml4a0Yzc18zczB3WVFYLVNHVkl2akdrVXZBdFQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

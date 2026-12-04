@@ -1,0 +1,82 @@
+---
+layout: default
+title: "피부염 (dermatitis) 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 24개."
+permalink: /news/dermatitis/
+last_modified_at: 2026-12-04
+---
+
+# 피부염 (dermatitis) 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="피부염 (dermatitis) 관련 뉴스는 무엇인가요?">
+<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 24개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 ‘피부염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+</div>
+
+<div class="related-drugs-card">
+<strong>예측 적응증이 이 질환과 관련된 의약품</strong>
+<p>다음 의약품의 AI 예측 적응증에 이 질환이 포함됩니다. 예측은 임상적으로 검증되지 않았습니다:</p>
+<ul>
+<li><a href="{{ '/drugs/benralizumab/' | relative_url }}">Benralizumab</a></li>
+<li><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">Hyaluronidase</a></li>
+<li><a href="{{ '/drugs/l-glutamine/' | relative_url }}">L-Glutamine</a></li>
+<li><a href="{{ '/drugs/omalizumab/' | relative_url }}">Omalizumab</a></li>
+<li><a href="{{ '/drugs/risankizumab/' | relative_url }}">Risankizumab</a></li>
+<li><a href="{{ '/drugs/ustekinumab/' | relative_url }}">Ustekinumab</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>기존 적응증에 이 질환이 언급된 의약품</strong>
+<p>다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:</p>
+<ul>
+<li><a href="{{ '/drugs/betamethasone/' | relative_url }}">Betamethasone</a></li>
+<li><a href="{{ '/drugs/clobetasone/' | relative_url }}">Clobetasone</a></li>
+<li><a href="{{ '/drugs/dapsone/' | relative_url }}">Dapsone</a></li>
+<li><a href="{{ '/drugs/dexamethasone/' | relative_url }}">Dexamethasone</a></li>
+<li><a href="{{ '/drugs/dexpanthenol/' | relative_url }}">Dexpanthenol</a></li>
+<li><a href="{{ '/drugs/difluprednate/' | relative_url }}">Difluprednate</a></li>
+<li><a href="{{ '/drugs/dupilumab/' | relative_url }}">Dupilumab</a></li>
+<li><a href="{{ '/drugs/ebastine/' | relative_url }}">Ebastine</a></li>
+<li><a href="{{ '/drugs/fluocinonide/' | relative_url }}">Fluocinonide</a></li>
+<li><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">Hydrocortisone</a></li>
+<li><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ketoconazole</a></li>
+<li><a href="{{ '/drugs/lidocaine/' | relative_url }}">Lidocaine</a></li>
+<li><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">Pimecrolimus</a></li>
+<li><a href="{{ '/drugs/prednicarbate/' | relative_url }}">Prednicarbate</a></li>
+<li><a href="{{ '/drugs/prednisolone/' | relative_url }}">Prednisolone</a></li>
+<li><a href="{{ '/drugs/tranilast/' | relative_url }}">Tranilast</a></li>
+</ul>
+</div>
+
+## 관련 뉴스 (2건)
+
+### [J&J, 아토피 피부염 이중항체 ‘JNJ-7528’ 임상2b상 성공…임상3상 추진](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
+
+2026-12-01
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
+
+---
+
+### [존슨앤존슨 JNJ-7528, 아토피 피부염 임상 2b상 1차 평가변수 충족 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tYzlGNnE2al9kWmdVYkU5VHI4R2Vlc3ZJV0RxTnV5b2dxUk90MzY1TjZqLTdkOHZLUm1Dd09BdFRRdXJwMnBYUi1NMEo1bnBMMkxlMkV6OHFESHFXajhwWlZTQzhINTRkRVItWU43REE?oc=5)
+
+2026-11-30
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tYzlGNnE2al9kWmdVYkU5VHI4R2Vlc3ZJV0RxTnV5b2dxUk90MzY1TjZqLTdkOHZLUm1Dd09BdFRRdXJwMnBYUi1NMEo1bnBMMkxlMkV6OHFESHFXajhwWlZTQzhINTRkRVItWU43REE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>

@@ -3,9 +3,9 @@ layout: default
 title: "폐쇄성 폐질환 (obstructive lung disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "폐쇄성 폐질환 (obstructive lung disease) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 2개."
+description: "폐쇄성 폐질환 (obstructive lung disease) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # 폐쇄성 폐질환 (obstructive lung disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="폐쇄성 폐질환 (obstructive lung disease) 관련 뉴스는 무엇인가요?">
-<strong>폐쇄성 폐질환 (obstructive lung disease)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 2개입니다.
+<strong>폐쇄성 폐질환 (obstructive lung disease)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [전 세계 사망원인 3위 'COPD'… 치료 패러다임 전환기 맞나 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHhpUE4xMHRZMVVmRExRNTZWMkxLc2g4YzJGLVJGSklWVnhVU0laQkZwSWdxTlQxQWNNbXhFVUlWUEFra2hmOS14MEpWUXRLczV1Tg?oc=5)
+
+2026-12-02
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHhpUE4xMHRZMVVmRExRNTZWMkxLc2g4YzJGLVJGSklWVnhVU0laQkZwSWdxTlQxQWNNbXhFVUlWUEFra2hmOS14MEpWUXRLczV1Tg?oc=5)
+
+---
 
 ### [50m도 못 걷던 COPD 환자, 20년 치료 끝에 산에 오르고 야간 경비까지](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EMTlGVGxRUy10N1J6UC1aQ2g4eHpfR0pveS0xR1VtN01RXzRiVElEemRwOS1zejVkblhvcTF1LWh4M1FUOE1RM2xMU1JiWTdDRFR0MkE3XzM3LUtkRU9pU3pMbnZHSVRwcnc2WnJBbEcyVlhPTlk4Q3Y4eVgwRUk?oc=5)
 

@@ -1,0 +1,66 @@
+---
+layout: default
+title: "불안 (anxiety) 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 16개."
+permalink: /news/anxiety/
+last_modified_at: 2026-12-04
+---
+
+# 불안 (anxiety) 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="불안 (anxiety) 관련 뉴스는 무엇인가요?">
+<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 16개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 ‘불안’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+</div>
+
+<div class="related-drugs-card">
+<strong>예측 적응증이 이 질환과 관련된 의약품</strong>
+<p>다음 의약품의 AI 예측 적응증에 이 질환이 포함됩니다. 예측은 임상적으로 검증되지 않았습니다:</p>
+<ul>
+<li><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Flunitrazepam</a></li>
+<li><a href="{{ '/drugs/iohexol/' | relative_url }}">Iohexol</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>기존 적응증에 이 질환이 언급된 의약품</strong>
+<p>다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:</p>
+<ul>
+<li><a href="{{ '/drugs/agomelatine/' | relative_url }}">Agomelatine</a></li>
+<li><a href="{{ '/drugs/alprazolam/' | relative_url }}">Alprazolam</a></li>
+<li><a href="{{ '/drugs/bromazepam/' | relative_url }}">Bromazepam</a></li>
+<li><a href="{{ '/drugs/chlorprothixene/' | relative_url }}">Chlorprothixene</a></li>
+<li><a href="{{ '/drugs/clobazam/' | relative_url }}">Clobazam</a></li>
+<li><a href="{{ '/drugs/diazepam/' | relative_url }}">Diazepam</a></li>
+<li><a href="{{ '/drugs/etizolam/' | relative_url }}">Etizolam</a></li>
+<li><a href="{{ '/drugs/lorazepam/' | relative_url }}">Lorazepam</a></li>
+<li><a href="{{ '/drugs/oxiracetam/' | relative_url }}">Oxiracetam</a></li>
+<li><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Oxybutynin</a></li>
+<li><a href="{{ '/drugs/pentobarbital/' | relative_url }}">Pentobarbital</a></li>
+<li><a href="{{ '/drugs/ramipril/' | relative_url }}">Ramipril</a></li>
+</ul>
+</div>
+
+## 관련 뉴스 (1건)
+
+### [불안은 심혈관 질환과 유사한 증상을 유발할 수 있습니다](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGpuWkFodm5EMFZqaFNSeTk5SFhndkNrZzFrbzJ5SGRqaEpCQVdBQ3lRMVRRZ0k3eXBseExDa3R6YjBTSW5BYUd4aTF4Z1FVTm5tbW81UTBPZlhoQXZIbk1PWjVTNjc3Z2NZMmN0Wm9OMmJsVlpPcFlmNTY2SUlEaFMxRVdHYmU5alJHR2txRHFPQVZt?oc=5)
+
+2026-12-03
+
+출처: [Laodong.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGpuWkFodm5EMFZqaFNSeTk5SFhndkNrZzFrbzJ5SGRqaEpCQVdBQ3lRMVRRZ0k3eXBseExDa3R6YjBTSW5BYUd4aTF4Z1FVTm5tbW81UTBPZlhoQXZIbk1PWjVTNjc3Z2NZMmN0Wm9OMmJsVlpPcFlmNTY2SUlEaFMxRVdHYmU5alJHR2txRHFPQVZt?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
