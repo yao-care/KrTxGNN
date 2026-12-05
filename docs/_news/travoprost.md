@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Travoprost 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Travoprost 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Travoprost 관련 뉴스는 무엇인가요?">
-<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (3건)
 
 ### [보행 곤란, 배뇨 장애: 위험한 척수 혈관 질환이 발견되었습니다.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNRm93TUVEYVViRm9FUjBoUmJsTG5UejNuSEhYMzVobTNSaDZieW43WnFrbzlORHc2R3hWUU93SmduWkw3UWdYM0o3YzE4ZWdlU0RtVDg4RE5PaDI1dXh1VWVFdW9ZRXNVc2RXYWVjbTRVOThydzdFbTV5eEZKdmhuMmZGb0gxNWxKR2t4a0tNVENmeFdZUUJubmF3eEVCQWVfQ1lXT2hn?oc=5)
 
@@ -51,6 +51,26 @@ last_modified_at: 2026-12-04
 <span class="news-basis">연결 근거: “혈관 질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNRm93TUVEYVViRm9FUjBoUmJsTG5UejNuSEhYMzVobTNSaDZieW43WnFrbzlORHc2R3hWUU93SmduWkw3UWdYM0o3YzE4ZWdlU0RtVDg4RE5PaDI1dXh1VWVFdW9ZRXNVc2RXYWVjbTRVOThydzdFbTV5eEZKdmhuMmZGb0gxNWxKR2t4a0tNVENmeFdZUUJubmF3eEVCQWVfQ1lXT2hn?oc=5)
+
+---
+
+### [중앙보훈병원 서제현 전문의, 녹내장학회 ‘연암학술상’](https://news.google.com/rss/articles/CBMiREFVX3lxTE9sN05wMF9mMDB4a1hEUWFzVVhwX3ZMNXA4cHpPOWs3MldGN3Fjb0xFTjJuTDVSMGRlS0VHQVFnUGltYURC?oc=5)
+
+2026-12-02 <span class="news-indication-tag">암</span> <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE9sN05wMF9mMDB4a1hEUWFzVVhwX3ZMNXA4cHpPOWs3MldGN3Fjb0xFTjJuTDVSMGRlS0VHQVFnUGltYURC?oc=5) · [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE1jbnpQZTFpMmJMUVEzQU9SREpjY1I4bC1lclhZZjhBUTB0NHRLNmJScHZkWGhsZVVJSmRzV0VNWW92ak84ODY1eFBJWjFoN29iQUhzLWhtQmx4ckJ4MTBYTlloblZ4UzVHcUpXdU13?oc=5)
+
+---
+
+### [중앙보훈병원 서제현 전문의, 한국녹내장학회 연암학술상 수상 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TZ3JsTU9EZXRTY3BGN2NfdjVUcVVPbFJWelhodlozZ0dJdnpIbUtkV0pkbjcxQ1h0andGWDVYTzNtc3BaUXJiUlFESGpCRmVVYS0xRQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">암</span> <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TZ3JsTU9EZXRTY3BGN2NfdjVUcVVPbFJWelhodlozZ0dJdnpIbUtkV0pkbjcxQ1h0andGWDVYTzNtc3BaUXJiUlFESGpCRmVVYS0xRQ?oc=5)
 
 ---
 

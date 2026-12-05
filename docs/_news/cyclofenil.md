@@ -1,16 +1,110 @@
 ---
-layout: id_redirect
-permalink: /news/cyclofenil/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Cyclofenil 관련 뉴스"
+parent: 건강 뉴스
 nav_exclude: true
+description: "Cyclofenil 관련 건강 뉴스. 예측 적응증 9개."
+permalink: /news/cyclofenil/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cyclofenil/">
-<meta http-equiv="refresh" content="0; url=/drugs/cyclofenil/">
-<script>location="/drugs/cyclofenil/"</script>
-<a href="/drugs/cyclofenil/">/drugs/cyclofenil/</a>
-</html>
+
+# Cyclofenil 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Cyclofenil 관련 뉴스는 무엇인가요?">
+<strong>Cyclofenil</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 9개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Cyclofenil의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L5</li>
+<li><strong>예측 적응증 (9개)</strong>:<ul>
+<li>변이형 협심증 (Prinzmetal angina)</li>
+<li>신성 항이뇨 부적절 증후군 (nephrogenic syndrome of inappropriate antidiuresis)</li>
+<li>강박장애 (obsessive-compulsive disorder)</li>
+<li>불면증 (insomnia (disease))</li>
+<li>histrionic personality disorder (disease)</li>
+<li>schizoid personality disorder</li>
+<li>편집성 인격장애 (paranoid personality disorder)</li>
+<li>schizotypal personality disorder</li>
+<li>cerebral infarction</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cyclofenil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (2건)
+
+### [강박증앓는 이야기: 시도한것들](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aUU9xcTJPRS1uWHdHcGZrbWVMVFFfcWpHdG5fd3pqOF9ZbXJHWXNZRmQ3THV4TnZxdWg4?oc=5)
+
+2026-12-02 <span class="news-indication-tag">강박증</span>
+
+<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L5)</span>
+
+출처: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aUU9xcTJPRS1uWHdHcGZrbWVMVFFfcWpHdG5fd3pqOF9ZbXJHWXNZRmQ3THV4TnZxdWg4?oc=5)
+
+---
+
+### [TV CHOSUN [자랑할 개] 황석정, “반려견과 함께 강박증 치료하고 있다!” 속세를 벗어나 자연 속에서 사는 반 농업인의 삶!](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBaZE5lNElVd3YwUll0QnJQOTFxM3dQRkNYaUNiSzdxUHVrMVl4ZVF2cG80THlfaC1GSGVjTEtPQkhBblQ2cnFrVnBn?oc=5)
+
+2026-12-01 <span class="news-indication-tag">강박증</span>
+
+<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L5)</span>
+
+출처: [경기평화신문](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBaZE5lNElVd3YwUll0QnJQOTFxM3dQRkNYaUNiSzdxUHVrMVl4ZVF2cG80THlfaC1GSGVjTEtPQkhBblQ2cnFrVnBn?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

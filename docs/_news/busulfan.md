@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Busulfan 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Busulfan 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Busulfan 관련 뉴스는 무엇인가요?">
-<strong>Busulfan</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Busulfan</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (5건)
+
+### [검버섯](https://news.google.com/rss/articles/CBMiTEFVX3lxTE11RGEyVDVMQmt2dGhpZFVMSkF1ME5HcUoxblpLVDhMMGpZeGR3NmpDR2RKTWdMTnd4eTBnRXRNYTNSd1M1OHd1eDlFd0Y?oc=5)
+
+2026-12-04 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiTEFVX3lxTE11RGEyVDVMQmt2dGhpZFVMSkF1ME5HcUoxblpLVDhMMGpZeGR3NmpDR2RKTWdMTnd4eTBnRXRNYTNSd1M1OHd1eDlFd0Y?oc=5)
+
+---
 
 ### [유엔은 HIV 감염 위험이 다시 증가할 수 있다고 경고했습니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
 
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L3)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
+
+---
+
+### [80대 백발 할머니 된 김유정, AI 아닌 특수분장..주름→검버섯까지 표현](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WanhSOHdud1p3SnB2NkotZHRtVHZtdVN0NkhGYUk3dVhZb0JQeHJPTDVOWHk0akFhcjdXa2pPdGdfWkxMSkgwams3NHNwd29pUERwOTZ0dnU3Q2J2c0Y3NDBOdGpITVFWYXc1d0lFc1B4blk?oc=5)
+
+2026-11-30 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
+
+출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WanhSOHdud1p3SnB2NkotZHRtVHZtdVN0NkhGYUk3dVhZb0JQeHJPTDVOWHk0akFhcjdXa2pPdGdfWkxMSkgwams3NHNwd29pUERwOTZ0dnU3Q2J2c0Y3NDBOdGpITVFWYXc1d0lFc1B4blk?oc=5)
 
 ---
 

@@ -1,16 +1,161 @@
 ---
-layout: id_redirect
-permalink: /news/calcipotriol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Calcipotriol 관련 뉴스"
+parent: 건강 뉴스
 nav_exclude: true
+description: "Calcipotriol 관련 건강 뉴스. 예측 적응증 10개."
+permalink: /news/calcipotriol/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/calcipotriol/">
-<meta http-equiv="refresh" content="0; url=/drugs/calcipotriol/">
-<script>location="/drugs/calcipotriol/"</script>
-<a href="/drugs/calcipotriol/">/drugs/calcipotriol/</a>
-</html>
+
+# Calcipotriol 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Calcipotriol 관련 뉴스는 무엇인가요?">
+<strong>Calcipotriol</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Calcipotriol의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L3</li>
+<li><strong>예측 적응증 (10개)</strong>:<ul>
+<li>지루각화증 (seborrheic keratosis)</li>
+<li>외음부 역전모낭각화증 (vulvar inverted follicular keratosis)</li>
+<li>외음질염 (vulvovaginitis)</li>
+<li>vulvitis</li>
+<li>vulvar neoplasm</li>
+<li>ulceration of vulva</li>
+<li>vulvar squamous neoplasm</li>
+<li>폐경 후 위축성 질염 (postmenopausal atrophic vaginitis)</li>
+<li>bone Paget disease</li>
+<li>유방 섬유낭성 질환 (breast fibrocystic disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (7건)
+
+### [검버섯](https://news.google.com/rss/articles/CBMiTEFVX3lxTE11RGEyVDVMQmt2dGhpZFVMSkF1ME5HcUoxblpLVDhMMGpZeGR3NmpDR2RKTWdMTnd4eTBnRXRNYTNSd1M1OHd1eDlFd0Y?oc=5)
+
+2026-12-04 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L3)</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiTEFVX3lxTE11RGEyVDVMQmt2dGhpZFVMSkF1ME5HcUoxblpLVDhMMGpZeGR3NmpDR2RKTWdMTnd4eTBnRXRNYTNSd1M1OHd1eDlFd0Y?oc=5)
+
+---
+
+### [건선 치료 후보 나노입자…코엔자임 Q10 피부 잔류량 최대 7.56배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pRHpJNE82akR0YV9iZmt1UnlkVkUtXy01bFFrQ3IyT3hhckNHcFFEQzZpUWVfQzhuaEs4NHhlaWpXRl9iUlMtVkhCTnRQb21DT0wxb3d0OTJjSDZlVE9XSHpSR0VnVFFOeHNHUA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pRHpJNE82akR0YV9iZmt1UnlkVkUtXy01bFFrQ3IyT3hhckNHcFFEQzZpUWVfQzhuaEs4NHhlaWpXRl9iUlMtVkhCTnRQb21DT0wxb3d0OTJjSDZlVE9XSHpSR0VnVFFOeHNHUA?oc=5)
+
+---
+
+### [빔젤릭스, 건선성 관절염·강직성 척추염 건강보험 급여 확대](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
+
+2026-12-03 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
+
+---
+
+### [주사제 못지않은 알약 등판 … 건선 치료제 시장 “판이 흔들린다”](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2MEpXVDhWT1c2UEF5OU5xUlIyb21MNkdsUURWTk5xdG5kNXJYbkZUZ1dtUUI4dEl6SnNPd3V4NnRiLXc2VjZFZFVFR01iN2U4Yjl0MlMyMEdDd0oyejhQYkpvM1pncWNHSWlEdTAzdmtMSkXSAXZBVV95cUxPaHFJZEFBSTFTczVGZC1YZmVXZlZ6bk0wVGk2bWt5ZWhZUDAtUmlKbEdsV0gyZ2NfR1Q3bjZDTmlpMVc3eXJoLWF2eGRUb0FlNEQxX1J1cTVpOW5ORVlsbDNXUFNXUmE0a0JfM1lFSFpKODVMd1hn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2MEpXVDhWT1c2UEF5OU5xUlIyb21MNkdsUURWTk5xdG5kNXJYbkZUZ1dtUUI4dEl6SnNPd3V4NnRiLXc2VjZFZFVFR01iN2U4Yjl0MlMyMEdDd0oyejhQYkpvM1pncWNHSWlEdTAzdmtMSkXSAXZBVV95cUxPaHFJZEFBSTFTczVGZC1YZmVXZlZ6bk0wVGk2bWt5ZWhZUDAtUmlKbEdsV0gyZ2NfR1Q3bjZDTmlpMVc3eXJoLWF2eGRUb0FlNEQxX1J1cTVpOW5ORVlsbDNXUFNXUmE0a0JfM1lFSFpKODVMd1hn?oc=5)
+
+---
+
+### [빔젤릭스, 건선성 관절염 및 강직성 척추염 치료까지 급여 확대](https://news.google.com/rss/articles/CBMickFVX3lxTE1lc3JsYUFHTWJGM1J0N183SjdLNXlDWXpwQW1qMkozdzNIYWFQVHo4RS1sS1lvbGxTY2IzYmVUN19QbXV6VDM5eEtVd0pULWU2OUFxZDJOUlNEaTlhV0dQRGQyY3FZTHJCTlRpdzNFVjNRQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [의협신문](https://news.google.com/rss/articles/CBMickFVX3lxTE1lc3JsYUFHTWJGM1J0N183SjdLNXlDWXpwQW1qMkozdzNIYWFQVHo4RS1sS1lvbGxTY2IzYmVUN19QbXV6VDM5eEtVd0pULWU2OUFxZDJOUlNEaTlhV0dQRGQyY3FZTHJCTlRpdzNFVjNRQQ?oc=5) · [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5pcWZvMHFPSkpDY09jMEtyV01yMnVHam1uN3h2MU9WbmVvNTYyRDdOMExiS0Z6MEl6RmhtaHg4MGZpTE5h?oc=5)
+
+---
+
+### [한국유씨비제약 ‘빔젤릭스’, 건선성 관절염·강직성 척추염 급여 확대](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5)
+
+2026-12-02 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHBTRjdQUGRYeVRfd3Mwa1pQdnVobWhiZHNwOTRubUMwRHQwRjZZZFBpNF9rTUI4Rkt2SzNDdWNMVHdmdDBiMU1lMTFSNWM1YmRQakVyYnJOaXRDUmwzb2hVLWNObllyUk9ZR0pQb3ZKdXl2U2h0TmlXMWZsNDlDcXF3?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE54cmFjR0h3aEtQOU00VUdsMU9hR3A3VW9SSDFlZEgwU2ZBalpiVi1peVZMMi1CY1c1M0JCX1hkUFY2SGlQVGszQ2Z0T1pqZFB6RUp6YXBMVVp0Z3ZELVExZmQyY05tblhRbzZWcg?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9VckpZMkZCZDgzVDloejVFR284VXpLeXh6aXZVeGsyR2NFVWt3OXFCWHotemp1eFFELThLZVV3QUwwRXhBSF9wb3oyS0pRUnlicEQxT2kwU3NHMEdINDVsN1FlQk1DVjgxTXR3?oc=5)
+
+---
+
+### [80대 백발 할머니 된 김유정, AI 아닌 특수분장..주름→검버섯까지 표현](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WanhSOHdud1p3SnB2NkotZHRtVHZtdVN0NkhGYUk3dVhZb0JQeHJPTDVOWHk0akFhcjdXa2pPdGdfWkxMSkgwams3NHNwd29pUERwOTZ0dnU3Q2J2c0Y3NDBOdGpITVFWYXc1d0lFc1B4blk?oc=5)
+
+2026-11-30 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L3)</span>
+
+출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WanhSOHdud1p3SnB2NkotZHRtVHZtdVN0NkhGYUk3dVhZb0JQeHJPTDVOWHk0akFhcjdXa2pPdGdfWkxMSkgwams3NHNwd29pUERwOTZ0dnU3Q2J2c0Y3NDBOdGpITVFWYXc1d0lFc1B4blk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

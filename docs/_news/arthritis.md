@@ -3,9 +3,9 @@ layout: default
 title: "관절염 (arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 29개."
+description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 29개."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # 관절염 (arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="관절염 (arthritis) 관련 뉴스는 무엇인가요?">
-<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 29개입니다.
+<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 29개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -56,7 +56,39 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (5건)
+
+### [빔젤릭스, 건선성 관절염·강직성 척추염 건강보험 급여 확대](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
+
+2026-12-03
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
+
+---
+
+### [빔젤릭스, 건선성 관절염 및 강직성 척추염 치료까지 급여 확대](https://news.google.com/rss/articles/CBMickFVX3lxTE1lc3JsYUFHTWJGM1J0N183SjdLNXlDWXpwQW1qMkozdzNIYWFQVHo4RS1sS1lvbGxTY2IzYmVUN19QbXV6VDM5eEtVd0pULWU2OUFxZDJOUlNEaTlhV0dQRGQyY3FZTHJCTlRpdzNFVjNRQQ?oc=5)
+
+2026-12-02
+
+출처: [의협신문](https://news.google.com/rss/articles/CBMickFVX3lxTE1lc3JsYUFHTWJGM1J0N183SjdLNXlDWXpwQW1qMkozdzNIYWFQVHo4RS1sS1lvbGxTY2IzYmVUN19QbXV6VDM5eEtVd0pULWU2OUFxZDJOUlNEaTlhV0dQRGQyY3FZTHJCTlRpdzNFVjNRQQ?oc=5) · [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5pcWZvMHFPSkpDY09jMEtyV01yMnVHam1uN3h2MU9WbmVvNTYyRDdOMExiS0Z6MEl6RmhtaHg4MGZpTE5h?oc=5)
+
+---
+
+### [한국유씨비제약 ‘빔젤릭스’, 건선성 관절염·강직성 척추염 급여 확대](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5)
+
+2026-12-02
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHBTRjdQUGRYeVRfd3Mwa1pQdnVobWhiZHNwOTRubUMwRHQwRjZZZFBpNF9rTUI4Rkt2SzNDdWNMVHdmdDBiMU1lMTFSNWM1YmRQakVyYnJOaXRDUmwzb2hVLWNObllyUk9ZR0pQb3ZKdXl2U2h0TmlXMWZsNDlDcXF3?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE54cmFjR0h3aEtQOU00VUdsMU9hR3A3VW9SSDFlZEgwU2ZBalpiVi1peVZMMi1CY1c1M0JCX1hkUFY2SGlQVGszQ2Z0T1pqZFB6RUp6YXBMVVp0Z3ZELVExZmQyY05tblhRbzZWcg?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9VckpZMkZCZDgzVDloejVFR284VXpLeXh6aXZVeGsyR2NFVWt3OXFCWHotemp1eFFELThLZVV3QUwwRXhBSF9wb3oyS0pRUnlicEQxT2kwU3NHMEdINDVsN1FlQk1DVjgxTXR3?oc=5)
+
+---
+
+### [고양이수의사회, 임상 심화 강의…관절염·내분비질환 치료법 공유](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
+
+2026-12-01
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
+
+---
 
 ### [[의료 연구 브리프] 복합 심장판막수술 최소침습 / 비후성 심근증 환자 유전자 / 관절염 치료제와 콜레스테롤](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
 

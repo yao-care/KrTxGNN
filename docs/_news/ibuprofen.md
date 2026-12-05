@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Ibuprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Ibuprofen 관련 뉴스는 무엇인가요?">
-<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,107 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (18건)
+
+### [[헬스&라이프] “부모에겐 감기, 아이에겐 폐렴”…겨울철 RSV 감염 주의보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdGNwaDFScjJDdl9Xa3B1dk42WGtqZnB2aGZqRFo5aFBnNWdmWU9lSks0Tl9fUUdmUXhvZlJXRUJZNEh3YWtQS2VxV1VDWlNGckY4eUNUTVdwM1lIYU9UZEVrVVc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [디지털데일리](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdGNwaDFScjJDdl9Xa3B1dk42WGtqZnB2aGZqRFo5aFBnNWdmWU9lSks0Tl9fUUdmUXhvZlJXRUJZNEh3YWtQS2VxV1VDWlNGckY4eUNUTVdwM1lIYU9UZEVrVVc?oc=5)
+
+---
+
+### [키보드로 더 착착 감기는 태그 전투, '아스트라에 오라티오'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQ1RVZEdUZmJwZWY2NWJGd1BCNUtyNGlFckR6S3pacDB4RERmT19VMVVRS1JweXNYTXl1cUlYU0ZrTXNuRGJhSUpZOGU0MkNkVGJwdU1kTTg2TUtwanc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [인벤](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQ1RVZEdUZmJwZWY2NWJGd1BCNUtyNGlFckR6S3pacDB4RERmT19VMVVRS1JweXNYTXl1cUlYU0ZrTXNuRGJhSUpZOGU0MkNkVGJwdU1kTTg2TUtwanc?oc=5)
+
+---
+
+### [DXMON社区帖子 - 감기조심🤧😇 - HEE](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4YURwYkNHTGpTM3N0cjRldEFqNTU1YXRtaV9TZVo4VEJ4V0gwRG43VHhhLUdtRnBraklvRHBvQXRfM1JlQ2ZaVk95RmpqdVhPRGNrOFdzTVE5V0s0NkF2NUNn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [Weverse](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4YURwYkNHTGpTM3N0cjRldEFqNTU1YXRtaV9TZVo4VEJ4V0gwRG43VHhhLUdtRnBraklvRHBvQXRfM1JlQ2ZaVk95RmpqdVhPRGNrOFdzTVE5V0s0NkF2NUNn?oc=5)
+
+---
+
+### [감기·독감만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어난 감염병](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rcno2REZlM19RYng4SmE0a0Z1YUdfNmYtTWozbEZWWWhsUi14cU1QN2dwZTh1RHhhd0wtejhaY3dIRXV5WnZwc1FiTHlwWDZCMk5yTEJR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [위키트리](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rcno2REZlM19RYng4SmE0a0Z1YUdfNmYtTWozbEZWWWhsUi14cU1QN2dwZTh1RHhhd0wtejhaY3dIRXV5WnZwc1FiTHlwWDZCMk5yTEJR?oc=5)
+
+---
+
+### [JUSTBコミュニティの投稿 - 요즘 감기가 유행이니 옷을 따뜻하게 입고 답답하더라도 마스크 챙겨서 꼭 써요 - DY](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xVWFGNDhUTExodWdyaGFxUzV3TlJLVmh3cmpWX2hmWUlFb3duSUgyWDdQZW5EamFjVlVsbWM2QzZQem51TEN2S3RzdTZJaUJMOTRLMW81Y3g4dGY0MGc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [Weverse](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xVWFGNDhUTExodWdyaGFxUzV3TlJLVmh3cmpWX2hmWUlFb3duSUgyWDdQZW5EamFjVlVsbWM2QzZQem51TEN2S3RzdTZJaUJMOTRLMW81Y3g4dGY0MGc?oc=5)
+
+---
+
+### [JUSTB社区帖子 - 요즘 감기가 유행이니 옷을 따뜻하게 입고 답답하더라](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aRXdKX2R0cktidUpVTWVJSmJ3ZjhtTGw5Z3pwZ3lSa3dTbzFzVVBpQnBVYVVKaWF3M25jVklfbmJodzRXTG1HVUcxRmRXejNHbGQxQk1fcVBIbm4tbnVPTWdR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [Weverse](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aRXdKX2R0cktidUpVTWVJSmJ3ZjhtTGw5Z3pwZ3lSa3dTbzFzVVBpQnBVYVVKaWF3M25jVklfbmJodzRXTG1HVUcxRmRXejNHbGQxQk1fcVBIbm4tbnVPTWdR?oc=5)
+
+---
+
+### [착착 감기는 연계기… 엔씨 ‘아스오라’ PC 버전 직접 해보니](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tYzR0elZwWEJaV3l4YXJJRVhFVnZQdVFxWFE1cVdWNXRRTkw4QjAwUUtNT0NiREl1c2VKanI4SDdUN0c4M25ydlBVelk5RURrSmFPYmV1cmc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [국민일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tYzR0elZwWEJaV3l4YXJJRVhFVnZQdVFxWFE1cVdWNXRRTkw4QjAwUUtNT0NiREl1c2VKanI4SDdUN0c4M25ydlBVelk5RURrSmFPYmV1cmc?oc=5)
+
+---
+
+### [경남장애인체육회, 교육감기 장애학생체육대회 평가…더 나은 체육환경 조성](https://news.google.com/rss/articles/CBMic0FVX3lxTE50ZVViQUJkNWpNYlJEX0dTOFZaVzBTY3JVOFJscXR4eDNzT19tZXFvb3lLeHFPRjJoVUVuOTVFcXBOUmVhYlF1cGViaEJfT2ZILW5WaFA5MWt4eEhjanRsamdpemxaZFAtMXR4ZEVEM18wUFk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE50ZVViQUJkNWpNYlJEX0dTOFZaVzBTY3JVOFJscXR4eDNzT19tZXFvb3lLeHFPRjJoVUVuOTVFcXBOUmVhYlF1cGViaEJfT2ZILW5WaFA5MWt4eEhjanRsamdpemxaZFAtMXR4ZEVEM18wUFk?oc=5)
+
+---
+
+### ['비서진' 화사 "짝사랑 앞 수줍은 성격, 최대 플러팅=머리 감기"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE51SUctSTRTdXdJenk1SkdmUnFsdU1MZFM3dkxOdEZPWFhjT0xpbW1qVGY3dnpTQlkxUlZLTVVpS0xvSDFubHFCRW1WQUEyaE0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [조이뉴스24](https://news.google.com/rss/articles/CBMiT0FVX3lxTE51SUctSTRTdXdJenk1SkdmUnFsdU1MZFM3dkxOdEZPWFhjT0xpbW1qVGY3dnpTQlkxUlZLTVVpS0xvSDFubHFCRW1WQUEyaE0?oc=5)
+
+---
+
+### [경남장애인체육회, 교육감기 장애학생체육대회 평가회의 개최](https://news.google.com/rss/articles/CBMic0FVX3lxTE51VzRnU1BYSXFBanl3UXBrUkVsMHZJN3lDZktpZy1fN1VpbkVLLXNoQWVDX0ZLUms2UUNIOGI5RHZHRGhGLXVrVlpSaXFLd3pYM2pIbzlocTJGT1ZfV3dvd2FJWW0yZXF0YUlZX2lNa0gyd3M?oc=5)
+
+2026-12-04 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [배리어프리뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE51VzRnU1BYSXFBanl3UXBrUkVsMHZJN3lDZktpZy1fN1VpbkVLLXNoQWVDX0ZLUms2UUNIOGI5RHZHRGhGLXVrVlpSaXFLd3pYM2pIbzlocTJGT1ZfV3dvd2FJWW0yZXF0YUlZX2lNa0gyd3M?oc=5)
+
+---
 
 ### [독감≠일반감기, 이런 증상 나타나면 버티지 말아야--건강](https://news.google.com/rss/articles/CBMibkFVX3lxTE8yQ0xYMWIwejRnMGJNS0VyTHFvX2hyVWl2MzB6b1lSLVNkY3ZqN29JUzJCZmxwdTlQZFIzZ1o3cUZSTHVGVkQtWGRvUFNPeHN5LXJYVDlUOXZLaG1wYkNjeXFKTDJsbFZYbGJhSGFn?oc=5)
 
@@ -51,6 +151,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [빔젤릭스, 건선성 관절염·강직성 척추염 건강보험 급여 확대](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
+
+2026-12-03 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
+
+---
+
 ### [때이른 독감에 약국 북적…고열·목 통증 호소 환자 늘어](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IdGtlUEhOX0NFVXIzNFUtcFFGc0Y5TUhPbV9qWGIzbUxyaURjcFdqRzlwc0tYYVlsWnNaM3pIdmdPRWctN09wLTV5ejVCYldVcVE5VDZVcFRUYWlaa0U4SXln?oc=5)
 
 2026-12-03 <span class="news-indication-tag">감기</span>
@@ -58,6 +168,36 @@ last_modified_at: 2026-12-04
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IdGtlUEhOX0NFVXIzNFUtcFFGc0Y5TUhPbV9qWGIzbUxyaURjcFdqRzlwc0tYYVlsWnNaM3pIdmdPRWctN09wLTV5ejVCYldVcVE5VDZVcFRUYWlaa0U4SXln?oc=5)
+
+---
+
+### [빔젤릭스, 건선성 관절염 및 강직성 척추염 치료까지 급여 확대](https://news.google.com/rss/articles/CBMickFVX3lxTE1lc3JsYUFHTWJGM1J0N183SjdLNXlDWXpwQW1qMkozdzNIYWFQVHo4RS1sS1lvbGxTY2IzYmVUN19QbXV6VDM5eEtVd0pULWU2OUFxZDJOUlNEaTlhV0dQRGQyY3FZTHJCTlRpdzNFVjNRQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [의협신문](https://news.google.com/rss/articles/CBMickFVX3lxTE1lc3JsYUFHTWJGM1J0N183SjdLNXlDWXpwQW1qMkozdzNIYWFQVHo4RS1sS1lvbGxTY2IzYmVUN19QbXV6VDM5eEtVd0pULWU2OUFxZDJOUlNEaTlhV0dQRGQyY3FZTHJCTlRpdzNFVjNRQQ?oc=5) · [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5pcWZvMHFPSkpDY09jMEtyV01yMnVHam1uN3h2MU9WbmVvNTYyRDdOMExiS0Z6MEl6RmhtaHg4MGZpTE5h?oc=5)
+
+---
+
+### [한국유씨비제약 ‘빔젤릭스’, 건선성 관절염·강직성 척추염 급여 확대](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5)
+
+2026-12-02 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHBTRjdQUGRYeVRfd3Mwa1pQdnVobWhiZHNwOTRubUMwRHQwRjZZZFBpNF9rTUI4Rkt2SzNDdWNMVHdmdDBiMU1lMTFSNWM1YmRQakVyYnJOaXRDUmwzb2hVLWNObllyUk9ZR0pQb3ZKdXl2U2h0TmlXMWZsNDlDcXF3?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE54cmFjR0h3aEtQOU00VUdsMU9hR3A3VW9SSDFlZEgwU2ZBalpiVi1peVZMMi1CY1c1M0JCX1hkUFY2SGlQVGszQ2Z0T1pqZFB6RUp6YXBMVVp0Z3ZELVExZmQyY05tblhRbzZWcg?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9VckpZMkZCZDgzVDloejVFR284VXpLeXh6aXZVeGsyR2NFVWt3OXFCWHotemp1eFFELThLZVV3QUwwRXhBSF9wb3oyS0pRUnlicEQxT2kwU3NHMEdINDVsN1FlQk1DVjgxTXR3?oc=5)
+
+---
+
+### [고양이수의사회, 임상 심화 강의…관절염·내분비질환 치료법 공유](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
 
 ---
 

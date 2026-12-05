@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pregabalin 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Pregabalin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Pregabalin 관련 뉴스는 무엇인가요?">
-<strong>Pregabalin</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Pregabalin</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (4건)
+
+### [[전문의 칼럼] “어깨가 아파 팔을 들기 힘들다면?”... 단순 근육통 아닌 석회성건염 의심](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNFBxZS1CNUZHN3BkYWU5a2VaQmhfeWtxOVNBVllmMjR5Nk5teGRITGEwOXh0RnptUTJ3ZlBkQVdSZ2tnVWRGQ2pfcTJvWXc1TFQzSVU2NFNnSGNrMEVrTzV2c3NzS19temhMdWs1Z1Ffc3N1amdwbGFoZGxHZ1J0ZA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">건염</span>
+
+<span class="news-basis">연결 근거: “건염” → 예측 적응증 ‘건염 (tendinitis)’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNFBxZS1CNUZHN3BkYWU5a2VaQmhfeWtxOVNBVllmMjR5Nk5teGRITGEwOXh0RnptUTJ3ZlBkQVdSZ2tnVWRGQ2pfcTJvWXc1TFQzSVU2NFNnSGNrMEVrTzV2c3NzS19temhMdWs1Z1Ffc3N1amdwbGFoZGxHZ1J0ZA?oc=5)
+
+---
+
+### ['팔꿈치 건염' 이재우, 돌아와도 선발 준비한다](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rRWtYejRFdGplWE95UHFYa0JMMWtZRFdQUnF2dEhQV055c21YV09fQWF5NGd6QUtVRmI2QXlJMlR1TXZiaXUtSFZhTUJqbEFPVm9vcw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">건염</span>
+
+<span class="news-basis">연결 근거: “건염” → 예측 적응증 ‘건염 (tendinitis)’ (L5)</span>
+
+출처: [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rRWtYejRFdGplWE95UHFYa0JMMWtZRFdQUnF2dEhQV055c21YV09fQWF5NGd6QUtVRmI2QXlJMlR1TXZiaXUtSFZhTUJqbEFPVm9vcw?oc=5)
+
+---
 
 ### [[산업ESG]환인제약, 뇌전증치료제 프리렙톨® 캡슐 50mg 발매 - 스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
 

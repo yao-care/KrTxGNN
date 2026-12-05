@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Mercaptopurine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Mercaptopurine 관련 뉴스
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-04
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]](https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
+
+출처: [www.twig24.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5)
+
+---
+
+### [‘디지털 금’이 녹는다… AI發 암호해독 공포](https://news.google.com/rss/articles/CBMidkFVX3lxTE1UdDNhZmZYRjZOaU1VUk84RWllX2FPRDYtQmwxQ3JmNHE5TGJEek9yZ2VpUjVsQng0Nml2NG80a2JBTmJjYjhuWE96MV9QQnJwM21ndzAxWHI1akkxRzh5Y3B2Z1JSQlpPb1pDS0J1Y0paa2FhNFHSAWZBVV95cUxQeHlOZ3lUVmxieWcySWJUNnZlcUxoNEYyYWoydC04cV9Oc2N4NEdKNFBCY0g4bk1ESEY3b09MWnJFZmhWZm1tRHVQQllWY1JZYWYtOG8ta2V0RUpqYmtnMGZBeG1TU3c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE1UdDNhZmZYRjZOaU1VUk84RWllX2FPRDYtQmwxQ3JmNHE5TGJEek9yZ2VpUjVsQng0Nml2NG80a2JBTmJjYjhuWE96MV9QQnJwM21ndzAxWHI1akkxRzh5Y3B2Z1JSQlpPb1pDS0J1Y0paa2FhNFHSAWZBVV95cUxQeHlOZ3lUVmxieWcySWJUNnZlcUxoNEYyYWoydC04cV9Oc2N4NEdKNFBCY0g4bk1ESEY3b09MWnJFZmhWZm1tRHVQQllWY1JZYWYtOG8ta2V0RUpqYmtnMGZBeG1TU3c?oc=5)
+
+---
 
 ### [젊은 암 환자 폭증한 이유…"암 키우는 최악의 행동은"](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PVjk0b01ZSU12ZklQSWZDbERUazJTTUNJUVYyZnNydlpWY1ozTl80MlA1eFRkMEdJMHVkamltSXB0QmRZUHdqODdfTQ?oc=5)
 
@@ -139,6 +159,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
 
 출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DUU84U0s5NVZWaUlPaG83cXZoVjZGc09PUEJ3Z0VlVnZoNWN6LUR3NE1jRkt0U2hMZXU4aXNId0xUejhCeklxNDNfMUFKM3NDMGFNMmZvalJqTzA?oc=5)
+
+---
+
+### [폐암 조기 진단 가능성 열렸다… ‘호흡’으로 암 찾는 시대](https://news.google.com/rss/articles/CBMif0FVX3lxTE01NVN6SU03Mm9wZmRHSHBmVEFlcVNKM0puTm5vOGlhQVpnWlNyYVNkZXliRDR4bGJzRU9uOEpMSkVoaEJ0VDlIQmhGVGxtVkpvYTBhb3ZidlZuNWRYc0VGVUhlRXQ2ZWdKdEtiRFVtRlVBdUM3TXJvNjR6alRDcVk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE01NVN6SU03Mm9wZmRHSHBmVEFlcVNKM0puTm5vOGlhQVpnWlNyYVNkZXliRDR4bGJzRU9uOEpMSkVoaEJ0VDlIQmhGVGxtVkpvYTBhb3ZidlZuNWRYc0VGVUhlRXQ2ZWdKdEtiRFVtRlVBdUM3TXJvNjR6alRDcVk?oc=5)
 
 ---
 
@@ -372,6 +402,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [암호 해독 우려 확산에 "블록체인 보안 강화 경로 살펴야"](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBreW9lcE9CR1oxVnBSaVg5NHFLNkVHNGIwSzBhMHMxOTRVc0U4NDdlRldVdDU3SWZWdlg5Mjcxcm11Zk02LUlxa3VRVXBheXR4UE9kYk1sV0hfajVvd3dBeGpLdnQwZ9IBZkFVX3lxTFBreW9lcE9CR1oxVnBSaVg5NHFLNkVHNGIwSzBhMHMxOTRVc0U4NDdlRldVdDU3SWZWdlg5Mjcxcm11Zk02LUlxa3VRVXBheXR4UE9kYk1sV0hfajVvd3dBeGpLdnQwZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
+
+출처: [토큰포스트](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBreW9lcE9CR1oxVnBSaVg5NHFLNkVHNGIwSzBhMHMxOTRVc0U4NDdlRldVdDU3SWZWdlg5Mjcxcm11Zk02LUlxa3VRVXBheXR4UE9kYk1sV0hfajVvd3dBeGpLdnQwZ9IBZkFVX3lxTFBreW9lcE9CR1oxVnBSaVg5NHFLNkVHNGIwSzBhMHMxOTRVc0U4NDdlRldVdDU3SWZWdlg5Mjcxcm11Zk02LUlxa3VRVXBheXR4UE9kYk1sV0hfajVvd3dBeGpLdnQwZw?oc=5)
+
+---
+
 ### [“자궁내막암 위험, 무섭게 높아졌다”… 여성은 피해야 할 ‘최악의 행동’](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5hcGlrR280bTJKdmd5djBmY2g0ckNLLTFVejVYTHVKNnViODk3QjR0VkxXZlM3ZXVOX19OXzF3eXRCdw?oc=5)
 
 2026-12-02 <span class="news-indication-tag">암</span>
@@ -379,6 +419,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5hcGlrR280bTJKdmd5djBmY2g0ckNLLTFVejVYTHVKNnViODk3QjR0VkxXZlM3ZXVOX19OXzF3eXRCdw?oc=5)
+
+---
+
+### [중앙보훈병원 서제현 전문의, 녹내장학회 ‘연암학술상’](https://news.google.com/rss/articles/CBMiREFVX3lxTE9sN05wMF9mMDB4a1hEUWFzVVhwX3ZMNXA4cHpPOWs3MldGN3Fjb0xFTjJuTDVSMGRlS0VHQVFnUGltYURC?oc=5)
+
+2026-12-02 <span class="news-indication-tag">암</span> <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE9sN05wMF9mMDB4a1hEUWFzVVhwX3ZMNXA4cHpPOWs3MldGN3Fjb0xFTjJuTDVSMGRlS0VHQVFnUGltYURC?oc=5) · [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE1jbnpQZTFpMmJMUVEzQU9SREpjY1I4bC1lclhZZjhBUTB0NHRLNmJScHZkWGhsZVVJSmRzV0VNWW92ak84ODY1eFBJWjFoN29iQUhzLWhtQmx4ckJ4MTBYTlloblZ4UzVHcUpXdU13?oc=5)
 
 ---
 
@@ -399,6 +449,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
 
 출처: [Laodong.vn](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYVZmcTIzc3hGbkYwbXhVSzh3NklGMWVWUnEtYnpUQjBNeHBsUzgyRUZ3ZUxValpET2dVZ0VhektseWtrdTR0TVlvc09sQk95Rk1fWDJHaHRjYW5vUEF2S3RBM2IxZmRDTDNGa3ZGZ0k1LTE1NzJSRUJuQlB2SU1JWHhhZEdTMmR5b3JBaVBPOE94dV9tbjZ3TGRyc045RWtINjNydVNLMklhQk12NHZCc2RiUGhuaV9jVkdnTUlBZ0JhNUxXWmFYeUx1cw?oc=5)
+
+---
+
+### [중앙보훈병원 서제현 전문의, 한국녹내장학회 연암학술상 수상 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TZ3JsTU9EZXRTY3BGN2NfdjVUcVVPbFJWelhodlozZ0dJdnpIbUtkV0pkbjcxQ1h0andGWDVYTzNtc3BaUXJiUlFESGpCRmVVYS0xRQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">암</span> <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TZ3JsTU9EZXRTY3BGN2NfdjVUcVVPbFJWelhodlozZ0dJdnpIbUtkV0pkbjcxQ1h0andGWDVYTzNtc3BaUXJiUlFESGpCRmVVYS0xRQ?oc=5)
 
 ---
 
@@ -442,6 +502,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [유한양행, ‘포스트 렉라자’ 열공…항암ㆍ면역서 연타석 홈런 기대](https://news.google.com/rss/articles/CBMickFVX3lxTFBMSWtmSVpsZDVLc0hRbHdLWE1fSW8wR1dIaFVEcmhCaFlOWHhqLWZoWWJMNHJMM3lWajhDc1NfbldoWlUtTEZORU43Uzd5T3YwZ1Z4VGpULTI0QWVybTF3cU9nNnE1RmpzVk5jeU5MQlk2QdIBdkFVX3lxTFB1SUVldks5YlJnQmxKOWZ1YlZYUW1rSEp5eEtCUGxlQzE5UHlJR0toYjNMU05tQzNjOG9uNURneDVsOHJVbjFydjB1dm5DMDVGeVZkcEF4WkN6alByTERmY1dZR3BEMzBaZDVsa1c3b1pIV25zcUE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">항암</span>
+
+<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBMSWtmSVpsZDVLc0hRbHdLWE1fSW8wR1dIaFVEcmhCaFlOWHhqLWZoWWJMNHJMM3lWajhDc1NfbldoWlUtTEZORU43Uzd5T3YwZ1Z4VGpULTI0QWVybTF3cU9nNnE1RmpzVk5jeU5MQlk2QdIBdkFVX3lxTFB1SUVldks5YlJnQmxKOWZ1YlZYUW1rSEp5eEtCUGxlQzE5UHlJR0toYjNMU05tQzNjOG9uNURneDVsOHJVbjFydjB1dm5DMDVGeVZkcEF4WkN6alByTERmY1dZR3BEMzBaZDVsa1c3b1pIV25zcUE?oc=5)
+
+---
+
 ### [대장암 생존율을 높이는 운동 코칭, 일상 진료의 표준이 될 수 있을까](https://news.google.com/rss/articles/CBMijwFBVV95cUxQejhYcGFXZE1WenlNSUN0WERKVE5zampHamw3SklNUWcwR3ZhWUJRRVEyUG0tN0NEblEwckFkWnpXVHFkMFNqcnFvRUdrbk12WjVsRE9tSS00dXBjYzhjSTJKMnZ0VFZCNlRzVGF4dWZ1cl84d0dSSlFWdGpmLTJQeDBZYnVfZjU3UGNZa05wRQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">암</span>
@@ -469,76 +539,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
 
 출처: [OhmyNews](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fVTZXZFdscTZ5TUFicXF6MUVOc1E4Tlh6enVPTFJ1WTA4Q1hYay1YWEdnWS0zUTJZaGYwV1dYckRXUFBsX0EyanB3UkY4bHYwbUpJbUUzSm1ZQTFpTnhYYVltR09EbFJVeElRY0NBZXA3djh6cFNR0gF0QVVfeXFMUHJzVUpxOWlOdkRFNWNvWDdWb0ZLS0FhN2ZwSC1LQW0zNWpBLUJfRXg0czcxbjhJNWNQcWVCWU1sMlB6d1h4VXFUQkt2MVF4NUhndlVhYkppYkp4RWo0Ulc2d0tNclVRakV5SFg5azVGN3dJWDg?oc=5)
-
----
-
-### [에스엔바이오, 특례상장 도전…"美 패스트트랙 폐암치료제 2상 단계"](https://news.google.com/rss/articles/CBMiakFVX3lxTFBUNXZnWUx1cENQdW5EZm9oYUFPeFZYVXZyWDItNXJaTWVqZzZRaUptaHZmaFo4QkVTTU12SDljdGxpdXRwQk5WNkNUOEdLQk9MNWZ2cnU5TFd4eUZtVzUxRk9td29veVowSmfSAW9BVV95cUxQWG5GMTk5X2tkTVZZR3JNU1BjSHBFRTdVN19fcmlYZU1aR3dvNmhDRTItWXlLUnA0eVgzaXJTWXI4SmxOMWtMb09WenhPblVMLXp2X0J3UW1RRkEwOVkxWFl2NG5IMWl5RjkzaC1wZmM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
-
-출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTFBUNXZnWUx1cENQdW5EZm9oYUFPeFZYVXZyWDItNXJaTWVqZzZRaUptaHZmaFo4QkVTTU12SDljdGxpdXRwQk5WNkNUOEdLQk9MNWZ2cnU5TFd4eUZtVzUxRk9td29veVowSmfSAW9BVV95cUxQWG5GMTk5X2tkTVZZR3JNU1BjSHBFRTdVN19fcmlYZU1aR3dvNmhDRTItWXlLUnA0eVgzaXJTWXI4SmxOMWtMb09WenhPblVMLXp2X0J3UW1RRkEwOVkxWFl2NG5IMWl5RjkzaC1wZmM?oc=5)
-
----
-
-### [에스엔바이오, 특례상장 도전…"美 패스트트랙 폐암치료제 2상 단계"](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYbkYxOTlfa2RNVllHck1TUGNIcEVFN1U3X19yaVhlTVpHd282aENFMi1ZeUtScDR5WDNpclNZcjhKbE4xa0xvT1Z6eE9uVUwtenZfQndRbVFGQTA5WTFYWXY0bkgxaXlGOTNoLXBmY9IBb0FVX3lxTFBYbkYxOTlfa2RNVllHck1TUGNIcEVFN1U3X19yaVhlTVpHd282aENFMi1ZeUtScDR5WDNpclNZcjhKbE4xa0xvT1Z6eE9uVUwtenZfQndRbVFGQTA5WTFYWXY0bkgxaXlGOTNoLXBmYw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
-
-출처: [머니투데이](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYbkYxOTlfa2RNVllHck1TUGNIcEVFN1U3X19yaVhlTVpHd282aENFMi1ZeUtScDR5WDNpclNZcjhKbE4xa0xvT1Z6eE9uVUwtenZfQndRbVFGQTA5WTFYWXY0bkgxaXlGOTNoLXBmY9IBb0FVX3lxTFBYbkYxOTlfa2RNVllHck1TUGNIcEVFN1U3X19yaVhlTVpHd282aENFMi1ZeUtScDR5WDNpclNZcjhKbE4xa0xvT1Z6eE9uVUwtenZfQndRbVFGQTA5WTFYWXY0bkgxaXlGOTNoLXBmYw?oc=5)
-
----
-
-### [서밋, ‘이보네시맙’ 폐암 3상서 키트루다 대비 PFS 개선](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNd01jUl9LUUpZZFluU1prbUV5S3ozamItY1gydXFrbURCMUZXMUdvb1lJWnpCQkdhTzhKTHF6ZjJoamo0dmlGazh3dUt3WElmYW1BcFRMRWlnYi1VNm53QXRiQlpXX09R?oc=5)
-
-2026-12-01 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNd01jUl9LUUpZZFluU1prbUV5S3ozamItY1gydXFrbURCMUZXMUdvb1lJWnpCQkdhTzhKTHF6ZjJoamo0dmlGazh3dUt3WElmYW1BcFRMRWlnYi1VNm53QXRiQlpXX09R?oc=5)
-
----
-
-### [성빈센트병원, 12월4일 제8회 암병원 심포지엄 개최](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiNVZ1NUpWYU9XZGFHakdRb1dkd0dqRW1ncjhUWDFFVVVjM2JFOTlMTnpWbU5nSEhjQ0VLTmtuREgzeDdrdzFUbjZEa3lQWUV1ZHdJMzNMOVc2OTJYLVBqR1M3OVNoazdqenZpSzh3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
-
-출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiNVZ1NUpWYU9XZGFHakdRb1dkd0dqRW1ncjhUWDFFVVVjM2JFOTlMTnpWbU5nSEhjQ0VLTmtuREgzeDdrdzFUbjZEa3lQWUV1ZHdJMzNMOVc2OTJYLVBqR1M3OVNoazdqenZpSzh3?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeGZfX0d4Nmw0ZUMxMXJHOFQ1b1hBbGxKQU5wYW0ydjRaX19wM1JnU0ZmMWVQbjVyc0FDUk5ES25fdlFiOHVLLUYwd2FQU1NRNmNDcnJJX1B3eXQ2YlItREcyNmtONHJBSHVj?oc=5)
-
----
-
-### [미용실서 발견한 목 뒤의 수상한 점…피부암 조기 진단 사연 - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qZUlETXhfTkEwR2tCVHhhSmt4ci01N0V1VWI2bGVoWlpHRl81OXNrY3YybmxuQmtDb3dPRzlJN3hPU2J1R294OHRtWTl0aHNFVWpiV3R4aW1oc1pyVmNZSUF4UE8?oc=5)
-
-2026-11-30 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
-
-출처: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qZUlETXhfTkEwR2tCVHhhSmt4ci01N0V1VWI2bGVoWlpHRl81OXNrY3YybmxuQmtDb3dPRzlJN3hPU2J1R294OHRtWTl0aHNFVWpiV3R4aW1oc1pyVmNZSUF4UE8?oc=5)
-
----
-
-### [머리 열지 않고 뇌종양 치료… 단국대병원, ZAP-X 방사선 뇌수술 300례 돌파](https://news.google.com/rss/articles/CBMia0FVX3lxTE1CekVnSnlHRHA4R05BZm1QTk13V0JCTV9UcUp6UFAtb0gyN2Zhcm9yWnFmeGJlVWFHWEFzT2hRZzZDc01ob0pJR19iQ2tYTFNWeWNZcnYzUE1zbUJOVEh4T0huVUo2SjR3Y01B?oc=5)
-
-2026-11-30 <span class="news-indication-tag">종양</span>
-
-<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
-
-출처: [현대경제](https://news.google.com/rss/articles/CBMia0FVX3lxTE1CekVnSnlHRHA4R05BZm1QTk13V0JCTV9UcUp6UFAtb0gyN2Zhcm9yWnFmeGJlVWFHWEFzT2hRZzZDc01ob0pJR19iQ2tYTFNWeWNZcnYzUE1zbUJOVEh4T0huVUo2SjR3Y01B?oc=5)
-
----
-
-### [[최신 의료 서적] Cure & Share : 치유와 나눔 Ⅱ / 리듬이 깨지면 암이 자란다 / 질병이 설계한 사회](https://news.google.com/rss/articles/CBMiakFVX3lxTFBKR2NUYUlLUERUSGpBYXBKUEtRN25ZaE12MjlTdTlxT0RRY3FUMVBhN1lOZjg1U0ZFNVVoR2dubUZLaG1FQzFoZVFkM2FudjZiZEVLa2RKTEo2YTZjMzZtNTgzMlBaVy1iNEE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
-
-출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBKR2NUYUlLUERUSGpBYXBKUEtRN25ZaE12MjlTdTlxT0RRY3FUMVBhN1lOZjg1U0ZFNVVoR2dubUZLaG1FQzFoZVFkM2FudjZiZEVLa2RKTEo2YTZjMzZtNTgzMlBaVy1iNEE?oc=5)
 
 ---
 
