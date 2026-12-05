@@ -3,9 +3,9 @@ layout: default
 title: "천식 (asthma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "천식 (asthma) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 19개."
+description: "천식 (asthma) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 19개."
 permalink: /news/asthma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # 천식 (asthma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="천식 (asthma) 관련 뉴스는 무엇인가요?">
-<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 19개입니다.
+<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 19개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [전문가들은 중증 천식 치료를 위한 생물학적 제제가 건강 보험 적용 대상이 되기를 기대하고 있다.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVGZEVrTzQ3SHFhWVJOSUV3TGhDb2xHRkZJZHdKSGxjaGhVQUdFV0c2SVZrSDhsdnlMQy1Jajh6YXNtM0RMNF9oWExzZnhQbGRRRWN1TWxKVkxrY2hiREpWNDZDRlg4MmxNQUk5a2REOEdxbmJ0U2xiTWFzdlJXYjZhSC1XN1p0bElFcXhWVUhsUU9FMmU3S2RwWUhMYVFWRk1FcQ?oc=5)
+
+2026-12-05
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVGZEVrTzQ3SHFhWVJOSUV3TGhDb2xHRkZJZHdKSGxjaGhVQUdFV0c2SVZrSDhsdnlMQy1Jajh6YXNtM0RMNF9oWExzZnhQbGRRRWN1TWxKVkxrY2hiREpWNDZDRlg4MmxNQUk5a2REOEdxbmJ0U2xiTWFzdlJXYjZhSC1XN1p0bElFcXhWVUhsUU9FMmU3S2RwWUhMYVFWRk1FcQ?oc=5)
+
+---
 
 ### [포항 구정초, 아토피·천식 예방관리 우수학교 선정](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVUxpSWRiNGJIUVNTc1oxdGxveWt6bGRQWTVqaXRVUW40X0hOSl80eWtsY1c0UUdkRmQ0SjFjT1UwMmd4S3FzVklqOEhlYnVyZmE2OUZOdnVya0VQWUZGcl9KQkgtZDlzR2c?oc=5)
 

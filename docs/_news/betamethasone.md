@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Betamethasone 관련 뉴스는 무엇인가요?">
-<strong>Betamethasone</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Betamethasone</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/betamethasone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (11건)
 
 ### [건선 치료 후보 나노입자…코엔자임 Q10 피부 잔류량 최대 7.56배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pRHpJNE82akR0YV9iZmt1UnlkVkUtXy01bFFrQ3IyT3hhckNHcFFEQzZpUWVfQzhuaEs4NHhlaWpXRl9iUlMtVkhCTnRQb21DT0wxb3d0OTJjSDZlVE9XSHpSR0VnVFFOeHNHUA?oc=5)
 
@@ -48,6 +48,26 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pRHpJNE82akR0YV9iZmt1UnlkVkUtXy01bFFrQ3IyT3hhckNHcFFEQzZpUWVfQzhuaEs4NHhlaWpXRl9iUlMtVkhCTnRQb21DT0wxb3d0OTJjSDZlVE9XSHpSR0VnVFFOeHNHUA?oc=5)
+
+---
+
+### [생기한의원 왕십리점, 308nm 엑시머 라이트 ‘아토빛’ 도입…한방 피부질환 통합치료 강화](https://news.google.com/rss/articles/CBMickFVX3lxTFBCaS1mMzJ2R0NmZ1huRTg2bXdpRExoakdCYWpJU18xajlOR0Z1RGI1NlRJZFpkMlpaNG1ILXhrRHd5TWlwT1pDRzRSRVNvSktld3ZBVWJzUDVmbjlOOXdpbFFueXRXMV81YVN2RDNTanVxZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">피부질환</span>
+
+<span class="news-basis">연결 근거: “피부질환” → 기존 적응증</span>
+
+출처: [골프타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTFBCaS1mMzJ2R0NmZ1huRTg2bXdpRExoakdCYWpJU18xajlOR0Z1RGI1NlRJZFpkMlpaNG1ILXhrRHd5TWlwT1pDRzRSRVNvSktld3ZBVWJzUDVmbjlOOXdpbFFueXRXMV81YVN2RDNTanVxZw?oc=5)
+
+---
+
+### [나병은 완전히 사라지지 않았으며, 피부염으로 오인되기 쉽습니다.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
+
+2026-12-03 <span class="news-indication-tag">나병</span> <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
 
 ---
 
@@ -68,6 +88,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
 출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2MEpXVDhWT1c2UEF5OU5xUlIyb21MNkdsUURWTk5xdG5kNXJYbkZUZ1dtUUI4dEl6SnNPd3V4NnRiLXc2VjZFZFVFR01iN2U4Yjl0MlMyMEdDd0oyejhQYkpvM1pncWNHSWlEdTAzdmtMSkXSAXZBVV95cUxPaHFJZEFBSTFTczVGZC1YZmVXZlZ6bk0wVGk2bWt5ZWhZUDAtUmlKbEdsV0gyZ2NfR1Q3bjZDTmlpMVc3eXJoLWF2eGRUb0FlNEQxX1J1cTVpOW5ORVlsbDNXUFNXUmE0a0JfM1lFSFpKODVMd1hn?oc=5)
+
+---
+
+### [건조한 겨울, 건선과 피부건조증 구분이 중요](https://news.google.com/rss/articles/CBMibEFVX3lxTE1XU1hWODdEV01WZTZlTXFKUVpVQWVsZ1FoVW1aemx0dl9RdkRUaEVuVi1UT21nYUNoQ01xdG5wdzVuWW9wLW5kQ1BYeGdDa1U1ZktHSUJGZmNSSHNmcTZ0WDdUR2NORE5SXzdaaQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1XU1hWODdEV01WZTZlTXFKUVpVQWVsZ1FoVW1aemx0dl9RdkRUaEVuVi1UT21nYUNoQ01xdG5wdzVuWW9wLW5kQ1BYeGdDa1U1ZktHSUJGZmNSSHNmcTZ0WDdUR2NORE5SXzdaaQ?oc=5)
 
 ---
 
@@ -98,6 +128,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
+
+---
+
+### [지성 피부염과 건선을 구별하는 몇 가지 방법을 알려드립니다. 간과해서는 안 됩니다](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
+
+2026-12-01 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증; “피부염” → 기존 적응증</span>
+
+출처: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
 
 ---
 

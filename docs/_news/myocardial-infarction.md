@@ -3,9 +3,9 @@ layout: default
 title: "심근경색 (myocardial infarction) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 11개."
+description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 11개."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # 심근경색 (myocardial infarction) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="심근경색 (myocardial infarction) 관련 뉴스는 무엇인가요?">
-<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 11개입니다.
+<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,31 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (9건)
+
+### [독감 걸리면 심근경색 위험 6배…심혈관질환도 주의해야](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
+
+2026-12-05
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
+
+---
+
+### [독감 확진 후 일주일…심근경색 위험 6배 상승 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RRnBiaXhXR01YV0dORmpnUkRlNDE5M0FucHM4WUxmUkJsNF95X3RMZ0I2NHJONjJaSjN1SlpEdjZVS0stMU10U3FMRWJ3RWdaZHFv?oc=5)
+
+2026-12-04
+
+출처: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RRnBiaXhXR01YV0dORmpnUkRlNDE5M0FucHM4WUxmUkJsNF95X3RMZ0I2NHJONjJaSjN1SlpEdjZVS0stMU10U3FMRWJ3RWdaZHFv?oc=5)
+
+---
+
+### [[위클리 건강] 독감이 무서운 또 다른 이유…"심근경색 위험 6배"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxV9IBYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxVw?oc=5)
+
+2026-12-04
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxV9IBYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxVw?oc=5)
+
+---
 
 ### [GSK, ‘싱그릭스’ 심근경색·뇌졸중 예방효과 검증 착수](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DOWRaV05JVGRkV3BvX21wdHVuWHBSMURVOVkwN0puZTNfOUkxVDJEWjh2YXBSbXQ1QVFLQzd0dnpjMXU1VnJ4ZVhqTDVYMW1qLWlTdjdkVk1iUjktRVhhaFFFWGRtc2ZXTnNiXw?oc=5)
 

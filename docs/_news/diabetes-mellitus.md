@@ -3,7 +3,7 @@ layout: default
 title: "당뇨병 (diabetes mellitus) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "당뇨병 (diabetes mellitus) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 19개."
+description: "당뇨병 (diabetes mellitus) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 19개."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="당뇨병 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
-<strong>당뇨병 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 19개입니다.
+<strong>당뇨병 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 19개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (17건)
+
+### [10년간 인슐린 주사를 맞아온 36세 여성은 새로운 유형의 당뇨병 진단을 다시 받았습니다.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
+
+2026-12-05
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
+
+---
+
+### [비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVkxENENGRWI0bUh3aFI1UWNnY3FYZUstQS1QQW15TUd0dG9aXzJ3aDNadUdySjdOZnJDQTJxdENzeml6dUNKYWNCQlRITlQ3czU3WnNERVVRSWhnS0czSXlYTFNycklybEtYd2F2SUx5WDkzRUc3Wi1Rdw?oc=5)
+
+2026-12-04
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVkxENENGRWI0bUh3aFI1UWNnY3FYZUstQS1QQW15TUd0dG9aXzJ3aDNadUdySjdOZnJDQTJxdENzeml6dUNKYWNCQlRITlQ3czU3WnNERVVRSWhnS0czSXlYTFNycklybEtYd2F2SUx5WDkzRUc3Wi1Rdw?oc=5)
+
+---
 
 ### [비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]](https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5)
 
@@ -97,6 +113,14 @@ last_modified_at: 2026-12-05
 2026-12-03
 
 출처: [매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkMUI0c0FDVklfTUcyRzNQaWV5TXFRODM1OUpHQkRtYi04akVybVdDWWswMjE2VHhvQ1dtVTJLNnZabkxmTUtYbzdJdGdvc1RQRkJTeFA1WDI2VFE3LVBpWUdFRi0?oc=5)
+
+---
+
+### [“간식 줄이고 한 걸음 더 걸어라… 10년 뒤 뇌 건강 달라진다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
+
+2026-12-03
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
 
 ---
 

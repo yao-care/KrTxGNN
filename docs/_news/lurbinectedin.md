@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lurbinectedin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Lurbinectedin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Lurbinectedin 관련 뉴스는 무엇인가요?">
-<strong>Lurbinectedin</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Lurbinectedin</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [[ESMO Asia 2026] 타그리소, EGFR 양성 비소세포폐암 영역 확장](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxQU5XcFBYOUFRaHZNdWJrY3BRQjZiRG10Q0cxOFZFa1hES0tuZFppOVh6ODhDd0hvMkNoSGp3bTA2NGdON3VidlczeTlVWVlteDF6a3QwVGF1aUQzZ0dQdklaSUw5R3FO?oc=5)
+
+2026-12-05 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxQU5XcFBYOUFRaHZNdWJrY3BRQjZiRG10Q0cxOFZFa1hES0tuZFppOVh6ODhDd0hvMkNoSGp3bTA2NGdON3VidlczeTlVWVlteDF6a3QwVGF1aUQzZ0dQdklaSUw5R3FO?oc=5)
+
+---
 
 ### [장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계 입증 어렵다고?](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdTJ6WUZ1SWhCNHNDaVFaVm5MeUdGYXJwdTRreTMzcWNZS05hZ21Ta0Q5eWp3MnNybFIxYjl3Y2k2SEFBMkxQcjdCdk5nMlFvam9INkUzMzJOQdIBX0FVX3lxTE5uTmxtNlBTdjlUamtjTzhtR2VLQmpGcEFPdE01eG5GRmxUS0lOcWVBd2w3ZWVaUDI3cW1TeTNaX2Nha2xtX3VRM1RNUmFSU1JRLVZ1Vk9qcHotTXlQSWJj?oc=5)
 

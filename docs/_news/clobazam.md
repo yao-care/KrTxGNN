@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Clobazam 관련 뉴스는 무엇인가요?">
-<strong>Clobazam</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Clobazam</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [근육량 적은 남성, 하지불안증후군 위험 높아…국내 연구진 연관성 확인](https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVnNwZ3ljV0loQWJCVDQ2Qk51YTFYZnNkR3F2TkUwT1BpY3NqVldiRTF5T2VyZEp5SU9ZWmFHNTdFaHNyNEZwcml5ajN0dTRvX0RRR2tLMkFmZWxXWHVUamFWRHhvd1BKWXZwYlM3VnItcElmT0E?oc=5)
+
+2026-12-04 <span class="news-indication-tag">하지불안증후군</span>
+
+<span class="news-basis">연결 근거: “하지불안증후군” → 예측 적응증 ‘하지불안증후군 (restless legs syndrome)’ (L5)</span>
+
+출처: [헬스오](https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVnNwZ3ljV0loQWJCVDQ2Qk51YTFYZnNkR3F2TkUwT1BpY3NqVldiRTF5T2VyZEp5SU9ZWmFHNTdFaHNyNEZwcml5ajN0dTRvX0RRR2tLMkFmZWxXWHVUamFWRHhvd1BKWXZwYlM3VnItcElmT0E?oc=5)
+
+---
 
 ### [불안은 심혈관 질환과 유사한 증상을 유발할 수 있습니다](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGpuWkFodm5EMFZqaFNSeTk5SFhndkNrZzFrbzJ5SGRqaEpCQVdBQ3lRMVRRZ0k3eXBseExDa3R6YjBTSW5BYUd4aTF4Z1FVTm5tbW81UTBPZlhoQXZIbk1PWjVTNjc3Z2NZMmN0Wm9OMmJsVlpPcFlmNTY2SUlEaFMxRVdHYmU5alJHR2txRHFPQVZt?oc=5)
 

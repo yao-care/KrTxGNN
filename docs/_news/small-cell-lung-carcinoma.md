@@ -3,9 +3,9 @@ layout: default
 title: "소세포폐암 (small cell lung carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "소세포폐암 (small cell lung carcinoma) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 14개."
+description: "소세포폐암 (small cell lung carcinoma) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 14개."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # 소세포폐암 (small cell lung carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="소세포폐암 (small cell lung carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>소세포폐암 (small cell lung carcinoma)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 14개입니다.
+<strong>소세포폐암 (small cell lung carcinoma)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 14개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [[ESMO Asia 2026] 타그리소, EGFR 양성 비소세포폐암 영역 확장](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxQU5XcFBYOUFRaHZNdWJrY3BRQjZiRG10Q0cxOFZFa1hES0tuZFppOVh6ODhDd0hvMkNoSGp3bTA2NGdON3VidlczeTlVWVlteDF6a3QwVGF1aUQzZ0dQdklaSUw5R3FO?oc=5)
+
+2026-12-05
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxQU5XcFBYOUFRaHZNdWJrY3BRQjZiRG10Q0cxOFZFa1hES0tuZFppOVh6ODhDd0hvMkNoSGp3bTA2NGdON3VidlczeTlVWVlteDF6a3QwVGF1aUQzZ0dQdklaSUw5R3FO?oc=5)
+
+---
 
 ### [장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계 입증 어렵다고?](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdTJ6WUZ1SWhCNHNDaVFaVm5MeUdGYXJwdTRreTMzcWNZS05hZ21Ta0Q5eWp3MnNybFIxYjl3Y2k2SEFBMkxQcjdCdk5nMlFvam9INkUzMzJOQdIBX0FVX3lxTE5uTmxtNlBTdjlUamtjTzhtR2VLQmpGcEFPdE01eG5GRmxUS0lOcWVBd2w3ZWVaUDI3cW1TeTNaX2Nha2xtX3VRM1RNUmFSU1JRLVZ1Vk9qcHotTXlQSWJj?oc=5)
 

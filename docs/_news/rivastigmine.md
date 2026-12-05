@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Rivastigmine 관련 뉴스는 무엇인가요?">
-<strong>Rivastigmine</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Rivastigmine</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (25건)
 
 ### [알츠하이머병 뇌 모형서 손상받은 신경세포가 T세포 불러…손상 더 커져](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tc2lCakVGZUhsRmkxZ3RzRUJudWlNWHdiVEE2eTVfTXdQV1NPRXBHTVJhLTd3SDU1aVcyMHROajJnWFhOZVNSdUlLQmJUT2dCTlhrcFdxa2NabUJuNGM3anhXMGFueUprVERXTA?oc=5)
 
@@ -65,6 +65,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마시는 건 곤란하다](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyRDFybG1pTDd1M3BldFd6UjlmbHhjbXc0Y1VvTjNLNUlucE9RSkg0bDROTy04MUFBRER3ZDJuUjlEclB3enFpT0RXQWNKOUJYUmJSbnlfWQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [허프포스트코리아](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyRDFybG1pTDd1M3BldFd6UjlmbHhjbXc0Y1VvTjNLNUlucE9RSkg0bDROTy04MUFBRER3ZDJuUjlEclB3enFpT0RXQWNKOUJYUmJSbnlfWQ?oc=5)
+
+---
+
 ### [유전성 파킨슨병의 '에너지 위기'… 신경세포는 ‘비상 연료’ 태워 제 기능 지킨다](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWhNWm56cTFqYmZSV1M2Q2NfdjZTOUhLSEU3cGNDeTJ4bFgyOWNpT3FwaFoyMXJHTGg2UHE3YzZvOGN2NlpUbll2OEpHUlNVZGVaYWI1TjhBY3VWZzN2dkxkN1VVaDZtZEotdl9jYndNcGJ6QlZTUTZKTklJeFVPblhyN05mX2ZwZ3A3Y0ZDdm80ZkNIeGFhUF9veW45eWhHWFFGakhiMzMtV3BkdXdLWEVrZG83SjZK?oc=5)
 
 2026-12-04 <span class="news-indication-tag">파킨슨병</span>
@@ -72,6 +82,36 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
 
 출처: [BRIC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWhNWm56cTFqYmZSV1M2Q2NfdjZTOUhLSEU3cGNDeTJ4bFgyOWNpT3FwaFoyMXJHTGg2UHE3YzZvOGN2NlpUbll2OEpHUlNVZGVaYWI1TjhBY3VWZzN2dkxkN1VVaDZtZEotdl9jYndNcGJ6QlZTUTZKTklJeFVPblhyN05mX2ZwZ3A3Y0ZDdm80ZkNIeGFhUF9veW45eWhHWFFGakhiMzMtV3BkdXdLWEVrZG83SjZK?oc=5)
+
+---
+
+### [파킨슨병 초기 뇌세포, '대체 연료'로 버틴다…DGIST·연세대, 핵심 단백질 규명](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BZVRzN29JLWtkc2lSdkI2UGtib1AtZjdEQ3RfY1hTZklBNzBya2ZrUDI0YXJjajFiamsybzRIRlZNb00yYS0wUlFHcWFLQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BZVRzN29JLWtkc2lSdkI2UGtib1AtZjdEQ3RfY1hTZklBNzBya2ZrUDI0YXJjajFiamsybzRIRlZNb00yYS0wUlFHcWFLQQ?oc=5)
+
+---
+
+### [뇌졸중 후 치매 발생률은 줄었지만 대조군의 2배 수준 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zb1d3UFRBYWMzNl8xS1R0TW1fdjd3UTBURWh4OWhjRGpsZzZlS3BNS0MweFNYV2RSUnZTREZYMnVCdWpjbDVvcVBZU3BNQkVGN2RVQVd0cElTX18tRUFKaUlYTktXblk0RTFzYll3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zb1d3UFRBYWMzNl8xS1R0TW1fdjd3UTBURWh4OWhjRGpsZzZlS3BNS0MweFNYV2RSUnZTREZYMnVCdWpjbDVvcVBZU3BNQkVGN2RVQVd0cElTX18tRUFKaUlYTktXblk0RTFzYll3?oc=5)
+
+---
+
+### [“간식 줄이고 한 걸음 더 걸어라… 10년 뒤 뇌 건강 달라진다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
+
+2026-12-03 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
 
 ---
 
@@ -122,6 +162,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE41YlVSZUdOXy0xTWdubHB6Ry1QVDJLQ3RfLS11dDk0bS1BaW9FTk5GWXhkWlJLS3puUTFaSy1xeXpGemJweW1zWF9NS3VlcFNWZk5GUExWRjVvbUE3WE1CLTlScE1qeElYdHR3dmhFX0MxQQ?oc=5)
+
+---
+
+### [쇼그렌병 환자, 녹내장·포도막염 등 안과 질환 6가지 더 흔해](https://news.google.com/rss/articles/CBMibEFVX3lxTE5nQU5fc1d4SzlPejctUUJjMVdfMjNJX2owSVpGYjFaTXpzTl9NWnpyVFI4b2dYS0JSeUpqSC1Sdmk5OTJ6UXpieGx4UVBjV3JJc1JEaW1zVEhLenN2VG9ZdWRVQ250bDhFVmFSZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">녹내장</span> <span class="news-indication-tag">포도막염</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5nQU5fc1d4SzlPejctUUJjMVdfMjNJX2owSVpGYjFaTXpzTl9NWnpyVFI4b2dYS0JSeUpqSC1Sdmk5OTJ6UXpieGx4UVBjV3JJc1JEaW1zVEhLenN2VG9ZdWRVQ250bDhFVmFSZw?oc=5)
 
 ---
 

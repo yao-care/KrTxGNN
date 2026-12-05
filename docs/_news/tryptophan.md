@@ -1,16 +1,99 @@
 ---
-layout: id_redirect
-permalink: /news/tryptophan/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Tryptophan 관련 뉴스"
+parent: 건강 뉴스
 nav_exclude: true
+description: "Tryptophan 관련 건강 뉴스. 예측 적응증 8개."
+permalink: /news/tryptophan/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tryptophan/">
-<meta http-equiv="refresh" content="0; url=/drugs/tryptophan/">
-<script>location="/drugs/tryptophan/"</script>
-<a href="/drugs/tryptophan/">/drugs/tryptophan/</a>
-</html>
+
+# Tryptophan 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Tryptophan 관련 뉴스는 무엇인가요?">
+<strong>Tryptophan</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 8개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Tryptophan의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L3</li>
+<li><strong>예측 적응증 (8개)</strong>:<ul>
+<li>하지불안증후군 (restless legs syndrome)</li>
+<li>원발성 유전성 녹내장 (primary hereditary glaucoma)</li>
+<li>open-angle glaucoma</li>
+<li>불면증 (insomnia (disease))</li>
+<li>methemoglobinemia</li>
+<li>methemoglobinemia, alpha type</li>
+<li>methemoglobin reductase deficiency</li>
+<li>선천성 프로트롬빈 결핍증 (congenital prothrombin deficiency)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tryptophan/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (1건)
+
+### [근육량 적은 남성, 하지불안증후군 위험 높아…국내 연구진 연관성 확인](https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVnNwZ3ljV0loQWJCVDQ2Qk51YTFYZnNkR3F2TkUwT1BpY3NqVldiRTF5T2VyZEp5SU9ZWmFHNTdFaHNyNEZwcml5ajN0dTRvX0RRR2tLMkFmZWxXWHVUamFWRHhvd1BKWXZwYlM3VnItcElmT0E?oc=5)
+
+2026-12-04 <span class="news-indication-tag">하지불안증후군</span>
+
+<span class="news-basis">연결 근거: “하지불안증후군” → 예측 적응증 ‘하지불안증후군 (restless legs syndrome)’ (L3)</span>
+
+출처: [헬스오](https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVnNwZ3ljV0loQWJCVDQ2Qk51YTFYZnNkR3F2TkUwT1BpY3NqVldiRTF5T2VyZEp5SU9ZWmFHNTdFaHNyNEZwcml5ajN0dTRvX0RRR2tLMkFmZWxXWHVUamFWRHhvd1BKWXZwYlM3VnItcElmT0E?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

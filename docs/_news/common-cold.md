@@ -3,7 +3,7 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 4개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 4개."
 permalink: /news/common-cold/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 4개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (15건)
+
+### [CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzlUVVllbmhQemdicEZnQnZqUC1LV1lCY2d2bHp0Ukx0SUtkczBxYlg0UXJtS0FYckNpQlpocGt5WGRCRGpJekJ1VXpId18tOF90a0xuWHdWSkxvc1RV?oc=5)
+
+2026-12-05
+
+출처: [라디오코리아](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzlUVVllbmhQemdicEZnQnZqUC1LV1lCY2d2bHp0Ukx0SUtkczBxYlg0UXJtS0FYckNpQlpocGt5WGRCRGpJekJ1VXpId18tOF90a0xuWHdWSkxvc1RV?oc=5)
+
+---
+
+### [소아 리노바이러스 검출 절반, 15개 유형에 집중…감기 백신 연구 단서](https://news.google.com/rss/articles/CBMibEFVX3lxTE00QUZwUmQ0SVo2RmhnUFVXc0U1V19jZkVUcl9mcDJadUFKcDMzUWpTRUdnazZ3RGU2UG9iSjhBdUFCam94Rm5sbjVBNnc5V1RlWWl5MXFGVkVKQVFJMlNrdkhWSjZROW5aNGg3dw?oc=5)
+
+2026-12-05
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE00QUZwUmQ0SVo2RmhnUFVXc0U1V19jZkVUcl9mcDJadUFKcDMzUWpTRUdnazZ3RGU2UG9iSjhBdUFCam94Rm5sbjVBNnc5V1RlWWl5MXFGVkVKQVFJMlNrdkhWSjZROW5aNGg3dw?oc=5)
+
+---
 
 ### [[헬스&라이프] “부모에겐 감기, 아이에겐 폐렴”…겨울철 RSV 감염 주의보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdGNwaDFScjJDdl9Xa3B1dk42WGtqZnB2aGZqRFo5aFBnNWdmWU9lSks0Tl9fUUdmUXhvZlJXRUJZNEh3YWtQS2VxV1VDWlNGckY4eUNUTVdwM1lIYU9UZEVrVVc?oc=5)
 
