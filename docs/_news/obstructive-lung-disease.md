@@ -3,9 +3,9 @@ layout: default
 title: "폐쇄성 폐질환 (obstructive lung disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "폐쇄성 폐질환 (obstructive lung disease) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
+description: "폐쇄성 폐질환 (obstructive lung disease) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 2개."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # 폐쇄성 폐질환 (obstructive lung disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="폐쇄성 폐질환 (obstructive lung disease) 관련 뉴스는 무엇인가요?">
-<strong>폐쇄성 폐질환 (obstructive lung disease)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
+<strong>폐쇄성 폐질환 (obstructive lung disease)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [완만한 비탈길도 숨차다? 나이 탓 말고 병원으로[베스트 닥터의 베스트 건강법]](https://news.google.com/rss/articles/CBMib0FVX3lxTE82RF9iY3dNNjN1a2F1dnB5YkZub205UlZBQkV2OUFqaWNMdzg3SnpjVEF6VktXQ0NMenEwSTM4T1R6YnlHOEhZbmVxc1RUdXZqX24wNGV3NFdQRzZFa3hGU0EzUVE1VW5RUXNMQmN2c9IBZkFVX3lxTE1oWjFHOTZfcUhHbkRvMS1kVFl4RE56N3Z4UDRnYXBnbVFPRF9kcXlEZFU4STZaVC1HTUkzeXh0MmNBbklMVUI1aDh5NHM5TGdZQXVVYU9rU0R6eWloekZMNGl1WnJiZw?oc=5)
+
+2026-12-04
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE82RF9iY3dNNjN1a2F1dnB5YkZub205UlZBQkV2OUFqaWNMdzg3SnpjVEF6VktXQ0NMenEwSTM4T1R6YnlHOEhZbmVxc1RUdXZqX24wNGV3NFdQRzZFa3hGU0EzUVE1VW5RUXNMQmN2c9IBZkFVX3lxTE1oWjFHOTZfcUhHbkRvMS1kVFl4RE56N3Z4UDRnYXBnbVFPRF9kcXlEZFU4STZaVC1HTUkzeXh0MmNBbklMVUI1aDh5NHM5TGdZQXVVYU9rU0R6eWloekZMNGl1WnJiZw?oc=5)
+
+---
 
 ### [전 세계 사망원인 3위 'COPD'… 치료 패러다임 전환기 맞나 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHhpUE4xMHRZMVVmRExRNTZWMkxLc2g4YzJGLVJGSklWVnhVU0laQkZwSWdxTlQxQWNNbXhFVUlWUEFra2hmOS14MEpWUXRLczV1Tg?oc=5)
 

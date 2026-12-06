@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Glimepiride 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Glimepiride 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Glimepiride 관련 뉴스는 무엇인가요?">
-<strong>Glimepiride</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Glimepiride</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (20건)
+
+### [“당뇨병 있는데, 오십견 조심해야겠네”… 유전적 특성 확인](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
+
+2026-12-05 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">건염</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
+
+---
 
 ### [10년간 인슐린 주사를 맞아온 36세 여성은 새로운 유형의 당뇨병 진단을 다시 받았습니다.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
 
@@ -183,6 +193,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [겨울철 혈당 관리 열풍에 ‘키위’가 뜬다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KVGNmblM1WnUxMmo1S1JrY3BCdDBCdFdYU3VtTDFHSnNiUkN0OVZpdVBYaDNQSUhzMGFHZm5OVVQxTGlXUVZ2YkJrQXN4aVZlNWNFZ28zSGpjTlQyQzFnOURFS015bEhK?oc=5)
+
+2026-11-29 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [농축유통신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KVGNmblM1WnUxMmo1S1JrY3BCdDBCdFdYU3VtTDFHSnNiUkN0OVZpdVBYaDNQSUhzMGFHZm5OVVQxTGlXUVZ2YkJrQXN4aVZlNWNFZ28zSGpjTlQyQzFnOURFS015bEhK?oc=5)
+
+---
+
 ### [혈당 관리의 복병…갑자기 혈당 급상승시키는 뜻밖의 원인](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBQa3VJQzR2YjNkSDQ0blZmcnJKaFh4VFoyRzlIaC1kOEhVbF9SUXVab2Vucm9UWWlBczRtOUswcHozQQ?oc=5)
 
 2026-11-29 <span class="news-indication-tag">당뇨병</span>
@@ -190,6 +210,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBQa3VJQzR2YjNkSDQ0blZmcnJKaFh4VFoyRzlIaC1kOEhVbF9SUXVab2Vucm9UWWlBczRtOUswcHozQQ?oc=5)
+
+---
+
+### ["걷지 않고, 뛰지 않아도 혈당 떨어져"⋯달리기보다 효과 좋은 '이 운동' [주말엔 운동]](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zT3RKMERJU2t2VWVlZ1docVlCMHluRi0taXVleWFVck1obTZCTXlTNHFzclVmVGE3d1dWbkJRdkQ0b1dNT2l2Y3lnRQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [아이뉴스24](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zT3RKMERJU2t2VWVlZ1docVlCMHluRi0taXVleWFVck1obTZCTXlTNHFzclVmVGE3d1dWbkJRdkQ0b1dNT2l2Y3lnRQ?oc=5)
 
 ---
 

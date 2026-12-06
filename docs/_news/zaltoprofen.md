@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Zaltoprofen 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/zaltoprofen/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Zaltoprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Zaltoprofen 관련 뉴스는 무엇인가요?">
-<strong>Zaltoprofen</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Zaltoprofen</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/zaltoprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [“당뇨병 있는데, 오십견 조심해야겠네”… 유전적 특성 확인](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
+
+2026-12-05 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">건염</span>
+
+<span class="news-basis">연결 근거: “건염” → 예측 적응증 ‘건염 (tendinitis)’ (L5)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
+
+---
 
 ### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
 

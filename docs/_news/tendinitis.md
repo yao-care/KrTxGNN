@@ -3,9 +3,9 @@ layout: default
 title: "건염 (tendinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 6개."
+description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 6개."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 건염 (tendinitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="건염 (tendinitis) 관련 뉴스는 무엇인가요?">
-<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 6개입니다.
+<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [“당뇨병 있는데, 오십견 조심해야겠네”… 유전적 특성 확인](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
+
+2026-12-05
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
+
+---
 
 ### [[전문의 칼럼] “어깨가 아파 팔을 들기 힘들다면?”... 단순 근육통 아닌 석회성건염 의심](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNFBxZS1CNUZHN3BkYWU5a2VaQmhfeWtxOVNBVllmMjR5Nk5teGRITGEwOXh0RnptUTJ3ZlBkQVdSZ2tnVWRGQ2pfcTJvWXc1TFQzSVU2NFNnSGNrMEVrTzV2c3NzS19temhMdWs1Z1Ffc3N1amdwbGFoZGxHZ1J0ZA?oc=5)
 

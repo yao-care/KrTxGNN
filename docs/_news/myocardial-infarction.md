@@ -3,9 +3,9 @@ layout: default
 title: "심근경색 (myocardial infarction) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 11개."
+description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 11개."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 심근경색 (myocardial infarction) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="심근경색 (myocardial infarction) 관련 뉴스는 무엇인가요?">
-<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 11개입니다.
+<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,77 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (17건)
+
+### [“독감 나았다고 안심했다간”…감염 후 일주일 심근경색 위험 6배, 28일 이내 뇌졸중 4.7배](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Bby14T29adHdGWGxpTXlqZTJiOVZXTTFMWjFmWjNmMXBJYXhoRi01emRCQmhkUU9Lb21rbWkwZDE2Ynh3ekI2NVlDU3hNYjBwSURZ?oc=5)
+
+2026-12-06
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Bby14T29adHdGWGxpTXlqZTJiOVZXTTFMWjFmWjNmMXBJYXhoRi01emRCQmhkUU9Lb21rbWkwZDE2Ynh3ekI2NVlDU3hNYjBwSURZ?oc=5)
+
+---
+
+### [英 GSK, 대상포진 백신으로 심근경색·뇌졸중까지 막을까…1만 6000명 임상 돌입](https://news.google.com/rss/articles/CBMigwFBVV95cUxNT241cFFmRXRHOHgxcnoyTVh1ZVdYeGUzUUJDaU1hTUNiMl9aSEpaOVpGQzdQalZ4c1l1NzV4c1lXV19HQjlxRFJpZ0JTOHR1SEhwQ1BPYnFfRkk4UGpnVTAtNEk1bXQ0UXBVODdsbjB2Ty1GelUzZXg5SFRVNlU4c3pydw?oc=5)
+
+2026-12-05
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMigwFBVV95cUxNT241cFFmRXRHOHgxcnoyTVh1ZVdYeGUzUUJDaU1hTUNiMl9aSEpaOVpGQzdQalZ4c1l1NzV4c1lXV19HQjlxRFJpZ0JTOHR1SEhwQ1BPYnFfRkk4UGpnVTAtNEk1bXQ0UXBVODdsbjB2Ty1GelUzZXg5SFRVNlU4c3pydw?oc=5)
+
+---
+
+### [심근경색의 NAD⁺ 감소와 아이엔젤(iANgel)의 심장 보호 전략.](https://news.google.com/rss/articles/CBMihwZBVV95cUxNZ0JQZ1ZUZTJIYndQU3RhT1ozMnN6T01rUEQ4YW5IaW51ZERsNUdBb2UzSDhVdlh0SXdiZnB4ZFUtMy1zZW1yc0ZLRHkzdkRLeU9oa3FfMzVhZ0dDN1ZFRGFRcUZTTTdTS1YwRHdoVEUwcEMxdTNlTVFwaW1PX1hnN2RCc3BiNmNLeXJzcFZGV1N1WXhfZUVfVmFvc2piMHZTVEstYnJDMjNIQWZmLTM4UXBHdDJRS2dGUXUxNFJsMjFvNkx2XzFRb3N5WEMwM0twekVSZmlYeG1kQmUycWJvb2dBdWVQSFdoVGxFRTdOZFdxbjV6V0g4eHNwSmN0NjFXYllubW5EZ09YeUdVUnRuektfT09iV3RoNkw0amZ2VS1TaDBPREJOV01qejZuNkgxYVVYcXd3bld2N2ZFWjlZbllOQ1ktTndkU1JIMXE1YVhzdjRnUGd2TFh6ZkZWXzFVOXY4ZDlHU1RLX2VxSmMybEk2NU81dEdFLWIxcVpCNnpFMy1zVU5sMlBYRldpVkhZZUJXemliNTdXM2FQdk9tNzZWTERPNHhsN1pUS2h3bUFKd19BVWwta05LOFBxU0RSS2dNcFhDS1VXM1BBUTEteUpMNzNqam9URkE4M1B3MDQ5WGpwVjE0YXhUZ1RMakI3NGNhOVdYSXplUkZOSkt3TEx5ZmlIRjBiZVZDVzAyMk5QVFR1dGxMUGdpX2MwaS1fektrRFhWQjdDWXA1MkJzeTBOY2MyMkNZUGJCaFZ2a3pDZ1FWcl8wRG9nSlllTEpwZ3NvNDBtS1VDVTA3SDlNOVVMOUdObXBwUC0xVGtydGxkNHlnZW1WNm1oY2FGSzdjRDVOcmNFTjdjaUstQ1phNFo4aFhzZFB6ZkRqeDhsUWlCQ1gtQ1NfeEtDclNyNFpnVHREaUxKbXExbWxGSE9jbkJzUE1UTGdiTmdTS3h5WTRva0tWdjRZcm8yYWxMM0Jad2hUeFF5R0phcGdDS2hZNEd1UXBaT0xuazBmNTNudEdLc2tFYXpz?oc=5)
+
+2026-12-05
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMihwZBVV95cUxNZ0JQZ1ZUZTJIYndQU3RhT1ozMnN6T01rUEQ4YW5IaW51ZERsNUdBb2UzSDhVdlh0SXdiZnB4ZFUtMy1zZW1yc0ZLRHkzdkRLeU9oa3FfMzVhZ0dDN1ZFRGFRcUZTTTdTS1YwRHdoVEUwcEMxdTNlTVFwaW1PX1hnN2RCc3BiNmNLeXJzcFZGV1N1WXhfZUVfVmFvc2piMHZTVEstYnJDMjNIQWZmLTM4UXBHdDJRS2dGUXUxNFJsMjFvNkx2XzFRb3N5WEMwM0twekVSZmlYeG1kQmUycWJvb2dBdWVQSFdoVGxFRTdOZFdxbjV6V0g4eHNwSmN0NjFXYllubW5EZ09YeUdVUnRuektfT09iV3RoNkw0amZ2VS1TaDBPREJOV01qejZuNkgxYVVYcXd3bld2N2ZFWjlZbllOQ1ktTndkU1JIMXE1YVhzdjRnUGd2TFh6ZkZWXzFVOXY4ZDlHU1RLX2VxSmMybEk2NU81dEdFLWIxcVpCNnpFMy1zVU5sMlBYRldpVkhZZUJXemliNTdXM2FQdk9tNzZWTERPNHhsN1pUS2h3bUFKd19BVWwta05LOFBxU0RSS2dNcFhDS1VXM1BBUTEteUpMNzNqam9URkE4M1B3MDQ5WGpwVjE0YXhUZ1RMakI3NGNhOVdYSXplUkZOSkt3TEx5ZmlIRjBiZVZDVzAyMk5QVFR1dGxMUGdpX2MwaS1fektrRFhWQjdDWXA1MkJzeTBOY2MyMkNZUGJCaFZ2a3pDZ1FWcl8wRG9nSlllTEpwZ3NvNDBtS1VDVTA3SDlNOVVMOUdObXBwUC0xVGtydGxkNHlnZW1WNm1oY2FGSzdjRDVOcmNFTjdjaUstQ1phNFo4aFhzZFB6ZkRqeDhsUWlCQ1gtQ1NfeEtDclNyNFpnVHREaUxKbXExbWxGSE9jbkJzUE1UTGdiTmdTS3h5WTRva0tWdjRZcm8yYWxMM0Jad2hUeFF5R0phcGdDS2hZNEd1UXBaT0xuazBmNTNudEdLc2tFYXpz?oc=5)
+
+---
+
+### [독감 확진 후 1주일 심근경색 위험 6배…고위험군 접종률 34% 그쳐 - Dosya Haber](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IbGs1NXhBVTZ5OGtnNktHRGFSa2NHNUdNSXpuMzJ5cDN1SndfckJJMU1mR1NtODJOaXFyUWc0OFFFOHpKcG9SRjBHS1MwTWlWeDNTakQ3ZURfZnFQTTQ3UUx6b1k5RkVLbXc?oc=5)
+
+2026-12-05
+
+출처: [Dosya Haber](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IbGs1NXhBVTZ5OGtnNktHRGFSa2NHNUdNSXpuMzJ5cDN1SndfckJJMU1mR1NtODJOaXFyUWc0OFFFOHpKcG9SRjBHS1MwTWlWeDNTakQ3ZURfZnFQTTQ3UUx6b1k5RkVLbXc?oc=5)
+
+---
+
+### [진재영, 30살 친오빠 심근경색으로 떠나보낸 지 22년 “꿈 속에도 와줘라”](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HQS1JWGtBVkVsNExkNWJFaTNqN3I2TXJZZ0NpNTVHU1hoRGF4dmFiMEd1YTI2Yy1UdWQwT0c2MHlqVjlRS3NkSUZEMkZGSWRpNS1lcA?oc=5)
+
+2026-12-05
+
+출처: [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HQS1JWGtBVkVsNExkNWJFaTNqN3I2TXJZZ0NpNTVHU1hoRGF4dmFiMEd1YTI2Yy1UdWQwT0c2MHlqVjlRS3NkSUZEMkZGSWRpNS1lcA?oc=5)
+
+---
 
 ### [독감 걸리면 심근경색 위험 6배…심혈관질환도 주의해야](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
 
 2026-12-05
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
+
+---
+
+### [30세에 급성심근경색으로 세상 떠난 친오빠..진재영, 여전한 그리움 "꿈속에 와줘"](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JbkdvdXVnTmpvcVVQbVpVbFB5alFDVXhzSXAwS2xMUERMa2FWd21KWm1zbjV1V1JjcEtQaG1ya3FfNzNvd1dKcW5URVNMcTduSmJQeHJSWHhnQ0ljMDA3MkJYN2NnQi0yU29ZcTE3aklrc3c?oc=5)
+
+2026-12-05
+
+출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JbkdvdXVnTmpvcVVQbVpVbFB5alFDVXhzSXAwS2xMUERMa2FWd21KWm1zbjV1V1JjcEtQaG1ya3FfNzNvd1dKcW5URVNMcTduSmJQeHJSWHhnQ0ljMDA3MkJYN2NnQi0yU29ZcTE3aklrc3c?oc=5)
+
+---
+
+### [대상포진 백신 '싱그릭스', 심근경색·뇌졸중 예방 도전장](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SYWhzWDZ5MlVqelZ0MjNTV1lva1NtaHdSbndKdW1ZdGxFd1RzSy1IamVCbzUxUW9VcWltanpWVkIxeHdFWmszYkNBY25zUG9q?oc=5)
+
+2026-12-05
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SYWhzWDZ5MlVqelZ0MjNTV1lva1NtaHdSbndKdW1ZdGxFd1RzSy1IamVCbzUxUW9VcWltanpWVkIxeHdFWmszYkNBY25zUG9q?oc=5)
+
+---
+
+### [독감 뒤 일주일, 심근경색 위험 평소보다 6배 높아 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SbFJva2VoLUZxZlRWUnZsSTIwM3ZJMThkRWtwS1NkZXR2QWNOYV83V3JhQzd6WF8yVG91dWFMQmE3MXl4MDF6QmcwTnFzUHQybDk0?oc=5)
+
+2026-12-04
+
+출처: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SbFJva2VoLUZxZlRWUnZsSTIwM3ZJMThkRWtwS1NkZXR2QWNOYV83V3JhQzd6WF8yVG91dWFMQmE3MXl4MDF6QmcwTnFzUHQybDk0?oc=5)
 
 ---
 
