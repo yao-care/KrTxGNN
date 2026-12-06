@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tinidazole 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Tinidazole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Tinidazole 관련 뉴스는 무엇인가요?">
-<strong>Tinidazole</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Tinidazole</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (5건)
 
 ### [논미에서는 올해 첫 9개월 동안 7건의 새로운 HIV 감염 사례가 기록되었습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
 
@@ -51,6 +51,26 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “aids” → 예측 적응증 ‘AIDS’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
+
+---
+
+### [고흥군, 후천성면역결핍증(에이즈) 예방 집중 홍보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVaGY4dkxuV0F1ZXdIbEQyZjhwWWNQMXhGMTVWYUFZU2RYTHMzejkwRlF3U2ZEcUZldnJrbnVId01VUWxUWXVUeXJJSExDR0c1c1RnWg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">후천성면역결핍증</span>
+
+<span class="news-basis">연결 근거: “후천성면역결핍증” → 예측 적응증 ‘AIDS’ (L5)</span>
+
+출처: [전남인터넷신문](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVaGY4dkxuV0F1ZXdIbEQyZjhwWWNQMXhGMTVWYUFZU2RYTHMzejkwRlF3U2ZEcUZldnJrbnVId01VUWxUWXVUeXJJSExDR0c1c1RnWg?oc=5)
+
+---
+
+### ['후천성면역결핍증 예방법→HIV 감염·관리 및 지원법' 변경 추진](https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGlvS0xJVzZLVURvYU9tOUFLVHRfZGh5YktKemM1NUVzSktsLTR5OXpmT1NCa1dVaFZhSkppanpibV9uTGZxUmlpNTBRRlhaN0NiSzNRNDNyZDNHek5yemRRcXVsSld0b1Roek1wa1NxUdIBdkFVX3lxTE1CUk9yenUzRHNqNlZLSWp0a2QzRk9kVUg3V3hIMzhkZzkzaHZkaWhWQ2puWjVhVnp1R2ppSUlZQ1BjOUc3WUswRkxXdnJwNFRJdG5hbkpDTTduRnVzS1A1VGVNWU1lcUktSkJTaWlSWjloTzRwRWc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">후천성면역결핍증</span>
+
+<span class="news-basis">연결 근거: “후천성면역결핍증” → 예측 적응증 ‘AIDS’ (L5)</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGlvS0xJVzZLVURvYU9tOUFLVHRfZGh5YktKemM1NUVzSktsLTR5OXpmT1NCa1dVaFZhSkppanpibV9uTGZxUmlpNTBRRlhaN0NiSzNRNDNyZDNHek5yemRRcXVsSld0b1Roek1wa1NxUdIBdkFVX3lxTE1CUk9yenUzRHNqNlZLSWp0a2QzRk9kVUg3V3hIMzhkZzkzaHZkaWhWQ2puWjVhVnp1R2ppSUlZQ1BjOUc3WUswRkxXdnJwNFRJdG5hbkpDTTduRnVzS1A1VGVNWU1lcUktSkJTaWlSWjloTzRwRWc?oc=5)
 
 ---
 

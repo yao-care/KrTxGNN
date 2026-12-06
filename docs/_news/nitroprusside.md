@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Nitroprusside 관련 뉴스는 무엇인가요?">
-<strong>Nitroprusside</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Nitroprusside</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/nitroprusside/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (18건)
+
+### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+2026-12-06 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+---
+
+### [[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
+
+---
 
 ### [혈압약, 심혈관 저위험군에서도 예방 효과…절대 이득은 고위험군서 더 커](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5)
 
@@ -143,6 +163,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [두피 깊숙이 약물 전달… 탈모 잡는 ‘전자 빗’](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0daQ3Y3VEpnbFJtZ1U0V2hXRXJtc1JfRTVkeEg5eE1fNWEwczQ3OC1mUkxyRXRiLTVuMFVtUm85dmNPTmpsZDUxTkRLeEo4bUVOSlQ1RTR3Y1B4X0NtMVpMLUdUeEJrakc2NFhTb19XZENsdUtCNTVNS1c2Z2hqaTJkVQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0daQ3Y3VEpnbFJtZ1U0V2hXRXJtc1JfRTVkeEg5eE1fNWEwczQ3OC1mUkxyRXRiLTVuMFVtUm85dmNPTmpsZDUxTkRLeEo4bUVOSlQ1RTR3Y1B4X0NtMVpMLUdUeEJrakc2NFhTb19XZENsdUtCNTVNS1c2Z2hqaTJkVQ?oc=5)
+
+---
+
 ### [임신 중 고혈압, 출산 후 심혈관 질환 위험 높인다…인종별 장기 추적 결과 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nYVlVX1FCdXVLclhlR1RuRFp0TjVoTE41VzdGdVBiZkxyRDFjeF9ybVpMOW9wdm9OcXdrWVNfSUwySmlTbzdhMC1RSENWZ2Q4alllcw?oc=5)
 
 2026-12-02 <span class="news-indication-tag">고혈압</span>
@@ -170,6 +200,26 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
+
+---
+
+### [전기빗으로 탈모 치료? 생쥐 실험선 거의 100% 효과](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
+
+---
+
+### [“다들 잘못 알고 있다”…의사가 말하는 탈모 예방하는 데 가장 중요한 습관](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
 
 ---
 

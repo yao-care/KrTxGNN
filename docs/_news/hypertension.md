@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "혈압 (hypertension) 관련 뉴스"
+title: "고혈압 (hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈압 (hypertension) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 27개."
+description: "고혈압 (hypertension) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 27개."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# 혈압 (hypertension) 관련 뉴스
+# 고혈압 (hypertension) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="혈압 (hypertension) 관련 뉴스는 무엇인가요?">
-<strong>혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 27개입니다.
+<p class="key-answer" data-question="고혈압 (hypertension) 관련 뉴스는 무엇인가요?">
+<strong>고혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 27개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘혈압’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘고혈압’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -55,7 +55,23 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (14건)
+
+### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+2026-12-06
+
+출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+---
+
+### [[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
+
+2026-12-06
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
+
+---
 
 ### [혈압약, 심혈관 저위험군에서도 예방 효과…절대 이득은 고위험군서 더 커](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5)
 

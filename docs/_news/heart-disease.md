@@ -3,7 +3,7 @@ layout: default
 title: "심혈관질환 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 27건, 관련 의약품 4개."
+description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 29건, 관련 의약품 4개."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="심혈관질환 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 관련 의약품은 4개입니다.
+<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (29건)
+
+### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+2026-12-06
+
+출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+---
 
 ### [독감 걸리면 심근경색 위험 6배…심혈관질환도 주의해야](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
 
@@ -240,6 +248,14 @@ last_modified_at: 2026-12-06
 2026-11-30
 
 출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE14N25ILVM2ZHRMNnpEbmJaemZCUVVzbUtfbTJUc09TNWtwLUZkdVV0M09va1cwRWxDc3J5U1haZlZqY1M5WEt6NERlQmlXR09CQ19qMi1CTUtUSGxpdjVTVTFQOG5zbVAtcDB2eTl3?oc=5)
+
+---
+
+### [음주 상관없이 '지방간지수'로 20·30대 심혈관질환 위험군 선별](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQTFHLXZqb19hR1QtOU5ncGpMMllJVDZDV2xxWHFKcF92ZWI5aHA3bjBUckxpNEJOVUloYmduVERVN2JZcGkweVo5TTlaRGhVcUNmV3Z4RE8xeHF5Qk0tVmV3MzFGRXJkQnN3?oc=5)
+
+2026-11-29
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQTFHLXZqb19hR1QtOU5ncGpMMllJVDZDV2xxWHFKcF92ZWI5aHA3bjBUckxpNEJOVUloYmduVERVN2JZcGkweVo5TTlaRGhVcUNmV3Z4RE8xeHF5Qk0tVmV3MzFGRXJkQnN3?oc=5)
 
 ---
 

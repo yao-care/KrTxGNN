@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alfacalcidol 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/alfacalcidol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Alfacalcidol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Alfacalcidol 관련 뉴스는 무엇인가요?">
-<strong>Alfacalcidol</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Alfacalcidol</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/alfacalcidol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
 
 ### [바이오젠, 피부 루푸스 임상 성과·신장질환 사업 확대 강조 - Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
 
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “신장질환” → 기존 적응증</span>
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
+
+---
+
+### [큐라클, 안과·신장질환 신약 개발 진전…사업화 기대감](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dEx3NDc2YzR2ckE1R1dvaFp4WXNlcUlWM3FpTDhoSUlCOXhra1RJWm5nU0pHOFVEdHI1alQ2Nmd3MXdxN2lIV0xZWGI3STItdzNsOVItVUtpTDlhMGx1SA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">신장질환</span>
+
+<span class="news-basis">연결 근거: “신장질환” → 기존 적응증</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dEx3NDc2YzR2ckE1R1dvaFp4WXNlcUlWM3FpTDhoSUlCOXhra1RJWm5nU0pHOFVEdHI1alQ2Nmd3MXdxN2lIV0xZWGI3STItdzNsOVItVUtpTDlhMGx1SA?oc=5)
 
 ---
 

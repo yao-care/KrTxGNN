@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rifabutin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Rifabutin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Rifabutin 관련 뉴스는 무엇인가요?">
-<strong>Rifabutin</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Rifabutin</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (15건)
 
 ### [신규 환자 수가 급격히 감소했다고 해서 나병에 대해 방심해서는 안 됩니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFRmZW42d1NoZElZV1QzY3Q3dnVLaFFxcnMzMjk4S0ZwaWZ6Q3VvVElPUV9wTVVONVBnbTQ4LWpKeDU5OVdyTUJrNGNuSVRvdWdweUVFYzQ4WVNQU0FIaDA0RWU4V1VrM2tyX0hMRkF5ZkVoRU93am1DM3dqSXRKWkx6aDZILWltdkE?oc=5)
 
@@ -101,6 +101,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “한센병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
 
 출처: [시사저널](https://news.google.com/rss/articles/CBMib0FVX3lxTFBVNUtETzk3OHA2Y2s3ZzJWTkVuMWx1MkFqM2pwaEZRbUlObE9IdXE2SnM5bk54OGF4RldjNUVrUUhoekFhX2pvYTVweTlqclhDLWRDbjNQbXZ5T19nOWx5UU83RU5fbWhJYTNtdXlHWdIBc0FVX3lxTFB4VDhna2pnSU5wN3hhdjlOaHJ2Qm5iXzV1dEJWUmpVcU5pZnNnYldKZll6a21qMTFjWXdmVGM2UnBnQ3dGd1Q0N25hUjV5dEJNalBKRE5teDRpRnF6MHpmdTVjWDBpWnVXMU01SFBIMkhCUUU?oc=5)
+
+---
+
+### ['후천성면역결핍증 예방법→HIV 감염·관리 및 지원법' 변경 추진](https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGlvS0xJVzZLVURvYU9tOUFLVHRfZGh5YktKemM1NUVzSktsLTR5OXpmT1NCa1dVaFZhSkppanpibV9uTGZxUmlpNTBRRlhaN0NiSzNRNDNyZDNHek5yemRRcXVsSld0b1Roek1wa1NxUdIBdkFVX3lxTE1CUk9yenUzRHNqNlZLSWp0a2QzRk9kVUg3V3hIMzhkZzkzaHZkaWhWQ2puWjVhVnp1R2ppSUlZQ1BjOUc3WUswRkxXdnJwNFRJdG5hbkpDTTduRnVzS1A1VGVNWU1lcUktSkJTaWlSWjloTzRwRWc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">후천성면역결핍증</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGlvS0xJVzZLVURvYU9tOUFLVHRfZGh5YktKemM1NUVzSktsLTR5OXpmT1NCa1dVaFZhSkppanpibV9uTGZxUmlpNTBRRlhaN0NiSzNRNDNyZDNHek5yemRRcXVsSld0b1Roek1wa1NxUdIBdkFVX3lxTE1CUk9yenUzRHNqNlZLSWp0a2QzRk9kVUg3V3hIMzhkZzkzaHZkaWhWQ2puWjVhVnp1R2ppSUlZQ1BjOUc3WUswRkxXdnJwNFRJdG5hbkpDTTduRnVzS1A1VGVNWU1lcUktSkJTaWlSWjloTzRwRWc?oc=5)
 
 ---
 

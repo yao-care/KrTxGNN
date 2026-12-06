@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risperidone 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Risperidone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Risperidone 관련 뉴스는 무엇인가요?">
-<strong>Risperidone</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Risperidone</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (22건)
+
+### [[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
+
+---
+
+### [관절 영양제 글루코사민, 경도인지장애 환자에서 치매 진행 위험 25% 높인다](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDcWNEWnZCajA4V2hqVE10Zm93d2RXU3ZtMFRxRzl2bmt2MG5oNzJBR2lRUTZ0OTUwVndvMEUtYjh5RklNNnN1VFZ0T3oyWXNCWDlF?oc=5)
+
+2026-12-05 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDcWNEWnZCajA4V2hqVE10Zm93d2RXU3ZtMFRxRzl2bmt2MG5oNzJBR2lRUTZ0OTUwVndvMEUtYjh5RklNNnN1VFZ0T3oyWXNCWDlF?oc=5)
+
+---
+
+### [[초점] 비만약의 치매 치료 도전…임상 실패에도 연구는 계속된다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1SLTBaeEJMQVV0WDNrbW9nSGxFWEdnQWNxZWVrME4yS0RMNm50ZGNrTmF1VlRBNXM1UmpTMFdqS1FMYzdhbURJNV9CNnk1UktzZ215UVN4dldsRHU3M2lQcTdqbHg5alRxUkpR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1SLTBaeEJMQVV0WDNrbW9nSGxFWEdnQWNxZWVrME4yS0RMNm50ZGNrTmF1VlRBNXM1UmpTMFdqS1FMYzdhbURJNV9CNnk1UktzZ215UVN4dldsRHU3M2lQcTdqbHg5alRxUkpR?oc=5)
+
+---
 
 ### [알츠하이머병 뇌 모형서 손상받은 신경세포가 T세포 불러…손상 더 커져](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tc2lCakVGZUhsRmkxZ3RzRUJudWlNWHdiVEE2eTVfTXdQV1NPRXBHTVJhLTd3SDU1aVcyMHROajJnWFhOZVNSdUlLQmJUT2dCTlhrcFdxa2NabUJuNGM3anhXMGFueUprVERXTA?oc=5)
 
@@ -155,6 +185,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUgxRGNPTnFDdTBlcDZ2TlA0SlJwNnVXY0JZWTh2TVY1U29NbS1seEp0OTZzRVZXRzdTNTBLZWFVOExFVnYxRVRaUkpLbk9yc0xSTXpyLW0tNFVvRlF0dVd2RGQ5TklIREVpODh3UVJYVVF5cUEyUU1vWTRvdDVZSVUyaXBmMHlsOUtwdnpPa2Z0ZE1SbTdWWHF6cFhXR0k5ZE9lWlJuenk5dw?oc=5)
+
+---
+
+### [치매도 AI로 잡아내는 시대 올까… 전 세계서 연구 활발](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Wa2NBUE05Rm90TXNubXhBbUo5Z1dWX3FocXB3ZFVUZ3h4TjNEdTB6SW1Nd0Q5Rl8xRFZFemNrQ0RQSGpqQmlMa2dXam9qRGZBdzNkRmhwbEpIUENNLVNxUmc2WWRId1U1bFBfcDZxVnUxb1VZcUhDQWM2WTY1eEU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Wa2NBUE05Rm90TXNubXhBbUo5Z1dWX3FocXB3ZFVUZ3h4TjNEdTB6SW1Nd0Q5Rl8xRFZFemNrQ0RQSGpqQmlMa2dXam9qRGZBdzNkRmhwbEpIUENNLVNxUmc2WWRId1U1bFBfcDZxVnUxb1VZcUhDQWM2WTY1eEU?oc=5)
 
 ---
 

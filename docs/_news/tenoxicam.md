@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tenoxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Tenoxicam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Tenoxicam 관련 뉴스는 무엇인가요?">
-<strong>Tenoxicam</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Tenoxicam</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (8건)
 
 ### [빔젤릭스, 건선성 관절염·강직성 척추염 건강보험 급여 확대](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
+
+---
+
+### [두피 깊숙이 약물 전달… 탈모 잡는 ‘전자 빗’](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0daQ3Y3VEpnbFJtZ1U0V2hXRXJtc1JfRTVkeEg5eE1fNWEwczQ3OC1mUkxyRXRiLTVuMFVtUm85dmNPTmpsZDUxTkRLeEo4bUVOSlQ1RTR3Y1B4X0NtMVpMLUdUeEJrakc2NFhTb19XZENsdUtCNTVNS1c2Z2hqaTJkVQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0daQ3Y3VEpnbFJtZ1U0V2hXRXJtc1JfRTVkeEg5eE1fNWEwczQ3OC1mUkxyRXRiLTVuMFVtUm85dmNPTmpsZDUxTkRLeEo4bUVOSlQ1RTR3Y1B4X0NtMVpMLUdUeEJrakc2NFhTb19XZENsdUtCNTVNS1c2Z2hqaTJkVQ?oc=5)
 
 ---
 
@@ -69,6 +79,26 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHBTRjdQUGRYeVRfd3Mwa1pQdnVobWhiZHNwOTRubUMwRHQwRjZZZFBpNF9rTUI4Rkt2SzNDdWNMVHdmdDBiMU1lMTFSNWM1YmRQakVyYnJOaXRDUmwzb2hVLWNObllyUk9ZR0pQb3ZKdXl2U2h0TmlXMWZsNDlDcXF3?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE54cmFjR0h3aEtQOU00VUdsMU9hR3A3VW9SSDFlZEgwU2ZBalpiVi1peVZMMi1CY1c1M0JCX1hkUFY2SGlQVGszQ2Z0T1pqZFB6RUp6YXBMVVp0Z3ZELVExZmQyY05tblhRbzZWcg?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9VckpZMkZCZDgzVDloejVFR284VXpLeXh6aXZVeGsyR2NFVWt3OXFCWHotemp1eFFELThLZVV3QUwwRXhBSF9wb3oyS0pRUnlicEQxT2kwU3NHMEdINDVsN1FlQk1DVjgxTXR3?oc=5)
+
+---
+
+### [전기빗으로 탈모 치료? 생쥐 실험선 거의 100% 효과](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
+
+---
+
+### [“다들 잘못 알고 있다”…의사가 말하는 탈모 예방하는 데 가장 중요한 습관](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
 
 ---
 

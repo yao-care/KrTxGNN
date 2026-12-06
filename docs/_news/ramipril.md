@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Ramipril 관련 뉴스는 무엇인가요?">
-<strong>Ramipril</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Ramipril</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (36건)
+## 관련 뉴스 (40건)
+
+### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+2026-12-06 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+---
+
+### [[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
+
+---
 
 ### [“독감 나았다고 안심했다간”…감염 후 일주일 심근경색 위험 6배, 28일 이내 뇌졸중 4.7배](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Bby14T29adHdGWGxpTXlqZTJiOVZXTTFMWjFmWjNmMXBJYXhoRi01emRCQmhkUU9Lb21rbWkwZDE2Ynh3ekI2NVlDU3hNYjBwSURZ?oc=5)
 
@@ -79,6 +99,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
 
 출처: [더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9INVRjXzRiZXltVXF3QnpRdXV2T2lHY0ctaXVfaFpWbVB5UFVhaEhyZlJpZVNNQXduRUVFNjh3ZzJTVTVrSE40bGxWbw?oc=5)
+
+---
+
+### [청도군보건소, 겨울철 뇌혈관질환 예방 > 뉴스 | 대구경북일보](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUszeFBRSlJNZm9UR2pwaERvdmVRcXg4d3dzUkZTNG9PdlEybzcxZVRMYVZaRXlId09RblRXb2FtSjNFMjMySmVLQnJFTFJpa0NiWkU1b0VPXzU0TndFT1JhVFlnSmRVS1M0Y21xTDktYnJNcFhyeWNWT3Yyc3NmUU1JeTJndw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [대구경북일보](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUszeFBRSlJNZm9UR2pwaERvdmVRcXg4d3dzUkZTNG9PdlEybzcxZVRMYVZaRXlId09RblRXb2FtSjNFMjMySmVLQnJFTFJpa0NiWkU1b0VPXzU0TndFT1JhVFlnSmRVS1M0Y21xTDktYnJNcFhyeWNWT3Yyc3NmUU1JeTJndw?oc=5)
 
 ---
 
@@ -249,6 +279,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
+
+---
+
+### [[오릭스] 육성 선수 모토 켄타가 100만 엔 삭감된 900만 엔에 계약 완료 "불안이 거의 없는 상태로 임하고 있다" 우측 쇄골 하정맥 혈전증으로부터의 완전한 부활을 향해 | 퍼시픽 리그.com | 프로야구](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">혈전증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ioversol 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Ioversol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Ioversol 관련 뉴스는 무엇인가요?">
-<strong>Ioversol</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ioversol</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (5건)
 
 ### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
 
@@ -50,6 +50,36 @@ last_modified_at: 2026-12-04
 <span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [BRIC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
+
+---
+
+### [두피 깊숙이 약물 전달… 탈모 잡는 ‘전자 빗’](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0daQ3Y3VEpnbFJtZ1U0V2hXRXJtc1JfRTVkeEg5eE1fNWEwczQ3OC1mUkxyRXRiLTVuMFVtUm85dmNPTmpsZDUxTkRLeEo4bUVOSlQ1RTR3Y1B4X0NtMVpMLUdUeEJrakc2NFhTb19XZENsdUtCNTVNS1c2Z2hqaTJkVQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0daQ3Y3VEpnbFJtZ1U0V2hXRXJtc1JfRTVkeEg5eE1fNWEwczQ3OC1mUkxyRXRiLTVuMFVtUm85dmNPTmpsZDUxTkRLeEo4bUVOSlQ1RTR3Y1B4X0NtMVpMLUdUeEJrakc2NFhTb19XZENsdUtCNTVNS1c2Z2hqaTJkVQ?oc=5)
+
+---
+
+### [전기빗으로 탈모 치료? 생쥐 실험선 거의 100% 효과](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
+
+---
+
+### [“다들 잘못 알고 있다”…의사가 말하는 탈모 예방하는 데 가장 중요한 습관](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
 
 ---
 

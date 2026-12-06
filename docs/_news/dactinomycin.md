@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dactinomycin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Dactinomycin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Dactinomycin 관련 뉴스는 무엇인가요?">
-<strong>Dactinomycin</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Dactinomycin</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [[ESMO Asia 2026] JNJ “폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장”](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IbnhIVk9iZDlxazZNQTlTMEtvTGtzZE9GRTQ0ZDF5Z0JOcXFqb2ZIb1Y2eGZrNWk2cGF1ZjZ6cWl2RXdZbk5Fak8wcVNCc3FFWTgzUGZoSVFrYl81VGQ2ay1nSERiRHY2?oc=5)
+
+2026-12-05 <span class="news-indication-tag">암</span> <span class="news-indication-tag">두경부암</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “두경부암” → 예측 적응증 ‘head and neck cancer’ (L5)</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IbnhIVk9iZDlxazZNQTlTMEtvTGtzZE9GRTQ0ZDF5Z0JOcXFqb2ZIb1Y2eGZrNWk2cGF1ZjZ6cWl2RXdZbk5Fak8wcVNCc3FFWTgzUGZoSVFrYl81VGQ2ay1nSERiRHY2?oc=5)
+
+---
 
 ### [[ESMO Asia 2026] JNJ “폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장”](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkdTNzVVpMbEZwOWdhMmhfdjRNYzYyYTNEWmI2S2gwRWU3S2VZOWduZmhSOFFCWTZWV21vcGtUdGxWeWdINDdpdDBzUGZHblZBYjZuWkxwYjhWOFNmOHctTm9oV080ZzA?oc=5)
 

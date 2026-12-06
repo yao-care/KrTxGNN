@@ -3,9 +3,9 @@ layout: default
 title: "신장질환 (kidney disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장질환 (kidney disease) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 8개."
+description: "신장질환 (kidney disease) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 8개."
 permalink: /news/kidney-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 신장질환 (kidney disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="신장질환 (kidney disease) 관련 뉴스는 무엇인가요?">
-<strong>신장질환 (kidney disease)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 8개입니다.
+<strong>신장질환 (kidney disease)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,21 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
 
 ### [바이오젠, 피부 루푸스 임상 성과·신장질환 사업 확대 강조 - Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
 
 2026-12-03
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
+
+---
+
+### [큐라클, 안과·신장질환 신약 개발 진전…사업화 기대감](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dEx3NDc2YzR2ckE1R1dvaFp4WXNlcUlWM3FpTDhoSUlCOXhra1RJWm5nU0pHOFVEdHI1alQ2Nmd3MXdxN2lIV0xZWGI3STItdzNsOVItVUtpTDlhMGx1SA?oc=5)
+
+2026-12-02
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dEx3NDc2YzR2ckE1R1dvaFp4WXNlcUlWM3FpTDhoSUlCOXhra1RJWm5nU0pHOFVEdHI1alQ2Nmd3MXdxN2lIV0xZWGI3STItdzNsOVItVUtpTDlhMGx1SA?oc=5)
 
 ---
 

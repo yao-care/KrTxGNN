@@ -3,7 +3,7 @@ layout: default
 title: "건염 (tendinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 6개."
+description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 6개."
 permalink: /news/tendinitis/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="건염 (tendinitis) 관련 뉴스는 무엇인가요?">
-<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 6개입니다.
+<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [“어깨 아프면 혈당 재보세요”…오십견과 ‘이 병’ 의외의 연결고리 나왔다 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ncHN4RFZQbUVwcmF5M1lPNjFrYkJVa1c2MXRodFN0MFZxZFJVdHJpUWp2ay15T3FweGgwdjJwd19OZUlyVWwycmZDaFR2WHE1TXRqT0JRTE03M0lIMTl3UlU4ME9jVVdZUkxlTl9JOVJZVmdvNEJYSGNGdw?oc=5)
+
+2026-12-05
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ncHN4RFZQbUVwcmF5M1lPNjFrYkJVa1c2MXRodFN0MFZxZFJVdHJpUWp2ay15T3FweGgwdjJwd19OZUlyVWwycmZDaFR2WHE1TXRqT0JRTE03M0lIMTl3UlU4ME9jVVdZUkxlTl9JOVJZVmdvNEJYSGNGdw?oc=5)
+
+---
 
 ### [“당뇨병 있는데, 오십견 조심해야겠네”… 유전적 특성 확인](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
 

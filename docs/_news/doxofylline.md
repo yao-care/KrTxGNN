@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Doxofylline 관련 뉴스는 무엇인가요?">
-<strong>Doxofylline</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Doxofylline</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (31건)
+
+### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+2026-12-06 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
+
+---
 
 ### [전문가들은 중증 천식 치료를 위한 생물학적 제제가 건강 보험 적용 대상이 되기를 기대하고 있다.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVGZEVrTzQ3SHFhWVJOSUV3TGhDb2xHRkZJZHdKSGxjaGhVQUdFV0c2SVZrSDhsdnlMQy1Jajh6YXNtM0RMNF9oWExzZnhQbGRRRWN1TWxKVkxrY2hiREpWNDZDRlg4MmxNQUk5a2REOEdxbmJ0U2xiTWFzdlJXYjZhSC1XN1p0bElFcXhWVUhsUU9FMmU3S2RwWUhMYVFWRk1FcQ?oc=5)
 
@@ -321,6 +331,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE14N25ILVM2ZHRMNnpEbmJaemZCUVVzbUtfbTJUc09TNWtwLUZkdVV0M09va1cwRWxDc3J5U1haZlZqY1M5WEt6NERlQmlXR09CQ19qMi1CTUtUSGxpdjVTVTFQOG5zbVAtcDB2eTl3?oc=5)
+
+---
+
+### [음주 상관없이 '지방간지수'로 20·30대 심혈관질환 위험군 선별](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQTFHLXZqb19hR1QtOU5ncGpMMllJVDZDV2xxWHFKcF92ZWI5aHA3bjBUckxpNEJOVUloYmduVERVN2JZcGkweVo5TTlaRGhVcUNmV3Z4RE8xeHF5Qk0tVmV3MzFGRXJkQnN3?oc=5)
+
+2026-11-29 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQTFHLXZqb19hR1QtOU5ncGpMMllJVDZDV2xxWHFKcF92ZWI5aHA3bjBUckxpNEJOVUloYmduVERVN2JZcGkweVo5TTlaRGhVcUNmV3Z4RE8xeHF5Qk0tVmV3MzFGRXJkQnN3?oc=5)
 
 ---
 

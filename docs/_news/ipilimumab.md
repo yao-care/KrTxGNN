@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ipilimumab 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Ipilimumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Ipilimumab 관련 뉴스는 무엇인가요?">
-<strong>Ipilimumab</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Ipilimumab</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (8건)
+
+### [삼성서울병원 “손발톱 흑색종, 절단](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TQVFwc1dzaURkcHRpQm1lNzdkSlp2c0hrNjNlOEh6cDBsOS1sOWZBSTZaU1NJNGpGWG9EaUdoLWxOQ01GVy1BMVc5QXpVbHA3QTcxY3U3MThIQUxTcmhWLW8yZy14bWhC?oc=5)
+
+2026-12-05 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [이투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TQVFwc1dzaURkcHRpQm1lNzdkSlp2c0hrNjNlOEh6cDBsOS1sOWZBSTZaU1NJNGpGWG9EaUdoLWxOQ01GVy1BMVc5QXpVbHA3QTcxY3U3MThIQUxTcmhWLW8yZy14bWhC?oc=5)
+
+---
 
 ### [면역항암치료에도 살아남은 흑색종 세포…일부 DNA 구간 복제 수 늘어](https://news.google.com/rss/articles/CBMibEFVX3lxTE44bEFaSXBmbW5hQUN0ZjJfYzI3bnVLV3I0SHJNM0FkM1dqYnM5TnY4MFg3UEhKRkZzY1VZaUYyemJLRzNLa1YtR25rcUdkTFZHTmRyS0swM0UtUWttR3NHU2ZpVGd2N3B5STJQVg?oc=5)
 
@@ -52,6 +62,56 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
 
 출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdml3RE1PYkRKMXJYaHdHRWo5TjdHRDlsbFNfX0p6ckpZb1dWQ0QtUGxSMHg2SlJfMUtXVXVnVzNtZXJHdXZ1ZHB5dG8xOVlKR0VxNDhEdlFJOFY2WkhfUVg5bVhHVzFCLVE?oc=5)
+
+---
+
+### [암세포 '에너지 공급로' 차단…골육종·흑색종 새 항암 임상 추진](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HYlctNWxaWlBUNHphVngyWUJwT0xaN2pwcTZrSnRBOTFqVEl2TEtPNEZuSFhtNVA0ajRfRlFtaDNtZTVyQndqUDFqaGdLczdlcGpPc0UzVlBkRldt?oc=5)
+
+2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HYlctNWxaWlBUNHphVngyWUJwT0xaN2pwcTZrSnRBOTFqVEl2TEtPNEZuSFhtNVA0ajRfRlFtaDNtZTVyQndqUDFqaGdLczdlcGpPc0UzVlBkRldt?oc=5)
+
+---
+
+### [국립암센터, 희귀·난치암 골육종·흑색종 겨냥... 암 대사 표적 항암 임상 추진](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rTUp3dl9yakM5bzJmNWttOHZHN21VVjZNcjlWTW03MG1rTE1sSDVQUk9xVGl1WTVxZEtHd2NsNER0bGVhdFFYRnVqa0JQWEFRTXRZQjkzelBzaDRPWk9sbjZCdkV5LTBt?oc=5)
+
+2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rTUp3dl9yakM5bzJmNWttOHZHN21VVjZNcjlWTW03MG1rTE1sSDVQUk9xVGl1WTVxZEtHd2NsNER0bGVhdFFYRnVqa0JQWEFRTXRZQjkzelBzaDRPWk9sbjZCdkV5LTBt?oc=5) · [사이언스엠디뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IRkxCQWVXSi1xclhGUUd0Y3oydmhCai1VU0pDcEdraDlUTTZqRER0QV9zZEJhNDdJMm9XVmlXdUV0Uk1QSDdrNG1GQ1dUUzF4bGlZWVVIRTNLWjQ?oc=5)
+
+---
+
+### [국립암센터, 기존 항암제 안 듣는 골육종·흑색종 새 치료법 임상 추진](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5TDZmTVdGeWRXcVNkY1BnREtMWEpNeXV6YmJTS0RqSzVLNUx6Y2FjUzlNYmEyaVhhdmlBZlY3eE9DR0JQaUVQYl94a3Q2eXd3WUstMDdB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5TDZmTVdGeWRXcVNkY1BnREtMWEpNeXV6YmJTS0RqSzVLNUx6Y2FjUzlNYmEyaVhhdmlBZlY3eE9DR0JQaUVQYl94a3Q2eXd3WUstMDdB?oc=5)
+
+---
+
+### [암세포의 지방산 분해 막는 약, 골육종·흑색종 임상 1상 준비](https://news.google.com/rss/articles/CBMibkFVX3lxTE45SGdXRmF0UzRWU3JjQlRqdW9ZRWg3SF9OTmlGWTNnZ3YyUWtBa1VIS0hGY0tjQ3RyalEzX29hNHhWSEN3UVF1VlVJcjBxNEl1MGNEWVJuT0FGc0trTGk5WmYzdFBXQ1RoV3lMVmZ3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE45SGdXRmF0UzRWU3JjQlRqdW9ZRWg3SF9OTmlGWTNnZ3YyUWtBa1VIS0hGY0tjQ3RyalEzX29hNHhWSEN3UVF1VlVJcjBxNEl1MGNEWVJuT0FGc0trTGk5WmYzdFBXQ1RoV3lMVmZ3?oc=5)
+
+---
+
+### [국립암센터, '골육종·흑색종' 암 대사 표적 항암 임상 본격화](https://news.google.com/rss/articles/CBMickFVX3lxTFB5Nm9iSWhLRE9iSlZtdXJfYV9LZ0Z3UVRJUTVrRWxhX3Q1U2JrZ3EzaUNKeWxPbDhFUC1nblhqTDNPVWVVYnJPZ25oWVVwTjVqbTBKeUx1cm5yOGNhSkQ1MkczN3kxLUdMNTVEYUZFa0E1UQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFB5Nm9iSWhLRE9iSlZtdXJfYV9LZ0Z3UVRJUTVrRWxhX3Q1U2JrZ3EzaUNKeWxPbDhFUC1nblhqTDNPVWVVYnJPZ25oWVVwTjVqbTBKeUx1cm5yOGNhSkQ1MkczN3kxLUdMNTVEYUZFa0E1UQ?oc=5)
 
 ---
 

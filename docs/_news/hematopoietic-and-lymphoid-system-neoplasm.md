@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (14건)
+
+### [진성, 혈액암 투병 때 약초 캐러 간 아내 추락 사고…"둘이 오열"](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiWTYwRFRsV3AzazJhSWVVUEhoa2EyMjFMVktFUWtHM2JaZUtDNXgtekFaZ090dGUxVG5uQlpFaU5EamMyYlprUTBjWDl6cWlkclpQTmxlN1JhcnFVeFB0NlY4dmJ1N1dwUV9PcGRhTVAtdmfSAXhBVV95cUxQeUkyZFlXVU96Z29Bckl5bEFwcmZBTTltTFNnSWlKcmlRZ2k3ZElSTjVxQnI0RUR5Zm1PeXlmRmZLUExSLW5jaXpURGJmdHMzV2ktWWNoOURGUGhwUVF0WHdhenFLSHR5VzJ1RkFVWFZ5UDZSWDFQdWE?oc=5)
+
+2026-12-06
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiWTYwRFRsV3AzazJhSWVVUEhoa2EyMjFMVktFUWtHM2JaZUtDNXgtekFaZ090dGUxVG5uQlpFaU5EamMyYlprUTBjWDl6cWlkclpQTmxlN1JhcnFVeFB0NlY4dmJ1N1dwUV9PcGRhTVAtdmfSAXhBVV95cUxQeUkyZFlXVU96Z29Bckl5bEFwcmZBTTltTFNnSWlKcmlRZ2k3ZElSTjVxQnI0RUR5Zm1PeXlmRmZLUExSLW5jaXpURGJmdHMzV2ktWWNoOURGUGhwUVF0WHdhenFLSHR5VzJ1RkFVWFZ5UDZSWDFQdWE?oc=5)
+
+---
+
+### [암 진행 위험 51% 낮춘 애브비·젠맵, 혈액암 신약 허가 신청 한 템포 늦춘 사연](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdk9KeWlLcV9HQXIxSW9IUTZqUmFFb1k0OGtkcEZjMG02bXdoczdJSkNtazJaSkZKMUp4YzNoUExrTzNVVEdVVnpZV3FLdDFVRzM4a3VtT2xiSm92bE9zOXlldWdxQ0JpRmFtV21qZ0xPVnA3U0V3cGtZY0JRcGFXbHc2b0Y?oc=5)
+
+2026-12-06
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdk9KeWlLcV9HQXIxSW9IUTZqUmFFb1k0OGtkcEZjMG02bXdoczdJSkNtazJaSkZKMUp4YzNoUExrTzNVVEdVVnpZV3FLdDFVRzM4a3VtT2xiSm92bE9zOXlldWdxQ0JpRmFtV21qZ0xPVnA3U0V3cGtZY0JRcGFXbHc2b0Y?oc=5)
+
+---
 
 ### [혈액암 막는 방어 기전, 조혈줄기세포 노화 촉진](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WG9zT0o4ZFBGb2xxZE5OSzBNdW5uOUJMSTZNdExxOHdKdG5zNmswazQ1SHFBQzlhZU9QUjRlanZQTEdPU2s0emZZdHlCYU1pUFE2NEZ3Sl9YbmFGazVoT1dxUmJ4RWRTdDJodQ?oc=5)
 
@@ -48,19 +64,19 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [‘전현무계획4’ 진성, 49세 늦깎이 결혼 결심한 진짜 이유… 혈액암 투병 중 피투성이 된 아내 사연에 곽튜브도 오열](https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSTJSR3NGU2ZUbUVILVppVHlGQ09Sd2h1RGE3WXE1VXpiMjh2Tl9lY29aNm9Kai1FdmNBR1JaTkZYeU1GaTRZbnpjZzNXcC1qRDhWcWFkRE5COFphSXdTa2lUNjVMeWhsZnc?oc=5)
+
+2026-12-05
+
+출처: [메디먼트뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSTJSR3NGU2ZUbUVILVppVHlGQ09Sd2h1RGE3WXE1VXpiMjh2Tl9lY29aNm9Kai1FdmNBR1JaTkZYeU1GaTRZbnpjZzNXcC1qRDhWcWFkRE5COFphSXdTa2lUNjVMeWhsZnc?oc=5)
+
+---
+
 ### [혈액암 치료제, 루푸스에도 효과⋯악화 위험 42% 낮춰](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uU0E2NFhmcUVGUEU4MGtwWmNCUVN1dk1DREIxQU13ZDJJQU1xMXc0eFFKSEdFVGlaZlFpajZsMHpCUQ?oc=5)
 
 2026-12-04
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uU0E2NFhmcUVGUEU4MGtwWmNCUVN1dk1DREIxQU13ZDJJQU1xMXc0eFFKSEdFVGlaZlFpajZsMHpCUQ?oc=5)
-
----
-
-### [진성, 혈액암 투병 때 약초 캐러 간 아내 추락 사고…"둘이 오열"](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiWTYwRFRsV3AzazJhSWVVUEhoa2EyMjFMVktFUWtHM2JaZUtDNXgtekFaZ090dGUxVG5uQlpFaU5EamMyYlprUTBjWDl6cWlkclpQTmxlN1JhcnFVeFB0NlY4dmJ1N1dwUV9PcGRhTVAtdmfSAXhBVV95cUxQeUkyZFlXVU96Z29Bckl5bEFwcmZBTTltTFNnSWlKcmlRZ2k3ZElSTjVxQnI0RUR5Zm1PeXlmRmZLUExSLW5jaXpURGJmdHMzV2ktWWNoOURGUGhwUVF0WHdhenFLSHR5VzJ1RkFVWFZ5UDZSWDFQdWE?oc=5)
-
-2026-12-04
-
-출처: [머니투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiWTYwRFRsV3AzazJhSWVVUEhoa2EyMjFMVktFUWtHM2JaZUtDNXgtekFaZ090dGUxVG5uQlpFaU5EamMyYlprUTBjWDl6cWlkclpQTmxlN1JhcnFVeFB0NlY4dmJ1N1dwUV9PcGRhTVAtdmfSAXhBVV95cUxQeUkyZFlXVU96Z29Bckl5bEFwcmZBTTltTFNnSWlKcmlRZ2k3ZElSTjVxQnI0RUR5Zm1PeXlmRmZLUExSLW5jaXpURGJmdHMzV2ktWWNoOURGUGhwUVF0WHdhenFLSHR5VzJ1RkFVWFZ5UDZSWDFQdWE?oc=5)
 
 ---
 
@@ -117,6 +133,14 @@ last_modified_at: 2026-12-05
 2026-12-01
 
 출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZYUUwal9vLWpseVBpR1U5M1JWNUdRVkFPN2k1OHN4V1N4RzhUbHVVS2lMTURpV0tNbDBFWk42eHlVUDZCT3prQ05iakRsSmk1QU1PbkhaTU15T1BzZjlDRTlsdw?oc=5)
+
+---
+
+### [국산 혈액암 치료제 '림카토주' 건강보험 적용 - MTN 머니투데이방송](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04LVBicTZjcUU1cGdhOGZpRi1MLTVSdEtvN2lfRmdKNUpvb1NKRXJrclF0cjBMbEFQaGJhUkgtVF8tbmVZMHIyc1JUbWEwQnJSMVFyTndQZmlKTFVQZHBj?oc=5)
+
+2026-11-30
+
+출처: [MTN 머니투데이방송](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04LVBicTZjcUU1cGdhOGZpRi1MLTVSdEtvN2lfRmdKNUpvb1NKRXJrclF0cjBMbEFQaGJhUkgtVF8tbmVZMHIyc1JUbWEwQnJSMVFyTndQZmlKTFVQZHBj?oc=5)
 
 ---
 

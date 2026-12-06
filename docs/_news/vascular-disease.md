@@ -3,9 +3,9 @@ layout: default
 title: "혈관질환 (vascular disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈관질환 (vascular disease) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 8개."
+description: "혈관질환 (vascular disease) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 8개."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 혈관질환 (vascular disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="혈관질환 (vascular disease) 관련 뉴스는 무엇인가요?">
-<strong>혈관질환 (vascular disease)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 8개입니다.
+<strong>혈관질환 (vascular disease)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,13 +42,21 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
 
 ### [화순군, 심뇌혈관질환 예방관리사업 우수기관 표창 수상 > 뉴스](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9INVRjXzRiZXltVXF3QnpRdXV2T2lHY0ctaXVfaFpWbVB5UFVhaEhyZlJpZVNNQXduRUVFNjh3ZzJTVTVrSE40bGxWbw?oc=5)
 
 2026-12-05
 
 출처: [더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9INVRjXzRiZXltVXF3QnpRdXV2T2lHY0ctaXVfaFpWbVB5UFVhaEhyZlJpZVNNQXduRUVFNjh3ZzJTVTVrSE40bGxWbw?oc=5)
+
+---
+
+### [청도군보건소, 겨울철 뇌혈관질환 예방 > 뉴스 | 대구경북일보](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUszeFBRSlJNZm9UR2pwaERvdmVRcXg4d3dzUkZTNG9PdlEybzcxZVRMYVZaRXlId09RblRXb2FtSjNFMjMySmVLQnJFTFJpa0NiWkU1b0VPXzU0TndFT1JhVFlnSmRVS1M0Y21xTDktYnJNcFhyeWNWT3Yyc3NmUU1JeTJndw?oc=5)
+
+2026-12-05
+
+출처: [대구경북일보](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUszeFBRSlJNZm9UR2pwaERvdmVRcXg4d3dzUkZTNG9PdlEybzcxZVRMYVZaRXlId09RblRXb2FtSjNFMjMySmVLQnJFTFJpa0NiWkU1b0VPXzU0TndFT1JhVFlnSmRVS1M0Y21xTDktYnJNcFhyeWNWT3Yyc3NmUU1JeTJndw?oc=5)
 
 ---
 
