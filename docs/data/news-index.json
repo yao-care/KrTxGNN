@@ -1,15 +1,53 @@
 {
-  "generated": "2026-12-06T08:01:58.522482+00:00",
-  "count": 334,
+  "generated": "2026-12-06T20:51:31.941106+00:00",
+  "count": 383,
   "news": [
     {
-      "id": "d85b2de5c11d",
-      "title": "회복력 있는 여성 네트워크: 유방암 환자를 위한 든든한 지원군.",
-      "published": "2026-12-06T05:07:40+00:00",
+      "id": "cbe97c5bbb38",
+      "title": "[Health&] 기억력 저하 느껴진다면, 치매 위험 살피고 좋은 콜레스테롤 챙겨야",
+      "published": "2026-12-06T20:30:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWd3TEtRck9ScUE2dG5NN0xIV2Z5X1lWaEk2SFJmQjRHNW54VkRranZfZU50ZmJUeTREOFplMlZsUnBiYVZOVmRqb3o5bjBKeEZsLVRTQXc1cDlhQkJhbVUzMXdjSVQ2SWY4dENWYzdCeE50N3pLLUozSTdneXRfazZUcWhrOGpfbzB1Y3NHeDZPckFyU25VU3F3?oc=5"
+          "name": "미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92cFA5UFRGOHVyVXc1Z01FUTlCMmVtWVJ5N01qc0IxYjhlSE15U0dUVDJlTTNRU3pBMGtGNjBMbGh4MERFUjNjTVJwX0dsem9raUh3UUdsTGhtS3pMRFd4TnRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "473ea93583ec",
+      "title": "\"관절 영양제가 치매 앞당길 수도\"…연말 다시 보는 영양제·민간요법 성적표",
+      "published": "2026-12-06T18:58:46+00:00",
+      "sources": [
+        {
+          "name": "시애틀코리안데일리",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tb1JPbnF5czEzcEhpclBIZUl4VVJtVVRFWUdsUHZ6bDJ4SE1zQVU4WnB3Wm5uMTNyVTFTb1VLRnZYcXdWRmtrNG9nYnUwanZJYmhTWUFVMWM2am04OFhuallEeU9pOXdQblFONWJtcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7d7cd877ad8f",
+      "title": "동료에게 한 마디 듣고 검사 받았다가… ‘췌장암’ 찾아낸 여성",
+      "published": "2026-12-06T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iQ0M1aUo3bjVTZjRaME5hY2d0eUx5R01KQ253cFBudFR6NHRZenFkWjJsajBhaFlETjJTMVBGeWhJZGhfTWZOdFJDeDNrdXZhUi1hVzM5LXNFbFZxZWo3Tld2SDNTcjVOZjlVN2ZHbkZ2bVk2aXB6alA1VnZCUlU?oc=5"
         }
       ],
       "keywords": [
@@ -103,13 +141,138 @@
       ]
     },
     {
-      "id": "1a40a72b4114",
-      "title": "진성, 혈액암 투병 때 약초 캐러 간 아내 추락 사고…\"둘이 오열\"",
-      "published": "2026-12-06T03:19:11+00:00",
+      "id": "f52cf94ef722",
+      "title": "호치민시: 3,000명 이상이 무료 건강검진과 위장관암 검진을 받았습니다.",
+      "published": "2026-12-06T16:52:52+00:00",
       "sources": [
         {
-          "name": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiWTYwRFRsV3AzazJhSWVVUEhoa2EyMjFMVktFUWtHM2JaZUtDNXgtekFaZ090dGUxVG5uQlpFaU5EamMyYlprUTBjWDl6cWlkclpQTmxlN1JhcnFVeFB0NlY4dmJ1N1dwUV9PcGRhTVAtdmfSAXhBVV95cUxQeUkyZFlXVU96Z29Bckl5bEFwcmZBTTltTFNnSWlKcmlRZ2k3ZElSTjVxQnI0RUR5Zm1PeXlmRmZLUExSLW5jaXpURGJmdHMzV2ktWWNoOURGUGhwUVF0WHdhenFLSHR5VzJ1RkFVWFZ5UDZSWDFQdWE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2tFR1NwTUhNaTJPVEV6ZExKbkRTVmhWN1pJRmNoRHhvNXV0cjJkRmVZY2hfWGNpMmgzR0pwVURJY3BFWlQ2Yi1LR1duVG1EelU2ejlXeDdzRzlxVnlMX3dHU1UxcGU4R2hwYnN4ckxKZmI5UXl3R1o0bk5HNzZ5NHhMRlZ1QWdkbnVzVjZ6N3NfTzJvbEM1dmVKNFczdzkwc19JWVJpZlcxMWI0cVR6VGVpTGk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b3af228d706",
+      "title": "음성군, 내년부터 제1형 당뇨병 환자 관리기기 구입비 지원",
+      "published": "2026-12-06T13:18:12+00:00",
+      "sources": [
+        {
+          "name": "음성뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iRkYzd0E5MU5UZTh4VWNlV2hzd3BmTWo2dW9aanhpbDZTNkVsRDdqVElaVjZIOUpPRE5LUFFmWjU0U3FTamZrQjFmMzVvNElqQ0ZwN1ZGeEF6R3pqNDV2X1NyaDgxX3NO?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "iddm 1",
+          "keyword": "제1형 당뇨병",
+          "related_drugs": [
+            {
+              "slug": "voglibose",
+              "name": "Voglibose",
+              "url": "/drugs/voglibose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ce9325b9924",
+      "title": "코로나·독감 백신 맞고 혈액암 늘었다?… “인과관계 확인 안돼” [건강+]",
+      "published": "2026-12-06T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "세계일보",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zbzlyTW9MR296TWdSVTJkVlZ0YUQ4MXlvNkpaT3l5T2RGNC1OcFFab2VJZHlYbGFsRy1BTkk3ZXhpSXlESjZHSDBnMlpMMnZzd1N1TlJFb1rSAVRBVV95cUxPZUZlbU5DWEl6UjI1alZBZDJGc1B5c3pNSGJKX1ZjMHViMVZSa05NQzV4SnU0UmpNd3JQR01FRDlrNkl6ZlcwRHp4VzBNREpxc01PVWE?oc=5"
         }
       ],
       "keywords": [
@@ -122,6 +285,313 @@
               "slug": "moxifloxacin",
               "name": "Moxifloxacin",
               "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b06c5efd5a3a",
+      "title": "해열제에도 고열이 지속되면 독감일까요?",
+      "published": "2026-12-06T12:23:39+00:00",
+      "sources": [
+        {
+          "name": "닥터나우",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVl9GdWJSWllzQVhNTnpQRUp2N0d2Tmg0bXhIMm1WRlNORXFHT1NrRU5LdHZGTU54dk9YcHZ0cTdVRy1LQ2k2cU1qLUl3d0tIVzZ4cDBRQV8zd2t2M1Z4ZVZtREQ3b0RqSGlQaFYtMXp4cjdnY05J?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "감기",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6489fba35042",
+      "title": "[성주원의 건강산책] 현대 항암치료의 한계와 암을 이기는 새로운 전략",
+      "published": "2026-12-06T11:43:00+00:00",
+      "sources": [
+        {
+          "name": "울산제일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iVTZrdUlxSWxRenZOaVpfZUI4d1d4UHRGOHFqRkZ0RmE3T2lLbVJvQnllNUdiNkZjSjNvV2tYUmVKTDNQdzhqaXktRFlQZXlueGxTMWlLOTN0bXgzNncxcjVLbkVKUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43bc56e23dd7",
+      "title": "[알아두면 쓸모있는 한의과학]아토피 피부염 증상, ‘빛’으로 읽고 진단한다",
+      "published": "2026-12-06T11:33:00+00:00",
+      "sources": [
+        {
+          "name": "경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CenY1Z1JDei0tQWRSOWg0VDZxM21vR1NWdTBRM2Y1V2dQMHI4dWRJRG9wbnl4MnlrM1JLcXp0U1F0dlZfT1FFNDRIX3FNQ0ZDOG82dWxGMnVVZ9IBX0FVX3lxTE9TTlF3enE1Z2h2cTZCMW9qQm9xcWctVldPYTVZWXhVRms2UzlKLTZ1bnBMOVVvMHNWR3BDS1NCVHFBRXlVTVhSeTdQdTktUWtDTzNXVVlURDhWRUwtUms0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "피부염",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "l-glutamine",
+              "name": "L-Glutamine",
+              "url": "/drugs/l-glutamine/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7e67071ea89",
+      "title": "3일 만에 기억력 돌아왔다…아산병원도 뛰어든 ‘치매 수술’",
+      "published": "2026-12-06T06:35:00+00:00",
+      "sources": [
+        {
+          "name": "미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94bk42OFMySjVCZUJyTHY2eVJwVmh3X18td3l1NmZWUU1hVGZLaGUzOVRyQXNmX1F0dExSazRTNU05dzdEeDRwWGtnME1XUjg5N3ZqUXNOdVZ5VkhhT3VxUWpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "92ec7d877e21",
+      "title": "DGIST, 유전성 파킨슨병 신경세포 자체 보호 원리 규명",
+      "published": "2026-12-06T05:50:11+00:00",
+      "sources": [
+        {
+          "name": "대경일보",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ORHN0b2dtWGZwOWxTaThHZ2FiSXFnbDlBSnZZM2FKX0NLY2RSUjU3a1N6LTZ1aTJhV1J6R25ERkZfWmpoYlJrVmMxSVFTbmJoQ0hNYUcwUlpoX2gxUC0zTmdJMjVBeE43?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "parkinson disease",
+          "keyword": "파킨슨병",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0a18eaf320a0",
+      "title": "젊은 사람들에게 지속적인 두통이 나타난다면 뇌종양과 위험한 곰팡이 감염을 의심해 봐야 합니다.",
+      "published": "2026-12-06T02:20:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTZCVl96Y2hPZXVSQzFKRFVpTHdRX1ZsWm1EX1lBLVVPLUthZmRjZzhVNk5JSnprRnAycDZpTm9qcFMzeFJoSjF6clJ1NkhSSVBRSHdta0pQQ0xLRVJEd0JfMlVnX1ZUS1FfM0pVaWN2RzFuTDlfZzZIRGlOMm5oYXpYNFN5X3k5dm5QM0MwNnFoVUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "종양",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -228,137 +698,6 @@
       ]
     },
     {
-      "id": "0d77320845b1",
-      "title": "노인의 계절성 독감 합병증 위험",
-      "published": "2026-12-06T02:14:18+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "감기",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "37c80b083093",
-      "title": "암 진행 위험 51% 낮춘 애브비·젠맵, 혈액암 신약 허가 신청 한 템포 늦춘 사연",
-      "published": "2026-12-06T01:37:04+00:00",
-      "sources": [
-        {
-          "name": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdk9KeWlLcV9HQXIxSW9IUTZqUmFFb1k0OGtkcEZjMG02bXdoczdJSkNtazJaSkZKMUp4YzNoUExrTzNVVEdVVnpZV3FLdDFVRzM4a3VtT2xiSm92bE9zOXlldWdxQ0JpRmFtV21qZ0xPVnA3U0V3cGtZY0JRcGFXbHc2b0Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hematopoietic and lymphoid system neoplasm",
-          "keyword": "혈액암",
-          "related_drugs": [
-            {
-              "slug": "moxifloxacin",
-              "name": "Moxifloxacin",
-              "url": "/drugs/moxifloxacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fa36e6dd8a6c",
       "title": "국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야",
       "published": "2026-12-06T01:34:22+00:00",
@@ -405,6 +744,51 @@
       ]
     },
     {
+      "id": "876b9c6cd5ba",
+      "title": "[약손+] ‘ADHD’의 진단과 치료 ⑫조용한 ADHD도 있나요?",
+      "published": "2026-12-06T01:00:00+00:00",
+      "sources": [
+        {
+          "name": "대구MBC",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WWTdPck8xODhCVlhHTGVVbEVXOFplbXRzVXR0VV9yTVg3Umw2a1RfT3hRT19mSHdZdGt1a2RsQTJsblM3cmpvOTdHeUs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit hyperactivity disorder, inattentive type",
+          "keyword": "조용한 ADHD",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "5092bbfebdfa",
       "title": "[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스",
       "published": "2026-12-06T01:00:00+00:00",
@@ -419,12 +803,6 @@
           "type": "indication",
           "name": "diabetes mellitus",
           "keyword": "혈당",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "혈압",
           "related_drugs": []
         },
         {
@@ -655,6 +1033,3742 @@
       ]
     },
     {
+      "id": "2a803ae84a2e",
+      "title": "CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산",
+      "published": "2026-12-05T15:05:07+00:00",
+      "sources": [
+        {
+          "name": "라디오코리아",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1scEVOQVA3TGhIZWxzMlFETGFUSjR2LTFhX21tbzJVcjE0T04xaUloUnVRbFE4V0d1Sldna1FsSlAyZW1pOWxCc0NidmVVaHppVmdTaWdQQWloakNNY3Zjb2FIWUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "감기",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9eff27d6ab03",
+      "title": "“당뇨병 있는데, 오십견 조심해야겠네”… 유전적 특성 확인",
+      "published": "2026-12-05T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "당뇨병",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "건염",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "talniflumate",
+              "name": "Talniflumate",
+              "url": "/drugs/talniflumate/"
+            },
+            {
+              "slug": "zaltoprofen",
+              "name": "Zaltoprofen",
+              "url": "/drugs/zaltoprofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26351faa584a",
+      "title": "산전 진료기록으로 임신 12주에 합병증 예측…임신성 당뇨병 판별 성능 가장 높아",
+      "published": "2026-12-05T08:21:16+00:00",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLUkwTG9WT1NuUHBtb0MzRlVLS2NOOVFxUjE0S1BDdVJxSWJpREdUQkhNSjZHaDFUOXotdjJ3Ulp0bnJMUlk5M0V4d0xUSkE4NUxmRGhta3VXVTFUOGNBWWw2MjlsZXQyOERPcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "당뇨병",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ad7c76207184",
+      "title": "혈압약, 심혈관 저위험군에서도 예방 효과…절대 이득은 고위험군서 더 커",
+      "published": "2026-12-05T07:31:40+00:00",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "혈압",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3105f17c1f3c",
+      "title": "국제암연구소, 대마초 흡연 ‘발암 추정’ 2A군으로 분류",
+      "published": "2026-12-05T06:44:04+00:00",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hNmY3bU9jSTR5V2g1cDNzWDRGOGF1M1Q0emxWaV9SaDVOWDJOcDZ2bXdOX2MzaHJZb2NsVmU3empreExMVGdhWUIwUXZFQWhwdjVwTTgwdlFiNXJoZER1Vzg5SWNuak01OTZiag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8de44e4be273",
+      "title": "10년간 인슐린 주사를 맞아온 36세 여성은 새로운 유형의 당뇨병 진단을 다시 받았습니다.",
+      "published": "2026-12-05T05:43:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "당뇨병",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c4dfd372451a",
+      "title": "매일 차 마시면 혈관질환 11%↓…단, 설탕·우유 넣으면 효과 뚝",
+      "published": "2026-12-05T00:44:10+00:00",
+      "sources": [
+        {
+          "name": "엔지오프레스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "혈관질환",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "molsidomine",
+              "name": "Molsidomine",
+              "url": "/drugs/molsidomine/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a69e088fc7a",
+      "title": "“돈만 있으면 치매도 늦출 수 있다?”…수천만원짜리 신약의 ‘숨은 부담’",
+      "published": "2026-12-05T00:25:19+00:00",
+      "sources": [
+        {
+          "name": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81RnpYa1NCa29seVJ6MjNMTHM1SjJrbTVmVzQtaHRZaXNVN0s1dnBGZE5WYmFvLWFhYmFBVndJdktuTUtUQm5KSlgwSTNhUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9b1cb6bc11b9",
+      "title": "[분석] 제1형 당뇨병에도 비만약 주목…인슐린 중심 치료의 변화",
+      "published": "2026-12-05T00:04:00+00:00",
+      "sources": [
+        {
+          "name": "메디파나뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfa0JfRkhYTE9OMlJ4Ujd1emJzLVcyVU8tUXk4TEdlWXNwbl9reE9HYmJvQzJnMHBNS0ZPVnNzUllnOTQxalkxSVdsbnBicTJNZjh5aFlOV0k2a2RuUGNUVjBZWTBRbkVSTXNv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "iddm 1",
+          "keyword": "제1형 당뇨병",
+          "related_drugs": [
+            {
+              "slug": "voglibose",
+              "name": "Voglibose",
+              "url": "/drugs/voglibose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3beb570bd856",
+      "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]",
+      "published": "2026-12-04T22:55:00+00:00",
+      "sources": [
+        {
+          "name": "서울신문",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVkxENENGRWI0bUh3aFI1UWNnY3FYZUstQS1QQW15TUd0dG9aXzJ3aDNadUdySjdOZnJDQTJxdENzeml6dUNKYWNCQlRITlQ3czU3WnNERVVRSWhnS0czSXlYTFNycklybEtYd2F2SUx5WDkzRUc3Wi1Rdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "당뇨병",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "781a4875d050",
+      "title": "완만한 비탈길도 숨차다? 나이 탓 말고 병원으로[베스트 닥터의 베스트 건강법]",
+      "published": "2026-12-04T16:40:00+00:00",
+      "sources": [
+        {
+          "name": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82RF9iY3dNNjN1a2F1dnB5YkZub205UlZBQkV2OUFqaWNMdzg3SnpjVEF6VktXQ0NMenEwSTM4T1R6YnlHOEhZbmVxc1RUdXZqX24wNGV3NFdQRzZFa3hGU0EzUVE1VW5RUXNMQmN2c9IBZkFVX3lxTE1oWjFHOTZfcUhHbkRvMS1kVFl4RE56N3Z4UDRnYXBnbVFPRF9kcXlEZFU4STZaVC1HTUkzeXh0MmNBbklMVUI1aDh5NHM5TGdZQXVVYU9rU0R6eWloekZMNGl1WnJiZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "copd",
+          "keyword": "copd",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "폐쇄성 폐질환",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd43e0bf63d0",
+      "title": "신규 환자 수가 급격히 감소했다고 해서 나병에 대해 방심해서는 안 됩니다.",
+      "published": "2026-12-04T07:46:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFRmZW42d1NoZElZV1QzY3Q3dnVLaFFxcnMzMjk4S0ZwaWZ6Q3VvVElPUV9wTVVONVBnbTQ4LWpKeDU5OVdyTUJrNGNuSVRvdWdweUVFYzQ4WVNQU0FIaDA0RWU4V1VrM2tyX0hMRkF5ZkVoRU93am1DM3dqSXRKWkx6aDZILWltdkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "나병",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8d03c3321ae",
+      "title": "고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시 - THE MOST(더모스트)",
+      "published": "2026-12-04T05:26:35+00:00",
+      "sources": [
+        {
+          "name": "THE MOST(더모스트)",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "고혈압",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "심혈관질환",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "pegteograstim",
+              "name": "Pegteograstim",
+              "url": "/drugs/pegteograstim/"
+            },
+            {
+              "slug": "proxyphylline",
+              "name": "Proxyphylline",
+              "url": "/drugs/proxyphylline/"
+            },
+            {
+              "slug": "tolperisone",
+              "name": "Tolperisone",
+              "url": "/drugs/tolperisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1853d2cb017f",
+      "title": "베트남, 하루 평균 암 사망자 304명… 후기 진단으로 사망률 높아",
+      "published": "2026-12-04T04:38:01+00:00",
+      "sources": [
+        {
+          "name": "굿모닝베트남미디어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MOUdnRFZYb3JleEc5WEpuUk1LdjhJQlBSb2tBYVNGYmJlQWUxWEZia0VERkdpRF9xZzhNYTlYRmV4Um9hd1JVODhCMXgxbGZOOXIwa1diSFBKTE1UeWhHay1SX0syd3diVjdUVnJWTGk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9fd09c34f62",
+      "title": "[오릭스] 육성 선수 모토 켄타가 100만 엔 삭감된 900만 엔에 계약 완료 \"불안이 거의 없는 상태로 임하고 있다\" 우측 쇄골 하정맥 혈전증으로부터의 완전한 부활을 향해 | 퍼시픽 리그.com | 프로야구",
+      "published": "2026-12-04T03:14:21+00:00",
+      "sources": [
+        {
+          "name": "パ・リーグ.com",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "혈전증",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "불안",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e0f15d4401a",
+      "title": "폐암 조기 진단 가능성 열렸다… ‘호흡’으로 암 찾는 시대",
+      "published": "2026-12-04T01:39:11+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01NVN6SU03Mm9wZmRHSHBmVEFlcVNKM0puTm5vOGlhQVpnWlNyYVNkZXliRDR4bGJzRU9uOEpMSkVoaEJ0VDlIQmhGVGxtVkpvYTBhb3ZidlZuNWRYc0VGVUhlRXQ2ZWdKdEtiRFVtRlVBdUM3TXJvNjR6alRDcVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5b1aee3501d",
+      "title": "다발성경화증, 재발 억제돼도 장애 진행…리툭시맙 치료 10년 내 34.4%",
+      "published": "2026-12-03T23:19:08+00:00",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdllualluYVNkNlFTNG5wTVNhNmtFM21RQjM3d1hubkVoRkI5OW5Nb0EzMWp6WXFXMVRnYXlqT0FpYW4tZFVtNUdETmp0SHNOT1RSQkpwOGczbTR3elhwbjJRZTQxbXhZMC1WeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "다발성경화증",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d4784dfc569e",
+      "title": "한국인들 즐겨 먹는데...“그냥 발암물질을 먹는 셈” 전문의 경고 나온 ‘이 음식’ [헬시타임]",
+      "published": "2026-12-03T23:04:15+00:00",
+      "sources": [
+        {
+          "name": "서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84TUZ0MGtsaE5nS0hiTmtrLUdPckpWaU5kVndoWXloRjdMdXVSQnhsaU12NWk2TnJkR24yUW9ZVEZLUjFYWDBHMXNQTWpERUo4bFHSAVNBVV95cUxQYVdpVDFCdE80eDdXUDd2TGdEb2d2UHl3MWNuTHRpeUhpOElOZ3R1SjVPd3hlTXZEdVVxVkhkVVExVndobm5JQzhySjh0MVBIVjdPUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bebb0ae3eb3e",
+      "title": "[인터뷰]다발성경화증, 단계적 치료 넘어 조기 고효능 치료로…접근성은 숙제",
+      "published": "2026-12-03T22:30:00+00:00",
+      "sources": [
+        {
+          "name": "메디코파마",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84NVI1bU1qNkE1OHhXTlFSV2NDRVB2MS02X3BqazQwUS1nZXloOWFQMFlWeUYtY2tIMUczTE5ic185YXhWMW4waS0wUU5jbzFEU0lmYnJmRW1SZkgtT2hMeGRPMUVhb1BsSTYxSy1zLUM4QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "다발성경화증",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "504838c46325",
+      "title": "암을 조기에 발견하면 치료 기회가 확대됩니다.",
+      "published": "2026-12-03T18:39:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RMTVBTmU2QTRIaVkzNlkyYlhydDVDZW51SndaMTgwQTN0MGdBMWwwZjN3anBNdS1JQzNhVXB5eTZPZlpCbTM5MFZzU2RKWWpRQ0pBRVUwTk01b2pOZWVwd1NCWVo3aTZOQTVaTEdDcVpmMlNMVnNxd0xlMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ecbe528b860",
+      "title": "일본식 암 검진 모델: 5년 시행 결과",
+      "published": "2026-12-03T14:32:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHRTNXMtTk5HZldzVHVRV2pKOHJxY2htc01iVDV4MkhGZnNyT1BuUW8xaG9Zdi04OS1RSGxIdFRLc2FNY3l1YndibkRocnJ1dmE2X0VVYzFGVFBkTzlUeUJsaEVacXBNNC03S0NtU0dTdlpibzBEVXYwTUpaZ0JYSmJJUHNPYWFVMVNKZGVIOE9aWFhfVTE3bFhVdjhoczZM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f78e5674b4a",
+      "title": "“엉뚱한 곳에서 췌장암 징후 포착”… 잘 살펴야 할 신체 부위 4곳",
+      "published": "2026-12-03T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVy1YcTFBWHlSdDVrUW8zRjNIQ2MzMkRXaXRpcHZMZ0NtemlCR05yakhfb3ZubHFJVFdFWjJfR1NKYzI0TEwzM1NmZHhhWW9pcDJnUVJqTXJSaU4zejVxZGt3U1djU0FwYlFCdXRWS3otUUp3Y0pXRjRjWWpSXzQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fea79679a08",
+      "title": "조울증 특",
+      "published": "2026-12-03T11:14:55+00:00",
+      "sources": [
+        {
+          "name": "네이트",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUHU3QkZieW1EZjB4YWlrc1poZFJFd09TNzFVdHhnMHhEdk5qcFRpZUFJa0VwZ3Rvek8wQzczS1VXOHZ1VlpUR2tCZVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "조울증",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b74e954891e",
+      "title": "암세포끼리 ‘십시일반’ 영양분 나눠주며 항암제 공격 버틴다",
+      "published": "2026-12-03T10:01:42+00:00",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFVsNmx1cWdiSTlEVzJNVjNOaVlfVXZ6UEd3RzVmOXIwbHp5a20tT1NhSW1xc2Y1c3Z1UGxYcEZtNUxUSlBDLVkweDZxUEZ3dEFJbUZyaEt1eFJ3Z1RoV2RkZHhiaVNUZHJXMXJ1WjJMODZCTGNheGdfSXJnUGpIb1hqSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a28fab10823",
+      "title": "재발완화형 다발성경화증, 리툭시맙 12개월 간격도 3년간 질병 억제 유지",
+      "published": "2026-12-03T09:29:50+00:00",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hVFViVmFqOTFYaGtqMGZyWFNleFpzdXdRbWlZRWxPYjFLZGNzRGVCaFBSUXc3NmRXdExkTVo5dW5QVmNKZXExUERVcWN4bU9iX0ZRNUpjNFBiTFNYd3VQWmNNRkh0WTJ6Q1FhSA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "relapsing-remitting multiple sclerosis",
+          "keyword": "재발완화형 다발성경화증",
+          "related_drugs": [
+            {
+              "slug": "dactinomycin",
+              "name": "Dactinomycin",
+              "url": "/drugs/dactinomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe78c3b937c4",
+      "title": "조울증 20대 청년 존속살해…치료 먼저? 처벌 먼저?",
+      "published": "2026-12-03T09:18:19+00:00",
+      "sources": [
+        {
+          "name": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTUxVbEp2NnBNU2hxVEc0dUdLbmtCZkRKX3NaQmR1V2F3X20yMlVhMFJLQV95cF9GWUhSMVpfLUxQeGJxU0xYcDVuNXZTenNTTWdoRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "조울증",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "847fbef45874",
+      "title": "나병은 완전히 사라지지 않았으며, 피부염으로 오인되기 쉽습니다.",
+      "published": "2026-12-03T08:51:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "나병",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "피부염",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "l-glutamine",
+              "name": "L-Glutamine",
+              "url": "/drugs/l-glutamine/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ae9bfd23c2a",
+      "title": "항암제 노출 8시간 만에 난소서 세포사멸 관련 신호",
+      "published": "2026-12-03T08:34:29+00:00",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RSGJ5OXVCWnNnMGVoLXFEMDhMMFdnbTlKSXF3dVdYMDVvYnFjQU5sYldaY3d4STBHM1NKZE5YNWRuVGhKbzk0S1pwdVY3VF9XNUQ4QkduM3NqeU5DN0xWaWtaSlR1bnJ5X0pkWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "항암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffc4e569a0ab",
+      "title": "케이사인 \"KMS 솔루션에 한국형 양자내성암호 적용\"",
+      "published": "2026-12-03T04:24:36+00:00",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHY19PaWQ2ZkpsSGkxQU52Skp1eHdITGpkaEFoMThQQVJNd1Zac2M1VzZFNmRPSUZkWVB6ODBMbTd1NzNzbXFQSnNpT2t2ZUJzRndkdGR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc1f20f2123f",
+      "title": "2년 동안 지속된 통증 없는 붉은 반점은 나병으로 밝혀졌습니다.",
+      "published": "2026-12-03T03:43:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZU5yMGZkclY0dGU2UE05ajhTeVRpXzBsX3lFVG5uUXBPemVWRExoZnBlVzA0NjE5UTRzSTAwbWxKdk9YQTRzR1dJMy1McDY3MW80eHdyVlczY2dMd1VVY0V5Y2hXWlNnNWs3eG95NlZpd1paWWdBTUpjaU0yMXVtb2h1RjZkQVlKVTBN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "나병",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f678569302d9",
+      "title": "전신경화증 시장 ‘꾸준한’ 성장 전망",
+      "published": "2026-12-03T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "의학신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUQ3lCdGZnai1xWmhhQTFqdHpJckkxYjRwT3ZCRFIyWjBEMkFURDNDSC04UjlfSmM0anFHSVo3Wl80OEhNZWNhR2NRVnd2OS1xU0ZyaVJIb0o1MU1uNVRQd1gyX1dIdDhMRGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diffuse scleroderma",
+          "keyword": "전신경화증",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "chloramphenicol",
+              "name": "Chloramphenicol",
+              "url": "/drugs/chloramphenicol/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "ciprofloxacin",
+              "name": "Ciprofloxacin",
+              "url": "/drugs/ciprofloxacin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "norfloxacin",
+              "name": "Norfloxacin",
+              "url": "/drugs/norfloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df06eef4c7f2",
+      "title": "중장년 식탁, 대장암 경고등 비상",
+      "published": "2026-12-03T01:28:00+00:00",
+      "sources": [
+        {
+          "name": "이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqMm43elJKWFZKWlpOT3Z2YURSSXB0Y3poazVsUmpQcEZzYm1JOW1zT2wyamR5YVBQX0xEQ1Y5ZmZGcmhKd0xSR1IwcDBJc0g2VmF1ZUFwOW5WUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfb801c77dcd",
+      "title": "까오 티엔 트랑: 33세에 전암성 병변 진단을 받았지만, 남편과 함께 만족스러운 삶을 누리고 있다.",
+      "published": "2026-12-03T01:19:28+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFo3YjFEaEJPa1p5OEUyYWx3MldtMzVFbFBoS1NRdGZDNkpZNTFqRFFxTkNSTzB1TXlzc2VtS3ZaaGxYbkR5eFpWcWQ0aTVpUEVveWJKZ08wbVZMdy01SGdZUkpKWTVOVHh1cFM5WEVSX1FsaWg5NGVMS1pBM18xclNlcndiYzUwN1NYbW1FQUIyLWlDQTV3Y210T1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pre-malignant neoplasm",
+          "keyword": "전암성 병변",
+          "related_drugs": [
+            {
+              "slug": "cetuximab",
+              "name": "Cetuximab",
+              "url": "/drugs/cetuximab/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lindane",
+              "name": "Lindane",
+              "url": "/drugs/lindane/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "Niraparib",
+              "url": "/drugs/niraparib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57bf8646ad13",
+      "title": "초미세먼지 노출 높을수록 당뇨병 환자 혈당 지표 나빠…알부민뇨도 증가",
+      "published": "2026-12-02T09:11:38+00:00",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52R1U0ZEVGNlgxWnZralNCYkdZX3VXbUp1RVBwTkYxY3VVWEczQ0JCaVJqdHEzcnlVeU4yckxFVmxaNkhkSG1VeDFJLWNTaEwwSXRDRDNyWFZlYWF5cW1FcUE4ZnVSZTR6Rm02dQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "당뇨병",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "087a4d768a83",
+      "title": "“30분 더 잘까, 움직일까?”… 사망 위험 낮추는 선택은",
+      "published": "2026-12-02T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "하이닥",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVlVtUWF5eXVtLVExV3JwZ3NRZlVvV2dLSkhITFhwTVRPajlURndOV1Z5OVJyMDNvNGE0QnJWRVBxMnBUbFRrUS1BOWsyekxsQ2pUNHgyZ0FvUWY3V2VtVDVHMkxodFRoQmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "심장병",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "pegteograstim",
+              "name": "Pegteograstim",
+              "url": "/drugs/pegteograstim/"
+            },
+            {
+              "slug": "proxyphylline",
+              "name": "Proxyphylline",
+              "url": "/drugs/proxyphylline/"
+            },
+            {
+              "slug": "tolperisone",
+              "name": "Tolperisone",
+              "url": "/drugs/tolperisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73fbc27cc28c",
+      "title": "영국, HIV 전파 종식 목표 연도 2030 - 자문관은 유럽이 통제력을 잃을 위험이 있다고 경고",
+      "published": "2026-12-02T01:10:00+00:00",
+      "sources": [
+        {
+          "name": "Mezha.net",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdXWjMwWWxZbVF2WFJaeERjYUVpZks1cWF4MVk5SXNUS0Utd2VSaGpycU1VWWEyNS1naXd3ajB5N0lCUlVMWDJHOWhDLW11eExEQ0xLQUNDMU82bnNZRDBrVTV3YWpCcHRMQkdaVGxnYUdhMTJUUllCdEt1LXFPdkRhNWJTa1ZZd1g5ejcyeXFVXy1jYUwwSm5fMXQ4TUxFaVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "HIV 감염",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "darolutamide",
+              "name": "Darolutamide",
+              "url": "/drugs/darolutamide/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "eltrombopag",
+              "name": "Eltrombopag",
+              "url": "/drugs/eltrombopag/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "estramustine",
+              "name": "Estramustine",
+              "url": "/drugs/estramustine/"
+            },
+            {
+              "slug": "fluvastatin",
+              "name": "Fluvastatin",
+              "url": "/drugs/fluvastatin/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "lurbinectedin",
+              "name": "Lurbinectedin",
+              "url": "/drugs/lurbinectedin/"
+            },
+            {
+              "slug": "pitavastatin",
+              "name": "Pitavastatin",
+              "url": "/drugs/pitavastatin/"
+            },
+            {
+              "slug": "prucalopride",
+              "name": "Prucalopride",
+              "url": "/drugs/prucalopride/"
+            },
+            {
+              "slug": "remdesivir",
+              "name": "Remdesivir",
+              "url": "/drugs/remdesivir/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "telbivudine",
+              "name": "Telbivudine",
+              "url": "/drugs/telbivudine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4046b8645bfe",
+      "title": "울릉도서 70대 장폐색 환자 소방헬기로 긴급 이송…예천군 한천서 80대 여성 심정지",
+      "published": "2026-12-02T00:27:25+00:00",
+      "sources": [
+        {
+          "name": "더팩트",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EeVV3WjhMZDhtTDgtbXJOS25oZEtXR1gyR01OMy0wSk8tVWRmOG9CLWNtdGtIN05faXVZaUJPRkctR1RBOWNLRUFjTnE0amhiMVg3QVN2TzU1REHSAVZBVV95cUxQd2JPSVFKZXhUTTN4Y0xEM2IyYWEwbzlvVnFvdVdCcUdtUDJiMlRTczJ1NzVCaHhreGwwMWs3UFE3NGFuZ0NLZm1Id1FaRWNlS2h2Q01uQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "장폐색",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            },
+            {
+              "slug": "serine",
+              "name": "Serine",
+              "url": "/drugs/serine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a46ca5272805",
+      "title": "AI 피부암 진단 앱 정확도 미흡…흑색종 20건 모두 놓친 앱도 있어",
+      "published": "2026-12-01T23:53:38+00:00",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GWXZEU3ZuUERfZGwwUGRYdHFSSzZNRlZTWkFLRzdoUmxXdTJncE4xUTAyMGpkcnpnRlZKR2FnNkVGOHZBZGlqSGFHbzNxVnVyanZXQVh3Ql85SlQ1anduNEwwNUwxbTV6MDNiXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "흑색종",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fc57888604b9",
+      "title": "Freenome, Piper Sandler 콘퍼런스서 다중 암 검사 확대 전략 제시 - Investing.com 한국어",
+      "published": "2026-12-01T22:25:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzWjFYQ2RDU09McGhvb1JRWFFXNEUzOVlwU085V0N6TWFoZDV5Z1VEeC1vVGtKOXlJb2JuZlFUMFNUUHhUWGVCNm1lZlY1MGF2aEdYMTVTV2tZQ0xHbkMwT3M1MUZvd3Y3ZURhY2lraw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd1aae71619f",
+      "title": "임신 중 고혈압, 출산 후 심혈관질환 위험 높여 - DongA Science",
+      "published": "2026-12-01T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "DongA Science",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "고혈압",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "심혈관질환",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "pegteograstim",
+              "name": "Pegteograstim",
+              "url": "/drugs/pegteograstim/"
+            },
+            {
+              "slug": "proxyphylline",
+              "name": "Proxyphylline",
+              "url": "/drugs/proxyphylline/"
+            },
+            {
+              "slug": "tolperisone",
+              "name": "Tolperisone",
+              "url": "/drugs/tolperisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e727219b8fec",
+      "title": "대장 내시경, 내겐 용기가 필요한 일이었다",
+      "published": "2026-12-01T08:56:00+00:00",
+      "sources": [
+        {
+          "name": "OhmyNews",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fVTZXZFdscTZ5TUFicXF6MUVOc1E4Tlh6enVPTFJ1WTA4Q1hYay1YWEdnWS0zUTJZaGYwV1dYckRXUFBsX0EyanB3UkY4bHYwbUpJbUUzSm1ZQTFpTnhYYVltR09EbFJVeElRY0NBZXA3djh6cFNR0gF0QVVfeXFMUHJzVUpxOWlOdkRFNWNvWDdWb0ZLS0FhN2ZwSC1LQW0zNWpBLUJfRXg0czcxbjhJNWNQcWVCWU1sMlB6d1h4VXFUQkt2MVF4NUhndlVhYkppYkp4RWo0Ulc2d0tNclVRakV5SFg5azVGN3dJWDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01d409c4550f",
+      "title": "다발성경화증 치료제 감염 위험 천차만별…‘오크렐리주맙’ 투여군, 감염으로 입원할 위험 2.9배",
+      "published": "2026-12-01T07:31:04+00:00",
+      "sources": [
+        {
+          "name": "헬스코리아뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jUFNkYVZvQzBzZnNuenFpUFMzNG5BYk43Sk9hUlNFUWo0UEVLdEhFTkJoVGd1RXV6aGxtX00xa3RFcExKb3A4UTVVYUlWenRUcGJQVC10clM4LUJOX2hMYkJyQnBpMVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "다발성경화증",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d08ec57f411f",
+      "title": "유난히 잦아진 트림, 대장암의 신호일 수도",
+      "published": "2026-12-01T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUzdKc2lUV0g5N0h4aUxpWHl1dDlBdkd4LWNJMzVYVGRLM0hBOHN5RkxfTzdzR193UWU1MTRMeUh5WGRxS0MwMFVoNzZHWS1neHlyUXU1YTIzX3c3OUdGbkdHT0dQYm9MY1B0SXN3ek5pbWNhVTBrXzdJTDU3bjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29bb3b60241a",
+      "title": "감 많이 먹은 뒤 복통·구토 반복되면 장폐색 확인해야",
+      "published": "2026-12-01T05:36:50+00:00",
+      "sources": [
+        {
+          "name": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVg5a0FZS0RRTEl6anJFc0hMdm1IU3RKall3aS02ajNZbGJWdko5RTg0cVVWelM1ZXY0RDQ5TWNueEFkekQ2VXlXMDJQRTJHcEdZdlBuZnpVdXVEV2xtT3V1Qld3bDFkRDIzMnU0b2JVN3lubEVkTWF5SWxGbEVwdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "장폐색",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            },
+            {
+              "slug": "serine",
+              "name": "Serine",
+              "url": "/drugs/serine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b894e8193efd",
+      "title": "\"암 때문에 폐경이\"…'캐나다 국가 크게 틀린' 美 여가수, 눈물 쏟다→NHL 경기 앞두고 불렀다가 뭇매 \"유방암 이후 기억력 감퇴\"",
+      "published": "2026-12-01T03:39:41+00:00",
+      "sources": [
+        {
+          "name": "xportsnews.com",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XTnk0UFNkMnRVb25sVFF1QUVrOENDb3hwczdsUHJ1dnpjM3g0SUhYMERmRldnU1VvdFVQRkp1TnNpSGRlZ0lxSk5acmhGdkRuRU15Uw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77a1277da285",
+      "title": "자궁경부암, 예방할 수 있는 암이다",
+      "published": "2026-12-01T01:48:14+00:00",
+      "sources": [
+        {
+          "name": "https://www.theleader.co.kr/",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GeVhhVi1aSUpZeGl0SDFlVWwwSzc2YWZwY1Y0VjlHUDl6S3JhQTlBNnFkbzFYOGpQejVZNW43TlFGNURvU2hBVTBDQll6MmttaXZEZW5YekhDSnY2ZFBYUlVMOEs2NXpHcHRWN0Jn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "607081704cf4",
+      "title": "김양현 고려대 안암병원 교수, AOM 연구비 수상",
+      "published": "2026-12-01T00:32:00+00:00",
+      "sources": [
+        {
+          "name": "후생신보",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8zVG5lelk5MHRzN2VSd194OUF4dXIzcjZaTHJRUTY0TVFIOE8wUE9uRk04MndmQkNnZldLQ3FVMC1Xek9F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a94340965881",
+      "title": "中 펑리위안 여사, WHO ‘2026 세계 에이즈의 날’ 고위급 기념행사에 서면 축사-Xinhua",
+      "published": "2026-12-01T00:15:37+00:00",
+      "sources": [
+        {
+          "name": "신화망",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzbnZuVW44el9kenNTZWNlcC1IS1Y4YUxDYXVvU3NjR2hQOFV6RUN5aVU2ZUpMR0pWanVEZ2ZKN3N5WTN0ODA4TS1RRk80OW1kMTFua3hwcUJPN2lYM09KU3BtNkNhRE80Mk9zMXBDdmdieGtjbXZEQjlPbEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "863aaf7926fd",
+      "title": "서울대 묵인희 교수팀, 알츠하이머병 진행에 따른 뇌 속 면역세포 신호 변화 규명",
+      "published": "2026-11-30T23:50:34+00:00",
+      "sources": [
+        {
+          "name": "한국대학신문",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2c3hvU3dtakdRV2pYU1A5bjlHMEJtSWVxc0VxaFdrYU1xNDNmSzhaazdZdXRpMU1PZmItMWE2ai1sZldyeFoyQUtNaGhSU281SzVUT2pqcFJkMVBPbmlnOENPX05mZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "알츠하이머병",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cdb6f9c1b11e",
+      "title": "임신부 대사질환 문제가 자녀 심혈관질환 위험으로 '대물림'",
+      "published": "2026-11-30T21:06:05+00:00",
+      "sources": [
+        {
+          "name": "메디칼업저버",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yaFVTZk9TVnVNZVlGcXcycTVpeV9TN1Fpa1lmQ2QwcnVaM291ekVBa0t3UDhOMkJ0VXF5RUxkMllnRm1kTnFRcXlwVWlWU2YyT3ZkMWQ0ZWlEcFBuazhVTUNpT1ZRTkM5WkRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "심혈관질환",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "pegteograstim",
+              "name": "Pegteograstim",
+              "url": "/drugs/pegteograstim/"
+            },
+            {
+              "slug": "proxyphylline",
+              "name": "Proxyphylline",
+              "url": "/drugs/proxyphylline/"
+            },
+            {
+              "slug": "tolperisone",
+              "name": "Tolperisone",
+              "url": "/drugs/tolperisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8cd0961c8c0",
+      "title": "앤트로픽, 양자내성암호 취약점 발견했나...연구 발표 임박",
+      "published": "2026-11-30T20:26:16+00:00",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yZzVwUmxyQzVWeG1YRHRnSlhkUno0RHVCOEtFYmRrSEVZR1NjN19FdjNBa0ZaaDJwakpzWkpSSkVUUDBTNXY1aU56dDRXN1lSem41R0ZRSkdWSGltT3FKREp0R2F6T3dxVXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f44557a0a1ea",
+      "title": "팝핀현준 \"암 되기 바로 직전 발견\"…선종 제거 후 핼쑥해진 근황",
+      "published": "2026-11-30T05:01:52+00:00",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42NnZXdTZPS1VjTkQzelJUbmJPc0tyY2pzWVhSQTJydGpDWjJkNnZvaUdoSVFYSHdsTnpocEFGQjV1V28zR1VXenFWR3dMMXlFSmZ4MExFZjV0S25PNE1VSUxLRFlPZms3STlmeFBEODZnSUnSAXhBVV95cUxQQ1BreDJvUkRZV29EcGZZc19FRUUxbF9SY3VzUVVvaUZlRGsxdkhtR2xFeE81N0Nhamo5QWlkbFg4VVlUaGFFZVF6cjcwN05tMUZBZndfZ0R1cmc4U0tvNVYxVnYyRExRZHp4eHlvRDJaV2ZuV2tUcUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c72b5ea689d7",
+      "title": "인천서 제1형 당뇨병 맞춤형 컨설팅 열려...허종식 의원 “패치형펌프 등 건보 적용 추진”",
+      "published": "2026-11-30T01:32:36+00:00",
+      "sources": [
+        {
+          "name": "미디어인천신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRjBOV21ERXhMWEhSYzA4NmY1LWZOVlFZdEpVNXhMYW9kX016OXkwQ2pGOUo3Qm9IWFNuaHp4d2poVk1IbGNLM0p0R2tzaTd5TVB5RERpdVluZGNPVXZSVmlDdGpGUGhoNFRZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "iddm 1",
+          "keyword": "제1형 당뇨병",
+          "related_drugs": [
+            {
+              "slug": "voglibose",
+              "name": "Voglibose",
+              "url": "/drugs/voglibose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c16f075d69a2",
+      "title": "“위암 될 뻔, 아내 덕분에 살아”…팝핀현준, 몰라보게 야윈 근황",
+      "published": "2026-11-30T01:01:27+00:00",
+      "sources": [
+        {
+          "name": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tV3BTb09IOFZ5azYtVmN5V0hSU2NMUURJd2VuZVdaYjIwckwxNnBBMV8tNWEyZldDTjVxRjhfbGdfaUFHWEg2ZE1CMl92SE8zbHBDcWFBLV8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5c21829247c",
+      "title": "인천시, 제1형 당뇨병 환자·가족 맞춤형 컨설팅 개최",
+      "published": "2026-11-30T00:31:57+00:00",
+      "sources": [
+        {
+          "name": "시민의소리",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwLWZ1aVh3TTR3VENWdWVhcHhVemJWN2lxdkloSUgxWjN1aTZ3Z1hiT0hjUFRQSkJJb0p4aVlhZzlPX29NbEF5c2xPVXY0a0xTTmgxWXFvU2hRd2hqZ3BLa25Bc2dyVzdxV3hFctIBcEFVX3lxTE5iZl9YVHZXOEtSNjRWQldQekZucXpTRmhRb19JRkhTNTNvYnZIVXk5RkpTZXYySWhlWnVmS0MzVUdVUDkxVG9xSnJSdTVHenFCNWpya1lIT2hRUHl1cE9nZV9GSDZqa3Z1bzRleG5PS2U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "iddm 1",
+          "keyword": "제1형 당뇨병",
+          "related_drugs": [
+            {
+              "slug": "voglibose",
+              "name": "Voglibose",
+              "url": "/drugs/voglibose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c023680e24b",
+      "title": "3주간 당근 갈아 마셨더니 '깜짝'…대장암 진행 신호에 제동 걸렸다",
+      "published": "2026-11-29T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JTTlIRDZqNGdxVkFWMTR2dWtrSkk1UzBxMDd0dWNHZ3FnT0otd3NLcm1yaGJqYjRIb2lXOWdzcjlkUWNkcjNPYjlxcXM0RFJCQk9UYnpoci01dERIaWV6OFJOUVNCWGtQTlHSAW9BVV95cUxPeW1aV1I0STc0OVM0MTJEeF9qbEFTeVRxOF85WnE1LVBlLVFBM051MHJXR1hPSExQRXJkUkFPVU1OUGc0V3BrZjRpdmRBUUlIU21tSUFsRzBXYjZ3TkVYZWZTZGFpb1dScllfaFItWlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d85b2de5c11d",
+      "title": "회복력 있는 여성 네트워크: 유방암 환자를 위한 든든한 지원군.",
+      "published": "2026-12-06T05:07:40+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWd3TEtRck9ScUE2dG5NN0xIV2Z5X1lWaEk2SFJmQjRHNW54VkRranZfZU50ZmJUeTREOFplMlZsUnBiYVZOVmRqb3o5bjBKeEZsLVRTQXc1cDlhQkJhbVUzMXdjSVQ2SWY4dENWYzdCeE50N3pLLUozSTdneXRfazZUcWhrOGpfbzB1Y3NHeDZPckFyU25VU3F3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a40a72b4114",
+      "title": "진성, 혈액암 투병 때 약초 캐러 간 아내 추락 사고…\"둘이 오열\"",
+      "published": "2026-12-06T03:19:11+00:00",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiWTYwRFRsV3AzazJhSWVVUEhoa2EyMjFMVktFUWtHM2JaZUtDNXgtekFaZ090dGUxVG5uQlpFaU5EamMyYlprUTBjWDl6cWlkclpQTmxlN1JhcnFVeFB0NlY4dmJ1N1dwUV9PcGRhTVAtdmfSAXhBVV95cUxQeUkyZFlXVU96Z29Bckl5bEFwcmZBTTltTFNnSWlKcmlRZ2k3ZElSTjVxQnI0RUR5Zm1PeXlmRmZLUExSLW5jaXpURGJmdHMzV2ktWWNoOURGUGhwUVF0WHdhenFLSHR5VzJ1RkFVWFZ5UDZSWDFQdWE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "혈액암",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d77320845b1",
+      "title": "노인의 계절성 독감 합병증 위험",
+      "published": "2026-12-06T02:14:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "감기",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "37c80b083093",
+      "title": "암 진행 위험 51% 낮춘 애브비·젠맵, 혈액암 신약 허가 신청 한 템포 늦춘 사연",
+      "published": "2026-12-06T01:37:04+00:00",
+      "sources": [
+        {
+          "name": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdk9KeWlLcV9HQXIxSW9IUTZqUmFFb1k0OGtkcEZjMG02bXdoczdJSkNtazJaSkZKMUp4YzNoUExrTzNVVEdVVnpZV3FLdDFVRzM4a3VtT2xiSm92bE9zOXlldWdxQ0JpRmFtV21qZ0xPVnA3U0V3cGtZY0JRcGFXbHc2b0Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "혈액암",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "ff134d35011f",
       "title": "아토피 피부염 증상, 이젠 ‘빛’으로 읽는다[알아두면 쓸모있는 한의과학]",
       "published": "2026-12-05T23:00:00+00:00",
@@ -738,25 +4852,6 @@
           "type": "indication",
           "name": "melanoma",
           "keyword": "흑색종",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "2a803ae84a2e",
-      "title": "CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산",
-      "published": "2026-12-05T15:05:07+00:00",
-      "sources": [
-        {
-          "name": "라디오코리아",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1scEVOQVA3TGhIZWxzMlFETGFUSjR2LTFhX21tbzJVcjE0T04xaUloUnVRbFE4V0d1Sldna1FsSlAyZW1pOWxCc0NidmVVaHppVmdTaWdQQWloakNNY3Zjb2FIWUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "감기",
           "related_drugs": []
         }
       ]
@@ -1133,125 +5228,6 @@
       ]
     },
     {
-      "id": "ad7c76207184",
-      "title": "혈압약, 심혈관 저위험군에서도 예방 효과…절대 이득은 고위험군서 더 커",
-      "published": "2026-12-05T07:31:40+00:00",
-      "sources": [
-        {
-          "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "혈압",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3105f17c1f3c",
-      "title": "국제암연구소, 대마초 흡연 ‘발암 추정’ 2A군으로 분류",
-      "published": "2026-12-05T06:44:04+00:00",
-      "sources": [
-        {
-          "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hNmY3bU9jSTR5V2g1cDNzWDRGOGF1M1Q0emxWaV9SaDVOWDJOcDZ2bXdOX2MzaHJZb2NsVmU3empreExMVGdhWUIwUXZFQWhwdjVwTTgwdlFiNXJoZER1Vzg5SWNuak01OTZiag?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2be0e9f17e98",
       "title": "화순군, 심뇌혈관질환·감염병 예방관리 성과…우수기관 표창",
       "published": "2026-12-05T06:29:46+00:00",
@@ -1481,112 +5457,6 @@
               "slug": "moxifloxacin",
               "name": "Moxifloxacin",
               "url": "/drugs/moxifloxacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3beb570bd856",
-      "title": "비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]",
-      "published": "2026-12-04T22:55:00+00:00",
-      "sources": [
-        {
-          "name": "서울신문",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVkxENENGRWI0bUh3aFI1UWNnY3FYZUstQS1QQW15TUd0dG9aXzJ3aDNadUdySjdOZnJDQTJxdENzeml6dUNKYWNCQlRITlQ3czU3WnNERVVRSWhnS0czSXlYTFNycklybEtYd2F2SUx5WDkzRUc3Wi1Rdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "당뇨병",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -1831,42 +5701,6 @@
               "slug": "moxifloxacin",
               "name": "Moxifloxacin",
               "url": "/drugs/moxifloxacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "781a4875d050",
-      "title": "완만한 비탈길도 숨차다? 나이 탓 말고 병원으로[베스트 닥터의 베스트 건강법]",
-      "published": "2026-12-04T16:40:00+00:00",
-      "sources": [
-        {
-          "name": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82RF9iY3dNNjN1a2F1dnB5YkZub205UlZBQkV2OUFqaWNMdzg3SnpjVEF6VktXQ0NMenEwSTM4T1R6YnlHOEhZbmVxc1RUdXZqX24wNGV3NFdQRzZFa3hGU0EzUVE1VW5RUXNMQmN2c9IBZkFVX3lxTE1oWjFHOTZfcUhHbkRvMS1kVFl4RE56N3Z4UDRnYXBnbVFPRF9kcXlEZFU4STZaVC1HTUkzeXh0MmNBbklMVUI1aDh5NHM5TGdZQXVVYU9rU0R6eWloekZMNGl1WnJiZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "copd",
-          "keyword": "copd",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "폐쇄성 폐질환",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
             }
           ]
         }
@@ -2198,52 +6032,6 @@
       ]
     },
     {
-      "id": "c8d03c3321ae",
-      "title": "고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시 - THE MOST(더모스트)",
-      "published": "2026-12-04T05:26:35+00:00",
-      "sources": [
-        {
-          "name": "THE MOST(더모스트)",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "고혈압",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "심혈관질환",
-          "related_drugs": [
-            {
-              "slug": "doxofylline",
-              "name": "Doxofylline",
-              "url": "/drugs/doxofylline/"
-            },
-            {
-              "slug": "pegteograstim",
-              "name": "Pegteograstim",
-              "url": "/drugs/pegteograstim/"
-            },
-            {
-              "slug": "proxyphylline",
-              "name": "Proxyphylline",
-              "url": "/drugs/proxyphylline/"
-            },
-            {
-              "slug": "tolperisone",
-              "name": "Tolperisone",
-              "url": "/drugs/tolperisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d356a4c2c6dc",
       "title": "“잠을 오래 자도 문제”… 심장병 환자, 수면 9시간 넘으면 사망 위험 51% 높아",
       "published": "2026-12-04T05:10:00+00:00",
@@ -2390,363 +6178,6 @@
               "slug": "moxifloxacin",
               "name": "Moxifloxacin",
               "url": "/drugs/moxifloxacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c9fd09c34f62",
-      "title": "[오릭스] 육성 선수 모토 켄타가 100만 엔 삭감된 900만 엔에 계약 완료 \"불안이 거의 없는 상태로 임하고 있다\" 우측 쇄골 하정맥 혈전증으로부터의 완전한 부활을 향해 | 퍼시픽 리그.com | 프로야구",
-      "published": "2026-12-04T03:14:21+00:00",
-      "sources": [
-        {
-          "name": "パ・リーグ.com",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "thrombotic disease",
-          "keyword": "혈전증",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "palbociclib",
-              "name": "Palbociclib",
-              "url": "/drugs/palbociclib/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            },
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "불안",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d4784dfc569e",
-      "title": "한국인들 즐겨 먹는데...“그냥 발암물질을 먹는 셈” 전문의 경고 나온 ‘이 음식’ [헬시타임]",
-      "published": "2026-12-03T23:04:15+00:00",
-      "sources": [
-        {
-          "name": "서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84TUZ0MGtsaE5nS0hiTmtrLUdPckpWaU5kVndoWXloRjdMdXVSQnhsaU12NWk2TnJkR24yUW9ZVEZLUjFYWDBHMXNQTWpERUo4bFHSAVNBVV95cUxQYVdpVDFCdE80eDdXUDd2TGdEb2d2UHl3MWNuTHRpeUhpOElOZ3R1SjVPd3hlTXZEdVVxVkhkVVExVndobm5JQzhySjh0MVBIVjdPUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4f78e5674b4a",
-      "title": "“엉뚱한 곳에서 췌장암 징후 포착”… 잘 살펴야 할 신체 부위 4곳",
-      "published": "2026-12-03T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVy1YcTFBWHlSdDVrUW8zRjNIQ2MzMkRXaXRpcHZMZ0NtemlCR05yakhfb3ZubHFJVFdFWjJfR1NKYzI0TEwzM1NmZHhhWW9pcDJnUVJqTXJSaU4zejVxZGt3U1djU0FwYlFCdXRWS3otUUp3Y0pXRjRjWWpSXzQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3b74e954891e",
-      "title": "암세포끼리 ‘십시일반’ 영양분 나눠주며 항암제 공격 버틴다",
-      "published": "2026-12-03T10:01:42+00:00",
-      "sources": [
-        {
-          "name": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFVsNmx1cWdiSTlEVzJNVjNOaVlfVXZ6UEd3RzVmOXIwbHp5a20tT1NhSW1xc2Y1c3Z1UGxYcEZtNUxUSlBDLVkweDZxUEZ3dEFJbUZyaEt1eFJ3Z1RoV2RkZHhiaVNUZHJXMXJ1WjJMODZCTGNheGdfSXJnUGpIb1hqSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -3085,106 +6516,6 @@
           "name": "melanoma",
           "keyword": "흑색종",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ffc4e569a0ab",
-      "title": "케이사인 \"KMS 솔루션에 한국형 양자내성암호 적용\"",
-      "published": "2026-12-03T04:24:36+00:00",
-      "sources": [
-        {
-          "name": "지디넷코리아",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHY19PaWQ2ZkpsSGkxQU52Skp1eHdITGpkaEFoMThQQVJNd1Zac2M1VzZFNmRPSUZkWVB6ODBMbTd1NzNzbXFQSnNpT2t2ZUJzRndkdGR3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
         }
       ]
     },
@@ -4325,25 +7656,6 @@
       ]
     },
     {
-      "id": "01d409c4550f",
-      "title": "다발성경화증 치료제 감염 위험 천차만별…‘오크렐리주맙’ 투여군, 감염으로 입원할 위험 2.9배",
-      "published": "2026-12-01T07:31:04+00:00",
-      "sources": [
-        {
-          "name": "헬스코리아뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jUFNkYVZvQzBzZnNuenFpUFMzNG5BYk43Sk9hUlNFUWo0UEVLdEhFTkJoVGd1RXV6aGxtX00xa3RFcExKb3A4UTVVYUlWenRUcGJQVC10clM4LUJOX2hMYkJyQnBpMVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "다발성경화증",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "cbf88f51e6c0",
       "title": "고흥군, 후천성면역결핍증(에이즈) 예방 집중 홍보",
       "published": "2026-12-01T04:03:09+00:00",
@@ -4939,52 +8251,6 @@
           "name": "myocardial infarction",
           "keyword": "심근경색",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "9eff27d6ab03",
-      "title": "“당뇨병 있는데, 오십견 조심해야겠네”… 유전적 특성 확인",
-      "published": "2026-12-05T13:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "당뇨병",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "tendinitis",
-          "keyword": "건염",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "talniflumate",
-              "name": "Talniflumate",
-              "url": "/drugs/talniflumate/"
-            },
-            {
-              "slug": "zaltoprofen",
-              "name": "Zaltoprofen",
-              "url": "/drugs/zaltoprofen/"
-            }
-          ]
         }
       ]
     },
@@ -5996,106 +9262,6 @@
       ]
     },
     {
-      "id": "e727219b8fec",
-      "title": "대장 내시경, 내겐 용기가 필요한 일이었다",
-      "published": "2026-12-01T08:56:00+00:00",
-      "sources": [
-        {
-          "name": "OhmyNews",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fVTZXZFdscTZ5TUFicXF6MUVOc1E4Tlh6enVPTFJ1WTA4Q1hYay1YWEdnWS0zUTJZaGYwV1dYckRXUFBsX0EyanB3UkY4bHYwbUpJbUUzSm1ZQTFpTnhYYVltR09EbFJVeElRY0NBZXA3djh6cFNR0gF0QVVfeXFMUHJzVUpxOWlOdkRFNWNvWDdWb0ZLS0FhN2ZwSC1LQW0zNWpBLUJfRXg0czcxbjhJNWNQcWVCWU1sMlB6d1h4VXFUQkt2MVF4NUhndlVhYkppYkp4RWo0Ulc2d0tNclVRakV5SFg5azVGN3dJWDg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "eb71e47c4ee5",
       "title": "성균관대, 서울대 공동 연구진, 환자 맞춤형 ‘미니 신장암(어셈블로이드)’으로 면역항암제 내성 비밀 풀었다",
       "published": "2026-12-01T00:42:17+00:00",
@@ -6745,25 +9911,6 @@
       ]
     },
     {
-      "id": "8de44e4be273",
-      "title": "10년간 인슐린 주사를 맞아온 36세 여성은 새로운 유형의 당뇨병 진단을 다시 받았습니다.",
-      "published": "2026-12-05T05:43:20+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "당뇨병",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "a91fa19b0714",
       "title": "소아 리노바이러스 검출 절반, 15개 유형에 집중…감기 백신 연구 단서",
       "published": "2026-12-05T05:28:51+00:00",
@@ -7380,56 +10527,6 @@
       ]
     },
     {
-      "id": "fd43e0bf63d0",
-      "title": "신규 환자 수가 급격히 감소했다고 해서 나병에 대해 방심해서는 안 됩니다.",
-      "published": "2026-12-04T07:46:39+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFRmZW42d1NoZElZV1QzY3Q3dnVLaFFxcnMzMjk4S0ZwaWZ6Q3VvVElPUV9wTVVONVBnbTQ4LWpKeDU5OVdyTUJrNGNuSVRvdWdweUVFYzQ4WVNQU0FIaDA0RWU4V1VrM2tyX0hMRkF5ZkVoRU93am1DM3dqSXRKWkx6aDZILWltdkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "나병",
-          "related_drugs": [
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pretomanid",
-              "name": "Pretomanid",
-              "url": "/drugs/pretomanid/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ab698c4c95b2",
       "title": "'항암 효과' 말 믿고 살구씨 먹은 20대 남성…청산 중독으로 사망, 왜?",
       "published": "2026-12-04T07:30:00+00:00",
@@ -7751,106 +10848,6 @@
       ]
     },
     {
-      "id": "2e0f15d4401a",
-      "title": "폐암 조기 진단 가능성 열렸다… ‘호흡’으로 암 찾는 시대",
-      "published": "2026-12-04T01:39:11+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01NVN6SU03Mm9wZmRHSHBmVEFlcVNKM0puTm5vOGlhQVpnWlNyYVNkZXliRDR4bGJzRU9uOEpMSkVoaEJ0VDlIQmhGVGxtVkpvYTBhb3ZidlZuNWRYc0VGVUhlRXQ2ZWdKdEtiRFVtRlVBdUM3TXJvNjR6alRDcVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3945141270c9",
       "title": "파킨슨병 초기 뇌세포, '대체 연료'로 버틴다…DGIST·연세대, 핵심 단백질 규명",
       "published": "2026-12-04T00:03:32+00:00",
@@ -8154,93 +11151,6 @@
           "name": "kidney disease",
           "keyword": "신장질환",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "847fbef45874",
-      "title": "나병은 완전히 사라지지 않았으며, 피부염으로 오인되기 쉽습니다.",
-      "published": "2026-12-03T08:51:49+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "나병",
-          "related_drugs": [
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pretomanid",
-              "name": "Pretomanid",
-              "url": "/drugs/pretomanid/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "피부염",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            },
-            {
-              "slug": "l-glutamine",
-              "name": "L-Glutamine",
-              "url": "/drugs/l-glutamine/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
-            }
-          ]
         }
       ]
     },
@@ -10896,31 +13806,6 @@
               "slug": "lacosamide",
               "name": "Lacosamide",
               "url": "/drugs/lacosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a94340965881",
-      "title": "中 펑리위안 여사, WHO ‘2026 세계 에이즈의 날’ 고위급 기념행사에 서면 축사-Xinhua",
-      "published": "2026-12-01T00:15:37+00:00",
-      "sources": [
-        {
-          "name": "신화망",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzbnZuVW44el9kenNTZWNlcC1IS1Y4YUxDYXVvU3NjR2hQOFV6RUN5aVU2ZUpMR0pWanVEZ2ZKN3N5WTN0ODA4TS1RRk80OW1kMTFua3hwcUJPN2lYM09KU3BtNkNhRE80Mk9zMXBDdmdieGtjbXZEQjlPbEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "aids",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -17680,126 +20565,6 @@
           "name": "diabetes mellitus",
           "keyword": "당뇨병",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "73fbc27cc28c",
-      "title": "영국, HIV 전파 종식 목표 연도 2030 - 자문관은 유럽이 통제력을 잃을 위험이 있다고 경고",
-      "published": "2026-12-02T01:10:00+00:00",
-      "sources": [
-        {
-          "name": "Mezha.net",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdXWjMwWWxZbVF2WFJaeERjYUVpZks1cWF4MVk5SXNUS0Utd2VSaGpycU1VWWEyNS1naXd3ajB5N0lCUlVMWDJHOWhDLW11eExEQ0xLQUNDMU82bnNZRDBrVTV3YWpCcHRMQkdaVGxnYUdhMTJUUllCdEt1LXFPdkRhNWJTa1ZZd1g5ejcyeXFVXy1jYUwwSm5fMXQ4TUxFaVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hiv infectious disease",
-          "keyword": "HIV 감염",
-          "related_drugs": [
-            {
-              "slug": "busulfan",
-              "name": "Busulfan",
-              "url": "/drugs/busulfan/"
-            },
-            {
-              "slug": "darolutamide",
-              "name": "Darolutamide",
-              "url": "/drugs/darolutamide/"
-            },
-            {
-              "slug": "deferasirox",
-              "name": "Deferasirox",
-              "url": "/drugs/deferasirox/"
-            },
-            {
-              "slug": "eltrombopag",
-              "name": "Eltrombopag",
-              "url": "/drugs/eltrombopag/"
-            },
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            },
-            {
-              "slug": "estramustine",
-              "name": "Estramustine",
-              "url": "/drugs/estramustine/"
-            },
-            {
-              "slug": "fluvastatin",
-              "name": "Fluvastatin",
-              "url": "/drugs/fluvastatin/"
-            },
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "gemfibrozil",
-              "name": "Gemfibrozil",
-              "url": "/drugs/gemfibrozil/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "lurbinectedin",
-              "name": "Lurbinectedin",
-              "url": "/drugs/lurbinectedin/"
-            },
-            {
-              "slug": "pitavastatin",
-              "name": "Pitavastatin",
-              "url": "/drugs/pitavastatin/"
-            },
-            {
-              "slug": "prucalopride",
-              "name": "Prucalopride",
-              "url": "/drugs/prucalopride/"
-            },
-            {
-              "slug": "remdesivir",
-              "name": "Remdesivir",
-              "url": "/drugs/remdesivir/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            },
-            {
-              "slug": "simvastatin",
-              "name": "Simvastatin",
-              "url": "/drugs/simvastatin/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "telbivudine",
-              "name": "Telbivudine",
-              "url": "/drugs/telbivudine/"
-            }
-          ]
         }
       ]
     },

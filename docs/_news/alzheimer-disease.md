@@ -3,7 +3,7 @@ layout: default
 title: "치매 (alzheimer disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 3개."
+description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 27건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="치매 (alzheimer disease) 관련 뉴스는 무엇인가요?">
-<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 3개입니다.
+<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (27건)
+
+### [[Health&] 기억력 저하 느껴진다면, 치매 위험 살피고 좋은 콜레스테롤 챙겨야](https://news.google.com/rss/articles/CBMiYkFVX3lxTE92cFA5UFRGOHVyVXc1Z01FUTlCMmVtWVJ5N01qc0IxYjhlSE15U0dUVDJlTTNRU3pBMGtGNjBMbGh4MERFUjNjTVJwX0dsem9raUh3UUdsTGhtS3pMRFd4TnRn?oc=5)
+
+2026-12-06
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE92cFA5UFRGOHVyVXc1Z01FUTlCMmVtWVJ5N01qc0IxYjhlSE15U0dUVDJlTTNRU3pBMGtGNjBMbGh4MERFUjNjTVJwX0dsem9raUh3UUdsTGhtS3pMRFd4TnRn?oc=5)
+
+---
+
+### ["관절 영양제가 치매 앞당길 수도"…연말 다시 보는 영양제·민간요법 성적표](https://news.google.com/rss/articles/CBMib0FVX3lxTE1tb1JPbnF5czEzcEhpclBIZUl4VVJtVVRFWUdsUHZ6bDJ4SE1zQVU4WnB3Wm5uMTNyVTFTb1VLRnZYcXdWRmtrNG9nYnUwanZJYmhTWUFVMWM2am04OFhuallEeU9pOXdQblFONWJtcw?oc=5)
+
+2026-12-06
+
+출처: [시애틀코리안데일리](https://news.google.com/rss/articles/CBMib0FVX3lxTE1tb1JPbnF5czEzcEhpclBIZUl4VVJtVVRFWUdsUHZ6bDJ4SE1zQVU4WnB3Wm5uMTNyVTFTb1VLRnZYcXdWRmtrNG9nYnUwanZJYmhTWUFVMWM2am04OFhuallEeU9pOXdQblFONWJtcw?oc=5)
+
+---
+
+### [3일 만에 기억력 돌아왔다…아산병원도 뛰어든 ‘치매 수술’](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94bk42OFMySjVCZUJyTHY2eVJwVmh3X18td3l1NmZWUU1hVGZLaGUzOVRyQXNmX1F0dExSazRTNU05dzdEeDRwWGtnME1XUjg5N3ZqUXNOdVZ5VkhhT3VxUWpn?oc=5)
+
+2026-12-06
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94bk42OFMySjVCZUJyTHY2eVJwVmh3X18td3l1NmZWUU1hVGZLaGUzOVRyQXNmX1F0dExSazRTNU05dzdEeDRwWGtnME1XUjg5N3ZqUXNOdVZ5VkhhT3VxUWpn?oc=5)
+
+---
 
 ### [[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
 
@@ -47,6 +71,14 @@ last_modified_at: 2026-12-06
 2026-12-05
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDcWNEWnZCajA4V2hqVE10Zm93d2RXU3ZtMFRxRzl2bmt2MG5oNzJBR2lRUTZ0OTUwVndvMEUtYjh5RklNNnN1VFZ0T3oyWXNCWDlF?oc=5)
+
+---
+
+### [“돈만 있으면 치매도 늦출 수 있다?”…수천만원짜리 신약의 ‘숨은 부담’](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81RnpYa1NCa29seVJ6MjNMTHM1SjJrbTVmVzQtaHRZaXNVN0s1dnBGZE5WYmFvLWFhYmFBVndJdktuTUtUQm5KSlgwSTNhUQ?oc=5)
+
+2026-12-05
+
+출처: [매일경제](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81RnpYa1NCa29seVJ6MjNMTHM1SjJrbTVmVzQtaHRZaXNVN0s1dnBGZE5WYmFvLWFhYmFBVndJdktuTUtUQm5KSlgwSTNhUQ?oc=5)
 
 ---
 
@@ -151,6 +183,14 @@ last_modified_at: 2026-12-06
 2026-12-01
 
 출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUgxRGNPTnFDdTBlcDZ2TlA0SlJwNnVXY0JZWTh2TVY1U29NbS1seEp0OTZzRVZXRzdTNTBLZWFVOExFVnYxRVRaUkpLbk9yc0xSTXpyLW0tNFVvRlF0dVd2RGQ5TklIREVpODh3UVJYVVF5cUEyUU1vWTRvdDVZSVUyaXBmMHlsOUtwdnpPa2Z0ZE1SbTdWWHF6cFhXR0k5ZE9lWlJuenk5dw?oc=5)
+
+---
+
+### [서울대 묵인희 교수팀, 알츠하이머병 진행에 따른 뇌 속 면역세포 신호 변화 규명](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2c3hvU3dtakdRV2pYU1A5bjlHMEJtSWVxc0VxaFdrYU1xNDNmSzhaazdZdXRpMU1PZmItMWE2ai1sZldyeFoyQUtNaGhSU281SzVUT2pqcFJkMVBPbmlnOENPX05mZw?oc=5)
+
+2026-11-30
+
+출처: [한국대학신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2c3hvU3dtakdRV2pYU1A5bjlHMEJtSWVxc0VxaFdrYU1xNDNmSzhaazdZdXRpMU1PZmItMWE2ai1sZldyeFoyQUtNaGhSU281SzVUT2pqcFJkMVBPbmlnOENPX05mZw?oc=5)
 
 ---
 

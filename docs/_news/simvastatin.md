@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Simvastatin 관련 뉴스는 무엇인가요?">
-<strong>Simvastatin</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Simvastatin</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,11 +37,11 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/simvastatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (33건)
+## 관련 뉴스 (36건)
 
 ### [[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
 
-2026-12-06 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
+2026-12-06 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">치매</span>
 
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
@@ -89,6 +89,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [산전 진료기록으로 임신 12주에 합병증 예측…임신성 당뇨병 판별 성능 가장 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLUkwTG9WT1NuUHBtb0MzRlVLS2NOOVFxUjE0S1BDdVJxSWJpREdUQkhNSjZHaDFUOXotdjJ3Ulp0bnJMUlk5M0V4d0xUSkE4NUxmRGhta3VXVTFUOGNBWWw2MjlsZXQyOERPcA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLUkwTG9WT1NuUHBtb0MzRlVLS2NOOVFxUjE0S1BDdVJxSWJpREdUQkhNSjZHaDFUOXotdjJ3Ulp0bnJMUlk5M0V4d0xUSkE4NUxmRGhta3VXVTFUOGNBWWw2MjlsZXQyOERPcA?oc=5)
+
+---
+
 ### [화순군, 심뇌혈관질환·감염병 예방관리 성과…우수기관 표창](https://news.google.com/rss/articles/CBMickFVX3lxTFBBd3hDOW44YkgxSmg5ck9UZHAwRDdQTk1wV2hIdnhIRXV4VUd3cmk2SnpNd2V0US1IcXExTzU5UGhhUDM2bWlueVF3WU9wYVN1RkRPZHhuNnVDQUJlQnk1SnB1b0MzTEdkSl9TQTNRNHZTZw?oc=5)
 
 2026-12-05 <span class="news-indication-tag">혈관질환</span>
@@ -106,6 +116,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
+
+---
+
+### [매일 차 마시면 혈관질환 11%↓…단, 설탕·우유 넣으면 효과 뚝](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [엔지오프레스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
 
 ---
 
@@ -266,6 +286,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1LW5aU2xKUFc5d2RDNTdDYkt5SUw4bmJNUW83aS1VNGlqbmFZYk5nd09xWnM5dzB2czRwV3pCaVlLOTc0eW0zS1h5ejJtSGJkdG9yWg?oc=5)
+
+---
+
+### [초미세먼지 노출 높을수록 당뇨병 환자 혈당 지표 나빠…알부민뇨도 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE52R1U0ZEVGNlgxWnZralNCYkdZX3VXbUp1RVBwTkYxY3VVWEczQ0JCaVJqdHEzcnlVeU4yckxFVmxaNkhkSG1VeDFJLWNTaEwwSXRDRDNyWFZlYWF5cW1FcUE4ZnVSZTR6Rm02dQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE52R1U0ZEVGNlgxWnZralNCYkdZX3VXbUp1RVBwTkYxY3VVWEczQ0JCaVJqdHEzcnlVeU4yckxFVmxaNkhkSG1VeDFJLWNTaEwwSXRDRDNyWFZlYWF5cW1FcUE4ZnVSZTR6Rm02dQ?oc=5)
 
 ---
 

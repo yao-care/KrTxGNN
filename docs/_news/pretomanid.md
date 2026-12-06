@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pretomanid 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Pretomanid 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Pretomanid 관련 뉴스는 무엇인가요?">
-<strong>Pretomanid</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Pretomanid</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
 
 ### [신규 환자 수가 급격히 감소했다고 해서 나병에 대해 방심해서는 안 됩니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFRmZW42d1NoZElZV1QzY3Q3dnVLaFFxcnMzMjk4S0ZwaWZ6Q3VvVElPUV9wTVVONVBnbTQ4LWpKeDU5OVdyTUJrNGNuSVRvdWdweUVFYzQ4WVNQU0FIaDA0RWU4V1VrM2tyX0hMRkF5ZkVoRU93am1DM3dqSXRKWkx6aDZILWltdkE?oc=5)
 
@@ -56,6 +56,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “나병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
+
+---
+
+### [2년 동안 지속된 통증 없는 붉은 반점은 나병으로 밝혀졌습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZU5yMGZkclY0dGU2UE05ajhTeVRpXzBsX3lFVG5uUXBPemVWRExoZnBlVzA0NjE5UTRzSTAwbWxKdk9YQTRzR1dJMy1McDY3MW80eHdyVlczY2dMd1VVY0V5Y2hXWlNnNWs3eG95NlZpd1paWWdBTUpjaU0yMXVtb2h1RjZkQVlKVTBN?oc=5)
+
+2026-12-03 <span class="news-indication-tag">나병</span>
+
+<span class="news-basis">연결 근거: “나병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZU5yMGZkclY0dGU2UE05ajhTeVRpXzBsX3lFVG5uUXBPemVWRExoZnBlVzA0NjE5UTRzSTAwbWxKdk9YQTRzR1dJMy1McDY3MW80eHdyVlczY2dMd1VVY0V5Y2hXWlNnNWs3eG95NlZpd1paWWdBTUpjaU0yMXVtb2h1RjZkQVlKVTBN?oc=5)
 
 ---
 

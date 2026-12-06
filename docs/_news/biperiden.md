@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Biperiden 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Biperiden 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Biperiden 관련 뉴스는 무엇인가요?">
-<strong>Biperiden</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Biperiden</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [DGIST, 유전성 파킨슨병 신경세포 자체 보호 원리 규명](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ORHN0b2dtWGZwOWxTaThHZ2FiSXFnbDlBSnZZM2FKX0NLY2RSUjU3a1N6LTZ1aTJhV1J6R25ERkZfWmpoYlJrVmMxSVFTbmJoQ0hNYUcwUlpoX2gxUC0zTmdJMjVBeE43?oc=5)
+
+2026-12-06 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [대경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ORHN0b2dtWGZwOWxTaThHZ2FiSXFnbDlBSnZZM2FKX0NLY2RSUjU3a1N6LTZ1aTJhV1J6R25ERkZfWmpoYlJrVmMxSVFTbmJoQ0hNYUcwUlpoX2gxUC0zTmdJMjVBeE43?oc=5)
+
+---
 
 ### [유전성 파킨슨병에서 신경세포의 대체 에너지원 활용 원리 규명](https://news.google.com/rss/articles/CBMickFVX3lxTE1mNEhHa2VJUmZrQnluSDJOTG03MS1NN2xwMjIxY0R4X1loTmU3cUZFaTV6a29ZV1BLRVNlQXg0WUVwNTJzRV9rbUFmR2UwVzNUb3FENTdwUWhxbDhtN2dLUEFNY3FkLTgtd2pTdVItUTFfUdIBdkFVX3lxTFBQSkZFSVpTcEN5ck9lZEVSbWpOeTdGMVZ2UjkzbzVTX29fdWM5RXRiLUQ3VlV4OEhVQW5scmd4WkF4UHFsNHFOcmxFaFJBREtVREl5X0NuczdUVkxOZElGN0NtdHE5OWl3cFcyUGx6ejdOcEdwZkE?oc=5)
 

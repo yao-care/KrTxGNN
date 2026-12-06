@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Ibuprofen 관련 뉴스는 무엇인가요?">
-<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
+
+### [해열제에도 고열이 지속되면 독감일까요?](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVl9GdWJSWllzQVhNTnpQRUp2N0d2Tmg0bXhIMm1WRlNORXFHT1NrRU5LdHZGTU54dk9YcHZ0cTdVRy1LQ2k2cU1qLUl3d0tIVzZ4cDBRQV8zd2t2M1Z4ZVZtREQ3b0RqSGlQaFYtMXp4cjdnY05J?oc=5)
+
+2026-12-06 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVl9GdWJSWllzQVhNTnpQRUp2N0d2Tmg0bXhIMm1WRlNORXFHT1NrRU5LdHZGTU54dk9YcHZ0cTdVRy1LQ2k2cU1qLUl3d0tIVzZ4cDBRQV8zd2t2M1Z4ZVZtREQ3b0RqSGlQaFYtMXp4cjdnY05J?oc=5)
+
+---
 
 ### [노인의 계절성 독감 합병증 위험](https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Rifabutin 관련 뉴스는 무엇인가요?">
-<strong>Rifabutin</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Rifabutin</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
 
 ### [신규 환자 수가 급격히 감소했다고 해서 나병에 대해 방심해서는 안 됩니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFRmZW42d1NoZElZV1QzY3Q3dnVLaFFxcnMzMjk4S0ZwaWZ6Q3VvVElPUV9wTVVONVBnbTQ4LWpKeDU5OVdyTUJrNGNuSVRvdWdweUVFYzQ4WVNQU0FIaDA0RWU4V1VrM2tyX0hMRkF5ZkVoRU93am1DM3dqSXRKWkx6aDZILWltdkE?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
+
+---
+
+### [2년 동안 지속된 통증 없는 붉은 반점은 나병으로 밝혀졌습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZU5yMGZkclY0dGU2UE05ajhTeVRpXzBsX3lFVG5uUXBPemVWRExoZnBlVzA0NjE5UTRzSTAwbWxKdk9YQTRzR1dJMy1McDY3MW80eHdyVlczY2dMd1VVY0V5Y2hXWlNnNWs3eG95NlZpd1paWWdBTUpjaU0yMXVtb2h1RjZkQVlKVTBN?oc=5)
+
+2026-12-03 <span class="news-indication-tag">나병</span>
+
+<span class="news-basis">연결 근거: “나병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZU5yMGZkclY0dGU2UE05ajhTeVRpXzBsX3lFVG5uUXBPemVWRExoZnBlVzA0NjE5UTRzSTAwbWxKdk9YQTRzR1dJMy1McDY3MW80eHdyVlczY2dMd1VVY0V5Y2hXWlNnNWs3eG95NlZpd1paWWdBTUpjaU0yMXVtb2h1RjZkQVlKVTBN?oc=5)
 
 ---
 

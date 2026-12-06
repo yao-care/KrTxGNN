@@ -3,7 +3,7 @@ layout: default
 title: "혈관질환 (vascular disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈관질환 (vascular disease) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 8개."
+description: "혈관질환 (vascular disease) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 8개."
 permalink: /news/vascular-disease/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="혈관질환 (vascular disease) 관련 뉴스는 무엇인가요?">
-<strong>혈관질환 (vascular disease)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 8개입니다.
+<strong>혈관질환 (vascular disease)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
 
 ### [화순군, 심뇌혈관질환 예방관리사업 우수기관 표창 수상 > 뉴스](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9INVRjXzRiZXltVXF3QnpRdXV2T2lHY0ctaXVfaFpWbVB5UFVhaEhyZlJpZVNNQXduRUVFNjh3ZzJTVTVrSE40bGxWbw?oc=5)
 
@@ -65,6 +65,14 @@ last_modified_at: 2026-12-06
 2026-12-05
 
 출처: [중앙이코노미뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBBd3hDOW44YkgxSmg5ck9UZHAwRDdQTk1wV2hIdnhIRXV4VUd3cmk2SnpNd2V0US1IcXExTzU5UGhhUDM2bWlueVF3WU9wYVN1RkRPZHhuNnVDQUJlQnk1SnB1b0MzTEdkSl9TQTNRNHZTZw?oc=5)
+
+---
+
+### [매일 차 마시면 혈관질환 11%↓…단, 설탕·우유 넣으면 효과 뚝](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
+
+2026-12-05
+
+출처: [엔지오프레스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
 
 ---
 

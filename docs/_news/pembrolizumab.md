@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Pembrolizumab 관련 뉴스는 무엇인가요?">
-<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
 
 ### [삼성서울병원 “손발톱 흑색종, 절단](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TQVFwc1dzaURkcHRpQm1lNzdkSlp2c0hrNjNlOEh6cDBsOS1sOWZBSTZaU1NJNGpGWG9EaUdoLWxOQ01GVy1BMVc5QXpVbHA3QTcxY3U3MThIQUxTcmhWLW8yZy14bWhC?oc=5)
 
@@ -120,6 +120,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
 
 출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFB5Nm9iSWhLRE9iSlZtdXJfYV9LZ0Z3UVRJUTVrRWxhX3Q1U2JrZ3EzaUNKeWxPbDhFUC1nblhqTDNPVWVVYnJPZ25oWVVwTjVqbTBKeUx1cm5yOGNhSkQ1MkczN3kxLUdMNTVEYUZFa0E1UQ?oc=5)
+
+---
+
+### [AI 피부암 진단 앱 정확도 미흡…흑색종 20건 모두 놓친 앱도 있어](https://news.google.com/rss/articles/CBMibEFVX3lxTE5GWXZEU3ZuUERfZGwwUGRYdHFSSzZNRlZTWkFLRzdoUmxXdTJncE4xUTAyMGpkcnpnRlZKR2FnNkVGOHZBZGlqSGFHbzNxVnVyanZXQVh3Ql85SlQ1anduNEwwNUwxbTV6MDNiXw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5GWXZEU3ZuUERfZGwwUGRYdHFSSzZNRlZTWkFLRzdoUmxXdTJncE4xUTAyMGpkcnpnRlZKR2FnNkVGOHZBZGlqSGFHbzNxVnVyanZXQVh3Ql85SlQ1anduNEwwNUwxbTV6MDNiXw?oc=5)
 
 ---
 

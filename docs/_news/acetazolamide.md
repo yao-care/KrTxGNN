@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Acetazolamide 관련 뉴스는 무엇인가요?">
-<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-06
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 심근증</span></li>
-<li>intestinal obstruction</li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 장폐색</span></li>
 <li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
 <li>unclassified intestinal pseudoobstruction</li>
 </ul></li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (14건)
 
 ### [완만한 비탈길도 숨차다? 나이 탓 말고 병원으로[베스트 닥터의 베스트 건강법]](https://news.google.com/rss/articles/CBMib0FVX3lxTE82RF9iY3dNNjN1a2F1dnB5YkZub205UlZBQkV2OUFqaWNMdzg3SnpjVEF6VktXQ0NMenEwSTM4T1R6YnlHOEhZbmVxc1RUdXZqX24wNGV3NFdQRzZFa3hGU0EzUVE1VW5RUXNMQmN2c9IBZkFVX3lxTE1oWjFHOTZfcUhHbkRvMS1kVFl4RE56N3Z4UDRnYXBnbVFPRF9kcXlEZFU4STZaVC1HTUkzeXh0MmNBbklMVUI1aDh5NHM5TGdZQXVVYU9rU0R6eWloekZMNGl1WnJiZw?oc=5)
 
@@ -104,6 +104,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [울릉도서 70대 장폐색 환자 소방헬기로 긴급 이송…예천군 한천서 80대 여성 심정지](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EeVV3WjhMZDhtTDgtbXJOS25oZEtXR1gyR01OMy0wSk8tVWRmOG9CLWNtdGtIN05faXVZaUJPRkctR1RBOWNLRUFjTnE0amhiMVg3QVN2TzU1REHSAVZBVV95cUxQd2JPSVFKZXhUTTN4Y0xEM2IyYWEwbzlvVnFvdVdCcUdtUDJiMlRTczJ1NzVCaHhreGwwMWs3UFE3NGFuZ0NLZm1Id1FaRWNlS2h2Q01uQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">장폐색</span>
+
+<span class="news-basis">연결 근거: “장폐색” → 예측 적응증 ‘intestinal obstruction’ (L5)</span>
+
+출처: [더팩트](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EeVV3WjhMZDhtTDgtbXJOS25oZEtXR1gyR01OMy0wSk8tVWRmOG9CLWNtdGtIN05faXVZaUJPRkctR1RBOWNLRUFjTnE0amhiMVg3QVN2TzU1REHSAVZBVV95cUxQd2JPSVFKZXhUTTN4Y0xEM2IyYWEwbzlvVnFvdVdCcUdtUDJiMlRTczJ1NzVCaHhreGwwMWs3UFE3NGFuZ0NLZm1Id1FaRWNlS2h2Q01uQQ?oc=5)
+
+---
+
 ### [50m도 못 걷던 COPD 환자, 20년 치료 끝에 산에 오르고 야간 경비까지](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EMTlGVGxRUy10N1J6UC1aQ2g4eHpfR0pveS0xR1VtN01RXzRiVElEemRwOS1zejVkblhvcTF1LWh4M1FUOE1RM2xMU1JiWTdDRFR0MkE3XzM3LUtkRU9pU3pMbnZHSVRwcnc2WnJBbEcyVlhPTlk4Q3Y4eVgwRUk?oc=5)
 
 2026-12-01 <span class="news-indication-tag">copd</span> <span class="news-indication-tag">폐쇄성 폐질환</span>
@@ -121,6 +131,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
 
 출처: [스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
+
+---
+
+### [감 많이 먹은 뒤 복통·구토 반복되면 장폐색 확인해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVg5a0FZS0RRTEl6anJFc0hMdm1IU3RKall3aS02ajNZbGJWdko5RTg0cVVWelM1ZXY0RDQ5TWNueEFkekQ2VXlXMDJQRTJHcEdZdlBuZnpVdXVEV2xtT3V1Qld3bDFkRDIzMnU0b2JVN3lubEVkTWF5SWxGbEVwdw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">장폐색</span>
+
+<span class="news-basis">연결 근거: “장폐색” → 예측 적응증 ‘intestinal obstruction’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVg5a0FZS0RRTEl6anJFc0hMdm1IU3RKall3aS02ajNZbGJWdko5RTg0cVVWelM1ZXY0RDQ5TWNueEFkekQ2VXlXMDJQRTJHcEdZdlBuZnpVdXVEV2xtT3V1Qld3bDFkRDIzMnU0b2JVN3lubEVkTWF5SWxGbEVwdw?oc=5)
 
 ---
 

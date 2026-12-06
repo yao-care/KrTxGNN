@@ -46,16 +46,6 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
-
----
-
 ### [혈압약, 심혈관 저위험군에서도 예방 효과…절대 이득은 고위험군서 더 커](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5)
 
 2026-12-05 <span class="news-indication-tag">혈압</span>
@@ -173,6 +163,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
+
+---
+
+### [임신 중 고혈압, 출산 후 심혈관질환 위험 높여 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
 
 ---
 

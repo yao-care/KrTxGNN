@@ -3,7 +3,7 @@ layout: default
 title: "다발성경화증 (multiple sclerosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "다발성경화증 (multiple sclerosis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 6개."
+description: "다발성경화증 (multiple sclerosis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 6개."
 permalink: /news/multiple-sclerosis/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="다발성경화증 (multiple sclerosis) 관련 뉴스는 무엇인가요?">
-<strong>다발성경화증 (multiple sclerosis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 6개입니다.
+<strong>다발성경화증 (multiple sclerosis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (3건)
+
+### [다발성경화증, 재발 억제돼도 장애 진행…리툭시맙 치료 10년 내 34.4%](https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdllualluYVNkNlFTNG5wTVNhNmtFM21RQjM3d1hubkVoRkI5OW5Nb0EzMWp6WXFXMVRnYXlqT0FpYW4tZFVtNUdETmp0SHNOT1RSQkpwOGczbTR3elhwbjJRZTQxbXhZMC1WeA?oc=5)
+
+2026-12-03
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdllualluYVNkNlFTNG5wTVNhNmtFM21RQjM3d1hubkVoRkI5OW5Nb0EzMWp6WXFXMVRnYXlqT0FpYW4tZFVtNUdETmp0SHNOT1RSQkpwOGczbTR3elhwbjJRZTQxbXhZMC1WeA?oc=5)
+
+---
+
+### [[인터뷰]다발성경화증, 단계적 치료 넘어 조기 고효능 치료로…접근성은 숙제](https://news.google.com/rss/articles/CBMickFVX3lxTE84NVI1bU1qNkE1OHhXTlFSV2NDRVB2MS02X3BqazQwUS1nZXloOWFQMFlWeUYtY2tIMUczTE5ic185YXhWMW4waS0wUU5jbzFEU0lmYnJmRW1SZkgtT2hMeGRPMUVhb1BsSTYxSy1zLUM4QQ?oc=5)
+
+2026-12-03
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE84NVI1bU1qNkE1OHhXTlFSV2NDRVB2MS02X3BqazQwUS1nZXloOWFQMFlWeUYtY2tIMUczTE5ic185YXhWMW4waS0wUU5jbzFEU0lmYnJmRW1SZkgtT2hMeGRPMUVhb1BsSTYxSy1zLUM4QQ?oc=5)
+
+---
 
 ### [다발성경화증 치료제 감염 위험 천차만별…‘오크렐리주맙’ 투여군, 감염으로 입원할 위험 2.9배](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jUFNkYVZvQzBzZnNuenFpUFMzNG5BYk43Sk9hUlNFUWo0UEVLdEhFTkJoVGd1RXV6aGxtX00xa3RFcExKb3A4UTVVYUlWenRUcGJQVC10clM4LUJOX2hMYkJyQnBpMVk?oc=5)
 

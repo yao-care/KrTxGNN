@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Diazepam 관련 뉴스는 무엇인가요?">
-<strong>Diazepam</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Diazepam</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [[약손+] ‘ADHD’의 진단과 치료 ⑫조용한 ADHD도 있나요?](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WWTdPck8xODhCVlhHTGVVbEVXOFplbXRzVXR0VV9yTVg3Umw2a1RfT3hRT19mSHdZdGt1a2RsQTJsblM3cmpvOTdHeUs?oc=5)
+
+2026-12-06 <span class="news-indication-tag">조용한 ADHD</span>
+
+<span class="news-basis">연결 근거: “조용한 ADHD” → 예측 적응증 ‘ADHD, 부주의형 (attention deficit hyperactivity disorder, inattentive type)’ (L5)</span>
+
+출처: [대구MBC](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WWTdPck8xODhCVlhHTGVVbEVXOFplbXRzVXR0VV9yTVg3Umw2a1RfT3hRT19mSHdZdGt1a2RsQTJsblM3cmpvOTdHeUs?oc=5)
+
+---
 
 ### [[오릭스] 육성 선수 모토 켄타가 100만 엔 삭감된 900만 엔에 계약 완료 "불안이 거의 없는 상태로 임하고 있다" 우측 쇄골 하정맥 혈전증으로부터의 완전한 부활을 향해 | 퍼시픽 리그.com | 프로야구](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
 

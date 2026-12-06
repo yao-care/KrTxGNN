@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Voglibose 관련 뉴스는 무엇인가요?">
-<strong>Voglibose</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Voglibose</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,21 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/voglibose/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (29건)
+
+### [음성군, 내년부터 제1형 당뇨병 환자 관리기기 구입비 지원](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iRkYzd0E5MU5UZTh4VWNlV2hzd3BmTWo2dW9aanhpbDZTNkVsRDdqVElaVjZIOUpPRE5LUFFmWjU0U3FTamZrQjFmMzVvNElqQ0ZwN1ZGeEF6R3pqNDV2X1NyaDgxX3NO?oc=5)
+
+2026-12-06 <span class="news-indication-tag">제1형 당뇨병</span>
+
+<span class="news-basis">연결 근거: “제1형 당뇨병” → 예측 적응증 ‘IDDM 1’ (L5)</span>
+
+출처: [음성뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iRkYzd0E5MU5UZTh4VWNlV2hzd3BmTWo2dW9aanhpbDZTNkVsRDdqVElaVjZIOUpPRE5LUFFmWjU0U3FTamZrQjFmMzVvNElqQ0ZwN1ZGeEF6R3pqNDV2X1NyaDgxX3NO?oc=5)
+
+---
 
 ### [[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
 
-2026-12-06 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
+2026-12-06 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">치매</span>
 
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
@@ -73,6 +83,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [산전 진료기록으로 임신 12주에 합병증 예측…임신성 당뇨병 판별 성능 가장 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLUkwTG9WT1NuUHBtb0MzRlVLS2NOOVFxUjE0S1BDdVJxSWJpREdUQkhNSjZHaDFUOXotdjJ3Ulp0bnJMUlk5M0V4d0xUSkE4NUxmRGhta3VXVTFUOGNBWWw2MjlsZXQyOERPcA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLUkwTG9WT1NuUHBtb0MzRlVLS2NOOVFxUjE0S1BDdVJxSWJpREdUQkhNSjZHaDFUOXotdjJ3Ulp0bnJMUlk5M0V4d0xUSkE4NUxmRGhta3VXVTFUOGNBWWw2MjlsZXQyOERPcA?oc=5)
+
+---
+
 ### [10년간 인슐린 주사를 맞아온 36세 여성은 새로운 유형의 당뇨병 진단을 다시 받았습니다.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
 
 2026-12-05 <span class="news-indication-tag">당뇨병</span>
@@ -80,6 +100,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
+
+---
+
+### [[분석] 제1형 당뇨병에도 비만약 주목…인슐린 중심 치료의 변화](https://news.google.com/rss/articles/CBMia0FVX3lxTFBfa0JfRkhYTE9OMlJ4Ujd1emJzLVcyVU8tUXk4TEdlWXNwbl9reE9HYmJvQzJnMHBNS0ZPVnNzUllnOTQxalkxSVdsbnBicTJNZjh5aFlOV0k2a2RuUGNUVjBZWTBRbkVSTXNv?oc=5)
+
+2026-12-05 <span class="news-indication-tag">제1형 당뇨병</span>
+
+<span class="news-basis">연결 근거: “제1형 당뇨병” → 예측 적응증 ‘IDDM 1’ (L5)</span>
+
+출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFBfa0JfRkhYTE9OMlJ4Ujd1emJzLVcyVU8tUXk4TEdlWXNwbl9reE9HYmJvQzJnMHBNS0ZPVnNzUllnOTQxalkxSVdsbnBicTJNZjh5aFlOV0k2a2RuUGNUVjBZWTBRbkVSTXNv?oc=5)
 
 ---
 
@@ -203,6 +233,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [초미세먼지 노출 높을수록 당뇨병 환자 혈당 지표 나빠…알부민뇨도 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE52R1U0ZEVGNlgxWnZralNCYkdZX3VXbUp1RVBwTkYxY3VVWEczQ0JCaVJqdHEzcnlVeU4yckxFVmxaNkhkSG1VeDFJLWNTaEwwSXRDRDNyWFZlYWF5cW1FcUE4ZnVSZTR6Rm02dQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE52R1U0ZEVGNlgxWnZralNCYkdZX3VXbUp1RVBwTkYxY3VVWEczQ0JCaVJqdHEzcnlVeU4yckxFVmxaNkhkSG1VeDFJLWNTaEwwSXRDRDNyWFZlYWF5cW1FcUE4ZnVSZTR6Rm02dQ?oc=5)
+
+---
+
 ### [0칼로리 음료…당뇨병·뇌건강 경고등](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FMjVIaG5yZmJDcGs3aWU2Y1hJMFdUQnQ2dW5uNUpMSi1FYll2RVkxUXAzRDhseTBmdTlzWEJsdHRMUTluVFIwRDhwV2g5bWdrZ0NlZ2tweHp0LWd4em5OOThfQkVVdWRFSzN6eWJR?oc=5)
 
 2026-12-02 <span class="news-indication-tag">당뇨병</span>
@@ -220,6 +260,26 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [이뉴스투데이](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTjg1Yk1fZndJWEs4bmc2UUtKRDBOS2pTa1JpVkNqZ0NzeDQwV1B6S1p4UmxOckJMeWVCNHVqV1VHUS12aHFwWTgzWC1ZMTVZZ0FZNTlaUUtIQVF6UnVCZW13WEVOLUFLbFE5U0pMSG_SAXRBVV95cUxPdVF2cFhxbXdnOEhqZDFKQTE0YmVTMFNnTW4za2M0WmhiSW9EQ0RMUDRkcmdjLTZ0TVUwWnFhTXJWVnRsUTkxd1l1OEhEcHZ0b3Z3c2R0dzEwX1kwblUzNS1FVVU5VEgwdG9EdExwSWxjLTJMZQ?oc=5)
+
+---
+
+### [인천서 제1형 당뇨병 맞춤형 컨설팅 열려...허종식 의원 “패치형펌프 등 건보 적용 추진”](https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRjBOV21ERXhMWEhSYzA4NmY1LWZOVlFZdEpVNXhMYW9kX016OXkwQ2pGOUo3Qm9IWFNuaHp4d2poVk1IbGNLM0p0R2tzaTd5TVB5RERpdVluZGNPVXZSVmlDdGpGUGhoNFRZ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">제1형 당뇨병</span>
+
+<span class="news-basis">연결 근거: “제1형 당뇨병” → 예측 적응증 ‘IDDM 1’ (L5)</span>
+
+출처: [미디어인천신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRjBOV21ERXhMWEhSYzA4NmY1LWZOVlFZdEpVNXhMYW9kX016OXkwQ2pGOUo3Qm9IWFNuaHp4d2poVk1IbGNLM0p0R2tzaTd5TVB5RERpdVluZGNPVXZSVmlDdGpGUGhoNFRZ?oc=5)
+
+---
+
+### [인천시, 제1형 당뇨병 환자·가족 맞춤형 컨설팅 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwLWZ1aVh3TTR3VENWdWVhcHhVemJWN2lxdkloSUgxWjN1aTZ3Z1hiT0hjUFRQSkJJb0p4aVlhZzlPX29NbEF5c2xPVXY0a0xTTmgxWXFvU2hRd2hqZ3BLa25Bc2dyVzdxV3hFctIBcEFVX3lxTE5iZl9YVHZXOEtSNjRWQldQekZucXpTRmhRb19JRkhTNTNvYnZIVXk5RkpTZXYySWhlWnVmS0MzVUdVUDkxVG9xSnJSdTVHenFCNWpya1lIT2hRUHl1cE9nZV9GSDZqa3Z1bzRleG5PS2U?oc=5)
+
+2026-11-30 <span class="news-indication-tag">제1형 당뇨병</span>
+
+<span class="news-basis">연결 근거: “제1형 당뇨병” → 예측 적응증 ‘IDDM 1’ (L5)</span>
+
+출처: [시민의소리](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwLWZ1aVh3TTR3VENWdWVhcHhVemJWN2lxdkloSUgxWjN1aTZ3Z1hiT0hjUFRQSkJJb0p4aVlhZzlPX29NbEF5c2xPVXY0a0xTTmgxWXFvU2hRd2hqZ3BLa25Bc2dyVzdxV3hFctIBcEFVX3lxTE5iZl9YVHZXOEtSNjRWQldQekZucXpTRmhRb19JRkhTNTNvYnZIVXk5RkpTZXYySWhlWnVmS0MzVUdVUDkxVG9xSnJSdTVHenFCNWpya1lIT2hRUHl1cE9nZV9GSDZqa3Z1bzRleG5PS2U?oc=5)
 
 ---
 

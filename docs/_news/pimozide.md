@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/pimozide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Pimozide 관련 뉴스"
+parent: 건강 뉴스
 nav_exclude: true
+description: "Pimozide 관련 건강 뉴스. 예측 적응증 10개."
+permalink: /news/pimozide/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/pimozide/">
-<meta http-equiv="refresh" content="0; url=/drugs/pimozide/">
-<script>location="/drugs/pimozide/"</script>
-<a href="/drugs/pimozide/">/drugs/pimozide/</a>
-</html>
+
+# Pimozide 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Pimozide 관련 뉴스는 무엇인가요?">
+<strong>Pimozide</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 10개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Pimozide의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L3</li>
+<li><strong>예측 적응증 (10개)</strong>:<ul>
+<li>발모벽 (trichotillomania)</li>
+<li>조증 양극성장애 (manic bipolar affective disorder)</li>
+<li>불면증 (insomnia (disease))</li>
+<li>주요 정동장애 (major affective disorder)</li>
+<li>주의력결핍 과잉행동장애 (attention deficit-hyperactivity disorder)</li>
+<li>안면지생식기 증후군 (faciodigitogenital syndrome)</li>
+<li>Malan overgrowth syndrome</li>
+<li>ADHD, 부주의형 (attention deficit hyperactivity disorder, inattentive type)</li>
+<li>광장공포증 (agoraphobia)</li>
+<li>영아 양성 발작성 사경 (benign paroxysmal torticollis of infancy)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/pimozide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (1건)
+
+### [[약손+] ‘ADHD’의 진단과 치료 ⑫조용한 ADHD도 있나요?](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WWTdPck8xODhCVlhHTGVVbEVXOFplbXRzVXR0VV9yTVg3Umw2a1RfT3hRT19mSHdZdGt1a2RsQTJsblM3cmpvOTdHeUs?oc=5)
+
+2026-12-06 <span class="news-indication-tag">조용한 ADHD</span>
+
+<span class="news-basis">연결 근거: “조용한 ADHD” → 예측 적응증 ‘ADHD, 부주의형 (attention deficit hyperactivity disorder, inattentive type)’ (L5)</span>
+
+출처: [대구MBC](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WWTdPck8xODhCVlhHTGVVbEVXOFplbXRzVXR0VV9yTVg3Umw2a1RfT3hRT19mSHdZdGt1a2RsQTJsblM3cmpvOTdHeUs?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

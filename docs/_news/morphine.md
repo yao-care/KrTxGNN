@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Morphine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/morphine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Morphine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Morphine 관련 뉴스는 무엇인가요?">
-<strong>Morphine</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Morphine</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [[약손+] ‘ADHD’의 진단과 치료 ⑫조용한 ADHD도 있나요?](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WWTdPck8xODhCVlhHTGVVbEVXOFplbXRzVXR0VV9yTVg3Umw2a1RfT3hRT19mSHdZdGt1a2RsQTJsblM3cmpvOTdHeUs?oc=5)
+
+2026-12-06 <span class="news-indication-tag">조용한 ADHD</span>
+
+<span class="news-basis">연결 근거: “조용한 ADHD” → 예측 적응증 ‘ADHD, 부주의형 (attention deficit hyperactivity disorder, inattentive type)’ (L5)</span>
+
+출처: [대구MBC](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WWTdPck8xODhCVlhHTGVVbEVXOFplbXRzVXR0VV9yTVg3Umw2a1RfT3hRT19mSHdZdGt1a2RsQTJsblM3cmpvOTdHeUs?oc=5)
+
+---
 
 ### [근육량 적은 남성, 하지불안증후군 위험 높아…국내 연구진 연관성 확인](https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVnNwZ3ljV0loQWJCVDQ2Qk51YTFYZnNkR3F2TkUwT1BpY3NqVldiRTF5T2VyZEp5SU9ZWmFHNTdFaHNyNEZwcml5ajN0dTRvX0RRR2tLMkFmZWxXWHVUamFWRHhvd1BKWXZwYlM3VnItcElmT0E?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Dactinomycin 관련 뉴스는 무엇인가요?">
-<strong>Dactinomycin</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Dactinomycin</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
 
 ### [[ESMO Asia 2026] JNJ “폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장”](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IbnhIVk9iZDlxazZNQTlTMEtvTGtzZE9GRTQ0ZDF5Z0JOcXFqb2ZIb1Y2eGZrNWk2cGF1ZjZ6cWl2RXdZbk5Fak8wcVNCc3FFWTgzUGZoSVFrYl81VGQ2ay1nSERiRHY2?oc=5)
 
@@ -55,6 +55,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “두경부암” → 예측 적응증 ‘head and neck cancer’ (L5)</span>
 
 출처: [의약뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkdTNzVVpMbEZwOWdhMmhfdjRNYzYyYTNEWmI2S2gwRWU3S2VZOWduZmhSOFFCWTZWV21vcGtUdGxWeWdINDdpdDBzUGZHblZBYjZuWkxwYjhWOFNmOHctTm9oV080ZzA?oc=5)
+
+---
+
+### [재발완화형 다발성경화증, 리툭시맙 12개월 간격도 3년간 질병 억제 유지](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hVFViVmFqOTFYaGtqMGZyWFNleFpzdXdRbWlZRWxPYjFLZGNzRGVCaFBSUXc3NmRXdExkTVo5dW5QVmNKZXExUERVcWN4bU9iX0ZRNUpjNFBiTFNYd3VQWmNNRkh0WTJ6Q1FhSA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">재발완화형 다발성경화증</span>
+
+<span class="news-basis">연결 근거: “재발완화형 다발성경화증” → 예측 적응증 ‘재발-완화형 다발성 경화증 (relapsing-remitting multiple sclerosis)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hVFViVmFqOTFYaGtqMGZyWFNleFpzdXdRbWlZRWxPYjFLZGNzRGVCaFBSUXc3NmRXdExkTVo5dW5QVmNKZXExUERVcWN4bU9iX0ZRNUpjNFBiTFNYd3VQWmNNRkh0WTJ6Q1FhSA?oc=5)
 
 ---
 

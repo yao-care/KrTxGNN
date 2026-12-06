@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Natalizumab 관련 뉴스는 무엇인가요?">
-<strong>Natalizumab</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Natalizumab</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (11건)
 
 ### [건선 치료 후보 나노입자…코엔자임 Q10 피부 잔류량 최대 7.56배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pRHpJNE82akR0YV9iZmt1UnlkVkUtXy01bFFrQ3IyT3hhckNHcFFEQzZpUWVfQzhuaEs4NHhlaWpXRl9iUlMtVkhCTnRQb21DT0wxb3d0OTJjSDZlVE9XSHpSR0VnVFFOeHNHUA?oc=5)
 
@@ -56,6 +56,26 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “피부질환” → 예측 적응증 ‘건선 (psoriasis)’ (L5)</span>
 
 출처: [골프타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTFBCaS1mMzJ2R0NmZ1huRTg2bXdpRExoakdCYWpJU18xajlOR0Z1RGI1NlRJZFpkMlpaNG1ILXhrRHd5TWlwT1pDRzRSRVNvSktld3ZBVWJzUDVmbjlOOXdpbFFueXRXMV81YVN2RDNTanVxZw?oc=5)
+
+---
+
+### [다발성경화증, 재발 억제돼도 장애 진행…리툭시맙 치료 10년 내 34.4%](https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdllualluYVNkNlFTNG5wTVNhNmtFM21RQjM3d1hubkVoRkI5OW5Nb0EzMWp6WXFXMVRnYXlqT0FpYW4tZFVtNUdETmp0SHNOT1RSQkpwOGczbTR3elhwbjJRZTQxbXhZMC1WeA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">다발성경화증</span>
+
+<span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdllualluYVNkNlFTNG5wTVNhNmtFM21RQjM3d1hubkVoRkI5OW5Nb0EzMWp6WXFXMVRnYXlqT0FpYW4tZFVtNUdETmp0SHNOT1RSQkpwOGczbTR3elhwbjJRZTQxbXhZMC1WeA?oc=5)
+
+---
+
+### [[인터뷰]다발성경화증, 단계적 치료 넘어 조기 고효능 치료로…접근성은 숙제](https://news.google.com/rss/articles/CBMickFVX3lxTE84NVI1bU1qNkE1OHhXTlFSV2NDRVB2MS02X3BqazQwUS1nZXloOWFQMFlWeUYtY2tIMUczTE5ic185YXhWMW4waS0wUU5jbzFEU0lmYnJmRW1SZkgtT2hMeGRPMUVhb1BsSTYxSy1zLUM4QQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">다발성경화증</span>
+
+<span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE84NVI1bU1qNkE1OHhXTlFSV2NDRVB2MS02X3BqazQwUS1nZXloOWFQMFlWeUYtY2tIMUczTE5ic185YXhWMW4waS0wUU5jbzFEU0lmYnJmRW1SZkgtT2hMeGRPMUVhb1BsSTYxSy1zLUM4QQ?oc=5)
 
 ---
 
