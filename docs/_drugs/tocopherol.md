@@ -5,7 +5,7 @@ parent: 기존 용도만 (신규 예측 없음)
 nav_order: 742
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Tocopherol: 대한민국의 기존 용도 및 시판 현황; 현재 새로운 후보 적응증 없음"
 predicted_indications: []
 ---
@@ -47,7 +47,7 @@ TxGNN 모델은 이 약물에 대해 점수 0.99 이상의 후보 적응증을 �
 | 새로운 예측 적응증 | 없음 (점수 0.99 이상의 모델 후보 없음) |
 | 이 약물에 기록된 기존 용도 | 1 |
 | 근거 수준 | 해당 없음 |
-| 한국 시판 현황 | 시판 중 (유효 허가 최소 20건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 19건) |
 | 허가증 수 | 최소 20건 |
 
 ## 이 약물에 기록된 기존 용도
@@ -78,7 +78,7 @@ TxGNN 모델은 이 약물에 대해 점수 0.99 이상의 후보 적응증을 �
 |------|------|------|------|------|------|
 | 201405294 | 서흥비타민E400아이유연질캡슐(비타민E)(수출용)(수출명:VitaminE 400IU) | 미황색의 내용물을 함유하는 투명의 장방형 연질캡슐제 | (주)서흥 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201405294/EE) | 유효 |
 | 200901729 | 서흥비타민E1000아이유연질캡슐(수출용)(수출명:Honey pherol) | 미황색-황갈색의 투명 내용물이 든 투명한 장방형 연질캡슐제 | (주)서흥 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200901729/EE) | 유효 |
-| 200612045 | 이텍스토코페롤400연질캡슐(수출용)(수출명: ETMINE Soft Cap.) | 미황색의 점조성 내용물이 든 투명한 타원형 연질캡슐제 | (주)테라젠이텍스 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200612045/EE) | 유효 |
+| 200612045 | 이텍스토코페롤400연질캡슐(수출용)(수출명: ETMINE Soft Cap.) | 미황색의 점조성 내용물이 든 투명한 타원형 연질캡슐제 | (주)테라젠이텍스 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200612045/EE) | 취하 |
 | 200301060 | 유레논정(수출용) | 백색의 원형 당의정 | (주)동구바이오제약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200301060/EE) | 유효 |
 | 200600338 | 유니온비타민E연질캡슐(수출용) | 투명한 유상액이 충진된 투명한 타원형 연질캡슐 | 한국유니온제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200600338/EE) | 유효 |
 | 200503151 | 대한뉴팜비타민이연질캡슐400아이유(비타민E)(수출용)(수출용:TocovitaSoftCap.,DaehantovitaSoftCap.) | 미황색의 투명한 유상액이 든 투명한 연질캡슐제 | 대한뉴팜(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200503151/EE) | 유효 |

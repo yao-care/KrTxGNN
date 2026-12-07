@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Desogestrel"
 predicted_indications: ["amenorrhea (disease)", "apocrine adenosis of breast", "blunt duct adenosis of breast", "acne (disease)", "breast abscess", "fat necrosis of breast", "lactation disease", "breast adenosis", "primary ovarian failure", "symptomatic form of fragile X syndrome in female carrier"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Desogestrel: 예측 신규 적응증 무월경 (Amenorrhea) (근거 수준 L5). 기존 적응증: 피임"
 ---
 
@@ -49,8 +49,8 @@ TxGNN 모델은 **무월경(amenorrhea)**에 효과가 있을 수 있다고 예�
 | 예측 신규 적응증 | 무월경 |
 | TxGNN 예측 점수 | 0.9996 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 8건 / 전체 12건) |
-| 허가증 수 | 12건 (유효 8건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 7건 / 전체 12건) |
+| 허가증 수 | 12건 (유효 7건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -85,7 +85,7 @@ ChEMBL(EMBL-EBI)에 등록된 Desogestrel의 작용 기전(비공식 번역): �
 | 201901551 | 릴리애정 | 흰색의 양면이 볼록한 원형 정제 | (주)한국파비스제약 | — | 유효 |
 | 200009522 | 머시론정 | 흰색의 원형정제 | 알보젠코리아(주) | — | 유효 |
 | 201803160 | 쎄스콘미니정 | 흰색의 원형 필름코팅정 | 지엘파마(주) | — | 유효 |
-| 202107800 | 순하나정(데소게스트렐) | 흰색 또는 미백색의 원형 필름코팅 정제 | 광동제약(주) | — | 유효 |
+| 202107800 | 순하나정(데소게스트렐) | 흰색 또는 미백색의 원형 필름코팅 정제 | 광동제약(주) | — | 유효기간만료 |
 | 201706350 | 센스데이정 | 각인이 있는 흰색의 원형 정제 | (주)유한양행 | — | 유효 |
 
 위 표는 허가 12건 중 5건입니다.

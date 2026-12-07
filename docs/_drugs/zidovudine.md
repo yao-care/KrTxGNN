@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 3
 monitor_inn: "ZIDOVUDINE"
 predicted_indications: ["simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Zidovudine: 예측 신규 적응증 원숭이 면역결핍 바이러스 감염 (simian immunodeficiency virus infection) (근거 수준 L4). 기존 적응증: 후천성 면역부전 증후군(AIDS), 중증의 AIDS관련 증후군(T4 림파구수 300/mm3이하에서 피부점막…"
 ---
 
@@ -48,8 +48,8 @@ Zidovudine은 핵산유사체 역전사효소 억제제(NRTI) 계열 약물입�
 | 예측 신규 적응증 | 원숭이 면역결핍 바이러스 감염 (simian immunodeficiency virus infection) |
 | TxGNN 예측 점수 | 0.9996 |
 | 근거 수준 | L4 |
-| 한국 시판 현황 | 시판 중 (유효 허가 6건 / 전체 6건) |
-| 허가증 수 | 6건 (유효 6건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 5건 / 전체 6건) |
+| 허가증 수 | 6건 (유효 5건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -97,7 +97,7 @@ Zidovudine은 역전사효소를 억제하는 NRTI입니다. 이 약의 상세�
 | 200308641 | 지도딘캡슐100mg(지도부딘)(수출용)(수출명:Zidodine Capsules) | 백색의 가루가 들어있는 상하부 백색의 캡슐제 | 신풍제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200308641/EE) | 유효 |
 | 199800341 | 아지도민캅셀250밀리그람(지도부딘)(수출용) | 백색의 고운 분말을 함유한 상하 백색의 경질캅셀제이다. | (주)에이프로젠바이오로직스 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199800341/EE) | 유효 |
 | 200103740 | 대한에이젯티캡슐100mg(지도부딘)(수출용) | 백색의 고운 분말을 함유한 상하백색의 캅셀 | 대한뉴팜(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200103740/EE) | 유효 |
-| 199900540 | 유한지도부딘캅셀250mg(수출용) | 백색의 과립물이 충전된 상하 백색의 캅셀제 | (주)유한양행 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199900540/EE) | 유효 |
+| 199900540 | 유한지도부딘캅셀250mg(수출용) | 백색의 과립물이 충전된 상하 백색의 캅셀제 | (주)유한양행 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199900540/EE) | 취하 |
 
 위 표는 허가 6건 중 5건입니다.
 

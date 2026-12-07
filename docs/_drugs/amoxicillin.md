@@ -5,7 +5,7 @@ parent: 모델 예측만 (L5)
 nav_order: 68
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Amoxicillin: 예측 신규 적응증 고아밀라아제혈증 (Hyperamylasemia) (근거 수준 L5). 기존 적응증: 1. 유효균종 황색포도구균, 표피포도구균, 부생포도구균, 화농성연쇄구균, 폐렴연쇄구균, 헤모필루스…"
 monitor_inn: "AMOXICILLIN"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague"]
@@ -49,7 +49,7 @@ TxGNN 모델은 **고아밀라아제혈증(Hyperamylasemia)**에 효과가 있�
 | 예측 신규 적응증 | 고아밀라아제혈증 (Hyperamylasemia) |
 | TxGNN 예측 점수 | 0.9963 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 최소 20건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 19건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
@@ -71,7 +71,7 @@ TxGNN 모델은 **고아밀라아제혈증(Hyperamylasemia)**에 효과가 있�
 | 201109013 | 아목신캡슐250밀리그램(아목시실린)(수출용) | 백색의 가루가 들어있는 상부 청색, 하부 백색의 경질캡슐제 | 한국코러스(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201109013/EE) | 유효 |
 | 201109014 | 아목신캡슐500밀리그램(아목시실린)(수출용) | 백색의 가루가 들어있는 상부 적색, 하부 노랑색의 경질캡슐제 | 한국코러스(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201109014/EE) | 유효 |
 | 199200517 | 아모크라주1.2그램(아목시실린나트륨-클라불란산칼륨5:1) | 무색투명한 바이알에 흰색 또는 미백색의 가루가 든 주사제 | 건일제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199200517/EE) | 유효 |
-| 200607737 | 유한아목시실린정250밀리그람(수출용) | 백색의 원형 제피정 | (주)유한양행 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200607737/EE) | 유효 |
+| 200607737 | 유한아목시실린정250밀리그람(수출용) | 백색의 원형 제피정 | (주)유한양행 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200607737/EE) | 취하 |
 
 위 표는 허가 최소 20건 중 5건입니다.
 

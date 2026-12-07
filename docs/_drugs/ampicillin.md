@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 7
 monitor_inn: "AMPICILLIN"
 predicted_indications: ["chronic rhinosinusitis", "chronic ethmoidal sinusitis", "gingivitis", "paranasal sinus neoplasm (disease)", "bacterial arthritis", "conjunctivitis", "pericoronitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Ampicillin: 예측 신규 적응증 만성 비부비동염 (근거 수준 L4). 기존 적응증: ○ 유효균종 스트렙토콕쿠스 피오게네스(그룹A-베타용혈성), 폐렴연쇄구균, 프로테우스(특히, 프로테우스…"
 ---
 
@@ -50,7 +50,7 @@ TxGNN 모델은 **만성 비부비동염(chronic rhinosinusitis)**에 효과가 
 | 예측 신규 적응증 | 만성 비부비동염 |
 | TxGNN 예측 점수 | 0.9934 |
 | 근거 수준 | L4 |
-| 한국 시판 현황 | 시판 중 (유효 허가 최소 20건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 19건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
@@ -86,7 +86,7 @@ TxGNN 모델은 **만성 비부비동염(chronic rhinosinusitis)**에 효과가 
 
 | 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
 |------|------|------|------|------|------|
-| 200607738 | 암피캡슐250밀리그람(수출용)(수출명:암피250) | 백색-담황색의 결정성 분말이 충진된 상부 암적색, 하부 백색의 경질 캡슐… | (주)유한양행 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200607738/EE) | 유효 |
+| 200607738 | 암피캡슐250밀리그람(수출용)(수출명:암피250) | 백색-담황색의 결정성 분말이 충진된 상부 암적색, 하부 백색의 경질 캡슐… | (주)유한양행 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200607738/EE) | 취하 |
 | 201109263 | 암피신캡슐250밀리그람(암피실린)(수출용) | 백색 또는 엷은 황백색의 결정성 가루가 들어있는 상부 홍색, 하부 회색의… | 한국코러스(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201109263/EE) | 유효 |
 | 201109015 | 암피신캡슐500밀리그램(암피실린)(수출용) | 백색의 가루가 들어있는 상부 검정, 하부 빨강색의 경질캡슐제 | 한국코러스(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201109015/EE) | 유효 |
 | 200404805 | 펜타실린주1.5그램(수출용) | 무색투명한 바이알에 흰색~회백색의 결정성 가루가 든 주사제 | (주)펜믹스 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200404805/EE) | 유효 |

@@ -5,7 +5,7 @@ parent: 중등도 근거 (L3-L4)
 nav_order: 617
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-08
 description: "Potassium Chloride: 예측 신규 적응증 신세뇨관 산증 (Renal Tubular Acidosis) (근거 수준 L4). 기존 적응증: 다음 환자의 지속적 혈액여과 및 혈액투석여과 시 체액대용액으로 사용 및 지속적 혈액투석 및 혈액투석여과시…"
 monitor_inn: "POTASSIUM CHLORIDE"
 predicted_indications: ["renal tubular acidosis"]
@@ -48,8 +48,8 @@ predicted_indications: ["renal tubular acidosis"]
 | 예측 신규 적응증 | 신세뇨관 산증 (Renal Tubular Acidosis) |
 | TxGNN 예측 점수 | 0.9987 |
 | 근거 수준 | L4 (증례 보고, 종설, 기전 근거 위주) |
-| 한국 시판 현황 | 시판 중 (유효 허가 9건 / 전체 9건) |
-| 허가증 수 | 9건 (유효 9건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 11건 / 전체 11건) |
+| 허가증 수 | 11건 (유효 11건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -93,7 +93,7 @@ predicted_indications: ["renal tubular acidosis"]
 | 197000017 | 중외염화칼륨주사액(150㎎/㎖) | 폴리에틸렌, 폴리프로필렌, 다층필름플라스틱용기 또는 유리용기에 든 무색의… | 제이더블유중외제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197000017/EE) | 유효 |
 | 200001783 | 케이콘틴서방정(염화칼륨) | 엷은 오렌지색의 둥근모양을 갖는 제피정 | 동광제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200001783/EE) | 유효 |
 
-위 표는 허가 9건 중 5건입니다.
+위 표는 허가 11건 중 5건입니다.
 
 <!-- licenses:end -->
 

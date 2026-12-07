@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "TEMOZOLOMIDE"
 predicted_indications: ["cauda equina neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Temozolomide: 예측 신규 적응증 마미총 종양 (근거 수준 L5). 기존 적응증: 1) 새로이 진단된 다형성 교아종(Glioblastoma multiforme)의 치료 ; 초기에는 방사선…"
 ---
 
@@ -56,8 +56,8 @@ TxGNN 모델은 **마미총 종양(Cauda Equina Neoplasm)**에 효과가 있을 
 | 예측 신규 적응증 | 마미총 종양 |
 | TxGNN 예측 점수 | 0.9930 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 9건 / 전체 11건) |
-| 허가증 수 | 11건 (유효 9건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 6건 / 전체 11건) |
+| 허가증 수 | 11건 (유효 6건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -90,9 +90,9 @@ TxGNN 모델은 **마미총 종양(Cauda Equina Neoplasm)**에 효과가 있을 
 |------|------|------|------|------|------|
 | 201503273 | 테모람캡슐20밀리그램(테모졸로미드) | 흰색 내지 엷은 분홍색 또는 엷은 주황색의 가루가 충진된 상부 노랑색,… | 일동제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201503273/EE) | 유효 |
 | 201503271 | 테모람캡슐250밀리그램(테모졸로미드) | 흰색 내지 엷은 분홍색 또는 엷은 주황색의 가루가 충진된 상부 흰색, 하… | 일동제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201503271/EE) | 유효 |
-| 201502604 | 테몰드캡슐100밀리그램(테모졸로미드) | 흰색 내지 연한 노란 분홍색의 분말이 든 상하부 연한 분홍색의 경질캡슐제 | 신풍제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201502604/EE) | 유효 |
+| 201502604 | 테몰드캡슐100밀리그램(테모졸로미드) | 흰색 내지 연한 노란 분홍색의 분말이 든 상하부 연한 분홍색의 경질캡슐제 | 신풍제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201502604/EE) | 취하 |
 | 200511107 | 테모달캡슐100밀리그램(테모졸로미드) | 흰색에서 엷은 홍색 또는 엷은 주황색의 가루가 든 상부 분홍색, 하부 흰… | 한국엠에스디(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200511107/EE) | 유효 |
-| 201502602 | 테몰드캡슐250밀리그램(테모졸로미드) | 흰색 내지 연한 노란 분홍색의 분말이 든 상하부 연한 노란색의 경질캡슐제 | 신풍제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201502602/EE) | 유효 |
+| 201502602 | 테몰드캡슐250밀리그램(테모졸로미드) | 흰색 내지 연한 노란 분홍색의 분말이 든 상하부 연한 노란색의 경질캡슐제 | 신풍제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201502602/EE) | 취하 |
 
 위 표는 허가 11건 중 5건입니다.
 
