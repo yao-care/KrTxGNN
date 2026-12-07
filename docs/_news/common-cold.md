@@ -3,9 +3,9 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 4개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 19건, 관련 의약품 4개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 4개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
 
 ### [해열제에도 고열이 지속되면 독감일까요?](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVl9GdWJSWllzQVhNTnpQRUp2N0d2Tmg0bXhIMm1WRlNORXFHT1NrRU5LdHZGTU54dk9YcHZ0cTdVRy1LQ2k2cU1qLUl3d0tIVzZ4cDBRQV8zd2t2M1Z4ZVZtREQ3b0RqSGlQaFYtMXp4cjdnY05J?oc=5)
 
@@ -165,6 +165,14 @@ last_modified_at: 2026-12-06
 2026-12-04
 
 출처: [인민넷](https://news.google.com/rss/articles/CBMibkFVX3lxTE8yQ0xYMWIwejRnMGJNS0VyTHFvX2hyVWl2MzB6b1lSLVNkY3ZqN29JUzJCZmxwdTlQZFIzZ1o3cUZSTHVGVkQtWGRvUFNPeHN5LXJYVDlUOXZLaG1wYkNjeXFKTDJsbFZYbGJhSGFn?oc=5)
+
+---
+
+### [“콧물·재채기, 이중흡연이 키운다?”… 겨울철 알레르기 비염 원인과 한방 관리법](https://news.google.com/rss/articles/CBMid0FVX3lxTE1WbmFKNDkwaWtuZnZXc0pVMklOZTdNV2xxbmVYMUdFLVVsdmRMeTl3TjM5Z3U0MHU3VFhIS1RGaFgzTDhUb0hVbXczcFZhTFV3WkU5SVVxTHdXRTZQM2JDSUdHQ2pHLW8zRnBRalc4WmhkMk5saFcw?oc=5)
+
+2026-12-03
+
+출처: [로이슈](https://news.google.com/rss/articles/CBMid0FVX3lxTE1WbmFKNDkwaWtuZnZXc0pVMklOZTdNV2xxbmVYMUdFLVVsdmRMeTl3TjM5Z3U0MHU3VFhIS1RGaFgzTDhUb0hVbXczcFZhTFV3WkU5SVVxTHdXRTZQM2JDSUdHQ2pHLW8zRnBRalc4WmhkMk5saFcw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Chlorthalidone 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Chlorthalidone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Chlorthalidone 관련 뉴스는 무엇인가요?">
-<strong>Chlorthalidone</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Chlorthalidone</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/chlorthalidone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (17건)
+
+### [K-고혈압 관리, 세계 최고 반열에 우뚝 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
+
+---
+
+### [일하며 움직이는 신체활동은 오히려 스트레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [문화투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
+
+---
+
+### [한국 부정맥학계, APHRS 통해 美·유럽 학회 연구 파트너 입지 굳혀](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XSVFTa1FJQzJuYjNONXh1WHdua3QwbHZpblEtX29FeGFiZ0JxcVpZU19IYVdVSTcyLVBQZjdLRXNnQldHMFotdV9ad2JBV1hCMDBsMWotMWNWNUI4NmsyRHRYTWNlYTBHM1E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XSVFTa1FJQzJuYjNONXh1WHdua3QwbHZpblEtX29FeGFiZ0JxcVpZU19IYVdVSTcyLVBQZjdLRXNnQldHMFotdV9ad2JBV1hCMDBsMWotMWNWNUI4NmsyRHRYTWNlYTBHM1E?oc=5)
+
+---
 
 ### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
 

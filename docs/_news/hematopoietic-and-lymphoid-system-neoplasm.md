@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
 
 ### [코로나·독감 백신 맞고 혈액암 늘었다?… “인과관계 확인 안돼” [건강+]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zbzlyTW9MR296TWdSVTJkVlZ0YUQ4MXlvNkpaT3l5T2RGNC1OcFFab2VJZHlYbGFsRy1BTkk3ZXhpSXlESjZHSDBnMlpMMnZzd1N1TlJFb1rSAVRBVV95cUxPZUZlbU5DWEl6UjI1alZBZDJGc1B5c3pNSGJKX1ZjMHViMVZSa05NQzV4SnU0UmpNd3JQR01FRDlrNkl6ZlcwRHp4VzBNREpxc01PVWE?oc=5)
 
@@ -133,6 +133,14 @@ last_modified_at: 2026-12-06
 2026-12-04
 
 출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWjF1ZmFONGpud1doeGJQOUoyYzBxaVhKU3N3eDFNRmF1R0FPZno1MkhSd0ItNjIteWVwVWxFcDQ1MDlkUHgxQVRrUzRBOXpKVHhGNi1GOWcxbUtMbW5Fc3dXdEFqd3pfZVBDTjAwejU?oc=5)
+
+---
+
+### [사춘기의 월경 과다, 지속적인 피로는 혈액암을 경고할 수 있습니다](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHJDSGJCbDYzT1l1dDllLUJpUHRlRnJDWlI1WWRkTmJlaFlvSjYtbHdjM0pEMHphcVV0aDl3Q1dyWm5TeVFlOHV2X0pNRDNsVDZ4YzhKaDlLWWJWRXVpV2N3NjNFVFpKdExwc18ycDlfOHk3bFZRcFp2V3pVb2FIblZlSmZTdWxVUDE0ZXZjRXdiRExfcXZGV2k2bHNaczBUTjE3MGNGWS1BMXdrRDFnbg?oc=5)
+
+2026-12-03
+
+출처: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHJDSGJCbDYzT1l1dDllLUJpUHRlRnJDWlI1WWRkTmJlaFlvSjYtbHdjM0pEMHphcVV0aDl3Q1dyWm5TeVFlOHV2X0pNRDNsVDZ4YzhKaDlLWWJWRXVpV2N3NjNFVFpKdExwc18ycDlfOHk3bFZRcFp2V3pVb2FIblZlSmZTdWxVUDE0ZXZjRXdiRExfcXZGV2k2bHNaczBUTjE3MGNGWS1BMXdrRDFnbg?oc=5)
 
 ---
 

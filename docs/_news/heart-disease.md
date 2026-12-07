@@ -3,9 +3,9 @@ layout: default
 title: "심혈관질환 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 32건, 관련 의약품 4개."
+description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 33건, 관련 의약품 4개."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 심혈관질환 (heart disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="심혈관질환 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 관련 의약품은 4개입니다.
+<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (32건)
+## 관련 뉴스 (33건)
+
+### [K-고혈압 관리, 세계 최고 반열에 우뚝 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
+
+2026-12-07
+
+출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
+
+---
 
 ### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
 

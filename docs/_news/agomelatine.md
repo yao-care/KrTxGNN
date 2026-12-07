@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Agomelatine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/agomelatine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Agomelatine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Agomelatine 관련 뉴스는 무엇인가요?">
-<strong>Agomelatine</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Agomelatine</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ last_modified_at: 2026-12-06
 <li><strong>예측 적응증 (7개)</strong>:<ul>
 <li>영아 양성 발작성 사경 (benign paroxysmal torticollis of infancy)</li>
 <li>광장공포증 (agoraphobia)</li>
-<li>neurotic disorder</li>
+<li class="indication-matched">neurotic disorder<span class="indication-tag">📰 신경증</span></li>
 <li>Ohdo 증후군 및 변이형 (Ohdo syndrome and variants)</li>
 <li>ligneous conjunctivitis</li>
 <li>blepharophimosis - intellectual disability syndrome, Ohdo type</li>
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/agomelatine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [신경증 환자들을 위한 무대가 파리에 열립니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnQ5TmN1WlN0QmhBUjE1YUg1Vm96VkxZT2dYeUgtbE5wSmszd0ltNTVlRWpkNzVCZlltZHVzNFdiM0swRm9NZ0hxMTJtc3RtVG8wb0VtZUZ4ZklUUExnOG9XWDhxLU4zNk00eEJxMFpINUhfTHU1aVNoWU9xaVM2ckd5MDRkazd6N1JV?oc=5)
+
+2026-12-06 <span class="news-indication-tag">신경증</span>
+
+<span class="news-basis">연결 근거: “신경증” → 예측 적응증 ‘neurotic disorder’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnQ5TmN1WlN0QmhBUjE1YUg1Vm96VkxZT2dYeUgtbE5wSmszd0ltNTVlRWpkNzVCZlltZHVzNFdiM0swRm9NZ0hxMTJtc3RtVG8wb0VtZUZ4ZklUUExnOG9XWDhxLU4zNk00eEJxMFpINUhfTHU1aVNoWU9xaVM2ckd5MDRkazd6N1JV?oc=5)
+
+---
 
 ### [[건강 돋보기] 식사 특히 아침 자주 거르면 우울증 위험 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
 

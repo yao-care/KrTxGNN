@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "치매 (alzheimer disease) 관련 뉴스"
+title: "알츠하이머병 (alzheimer disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 27건, 관련 의약품 3개."
+description: "알츠하이머병 (alzheimer disease) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# 치매 (alzheimer disease) 관련 뉴스
+# 알츠하이머병 (alzheimer disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="치매 (alzheimer disease) 관련 뉴스는 무엇인가요?">
-<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 관련 의약품은 3개입니다.
+<p class="key-answer" data-question="알츠하이머병 (alzheimer disease) 관련 뉴스는 무엇인가요?">
+<strong>알츠하이머병 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘치매’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘알츠하이머병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,31 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (31건)
+
+### [입술 물집 일으키는 ‘이 바이러스’… 알츠하이머병 위험 높인다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE9DZTV0SVF6Z0hFUk8xQ091RmtoVkk1YUViTkxIZjZBNmhybFZGZGdJQ2FRMTJYZzdReGFLN1EwQndyNVd1WVU0U0RaMXR5dXBZN25ta0xLWHJ1UjE4a3hIa1NOTjRFRHlDdFE?oc=5)
+
+2026-12-07
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9DZTV0SVF6Z0hFUk8xQ091RmtoVkk1YUViTkxIZjZBNmhybFZGZGdJQ2FRMTJYZzdReGFLN1EwQndyNVd1WVU0U0RaMXR5dXBZN25ta0xLWHJ1UjE4a3hIa1NOTjRFRHlDdFE?oc=5)
+
+---
+
+### [“신경과 꼭 가고 싶다” 의대생·젊은의사들 사로잡은 ‘뇌 과학’의 매력](https://news.google.com/rss/articles/CBMicEFVX3lxTFA1RkcwM29nU2kzaFhkbDFTcmRDcHMyM2VqdnJmV1lZclZXN0kxUU1WeXBydzFLR2pVLVRlTHZpelpyUlA1RUhFaEZuY2Q2LWh5cUFsbHNnWDE3QW5YeVJoaGRBd3BPWXhUMXp2MUg1RWrSAXRBVV95cUxNMjl0OVZwVTRKNGFMcS1CTXpXUkQxaHhFSTBRVFBnS3hmQWdBR3F0aTY0MS1lS1hodXhNVWNyNjFrN3ZzM21YRFhlUXRQckl0ZDE1R2g0cGtsa1FKeGQwZktRRlMyWnBadW9GNnVKUWdzQ05wRA?oc=5)
+
+2026-12-07
+
+출처: [청년의사](https://news.google.com/rss/articles/CBMicEFVX3lxTFA1RkcwM29nU2kzaFhkbDFTcmRDcHMyM2VqdnJmV1lZclZXN0kxUU1WeXBydzFLR2pVLVRlTHZpelpyUlA1RUhFaEZuY2Q2LWh5cUFsbHNnWDE3QW5YeVJoaGRBd3BPWXhUMXp2MUg1RWrSAXRBVV95cUxNMjl0OVZwVTRKNGFMcS1CTXpXUkQxaHhFSTBRVFBnS3hmQWdBR3F0aTY0MS1lS1hodXhNVWNyNjFrN3ZzM21YRFhlUXRQckl0ZDE1R2g0cGtsa1FKeGQwZktRRlMyWnBadW9GNnVKUWdzQ05wRA?oc=5)
+
+---
+
+### [일하며 움직이는 신체활동은 오히려 스트레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
+
+2026-12-07
+
+출처: [문화투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
+
+---
 
 ### [[Health&] 기억력 저하 느껴진다면, 치매 위험 살피고 좋은 콜레스테롤 챙겨야](https://news.google.com/rss/articles/CBMiYkFVX3lxTE92cFA5UFRGOHVyVXc1Z01FUTlCMmVtWVJ5N01qc0IxYjhlSE15U0dUVDJlTTNRU3pBMGtGNjBMbGh4MERFUjNjTVJwX0dsem9raUh3UUdsTGhtS3pMRFd4TnRn?oc=5)
 
@@ -55,6 +79,14 @@ last_modified_at: 2026-12-06
 2026-12-06
 
 출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94bk42OFMySjVCZUJyTHY2eVJwVmh3X18td3l1NmZWUU1hVGZLaGUzOVRyQXNmX1F0dExSazRTNU05dzdEeDRwWGtnME1XUjg5N3ZqUXNOdVZ5VkhhT3VxUWpn?oc=5)
+
+---
+
+### [3일 만에 기억력 돌아왔다…아산병원도 뛰어든 ‘치매 수술’](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpZ2gyRDQ4TkY1cmpZaGRrTl93allhYmo3SHB1ZEJmeU1kV3hWMXRJZkpGMzZHVUFvNFJqZUJoc0dEdGJENGVIRmJ1ejBQSkpkSVJFRFBR?oc=5)
+
+2026-12-06
+
+출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpZ2gyRDQ4TkY1cmpZaGRrTl93allhYmo3SHB1ZEJmeU1kV3hWMXRJZkpGMzZHVUFvNFJqZUJoc0dEdGJENGVIRmJ1ejBQSkpkSVJFRFBR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Vinorelbine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Vinorelbine 관련 뉴스
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-06
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [국립암센터·IARC, 9일 ‘조기 발병 대장암’ 국제심포지엄](https://news.google.com/rss/articles/CBMibkFVX3lxTE0xb3djdk9OeWtNT0NRczFMMF84a3dSdEZIbTJRYXViZjhpQUdUUUFlRTdna19YYUZkTnRjVWQ2WWRSOVlaWkhkWXpULWV6RWN6cy1pTzhaQXJlcF94OUVTMFpaTzIxcmdUVGRqQVFB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE0xb3djdk9OeWtNT0NRczFMMF84a3dSdEZIbTJRYXViZjhpQUdUUUFlRTdna19YYUZkTnRjVWQ2WWRSOVlaWkhkWXpULWV6RWN6cy1pTzhaQXJlcF94OUVTMFpaTzIxcmdUVGRqQVFB?oc=5)
+
+---
+
+### [[이윤희 박사의 건강칼럼] 편리함 뒤에 숨은 건강 적신호, 초가공식품](https://news.google.com/rss/articles/CBMickFVX3lxTE4yemJCdzNRRzMwY0E2Z05rMGp5WkR6a1R4YkdRQmVGNEpOSHhGWUJTODhRaHhXS0RGTkduSV9lNEQza1I5akZTM1huNEp4ekNtUU9WQkZLck1ZWXdzM0pXMERfWTVDY2g0QlEzRWhrR3R6dw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [아웃소싱타임스](https://news.google.com/rss/articles/CBMickFVX3lxTE4yemJCdzNRRzMwY0E2Z05rMGp5WkR6a1R4YkdRQmVGNEpOSHhGWUJTODhRaHhXS0RGTkduSV9lNEQza1I5akZTM1huNEp4ekNtUU9WQkZLck1ZWXdzM0pXMERfWTVDY2g0QlEzRWhrR3R6dw?oc=5)
+
+---
 
 ### [동료에게 한 마디 듣고 검사 받았다가… ‘췌장암’ 찾아낸 여성](https://news.google.com/rss/articles/CBMif0FVX3lxTE9iQ0M1aUo3bjVTZjRaME5hY2d0eUx5R01KQ253cFBudFR6NHRZenFkWjJsajBhaFlETjJTMVBGeWhJZGhfTWZOdFJDeDNrdXZhUi1hVzM5LXNFbFZxZWo3Tld2SDNTcjVOZjlVN2ZHbkZ2bVk2aXB6alA1VnZCUlU?oc=5)
 
@@ -79,6 +99,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWd3TEtRck9ScUE2dG5NN0xIV2Z5X1lWaEk2SFJmQjRHNW54VkRranZfZU50ZmJUeTREOFplMlZsUnBiYVZOVmRqb3o5bjBKeEZsLVRTQXc1cDlhQkJhbVUzMXdjSVQ2SWY4dENWYzdCeE50N3pLLUozSTdneXRfazZUcWhrOGpfbzB1Y3NHeDZPckFyU25VU3F3?oc=5)
+
+---
+
+### [소세포폐암 새 대안 될까…납-212 방사성의약품 안전성 확인](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTE1zaGRhT19BamFsQk03Qk9MS2lmajhNV2haTnpCUWZpQ3p2STNOS0dCYkp2anlhYlZ0bDZsOUtUWnlZUHRSQWdJU3lRMy1Bc2xJMzBGZzVWRW9GdkYwT3lxMXQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [에너지안전신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTE1zaGRhT19BamFsQk03Qk9MS2lmajhNV2haTnpCUWZpQ3p2STNOS0dCYkp2anlhYlZ0bDZsOUtUWnlZUHRSQWdJU3lRMy1Bc2xJMzBGZzVWRW9GdkYwT3lxMXQ?oc=5)
 
 ---
 
@@ -129,6 +159,36 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [포인트데일리](https://news.google.com/rss/articles/CBMicEFVX3lxTE9PM3FER3hlSW5mUnEwZklISThTMi1PLWxOUXlrX25XWlpDSExNb0VXMEJXeHYxRHc4d3F3YVJ1RkpoWV9LaUpCM1ZJcHFRVlppbmt4MDBxNC1uTER2UUtza3k2Rlp5cjVVWGE0bmN6c1bSAXRBVV95cUxNYk5nY0RwekR3aEJtUE1YUGNwV3ZLWWM1SWs4cUlfWmtqcGdGRFVMYTdmUk5wNDBZd3R2YlFTNDByRS10bnYwSlNJcW5MV2RsVUVBRkl0UnhCdGc3QV9obGhQeUhpUkFnTmtwSlM1SWlWczRuOQ?oc=5)
+
+---
+
+### [단단한 음식에서 물까지 삼키기 어려워진다면…식도암 의심해 봐야](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUMxcHlPRFFSSEpRMFRyYWdzLU5hWl83VUpQeUxBZHRDVHNBT0ZaNVJBWm5ZakVhd0thWmU0Ymk1QlR3Q1pCVEVjbDhzdmxiX00zemIya2VjcU1Kai1SLWVGMHE5Y2RQNnhSSTlDVGtSeUlIZ2ZoQnpqYzdTVDVMNw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUMxcHlPRFFSSEpRMFRyYWdzLU5hWl83VUpQeUxBZHRDVHNBT0ZaNVJBWm5ZakVhd0thWmU0Ymk1QlR3Q1pCVEVjbDhzdmxiX00zemIya2VjcU1Kai1SLWVGMHE5Y2RQNnhSSTlDVGtSeUlIZ2ZoQnpqYzdTVDVMNw?oc=5)
+
+---
+
+### [최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UUzVHNlg3SUJDSG1SOGpDRmE3cUN0eGJyN2NzWm4tUmY3NkF4dHJXUFBKSlpHOHU2ZGV0RmxGSUxfWi1naWlWek13Zw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [GeekNews](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UUzVHNlg3SUJDSG1SOGpDRmE3cUN0eGJyN2NzWm4tUmY3NkF4dHJXUFBKSlpHOHU2ZGV0RmxGSUxfWi1naWlWek13Zw?oc=5)
+
+---
+
+### [호주 뉴사우스웨일스주 폐암 2년 생존율, 25.9%에서 47.9%로](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GR0RxX1VqTzVXT1JwcWUzdUQ1OHd5UFJHM3haVXVYMFBFRGFiWnJBRHdjRVV1dDVjOXhhdmZDYV9fNUpiQU8xaV9oXzJQTnp2SEkxUmxWMU90aTgwUEYxS3Q1LVlBVFFBQ2VUTg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GR0RxX1VqTzVXT1JwcWUzdUQ1OHd5UFJHM3haVXVYMFBFRGFiWnJBRHdjRVV1dDVjOXhhdmZDYV9fNUpiQU8xaV9oXzJQTnp2SEkxUmxWMU90aTgwUEYxS3Q1LVlBVFFBQ2VUTg?oc=5)
 
 ---
 
@@ -362,6 +422,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란](https://news.google.com/rss/articles/CBMiY0FVX3lxTE81NU1MS21ROWs2SnFoWldwR3lHRUdDMHhtc1FBSzJuLUR1NXpRdG9SMUgwTjhNUy1xUnlRc0VuS0cydUpiU1czNWRrRjh0dUVUOUVUZjFsWDM2SGRock1NLXFJMA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE81NU1MS21ROWs2SnFoWldwR3lHRUdDMHhtc1FBSzJuLUR1NXpRdG9SMUgwTjhNUy1xUnlRc0VuS0cydUpiU1czNWRrRjh0dUVUOUVUZjFsWDM2SGRock1NLXFJMA?oc=5)
+
+---
+
 ### [흡연자 폐암 위험 54.5배인데…담배소송 ‘개별 인과관계’ 입증 논란](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xOXl0Sl9abnp2YUJBZGxzM2VQeC0wZ2xMb0ZMam1VWU5hVjRLNW5HOVF5V2t5ZThKTXVBcFdscG1YZ1gyTmJmOWQwUmtsMXpxV1JCNGdkQ09KZjR3R2hTZ25pUQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">암</span>
@@ -402,6 +472,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [“30년 흡연 소세포폐암 위험 54.5배” 담배소송 앞둔 건보공단, 국제ㆍ의학적 근거 총동원](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mRXF4VDZEWnFsWXZfcjczQ0Q3bUVsSUd1NzRhajhxUEdCb0QxS3E0b0YxUExKbFJ2UjlBNTRxckFxSmJjX1ZlcTV4SWxDa0cwZUF6bGpqTTJrc29xM1NyN2J4cw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mRXF4VDZEWnFsWXZfcjczQ0Q3bUVsSUd1NzRhajhxUEdCb0QxS3E0b0YxUExKbFJ2UjlBNTRxckFxSmJjX1ZlcTV4SWxDa0cwZUF6bGpqTTJrc29xM1NyN2J4cw?oc=5)
+
+---
+
 ### [“30년 흡연 소세포폐암 위험 54.5배” 담배소송 앞둔 건보공단, 국제ㆍ의학적 근거 총동원](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNUxIYW9nV0VVNk5QMW12MTFnczVTZ3FGUXROd1JSWGNVckY3ekRhdTJPY0JKblZzZjY3dXhRQldObjVvd2pFa041ZVpMNUF3aVQwRGxDQXgza3RDcjZVMTM2Mi1IQmZ6?oc=5)
 
 2026-12-04 <span class="news-indication-tag">소세포폐암</span>
@@ -409,6 +489,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
 
 출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNUxIYW9nV0VVNk5QMW12MTFnczVTZ3FGUXROd1JSWGNVckY3ekRhdTJPY0JKblZzZjY3dXhRQldObjVvd2pFa041ZVpMNUF3aVQwRGxDQXgza3RDcjZVMTM2Mi1IQmZ6?oc=5)
+
+---
+
+### [노벨티노빌리티 기술수출 ADC, 전립선암 전임상서 완전관해](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11aW1lbEc1Vjg5Snp5RDlIWmRQSnVJS0tPM2N2MjBzVG1lUkN1RGxvRWFCb2RRaUU4YU5ya0lBd2kwUkdvdGV5WDNrVkFFQ0hNRzY4OUg1eG1KVlluUHFFdVZTQkFKUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11aW1lbEc1Vjg5Snp5RDlIWmRQSnVJS0tPM2N2MjBzVG1lUkN1RGxvRWFCb2RRaUU4YU5ya0lBd2kwUkdvdGV5WDNrVkFFQ0hNRzY4OUg1eG1KVlluUHFFdVZTQkFKUQ?oc=5)
 
 ---
 
@@ -449,96 +539,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE01NVN6SU03Mm9wZmRHSHBmVEFlcVNKM0puTm5vOGlhQVpnWlNyYVNkZXliRDR4bGJzRU9uOEpMSkVoaEJ0VDlIQmhGVGxtVkpvYTBhb3ZidlZuNWRYc0VGVUhlRXQ2ZWdKdEtiRFVtRlVBdUM3TXJvNjR6alRDcVk?oc=5)
-
----
-
-### [초가공식품이 허벅지 근육 약화시킬까?... "무릎 지탱하는 힘도 낮아져"](https://news.google.com/rss/articles/CBMiakFVX3lxTE1mV2FSaFh2cU9CeU4yZkZjVlFrT2QtMnF5MFZpNlZpTldMWU9CSHVvdXlLUURFTTFPODdhUlBTZXpVd1lzX1NzOFc5SE5VUW5CYjR5ejZxYzkzRmNBX2hoclBGMGVIcWppU2c?oc=5)
-
-2026-12-04 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1mV2FSaFh2cU9CeU4yZkZjVlFrT2QtMnF5MFZpNlZpTldMWU9CSHVvdXlLUURFTTFPODdhUlBTZXpVd1lzX1NzOFc5SE5VUW5CYjR5ejZxYzkzRmNBX2hoclBGMGVIcWppU2c?oc=5)
-
----
-
-### [한국인들 즐겨 먹는데...“그냥 발암물질을 먹는 셈” 전문의 경고 나온 ‘이 음식’ [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84TUZ0MGtsaE5nS0hiTmtrLUdPckpWaU5kVndoWXloRjdMdXVSQnhsaU12NWk2TnJkR24yUW9ZVEZLUjFYWDBHMXNQTWpERUo4bFHSAVNBVV95cUxQYVdpVDFCdE80eDdXUDd2TGdEb2d2UHl3MWNuTHRpeUhpOElOZ3R1SjVPd3hlTXZEdVVxVkhkVVExVndobm5JQzhySjh0MVBIVjdPUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84TUZ0MGtsaE5nS0hiTmtrLUdPckpWaU5kVndoWXloRjdMdXVSQnhsaU12NWk2TnJkR24yUW9ZVEZLUjFYWDBHMXNQTWpERUo4bFHSAVNBVV95cUxQYVdpVDFCdE80eDdXUDd2TGdEb2d2UHl3MWNuTHRpeUhpOElOZ3R1SjVPd3hlTXZEdVVxVkhkVVExVndobm5JQzhySjh0MVBIVjdPUQ?oc=5)
-
----
-
-### [암을 조기에 발견하면 치료 기회가 확대됩니다.](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RMTVBTmU2QTRIaVkzNlkyYlhydDVDZW51SndaMTgwQTN0MGdBMWwwZjN3anBNdS1JQzNhVXB5eTZPZlpCbTM5MFZzU2RKWWpRQ0pBRVUwTk01b2pOZWVwd1NCWVo3aTZOQTVaTEdDcVpmMlNMVnNxd0xlMA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RMTVBTmU2QTRIaVkzNlkyYlhydDVDZW51SndaMTgwQTN0MGdBMWwwZjN3anBNdS1JQzNhVXB5eTZPZlpCbTM5MFZzU2RKWWpRQ0pBRVUwTk01b2pOZWVwd1NCWVo3aTZOQTVaTEdDcVpmMlNMVnNxd0xlMA?oc=5)
-
----
-
-### [암 환자 사진에 자기 얼굴 합성…10년간 20만불 챙긴 여성](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tR3YxR050VU1DQXY1X2ZOYzhnLXZHUWlQeTV1amtReWVzcXVveXBDd2pxUGMydDlKejlrU1gxUWdfbnl4bjFrV3NfWjA5MWdvcUJKNzFtTThVMmkwZVNsUzh3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tR3YxR050VU1DQXY1X2ZOYzhnLXZHUWlQeTV1amtReWVzcXVveXBDd2pxUGMydDlKejlrU1gxUWdfbnl4bjFrV3NfWjA5MWdvcUJKNzFtTThVMmkwZVNsUzh3?oc=5)
-
----
-
-### [까마우 박사는 대장암 환자 2명에 대해 복강경 수술을 성공적으로 시행했습니다.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTURrY2F6STBLTG5TbjVLTHhqOExvOUhMNXdabTBBZ2o5WF82U09HUDJWU2FIZi1YdDhXeXdVcV9yeEM3QVhTeWNNY1lGNHgwN2ZkdUs0YU9HWGhhd3Q1QWJDTEZfMjBzdnZJOFhDdENFZlpfQXYxMkJ4ai1VWnNUTXpZS0VVZnJ1NXR3TDJ3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTURrY2F6STBLTG5TbjVLTHhqOExvOUhMNXdabTBBZ2o5WF82U09HUDJWU2FIZi1YdDhXeXdVcV9yeEM3QVhTeWNNY1lGNHgwN2ZkdUs0YU9HWGhhd3Q1QWJDTEZfMjBzdnZJOFhDdENFZlpfQXYxMkJ4ai1VWnNUTXpZS0VVZnJ1NXR3TDJ3?oc=5)
-
----
-
-### [모더나, Piper Sandler 헬스케어 콘퍼런스서 항암 성과 중심의 새 성장 전략 제시 - Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVE5XeW9hYTFEZm5CVkYxUWZSRUdlMWo2VEFiV2NrTjdVd2lmeEhpVTNha2lXSHZNclh1U0VPNUFWRnVYUDFxNy01Y2V4Y0d4aGtWMHE5aUZPRzVtUnlwbFh3Sy03MHRfRmZUV0dpSQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">항암</span>
-
-<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVE5XeW9hYTFEZm5CVkYxUWZSRUdlMWo2VEFiV2NrTjdVd2lmeEhpVTNha2lXSHZNclh1U0VPNUFWRnVYUDFxNy01Y2V4Y0d4aGtWMHE5aUZPRzVtUnlwbFh3Sy03MHRfRmZUV0dpSQ?oc=5)
-
----
-
-### [일본식 암 검진 모델: 5년 시행 결과](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHRTNXMtTk5HZldzVHVRV2pKOHJxY2htc01iVDV4MkhGZnNyT1BuUW8xaG9Zdi04OS1RSGxIdFRLc2FNY3l1YndibkRocnJ1dmE2X0VVYzFGVFBkTzlUeUJsaEVacXBNNC03S0NtU0dTdlpibzBEVXYwTUpaZ0JYSmJJUHNPYWFVMVNKZGVIOE9aWFhfVTE3bFhVdjhoczZM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHRTNXMtTk5HZldzVHVRV2pKOHJxY2htc01iVDV4MkhGZnNyT1BuUW8xaG9Zdi04OS1RSGxIdFRLc2FNY3l1YndibkRocnJ1dmE2X0VVYzFGVFBkTzlUeUJsaEVacXBNNC03S0NtU0dTdlpibzBEVXYwTUpaZ0JYSmJJUHNPYWFVMVNKZGVIOE9aWFhfVTE3bFhVdjhoczZM?oc=5)
-
----
-
-### [희귀 질환 및 암 치료 목록에 새로운 약물이 계속 추가되고 있습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">다발골수종</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
-
----
-
-### [“엉뚱한 곳에서 췌장암 징후 포착”… 잘 살펴야 할 신체 부위 4곳](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVy1YcTFBWHlSdDVrUW8zRjNIQ2MzMkRXaXRpcHZMZ0NtemlCR05yakhfb3ZubHFJVFdFWjJfR1NKYzI0TEwzM1NmZHhhWW9pcDJnUVJqTXJSaU4zejVxZGt3U1djU0FwYlFCdXRWS3otUUp3Y0pXRjRjWWpSXzQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVy1YcTFBWHlSdDVrUW8zRjNIQ2MzMkRXaXRpcHZMZ0NtemlCR05yakhfb3ZubHFJVFdFWjJfR1NKYzI0TEwzM1NmZHhhWW9pcDJnUVJqTXJSaU4zejVxZGt3U1djU0FwYlFCdXRWS3otUUp3Y0pXRjRjWWpSXzQ?oc=5)
 
 ---
 

@@ -1,0 +1,51 @@
+---
+layout: default
+title: "비염 (rhinitis) 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "비염 (rhinitis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 8개."
+permalink: /news/rhinitis/
+last_modified_at: 2026-12-07
+---
+
+# 비염 (rhinitis) 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="비염 (rhinitis) 관련 뉴스는 무엇인가요?">
+<strong>비염 (rhinitis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 8개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 ‘비염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+</div>
+
+<div class="related-drugs-card">
+<strong>기존 적응증에 이 질환이 언급된 의약품</strong>
+<p>다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:</p>
+<ul>
+<li><a href="{{ '/drugs/desloratadine/' | relative_url }}">Desloratadine</a></li>
+<li><a href="{{ '/drugs/ebastine/' | relative_url }}">Ebastine</a></li>
+<li><a href="{{ '/drugs/ipratropium/' | relative_url }}">Ipratropium</a></li>
+<li><a href="{{ '/drugs/mometasone/' | relative_url }}">Mometasone</a></li>
+<li><a href="{{ '/drugs/pranlukast/' | relative_url }}">Pranlukast</a></li>
+<li><a href="{{ '/drugs/tranilast/' | relative_url }}">Tranilast</a></li>
+</ul>
+</div>
+
+## 관련 뉴스 (1건)
+
+### [“콧물·재채기, 이중흡연이 키운다?”… 겨울철 알레르기 비염 원인과 한방 관리법](https://news.google.com/rss/articles/CBMid0FVX3lxTE1WbmFKNDkwaWtuZnZXc0pVMklOZTdNV2xxbmVYMUdFLVVsdmRMeTl3TjM5Z3U0MHU3VFhIS1RGaFgzTDhUb0hVbXczcFZhTFV3WkU5SVVxTHdXRTZQM2JDSUdHQ2pHLW8zRnBRalc4WmhkMk5saFcw?oc=5)
+
+2026-12-03
+
+출처: [로이슈](https://news.google.com/rss/articles/CBMid0FVX3lxTE1WbmFKNDkwaWtuZnZXc0pVMklOZTdNV2xxbmVYMUdFLVVsdmRMeTl3TjM5Z3U0MHU3VFhIS1RGaFgzTDhUb0hVbXczcFZhTFV3WkU5SVVxTHdXRTZQM2JDSUdHQ2pHLW8zRnBRalc4WmhkMk5saFcw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>

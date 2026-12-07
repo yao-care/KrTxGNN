@@ -3,9 +3,9 @@ layout: default
 title: "수두 (chickenpox) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 1개."
+description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 1개."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # 수두 (chickenpox) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="수두 (chickenpox) 관련 뉴스는 무엇인가요?">
-<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 1개입니다.
+<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (10건)
+
+### [“딸꾹질 두 달 간 멈추지 않더니”⋯35세男 사망, 뇌에 수두 바이러스 때문?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VZXJEdzVFbVBLVERCWFprVzJiYlRyZlgzb2lvV2x2ei1nWWlBQkVvS2haMzBQMTRHUkphVzM2U0dLZw?oc=5)
+
+2026-12-06
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VZXJEdzVFbVBLVERCWFprVzJiYlRyZlgzb2lvV2x2ei1nWWlBQkVvS2haMzBQMTRHUkphVzM2U0dLZw?oc=5)
+
+---
+
+### [WHO, 팔레스타인 가자 지구에서 4배 증가한 수두 의심 환자 경고](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oOTF3UG9ZVTIzbFROa3Y5cDk1dGRYS2ltdTREQlRyU0J3X1M0aDhyWkxVdk1Ka19JdEUxQjFINUpZU0h4b1E?oc=5)
+
+2026-12-06
+
+출처: [VOI.ID](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oOTF3UG9ZVTIzbFROa3Y5cDk1dGRYS2ltdTREQlRyU0J3X1M0aDhyWkxVdk1Ka19JdEUxQjFINUpZU0h4b1E?oc=5)
+
+---
+
+### [첫 확진자 상태 양호…"원숭이두창 의심신고 대부분 수두"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VZks2V1FCekVvQkxjVHJicDIzc1NhQWUwcTdiMHRZdWdtOGp0RHM4ejRQaFJQTzZwQXp1Uk9EYXNldFFCUmR5WTB3T3ZoWUVTUTZLaw?oc=5)
+
+2026-12-04
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VZks2V1FCekVvQkxjVHJicDIzc1NhQWUwcTdiMHRZdWdtOGp0RHM4ejRQaFJQTzZwQXp1Uk9EYXNldFFCUmR5WTB3T3ZoWUVTUTZLaw?oc=5)
+
+---
+
+### [수두로이 이적 현황: 이적시장별 영입·방출 | All Football](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02ZWJkajI1b003X2dXaXlxYVJaUWJoaVQ1OGlldmVkY3UyWEZGb0pHLVdlZWVtMmNEV095TXNERWhMaTlNVGREa0pfRy1CZWRfeDIxdVEyMWRkTWpMV3JB?oc=5)
+
+2026-12-04
+
+출처: [懂球帝](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02ZWJkajI1b003X2dXaXlxYVJaUWJoaVQ1OGlldmVkY3UyWEZGb0pHLVdlZWVtMmNEV095TXNERWhMaTlNVGREa0pfRy1CZWRfeDIxdVEyMWRkTWpMV3JB?oc=5)
+
+---
 
 ### [성인 수두: 심각한 합병증의 위험을 과소평가하지 마십시오.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXVrbktoSllTX25XNHBRSXVXMkk4VlZKT1FJejJYbHNkQndiQWVQRExlaTE3UHc1QjhCeFh0NlBXRGNhZE1IUU0tOWpZZVpualA5ay14YWZIZ3FOaXVsaWlpVG1vekhVeWtxRkNKN3diMVVMQW11N0VYRTVSYkxwRlJaMmZQOFctdGg0RzJQQXdKOGc?oc=5)
 
@@ -40,27 +72,19 @@ last_modified_at: 2026-12-04
 
 ---
 
-### [첫 확진자 상태 양호…"원숭이두창 의심신고 대부분 수두"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VZks2V1FCekVvQkxjVHJicDIzc1NhQWUwcTdiMHRZdWdtOGp0RHM4ejRQaFJQTzZwQXp1Uk9EYXNldFFCUmR5WTB3T3ZoWUVTUTZLaw?oc=5)
+### [고양시 일산동구보건소, 단체생활 내 수두 예방수칙 준수 당부](https://news.google.com/rss/articles/CBMickFVX3lxTE9HaVdBSkJWQThZRW91VV9vRnNHd1p0WFJOSXFjVXN6RFROU2NBQVdGajY5TEhCVnBOOHFwY2FENHpNeEhvRkUyUDZMOTIwdTZBNUJFVTAzSG5hX25hNUhUaEREeGs5X0J3ZmpGVDNzeXh1Zw?oc=5)
 
 2026-12-03
 
-출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VZks2V1FCekVvQkxjVHJicDIzc1NhQWUwcTdiMHRZdWdtOGp0RHM4ejRQaFJQTzZwQXp1Uk9EYXNldFFCUmR5WTB3T3ZoWUVTUTZLaw?oc=5)
+출처: [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTE9HaVdBSkJWQThZRW91VV9vRnNHd1p0WFJOSXFjVXN6RFROU2NBQVdGajY5TEhCVnBOOHFwY2FENHpNeEhvRkUyUDZMOTIwdTZBNUJFVTAzSG5hX25hNUhUaEREeGs5X0J3ZmpGVDNzeXh1Zw?oc=5) · [세정포커스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HQjlJRDVnNFFNQVo0VDJPUHBDLVcxam9VNEtyVFQ0ZkcwcENHbkFYMHRFdzdQd09idlZ3NkFaLTEyRkpVUkltYW8zUmgycERNanNXWGJITEZNVnFSMG5UZ2xRMGdkbFlZeWxGVnJn?oc=5)
 
 ---
 
-### [고양시 일산동구보건소, 단체생활 내 수두 예방수칙 준수 당부](https://news.google.com/rss/articles/CBMiP0FVX3lxTE9wT1BZSTZnN3h1T2tfN0QyZFZPVS1TbnlIdUJOS1luWEE5UEY4eE0yVTE1d01HaGFkMmJOZ08zMA?oc=5)
+### [순창군보건의료원, 수두 확산 방지 위한 예방활동 강화](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQWNOOU5rWmxaeFdaa1JKdmJ1OWs3ZjAxNFQ5RmtqejI0Z3FBcHZvZDVFQTJVajVucnVMeFIyd0gwS3RnOXRCUFdwLXEtSkRSZUFFZVE5WkdqYWZ4aXRNb3FPZ09jRWvSAWtBVV95cUxNLXJ3Y2JpUjAtbk5BWW5sdmlUUS1XdDBUYW5Sc0VJQ1VGYzVzOC1mZVhiX1k5cElRZDE0ejhPazNEZy1jbDVQRVBJZE0wVHFBeGhaVllGUjRMVXNMUmxPc3k1ODVSQldFUVpHSQ?oc=5)
 
 2026-12-03
 
-출처: [사회적경제뉴스](https://news.google.com/rss/articles/CBMiP0FVX3lxTE9wT1BZSTZnN3h1T2tfN0QyZFZPVS1TbnlIdUJOS1luWEE5UEY4eE0yVTE1d01HaGFkMmJOZ08zMA?oc=5) · [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTE9HaVdBSkJWQThZRW91VV9vRnNHd1p0WFJOSXFjVXN6RFROU2NBQVdGajY5TEhCVnBOOHFwY2FENHpNeEhvRkUyUDZMOTIwdTZBNUJFVTAzSG5hX25hNUhUaEREeGs5X0J3ZmpGVDNzeXh1Zw?oc=5) · [세정포커스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HQjlJRDVnNFFNQVo0VDJPUHBDLVcxam9VNEtyVFQ0ZkcwcENHbkFYMHRFdzdQd09idlZ3NkFaLTEyRkpVUkltYW8zUmgycERNanNXWGJITEZNVnFSMG5UZ2xRMGdkbFlZeWxGVnJn?oc=5)
-
----
-
-### [순창군보건의료원, 수두 확산 방지 위한 예방활동 강화](https://news.google.com/rss/articles/CBMia0FVX3lxTE0tcndjYmlSMC1uTkFZbmx2aVRRLVd0MFRhblJzRUlDVUZjNXM4LWZlWGJfWTlwSVFkMTR6OE9rM0RnLWNsNVBFUElkTTBUcUF4aFpWWUZSNExVc0xSbE9zeTU4NVJCV0VRWkdJ0gFrQVVfeXFMTS1yd2NiaVIwLW5OQVlubHZpVFEtV3QwVGFuUnNFSUNVRmM1czgtZmVYYl9ZOXBJUWQxNHo4T2szRGctY2w1UEVQSWRNMFRxQXhoWlZZRlI0TFVzTFJsT3N5NTg1UkJXRVFaR0k?oc=5)
-
-2026-12-03
-
-출처: [전북중앙](https://news.google.com/rss/articles/CBMia0FVX3lxTE0tcndjYmlSMC1uTkFZbmx2aVRRLVd0MFRhblJzRUlDVUZjNXM4LWZlWGJfWTlwSVFkMTR6OE9rM0RnLWNsNVBFUElkTTBUcUF4aFpWWUZSNExVc0xSbE9zeTU4NVJCV0VRWkdJ0gFrQVVfeXFMTS1yd2NiaVIwLW5OQVlubHZpVFEtV3QwVGFuUnNFSUNVRmM1czgtZmVYYl9ZOXBJUWQxNHo4T2szRGctY2w1UEVQSWRNMFRxQXhoWlZZRlI0TFVzTFJsT3N5NTg1UkJXRVFaR0k?oc=5) · [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTFBNWGVHV2REXzZrd2JfRk83VW5SaDdoSFpFcGEzcldzZmJxSjF4SjU4WFBPenRWWjRlVTltUTktMlI5b2x6SHNiZDIyQ1lhWXdFUFVBNTRDcjBtdjBPSnZrNk1aWW1DVnhjaU4tMVNCbWpRdw?oc=5)
+출처: [전북중앙](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQWNOOU5rWmxaeFdaa1JKdmJ1OWs3ZjAxNFQ5RmtqejI0Z3FBcHZvZDVFQTJVajVucnVMeFIyd0gwS3RnOXRCUFdwLXEtSkRSZUFFZVE5WkdqYWZ4aXRNb3FPZ09jRWvSAWtBVV95cUxNLXJ3Y2JpUjAtbk5BWW5sdmlUUS1XdDBUYW5Sc0VJQ1VGYzVzOC1mZVhiX1k5cElRZDE0ejhPazNEZy1jbDVQRVBJZE0wVHFBeGhaVllGUjRMVXNMUmxPc3k1ODVSQldFUVpHSQ?oc=5) · [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTFBNWGVHV2REXzZrd2JfRk83VW5SaDdoSFpFcGEzcldzZmJxSjF4SjU4WFBPenRWWjRlVTltUTktMlI5b2x6SHNiZDIyQ1lhWXdFUFVBNTRDcjBtdjBPSnZrNk1aWW1DVnhjaU4tMVNCbWpRdw?oc=5)
 
 ---
 

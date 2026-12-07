@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "제1형 당뇨병 (iddm 1) 관련 뉴스"
+title: "소아당뇨 (iddm 1) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "제1형 당뇨병 (iddm 1) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 1개."
+description: "소아당뇨 (iddm 1) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 1개."
 permalink: /news/iddm-1/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# 제1형 당뇨병 (iddm 1) 관련 뉴스
+# 소아당뇨 (iddm 1) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="제1형 당뇨병 (iddm 1) 관련 뉴스는 무엇인가요?">
-<strong>제1형 당뇨병 (iddm 1)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 1개입니다.
+<p class="key-answer" data-question="소아당뇨 (iddm 1) 관련 뉴스는 무엇인가요?">
+<strong>소아당뇨 (iddm 1)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘제1형 당뇨병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘소아당뇨’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,39 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (8건)
+
+### [퓨젠바이오 세포랩, 1형 소아당뇨 환아 지원 기부 캠페인 전개](https://news.google.com/rss/articles/CBMiekFVX3lxTE5TS09Lb0Q0OVh5blU4MEprU0JoZVUwbHVaNzYxOEE1SVZMT2YtNXBCV0ZHRnpwQkhEM2QwWDk2bXRVaTh1OXRjVTNqX3dVcjdqS0E1YzBUdlhBM3lYS0RHeUVtWGNoR3BnNy1WQ0l0NE1UUkVvUEpQVHRn?oc=5)
+
+2026-12-07
+
+출처: [로이슈](https://news.google.com/rss/articles/CBMiekFVX3lxTE5TS09Lb0Q0OVh5blU4MEprU0JoZVUwbHVaNzYxOEE1SVZMT2YtNXBCV0ZHRnpwQkhEM2QwWDk2bXRVaTh1OXRjVTNqX3dVcjdqS0E1YzBUdlhBM3lYS0RHeUVtWGNoR3BnNy1WQ0l0NE1UUkVvUEpQVHRn?oc=5)
+
+---
+
+### [세포랩, 1형 소아당뇨 환아 위한 연말 기부 캠페인](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPbDRFRDNyVmNOWXIzQUlXWC1yY0FnckxRRnd5LXpSSzFCTWo3c3NyOG8zNXFSRTM3VXdrMWRxeGMwUzZ6WVAwY3ZGQVpLelMyaHF4TlJQRGtvM3EyZkd5cnVnSzM?oc=5)
+
+2026-12-07
+
+출처: [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPbDRFRDNyVmNOWXIzQUlXWC1yY0FnckxRRnd5LXpSSzFCTWo3c3NyOG8zNXFSRTM3VXdrMWRxeGMwUzZ6WVAwY3ZGQVpLelMyaHF4TlJQRGtvM3EyZkd5cnVnSzM?oc=5)
+
+---
+
+### [당뇨병 치료제 연구서 탄생한 세포랩, 소아당뇨 환아 지원 나서](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KY3NiSlU1UmhDRGlOUFg4TThMN3gzeXlqdGV3cVE1THZjNEFuMTZjaXpIMUZucm1FQjhmdk9CdzhSVkhybUhrRG1jUE14MFdiZ2lDRzNn?oc=5)
+
+2026-12-07
+
+출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KY3NiSlU1UmhDRGlOUFg4TThMN3gzeXlqdGV3cVE1THZjNEFuMTZjaXpIMUZucm1FQjhmdk9CdzhSVkhybUhrRG1jUE14MFdiZ2lDRzNn?oc=5)
+
+---
+
+### [화장품신문 (Beautynury.com) :: 당뇨병 치료제 연구서 탄생한 화장품 ‘세포랩’, 소아당뇨 환아 지원](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RdkdOU19jaExOdWpRTURfWUluN2oyWEFBWTBFN1doYXBJazNxd0V3NTJFYWVMVUdmS2pHR3lGeUhlMzhsRlY3TWpJM2RnV2VHaU1Tb21GYVM3UXM0bUVF?oc=5)
+
+2026-12-07
+
+출처: [뷰티누리](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RdkdOU19jaExOdWpRTURfWUluN2oyWEFBWTBFN1doYXBJazNxd0V3NTJFYWVMVUdmS2pHR3lGeUhlMzhsRlY3TWpJM2RnV2VHaU1Tb21GYVM3UXM0bUVF?oc=5)
+
+---
 
 ### [음성군, 내년부터 제1형 당뇨병 환자 관리기기 구입비 지원](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iRkYzd0E5MU5UZTh4VWNlV2hzd3BmTWo2dW9aanhpbDZTNkVsRDdqVElaVjZIOUpPRE5LUFFmWjU0U3FTamZrQjFmMzVvNElqQ0ZwN1ZGeEF6R3pqNDV2X1NyaDgxX3NO?oc=5)
 
