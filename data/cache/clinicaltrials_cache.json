@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-07T05:55:50.883557",
+  "last_check": "2026-12-08T01:13:17.845797",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -6404,6 +6404,9 @@
     ],
     "Dexketoprofen": [
       "NCT07960901"
+    ],
+    "Acyclovir": [
+      "NCT07978256"
     ]
   }
 }
