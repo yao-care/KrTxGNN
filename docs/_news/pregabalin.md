@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pregabalin 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Pregabalin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Pregabalin 관련 뉴스는 무엇인가요?">
-<strong>Pregabalin</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Pregabalin</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [명인제약, ‘라모스탈’ 저용량 추가 … 뇌전증 시장 ‘촘촘 그물망’](https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSzhFNi1OUEZ3QWxXRzJydzN4R3BIc09LQXJGSGhPOUt6MlJONVY0NnF0ajRxZ3pzMmF0V0VxTFBidU1FTHYxQnJ4UTRGOWRvU0M1RHl5MGxNX0Y1TFdja083SVQ5Mmx2N2pGQndoNXIwM05zbWfSAXZBVV95cUxOZEs4RTYtTlBGd0FsV0cycnczeEdwSHNPS0FyRkhoTzlLejJSTjVWNDZxdGo0cWd6czJhdFdFcUxQYnVNRUx2MUJyeFE0Rjlkb1NDNUR5eTBsTV9GNUxXY2tPN0lUOTJsdjdqRkJ3aDVyMDNOc21n?oc=5)
+
+2026-12-08 <span class="news-indication-tag">뇌전증</span>
+
+<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSzhFNi1OUEZ3QWxXRzJydzN4R3BIc09LQXJGSGhPOUt6MlJONVY0NnF0ajRxZ3pzMmF0V0VxTFBidU1FTHYxQnJ4UTRGOWRvU0M1RHl5MGxNX0Y1TFdja083SVQ5Mmx2N2pGQndoNXIwM05zbWfSAXZBVV95cUxOZEs4RTYtTlBGd0FsV0cycnczeEdwSHNPS0FyRkhoTzlLejJSTjVWNDZxdGo0cWd6czJhdFdFcUxQYnVNRUx2MUJyeFE0Rjlkb1NDNUR5eTBsTV9GNUxXY2tPN0lUOTJsdjdqRkJ3aDVyMDNOc21n?oc=5)
+
+---
 
 ### [“어깨 아프면 혈당 재보세요”…오십견과 ‘이 병’ 의외의 연결고리 나왔다 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ncHN4RFZQbUVwcmF5M1lPNjFrYkJVa1c2MXRodFN0MFZxZFJVdHJpUWp2ay15T3FweGgwdjJwd19OZUlyVWwycmZDaFR2WHE1TXRqT0JRTE03M0lIMTl3UlU4ME9jVVdZUkxlTl9JOVJZVmdvNEJYSGNGdw?oc=5)
 

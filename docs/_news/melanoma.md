@@ -3,7 +3,7 @@ layout: default
 title: "흑색종 (melanoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "흑색종 (melanoma) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 4개."
+description: "흑색종 (melanoma) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 4개."
 permalink: /news/melanoma/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="흑색종 (melanoma) 관련 뉴스는 무엇인가요?">
-<strong>흑색종 (melanoma)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 4개입니다.
+<strong>흑색종 (melanoma)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (17건)
 
 ### [ABL바이오, 기존 면역항암제 불응 흑색종 공략…美 패스트트랙 지정](https://news.google.com/rss/articles/CBMigwFBVV95cUxORFpRTktpSFB1dlQ0RDdpQ052SFh5U1dsTkprS3dWYlJ5dktfSmNNZjdOZXI3NDZEeU5MdDQxaU1tU3d4a0JseWlFckM0Mk9qS1duT3BZSkNKNnNGTldRZEZQY18yWGpEUWdEendmc3B4LUp6Z3JhZDI4ZzVubzhueU14QQ?oc=5)
 
@@ -55,6 +55,14 @@ last_modified_at: 2026-12-08
 2026-12-07
 
 출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KWFdqVjBwSHB4Ukhyem4xWExsTHRXaFNoT1lDaGhNWXgtLVFNU1dvVEhSYTdmbHB3TFpvRW1CU2NZY1hJcDltNVBOaE1nSmxRc3ZmSmVGdllfWGlCMHMtejEyUQ?oc=5)
+
+---
+
+### [에이비엘바이오 “이중항체 항암제 ABL503, 말단 흑색종 치료제로 FDA패스트트랙”](https://news.google.com/rss/articles/CBMia0FVX3lxTE5JQmF2ZXIzaVFzNlFMeUJDejdDdzZYbU9oSWtJOTdvVXdLbkpaQ3BHcFB3bzVKMk9HZmY3VkFIVkZjSENWS2lwYVlPbHFRLWRpQTBBMk45V0RXbUhYZjNteXVFWVFiNGk1WjFN0gFvQVVfeXFMTWZmdkJNNHRfQVJteHZ3MjFaS3JSQnhlY0hRMTFaVUJTWDJHTnNEWDJmb21rTWNmc2JseGlUNXJpeV9FN2NVdWNsZWx0NEx0MEV6V3VoSWZpN01mNUl5NFVzSDk2Z2JmWUk3TWRkR0cw?oc=5)
+
+2026-12-07
+
+출처: [CatchNews](https://news.google.com/rss/articles/CBMia0FVX3lxTE5JQmF2ZXIzaVFzNlFMeUJDejdDdzZYbU9oSWtJOTdvVXdLbkpaQ3BHcFB3bzVKMk9HZmY3VkFIVkZjSENWS2lwYVlPbHFRLWRpQTBBMk45V0RXbUhYZjNteXVFWVFiNGk1WjFN0gFvQVVfeXFMTWZmdkJNNHRfQVJteHZ3MjFaS3JSQnhlY0hRMTFaVUJTWDJHTnNEWDJmb21rTWNmc2JseGlUNXJpeV9FN2NVdWNsZWx0NEx0MEV6V3VoSWZpN01mNUl5NFVzSDk2Z2JmWUk3TWRkR0cw?oc=5)
 
 ---
 

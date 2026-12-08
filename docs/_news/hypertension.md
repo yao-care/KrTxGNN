@@ -3,7 +3,7 @@ layout: default
 title: "고혈압 (hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "고혈압 (hypertension) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 27개."
+description: "고혈압 (hypertension) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 27개."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="고혈압 (hypertension) 관련 뉴스는 무엇인가요?">
-<strong>고혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 27개입니다.
+<strong>고혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 27개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -55,7 +55,31 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (21건)
+
+### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
+
+2026-12-08
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
+
+---
+
+### [당뇨·고혈압·심부전 아우른다…LG화학, 치료제 성장판 확대](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
+
+2026-12-08
+
+출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
+
+---
+
+### [‘제24회 고혈압 주간 기념식 및 시민강좌’ 개최](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ1JnOWZiNGx2NXBoVkhEQkVEVWVYZDRlZmJqVVRlSzNTbFlWZS13eFFkcEFKOU5vY2ljQ1NXcmJ2cm1tUU8zOXZ5LUk3MTdpdnFLZ050a3pUT1BubWotbWhDSXIyVnc3V1E?oc=5)
+
+2026-12-08
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ1JnOWZiNGx2NXBoVkhEQkVEVWVYZDRlZmJqVVRlSzNTbFlWZS13eFFkcEFKOU5vY2ljQ1NXcmJ2cm1tUU8zOXZ5LUk3MTdpdnFLZ050a3pUT1BubWotbWhDSXIyVnc3V1E?oc=5)
+
+---
 
 ### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Rifabutin 관련 뉴스는 무엇인가요?">
-<strong>Rifabutin</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Rifabutin</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
+
+---
 
 ### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
 

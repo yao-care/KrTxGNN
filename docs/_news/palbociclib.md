@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Palbociclib 관련 뉴스는 무엇인가요?">
-<strong>Palbociclib</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Palbociclib</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
+
+---
 
 ### [[오릭스] 육성 선수 모토 켄타가 100만 엔 삭감된 900만 엔에 계약 완료 "불안이 거의 없는 상태로 임하고 있다" 우측 쇄골 하정맥 혈전증으로부터의 완전한 부활을 향해 | 퍼시픽 리그.com | 프로야구](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
 

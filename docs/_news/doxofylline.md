@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Doxofylline 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Doxofylline 관련 뉴스는 무엇인가요?">
-<strong>Doxofylline</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Doxofylline</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (40건)
+
+### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
+
+2026-12-08 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
+
+---
+
+### [천안도시공사, 임직원 대상 동절기 뇌심혈관질환 예방교육 실시](https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcTBXUnExbG5ISDVXaUFHWm5DSWUweW5taVg3TWRUZVQ3SWV0VGlXdmpZcER5YnJJbEN5MGJ6MUFLV0wxSG84b19MRUswX2hDSGdiX0V4eXVYMVB3czdHUmczbjJiNUJ4SWpfeUFNU1FubF9B0gF0QVVfeXFMTWlxMFdScTFsbkhINVdpQUdabkNJZTB5bm1pWDdNZFRlVDdJZXRUaVd2allwRHlicklsQ3kwYnoxQUtXTDFIbzhvX0xFSzBfaENIZ2JfRXh5dVgxUHdzN0dSZzNuMmI1QnhJal95QU1TUW5sX0E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [뉴스워커](https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcTBXUnExbG5ISDVXaUFHWm5DSWUweW5taVg3TWRUZVQ3SWV0VGlXdmpZcER5YnJJbEN5MGJ6MUFLV0wxSG84b19MRUswX2hDSGdiX0V4eXVYMVB3czdHUmczbjJiNUJ4SWpfeUFNU1FubF9B0gF0QVVfeXFMTWlxMFdScTFsbkhINVdpQUdabkNJZTB5bm1pWDdNZFRlVDdJZXRUaVd2allwRHlicklsQ3kwYnoxQUtXTDFIbzhvX0xFSzBfaENIZ2JfRXh5dVgxUHdzN0dSZzNuMmI1QnhJal95QU1TUW5sX0E?oc=5) · [충남일보](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqaDFrejdhRmJLZHJzODJPUnh4NUhCUnpSYWxva2lzem0yaU9nSkNIQXdJVHZFS1ktTEw3Y1M5MVlwalBiQkVuWmlzVzVwOGtXM2liN0E0UlZyUXhmUUJnYm5XaFZTUmR2bVNKT1BJZE5rRUE?oc=5)
+
+---
+
+### [LG화학, 한국머크 심혈관질환 치료제 '콩코르' 국내 독점판매 계약 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
+
+---
 
 ### [K-고혈압 관리, 세계 최고 반열에 우뚝 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
 
@@ -51,6 +81,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
+
+---
+
+### [의료 사각지대 심장질환 잡는다…'찾아가는 심초음파' 본격 가동 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcVp5SVZES0lsSUppSXRxRFhoZGVPUW9NVlNIOFd0WllpemZ6YkdzeTU3WVlCVUc2cm9OOUgxbUk2RENRSWszaV9HQi1QTkFTMVlhYQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">심장질환</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcVp5SVZES0lsSUppSXRxRFhoZGVPUW9NVlNIOFd0WllpemZ6YkdzeTU3WVlCVUc2cm9OOUgxbUk2RENRSWszaV9HQi1QTkFTMVlhYQ?oc=5)
 
 ---
 
@@ -151,6 +191,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
+
+---
+
+### [척추측만증 있는 성인, 부정맥·심부전 등 심장질환 진단 더 많아](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLOEdheVpkQjZncEtMODlvZ1NoZ1dDc2JoOXF6b01qTll4VnN3UWNfdUpSQ3lVeDZ6b3N2VHVLQklXR1lXUDQzWFE0UHZfT21LOFRUaUxQcDFObS1qUUw3dE9OdFRQZy1EbkZKcA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">심장질환</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLOEdheVpkQjZncEtMODlvZ1NoZ1dDc2JoOXF6b01qTll4VnN3UWNfdUpSQ3lVeDZ6b3N2VHVLQklXR1lXUDQzWFE0UHZfT21LOFRUaUxQcDFObS1qUUw3dE9OdFRQZy1EbkZKcA?oc=5)
 
 ---
 

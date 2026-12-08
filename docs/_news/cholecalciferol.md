@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Cholecalciferol 관련 뉴스는 무엇인가요?">
-<strong>Cholecalciferol</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Cholecalciferol</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/cholecalciferol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [겨울철 비타민 D 검사, 누구에게 필요할까 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FODFVTGpQeXdKUUJwbDRnc0dmakd3U0RIWmJHS3pneE1tdFRleXJnMXpTa2JfSUpBdFlZUEkwUU90TTFiY3ZPT0E1RjJhdlNILVFZM1ZMdl9rQlFJZGx2WklnUUROdGVOSzVpa1JR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">비타민 D 결핍</span>
+
+<span class="news-basis">연결 근거: “비타민 D 결핍” → 기존 적응증</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FODFVTGpQeXdKUUJwbDRnc0dmakd3U0RIWmJHS3pneE1tdFRleXJnMXpTa2JfSUpBdFlZUEkwUU90TTFiY3ZPT0E1RjJhdlNILVFZM1ZMdl9rQlFJZGx2WklnUUROdGVOSzVpa1JR?oc=5)
+
+---
 
 ### [창가에 앉아 있어도 소용없다…겨울 비타민D, 햇빛과 보충제의 과학](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wTHBGeHlvcUhXYk9fc1k4bnBsOEQ0a0xJMGE5RE5wb2RNMExYdWVuU3F3U284WHFPRmVXbGszcG9NR19oWHk5OXVsNEFQVzlBeXBN?oc=5)
 

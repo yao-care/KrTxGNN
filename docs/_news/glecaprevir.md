@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Glecaprevir 관련 뉴스는 무엇인가요?">
-<strong>Glecaprevir</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Glecaprevir</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (10건)
+
+### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
+
+---
 
 ### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
 
@@ -81,6 +91,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “간염” → 기존 적응증</span>
 
 출처: [노컷뉴스](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uZ2RnWGEzaGZPZWwyc3hVWHZ3NzhuaHRLN3NaWlZ4Tnl5b0pERnNqX1dHT1JmVlVhRGV5TWUzV0o1ZzNpQ1NyWWFHeHNORmRRbkE?oc=5)
+
+---
+
+### [박정수 갑상샘암 투병…"면역 무너져 황달·간염까지"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZemNKQkRnV2t4dFlMczhNaTVmMFh4SC1jTEpwU3lRbXpWZUk0UFVXQ3IyZmphY3ZmMDJRVnNUMXpMOVp2ZG96VjBkeENTVGdFN0dTRjVabklGdw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">암</span> <span class="news-indication-tag">간염</span>
+
+<span class="news-basis">연결 근거: “간염” → 기존 적응증</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZemNKQkRnV2t4dFlMczhNaTVmMFh4SC1jTEpwU3lRbXpWZUk0UFVXQ3IyZmphY3ZmMDJRVnNUMXpMOVp2ZG96VjBkeENTVGdFN0dTRjVabklGdw?oc=5)
 
 ---
 

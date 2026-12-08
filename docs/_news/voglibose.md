@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Voglibose 관련 뉴스는 무엇인가요?">
-<strong>Voglibose</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Voglibose</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/voglibose/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (43건)
+## 관련 뉴스 (50건)
+
+### [[밴쿠버 조선일보]치매 예방의 새로운 변수 ‘숙면’··· 꼭 지킬 네 가지 있다 | 밴쿠버 뉴스 - 밴쿠버 조선일보](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMWxvdzNmTE16OV9UU3VUZ2g3Ym5wNnJFc2hGQnhmUnVVOEZUbGNsaDNlWldGbHVsMThYeE9jRmREZHctc2l5emJqc1hBQjB5d1NYaWhIcmhuOFhlLWZtRzN6VVpCYVo5Vkp3NzZpWmZ6U1hQeURRSGp1NWxmQ0E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [밴쿠버 조선일보](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMWxvdzNmTE16OV9UU3VUZ2g3Ym5wNnJFc2hGQnhmUnVVOEZUbGNsaDNlWldGbHVsMThYeE9jRmREZHctc2l5emJqc1hBQjB5d1NYaWhIcmhuOFhlLWZtRzN6VVpCYVo5Vkp3NzZpWmZ6U1hQeURRSGp1NWxmQ0E?oc=5)
+
+---
+
+### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
+
+2026-12-08 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
+
+---
+
+### [밥 먹기 30분 전 '이것' 넣은 주스 마셨더니… 식후 혈당 '충격'](https://news.google.com/rss/articles/CBMiakFVX3lxTE1CSHZENWxldGFWdWdBYndsYl9NSFd0Y2I0ZFFPTDZfbEhTMkxFMVZnUEpSc3p1b2ptdzNrOHBQN3Q3c0xNRU9hekFFWHZvTkN4My1Yb25zV01EWm94ZW00MHgzSEVLM3pFN3fSAW9BVV95cUxNN3l0S0pZOTBGMWNkZFhGNUZPUEZFZi04MzhHenZjdjVNMWt1dkU5MHY2eUgzOE1NeFFNMVlyZ2V5OVhFSV9CZUhGb3BseHFkWVJlX1lGc3ptWmZMNTFUZ2dhZWFMNW9FNUc1dGRKcXM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE1CSHZENWxldGFWdWdBYndsYl9NSFd0Y2I0ZFFPTDZfbEhTMkxFMVZnUEpSc3p1b2ptdzNrOHBQN3Q3c0xNRU9hekFFWHZvTkN4My1Yb25zV01EWm94ZW00MHgzSEVLM3pFN3fSAW9BVV95cUxNN3l0S0pZOTBGMWNkZFhGNUZPUEZFZi04MzhHenZjdjVNMWt1dkU5MHY2eUgzOE1NeFFNMVlyZ2V5OVhFSV9CZUhGb3BseHFkWVJlX1lGc3ptWmZMNTFUZ2dhZWFMNW9FNUc1dGRKcXM?oc=5)
+
+---
+
+### [당뇨·고혈압·심부전 아우른다…LG화학, 치료제 성장판 확대](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
+
+---
+
+### [비만치료제, 오십견 치료 옵션 가능성 확인돼](https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaEpFM2pLeVBNcXJNYl91cUUwNEhNbElGM285SHE1el9rOVRLanVuNE92bzlaYWY5US0xekNWNjFuSzF1TW9sZTFqamlnaGpDemFTcVg4MmNIQk85SlNWejlzLUlSeVdFaFNv?oc=5)
+
+2026-12-08 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaEpFM2pLeVBNcXJNYl91cUUwNEhNbElGM285SHE1el9rOVRLanVuNE92bzlaYWY5US0xekNWNjFuSzF1TW9sZTFqamlnaGpDemFTcVg4MmNIQk85SlNWejlzLUlSeVdFaFNv?oc=5)
+
+---
 
 ### [“합병증 위험”… 당뇨병 환자가 ‘욕실’서 조심할 물건 3가지](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUjE3QlRCMjVQbjFjN2lWb25LOXQzM3BaX3I2RWVvWkhNckVZLTZnTWJBOF9PcWFMdVNjbnB0emIxMm11dUJZVWJZcmN2dFJxRDZfbFNpZW1BT1ZGd3E4ZTZrbmtNb3dDbEpnX05HeHVqLURoQkhUcW9UeUpQZ1E?oc=5)
 
@@ -50,6 +100,26 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUjE3QlRCMjVQbjFjN2lWb25LOXQzM3BaX3I2RWVvWkhNckVZLTZnTWJBOF9PcWFMdVNjbnB0emIxMm11dUJZVWJZcmN2dFJxRDZfbFNpZW1BT1ZGd3E4ZTZrbmtNb3dDbEpnX05HeHVqLURoQkhUcW9UeUpQZ1E?oc=5)
+
+---
+
+### [살 빠지고 혈당 오르자 4년간 당뇨 탓…췌장암 4기 진단 2시간 만에 숨졌다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUHhFallRVlZfUmI4YXlJT1Q1azNMODBpNDRlQTJnMWpuTi1YeEd2S3NmaDUxLVh5b2Z5aEpiRkRFdFpGbzZBbjVTRktsVlVMTmloVmUwa1XSAVRBVV95cUxNeDk4c1BQOGZVTlJacDFsdkxqUV82VXdjaXFkaW1wS28zbFhyNkJLMDA1cXpMMjZWTnlwdWlPclpGUkVSa25nNUNSaEw2cFZrZUh4RGY?oc=5)
+
+2026-12-07 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUHhFallRVlZfUmI4YXlJT1Q1azNMODBpNDRlQTJnMWpuTi1YeEd2S3NmaDUxLVh5b2Z5aEpiRkRFdFpGbzZBbjVTRktsVlVMTmloVmUwa1XSAVRBVV95cUxNeDk4c1BQOGZVTlJacDFsdkxqUV82VXdjaXFkaW1wS28zbFhyNkJLMDA1cXpMMjZWTnlwdWlPclpGUkVSa25nNUNSaEw2cFZrZUh4RGY?oc=5)
+
+---
+
+### [“당뇨병 많아진 이유”… 의사는 ‘밥 먹고 한 행동’을 원인으로 지목](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
 
 ---
 
@@ -363,6 +433,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [당뇨병 환자인데 저체중 심하면···식도암·위암·대장암 사망 위험 더 높아](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GQldFYzNTaTRzeUE3T2Y3ZU9ibEJxTHlaRkc3a3IydGVDSE04ZUZOX3dUV1VYaUMwZzZqeXZIbkg4WG1GY3N1SFh1cnJBVGJfY0JnaWZuWVdyUdIBX0FVX3lxTE9hd0lwUUZreDcxMnA3UjBFQ0xybXNhejFkYWJOS1lPUG5kcl8wQWtWS3ZpQkh2eWRaTVcyMm9fY2ZNTV9GVjRiWUFhOFEtY2cyQ2RjTUtQY3hPTkFBUmhB?oc=5)
+
+2026-12-02 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GQldFYzNTaTRzeUE3T2Y3ZU9ibEJxTHlaRkc3a3IydGVDSE04ZUZOX3dUV1VYaUMwZzZqeXZIbkg4WG1GY3N1SFh1cnJBVGJfY0JnaWZuWVdyUdIBX0FVX3lxTE9hd0lwUUZreDcxMnA3UjBFQ0xybXNhejFkYWJOS1lPUG5kcl8wQWtWS3ZpQkh2eWRaTVcyMm9fY2ZNTV9GVjRiWUFhOFEtY2cyQ2RjTUtQY3hPTkFBUmhB?oc=5)
+
+---
+
 ### [0칼로리 음료…당뇨병·뇌건강 경고등](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FMjVIaG5yZmJDcGs3aWU2Y1hJMFdUQnQ2dW5uNUpMSi1FYll2RVkxUXAzRDhseTBmdTlzWEJsdHRMUTluVFIwRDhwV2g5bWdrZ0NlZ2tweHp0LWd4em5OOThfQkVVdWRFSzN6eWJR?oc=5)
 
 2026-12-02 <span class="news-indication-tag">당뇨병</span>
@@ -460,16 +540,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uWjB4SThmb3E1MTlVaWpyQUZ1RFp1enJCcnRTb2s3d2F1ckR6NERyVFBQalVMeS1pd3VGb2N4SDZiMzdPTFpOa3RZTGVLTmlHVEpIS0tB?oc=5)
-
----
-
-### [“뇌졸중 위험 오른다”… 내과 의사가 경고한 ‘정제 탄수화물’ 식품](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Naproxen 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/naproxen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Naproxen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Naproxen 관련 뉴스는 무엇인가요?">
-<strong>Naproxen</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Naproxen</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/naproxen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
 
 ### [“어깨 아프면 혈당 재보세요”…오십견과 ‘이 병’ 의외의 연결고리 나왔다 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ncHN4RFZQbUVwcmF5M1lPNjFrYkJVa1c2MXRodFN0MFZxZFJVdHJpUWp2ay15T3FweGgwdjJwd19OZUlyVWwycmZDaFR2WHE1TXRqT0JRTE03M0lIMTl3UlU4ME9jVVdZUkxlTl9JOVJZVmdvNEJYSGNGdw?oc=5)
 
@@ -95,6 +95,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “강직성 척추염” → 기존 적응증</span>
 
 출처: [청년의사](https://news.google.com/rss/articles/CBMidEFVX3lxTFBhNTlWS0tYV1lDb1Nnbl9ERmF2ckE0UkYwZ2l1ejFZNl9ETk9LVk05SVRJaTh0TkNOdU9CSFZhQnZBRVVESWYzYjQxeDQweC04MW5aOF9BQTBXaFA3OFdHZ1ZOUXNqcFVhUHVPZTdwcmo0Wi160gF0QVVfeXFMUGE1OVZLS1hXWUNvU2duX0RGYXZyQTRSRjBnaXV6MVk2X0ROT0tWTTlJVElpOHROQ051T0JIVmFCdkFFVURJZjNiNDF4NDB4LTgxblo4X0FBMFdoUDc4V0dnVk5Rc2pwVWFQdU9lN3ByajRaLXo?oc=5)
+
+---
+
+### [20년 공들인 통풍·안질환 선회 아토피…JW중외제약의 신약 집념](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
+
+2026-12-02 <span class="news-indication-tag">통풍</span> <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
 
 ---
 

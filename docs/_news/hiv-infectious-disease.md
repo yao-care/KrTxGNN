@@ -3,7 +3,7 @@ layout: default
 title: "HIV 감염 (hiv infectious disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 26개."
+description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 26개."
 permalink: /news/hiv-infectious-disease/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="HIV 감염 (hiv infectious disease) 관련 뉴스는 무엇인가요?">
-<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 26개입니다.
+<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 26개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
+
+2026-12-07
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
+
+---
 
 ### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "통풍 (gout) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "통풍 (gout) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 16개."
+description: "통풍 (gout) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 16개."
 permalink: /news/gout/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # 통풍 (gout) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="통풍 (gout) 관련 뉴스는 무엇인가요?">
-<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 16개입니다.
+<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [20년 공들인 통풍·안질환 선회 아토피…JW중외제약의 신약 집념](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
+
+2026-12-02
+
+출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
+
+---
 
 ### [[건강] 통풍 식단, 맥주·고기·해산물은 어떻게 먹어야 할까](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQ203UF9IU3c0XzZXZGVkR3JuUVVtVHdlbFJ6UkE5dE5rMm54WlBHRHc0UlRIRjF3V2ZGZUF2REtPZktuMGItbWNHRW9BRDNmTkVxS3p0UU1YQTdvd0VIMWNLTGQ5bjlwalN5OHQ0SQ?oc=5)
 

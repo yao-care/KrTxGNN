@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Prednicarbate 관련 뉴스는 무엇인가요?">
-<strong>Prednicarbate</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Prednicarbate</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/prednicarbate/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (18건)
 
 ### [최명수 의원, 중증 아토피피부염 환자 치료비 부담 완화 촉구…건의안 본회의 통과](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdTk0d0N5SWpKUEpPMVRfckU1dXAyQ2dpOGdrY2pmbFlkNUNKYXNlRG9QTUxfanZuMDZRa2cwVG1yR0k5by1ybUpXVFFmRkRsS1Zrcm5UdVVLeE13aFA1Sk9yQUstNmQ5czJhS9IBcEFVX3lxTE9rTFFsY2ZnOXpEQ3VUSm9qQ1JYamRXTGtNSUMyVHdqQ2xrZDhDVkNrUjdFZU9SS0JVTGc2QUo4TDhyVkVyYnh2WXhSR2d6TnR3M29VVm90MXVZQmlkbnE0NmJCWmNZNXlzZW5fbklMMnA?oc=5)
 
@@ -58,16 +58,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “아토피피부염” → 기존 적응증</span>
 
 출처: [여성종합뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE81TlF6dXo0czhoUVRuUzA1RFAtaWxuTDN3MFVrbkNOMlNESDQzZHMwa0VZNDJ0Z3c0UkxnLUxjR29pT2ZkMWo0ZFpSNGNTODhQZ2xKRngxQ0ZwUQ?oc=5)
-
----
-
-### [최명수 시의원, 중증 아토피피부염 산정특례 문턱 낮춰야](https://news.google.com/rss/articles/CBMiakFVX3lxTFBhTGlkM3h2S0U5dHlZNkc4eGZhZXQ4UF9qcW1QektRSVVEYUdFejhlYlFoMmVhWC1ER1BPQlA5OTFfNnRIRmJsTHByVFY0b3RDUG9kVnBZNmFodW1iY2M2dzZIQUNncnA4LWc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">아토피피부염</span>
-
-<span class="news-basis">연결 근거: “아토피피부염” → 기존 적응증</span>
-
-출처: [전남인뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBhTGlkM3h2S0U5dHlZNkc4eGZhZXQ4UF9qcW1QektRSVVEYUdFejhlYlFoMmVhWC1ER1BPQlA5OTFfNnRIRmJsTHByVFY0b3RDUG9kVnBZNmFodW1iY2M2dzZIQUNncnA4LWc?oc=5) · [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTE1LYXRuWF9RM3pLUW9hSVh6a0pVNHJhLU1hclN5aER1ZEhxVk9fTXdlUnE4eURuMUVia1MtM0hFMUhyZzhtY3Rld2FEX1dTbHNIcFoxWlBoQklueEhacjYzbkh6NDZOdEVQbXQ0MjY5QTFzZw?oc=5)
 
 ---
 

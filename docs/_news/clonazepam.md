@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clonazepam 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Clonazepam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Clonazepam 관련 뉴스는 무엇인가요?">
-<strong>Clonazepam</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Clonazepam</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [명인제약, ‘라모스탈’ 저용량 추가 … 뇌전증 시장 ‘촘촘 그물망’](https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSzhFNi1OUEZ3QWxXRzJydzN4R3BIc09LQXJGSGhPOUt6MlJONVY0NnF0ajRxZ3pzMmF0V0VxTFBidU1FTHYxQnJ4UTRGOWRvU0M1RHl5MGxNX0Y1TFdja083SVQ5Mmx2N2pGQndoNXIwM05zbWfSAXZBVV95cUxOZEs4RTYtTlBGd0FsV0cycnczeEdwSHNPS0FyRkhoTzlLejJSTjVWNDZxdGo0cWd6czJhdFdFcUxQYnVNRUx2MUJyeFE0Rjlkb1NDNUR5eTBsTV9GNUxXY2tPN0lUOTJsdjdqRkJ3aDVyMDNOc21n?oc=5)
+
+2026-12-08 <span class="news-indication-tag">뇌전증</span>
+
+<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSzhFNi1OUEZ3QWxXRzJydzN4R3BIc09LQXJGSGhPOUt6MlJONVY0NnF0ajRxZ3pzMmF0V0VxTFBidU1FTHYxQnJ4UTRGOWRvU0M1RHl5MGxNX0Y1TFdja083SVQ5Mmx2N2pGQndoNXIwM05zbWfSAXZBVV95cUxOZEs4RTYtTlBGd0FsV0cycnczeEdwSHNPS0FyRkhoTzlLejJSTjVWNDZxdGo0cWd6czJhdFdFcUxQYnVNRUx2MUJyeFE0Rjlkb1NDNUR5eTBsTV9GNUxXY2tPN0lUOTJsdjdqRkJ3aDVyMDNOc21n?oc=5)
+
+---
 
 ### [근육량 적은 남성, 하지불안증후군 위험 높아…국내 연구진 연관성 확인](https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVnNwZ3ljV0loQWJCVDQ2Qk51YTFYZnNkR3F2TkUwT1BpY3NqVldiRTF5T2VyZEp5SU9ZWmFHNTdFaHNyNEZwcml5ajN0dTRvX0RRR2tLMkFmZWxXWHVUamFWRHhvd1BKWXZwYlM3VnItcElmT0E?oc=5)
 

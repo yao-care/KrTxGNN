@@ -3,7 +3,7 @@ layout: default
 title: "여드름 (acne) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "여드름 (acne) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 22개."
+description: "여드름 (acne) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 22개."
 permalink: /news/acne/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="여드름 (acne) 관련 뉴스는 무엇인가요?">
-<strong>여드름 (acne)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 22개입니다.
+<strong>여드름 (acne)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 22개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -54,7 +54,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [[홍남수 피부]여드름, 나이에 맞는 맞춤치료가 답이다](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eEw3dExIMHFJT1lmak1jNWYtZ0FuOE9pdldiYnF3czE3Tk9lVFN3ZmxqR0hYOGxHdjJVSkNmeEFpNmtMYUtPMlBGb09yejVfWlJPSVM3MkVxNnU1aTJ1R3ZQRXB3S01pdUdBMmlR?oc=5)
+
+2026-12-08
+
+출처: [더리포트](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eEw3dExIMHFJT1lmak1jNWYtZ0FuOE9pdldiYnF3czE3Tk9lVFN3ZmxqR0hYOGxHdjJVSkNmeEFpNmtMYUtPMlBGb09yejVfWlJPSVM3MkVxNnU1aTJ1R3ZQRXB3S01pdUdBMmlR?oc=5)
+
+---
 
 ### [다낭성난소증후군 환자 4년 새 33% 증가…생리불순 반복 땐 진료 필요](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVBoVjRvUjYwZFFBd1FSQzRKbkVpb3loSFBMcEU0WUNYVG5WTkRYR0pRTGhVc08zTjZUUTJnS29vMDlwclVsS25Va2pDZDYwZXNoNU94MGFPcmtMc2M1eDBxeFgweXlvcmloTDVTd3pNVTdXLU1RLVFEc1hheHdPNQ?oc=5)
 

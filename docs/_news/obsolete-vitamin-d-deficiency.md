@@ -3,7 +3,7 @@ layout: default
 title: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 2개."
+description: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 2개."
 permalink: /news/obsolete-vitamin-d-deficiency/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
-<strong>비타민 D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 2개입니다.
+<strong>비타민 D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [겨울철 비타민 D 검사, 누구에게 필요할까 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FODFVTGpQeXdKUUJwbDRnc0dmakd3U0RIWmJHS3pneE1tdFRleXJnMXpTa2JfSUpBdFlZUEkwUU90TTFiY3ZPT0E1RjJhdlNILVFZM1ZMdl9rQlFJZGx2WklnUUROdGVOSzVpa1JR?oc=5)
+
+2026-12-08
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FODFVTGpQeXdKUUJwbDRnc0dmakd3U0RIWmJHS3pneE1tdFRleXJnMXpTa2JfSUpBdFlZUEkwUU90TTFiY3ZPT0E1RjJhdlNILVFZM1ZMdl9rQlFJZGx2WklnUUROdGVOSzVpa1JR?oc=5)
+
+---
 
 ### [창가에 앉아 있어도 소용없다…겨울 비타민D, 햇빛과 보충제의 과학](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wTHBGeHlvcUhXYk9fc1k4bnBsOEQ0a0xJMGE5RE5wb2RNMExYdWVuU3F3U284WHFPRmVXbGszcG9NR19oWHk5OXVsNEFQVzlBeXBN?oc=5)
 

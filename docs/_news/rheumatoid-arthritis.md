@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "류마티스 관절염 (rheumatoid arthritis) 관련 뉴스"
+title: "류마티스관절염 (rheumatoid arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "류마티스 관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 42개."
+description: "류마티스관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 42개."
 permalink: /news/rheumatoid-arthritis/
 last_modified_at: 2026-12-08
 ---
 
-# 류마티스 관절염 (rheumatoid arthritis) 관련 뉴스
+# 류마티스관절염 (rheumatoid arthritis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="류마티스 관절염 (rheumatoid arthritis) 관련 뉴스는 무엇인가요?">
-<strong>류마티스 관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 42개입니다.
+<p class="key-answer" data-question="류마티스관절염 (rheumatoid arthritis) 관련 뉴스는 무엇인가요?">
+<strong>류마티스관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 42개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘류마티스 관절염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘류마티스관절염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -74,7 +74,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
+
+2026-12-08
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
+
+---
 
 ### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
 
