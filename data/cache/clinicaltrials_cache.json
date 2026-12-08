@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-08T01:13:17.845797",
+  "last_check": "2026-12-08T23:04:06.343754",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -4814,7 +4814,8 @@
       "NCT04592809"
     ],
     "Minoxidil": [
-      "NCT07862374"
+      "NCT07862374",
+      "NCT04207931"
     ],
     "Mirvetuximab Soravtansine": [
       "NCT07059845",
@@ -5861,7 +5862,9 @@
       "NCT04284787",
       "NCT05529069",
       "NCT05292664",
-      "NCT03751436"
+      "NCT03751436",
+      "NCT05371054",
+      "NCT05554419"
     ],
     "Verteporfin": [
       "NCT07488988"
@@ -6407,6 +6410,9 @@
     ],
     "Acyclovir": [
       "NCT07978256"
+    ],
+    "Fluocinonide": [
+      "NCT04207931"
     ]
   }
 }
