@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "알츠하이머병 (alzheimer disease) 관련 뉴스"
+title: "치매 (alzheimer disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "알츠하이머병 (alzheimer disease) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 3개."
+description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 33건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
-# 알츠하이머병 (alzheimer disease) 관련 뉴스
+# 치매 (alzheimer disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="알츠하이머병 (alzheimer disease) 관련 뉴스는 무엇인가요?">
-<strong>알츠하이머병 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 3개입니다.
+<p class="key-answer" data-question="치매 (alzheimer disease) 관련 뉴스는 무엇인가요?">
+<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘알츠하이머병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘치매’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 관련 뉴스 (31건)
+## 관련 뉴스 (33건)
+
+### [[분당제생병원과 건강상식] 치매 조기 진단과 예방수칙 강조](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
+
+2026-12-07
+
+출처: [경기신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
+
+---
 
 ### [입술 물집 일으키는 ‘이 바이러스’… 알츠하이머병 위험 높인다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE9DZTV0SVF6Z0hFUk8xQ091RmtoVkk1YUViTkxIZjZBNmhybFZGZGdJQ2FRMTJYZzdReGFLN1EwQndyNVd1WVU0U0RaMXR5dXBZN25ta0xLWHJ1UjE4a3hIa1NOTjRFRHlDdFE?oc=5)
 
@@ -55,6 +63,14 @@ last_modified_at: 2026-12-07
 2026-12-07
 
 출처: [문화투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
+
+---
+
+### [지질강하제 분석해 보니 중강도 스타틴+에제티미브 강세 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE94OWd2TE5xNjJxcFhjRFdJZTRJMnpDVlJUMGduc3BYbmNPZFpzN0d0RGNQak9PVjZTTkpKS1ZES3lCajNzWV9jWFJJUXM5cHhmWnVvMjJnSkt3c09SMVdER0doeUZDbklBLXozTm12ZHI?oc=5)
+
+2026-12-06
+
+출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE94OWd2TE5xNjJxcFhjRFdJZTRJMnpDVlJUMGduc3BYbmNPZFpzN0d0RGNQak9PVjZTTkpKS1ZES3lCajNzWV9jWFJJUXM5cHhmWnVvMjJnSkt3c09SMVdER0doeUZDbklBLXozTm12ZHI?oc=5)
 
 ---
 

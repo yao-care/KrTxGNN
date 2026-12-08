@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluvastatin 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/fluvastatin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Fluvastatin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Fluvastatin 관련 뉴스는 무엇인가요?">
-<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/fluvastatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
+
+### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
+
+---
 
 ### [화순군, 심뇌혈관질환 예방관리사업 우수기관 표창 수상 > 뉴스](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9INVRjXzRiZXltVXF3QnpRdXV2T2lHY0ctaXVfaFpWbVB5UFVhaEhyZlJpZVNNQXduRUVFNjh3ZzJTVTVrSE40bGxWbw?oc=5)
 

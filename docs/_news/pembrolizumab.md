@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pembrolizumab 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Pembrolizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Pembrolizumab 관련 뉴스는 무엇인가요?">
-<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (16건)
+
+### [ABL바이오, 기존 면역항암제 불응 흑색종 공략…美 패스트트랙 지정](https://news.google.com/rss/articles/CBMigwFBVV95cUxORFpRTktpSFB1dlQ0RDdpQ052SFh5U1dsTkprS3dWYlJ5dktfSmNNZjdOZXI3NDZEeU5MdDQxaU1tU3d4a0JseWlFckM0Mk9qS1duT3BZSkNKNnNGTldRZEZQY18yWGpEUWdEendmc3B4LUp6Z3JhZDI4ZzVubzhueU14QQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [팜이데일리](https://news.google.com/rss/articles/CBMigwFBVV95cUxORFpRTktpSFB1dlQ0RDdpQ052SFh5U1dsTkprS3dWYlJ5dktfSmNNZjdOZXI3NDZEeU5MdDQxaU1tU3d4a0JseWlFckM0Mk9qS1duT3BZSkNKNnNGTldRZEZQY18yWGpEUWdEendmc3B4LUp6Z3JhZDI4ZzVubzhueU14QQ?oc=5)
+
+---
+
+### [에이비엘바이오 ‘ABL503’, 말단 흑색종 치료제로 美 FDA 패스트트랙 지정](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KWFdqVjBwSHB4Ukhyem4xWExsTHRXaFNoT1lDaGhNWXgtLVFNU1dvVEhSYTdmbHB3TFpvRW1CU2NZY1hJcDltNVBOaE1nSmxRc3ZmSmVGdllfWGlCMHMtejEyUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KWFdqVjBwSHB4Ukhyem4xWExsTHRXaFNoT1lDaGhNWXgtLVFNU1dvVEhSYTdmbHB3TFpvRW1CU2NZY1hJcDltNVBOaE1nSmxRc3ZmSmVGdllfWGlCMHMtejEyUQ?oc=5)
+
+---
+
+### [[특징주] 에이비엘바이오, 흑색종 치료제 FDA 패스트트랙 지정…5%대 강세](https://news.google.com/rss/articles/CBMiW0FVX3lxTE83V3o5RGpxOUV5TWFKbnpBa3YxWWVuNlZEUG8yNTFPUF9VZHdhejNzRGxHcWsxeUNYb0c4VjU2V3Y0dGVMZ1FlYm9tUXM1aWVHLVRjRE0zck10SUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiW0FVX3lxTE83V3o5RGpxOUV5TWFKbnpBa3YxWWVuNlZEUG8yNTFPUF9VZHdhejNzRGxHcWsxeUNYb0c4VjU2V3Y0dGVMZ1FlYm9tUXM1aWVHLVRjRE0zck10SUE?oc=5)
+
+---
+
+### [에이비엘, 'PD-L1x4-1BB' 흑색종 "FDA 패스트트랙 지정"](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IMmQwZXhidmJWMmZNQnQ0N0k1WU9CMFZQY29PYlc1Z0tTQUllWVdudkl1WWNCLUZVRWVrWWcyU294MUs5QV9NOHpqaENjRVJoZVBmdWdHVQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [바이오스펙테이터](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IMmQwZXhidmJWMmZNQnQ0N0k1WU9CMFZQY29PYlc1Z0tTQUllWVdudkl1WWNCLUZVRWVrWWcyU294MUs5QV9NOHpqaENjRVJoZVBmdWdHVQ?oc=5)
+
+---
+
+### [기존 면역항암제 불응 ‘말단 흑색종’ 뚫는다… 에이비엘바이오 ABL503, 美 FDA 패스트트랙 획득](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YTlRpSW1QU3V2cDRjMUZmbmVybjZ3bHc5TG1JdzRMQjgweFdQR25RempBOXFkNHlQME9xMl9ERXM5X19fN3BQTzl4RFlEV0l1azluMmdIbmtPQXNwejRKWlM5LXhGeWc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YTlRpSW1QU3V2cDRjMUZmbmVybjZ3bHc5TG1JdzRMQjgweFdQR25RempBOXFkNHlQME9xMl9ERXM5X19fN3BQTzl4RFlEV0l1azluMmdIbmtPQXNwejRKWlM5LXhGeWc?oc=5)
+
+---
+
+### [에이비엘바이오, 이중항체 후보 ‘ABL503’ 말단 흑색종 美 패스트트랙 지정](https://news.google.com/rss/articles/CBMibEFVX3lxTFBtZjdzNlRRLUpnd3gtSWJlMlM4V2stSEUxUnp0YVI2MVZVQlFXWFR2SWcxV09nU3Y0Ti1IQWF2RzdscXQ0U3BSd05XZkpka0o5V2Y4OG9IdnV6S2ZxQVR0M2F5WU1SeTJtTm5vedIBcEFVX3lxTE9fZ2FGUjlBWHhiSjk4UTVmNG05aEJwOVpSeFpYUzVTcDg0SHFqY203MjhiSFNLR2VVNko4Q2xsYWw3Qjl3SnlDdFR0V1RfVmhIRHhMTEdBSFl3UzFVNVlDeE5vRUtHLTFNWjlyaWJsMU8?oc=5)
+
+2026-12-06 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBtZjdzNlRRLUpnd3gtSWJlMlM4V2stSEUxUnp0YVI2MVZVQlFXWFR2SWcxV09nU3Y0Ti1IQWF2RzdscXQ0U3BSd05XZkpka0o5V2Y4OG9IdnV6S2ZxQVR0M2F5WU1SeTJtTm5vedIBcEFVX3lxTE9fZ2FGUjlBWHhiSjk4UTVmNG05aEJwOVpSeFpYUzVTcDg0SHFqY203MjhiSFNLR2VVNko4Q2xsYWw3Qjl3SnlDdFR0V1RfVmhIRHhMTEdBSFl3UzFVNVlDeE5vRUtHLTFNWjlyaWJsMU8?oc=5)
+
+---
+
+### [에이비엘바이오 흑색종 치료제, FDA 패스트트랙 지정](https://news.google.com/rss/articles/CBMickFVX3lxTE1lUlI5UjZKVmhmS0s3REtYcjI2UWdCOFFycXVIQlBheVVhSW1BRm1tWXdPVmFNNTBxYVpOLVVSandDZTJhMkdGYzNiRGt2ZnNDX1JveFh2UUZEcXFMZmRhcUo1TENiVVlEeC1sM1JtYkZ4Z9IBdkFVX3lxTE9BblpjTzdfcnpkVGs2bjRJeFQzbkl0NktHUmVIa3k3am03N1E4U2pKLUlKQ1ZjQTVOVklzZ0FmSnBzUmVYX2ltN2dtaUZQXzFlRWIyellLcFBVN2lGcVg0UmZPSm5DOTdZSzdMRFVwS0kwQTRsQ3c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE1lUlI5UjZKVmhmS0s3REtYcjI2UWdCOFFycXVIQlBheVVhSW1BRm1tWXdPVmFNNTBxYVpOLVVSandDZTJhMkdGYzNiRGt2ZnNDX1JveFh2UUZEcXFMZmRhcUo1TENiVVlEeC1sM1JtYkZ4Z9IBdkFVX3lxTE9BblpjTzdfcnpkVGs2bjRJeFQzbkl0NktHUmVIa3k3am03N1E4U2pKLUlKQ1ZjQTVOVklzZ0FmSnBzUmVYX2ltN2dtaUZQXzFlRWIyellLcFBVN2lGcVg0UmZPSm5DOTdZSzdMRFVwS0kwQTRsQ3c?oc=5)
+
+---
 
 ### [삼성서울병원 “손발톱 흑색종, 절단](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TQVFwc1dzaURkcHRpQm1lNzdkSlp2c0hrNjNlOEh6cDBsOS1sOWZBSTZaU1NJNGpGWG9EaUdoLWxOQ01GVy1BMVc5QXpVbHA3QTcxY3U3MThIQUxTcmhWLW8yZy14bWhC?oc=5)
 

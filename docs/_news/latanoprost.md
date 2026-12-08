@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Latanoprost 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/latanoprost/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Latanoprost 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Latanoprost 관련 뉴스는 무엇인가요?">
-<strong>Latanoprost</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Latanoprost</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/latanoprost/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [인제니아 "녹내장 신약, 자체 개발로 사업화 앞당길 것"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NU1jMS1WY3h6M0FxM2ZDc3YwZUlLZS15ZEloV29KS0hJdkJUN3dZZEc0MEpYcFJvSkxyMHM5TmZZV044OVR3cGl5enA1QlNhQ2lnMzg1aW13dw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NU1jMS1WY3h6M0FxM2ZDc3YwZUlLZS15ZEloV29KS0hJdkJUN3dZZEc0MEpYcFJvSkxyMHM5TmZZV044OVR3cGl5enA1QlNhQ2lnMzg1aW13dw?oc=5)
+
+---
 
 ### [중앙보훈병원 서제현 전문의, 녹내장학회 ‘연암학술상’](https://news.google.com/rss/articles/CBMiREFVX3lxTE9sN05wMF9mMDB4a1hEUWFzVVhwX3ZMNXA4cHpPOWs3MldGN3Fjb0xFTjJuTDVSMGRlS0VHQVFnUGltYURC?oc=5)
 

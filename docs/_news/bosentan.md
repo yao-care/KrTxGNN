@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bosentan 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Bosentan 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Bosentan 관련 뉴스는 무엇인가요?">
-<strong>Bosentan</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Bosentan</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (23건)
+
+### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
+
+---
 
 ### [K-고혈압 관리, 세계 최고 반열에 우뚝 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
 
@@ -139,6 +149,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
+
+---
+
+### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">류마티스 관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
 
 ---
 

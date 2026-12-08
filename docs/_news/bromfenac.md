@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bromfenac 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Bromfenac 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Bromfenac 관련 뉴스는 무엇인가요?">
-<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [삼성바이오스-알테오젠 “항암제 이어 안질환제”](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JeDQwTWE4ak01N25rd09tZkswMXNQdzZ1T1ZHdlFmQVREVzJ0bnZ4azBsUS01MWJVOXNOVzRJcGl4azQ1aE8yTFZGc0ZZZlZ6a3hZR1Rzc0tKQ2JpcHhyZ0Q3NVVaelFE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L1)</span>
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JeDQwTWE4ak01N25rd09tZkswMXNQdzZ1T1ZHdlFmQVREVzJ0bnZ4azBsUS01MWJVOXNOVzRJcGl4azQ1aE8yTFZGc0ZZZlZ6a3hZR1Rzc0tKQ2JpcHhyZ0Q3NVVaelFE?oc=5)
+
+---
 
 ### [검버섯](https://news.google.com/rss/articles/CBMiTEFVX3lxTE11RGEyVDVMQmt2dGhpZFVMSkF1ME5HcUoxblpLVDhMMGpZeGR3NmpDR2RKTWdMTnd4eTBnRXRNYTNSd1M1OHd1eDlFd0Y?oc=5)
 

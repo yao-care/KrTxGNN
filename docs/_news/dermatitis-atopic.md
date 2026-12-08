@@ -3,9 +3,9 @@ layout: default
 title: "아토피피부염 (dermatitis, atopic) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "아토피피부염 (dermatitis, atopic) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 6개."
+description: "아토피피부염 (dermatitis, atopic) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 6개."
 permalink: /news/dermatitis-atopic/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # 아토피피부염 (dermatitis, atopic) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="아토피피부염 (dermatitis, atopic) 관련 뉴스는 무엇인가요?">
-<strong>아토피피부염 (dermatitis, atopic)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 6개입니다.
+<strong>아토피피부염 (dermatitis, atopic)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,31 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (5건)
+
+### [최명수 의원, 중증 아토피피부염 환자 치료비 부담 완화 촉구…건의안 본회의 통과](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdTk0d0N5SWpKUEpPMVRfckU1dXAyQ2dpOGdrY2pmbFlkNUNKYXNlRG9QTUxfanZuMDZRa2cwVG1yR0k5by1ybUpXVFFmRkRsS1Zrcm5UdVVLeE13aFA1Sk9yQUstNmQ5czJhS9IBcEFVX3lxTE9rTFFsY2ZnOXpEQ3VUSm9qQ1JYamRXTGtNSUMyVHdqQ2xrZDhDVkNrUjdFZU9SS0JVTGc2QUo4TDhyVkVyYnh2WXhSR2d6TnR3M29VVm90MXVZQmlkbnE0NmJCWmNZNXlzZW5fbklMMnA?oc=5)
+
+2026-12-07
+
+출처: [뉴스라운드](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdTk0d0N5SWpKUEpPMVRfckU1dXAyQ2dpOGdrY2pmbFlkNUNKYXNlRG9QTUxfanZuMDZRa2cwVG1yR0k5by1ybUpXVFFmRkRsS1Zrcm5UdVVLeE13aFA1Sk9yQUstNmQ5czJhS9IBcEFVX3lxTE9rTFFsY2ZnOXpEQ3VUSm9qQ1JYamRXTGtNSUMyVHdqQ2xrZDhDVkNrUjdFZU9SS0JVTGc2QUo4TDhyVkVyYnh2WXhSR2d6TnR3M29VVm90MXVZQmlkbnE0NmJCWmNZNXlzZW5fbklMMnA?oc=5)
+
+---
+
+### [인천 제물포구, 어린이 700여 명 대상 아토피피부염 예방 인형극 개최](https://news.google.com/rss/articles/CBMiWkFVX3lxTE81TlF6dXo0czhoUVRuUzA1RFAtaWxuTDN3MFVrbkNOMlNESDQzZHMwa0VZNDJ0Z3c0UkxnLUxjR29pT2ZkMWo0ZFpSNGNTODhQZ2xKRngxQ0ZwUQ?oc=5)
+
+2026-12-07
+
+출처: [여성종합뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE81TlF6dXo0czhoUVRuUzA1RFAtaWxuTDN3MFVrbkNOMlNESDQzZHMwa0VZNDJ0Z3c0UkxnLUxjR29pT2ZkMWo0ZFpSNGNTODhQZ2xKRngxQ0ZwUQ?oc=5)
+
+---
+
+### [최명수 시의원, 중증 아토피피부염 산정특례 문턱 낮춰야](https://news.google.com/rss/articles/CBMiakFVX3lxTFBhTGlkM3h2S0U5dHlZNkc4eGZhZXQ4UF9qcW1QektRSVVEYUdFejhlYlFoMmVhWC1ER1BPQlA5OTFfNnRIRmJsTHByVFY0b3RDUG9kVnBZNmFodW1iY2M2dzZIQUNncnA4LWc?oc=5)
+
+2026-12-07
+
+출처: [전남인뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBhTGlkM3h2S0U5dHlZNkc4eGZhZXQ4UF9qcW1QektRSVVEYUdFejhlYlFoMmVhWC1ER1BPQlA5OTFfNnRIRmJsTHByVFY0b3RDUG9kVnBZNmFodW1iY2M2dzZIQUNncnA4LWc?oc=5) · [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTE1LYXRuWF9RM3pLUW9hSVh6a0pVNHJhLU1hclN5aER1ZEhxVk9fTXdlUnE4eURuMUVia1MtM0hFMUhyZzhtY3Rld2FEX1dTbHNIcFoxWlBoQklueEhacjYzbkh6NDZOdEVQbXQ0MjY5QTFzZw?oc=5)
+
+---
 
 ### [J&J, 아토피피부염 이중항체 임상 2상에서 긍정적 결과 확보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
 

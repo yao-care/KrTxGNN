@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Biperiden 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Biperiden 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Biperiden 관련 뉴스는 무엇인가요?">
-<strong>Biperiden</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Biperiden</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [한의학연, 신장 손상과 뇌 신경세포 염증반응 연관 가능성 규명](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NngtVk9pTkd2dDMxbXA4bU80VmgwcEpSWWJfS1Rubk5lSkR5TFd0WktKbi1MZGpJaTJDT3ZWenZXaEJMcXhfZUUtcFhKZlk4YU4tUVU5R1FydjFZQUU1REtCVGtlLXZDRDJIUw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [충청뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NngtVk9pTkd2dDMxbXA4bU80VmgwcEpSWWJfS1Rubk5lSkR5TFd0WktKbi1MZGpJaTJDT3ZWenZXaEJMcXhfZUUtcFhKZlk4YU4tUVU5R1FydjFZQUU1REtCVGtlLXZDRDJIUw?oc=5)
+
+---
 
 ### [DGIST, 유전성 파킨슨병 신경세포 자체 보호 원리 규명](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ORHN0b2dtWGZwOWxTaThHZ2FiSXFnbDlBSnZZM2FKX0NLY2RSUjU3a1N6LTZ1aTJhV1J6R25ERkZfWmpoYlJrVmMxSVFTbmJoQ0hNYUcwUlpoX2gxUC0zTmdJMjVBeE43?oc=5)
 

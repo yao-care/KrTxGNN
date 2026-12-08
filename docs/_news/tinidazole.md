@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tinidazole 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Tinidazole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Tinidazole 관련 뉴스는 무엇인가요?">
-<strong>Tinidazole</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Tinidazole</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">연결 근거: “aids” → 예측 적응증 ‘AIDS’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
+
+---
 
 ### [논미에서는 올해 첫 9개월 동안 7건의 새로운 HIV 감염 사례가 기록되었습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Prasugrel 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Prasugrel 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Prasugrel 관련 뉴스는 무엇인가요?">
-<strong>Prasugrel</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Prasugrel</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
 
 ### [[대한폐고혈압학회-메디컬월드뉴스⑥]코드 하나에 묶인 폐고혈압](https://news.google.com/rss/articles/CBMicEFVX3lxTE4xdk1fQkFpYmw4eXhkcjF1VGgyejQzLTh6WHNSOXU0QWxCYmkwYmtoMWVwX01CRllyMGV3VEYzc1ZESWV2MUVuM18yQm42VlRjMS14OVRyUHo5SldabW1mZkJrU19KSThFVXJMMS1ybUU?oc=5)
 
@@ -60,6 +60,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">연결 근거: “나병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFRmZW42d1NoZElZV1QzY3Q3dnVLaFFxcnMzMjk4S0ZwaWZ6Q3VvVElPUV9wTVVONVBnbTQ4LWpKeDU5OVdyTUJrNGNuSVRvdWdweUVFYzQ4WVNQU0FIaDA0RWU4V1VrM2tyX0hMRkF5ZkVoRU93am1DM3dqSXRKWkx6aDZILWltdkE?oc=5)
+
+---
+
+### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">류마티스 관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
 
 ---
 

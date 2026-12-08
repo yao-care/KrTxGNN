@@ -3,9 +3,9 @@ layout: default
 title: "조울증 (bipolar disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "조울증 (bipolar disorder) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 5개."
+description: "조울증 (bipolar disorder) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 5개."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # 조울증 (bipolar disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="조울증 (bipolar disorder) 관련 뉴스는 무엇인가요?">
-<strong>조울증 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 5개입니다.
+<strong>조울증 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
 
 ### [조울증 특](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUHU3QkZieW1EZjB4YWlrc1poZFJFd09TNzFVdHhnMHhEdk5qcFRpZUFJa0VwZ3Rvek8wQzczS1VXOHZ1VlpUR2tCZVQ?oc=5)
 
@@ -55,6 +55,14 @@ last_modified_at: 2026-12-06
 2026-12-03
 
 출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTUxVbEp2NnBNU2hxVEc0dUdLbmtCZkRKX3NaQmR1V2F3X20yMlVhMFJLQV95cF9GWUhSMVpfLUxQeGJxU0xYcDVuNXZTenNTTWdoRQ?oc=5)
+
+---
+
+### [크레아틴 대사 이상, 양극성장애 조증 유발에 관여할 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE1LQUhNZGtLeTc4V2RJNnBFVXJlRGFFbW1WUGhZZ1lNckowLVhLNmpidlpJaFQ2bFZ4bGNyZElTNHdZWnphRWtCUGwxb21CMllUV3hqNDFIZTVKd016bnN1d01NZjJjakc0V1FrLQ?oc=5)
+
+2026-12-01
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1LQUhNZGtLeTc4V2RJNnBFVXJlRGFFbW1WUGhZZ1lNckowLVhLNmpidlpJaFQ2bFZ4bGNyZElTNHdZWnphRWtCUGwxb21CMllUV3hqNDFIZTVKd016bnN1d01NZjJjakc0V1FrLQ?oc=5)
 
 ---
 

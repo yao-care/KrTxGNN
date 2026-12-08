@@ -3,9 +3,9 @@ layout: default
 title: "류마티스 관절염 (rheumatoid arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "류마티스 관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 42개."
+description: "류마티스 관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 42개."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # 류마티스 관절염 (rheumatoid arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="류마티스 관절염 (rheumatoid arthritis) 관련 뉴스는 무엇인가요?">
-<strong>류마티스 관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 42개입니다.
+<strong>류마티스 관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 42개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -74,7 +74,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
+
+2026-12-04
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
+
+---
 
 ### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
 

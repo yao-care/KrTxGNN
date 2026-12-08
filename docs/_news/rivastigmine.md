@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rivastigmine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Rivastigmine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Rivastigmine 관련 뉴스는 무엇인가요?">
-<strong>Rivastigmine</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Rivastigmine</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (39건)
+## 관련 뉴스 (43건)
+
+### [한의학연, 신장 손상과 뇌 신경세포 염증반응 연관 가능성 규명](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NngtVk9pTkd2dDMxbXA4bU80VmgwcEpSWWJfS1Rubk5lSkR5TFd0WktKbi1MZGpJaTJDT3ZWenZXaEJMcXhfZUUtcFhKZlk4YU4tUVU5R1FydjFZQUU1REtCVGtlLXZDRDJIUw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [충청뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NngtVk9pTkd2dDMxbXA4bU80VmgwcEpSWWJfS1Rubk5lSkR5TFd0WktKbi1MZGpJaTJDT3ZWenZXaEJMcXhfZUUtcFhKZlk4YU4tUVU5R1FydjFZQUU1REtCVGtlLXZDRDJIUw?oc=5)
+
+---
+
+### [[분당제생병원과 건강상식] 치매 조기 진단과 예방수칙 강조](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
+
+2026-12-07 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [경기신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
+
+---
 
 ### [입술 물집 일으키는 ‘이 바이러스’… 알츠하이머병 위험 높인다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE9DZTV0SVF6Z0hFUk8xQ091RmtoVkk1YUViTkxIZjZBNmhybFZGZGdJQ2FRMTJYZzdReGFLN1EwQndyNVd1WVU0U0RaMXR5dXBZN25ta0xLWHJ1UjE4a3hIa1NOTjRFRHlDdFE?oc=5)
 
@@ -65,6 +85,16 @@ last_modified_at: 2026-12-07
 
 ---
 
+### [지질강하제 분석해 보니 중강도 스타틴+에제티미브 강세 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE94OWd2TE5xNjJxcFhjRFdJZTRJMnpDVlJUMGduc3BYbmNPZFpzN0d0RGNQak9PVjZTTkpKS1ZES3lCajNzWV9jWFJJUXM5cHhmWnVvMjJnSkt3c09SMVdER0doeUZDbklBLXozTm12ZHI?oc=5)
+
+2026-12-06 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE94OWd2TE5xNjJxcFhjRFdJZTRJMnpDVlJUMGduc3BYbmNPZFpzN0d0RGNQak9PVjZTTkpKS1ZES3lCajNzWV9jWFJJUXM5cHhmWnVvMjJnSkt3c09SMVdER0doeUZDbklBLXozTm12ZHI?oc=5)
+
+---
+
 ### [[Health&] 기억력 저하 느껴진다면, 치매 위험 살피고 좋은 콜레스테롤 챙겨야](https://news.google.com/rss/articles/CBMiYkFVX3lxTE92cFA5UFRGOHVyVXc1Z01FUTlCMmVtWVJ5N01qc0IxYjhlSE15U0dUVDJlTTNRU3pBMGtGNjBMbGh4MERFUjNjTVJwX0dsem9raUh3UUdsTGhtS3pMRFd4TnRn?oc=5)
 
 2026-12-06 <span class="news-indication-tag">치매</span>
@@ -82,6 +112,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [시애틀코리안데일리](https://news.google.com/rss/articles/CBMib0FVX3lxTE1tb1JPbnF5czEzcEhpclBIZUl4VVJtVVRFWUdsUHZ6bDJ4SE1zQVU4WnB3Wm5uMTNyVTFTb1VLRnZYcXdWRmtrNG9nYnUwanZJYmhTWUFVMWM2am04OFhuallEeU9pOXdQblFONWJtcw?oc=5)
+
+---
+
+### [인제니아 "녹내장 신약, 자체 개발로 사업화 앞당길 것"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NU1jMS1WY3h6M0FxM2ZDc3YwZUlLZS15ZEloV29KS0hJdkJUN3dZZEc0MEpYcFJvSkxyMHM5TmZZV044OVR3cGl5enA1QlNhQ2lnMzg1aW13dw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
+
+출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NU1jMS1WY3h6M0FxM2ZDc3YwZUlLZS15ZEloV29KS0hJdkJUN3dZZEc0MEpYcFJvSkxyMHM5TmZZV044OVR3cGl5enA1QlNhQ2lnMzg1aW13dw?oc=5)
 
 ---
 

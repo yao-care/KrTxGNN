@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tiotropium 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/tiotropium/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Tiotropium 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Tiotropium 관련 뉴스는 무엇인가요?">
-<strong>Tiotropium</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Tiotropium</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/tiotropium/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [COPD, 일찍 찾아도 치료는 못 한다…검진·치료 엇박자 문제 대두](https://news.google.com/rss/articles/CBMickFVX3lxTFBnc2xXWHIxakhhS2hnMXotbjRmWV9tbW5yUnNnRFp2X1FZbnVrVUVFd0xRSHRqc1VnU0FiWkxDbWJBdmRKM3J0Q0tfcVFncUtJZVlWWGhucjNPXzlwdkZMOWgwSlBNLVNsYnZSS1g4ZXdWZ9IBdkFVX3lxTE1RdG81emN6MjQtVEM0NVlVVXJ4WUkzREFyQTZEYmdTWEUtakdIRERNUVVWSE54TTFFeVFoaWtkYU8yLXFmUWtrMTVRSVhvTW9OZGUtVlJBQmN6YkJZbWs2WloyNndiVk1NSlRoVjFGb0RaZ2ZTdkE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTFBnc2xXWHIxakhhS2hnMXotbjRmWV9tbW5yUnNnRFp2X1FZbnVrVUVFd0xRSHRqc1VnU0FiWkxDbWJBdmRKM3J0Q0tfcVFncUtJZVlWWGhucjNPXzlwdkZMOWgwSlBNLVNsYnZSS1g4ZXdWZ9IBdkFVX3lxTE1RdG81emN6MjQtVEM0NVlVVXJ4WUkzREFyQTZEYmdTWEUtakdIRERNUVVWSE54TTFFeVFoaWtkYU8yLXFmUWtrMTVRSVhvTW9OZGUtVlJBQmN6YkJZbWs2WloyNndiVk1NSlRoVjFGb0RaZ2ZTdkE?oc=5)
+
+---
 
 ### [완만한 비탈길도 숨차다? 나이 탓 말고 병원으로[베스트 닥터의 베스트 건강법]](https://news.google.com/rss/articles/CBMib0FVX3lxTE82RF9iY3dNNjN1a2F1dnB5YkZub205UlZBQkV2OUFqaWNMdzg3SnpjVEF6VktXQ0NMenEwSTM4T1R6YnlHOEhZbmVxc1RUdXZqX24wNGV3NFdQRzZFa3hGU0EzUVE1VW5RUXNMQmN2c9IBZkFVX3lxTE1oWjFHOTZfcUhHbkRvMS1kVFl4RE56N3Z4UDRnYXBnbVFPRF9kcXlEZFU4STZaVC1HTUkzeXh0MmNBbklMVUI1aDh5NHM5TGdZQXVVYU9rU0R6eWloekZMNGl1WnJiZw?oc=5)
 

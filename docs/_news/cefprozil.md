@@ -1,16 +1,110 @@
 ---
-layout: id_redirect
-permalink: /news/cefprozil/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Cefprozil 관련 뉴스"
+parent: 건강 뉴스
 nav_exclude: true
+description: "Cefprozil 관련 건강 뉴스. 예측 적응증 9개."
+permalink: /news/cefprozil/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cefprozil/">
-<meta http-equiv="refresh" content="0; url=/drugs/cefprozil/">
-<script>location="/drugs/cefprozil/"</script>
-<a href="/drugs/cefprozil/">/drugs/cefprozil/</a>
-</html>
+
+# Cefprozil 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Cefprozil 관련 뉴스는 무엇인가요?">
+<strong>Cefprozil</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 9개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Cefprozil의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L1</li>
+<li><strong>예측 적응증 (9개)</strong>:<ul>
+<li>요로감염 (urinary tract infection (disease))</li>
+<li>후두개염 (epiglottitis)</li>
+<li>gonococcal urethritis</li>
+<li>Ureaplasma urethritis</li>
+<li>xanthogranulomatous pyelonephritis</li>
+<li>uterine inflammatory disease</li>
+<li>후두염 (laryngitis)</li>
+<li>urogenital tuberculosis</li>
+<li>abdominal tuberculosis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cefprozil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (2건)
+
+### [크론병 치료제 스카이리치·요로감염 예방제 유로렉스, 약평위 통과](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zdDVlZ1A0OGI0SDJ4TzRLTU1sV2x2ODNlWTlkYmQtZ1Jsenc3b2dXQk5PeFUwNER1V0pla3N5Y0ZSNFFuSW9MWUt1MkpDWnhnTkRmR2hvOHdUc3ExQXBwVG92WXM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L1)</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zdDVlZ1A0OGI0SDJ4TzRLTU1sV2x2ODNlWTlkYmQtZ1Jsenc3b2dXQk5PeFUwNER1V0pla3N5Y0ZSNFFuSW9MWUt1MkpDWnhnTkRmR2hvOHdUc3ExQXBwVG92WXM?oc=5)
+
+---
+
+### [건강보험 약제 급여기준 손질… 크론병·요로감염 치료제 급여 적정성 인정](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCMWdmaG1jZ2NGVEFzRXlob0txa3plRUt0WHZGYWpfWVc2bWtyZTFMRkYtYy1XMnRiTklZQ2lDNzlzTlVqX0xJUEo0RjBUWFpTNkhMb3VPOGNQSkNnLWwzdERyWlNQTUpH?oc=5)
+
+2026-12-03 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L1)</span>
+
+출처: [강원신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCMWdmaG1jZ2NGVEFzRXlob0txa3plRUt0WHZGYWpfWVc2bWtyZTFMRkYtYy1XMnRiTklZQ2lDNzlzTlVqX0xJUEo0RjBUWFpTNkhMb3VPOGNQSkNnLWwzdERyWlNQTUpH?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

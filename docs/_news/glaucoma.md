@@ -3,9 +3,9 @@ layout: default
 title: "녹내장 (glaucoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "녹내장 (glaucoma) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 8개."
+description: "녹내장 (glaucoma) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 8개."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # 녹내장 (glaucoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="녹내장 (glaucoma) 관련 뉴스는 무엇인가요?">
-<strong>녹내장 (glaucoma)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 8개입니다.
+<strong>녹내장 (glaucoma)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [인제니아 "녹내장 신약, 자체 개발로 사업화 앞당길 것"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NU1jMS1WY3h6M0FxM2ZDc3YwZUlLZS15ZEloV29KS0hJdkJUN3dZZEc0MEpYcFJvSkxyMHM5TmZZV044OVR3cGl5enA1QlNhQ2lnMzg1aW13dw?oc=5)
+
+2026-12-06
+
+출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NU1jMS1WY3h6M0FxM2ZDc3YwZUlLZS15ZEloV29KS0hJdkJUN3dZZEc0MEpYcFJvSkxyMHM5TmZZV044OVR3cGl5enA1QlNhQ2lnMzg1aW13dw?oc=5)
+
+---
 
 ### [중앙보훈병원 서제현 전문의, 녹내장학회 ‘연암학술상’](https://news.google.com/rss/articles/CBMiREFVX3lxTE9sN05wMF9mMDB4a1hEUWFzVVhwX3ZMNXA4cHpPOWs3MldGN3Fjb0xFTjJuTDVSMGRlS0VHQVFnUGltYURC?oc=5)
 

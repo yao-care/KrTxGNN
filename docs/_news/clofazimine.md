@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clofazimine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Clofazimine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Clofazimine 관련 뉴스는 무엇인가요?">
-<strong>Clofazimine</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Clofazimine</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
+
+### [세 명이 아프리카에서 돌아온 후 말라리아에 걸렸습니다.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zMVRDanlsa2VmRjdBb2JlUHBvNXQyeHVydXRnZjZvZkFUdFJ0M1l2cWZSODJ1aDJqYVJUUEgxaEMzVFd2SVBvaWR0bzNOQy0wc3paWmVNNnYzS0J0X19LY2lHQXF2ZVVTWXBJMU1wZ29fYUVrcW5TM09FTmc3Zw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">말라리아</span>
+
+<span class="news-basis">연결 근거: “말라리아” → 예측 적응증 ‘말라리아 (malaria)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zMVRDanlsa2VmRjdBb2JlUHBvNXQyeHVydXRnZjZvZkFUdFJ0M1l2cWZSODJ1aDJqYVJUUEgxaEMzVFd2SVBvaWR0bzNOQy0wc3paWmVNNnYzS0J0X19LY2lHQXF2ZVVTWXBJMU1wZ29fYUVrcW5TM09FTmc3Zw?oc=5)
+
+---
 
 ### [신규 환자 수가 급격히 감소했다고 해서 나병에 대해 방심해서는 안 됩니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFRmZW42d1NoZElZV1QzY3Q3dnVLaFFxcnMzMjk4S0ZwaWZ6Q3VvVElPUV9wTVVONVBnbTQ4LWpKeDU5OVdyTUJrNGNuSVRvdWdweUVFYzQ4WVNQU0FIaDA0RWU4V1VrM2tyX0hMRkF5ZkVoRU93am1DM3dqSXRKWkx6aDZILWltdkE?oc=5)
 

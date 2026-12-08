@@ -1,16 +1,171 @@
 ---
-layout: id_redirect
-permalink: /news/alitretinoin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Alitretinoin 관련 뉴스"
+parent: 건강 뉴스
 nav_exclude: true
+description: "Alitretinoin 관련 건강 뉴스. 예측 적응증 10개."
+permalink: /news/alitretinoin/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/alitretinoin/">
-<meta http-equiv="refresh" content="0; url=/drugs/alitretinoin/">
-<script>location="/drugs/alitretinoin/"</script>
-<a href="/drugs/alitretinoin/">/drugs/alitretinoin/</a>
-</html>
+
+# Alitretinoin 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Alitretinoin 관련 뉴스는 무엇인가요?">
+<strong>Alitretinoin</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Alitretinoin의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L5</li>
+<li><strong>예측 적응증 (10개)</strong>:<ul>
+<li>무월경 (amenorrhea (disease))</li>
+<li>여드름 (acne) (acne (disease))</li>
+<li>비정형 대동맥 협착증 (atypical coarctation of aorta)</li>
+<li>pregnancy associated osteoporosis</li>
+<li>대동맥 기형 (aortic malformation)</li>
+<li>폐경 후 골다공증 (postmenopausal osteoporosis)</li>
+<li>autosomal dominant neovascular inflammatory vitreoretinopathy</li>
+<li>유방 섬유낭성 질환 (breast fibrocystic disease)</li>
+<li>benign mammary dysplasia</li>
+<li>Worth syndrome</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/alitretinoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (8건)
+
+### [다낭성난소증후군 환자 4년 새 33% 증가…생리불순 반복 땐 진료 필요](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVBoVjRvUjYwZFFBd1FSQzRKbkVpb3loSFBMcEU0WUNYVG5WTkRYR0pRTGhVc08zTjZUUTJnS29vMDlwclVsS25Va2pDZDYwZXNoNU94MGFPcmtMc2M1eDBxeFgweXlvcmloTDVTd3pNVTdXLU1RLVFEc1hheHdPNQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVBoVjRvUjYwZFFBd1FSQzRKbkVpb3loSFBMcEU0WUNYVG5WTkRYR0pRTGhVc08zTjZUUTJnS29vMDlwclVsS25Va2pDZDYwZXNoNU94MGFPcmtMc2M1eDBxeFgweXlvcmloTDVTd3pNVTdXLU1RLVFEc1hheHdPNQ?oc=5)
+
+---
+
+### [스타페이스, 인기 여드름 패치를 '크롬 스타'로 새롭게 출시](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2d0VkxTc2NLZEtKLUF6dHlzVGtmd1R2SUY2Y1FTa1I0QlhMV3dpU3hMQ3BYS2F4RXBjZkVPNGZzLXFpcWhsVlloUjZDRThGd1NoRGFFQkV1ZHNwdjhGRXVTUERudzhpTm8zXzFSbEZyWFA0M3dNbXNGT2ZmRzAxM2V2TWlCOHR4NUxPY01KT2lNUkhjWWpN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [Hypebae](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2d0VkxTc2NLZEtKLUF6dHlzVGtmd1R2SUY2Y1FTa1I0QlhMV3dpU3hMQ3BYS2F4RXBjZkVPNGZzLXFpcWhsVlloUjZDRThGd1NoRGFFQkV1ZHNwdjhGRXVTUERudzhpTm8zXzFSbEZyWFA0M3dNbXNGT2ZmRzAxM2V2TWlCOHR4NUxPY01KT2lNUkhjWWpN?oc=5)
+
+---
+
+### [[김초연의 피부밸런스] 겨울만 되면 반복되는 여드름, 홈케어만으로 해결?](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RVNaYXlWZ2ItRUVqdnFhREJyaG5fallHaG5DSkZNY2VGYkVZYTJIVW0wTk04dHplZTRzNWZXZHRXLXJUNmp2WkpIT1BJampWdngzQUM1bkRybVU?oc=5)
+
+2026-12-07 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [위메이크뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RVNaYXlWZ2ItRUVqdnFhREJyaG5fallHaG5DSkZNY2VGYkVZYTJIVW0wTk04dHplZTRzNWZXZHRXLXJUNmp2WkpIT1BJampWdngzQUM1bkRybVU?oc=5)
+
+---
+
+### [신신제약, 붉은 여드름·뾰루지 초기 케어 ‘아크덤클리어크림’ 출시](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXVwZDZwc2VlaFRuNXJpVjk2SEJmczU0THNQc0ZlUXNSMUt4MnE0S0J3OFlyYlVlWktQeldUU3JpcEIzaVRPSUd0NTR3dTlQV1BuZjNLUzhyTlVvVzM2MGpOZGRlakVmTnhSYmgzUjR4UFhGTmdvVjJmaUcxWjdmQWE2OWdCTWVpQmZsdTJySnpkbWhVMEo1YXZ3eVVzZkdub1E5NTdlQ1VLdTVTTGNBMF9tQVJYbFMtVGtiQw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXVwZDZwc2VlaFRuNXJpVjk2SEJmczU0THNQc0ZlUXNSMUt4MnE0S0J3OFlyYlVlWktQeldUU3JpcEIzaVRPSUd0NTR3dTlQV1BuZjNLUzhyTlVvVzM2MGpOZGRlakVmTnhSYmgzUjR4UFhGTmdvVjJmaUcxWjdmQWE2OWdCTWVpQmZsdTJySnpkbWhVMEo1YXZ3eVVzZkdub1E5NTdlQ1VLdTVTTGNBMF9tQVJYbFMtVGtiQw?oc=5)
+
+---
+
+### [기미·여드름약에 꽂힌 제약사들…피부외용제 시장 판 커진다](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uNWRwaHRZLS12QW1BSkRXZE5ZVlJUWkNOdTJhLVhJXzJBUDM5QllFcDNNMWZIZnhRbzJHSXJxTWFZc3FGOWJ6ODQxQjRDaGx0bHh2a0txOENRWTdveTFVMWNjLUg5UE1pd2tEYUxRSdIBc0FVX3lxTE01SExEck1lMzFpM2NRRWNZcFdXSVRteXlRYUIzLWRlaUF1UVc1b3BEdmc4WTQySkI3VVZFTjktU3Y4dEN1VV81R3dJeHpGZ2NYMHBEN1dYcGZSbEVmNG1lekZFanJodE9jYkF2NG5FNHJFRXc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [데일리한국](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uNWRwaHRZLS12QW1BSkRXZE5ZVlJUWkNOdTJhLVhJXzJBUDM5QllFcDNNMWZIZnhRbzJHSXJxTWFZc3FGOWJ6ODQxQjRDaGx0bHh2a0txOENRWTdveTFVMWNjLUg5UE1pd2tEYUxRSdIBc0FVX3lxTE01SExEck1lMzFpM2NRRWNZcFdXSVRteXlRYUIzLWRlaUF1UVc1b3BEdmc4WTQySkI3VVZFTjktU3Y4dEN1VV81R3dJeHpGZ2NYMHBEN1dYcGZSbEVmNG1lekZFanJodE9jYkF2NG5FNHJFRXc?oc=5)
+
+---
+
+### [“흉터 평생 간다”… 여드름 흉터 없애려다 ‘화학적 화상’ 입은 英 여성 (‘더시크릿’)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNllwT2pyTXQ5TlhkYlJPUVlnWno1eDdabjFoNkVFNUE1NzUxTkxMTnhUWjJ1SE50bGxUeENrU252S04wQVF4X2RSVURPVjh5OGNiRDVvNGhpNVlBTVHSAWNBVV95cUxOZWVDbFBMbldYbEYwdENQUEh4Y0lwLXU4M2xhTEhYcldPalJmU3ZQaWh5c00wQk4yTDlRcjhxOFhlRTRsTXZHSEN4QnNCcVRtRHZuSUJKRkREeGN2TDQxbGpmaTA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNllwT2pyTXQ5TlhkYlJPUVlnWno1eDdabjFoNkVFNUE1NzUxTkxMTnhUWjJ1SE50bGxUeENrU252S04wQVF4X2RSVURPVjh5OGNiRDVvNGhpNVlBTVHSAWNBVV95cUxOZWVDbFBMbldYbEYwdENQUEh4Y0lwLXU4M2xhTEhYcldPalJmU3ZQaWh5c00wQk4yTDlRcjhxOFhlRTRsTXZHSEN4QnNCcVRtRHZuSUJKRkREeGN2TDQxbGpmaTA?oc=5)
+
+---
+
+### [한미약품, 여드름부터 색소침착 고민까지 잡은 ‘아젤클린크림’ 출시](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYWNZeklfZ1VEMXVaNjFIS0picTdjbDlveVhydzE4TGZ4cGk2aUJmQ0ppY0xpZFhPb1h4bnkydGpaOE5mZjBGQVlvc0JWU0VoVnIwZjRIc2NGVVJLTkRWbmtPRkxHeVhlMGViTzdJdFhRQ3ZfS2l1SmdobVkxNlh2RTM5NXJHWmUzSWZsNWRLMktZVjN6M2JjLTBYUk4?oc=5)
+
+2026-12-06 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYWNZeklfZ1VEMXVaNjFIS0picTdjbDlveVhydzE4TGZ4cGk2aUJmQ0ppY0xpZFhPb1h4bnkydGpaOE5mZjBGQVlvc0JWU0VoVnIwZjRIc2NGVVJLTkRWbmtPRkxHeVhlMGViTzdJdFhRQ3ZfS2l1SmdobVkxNlh2RTM5NXJHWmUzSWZsNWRLMktZVjN6M2JjLTBYUk4?oc=5)
+
+---
+
+### [약국도 다 털어간다…인공눈물·여드름약 싹쓸이, 외국인 소비 190% 폭증](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xSEMtUDJEYVVZTFVCYkNsODZTZFdxSEhsOXBsZWhGWmJ3aG1zYmhtU3pwWEhFRzNuQ2lQdGtaN29VblkyTG1nQVNDS04yaS1Ld2JWUU9BbGM2U3EzT0MybQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xSEMtUDJEYVVZTFVCYkNsODZTZFdxSEhsOXBsZWhGWmJ3aG1zYmhtU3pwWEhFRzNuQ2lQdGtaN29VblkyTG1nQVNDS04yaS1Ld2JWUU9BbGM2U3EzT0MybQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

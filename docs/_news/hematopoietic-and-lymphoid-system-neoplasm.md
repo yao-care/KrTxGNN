@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (18건)
+
+### [큐리언트 아드릭세티닙, 美 희귀 혈액암 임상기관 확대…앨라배마대 합류](https://news.google.com/rss/articles/CBMickFVX3lxTE50Rm9tT0V3ckVKTC1DTWpqYmlEQm16S295S1pabDlyVlR1eWxzTWhiTHJVdEFtNGpfRTh6N3Ryam9tUC1VdEhWaFVfMHJwRndmSzN6WUJWMFkyaHFvcFNHNnhRSXpsOWlaRHZSdGZQRk11UQ?oc=5)
+
+2026-12-06
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE50Rm9tT0V3ckVKTC1DTWpqYmlEQm16S295S1pabDlyVlR1eWxzTWhiTHJVdEFtNGpfRTh6N3Ryam9tUC1VdEhWaFVfMHJwRndmSzN6WUJWMFkyaHFvcFNHNnhRSXpsOWlaRHZSdGZQRk11UQ?oc=5)
+
+---
 
 ### [코로나·독감 백신 맞고 혈액암 늘었다?… “인과관계 확인 안돼” [건강+]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zbzlyTW9MR296TWdSVTJkVlZ0YUQ4MXlvNkpaT3l5T2RGNC1OcFFab2VJZHlYbGFsRy1BTkk3ZXhpSXlESjZHSDBnMlpMMnZzd1N1TlJFb1rSAVRBVV95cUxPZUZlbU5DWEl6UjI1alZBZDJGc1B5c3pNSGJKX1ZjMHViMVZSa05NQzV4SnU0UmpNd3JQR01FRDlrNkl6ZlcwRHp4VzBNREpxc01PVWE?oc=5)
 
@@ -53,6 +61,14 @@ last_modified_at: 2026-12-07
 2026-12-06
 
 출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdk9KeWlLcV9HQXIxSW9IUTZqUmFFb1k0OGtkcEZjMG02bXdoczdJSkNtazJaSkZKMUp4YzNoUExrTzNVVEdVVnpZV3FLdDFVRzM4a3VtT2xiSm92bE9zOXlldWdxQ0JpRmFtV21qZ0xPVnA3U0V3cGtZY0JRcGFXbHc2b0Y?oc=5)
+
+---
+
+### [[미국바이오] BeOne Medicines(ONC), 연매출 70억 달러 돌파와 혈액암 삼각편대 완성 - 네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0tjVFNFTkpPWC16bF9WODdqeUdnY3BCRk5kd2JsazFLNXJtRjE2aGoya3psNmEwZ3hNQ3BCaldib1Vva3JMRWRISXY1d2FMS0JCMnNBVFk1a21kX2l2a3JXOW5kSWdPRE1vcGtFakF3cEtMZGdVYmg5cEJ6cVlfNQ?oc=5)
+
+2026-12-06
+
+출처: [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0tjVFNFTkpPWC16bF9WODdqeUdnY3BCRk5kd2JsazFLNXJtRjE2aGoya3psNmEwZ3hNQ3BCaldib1Vva3JMRWRISXY1d2FMS0JCMnNBVFk1a21kX2l2a3JXOW5kSWdPRE1vcGtFakF3cEtMZGdVYmg5cEJ6cVlfNQ?oc=5)
 
 ---
 

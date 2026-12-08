@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
+title: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
+description: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 2개."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
-# 비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스
+# 비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
-<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
+<p class="key-answer" data-question="비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
+<strong>비타민 D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘비타민D 결핍’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘비타민 D 결핍’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [창가에 앉아 있어도 소용없다…겨울 비타민D, 햇빛과 보충제의 과학](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wTHBGeHlvcUhXYk9fc1k4bnBsOEQ0a0xJMGE5RE5wb2RNMExYdWVuU3F3U284WHFPRmVXbGszcG9NR19oWHk5OXVsNEFQVzlBeXBN?oc=5)
+
+2026-12-07
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wTHBGeHlvcUhXYk9fc1k4bnBsOEQ0a0xJMGE5RE5wb2RNMExYdWVuU3F3U284WHFPRmVXbGszcG9NR19oWHk5OXVsNEFQVzlBeXBN?oc=5)
+
+---
 
 ### [전문가 패널 “비타민D 지침 재검토 필요”…개인별 보충 반응에 주목](https://news.google.com/rss/articles/CBMibEFVX3lxTE1keGNNOUxVNzduc3o2SjZaR1ItQUxBbHVnWk9Kdk1yZFpXTG5TUFp3ZVo3WVp1YmJlbkRYcFRzVmhoYjFIelhuei1YbnRTVDVNSDBBSzJxZG51NDY5UmxOZEdZUlBKMTlBcEFLeg?oc=5)
 
