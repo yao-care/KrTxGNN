@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lisinopril 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Lisinopril 관련 뉴스
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [굳어가는 어깨 '오십견'…비만 치료제가 새로운 대안 될까](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUjlyT0lnWmN1a2k3bmdlb240Tk5ZbE9vak5RYTQ0VjAxZlA3ZktYQUduNEhETVJ4OUo2Q1JFamNTeURZZHhQQ0xnOEtxdEJhdFhZNkUzbGt5Q3dXUFItMXNGN1FWOHJWTVU5UQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUjlyT0lnWmN1a2k3bmdlb240Tk5ZbE9vak5RYTQ0VjAxZlA3ZktYQUduNEhETVJ4OUo2Q1JFamNTeURZZHhQQ0xnOEtxdEJhdFhZNkUzbGt5Q3dXUFItMXNGN1FWOHJWTVU5UQ?oc=5)
+
+---
 
 ### [[밴쿠버 조선일보]치매 예방의 새로운 변수 ‘숙면’··· 꼭 지킬 네 가지 있다 | 밴쿠버 뉴스 - 밴쿠버 조선일보](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMWxvdzNmTE16OV9UU3VUZ2g3Ym5wNnJFc2hGQnhmUnVVOEZUbGNsaDNlWldGbHVsMThYeE9jRmREZHctc2l5emJqc1hBQjB5d1NYaWhIcmhuOFhlLWZtRzN6VVpCYVo5Vkp3NzZpWmZ6U1hQeURRSGp1NWxmQ0E?oc=5)
 
@@ -110,6 +120,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
+
+2026-12-08 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
+
+---
+
 ### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">고혈압</span>
@@ -132,9 +152,9 @@ last_modified_at: 2026-12-08
 
 ### [“당뇨병 많아진 이유”… 의사는 ‘밥 먹고 한 행동’을 원인으로 지목](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
 
-2026-12-07 <span class="news-indication-tag">당뇨병</span>
+2026-12-07 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈압</span>
 
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증; “혈압” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
 
@@ -197,6 +217,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
+
+---
+
+### [식사 30분 전 채소 착즙주스, 식후 혈당 상승 억제 효과 확인](https://news.google.com/rss/articles/CBMiREFVX3lxTE5qVEdIVWVFZm5yNFNHQ1hQZkNXTTl6SnIyYklGSGRnTDdEdXBnTWZqR0dDc0Q0Y0NpS2VhRlNNNzdYeEVm?oc=5)
+
+2026-12-07 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5qVEdIVWVFZm5yNFNHQ1hQZkNXTTl6SnIyYklGSGRnTDdEdXBnTWZqR0dDc0Q0Y0NpS2VhRlNNNzdYeEVm?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GQldFYzNTaTRzeUE3T2Y3ZU9ibEJxTHlaRkc3a3IydGVDSE04ZUZOX3dUV1VYaUMwZzZqeXZIbkg4WG1GY3N1SFh1cnJBVGJfY0JnaWZuWVdyUdIBX0FVX3lxTE9hd0lwUUZreDcxMnA3UjBFQ0xybXNhejFkYWJOS1lPUG5kcl8wQWtWS3ZpQkh2eWRaTVcyMm9fY2ZNTV9GVjRiWUFhOFEtY2cyQ2RjTUtQY3hPTkFBUmhB?oc=5)
-
----
-
-### [0칼로리 음료…당뇨병·뇌건강 경고등](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FMjVIaG5yZmJDcGs3aWU2Y1hJMFdUQnQ2dW5uNUpMSi1FYll2RVkxUXAzRDhseTBmdTlzWEJsdHRMUTluVFIwRDhwV2g5bWdrZ0NlZ2tweHp0LWd4em5OOThfQkVVdWRFSzN6eWJR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [https://www.yonhapmidas.com/](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FMjVIaG5yZmJDcGs3aWU2Y1hJMFdUQnQ2dW5uNUpMSi1FYll2RVkxUXAzRDhseTBmdTlzWEJsdHRMUTluVFIwRDhwV2g5bWdrZ0NlZ2tweHp0LWd4em5OOThfQkVVdWRFSzN6eWJR?oc=5)
-
----
-
-### [[건강포커스] "임신 중 고혈압 겪은 여성, 이후 주요 심혈관 사건 위험 2배"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
-
-2026-12-02 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
-
----
-
-### ["2형 당뇨 환자, 저체중이면 비만보다 위장관암 사망 위험 커"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hSlUyM2RsYUs3ckxDWHJQaEVOZHl2d2FKZDJfVVB6eVVsZWpGQXhkUmxCdmJqVjgyOTBFTUtkcE5HUmk5alVaRVljMVBxbGJuSFhlYnBYSllBSGfSAWBBVV95cUxNelJzWkdxT2FLM3BrSUgtOHdDSVA1OGhEWGc2U1JUa3hkMk9UTzhQY04tR25NQzZobTRwb19OQ1YtSTNHU0l3WXhJYmxDenJzeUF6b2NEMVY2RnNTWmFPblY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hSlUyM2RsYUs3ckxDWHJQaEVOZHl2d2FKZDJfVVB6eVVsZWpGQXhkUmxCdmJqVjgyOTBFTUtkcE5HUmk5alVaRVljMVBxbGJuSFhlYnBYSllBSGfSAWBBVV95cUxNelJzWkdxT2FLM3BrSUgtOHdDSVA1OGhEWGc2U1JUa3hkMk9UTzhQY04tR25NQzZobTRwb19OQ1YtSTNHU0l3WXhJYmxDenJzeUF6b2NEMVY2RnNTWmFPblY?oc=5)
 
 ---
 

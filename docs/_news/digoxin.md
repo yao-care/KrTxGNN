@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Digoxin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Digoxin 관련 뉴스는 무엇인가요?">
-<strong>Digoxin</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Digoxin</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/digoxin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (40건)
+## 관련 뉴스 (43건)
 
 ### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
 
@@ -68,6 +68,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
+
+2026-12-08 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
+
+---
+
 ### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">고혈압</span>
@@ -75,6 +85,26 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
+
+---
+
+### [중증 천식약 효과 예측 임상연구 실시](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
+
+---
+
+### [“당뇨병 많아진 이유”… 의사는 ‘밥 먹고 한 행동’을 원인으로 지목](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
 
 ---
 

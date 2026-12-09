@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Doxofylline 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Doxofylline 관련 뉴스는 무엇인가요?">
-<strong>Doxofylline</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Doxofylline</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (40건)
+## 관련 뉴스 (41건)
 
 ### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
+
+---
+
+### [중증 천식약 효과 예측 임상연구 실시](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
 
 ---
 

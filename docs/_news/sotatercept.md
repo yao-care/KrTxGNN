@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sotatercept 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Sotatercept 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Sotatercept 관련 뉴스는 무엇인가요?">
-<strong>Sotatercept</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Sotatercept</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-08
 <li>약인성 골다공증 (drug-induced osteoporosis)</li>
 <li>당뇨병성 백내장 (diabetic cataract)</li>
 <li>HER2 양성 유방암 (HER2 positive breast carcinoma)</li>
-<li>transitional cell carcinoma</li>
+<li class="indication-matched">transitional cell carcinoma<span class="indication-tag">📰 요로상피암</span></li>
 <li>전립선 요도 요로상피암 (prostatic urethra urothelial carcinoma)</li>
 <li>kidney pelvis sarcomatoid transitional cell carcinoma</li>
 <li>infiltrating bladder urothelial carcinoma sarcomatoid variant</li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (27건)
 
 ### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
 
@@ -64,6 +64,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [코어바이오메디슨, 진행성 요로상피암 신약 미국 임상 승인](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ISnVWVTJyOGx5Wk0teVBmQXBFNERyb0FTV1l6cUxSbzJ4bzFWNGJQS09OTjVWUUNEbFhFX0VKQzhCUWNFQ2xsY0hHbi15bl9GSFhMTFBn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">요로상피암</span>
+
+<span class="news-basis">연결 근거: “요로상피암” → 예측 적응증 ‘transitional cell carcinoma’ (L5)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ISnVWVTJyOGx5Wk0teVBmQXBFNERyb0FTV1l6cUxSbzJ4bzFWNGJQS09OTjVWUUNEbFhFX0VKQzhCUWNFQ2xsY0hHbi15bl9GSFhMTFBn?oc=5)
+
+---
+
 ### [‘제24회 고혈압 주간 기념식 및 시민강좌’ 개최](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ1JnOWZiNGx2NXBoVkhEQkVEVWVYZDRlZmJqVVRlSzNTbFlWZS13eFFkcEFKOU5vY2ljQ1NXcmJ2cm1tUU8zOXZ5LUk3MTdpdnFLZ050a3pUT1BubWotbWhDSXIyVnc3V1E?oc=5)
 
 2026-12-08 <span class="news-indication-tag">고혈압</span>
@@ -74,6 +84,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
+
+2026-12-08 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
+
+---
+
 ### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">고혈압</span>
@@ -81,6 +101,26 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
+
+---
+
+### [말기 요로상피암·자궁경부암 신약 후보, 임상 3상서 효과 입증…허가 절차 착수](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MMFZmSlJqdHh4RjRwOU5JX1F0NDQ1eE5OT3VMTTUzMENHdTM3bFp5QUJ0ZV9wM0MxZU9TaWg4R0xNSHpiQ3ZEU1otbU5wOWJfTjhHWjRn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">암</span> <span class="news-indication-tag">요로상피암</span>
+
+<span class="news-basis">연결 근거: “요로상피암” → 예측 적응증 ‘transitional cell carcinoma’ (L5)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MMFZmSlJqdHh4RjRwOU5JX1F0NDQ1eE5OT3VMTTUzMENHdTM3bFp5QUJ0ZV9wM0MxZU9TaWg4R0xNSHpiQ3ZEU1otbU5wOWJfTjhHWjRn?oc=5)
+
+---
+
+### [“당뇨병 많아진 이유”… 의사는 ‘밥 먹고 한 행동’을 원인으로 지목](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
 
 ---
 
@@ -181,6 +221,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
+
+---
+
+### [임팩트 바이오테크 파델리포르핀 VTP, 요로상피암 임상 3상서 완전 관해 70% 달성… 2027년 하반기 FDA 허가 신청 추진](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QYmg5WmhudW5zeEdWWGxMSGQ2T2R5RHVLY096VVZNMWcwcmIzV3lIMXE0VDlrOGZZTXJLSTRZZXZUNUdGTDJNdkp2MGZac3pxZU9hNm53aG9fc01jNHAwR3VmT0cxN1U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">요로상피암</span>
+
+<span class="news-basis">연결 근거: “요로상피암” → 예측 적응증 ‘transitional cell carcinoma’ (L5)</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QYmg5WmhudW5zeEdWWGxMSGQ2T2R5RHVLY096VVZNMWcwcmIzV3lIMXE0VDlrOGZZTXJLSTRZZXZUNUdGTDJNdkp2MGZac3pxZU9hNm53aG9fc01jNHAwR3VmT0cxN1U?oc=5)
 
 ---
 

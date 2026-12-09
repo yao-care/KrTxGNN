@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Benralizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Benralizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Benralizumab 관련 뉴스는 무엇인가요?">
-<strong>Benralizumab</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Benralizumab</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [중증 천식약 효과 예측 임상연구 실시](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
+
+---
 
 ### [알미랄 아토피 피부염 후보물질 임상 2상 고무적](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1lZZy1pOG1xeGVGTU8yTzZPSEdsWUJoUmNTY1RHbERMMDR2RG1HOHFGbndDOEZVYVM0Uk1JUEh6enVhSk1kQXg0Um00MTVSU1g2b0o0V2ZDODhVNV9MZG1CVU04Ym5OVEM2MjBOR0NybXdCNHRiUGFsLWNtbnJwbmhOYk1lVG1LdVc3NjIxMFQwZHhsOGd4UmFXbmxOdw?oc=5)
 

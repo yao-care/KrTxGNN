@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clobazam 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Clobazam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Clobazam 관련 뉴스는 무엇인가요?">
-<strong>Clobazam</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Clobazam</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [방미심위 질환 불안감 자극한 홈쇼핑 4곳 주의 의결](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
+
+---
 
 ### [근육량 적은 남성, 하지불안증후군 위험 높아…국내 연구진 연관성 확인](https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVnNwZ3ljV0loQWJCVDQ2Qk51YTFYZnNkR3F2TkUwT1BpY3NqVldiRTF5T2VyZEp5SU9ZWmFHNTdFaHNyNEZwcml5ajN0dTRvX0RRR2tLMkFmZWxXWHVUamFWRHhvd1BKWXZwYlM3VnItcElmT0E?oc=5)
 

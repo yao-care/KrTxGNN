@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bromazepam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/bromazepam/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Bromazepam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Bromazepam 관련 뉴스는 무엇인가요?">
-<strong>Bromazepam</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Bromazepam</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/bromazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (6건)
+
+### [편두통 때문에 자퇴? ‘꾀병’ 오해받는 아이들의 ‘뇌 신호’ [건강한겨레]](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
+
+---
+
+### [방미심위 질환 불안감 자극한 홈쇼핑 4곳 주의 의결](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
+
+---
 
 ### [신경증 환자들을 위한 무대가 파리에 열립니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnQ5TmN1WlN0QmhBUjE1YUg1Vm96VkxZT2dYeUgtbE5wSmszd0ltNTVlRWpkNzVCZlltZHVzNFdiM0swRm9NZ0hxMTJtc3RtVG8wb0VtZUZ4ZklUUExnOG9XWDhxLU4zNk00eEJxMFpINUhfTHU1aVNoWU9xaVM2ckd5MDRkazd6N1JV?oc=5)
 

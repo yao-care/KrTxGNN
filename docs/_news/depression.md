@@ -3,9 +3,9 @@ layout: default
 title: "우울증 (depression) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "우울증 (depression) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 7개."
+description: "우울증 (depression) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="우울증 (depression) 관련 뉴스는 무엇인가요?">
-<strong>우울증 (depression)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 7개입니다.
+<strong>우울증 (depression)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,103 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (17건)
+
+### [[4th- Infra] 고령자 우울증 사각지대…자살 위험 조기 발견 체계 시급](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pM0pwX2g5NjVia2lQX0JaNnkwQlpjU1Btb3pRMG1DLW1KRUx4VTZNalVRZjJIYVhjVjlEdm1FRkdzQ2dmNThCQnIydTcwWHluZjFRUExYVTFrSWJpYkdSR3poVQ?oc=5)
+
+2026-12-09
+
+출처: [포쓰저널](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pM0pwX2g5NjVia2lQX0JaNnkwQlpjU1Btb3pRMG1DLW1KRUx4VTZNalVRZjJIYVhjVjlEdm1FRkdzQ2dmNThCQnIydTcwWHluZjFRUExYVTFrSWJpYkdSR3poVQ?oc=5)
+
+---
+
+### [이특 "일주일에 6일 촬영→행복하지 않아"…과거 우울증 고백 [MHN:픽]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kc2xrdWFRWmdiN0k0WGFIdm4xNDNzMy1pVFdLdFNYX1NGZGhmNmNLSlJ2V0N0MFl0NWp2ZFkyN09QQ21sa2ZNUU0tREZxcVZoRmNWOFpuVExLUUtlQ2NhbENOYw?oc=5)
+
+2026-12-09
+
+출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kc2xrdWFRWmdiN0k0WGFIdm4xNDNzMy1pVFdLdFNYX1NGZGhmNmNLSlJ2V0N0MFl0NWp2ZFkyN09QQ21sa2ZNUU0tREZxcVZoRmNWOFpuVExLUUtlQ2NhbENOYw?oc=5)
+
+---
+
+### [60세 이상 근감소증 있으면 우울증 위험 2배 높아져](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hR3lMNWdkTzY3YTNlR0g2WjcyZVRLWFp0V0g3LVlrVzBfMXI4M0tCLXJOVkxWcXBDNVBYUUJNa0NzbDBqUWt2RWdDVGE5ZFV1ZXpvTUk1a3ZqU3hlbkttdmxrSHc1Smh4?oc=5)
+
+2026-12-09
+
+출처: [내외방송](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hR3lMNWdkTzY3YTNlR0g2WjcyZVRLWFp0V0g3LVlrVzBfMXI4M0tCLXJOVkxWcXBDNVBYUUJNa0NzbDBqUWt2RWdDVGE5ZFV1ZXpvTUk1a3ZqU3hlbkttdmxrSHc1Smh4?oc=5)
+
+---
+
+### [한그루 "연기 공백에 우울증…다 버거워" [소셜in] - iMBC 연예](https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tSktOcVZ0VUxtTTdVa0pjbktlX1o1QnA2V3NQWWl3dHp6eGY1Q1pPdXRzZlFCRnFUSjVGZ1VKN3BxdjRNbjE2ZlJubjd4Unc?oc=5)
+
+2026-12-09
+
+출처: [iMBC 연예](https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tSktOcVZ0VUxtTTdVa0pjbktlX1o1QnA2V3NQWWl3dHp6eGY1Q1pPdXRzZlFCRnFUSjVGZ1VKN3BxdjRNbjE2ZlJubjd4Unc?oc=5)
+
+---
+
+### ['아침마당' 정현모 "子 정성인 떠난 후 우울증, 아들 꿈 위해 앨범 발매"](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxUktMcFZXVUVOYUt5dXp1ZllCV2JIQ25acEJfeFhhSERCNXUwV1lhSFNRcVV2QVMwOURzZ1A3enFHODh5N1RaRmNzOVJ4MGc?oc=5)
+
+2026-12-09
+
+출처: [조이뉴스24](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxUktMcFZXVUVOYUt5dXp1ZllCV2JIQ25acEJfeFhhSERCNXUwV1lhSFNRcVV2QVMwOURzZ1A3enFHODh5N1RaRmNzOVJ4MGc?oc=5)
+
+---
+
+### [‘투투’ 출신 김지훈 사망…"우울증 인한 자살 추정"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
+
+2026-12-08
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
+
+---
+
+### [간미연♥황바울, 결혼 8년차에 안타까운 소식 “공황장애·우울증 약 먹어”[핫피플]](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GSXNYYVFmZVgxQl9DdThLbnhCakhweF9DcEF4MDQwYWlWNXJRNkE0Z0dqaXdCVjV2SEFsMkYyWU5uTklPaEUwWVpUQlVDbWVqSHZJ?oc=5)
+
+2026-12-08
+
+출처: [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GSXNYYVFmZVgxQl9DdThLbnhCakhweF9DcEF4MDQwYWlWNXJRNkE0Z0dqaXdCVjV2SEFsMkYyWU5uTklPaEUwWVpUQlVDbWVqSHZJ?oc=5)
+
+---
+
+### [한그루, 이혼 후 잠깐 쉬는줄 알았는데..알고보니 공백기 우울증 "본업 벗어나"](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUW9VVjhQVlRyQVVFQlZWTUNyR0tRU3RPeVdCQVlocTQ2NXNrWGREYlJXSTNzemcxbjVCckVmOGdoZjdOQW1FelhIeFdOQ0l0YkVNNU1ZcDg4LWh2dDE2cFJQVUY5VHNoY3FvUlFtQnFUVEVrbTJBQUNQd3hRN3FWcW5rei0?oc=5)
+
+2026-12-08
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUW9VVjhQVlRyQVVFQlZWTUNyR0tRU3RPeVdCQVlocTQ2NXNrWGREYlJXSTNzemcxbjVCckVmOGdoZjdOQW1FelhIeFdOQ0l0YkVNNU1ZcDg4LWh2dDE2cFJQVUY5VHNoY3FvUlFtQnFUVEVrbTJBQUNQd3hRN3FWcW5rei0?oc=5)
+
+---
+
+### [싱글맘 한그루 우울증 고백 "갑자기 모든 게 버거워"](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWdIBeEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWQ?oc=5)
+
+2026-12-08
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWdIBeEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWQ?oc=5)
+
+---
+
+### [12화 우울증](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56QkpHX20xaUhsZ0NpTXcwY1VwUUVwMk1ybUJFMWgzc2REc1hEdk9qcVV3WWptM3diZlg1M0VJdEF3T1lZVTZta2NrWQ?oc=5)
+
+2026-12-08
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56QkpHX20xaUhsZ0NpTXcwY1VwUUVwMk1ybUJFMWgzc2REc1hEdk9qcVV3WWptM3diZlg1M0VJdEF3T1lZVTZta2NrWQ?oc=5)
+
+---
+
+### [BrainsWay, PTSD 증상 동반 우울증 치료에 Deep TMS FDA 허가 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMk4tc1EzQzlSZ1Y5ZnBqU2w1MEJyNGxtWWl4bjZpR3N0X09pcm9laHBJbXIwdS11aEFvd19COUo0S0VlMWtqSmZCazJHMUUxa0N5VU1TdW5TemNDaVJ5Q2xuNmNBTFBIZDNucW9QN1Q?oc=5)
+
+2026-12-07
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMk4tc1EzQzlSZ1Y5ZnBqU2w1MEJyNGxtWWl4bjZpR3N0X09pcm9laHBJbXIwdS11aEFvd19COUo0S0VlMWtqSmZCazJHMUUxa0N5VU1TdW5TemNDaVJ5Q2xuNmNBTFBIZDNucW9QN1Q?oc=5)
+
+---
+
+### [겨울만 되면 무기력·과수면…혹시 계절성 우울증?](https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZk1JLUQyTU1ZYUJoQjZaZndHcHA1d21JR0hhMHRoOU9lVkhPQnJkZmdqU2U4MFRRNzVSLUcyYkNYb29LN0lFYlJTYjVlaWZ3aDhlMjYtMEhHTTJlZGc3czJoSFNVYmRMTkI3eg?oc=5)
+
+2026-12-06
+
+출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZk1JLUQyTU1ZYUJoQjZaZndHcHA1d21JR0hhMHRoOU9lVkhPQnJkZmdqU2U4MFRRNzVSLUcyYkNYb29LN0lFYlJTYjVlaWZ3aDhlMjYtMEhHTTJlZGc3czJoSFNVYmRMTkI3eg?oc=5)
+
+---
 
 ### [[건강 돋보기] 식사 특히 아침 자주 거르면 우울증 위험 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
 

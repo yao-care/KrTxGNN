@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "신장질환 (kidney disease) 관련 뉴스"
+title: "신부전 (kidney disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장질환 (kidney disease) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 8개."
+description: "신부전 (kidney disease) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 8개."
 permalink: /news/kidney-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
-# 신장질환 (kidney disease) 관련 뉴스
+# 신부전 (kidney disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="신장질환 (kidney disease) 관련 뉴스는 무엇인가요?">
-<strong>신장질환 (kidney disease)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 8개입니다.
+<p class="key-answer" data-question="신부전 (kidney disease) 관련 뉴스는 무엇인가요?">
+<strong>신부전 (kidney disease)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘신장질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘신부전’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -34,13 +34,29 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (4건)
+
+### [내장지방 적으면 건강할까?⋯심부전·신부전 환자 살펴보니](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aRjUyUGkzTUVfQVM5MWxwX0g4cjViU3lRYk1mZ0s1V1dRNGpPcXphVGdGX2o5dFRkU1RpZ2RFRERTQQ?oc=5)
+
+2026-12-06
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aRjUyUGkzTUVfQVM5MWxwX0g4cjViU3lRYk1mZ0s1V1dRNGpPcXphVGdGX2o5dFRkU1RpZ2RFRERTQQ?oc=5)
+
+---
 
 ### [바이오젠, 피부 루푸스 임상 성과·신장질환 사업 확대 강조 - Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
 
 2026-12-03
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
+
+---
+
+### [기존 복부 CT 속 지방, 심부전·말기 신장질환과 연관…AI로 자동 분석](https://news.google.com/rss/articles/CBMibEFVX3lxTE0waDU2cEhYTlFRS1hjb0VkNURqVUxrbFBMYk1RSDBRN20ycWZUT1lJMzNVUXFiaHFFMW80VGVlUTF6M0xvaFlYLVhOTFpUOXFhenFBakpWV2E0bVVIamY4aEY4WVhJbEZpemtvcA?oc=5)
+
+2026-12-02
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE0waDU2cEhYTlFRS1hjb0VkNURqVUxrbFBMYk1RSDBRN20ycWZUT1lJMzNVUXFiaHFFMW80VGVlUTF6M0xvaFlYLVhOTFpUOXFhenFBakpWV2E0bVVIamY4aEY4WVhJbEZpemtvcA?oc=5)
 
 ---
 

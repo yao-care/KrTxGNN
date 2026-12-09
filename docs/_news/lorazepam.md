@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lorazepam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/lorazepam/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Lorazepam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Lorazepam 관련 뉴스는 무엇인가요?">
-<strong>Lorazepam</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Lorazepam</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/lorazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [방미심위 질환 불안감 자극한 홈쇼핑 4곳 주의 의결](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
+
+---
 
 ### [신경증 환자들을 위한 무대가 파리에 열립니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnQ5TmN1WlN0QmhBUjE1YUg1Vm96VkxZT2dYeUgtbE5wSmszd0ltNTVlRWpkNzVCZlltZHVzNFdiM0swRm9NZ0hxMTJtc3RtVG8wb0VtZUZ4ZklUUExnOG9XWDhxLU4zNk00eEJxMFpINUhfTHU1aVNoWU9xaVM2ckd5MDRkazd6N1JV?oc=5)
 

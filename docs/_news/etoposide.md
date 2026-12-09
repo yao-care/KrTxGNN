@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etoposide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/etoposide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Etoposide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Etoposide 관련 뉴스는 무엇인가요?">
-<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (11건)
+
+### [[AI 남동이] 증상 없는 반려견 방광암, 소변으로 '7.8개월' 먼저 포착](https://news.google.com/rss/articles/CBMic0FVX3lxTE02SlYtV2c3eU5KdXRMMUxzYmJuN1V3WFgtUVhtamRxVm9yY2JKencxZlFkd0lzNXJDQjRJLURQTDZ5bkpWVUdxaHlVZ0pNWTI4ZVlsVktMYmlHQXhzUDZ2N2xyZUM2VWtET3ZOVHkwUDloWlXSAXNBVV95cUxNNkpWLVdnN3lOSnV0TDFMc2JibjdVd1hYLVFYbWpkcVZvcmNiSnp3MWZRZHdJczVyQ0I0SS1EUEw2eW5KVlVHcWh5VWdKTVkyOGVZbFZLTGJpR0F4c1A2djdscmVDNlVrRE92TlR5MFA5aFpV?oc=5)
+
+2026-12-08 <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [남동뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE02SlYtV2c3eU5KdXRMMUxzYmJuN1V3WFgtUVhtamRxVm9yY2JKencxZlFkd0lzNXJDQjRJLURQTDZ5bkpWVUdxaHlVZ0pNWTI4ZVlsVktMYmlHQXhzUDZ2N2xyZUM2VWtET3ZOVHkwUDloWlXSAXNBVV95cUxNNkpWLVdnN3lOSnV0TDFMc2JibjdVd1hYLVFYbWpkcVZvcmNiSnp3MWZRZHdJczVyQ0I0SS1EUEw2eW5KVlVHcWh5VWdKTVkyOGVZbFZLTGJpR0F4c1A2djdscmVDNlVrRE92TlR5MFA5aFpV?oc=5)
+
+---
+
+### [소변 변이 검사 양성 개 30마리 중 29마리, 24개월 내 방광암 진단](https://news.google.com/rss/articles/CBMibkFVX3lxTE9KbjhkM1hUQ1hadXY0WEtSb3EwOGE5aTBlZ0hMWVZSMUtJOE0xWFVsSllfSGFGYmh0VTJ6MVl6WnBPUUpMVGEwekJGUTR2ZTZCdUE5VFoyak0xQWNiMzY5dGh4TGtUaVpRVTZoblZR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTE9KbjhkM1hUQ1hadXY0WEtSb3EwOGE5aTBlZ0hMWVZSMUtJOE0xWFVsSllfSGFGYmh0VTJ6MVl6WnBPUUpMVGEwekJGUTR2ZTZCdUE5VFoyak0xQWNiMzY5dGh4TGtUaVpRVTZoblZR?oc=5)
+
+---
 
 ### [소세포폐암 새 대안 될까…납-212 방사성의약품 안전성 확인](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTE1zaGRhT19BamFsQk03Qk9MS2lmajhNV2haTnpCUWZpQ3p2STNOS0dCYkp2anlhYlZ0bDZsOUtUWnlZUHRSQWdJU3lRMy1Bc2xJMzBGZzVWRW9GdkYwT3lxMXQ?oc=5)
 
@@ -121,6 +141,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
 
 출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNUxIYW9nV0VVNk5QMW12MTFnczVTZ3FGUXROd1JSWGNVckY3ekRhdTJPY0JKblZzZjY3dXhRQldObjVvd2pFa041ZVpMNUF3aVQwRGxDQXgza3RDcjZVMTM2Mi1IQmZ6?oc=5)
+
+---
+
+### [[단독] 지아이이노 'GI-101A', 방광암 2상서도 ORR 50% 재현…키트루다 불응 환자 종양 100% 소실도](https://news.google.com/rss/articles/CBMibEFVX3lxTE56a05yNzBWV3pEYm9Vb3lOejBXcHlwV2hMZzYxWTU1UUhoRmZfdFdWaEF2a3RrTks2MzJzdXk4cmpUN1VHa2xiS19iUGxsUl9aWWtid2xYQ21ZUkJIVnMwdm4zYkg1YTF1cUgwb9IBcEFVX3lxTE9mMzRlWHY5SjdxVHhGLVJLT0RnQzBuYmhURW1sUzN4QUxoVmJIOVF5OWcxWlJvZm1ZTlgyamtDWXE4bW9STjlBVGFyWktGVmw2TmZIQTdMV0U4YjJLSzNTSE9ISFR0ZG1WOUh6OFBxeEU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">종양</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE56a05yNzBWV3pEYm9Vb3lOejBXcHlwV2hMZzYxWTU1UUhoRmZfdFdWaEF2a3RrTks2MzJzdXk4cmpUN1VHa2xiS19iUGxsUl9aWWtid2xYQ21ZUkJIVnMwdm4zYkg1YTF1cUgwb9IBcEFVX3lxTE9mMzRlWHY5SjdxVHhGLVJLT0RnQzBuYmhURW1sUzN4QUxoVmJIOVF5OWcxWlJvZm1ZTlgyamtDWXE4bW9STjlBVGFyWktGVmw2TmZIQTdMV0U4YjJLSzNTSE9ISFR0ZG1WOUh6OFBxeEU?oc=5)
 
 ---
 

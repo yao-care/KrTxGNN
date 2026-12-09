@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clofarabine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Clofarabine 관련 뉴스
@@ -41,6 +41,36 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 관련 뉴스 (50건)
+
+### ['환자자기평가도구'가 젊은 유방암 환자 치료 완주 이끌어](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSTI1RkpZdHRLNll3NHVGRU1icndmMFo1UlFXc05QR3k0cHY2Q0tjUk5kd1BZM29zY0lwazVHNmhJNkZLNVlaMDVrcWxqNWxWSHEyZmx6aVBkZUhobDF4aU9CNGNkNEZBN2Fr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSTI1RkpZdHRLNll3NHVGRU1icndmMFo1UlFXc05QR3k0cHY2Q0tjUk5kd1BZM29zY0lwazVHNmhJNkZLNVlaMDVrcWxqNWxWSHEyZmx6aVBkZUhobDF4aU9CNGNkNEZBN2Fr?oc=5)
+
+---
+
+### [지방간, 간수치만으로 안심할 수 없다…혈액 속 적혈구가 보내는 위험 신호](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTFxMm0tZDhoSTNrTzhLcUZqaG9ja0o0Y01Zbkdjb0lmRnNTbjY4RWFWdS05WUVod1BlZlNkUUlLWnZqSTNLS1cxNWhtTDI5S0lkTXZfemtCbDZUdFJxTFNiZ3M2U09GeWZTX1UxMjFyaDRHMmFpVk1qRWJKRVpfQ1MtOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTFxMm0tZDhoSTNrTzhLcUZqaG9ja0o0Y01Zbkdjb0lmRnNTbjY4RWFWdS05WUVod1BlZlNkUUlLWnZqSTNLS1cxNWhtTDI5S0lkTXZfemtCbDZUdFJxTFNiZ3M2U09GeWZTX1UxMjFyaDRHMmFpVk1qRWJKRVpfQ1MtOA?oc=5)
+
+---
+
+### [클로드 AI, ‘암호’ 수학문제 못풀게 막는다…왜?](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XdGV6NjFtVzFudEowTmppMDI0cHRfSEh5OGV5Z3pWTGc3WnlWa1FXVWdKeS1RRmVONHRWQXdFX2RPdFlKZ3ZCNTdiZW1OWF8zZUYyc1FsaVg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
+
+출처: [국민일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XdGV6NjFtVzFudEowTmppMDI0cHRfSEh5OGV5Z3pWTGc3WnlWa1FXVWdKeS1RRmVONHRWQXdFX2RPdFlKZ3ZCNTdiZW1OWF8zZUYyc1FsaVg?oc=5)
+
+---
 
 ### [“이상한 냄새 나” 호소하던 여성, 콧속에 암 있었다](https://news.google.com/rss/articles/CBMif0FVX3lxTE9TMGlkckhsOGZzWlNENmw5UGxJQjlCVmwzbkY1a3oyaC1YNjU1enMtdm5HdV9lY01iekJsYkhzVXMtbHNxZFA1a1kxODc2THBZaG5majFWZlNJdW00eDk0Wk5iUUdCc3luOUR5c0lLSUFidlJJSkpmUFZyTi1ETjQ?oc=5)
 
@@ -139,6 +169,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUHhFallRVlZfUmI4YXlJT1Q1azNMODBpNDRlQTJnMWpuTi1YeEd2S3NmaDUxLVh5b2Z5aEpiRkRFdFpGbzZBbjVTRktsVlVMTmloVmUwa1XSAVRBVV95cUxNeDk4c1BQOGZVTlJacDFsdkxqUV82VXdjaXFkaW1wS28zbFhyNkJLMDA1cXpMMjZWTnlwdWlPclpGUkVSa25nNUNSaEw2cFZrZUh4RGY?oc=5)
+
+---
+
+### [말기 요로상피암·자궁경부암 신약 후보, 임상 3상서 효과 입증…허가 절차 착수](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MMFZmSlJqdHh4RjRwOU5JX1F0NDQ1eE5OT3VMTTUzMENHdTM3bFp5QUJ0ZV9wM0MxZU9TaWg4R0xNSHpiQ3ZEU1otbU5wOWJfTjhHWjRn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">암</span> <span class="news-indication-tag">요로상피암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MMFZmSlJqdHh4RjRwOU5JX1F0NDQ1eE5OT3VMTTUzMENHdTM3bFp5QUJ0ZV9wM0MxZU9TaWg4R0xNSHpiQ3ZEU1otbU5wOWJfTjhHWjRn?oc=5)
 
 ---
 
@@ -269,6 +309,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
 
 출처: [울산제일일보](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iVTZrdUlxSWxRenZOaVpfZUI4d1d4UHRGOHFqRkZ0RmE3T2lLbVJvQnllNUdiNkZjSjNvV2tYUmVKTDNQdzhqaXktRFlQZXlueGxTMWlLOTN0bXgzNncxcjVLbkVKUQ?oc=5)
+
+---
+
+### [운암한국병원, “시설 확장·AI 활용, 환자중심 진료 실현”](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXVUp6bXh5UnhxWHdYT0Y3Ny1zbl92VmNsU05mRk5leWVBdzJEbGQyNDg3UEFhaE5QODA1LU1aSEs5MEFRMUZiNlZFUnhGTzBlRDl3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
+
+출처: [무등일보](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXVUp6bXh5UnhxWHdYT0Y3Ny1zbl92VmNsU05mRk5leWVBdzJEbGQyNDg3UEFhaE5QODA1LU1aSEs5MEFRMUZiNlZFUnhGTzBlRDl3?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
 
 출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdml3RE1PYkRKMXJYaHdHRWo5TjdHRDlsbFNfX0p6ckpZb1dWQ0QtUGxSMHg2SlJfMUtXVXVnVzNtZXJHdXZ1ZHB5dG8xOVlKR0VxNDhEdlFJOFY2WkhfUVg5bVhHVzFCLVE?oc=5)
-
----
-
-### [젊은 암 환자 폭증한 이유…"암 키우는 최악의 행동은"](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PVjk0b01ZSU12ZklQSWZDbERUazJTTUNJUVYyZnNydlpWY1ozTl80MlA1eFRkMEdJMHVkamltSXB0QmRZUHdqODdfTQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
-
-출처: [아이뉴스24](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PVjk0b01ZSU12ZklQSWZDbERUazJTTUNJUVYyZnNydlpWY1ozTl80MlA1eFRkMEdJMHVkamltSXB0QmRZUHdqODdfTQ?oc=5)
-
----
-
-### [[메디컬 인사이트 164회] '폐암'의 다양한 원인과 최신 치료법](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yZW1tYVhRS0wxUl9LNjM1bV92bS0xbFNEZDVmM3hXZ1NaaDNaWDBGNnhVYll4dmxJR0xhTUo5dWxFU2t4NnQxWU1RUVBVRmdtZzFBaXVuSU9uM09TaUE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
-
-출처: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yZW1tYVhRS0wxUl9LNjM1bV92bS0xbFNEZDVmM3hXZ1NaaDNaWDBGNnhVYll4dmxJR0xhTUo5dWxFU2t4NnQxWU1RUVBVRmdtZzFBaXVuSU9uM09TaUE?oc=5)
-
----
-
-### [집안일 하다 ‘삐끗’ 53세男⋯엉덩이 아파 ‘항생제’ 먹었는데, 암이라고?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5fX0lORE5BTmJEOTNtTmhtbHBuZzE5WExQZDM5SmNkdlRJNjBHRWN4NUFISnNfaE5UOFdRYTdUSEYwQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5fX0lORE5BTmJEOTNtTmhtbHBuZzE5WExQZDM5SmNkdlRJNjBHRWN4NUFISnNfaE5UOFdRYTdUSEYwQQ?oc=5)
-
----
-
-### [창문 닫고 에어컨 틀었더니 라돈이 문제…폐암 외에 다른 암까지 걱정 - 강찬수의 에코파일](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IRzdpZzhXYnBOTGVvX1JKOU1weG0yWU16WExUa3NmMnoySFg5N0VKTjZ0cFg4MEpZZnJ0cWxIMVBkSDE0TF9pOW1GZ1VJSTJlMFVpdTRJekNVd1U?oc=5)
-
-2026-12-04 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
-
-출처: [강찬수의 에코파일](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IRzdpZzhXYnBOTGVvX1JKOU1weG0yWU16WExUa3NmMnoySFg5N0VKTjZ0cFg4MEpZZnJ0cWxIMVBkSDE0TF9pOW1GZ1VJSTJlMFVpdTRJekNVd1U?oc=5)
-
----
-
-### ['항암 효과' 말 믿고 살구씨 먹은 20대 남성…청산 중독으로 사망, 왜?](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SY2hOdk9Md3Y2STNnZ3dvdzgtcFZZS1Vmc0pweFRsaUVHaUdtUW5BazRuMUpDeEhUcW1pZHh1VTcxcmR1NlJjcWRzWXBaUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">항암</span>
-
-<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2), 예측 적응증 ‘신경모세포종 (neuroblastoma)’ (L4)</span>
-
-출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SY2hOdk9Md3Y2STNnZ3dvdzgtcFZZS1Vmc0pweFRsaUVHaUdtUW5BazRuMUpDeEhUcW1pZHh1VTcxcmR1NlJjcWRzWXBaUQ?oc=5)
 
 ---
 

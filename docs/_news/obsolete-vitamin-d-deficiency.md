@@ -3,9 +3,9 @@ layout: default
 title: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 2개."
+description: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 2개."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # 비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
-<strong>비타민 D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 2개입니다.
+<strong>비타민 D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [겨울철 소아청소년 ‘비타민D 결핍’ 주의…“햇빛·식단으로 챙기세요”](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVS254azlPcEV3U3IwZVpRQ1QyY3lTbWZjU2cxcFQtYU5Ta3ViYy1CeVZlRnlHaVpXZi01RkNFVHFGeGZURzltM0tQZloxUQ?oc=5)
+
+2026-12-08
+
+출처: [www.dt.co.kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVS254azlPcEV3U3IwZVpRQ1QyY3lTbWZjU2cxcFQtYU5Ta3ViYy1CeVZlRnlHaVpXZi01RkNFVHFGeGZURzltM0tQZloxUQ?oc=5)
+
+---
 
 ### [겨울철 비타민 D 검사, 누구에게 필요할까 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FODFVTGpQeXdKUUJwbDRnc0dmakd3U0RIWmJHS3pneE1tdFRleXJnMXpTa2JfSUpBdFlZUEkwUU90TTFiY3ZPT0E1RjJhdlNILVFZM1ZMdl9rQlFJZGx2WklnUUROdGVOSzVpa1JR?oc=5)
 
