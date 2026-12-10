@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Captopril 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/captopril/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Captopril 관련 뉴스
@@ -459,9 +459,9 @@ last_modified_at: 2026-12-09
 
 ### [“간식 줄이고 한 걸음 더 걸어라… 10년 뒤 뇌 건강 달라진다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
 
-2026-12-03 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
+2026-12-03 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">혈당</span>
 
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증; “혈압” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
 

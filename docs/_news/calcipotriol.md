@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Calcipotriol 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Calcipotriol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Calcipotriol 관련 뉴스는 무엇인가요?">
-<strong>Calcipotriol</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Calcipotriol</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-05
 <li>외음부 역전모낭각화증 (vulvar inverted follicular keratosis)</li>
 <li>외음질염 (vulvovaginitis)</li>
 <li>vulvitis</li>
-<li>vulvar neoplasm</li>
+<li class="indication-matched">vulvar neoplasm<span class="indication-tag">📰 외음부암</span></li>
 <li>ulceration of vulva</li>
 <li>vulvar squamous neoplasm</li>
 <li>폐경 후 위축성 질염 (postmenopausal atrophic vaginitis)</li>
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (12건)
+
+### [염증성 피부질환 각종 신약 유망](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZM3FoTHAyWW9fV2NVV0V3aklZZlVQblV4Z3o0V3M0bC1hdFR4U3RPQzhybHU5VlNpeXpxZWZLUmNEelhzckpZcHhveDdlVjB4dURwblZzZ3dWZWtzTkdISE9zSnBDcEE0YlE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">피부질환</span>
+
+<span class="news-basis">연결 근거: “피부질환” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZM3FoTHAyWW9fV2NVV0V3aklZZlVQblV4Z3o0V3M0bC1hdFR4U3RPQzhybHU5VlNpeXpxZWZLUmNEelhzckpZcHhveDdlVjB4dURwblZzZ3dWZWtzTkdISE9zSnBDcEE0YlE?oc=5)
+
+---
+
+### [“헤르페스인 줄 알았는데 외음부암”… 30대 여성, 항문암 진단도](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3Q3diN1Q1NGdYNFljRFBqU0xZVEs2MTZEdFUyTXRhY1JieWxaU25UYVZCeVNpNjNySXZoNUVpdEVldUVzV2l5VFpPYk8xOUw1bHJZRURZWkNZNmVzeW9BajRyYk1sZmFCZVZGcDhZT2pyVzdkcTBIREFyS3Bicm8?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span> <span class="news-indication-tag">외음부암</span>
+
+<span class="news-basis">연결 근거: “외음부암” → 예측 적응증 ‘vulvar neoplasm’ (L5)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3Q3diN1Q1NGdYNFljRFBqU0xZVEs2MTZEdFUyTXRhY1JieWxaU25UYVZCeVNpNjNySXZoNUVpdEVldUVzV2l5VFpPYk8xOUw1bHJZRURZWkNZNmVzeW9BajRyYk1sZmFCZVZGcDhZT2pyVzdkcTBIREFyS3Bicm8?oc=5)
+
+---
 
 ### [검버섯](https://news.google.com/rss/articles/CBMiTEFVX3lxTE11RGEyVDVMQmt2dGhpZFVMSkF1ME5HcUoxblpLVDhMMGpZeGR3NmpDR2RKTWdMTnd4eTBnRXRNYTNSd1M1OHd1eDlFd0Y?oc=5)
 

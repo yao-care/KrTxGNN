@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rifampicin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Rifampicin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Rifampicin 관련 뉴스는 무엇인가요?">
-<strong>Rifampicin</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Rifampicin</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (21건)
+
+### [[건강라이프] 피지ㆍ염증ㆍ흉터까지…여드름 치료, 타이밍이 중요해](https://news.google.com/rss/articles/CBMickFVX3lxTE0xRER0bXBKbVZQWmhUNmFCNWNqLXBFaFlTbFpaTkZud0p1S3JSY0FzQ2ZXZVdXQ3VRa0stUHg2TVlMRXBmaUI0Q1plNFN3TTV4dlI1RXp6RnVsQkNOWFhRRnlnR2tIUnM2Ym82S1JKbUgtZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [골프타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTE0xRER0bXBKbVZQWmhUNmFCNWNqLXBFaFlTbFpaTkZud0p1S3JSY0FzQ2ZXZVdXQ3VRa0stUHg2TVlMRXBmaUI0Q1plNFN3TTV4dlI1RXp6RnVsQkNOWFhRRnlnR2tIUnM2Ym82S1JKbUgtZw?oc=5)
+
+---
+
+### [여드름 패인 흉터, 피부 아래 섬유성 유착이 치료 방향 좌우](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XejF4OXlDWHNjeFJrbjNZcDVYVWM3d1Q2b1dtbkNzbEJkbUdzV0VpX3hZQVNwTkk4eFNYNUdFNTZRYktJcnIyZW9DanNfaVBxUDl2WjRENWxzOEZMdFJjOE9KdmktR0lVeUEzcHNFMA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XejF4OXlDWHNjeFJrbjNZcDVYVWM3d1Q2b1dtbkNzbEJkbUdzV0VpX3hZQVNwTkk4eFNYNUdFNTZRYktJcnIyZW9DanNfaVBxUDl2WjRENWxzOEZMdFJjOE9KdmktR0lVeUEzcHNFMA?oc=5)
+
+---
 
 ### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
 

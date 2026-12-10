@@ -3,9 +3,9 @@ layout: default
 title: "비염 (rhinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비염 (rhinitis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 8개."
+description: "비염 (rhinitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 8개."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # 비염 (rhinitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="비염 (rhinitis) 관련 뉴스는 무엇인가요?">
-<strong>비염 (rhinitis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 8개입니다.
+<strong>비염 (rhinitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,21 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
 
 ### [“콧물·재채기, 이중흡연이 키운다?”… 겨울철 알레르기 비염 원인과 한방 관리법](https://news.google.com/rss/articles/CBMid0FVX3lxTE1WbmFKNDkwaWtuZnZXc0pVMklOZTdNV2xxbmVYMUdFLVVsdmRMeTl3TjM5Z3U0MHU3VFhIS1RGaFgzTDhUb0hVbXczcFZhTFV3WkU5SVVxTHdXRTZQM2JDSUdHQ2pHLW8zRnBRalc4WmhkMk5saFcw?oc=5)
 
 2026-12-03
 
 출처: [로이슈](https://news.google.com/rss/articles/CBMid0FVX3lxTE1WbmFKNDkwaWtuZnZXc0pVMklOZTdNV2xxbmVYMUdFLVVsdmRMeTl3TjM5Z3U0MHU3VFhIS1RGaFgzTDhUb0hVbXczcFZhTFV3WkU5SVVxTHdXRTZQM2JDSUdHQ2pHLW8zRnBRalc4WmhkMk5saFcw?oc=5)
+
+---
+
+### [일반 담배·전자담배 병행 흡연…알레르기 비염 진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
+
+2026-12-03
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
 
 ---
 

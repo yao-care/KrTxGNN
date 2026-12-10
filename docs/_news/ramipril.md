@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Ramipril 관련 뉴스
@@ -402,16 +402,6 @@ last_modified_at: 2026-12-09
 
 ---
 
-### [“간식 줄이고 한 걸음 더 걸어라… 10년 뒤 뇌 건강 달라진다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
-
----
-
 ### [보행 곤란, 배뇨 장애: 위험한 척수 혈관 질환이 발견되었습니다.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNRm93TUVEYVViRm9FUjBoUmJsTG5UejNuSEhYMzVobTNSaDZieW43WnFrbzlORHc2R3hWUU93SmduWkw3UWdYM0o3YzE4ZWdlU0RtVDg4RE5PaDI1dXh1VWVFdW9ZRXNVc2RXYWVjbTRVOThydzdFbTV5eEZKdmhuMmZGb0gxNWxKR2t4a0tNVENmeFdZUUJubmF3eEVCQWVfQ1lXT2hn?oc=5)
 
 2026-12-03 <span class="news-indication-tag">혈관 질환</span>
@@ -539,6 +529,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcUp3elZxZ1htZHktN1FhYmlEaUhINEdnSkdKM2U3V0o2SVE4cDI4Qm5MYWJjb3VzR041NlIxYnRnSGhtYTM3UWd2dS1tTTFDUGEzWG1HNE1SeXh0bVVNc3VRRjZvUWR5OHJmUi16RWhPV29YUDNqRlJ1RGZzcXlLZ2o0UDFVTTZkRjM3Z3JxRUY1WE1heXZQdlZXUkFjR3J1YjRrM2V2Y01WN0VsLUZOZnFoX0pMWVZ3ZHhSYk90YWFpbHZlc1lRY0VKMDREbGNM?oc=5)
+
+---
+
+### [“뇌졸중 위험 오른다”… 내과 의사가 경고한 ‘정제 탄수화물’ 식품](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
+
+2026-11-26 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Teriparatide 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Teriparatide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Teriparatide 관련 뉴스는 무엇인가요?">
-<strong>Teriparatide</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Teriparatide</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,17 +41,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
-
-### [“잘 먹고 운동도 하는데 뼈가 약하다”… 골절 위험 높이는 약 5가지](https://news.google.com/rss/articles/CBMif0FVX3lxTE9aRE1EOFRHLTVoR1BLallHMFJqblVKbWFBT2xMVW1RZUpwUm84TTNNOVd3UHRwSFNGLVItb0p1RWxOS2g4aE9YLXEyazdnMUIyRHdERWV6enN6ZWI3ZFptY29keFR4dXk1ZlJfenAzeFlhYldSY2luTllSc3QxM1k?oc=5)
-
-2026-12-06 <span class="news-indication-tag">골다공증</span>
-
-<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9aRE1EOFRHLTVoR1BLallHMFJqblVKbWFBT2xMVW1RZUpwUm84TTNNOVd3UHRwSFNGLVItb0p1RWxOS2g4aE9YLXEyazdnMUIyRHdERWV6enN6ZWI3ZFptY29keFR4dXk1ZlJfenAzeFlhYldSY2luTllSc3QxM1k?oc=5)
-
----
+## 관련 뉴스 (4건)
 
 ### [척추 골밀도 낮을수록 뇌 백질 손상 빨라진다—존스홉킨스대 6년 추적 연구](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2d1I3dW5zbjA4bTBuOWh1VUJwZUNCcFM2WmJZMkNjbHBOb3lvank5VVFXbms1cUhad0hNZzh4MGRYUzVkQzFFUzIwcS1kZW4wbDhZ?oc=5)
 

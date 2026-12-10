@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Ibuprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Ibuprofen 관련 뉴스는 무엇인가요?">
-<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (26건)
 
 ### [해열제에도 고열이 지속되면 독감일까요?](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVl9GdWJSWllzQVhNTnpQRUp2N0d2Tmg0bXhIMm1WRlNORXFHT1NrRU5LdHZGTU54dk9YcHZ0cTdVRy1LQ2k2cU1qLUl3d0tIVzZ4cDBRQV8zd2t2M1Z4ZVZtREQ3b0RqSGlQaFYtMXp4cjdnY05J?oc=5)
 
@@ -208,6 +208,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [로이슈](https://news.google.com/rss/articles/CBMid0FVX3lxTE1WbmFKNDkwaWtuZnZXc0pVMklOZTdNV2xxbmVYMUdFLVVsdmRMeTl3TjM5Z3U0MHU3VFhIS1RGaFgzTDhUb0hVbXczcFZhTFV3WkU5SVVxTHdXRTZQM2JDSUdHQ2pHLW8zRnBRalc4WmhkMk5saFcw?oc=5)
+
+---
+
+### [일반 담배·전자담배 병행 흡연…알레르기 비염 진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">비염</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
 
 ---
 

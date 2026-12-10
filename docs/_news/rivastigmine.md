@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rivastigmine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Rivastigmine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Rivastigmine 관련 뉴스는 무엇인가요?">
-<strong>Rivastigmine</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Rivastigmine</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (49건)
+## 관련 뉴스 (50건)
+
+### [신장 손상과 뇌 신경세포 변화의 연관 가능성 제시](https://news.google.com/rss/articles/CBMigANBVV95cUxPYUNUc1Utd2pMQXBzOW1qTFg0SHBYN2NQYVJPVDR0V1N3d2lWLU53RXhmemNrcjNMOEdVWDZKcEp1cWFrMHFqeUhaYXN0NGQzMVExWUNBbENSZWJEQnZXSjNiRzZUdDZTQjFTTjBLeWs0ZnZNU2tXWGVSMlBYMG93VFVUUzU2M0RLbWpNVGZKY1JLUTRaUVpNam40b2xtcFBfUG0zR3BpdEpnOUplZWdWUi1wR1BqekllNkN1OWI3dHlSQmlSdFQzTDJCS2V6MkI1NHU3V0ZjS2lmZGUxWjVFdGdXS0tkY1NjTG5FZ2szbk5pX1VwalZoSE90RUJ6NFlZOVVMaXRCcWVLZnBvb3c5QUFKQUxuRTNxampHWjBmVUVuMmZfUjdVLVBjSVlxcFMzUFVqeWRIWjNFOUtWbFZhYUtaR3c5VXNYcGJ1TVJGa3ZyQ2pZRmhQazNXSXdWYkR2R3o4X2JkMkdqY0VBZGRjYTRhaWIwNXhoeHNuWXpSM0U?oc=5)
+
+2026-12-09 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMigANBVV95cUxPYUNUc1Utd2pMQXBzOW1qTFg0SHBYN2NQYVJPVDR0V1N3d2lWLU53RXhmemNrcjNMOEdVWDZKcEp1cWFrMHFqeUhaYXN0NGQzMVExWUNBbENSZWJEQnZXSjNiRzZUdDZTQjFTTjBLeWs0ZnZNU2tXWGVSMlBYMG93VFVUUzU2M0RLbWpNVGZKY1JLUTRaUVpNam40b2xtcFBfUG0zR3BpdEpnOUplZWdWUi1wR1BqekllNkN1OWI3dHlSQmlSdFQzTDJCS2V6MkI1NHU3V0ZjS2lmZGUxWjVFdGdXS0tkY1NjTG5FZ2szbk5pX1VwalZoSE90RUJ6NFlZOVVMaXRCcWVLZnBvb3c5QUFKQUxuRTNxampHWjBmVUVuMmZfUjdVLVBjSVlxcFMzUFVqeWRIWjNFOUtWbFZhYUtaR3c5VXNYcGJ1TVJGa3ZyQ2pZRmhQazNXSXdWYkR2R3o4X2JkMkdqY0VBZGRjYTRhaWIwNXhoeHNuWXpSM0U?oc=5)
+
+---
 
 ### ["하루 2분 짧고 강한 신체활동, 치매 위험 낮춘다"](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVkozdGpXZVptcWwzWmZmWk8yUlBRcnpKVERLeFNNOE94bWRBZEtrZWN5UnZoYUNRaUI5dHBySzBlTnNEblB5V2dmbl81RE5JS05CTlQ5ZmNwYkQzSGNISU9kNGYyZmc?oc=5)
 
@@ -107,9 +117,9 @@ last_modified_at: 2026-12-09
 
 ### [[분당제생병원과 건강상식] 치매 조기 진단과 예방수칙 강조](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
 
-2026-12-07 <span class="news-indication-tag">알츠하이머</span>
+2026-12-07 <span class="news-indication-tag">치매</span>
 
-<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [경기신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
 
@@ -327,7 +337,7 @@ last_modified_at: 2026-12-09
 
 ### [“간식 줄이고 한 걸음 더 걸어라… 10년 뒤 뇌 건강 달라진다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
 
-2026-12-03 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
+2026-12-03 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">혈당</span>
 
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 

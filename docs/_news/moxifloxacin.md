@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Moxifloxacin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Moxifloxacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Moxifloxacin 관련 뉴스는 무엇인가요?">
-<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (20건)
+
+### [[ASH] AZ, 혈액암 신약 파이프라인 총출동…이중항체·CAR-T·ADC 임상 성과 공개](https://news.google.com/rss/articles/CBMibEFVX3lxTE91QnJfRmRPa0ZiR2FyS0Fiblh1b01NWU1KQnpUQVZ5ZlBtOFMzU3NObGc3UVdyTkJrLXp3bzJOSnEtYVdfZ3NseHE2dW1TeXRobTZwOXg5YWdLeVRoNWRCQmtxaFFPVkRFWjg4NdIBcEFVX3lxTE1LMFVFRms2SEZTakp4Tnp5eVVNSl9DbWwxX01pOUctblc4NGlYWnJoU3Jlai1oUXZPVUliM1BzMjRnMk1PNXlDS2NxaHhzOXc3aXF4WV9weW5lcEg4NEkyZ0QxYmhXbDR2REFXdk1vSVU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE91QnJfRmRPa0ZiR2FyS0Fiblh1b01NWU1KQnpUQVZ5ZlBtOFMzU3NObGc3UVdyTkJrLXp3bzJOSnEtYVdfZ3NseHE2dW1TeXRobTZwOXg5YWdLeVRoNWRCQmtxaFFPVkRFWjg4NdIBcEFVX3lxTE1LMFVFRms2SEZTakp4Tnp5eVVNSl9DbWwxX01pOUctblc4NGlYWnJoU3Jlai1oUXZPVUliM1BzMjRnMk1PNXlDS2NxaHhzOXc3aXF4WV9weW5lcEg4NEkyZ0QxYmhXbDR2REFXdk1vSVU?oc=5)
+
+---
+
+### [혈액암 새 격전장 'ASH 2026'…CAR-T·이중항체·유전자치료](https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUFBmVEFDSGFQMmNocFg4ZWprTmluMmJpNW0yVHVhR0RYcElEZUViXzRUVEZMRzBaSHNCVE0zWFFNa0FBaUZtQmlabnRIYWJZYUFOOS15eDBCYTRFM1BfRm9zaG1JZWVsbzJn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUFBmVEFDSGFQMmNocFg4ZWprTmluMmJpNW0yVHVhR0RYcElEZUViXzRUVEZMRzBaSHNCVE0zWFFNa0FBaUZtQmlabnRIYWJZYUFOOS15eDBCYTRFM1BfRm9zaG1JZWVsbzJn?oc=5)
+
+---
 
 ### [큐리언트 아드릭세티닙, 美 희귀 혈액암 임상기관 확대…앨라배마대 합류](https://news.google.com/rss/articles/CBMickFVX3lxTE50Rm9tT0V3ckVKTC1DTWpqYmlEQm16S295S1pabDlyVlR1eWxzTWhiTHJVdEFtNGpfRTh6N3Ryam9tUC1VdEhWaFVfMHJwRndmSzN6WUJWMFkyaHFvcFNHNnhRSXpsOWlaRHZSdGZQRk11UQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ebastine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Ebastine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Ebastine 관련 뉴스는 무엇인가요?">
-<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
 
 ### [알미랄 아토피 피부염 후보물질 임상 2상 고무적](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1lZZy1pOG1xeGVGTU8yTzZPSEdsWUJoUmNTY1RHbERMMDR2RG1HOHFGbndDOEZVYVM0Uk1JUEh6enVhSk1kQXg0Um00MTVSU1g2b0o0V2ZDODhVNV9MZG1CVU04Ym5OVEM2MjBOR0NybXdCNHRiUGFsLWNtbnJwbmhOYk1lVG1LdVc3NjIxMFQwZHhsOGd4UmFXbmxOdw?oc=5)
 
@@ -83,6 +83,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
+
+---
+
+### [일반 담배·전자담배 병행 흡연…알레르기 비염 진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">비염</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "우울증 (depression) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "우울증 (depression) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 7개."
+description: "우울증 (depression) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="우울증 (depression) 관련 뉴스는 무엇인가요?">
-<strong>우울증 (depression)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 7개입니다.
+<strong>우울증 (depression)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,31 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (21건)
+
+### [우울증 치료받는 여성, 임신하기 더 어려울까…난임환자 1만3101명 분석](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ck1FOEtyZ0xtbEtzSWMyb2VZQ054VFVDLVNoUC03R0t1cG16NlRmZHBiVDNSSWZ5T3VsVnVZWlNabGZpUE1iaFc1RVprRlBRUC1kUlFRYm41ay0yT2QtN3hndlQ?oc=5)
+
+2026-12-10
+
+출처: [용인신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ck1FOEtyZ0xtbEtzSWMyb2VZQ054VFVDLVNoUC03R0t1cG16NlRmZHBiVDNSSWZ5T3VsVnVZWlNabGZpUE1iaFc1RVprRlBRUC1kUlFRYm41ay0yT2QtN3hndlQ?oc=5)
+
+---
+
+### [여성 우울증 열쇠 '뇌 혈관세포'…'PDGF-BB' 지표 포착](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdVVlYlRnc1dhMFJVUms2NjVMeHI0bHBDUEYxQXpqX0F0azNxeXlSYUVnYzF6YTVQTTZjM2ZKRjFoNEtYMVRlRDY3RWs0SFFHeVFjMy01d1c3U3RqZVRsUGgtWU1EX1nSAWdBVV95cUxNbXVVZWJUZ3NXYTBSVVJrNjY1THhyNGxwQ1BGMUF6al9BdGszcXl5UmFFZ2MxemE1UE02YzNmSkYxaDRLWDFUZUQ2N0VrNEhRR3lRYzMtNXdXN1N0amVUbFBoLVlNRF9Z?oc=5)
+
+2026-12-09
+
+출처: [국민기자뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdVVlYlRnc1dhMFJVUms2NjVMeHI0bHBDUEYxQXpqX0F0azNxeXlSYUVnYzF6YTVQTTZjM2ZKRjFoNEtYMVRlRDY3RWs0SFFHeVFjMy01d1c3U3RqZVRsUGgtWU1EX1nSAWdBVV95cUxNbXVVZWJUZ3NXYTBSVVJrNjY1THhyNGxwQ1BGMUF6al9BdGszcXl5UmFFZ2MxemE1UE02YzNmSkYxaDRLWDFUZUQ2N0VrNEhRR3lRYzMtNXdXN1N0amVUbFBoLVlNRF9Z?oc=5)
+
+---
+
+### [생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TTnF0V3IxVFhjU0pGRnlqdG1WMUpMZWFqSE54Nm03dmIzM2I5YlRxMHVhakgzUkFmQURpdGpBVmlzRm14VWVzZ1N5Y3I2WVRBOWQzM2MxY2l0Qm4taXlERzJFYlFWclZfamJIaw?oc=5)
+
+2026-12-09
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TTnF0V3IxVFhjU0pGRnlqdG1WMUpMZWFqSE54Nm03dmIzM2I5YlRxMHVhakgzUkFmQURpdGpBVmlzRm14VWVzZ1N5Y3I2WVRBOWQzM2MxY2l0Qm4taXlERzJFYlFWclZfamJIaw?oc=5)
+
+---
 
 ### [[4th- Infra] 고령자 우울증 사각지대…자살 위험 조기 발견 체계 시급](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pM0pwX2g5NjVia2lQX0JaNnkwQlpjU1Btb3pRMG1DLW1KRUx4VTZNalVRZjJIYVhjVjlEdm1FRkdzQ2dmNThCQnIydTcwWHluZjFRUExYVTFrSWJpYkdSR3poVQ?oc=5)
 
@@ -146,6 +170,14 @@ last_modified_at: 2026-12-09
 2026-12-04
 
 출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
+
+---
+
+### [우울증의 원인은 뇌혈관에도 있을까…혈관주위세포에서 찾은 새로운 치료 가능성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UGhtOGRTQmk1UURUTDZwc0dPQUlVTFdzTGtuNE5maWs5UVJtTF9IRW5rQnVXMlpia3BDajVuZjN4UkNmTjdPUjY2WFhMbGk0UHpHNHc1X05EMzhyamdpMW9lTUxvQnQx?oc=5)
+
+2026-12-04
+
+출처: [시사프리즘](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UGhtOGRTQmk1UURUTDZwc0dPQUlVTFdzTGtuNE5maWs5UVJtTF9IRW5rQnVXMlpia3BDajVuZjN4UkNmTjdPUjY2WFhMbGk0UHpHNHc1X05EMzhyamdpMW9lTUxvQnQx?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "건선 (psoriasis) 관련 뉴스"
+title: "피부질환 (psoriasis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 11개."
+description: "피부질환 (psoriasis) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 11개."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
-# 건선 (psoriasis) 관련 뉴스
+# 피부질환 (psoriasis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="건선 (psoriasis) 관련 뉴스는 무엇인가요?">
-<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 11개입니다.
+<p class="key-answer" data-question="피부질환 (psoriasis) 관련 뉴스는 무엇인가요?">
+<strong>피부질환 (psoriasis)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘건선’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘피부질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [염증성 피부질환 각종 신약 유망](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZM3FoTHAyWW9fV2NVV0V3aklZZlVQblV4Z3o0V3M0bC1hdFR4U3RPQzhybHU5VlNpeXpxZWZLUmNEelhzckpZcHhveDdlVjB4dURwblZzZ3dWZWtzTkdISE9zSnBDcEE0YlE?oc=5)
+
+2026-12-10
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZM3FoTHAyWW9fV2NVV0V3aklZZlVQblV4Z3o0V3M0bC1hdFR4U3RPQzhybHU5VlNpeXpxZWZLUmNEelhzckpZcHhveDdlVjB4dURwblZzZ3dWZWtzTkdISE9zSnBDcEE0YlE?oc=5)
+
+---
 
 ### [건선 치료 후보 나노입자…코엔자임 Q10 피부 잔류량 최대 7.56배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pRHpJNE82akR0YV9iZmt1UnlkVkUtXy01bFFrQ3IyT3hhckNHcFFEQzZpUWVfQzhuaEs4NHhlaWpXRl9iUlMtVkhCTnRQb21DT0wxb3d0OTJjSDZlVE9XSHpSR0VnVFFOeHNHUA?oc=5)
 

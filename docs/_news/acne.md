@@ -3,9 +3,9 @@ layout: default
 title: "여드름 (acne) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "여드름 (acne) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 22개."
+description: "여드름 (acne) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 22개."
 permalink: /news/acne/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # 여드름 (acne) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="여드름 (acne) 관련 뉴스는 무엇인가요?">
-<strong>여드름 (acne)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 22개입니다.
+<strong>여드름 (acne)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 22개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -54,7 +54,23 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (11건)
+
+### [[건강라이프] 피지ㆍ염증ㆍ흉터까지…여드름 치료, 타이밍이 중요해](https://news.google.com/rss/articles/CBMickFVX3lxTE0xRER0bXBKbVZQWmhUNmFCNWNqLXBFaFlTbFpaTkZud0p1S3JSY0FzQ2ZXZVdXQ3VRa0stUHg2TVlMRXBmaUI0Q1plNFN3TTV4dlI1RXp6RnVsQkNOWFhRRnlnR2tIUnM2Ym82S1JKbUgtZw?oc=5)
+
+2026-12-10
+
+출처: [골프타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTE0xRER0bXBKbVZQWmhUNmFCNWNqLXBFaFlTbFpaTkZud0p1S3JSY0FzQ2ZXZVdXQ3VRa0stUHg2TVlMRXBmaUI0Q1plNFN3TTV4dlI1RXp6RnVsQkNOWFhRRnlnR2tIUnM2Ym82S1JKbUgtZw?oc=5)
+
+---
+
+### [여드름 패인 흉터, 피부 아래 섬유성 유착이 치료 방향 좌우](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XejF4OXlDWHNjeFJrbjNZcDVYVWM3d1Q2b1dtbkNzbEJkbUdzV0VpX3hZQVNwTkk4eFNYNUdFNTZRYktJcnIyZW9DanNfaVBxUDl2WjRENWxzOEZMdFJjOE9KdmktR0lVeUEzcHNFMA?oc=5)
+
+2026-12-09
+
+출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XejF4OXlDWHNjeFJrbjNZcDVYVWM3d1Q2b1dtbkNzbEJkbUdzV0VpX3hZQVNwTkk4eFNYNUdFNTZRYktJcnIyZW9DanNfaVBxUDl2WjRENWxzOEZMdFJjOE9KdmktR0lVeUEzcHNFMA?oc=5)
+
+---
 
 ### [[홍남수 피부]여드름, 나이에 맞는 맞춤치료가 답이다](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eEw3dExIMHFJT1lmak1jNWYtZ0FuOE9pdldiYnF3czE3Tk9lVFN3ZmxqR0hYOGxHdjJVSkNmeEFpNmtMYUtPMlBGb09yejVfWlJPSVM3MkVxNnU1aTJ1R3ZQRXB3S01pdUdBMmlR?oc=5)
 

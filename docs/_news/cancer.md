@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "암 (cancer) 관련 뉴스"
+title: "항암 (cancer) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "암 (cancer) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 18개."
+description: "항암 (cancer) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 18개."
 permalink: /news/cancer/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# 암 (cancer) 관련 뉴스
+# 항암 (cancer) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="암 (cancer) 관련 뉴스는 무엇인가요?">
-<strong>암 (cancer)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 18개입니다.
+<p class="key-answer" data-question="항암 (cancer) 관련 뉴스는 무엇인가요?">
+<strong>항암 (cancer)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 18개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘암’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘항암’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -47,6 +47,46 @@ last_modified_at: 2026-12-09
 
 ## 관련 뉴스 (50건)
 
+### [항암제 효과 높여주는 "비타민 D 유도체"](https://news.google.com/rss/articles/CBMiREFVX3lxTFBoSjk5eEdGandaVWZjXzN2dUtNbUtneldySU5IOFFxczlCSk0wbExPYW56TWx5UTVzTktEaG9hYzk4ZVlZ?oc=5)
+
+2026-12-10
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBoSjk5eEdGandaVWZjXzN2dUtNbUtneldySU5IOFFxczlCSk0wbExPYW56TWx5UTVzTktEaG9hYzk4ZVlZ?oc=5)
+
+---
+
+### [[ESMO IO 2026]루닛 AI로 대장암 분석…침습성 높을수록 면역세포 감소](https://news.google.com/rss/articles/CBMickFVX3lxTE5sNTNpb19RRG1penJ5TjNvOHdjNkUzeUpNZnlNNVZ3SnBYTEt1eXhELWtaeVlFLW1RWW9aMHMzSVRBMnZpRFJGcWw2OFRfM1VhWHcyYU9TcjRpN2lrVFl4SVF2ZkI4Y3JaSmFxXy11eDhxZw?oc=5)
+
+2026-12-10
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE5sNTNpb19RRG1penJ5TjNvOHdjNkUzeUpNZnlNNVZ3SnBYTEt1eXhELWtaeVlFLW1RWW9aMHMzSVRBMnZpRFJGcWw2OFRfM1VhWHcyYU9TcjRpN2lrVFl4SVF2ZkI4Y3JaSmFxXy11eDhxZw?oc=5)
+
+---
+
+### [“헤르페스인 줄 알았는데 외음부암”… 30대 여성, 항문암 진단도](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3Q3diN1Q1NGdYNFljRFBqU0xZVEs2MTZEdFUyTXRhY1JieWxaU25UYVZCeVNpNjNySXZoNUVpdEVldUVzV2l5VFpPYk8xOUw1bHJZRURZWkNZNmVzeW9BajRyYk1sZmFCZVZGcDhZT2pyVzdkcTBIREFyS3Bicm8?oc=5)
+
+2026-12-09
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3Q3diN1Q1NGdYNFljRFBqU0xZVEs2MTZEdFUyTXRhY1JieWxaU25UYVZCeVNpNjNySXZoNUVpdEVldUVzV2l5VFpPYk8xOUw1bHJZRURZWkNZNmVzeW9BajRyYk1sZmFCZVZGcDhZT2pyVzdkcTBIREFyS3Bicm8?oc=5)
+
+---
+
+### [50대 이상에선 대장암 줄었는데… 2040은 급증](https://news.google.com/rss/articles/CBMieEFVX3lxTE1kRlYyV3prekJNYjl2VmxfeV9HN3hkNDJmeUMyN1ZHeE1iOHRDR20welE2VURYakNDTl91YjRGM0tnSDBvSzBtTDhaWW5QRWhMNnBZemRCdi0tYnhUaUlveUJFQnNLaUZCbE9oOGNueFFER2tvWmFxaw?oc=5)
+
+2026-12-09
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTE1kRlYyV3prekJNYjl2VmxfeV9HN3hkNDJmeUMyN1ZHeE1iOHRDR20welE2VURYakNDTl91YjRGM0tnSDBvSzBtTDhaWW5QRWhMNnBZemRCdi0tYnhUaUlveUJFQnNLaUZCbE9oOGNueFFER2tvWmFxaw?oc=5)
+
+---
+
+### [치료 피해 ‘변신’하는 악성 뇌종양 세포…AI가 찾아낸 약점](https://news.google.com/rss/articles/CBMib0FVX3lxTFBwbEdZSkM4X0dUQmpHRFljbnp5RkV1YXJoT3ZhZDl6UjR5X2FYb0F5Q0lTQmRIakpCWUNXZDU0amdXZ25pMllHbGpXVVBsQzJiZG5xUVVNbEY0VGVVeEY2bjBDRC1jSE92aWV4SEd1TdIBZkFVX3lxTE1oY3R5ZHZ6UFU4REwzNTc2aGIzNHd3YWE1NENkeGpMUms2bXBSTnB0RDBielVReTh2bzdBTDlHQzNmYUpOdS1XQjE5WG9jMGJqclV0T0ZUNVNBZnhIamhhSjlKc251dw?oc=5)
+
+2026-12-09
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFBwbEdZSkM4X0dUQmpHRFljbnp5RkV1YXJoT3ZhZDl6UjR5X2FYb0F5Q0lTQmRIakpCWUNXZDU0amdXZ25pMllHbGpXVVBsQzJiZG5xUVVNbEY0VGVVeEY2bjBDRC1jSE92aWV4SEd1TdIBZkFVX3lxTE1oY3R5ZHZ6UFU4REwzNTc2aGIzNHd3YWE1NENkeGpMUms2bXBSTnB0RDBielVReTh2bzdBTDlHQzNmYUpOdS1XQjE5WG9jMGJqclV0T0ZUNVNBZnhIamhhSjlKc251dw?oc=5)
+
+---
+
 ### ['환자자기평가도구'가 젊은 유방암 환자 치료 완주 이끌어](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSTI1RkpZdHRLNll3NHVGRU1icndmMFo1UlFXc05QR3k0cHY2Q0tjUk5kd1BZM29zY0lwazVHNmhJNkZLNVlaMDVrcWxqNWxWSHEyZmx6aVBkZUhobDF4aU9CNGNkNEZBN2Fr?oc=5)
 
 2026-12-09
@@ -71,6 +111,14 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성](https://news.google.com/rss/articles/CBMiakFVX3lxTE9vNTVZd2c0ZmN5YW14RnB5TWhlb3dKbW5xeVFDOTdBSlNRYmNmZE9qVW4yOTdBajdMbE5hcUVaRUxOMnJBWERRMkdyZkplcHk3YjJiUVcxQ09hWjBrcWdYZzFRZXJtN003U0E?oc=5)
+
+2026-12-08
+
+출처: [AI타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE9vNTVZd2c0ZmN5YW14RnB5TWhlb3dKbW5xeVFDOTdBSlNRYmNmZE9qVW4yOTdBajdMbE5hcUVaRUxOMnJBWERRMkdyZkplcHk3YjJiUVcxQ09hWjBrcWdYZzFRZXJtN003U0E?oc=5)
+
+---
+
 ### [“이상한 냄새 나” 호소하던 여성, 콧속에 암 있었다](https://news.google.com/rss/articles/CBMif0FVX3lxTE9TMGlkckhsOGZzWlNENmw5UGxJQjlCVmwzbkY1a3oyaC1YNjU1enMtdm5HdV9lY01iekJsYkhzVXMtbHNxZFA1a1kxODc2THBZaG5majFWZlNJdW00eDk0Wk5iUUdCc3luOUR5c0lLSUFidlJJSkpmUFZyTi1ETjQ?oc=5)
 
 2026-12-08
@@ -84,6 +132,14 @@ last_modified_at: 2026-12-09
 2026-12-08
 
 출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QcXNNamlyaURaWldhYjlSbmI4RlVOaW9qTDQ0bi1ZQXdrbFFqcXRZaXZPQzg4Ulo3ZWZ1XzcwU0NXNmZneHdIRDNZLXM0c2NEbURiTDlVU1h4QmIweUxCaEFLbHZ5VlNKWUE?oc=5)
+
+---
+
+### ["1년내 암호체계 싹 바꿔야"… AI 해독에 美기업 패닉](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQWUlIenNmVE9KVUY1RnhOVnZPU0hRbmJWS0dLNW14UVpPYU5YYm1CbUZ2VkFMVlI4ZnREaG5uZ2JTM1lTaWk1NXlLenJTUEVBc3c?oc=5)
+
+2026-12-08
+
+출처: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQWUlIenNmVE9KVUY1RnhOVnZPU0hRbmJWS0dLNW14UVpPYU5YYm1CbUZ2VkFMVlI4ZnREaG5uZ2JTM1lTaWk1NXlLenJTUEVBc3c?oc=5)
 
 ---
 
@@ -388,62 +444,6 @@ last_modified_at: 2026-12-09
 2026-12-05
 
 출처: [캔서앤서](https://news.google.com/rss/articles/CBMicEFVX3lxTE5XanNlcFdMajBzVTdMNDhCRU1CU2hSbE5kbjF2LXZMcVR1bVJ2ZzhlMFc5Z1U4WTdSOEozLWVjUS1QSGFaVHBkTXZvXzY4Q04wUWIyUDN6akY1RmlVcjN5SnBUcWx0ckxxUU9qZHByWmk?oc=5)
-
----
-
-### [타그리소 병용, 폐암 5년 생존율 41%…단독요법 대비 14.1%p↑](https://news.google.com/rss/articles/CBMickFVX3lxTFB1dEJ4NHNwNGFPczhncG9rV2xDbmxwMXBtUm4weDM1eEZqdmEzS0RxY0xQSThORzhTTkNMRlJ4UWVjZUlaN0RNdDFuZExtQzBybWVaVGRyV0dUWTFabVBTOEVRZnVUdWlhcGpuSEpaSzRYQQ?oc=5)
-
-2026-12-04
-
-출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTFB1dEJ4NHNwNGFPczhncG9rV2xDbmxwMXBtUm4weDM1eEZqdmEzS0RxY0xQSThORzhTTkNMRlJ4UWVjZUlaN0RNdDFuZExtQzBybWVaVGRyV0dUWTFabVBTOEVRZnVUdWlhcGpuSEpaSzRYQQ?oc=5)
-
----
-
-### [비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVkxENENGRWI0bUh3aFI1UWNnY3FYZUstQS1QQW15TUd0dG9aXzJ3aDNadUdySjdOZnJDQTJxdENzeml6dUNKYWNCQlRITlQ3czU3WnNERVVRSWhnS0czSXlYTFNycklybEtYd2F2SUx5WDkzRUc3Wi1Rdw?oc=5)
-
-2026-12-04
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVkxENENGRWI0bUh3aFI1UWNnY3FYZUstQS1QQW15TUd0dG9aXzJ3aDNadUdySjdOZnJDQTJxdENzeml6dUNKYWNCQlRITlQ3czU3WnNERVVRSWhnS0czSXlYTFNycklybEtYd2F2SUx5WDkzRUc3Wi1Rdw?oc=5)
-
----
-
-### [비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]](https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5)
-
-2026-12-04
-
-출처: [www.twig24.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5)
-
----
-
-### [J&J, 방광 내 투여 '발베사' 3상서 항암화학요법 대비 우위 입증](https://news.google.com/rss/articles/CBMibEFVX3lxTE9QQ05uTGFQYy1Bd0xGX1psYXM2enI5eDVxSEZYTWVvbmdDZ2dVLXJKZG5SRWVGWUJnX0NLQ3V3c3VpT182QW1VNUJjS2pxVFJGa25Qak8zQURNejZtUC1RNlFrQU4wdXlIZUNSRQ?oc=5)
-
-2026-12-04
-
-출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE9QQ05uTGFQYy1Bd0xGX1psYXM2enI5eDVxSEZYTWVvbmdDZ2dVLXJKZG5SRWVGWUJnX0NLQ3V3c3VpT182QW1VNUJjS2pxVFJGa25Qak8zQURNejZtUC1RNlFrQU4wdXlIZUNSRQ?oc=5)
-
----
-
-### [전세계 첫 암백신 개발 성공...연구자 조지나 롱 교수 만나다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5OZm8wbXdxTExMeUFSOEI4THlHUGc4RjZzQnI0UlJJM3dmdWNzR2NhOWR3bjVsWWFfc0dVVDNEVXBCb2lRQUc4YjVhY3BfWmFqd1VYckpRMDN1SGFTOEs5Rkt1d0xvNGRKWW9Cdw?oc=5)
-
-2026-12-04
-
-출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE5OZm8wbXdxTExMeUFSOEI4THlHUGc4RjZzQnI0UlJJM3dmdWNzR2NhOWR3bjVsWWFfc0dVVDNEVXBCb2lRQUc4YjVhY3BfWmFqd1VYckpRMDN1SGFTOEs5Rkt1d0xvNGRKWW9Cdw?oc=5)
-
----
-
-### [‘디지털 금’이 녹는다… AI發 암호해독 공포](https://news.google.com/rss/articles/CBMidkFVX3lxTE1UdDNhZmZYRjZOaU1VUk84RWllX2FPRDYtQmwxQ3JmNHE5TGJEek9yZ2VpUjVsQng0Nml2NG80a2JBTmJjYjhuWE96MV9QQnJwM21ndzAxWHI1akkxRzh5Y3B2Z1JSQlpPb1pDS0J1Y0paa2FhNFHSAWZBVV95cUxQeHlOZ3lUVmxieWcySWJUNnZlcUxoNEYyYWoydC04cV9Oc2N4NEdKNFBCY0g4bk1ESEY3b09MWnJFZmhWZm1tRHVQQllWY1JZYWYtOG8ta2V0RUpqYmtnMGZBeG1TU3c?oc=5)
-
-2026-12-04
-
-출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE1UdDNhZmZYRjZOaU1VUk84RWllX2FPRDYtQmwxQ3JmNHE5TGJEek9yZ2VpUjVsQng0Nml2NG80a2JBTmJjYjhuWE96MV9QQnJwM21ndzAxWHI1akkxRzh5Y3B2Z1JSQlpPb1pDS0J1Y0paa2FhNFHSAWZBVV95cUxQeHlOZ3lUVmxieWcySWJUNnZlcUxoNEYyYWoydC04cV9Oc2N4NEdKNFBCY0g4bk1ESEY3b09MWnJFZmhWZm1tRHVQQllWY1JZYWYtOG8ta2V0RUpqYmtnMGZBeG1TU3c?oc=5)
-
----
-
-### [국립암센터, ‘KN510713’ 골육종·흑색종 임상 진입](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdml3RE1PYkRKMXJYaHdHRWo5TjdHRDlsbFNfX0p6ckpZb1dWQ0QtUGxSMHg2SlJfMUtXVXVnVzNtZXJHdXZ1ZHB5dG8xOVlKR0VxNDhEdlFJOFY2WkhfUVg5bVhHVzFCLVE?oc=5)
-
-2026-12-04
-
-출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdml3RE1PYkRKMXJYaHdHRWo5TjdHRDlsbFNfX0p6ckpZb1dWQ0QtUGxSMHg2SlJfMUtXVXVnVzNtZXJHdXZ1ZHB5dG8xOVlKR0VxNDhEdlFJOFY2WkhfUVg5bVhHVzFCLVE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "공황장애 (anxiety disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공황장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 4개."
+description: "공황장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 4개."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 공황장애 (anxiety disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="공황장애 (anxiety disorder) 관련 뉴스는 무엇인가요?">
-<strong>공황장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 4개입니다.
+<strong>공황장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [일산백병원, 5분간 뇌파·맥파 측정해 우울·공황장애 분류 연구](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wZFFKc2MzSHVPTXlwZ053TE5lMTRnOEdFenRmWGVLZ0JtX3o0czlQOUpWSTZHNGdvT3RkRTJabmNvaHFTcFhEZHdKUjVlMElWX25ZTVpNa2hfeVVOZkJFdUY0MHk?oc=5)
+
+2026-12-10
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wZFFKc2MzSHVPTXlwZ053TE5lMTRnOEdFenRmWGVLZ0JtX3o0czlQOUpWSTZHNGdvT3RkRTJabmNvaHFTcFhEZHdKUjVlMElWX25ZTVpNa2hfeVVOZkJFdUY0MHk?oc=5)
+
+---
 
 ### [간미연♥황바울, 결혼 8년차에 안타까운 소식 “공황장애·우울증 약 먹어”[핫피플]](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GSXNYYVFmZVgxQl9DdThLbnhCakhweF9DcEF4MDQwYWlWNXJRNkE0Z0dqaXdCVjV2SEFsMkYyWU5uTklPaEUwWVpUQlVDbWVqSHZJ?oc=5)
 
