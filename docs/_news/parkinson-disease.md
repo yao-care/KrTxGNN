@@ -3,7 +3,7 @@ layout: default
 title: "파킨슨병 (parkinson disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "파킨슨병 (parkinson disease) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 4개."
+description: "파킨슨병 (parkinson disease) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 4개."
 permalink: /news/parkinson-disease/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="파킨슨병 (parkinson disease) 관련 뉴스는 무엇인가요?">
-<strong>파킨슨병 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 4개입니다.
+<strong>파킨슨병 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [[제주, 제주인의 건강보고서 Ⅷ 건강다이어리] (178)파킨슨병의 올바른 이해와 치료](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13S21CcXFBRUNReXFEYzZMRm9la3dQSUdORU92TDJCdkVWTVc2X090U24tMkdZV004RzBTbS01RVRJQlNmTkVFOEM2bkZNWmJMU0ZHWnUxZHpXal9qY2ZLQm4wNUM3aDlo?oc=5)
+
+2026-12-10
+
+출처: [한라일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13S21CcXFBRUNReXFEYzZMRm9la3dQSUdORU92TDJCdkVWTVc2X090U24tMkdZV004RzBTbS01RVRJQlNmTkVFOEM2bkZNWmJMU0ZHWnUxZHpXal9qY2ZLQm4wNUM3aDlo?oc=5)
+
+---
 
 ### [신장 손상과 뇌 신경세포 변화의 연관 가능성 제시](https://news.google.com/rss/articles/CBMigANBVV95cUxPYUNUc1Utd2pMQXBzOW1qTFg0SHBYN2NQYVJPVDR0V1N3d2lWLU53RXhmemNrcjNMOEdVWDZKcEp1cWFrMHFqeUhaYXN0NGQzMVExWUNBbENSZWJEQnZXSjNiRzZUdDZTQjFTTjBLeWs0ZnZNU2tXWGVSMlBYMG93VFVUUzU2M0RLbWpNVGZKY1JLUTRaUVpNam40b2xtcFBfUG0zR3BpdEpnOUplZWdWUi1wR1BqekllNkN1OWI3dHlSQmlSdFQzTDJCS2V6MkI1NHU3V0ZjS2lmZGUxWjVFdGdXS0tkY1NjTG5FZ2szbk5pX1VwalZoSE90RUJ6NFlZOVVMaXRCcWVLZnBvb3c5QUFKQUxuRTNxampHWjBmVUVuMmZfUjdVLVBjSVlxcFMzUFVqeWRIWjNFOUtWbFZhYUtaR3c5VXNYcGJ1TVJGa3ZyQ2pZRmhQazNXSXdWYkR2R3o4X2JkMkdqY0VBZGRjYTRhaWIwNXhoeHNuWXpSM0U?oc=5)
 

@@ -43,6 +43,16 @@ last_modified_at: 2026-12-10
 
 ## 관련 뉴스 (50건)
 
+### [“기름진 맛 시원해지고, 식후혈당 잡는다” 케이윌이 라멘에 넣은 ‘식초’의 효과](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Bcm9kS1JhMDR1QmM5OFkteTFjRFFZYTEzc1k0UTBmVjZxaWMtNmRabFRTT0NGVW5KOTR6Ulh2aEdveVhTeGw5SU53eFJVSVNHMjE2M3htNzNYRXdzWmRwdkFCVnRCam55OGxrRms3Mk9XRS11VmdpYi16eHB3Q2s?oc=5)
+
+2026-12-10 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Bcm9kS1JhMDR1QmM5OFkteTFjRFFZYTEzc1k0UTBmVjZxaWMtNmRabFRTT0NGVW5KOTR6Ulh2aEdveVhTeGw5SU53eFJVSVNHMjE2M3htNzNYRXdzWmRwdkFCVnRCam55OGxrRms3Mk9XRS11VmdpYi16eHB3Q2s?oc=5)
+
+---
+
 ### [굳어가는 어깨 '오십견'…비만 치료제가 새로운 대안 될까](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUjlyT0lnWmN1a2k3bmdlb240Tk5ZbE9vak5RYTQ0VjAxZlA3ZktYQUduNEhETVJ4OUo2Q1JFamNTeURZZHhQQ0xnOEtxdEJhdFhZNkUzbGt5Q3dXUFItMXNGN1FWOHJWTVU5UQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">당뇨병</span>
@@ -200,6 +210,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “소아당뇨” → 예측 적응증 ‘IDDM 1’ (L5)</span>
 
 출처: [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPbDRFRDNyVmNOWXIzQUlXWC1yY0FnckxRRnd5LXpSSzFCTWo3c3NyOG8zNXFSRTM3VXdrMWRxeGMwUzZ6WVAwY3ZGQVpLelMyaHF4TlJQRGtvM3EyZkd5cnVnSzM?oc=5)
+
+---
+
+### [식사 30분 채소 착즙주스 마시면, 식후 최고혈당 16㎎/㎗ 낮춰](https://news.google.com/rss/articles/CBMiVkFVX3lxTE11Qk9reHhvc2xoSVdiOGFlRlZaU3A3V0xLWHZhcjFFRmJxXzRDeDVnbHEwMDFhLVUwdUhZb0RXSGhOZE55SzlXcHdZS3ZoR0NFUDVXREZB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTE11Qk9reHhvc2xoSVdiOGFlRlZaU3A3V0xLWHZhcjFFRmJxXzRDeDVnbHEwMDFhLVUwdUhZb0RXSGhOZE55SzlXcHdZS3ZoR0NFUDVXREZB?oc=5)
 
 ---
 
@@ -403,16 +423,6 @@ last_modified_at: 2026-12-10
 
 ---
 
-### [“간식 줄이고 한 걸음 더 걸어라… 10년 뒤 뇌 건강 달라진다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE02MnVzdklGM2pVdUJSSnZWUmo2UUJ2Z2RjeFpYT2pBX3pab2lSb2lWckxyT0hsRmZMZWQyVDd4QTRuRGV3S1MycGt3QUF3WWhvT25yWTJiZUUzbWViNy01Q2lJdVEtT01ZZ2RrN2I0OHFYYlZRYzRBRkpoRTdBWUU?oc=5)
-
----
-
 ### [망막 사진 한장으로 당뇨병 합병증·심혈관 위험 함께 본다](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NejQ4ZkdVUmtaVUQ3c25aaWtvZ0YzWlJuQ0VRNmlOS2MxRDFTbEh2aENULXFoMnV5NkRka3pjSzMyYXJkdkZqYXE3WDFmUzYxZWpBemZ3NzkwWTBOZWI0VXJ6eWEzWEduR3otVQ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">당뇨병</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [농축유통신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KVGNmblM1WnUxMmo1S1JrY3BCdDBCdFdYU3VtTDFHSnNiUkN0OVZpdVBYaDNQSUhzMGFHZm5OVVQxTGlXUVZ2YkJrQXN4aVZlNWNFZ28zSGpjTlQyQzFnOURFS015bEhK?oc=5)
-
----
-
-### [혈당 관리의 복병…갑자기 혈당 급상승시키는 뜻밖의 원인](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBQa3VJQzR2YjNkSDQ0blZmcnJKaFh4VFoyRzlIaC1kOEhVbF9SUXVab2Vucm9UWWlBczRtOUswcHozQQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBQa3VJQzR2YjNkSDQ0blZmcnJKaFh4VFoyRzlIaC1kOEhVbF9SUXVab2Vucm9UWWlBczRtOUswcHozQQ?oc=5)
 
 ---
 

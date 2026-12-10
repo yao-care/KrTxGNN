@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Aminophylline 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Aminophylline 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Aminophylline 관련 뉴스는 무엇인가요?">
-<strong>Aminophylline</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Aminophylline</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/aminophylline/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [APAAACI 2026 국제 의학 포럼: 롱 차우, 기관지 천식 예방 및 관리 모델 소개.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlNuSC1Ed2dSakNKdmJhX3NGOFhoS3NLeVhRX0pvR0xKelkteW5Eem9jMWZTRmFNRmZWcF9relNoTEV2TVdMengxX2JleEg3TFAxRUIySUhjRFcxX2NKcmRqVEtuWFBNdmYzemxQVHJKZXNzcm0tX2g3UEJqVExoUnNjRTV2aHhFQlYxUFIxLVV2bVBCVVNjeExadG14eHJFQlp2VERlaFJnQlVRZjdqY0RuT1EzTEFmUE9lRnh2NDBCdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlNuSC1Ed2dSakNKdmJhX3NGOFhoS3NLeVhRX0pvR0xKelkteW5Eem9jMWZTRmFNRmZWcF9relNoTEV2TVdMengxX2JleEg3TFAxRUIySUhjRFcxX2NKcmRqVEtuWFBNdmYzemxQVHJKZXNzcm0tX2g3UEJqVExoUnNjRTV2aHhFQlYxUFIxLVV2bVBCVVNjeExadG14eHJFQlp2VERlaFJnQlVRZjdqY0RuT1EzTEFmUE9lRnh2NDBCdw?oc=5)
+
+---
 
 ### [편두통 때문에 자퇴? ‘꾀병’ 오해받는 아이들의 ‘뇌 신호’ [건강한겨레]](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
 

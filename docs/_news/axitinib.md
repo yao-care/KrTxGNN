@@ -38,6 +38,46 @@ last_modified_at: 2026-12-10
 
 ## 관련 뉴스 (50건)
 
+### [WHO 산하 IARC, 대마초 연소 흡연을 발암 가능 등급으로 공식 분류… 합법화 열풍 뒤 가려진 위험](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ISG8xelhwemFET0QzRGJTOU5oZTFVMDRwSTFyN2EtMElnOFI5Qk4xN29KY21BQmpVd05tLS1PZnMzLW83RU9Gc04tME5KYnNZNTFn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ISG8xelhwemFET0QzRGJTOU5oZTFVMDRwSTFyN2EtMElnOFI5Qk4xN29KY21BQmpVd05tLS1PZnMzLW83RU9Gc04tME5KYnNZNTFn?oc=5)
+
+---
+
+### [음식 삼키기 힘들고 구토까지 한다면?… 식도암·위암 위험 최대 10배](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Vc2RRc2FyaUhEY1ZuVmdCNDlGSEF6bXhQeG9XWWJFeHh6bjhfTllzdnNyYXYtMXpHS3hIS0pNR3JlUHJqUThnTEZWLXpDM1NCLWtFUksxdHdtOGdpSkdRR0NXSGZweVZVYXc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Vc2RRc2FyaUhEY1ZuVmdCNDlGSEF6bXhQeG9XWWJFeHh6bjhfTllzdnNyYXYtMXpHS3hIS0pNR3JlUHJqUThnTEZWLXpDM1NCLWtFUksxdHdtOGdpSkdRR0NXSGZweVZVYXc?oc=5)
+
+---
+
+### [치매와 암 발병률, 연관 있을까?… 의외의 연구 결과 살펴보니](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzUGpFVnl5Y0tmZ3I4OFQ0aGY5Z0k4OF84ZnJhX2x6WWVfYVpobVhMajhaM1daZWJycU45RU9qMW5OcUV1VnFyVG54cjFOdGsxMmc4RHlvZ1N4UDNrQTlkd0dvLTFSWXR2c1E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzUGpFVnl5Y0tmZ3I4OFQ0aGY5Z0k4OF84ZnJhX2x6WWVfYVpobVhMajhaM1daZWJycU45RU9qMW5OcUV1VnFyVG54cjFOdGsxMmc4RHlvZ1N4UDNrQTlkd0dvLTFSWXR2c1E?oc=5)
+
+---
+
+### [린치증후군, 100만 명 이상이 모르는 '암 유발 유전자'의 경고 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QLVc3SGxzQTRoNFNwX0VOSVpWYWlCaExwcFVHWHRrYk9qT0FyWEtvb29OcHlqSXE1OUVvS0RuZTMyN2dSc2gxRkNOakhZMm4zNXU0aQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QLVc3SGxzQTRoNFNwX0VOSVpWYWlCaExwcFVHWHRrYk9qT0FyWEtvb29OcHlqSXE1OUVvS0RuZTMyN2dSc2gxRkNOakhZMm4zNXU0aQ?oc=5)
+
+---
+
 ### [항암제 효과 높여주는 "비타민 D 유도체"](https://news.google.com/rss/articles/CBMiREFVX3lxTFBoSjk5eEdGandaVWZjXzN2dUtNbUtneldySU5IOFFxczlCSk0wbExPYW56TWx5UTVzTktEaG9hYzk4ZVlZ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">항암</span>
@@ -78,6 +118,16 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [Anthropic, Claude에서 널리 쓰이는 암호를 깨는 새 기법 개발 금지](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MTUMwNkNqcEZINk1rQVhGZ2h3OWx0bTA3eFc1cUxIVzBhSE5MNWRBUUc0NnZCOEYwNk9NeEp4MUFSbWNWQjVQakpvUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
+
+출처: [GeekNews](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MTUMwNkNqcEZINk1rQVhGZ2h3OWx0bTA3eFc1cUxIVzBhSE5MNWRBUUc0NnZCOEYwNk9NeEp4MUFSbWNWQjVQakpvUQ?oc=5)
+
+---
+
 ### [치료 피해 ‘변신’하는 악성 뇌종양 세포…AI가 찾아낸 약점](https://news.google.com/rss/articles/CBMib0FVX3lxTFBwbEdZSkM4X0dUQmpHRFljbnp5RkV1YXJoT3ZhZDl6UjR5X2FYb0F5Q0lTQmRIakpCWUNXZDU0amdXZ25pMllHbGpXVVBsQzJiZG5xUVVNbEY0VGVVeEY2bjBDRC1jSE92aWV4SEd1TdIBZkFVX3lxTE1oY3R5ZHZ6UFU4REwzNTc2aGIzNHd3YWE1NENkeGpMUms2bXBSTnB0RDBielVReTh2bzdBTDlHQzNmYUpOdS1XQjE5WG9jMGJqclV0T0ZUNVNBZnhIamhhSjlKc251dw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">종양</span>
@@ -85,6 +135,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFBwbEdZSkM4X0dUQmpHRFljbnp5RkV1YXJoT3ZhZDl6UjR5X2FYb0F5Q0lTQmRIakpCWUNXZDU0amdXZ25pMllHbGpXVVBsQzJiZG5xUVVNbEY0VGVVeEY2bjBDRC1jSE92aWV4SEd1TdIBZkFVX3lxTE1oY3R5ZHZ6UFU4REwzNTc2aGIzNHd3YWE1NENkeGpMUms2bXBSTnB0RDBielVReTh2bzdBTDlHQzNmYUpOdS1XQjE5WG9jMGJqclV0T0ZUNVNBZnhIamhhSjlKc251dw?oc=5)
+
+---
+
+### [안양웰니스건강검진센터, “잦은 음주 속 침묵의 장기 간, 증상 없어도 조기 점검 필요”](https://news.google.com/rss/articles/CBMiU0FVX3lxTE55SXVqSWdiUFh5cUtaSmNFd2Zud2lEZmQzUnBmWkpQV01sbG5Yc19CZXhvUXpDZ3FmaUViS2xFUTZfMnVvUlBfMGZ6VzNhb3NTZzQw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE55SXVqSWdiUFh5cUtaSmNFd2Zud2lEZmQzUnBmWkpQV01sbG5Yc19CZXhvUXpDZ3FmaUViS2xFUTZfMnVvUlBfMGZ6VzNhb3NTZzQw?oc=5)
 
 ---
 
@@ -105,6 +165,26 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTFxMm0tZDhoSTNrTzhLcUZqaG9ja0o0Y01Zbkdjb0lmRnNTbjY4RWFWdS05WUVod1BlZlNkUUlLWnZqSTNLS1cxNWhtTDI5S0lkTXZfemtCbDZUdFJxTFNiZ3M2U09GeWZTX1UxMjFyaDRHMmFpVk1qRWJKRVpfQ1MtOA?oc=5)
+
+---
+
+### [고려대 안암병원, 척추내시경센터 개소…신경외과·정형외과 협진](https://news.google.com/rss/articles/CBMicEFVX3lxTE1nNDNmRzhfSjJUSE1Vd3dhakp0Mk41MHR3blJ6Mm9IWWNVX2p4bmE2aUhzOWprZDRWeU9Na0JpcUdoSU11NXkwR0VEQTR1U1BhS0pOWE00YUhVaUFxOFotWm5nbVVlSEdpdjdHX08xSHLSAXRBVV95cUxOcklWVWhWd3lEb1NWazFrVmoxcFl2QUs3NndpSURHSU91Nk5zX3phLU9fajdNcVJ2ZGY5bzd1RXc4S19jLTRPVWJrNmtZTW9DTmg1bjlFMmVYLTRTZVo0UUw0NVJUVERNZ21pTmJmakJud3RRVw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
+
+출처: [주간한국](https://news.google.com/rss/articles/CBMicEFVX3lxTE1nNDNmRzhfSjJUSE1Vd3dhakp0Mk41MHR3blJ6Mm9IWWNVX2p4bmE2aUhzOWprZDRWeU9Na0JpcUdoSU11NXkwR0VEQTR1U1BhS0pOWE00YUhVaUFxOFotWm5nbVVlSEdpdjdHX08xSHLSAXRBVV95cUxOcklWVWhWd3lEb1NWazFrVmoxcFl2QUs3NndpSURHSU91Nk5zX3phLU9fajdNcVJ2ZGY5bzd1RXc4S19jLTRPVWJrNmtZTW9DTmg1bjlFMmVYLTRTZVo0UUw0NVJUVERNZ21pTmJmakJud3RRVw?oc=5)
+
+---
+
+### [우엉조림에 씌운 췌장암 누명…흡연·비만 등 위험 요인 점검](https://news.google.com/rss/articles/CBMieEFVX3lxTFBjcnVCbkpYQ3plaVBTX1ZRRThrQjdUcFFvTi1jdXZ0QWY1YlBxZlZveW82M2c3bjVjTzMxVmN6X1BkaE9VTXpZek82Y2NFLXVMQVVsc25kdU9XTmdaOHBXckxHUXphZ284Y0VRWm5DTncxSjFHeW9xNA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
+
+출처: [뉴스와](https://news.google.com/rss/articles/CBMieEFVX3lxTFBjcnVCbkpYQ3plaVBTX1ZRRThrQjdUcFFvTi1jdXZ0QWY1YlBxZlZveW82M2c3bjVjTzMxVmN6X1BkaE9VTXpZek82Y2NFLXVMQVVsc25kdU9XTmdaOHBXckxHUXphZ284Y0VRWm5DTncxSjFHeW9xNA?oc=5)
 
 ---
 
@@ -298,6 +378,16 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [고려대 안암병원, 미얀마 환자 거대 침샘 종양 제거·재건 수술](https://news.google.com/rss/articles/CBMicEFVX3lxTE9hRE9qQVg5WWFnRTBlM3RDaVZZRlFGTml4QkZNVlBUdW94ZjhSYWpLZDU0OUgyNXVNSTZRUUdnS0lUWkoxUWhLeGtYVUgxa1dmMTR4WXdvNXloRlVNRWF2N0tLVW8zM0o2Y0VvbG1tSTDSAXRBVV95cUxPUzFrWm9IRjdPM3pTZ2RmQU8tMEhMaWZhRjUzd1RTdU9QTUV5aHNCak9UZWxianJva014NC0xNHB3TkR2YW45aHhRV3BZVTdRV3IxVm5IdVhmWUxLYXV1NWVXdmNRX0pVQ05lSm5CUkZaY2JsYQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
+
+출처: [주간한국](https://news.google.com/rss/articles/CBMicEFVX3lxTE9hRE9qQVg5WWFnRTBlM3RDaVZZRlFGTml4QkZNVlBUdW94ZjhSYWpLZDU0OUgyNXVNSTZRUUdnS0lUWkoxUWhLeGtYVUgxa1dmMTR4WXdvNXloRlVNRWF2N0tLVW8zM0o2Y0VvbG1tSTDSAXRBVV95cUxPUzFrWm9IRjdPM3pTZ2RmQU8tMEhMaWZhRjUzd1RTdU9QTUV5aHNCak9UZWxianJva014NC0xNHB3TkR2YW45aHhRV3BZVTdRV3IxVm5IdVhmWUxLYXV1NWVXdmNRX0pVQ05lSm5CUkZaY2JsYQ?oc=5)
+
+---
+
 ### [에이비엘바이오, 이중항체 면역항암제 ‘ABL503’ FDA 패스트트랙 지정](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00aUFmaF9qanpTUUxXaHVYUUhPVGk5d1ZtdnFvY3ZFUWJsTGViRUV3MnE3cWg3NWpQUEM2aWxPdlkyZ2NJNDVPdGdHbldaMlV4M0HSAVNBVV95cUxPcjN6enh1emN2aVhLRnVRTFQ5eUM3NUlraWY1SUlSa1EwQk9NUFZETWZHVUU5NHhKbUNQaVpoVzRfeENHa2NKMVVCN0tzQXU5SEo5VQ?oc=5)
 
 2026-12-07 <span class="news-indication-tag">항암</span>
@@ -445,96 +535,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
 
 출처: [포인트데일리](https://news.google.com/rss/articles/CBMicEFVX3lxTE9PM3FER3hlSW5mUnEwZklISThTMi1PLWxOUXlrX25XWlpDSExNb0VXMEJXeHYxRHc4d3F3YVJ1RkpoWV9LaUpCM1ZJcHFRVlppbmt4MDBxNC1uTER2UUtza3k2Rlp5cjVVWGE0bmN6c1bSAXRBVV95cUxNYk5nY0RwekR3aEJtUE1YUGNwV3ZLWWM1SWs4cUlfWmtqcGdGRFVMYTdmUk5wNDBZd3R2YlFTNDByRS10bnYwSlNJcW5MV2RsVUVBRkl0UnhCdGc3QV9obGhQeUhpUkFnTmtwSlM1SWlWczRuOQ?oc=5)
-
----
-
-### [단단한 음식에서 물까지 삼키기 어려워진다면…식도암 의심해 봐야](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUMxcHlPRFFSSEpRMFRyYWdzLU5hWl83VUpQeUxBZHRDVHNBT0ZaNVJBWm5ZakVhd0thWmU0Ymk1QlR3Q1pCVEVjbDhzdmxiX00zemIya2VjcU1Kai1SLWVGMHE5Y2RQNnhSSTlDVGtSeUlIZ2ZoQnpqYzdTVDVMNw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUMxcHlPRFFSSEpRMFRyYWdzLU5hWl83VUpQeUxBZHRDVHNBT0ZaNVJBWm5ZakVhd0thWmU0Ymk1QlR3Q1pCVEVjbDhzdmxiX00zemIya2VjcU1Kai1SLWVGMHE5Y2RQNnhSSTlDVGtSeUlIZ2ZoQnpqYzdTVDVMNw?oc=5)
-
----
-
-### [최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UUzVHNlg3SUJDSG1SOGpDRmE3cUN0eGJyN2NzWm4tUmY3NkF4dHJXUFBKSlpHOHU2ZGV0RmxGSUxfWi1naWlWek13Zw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
-
-출처: [GeekNews](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UUzVHNlg3SUJDSG1SOGpDRmE3cUN0eGJyN2NzWm4tUmY3NkF4dHJXUFBKSlpHOHU2ZGV0RmxGSUxfWi1naWlWek13Zw?oc=5)
-
----
-
-### [호주 뉴사우스웨일스주 폐암 2년 생존율, 25.9%에서 47.9%로](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GR0RxX1VqTzVXT1JwcWUzdUQ1OHd5UFJHM3haVXVYMFBFRGFiWnJBRHdjRVV1dDVjOXhhdmZDYV9fNUpiQU8xaV9oXzJQTnp2SEkxUmxWMU90aTgwUEYxS3Q1LVlBVFFBQ2VUTg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GR0RxX1VqTzVXT1JwcWUzdUQ1OHd5UFJHM3haVXVYMFBFRGFiWnJBRHdjRVV1dDVjOXhhdmZDYV9fNUpiQU8xaV9oXzJQTnp2SEkxUmxWMU90aTgwUEYxS3Q1LVlBVFFBQ2VUTg?oc=5)
-
----
-
-### [[ESMO Asia 2026] JNJ “폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장”](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IbnhIVk9iZDlxazZNQTlTMEtvTGtzZE9GRTQ0ZDF5Z0JOcXFqb2ZIb1Y2eGZrNWk2cGF1ZjZ6cWl2RXdZbk5Fak8wcVNCc3FFWTgzUGZoSVFrYl81VGQ2ay1nSERiRHY2?oc=5)
-
-2026-12-05 <span class="news-indication-tag">암</span> <span class="news-indication-tag">두경부암</span> <span class="news-indication-tag">방광암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IbnhIVk9iZDlxazZNQTlTMEtvTGtzZE9GRTQ0ZDF5Z0JOcXFqb2ZIb1Y2eGZrNWk2cGF1ZjZ6cWl2RXdZbk5Fak8wcVNCc3FFWTgzUGZoSVFrYl81VGQ2ay1nSERiRHY2?oc=5)
-
----
-
-### [[ESMO Asia 2026] JNJ “폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장”](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkdTNzVVpMbEZwOWdhMmhfdjRNYzYyYTNEWmI2S2gwRWU3S2VZOWduZmhSOFFCWTZWV21vcGtUdGxWeWdINDdpdDBzUGZHblZBYjZuWkxwYjhWOFNmOHctTm9oV080ZzA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">암</span> <span class="news-indication-tag">두경부암</span> <span class="news-indication-tag">방광암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkdTNzVVpMbEZwOWdhMmhfdjRNYzYyYTNEWmI2S2gwRWU3S2VZOWduZmhSOFFCWTZWV21vcGtUdGxWeWdINDdpdDBzUGZHblZBYjZuWkxwYjhWOFNmOHctTm9oV080ZzA?oc=5)
-
----
-
-### [면역항암치료에도 살아남은 흑색종 세포…일부 DNA 구간 복제 수 늘어](https://news.google.com/rss/articles/CBMibEFVX3lxTE44bEFaSXBmbW5hQUN0ZjJfYzI3bnVLV3I0SHJNM0FkM1dqYnM5TnY4MFg3UEhKRkZzY1VZaUYyemJLRzNLa1YtR25rcUdkTFZHTmRyS0swM0UtUWttR3NHU2ZpVGd2N3B5STJQVg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">흑색종</span>
-
-<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE44bEFaSXBmbW5hQUN0ZjJfYzI3bnVLV3I0SHJNM0FkM1dqYnM5TnY4MFg3UEhKRkZzY1VZaUYyemJLRzNLa1YtR25rcUdkTFZHTmRyS0swM0UtUWttR3NHU2ZpVGd2N3B5STJQVg?oc=5)
-
----
-
-### [국제암연구소, 대마초 흡연 ‘발암 추정’ 2A군으로 분류](https://news.google.com/rss/articles/CBMibEFVX3lxTE1hNmY3bU9jSTR5V2g1cDNzWDRGOGF1M1Q0emxWaV9SaDVOWDJOcDZ2bXdOX2MzaHJZb2NsVmU3empreExMVGdhWUIwUXZFQWhwdjVwTTgwdlFiNXJoZER1Vzg5SWNuak01OTZiag?oc=5)
-
-2026-12-05 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1hNmY3bU9jSTR5V2g1cDNzWDRGOGF1M1Q0emxWaV9SaDVOWDJOcDZ2bXdOX2MzaHJZb2NsVmU3empreExMVGdhWUIwUXZFQWhwdjVwTTgwdlFiNXJoZER1Vzg5SWNuak01OTZiag?oc=5)
-
----
-
-### [AI, 비조영 CT 검진 자료서 신장 침범 암 확진 13건 모두 찾아](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LbWkwYlJvQ2podDQ3enlYWUJUQV81YmxyVVRKVzZuTnFVdVpHcThIVC1YVzRWejNqQ2F6WHBwamtPdHAwclQ2NGZhU0tOQm9wc1lMNEVCcGxGZllCWTZ1ZnR3d2cxYVd2YXV1eQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LbWkwYlJvQ2podDQ3enlYWUJUQV81YmxyVVRKVzZuTnFVdVpHcThIVC1YVzRWejNqQ2F6WHBwamtPdHAwclQ2NGZhU0tOQm9wc1lMNEVCcGxGZllCWTZ1ZnR3d2cxYVd2YXV1eQ?oc=5)
-
----
-
-### [매주 하는 방광암 항암치료, 3개월에 한번만 넣어도 효과](https://news.google.com/rss/articles/CBMicEFVX3lxTE5XanNlcFdMajBzVTdMNDhCRU1CU2hSbE5kbjF2LXZMcVR1bVJ2ZzhlMFc5Z1U4WTdSOEozLWVjUS1QSGFaVHBkTXZvXzY4Q04wUWIyUDN6akY1RmlVcjN5SnBUcWx0ckxxUU9qZHByWmk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">방광암</span>
-
-<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4)</span>
-
-출처: [캔서앤서](https://news.google.com/rss/articles/CBMicEFVX3lxTE5XanNlcFdMajBzVTdMNDhCRU1CU2hSbE5kbjF2LXZMcVR1bVJ2ZzhlMFc5Z1U4WTdSOEozLWVjUS1QSGFaVHBkTXZvXzY4Q04wUWIyUDN6akY1RmlVcjN5SnBUcWx0ckxxUU9qZHByWmk?oc=5)
 
 ---
 

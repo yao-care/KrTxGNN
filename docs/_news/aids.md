@@ -3,9 +3,9 @@ layout: default
 title: "후천성면역결핍증 (aids) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "후천성면역결핍증 (aids) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 4개."
+description: "후천성면역결핍증 (aids) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 4개."
 permalink: /news/aids/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # 후천성면역결핍증 (aids) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="후천성면역결핍증 (aids) 관련 뉴스는 무엇인가요?">
-<strong>후천성면역결핍증 (aids)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 4개입니다.
+<strong>후천성면역결핍증 (aids)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [에이즈 명칭 변경 반대](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05dmpPOGx2dEJTYlNIclVpWmlfUmk3clJfZUVaOE9UYnRfNGpiYTBHckNMaVJmbUFSb1VxN19KWG9NQW5SSUtPc2R3R296MEswdGNacjRwZmJuUlVLTFIycDVWQ2V3NzQ?oc=5)
+
+2026-12-10
+
+출처: [기독신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05dmpPOGx2dEJTYlNIclVpWmlfUmk3clJfZUVaOE9UYnRfNGpiYTBHckNMaVJmbUFSb1VxN19KWG9NQW5SSUtPc2R3R296MEswdGNacjRwZmJuUlVLTFIycDVWQ2V3NzQ?oc=5)
+
+---
 
 ### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "천식 (asthma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "천식 (asthma) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 19개."
+description: "천식 (asthma) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 19개."
 permalink: /news/asthma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 천식 (asthma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="천식 (asthma) 관련 뉴스는 무엇인가요?">
-<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 19개입니다.
+<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 19개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [APAAACI 2026 국제 의학 포럼: 롱 차우, 기관지 천식 예방 및 관리 모델 소개.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlNuSC1Ed2dSakNKdmJhX3NGOFhoS3NLeVhRX0pvR0xKelkteW5Eem9jMWZTRmFNRmZWcF9relNoTEV2TVdMengxX2JleEg3TFAxRUIySUhjRFcxX2NKcmRqVEtuWFBNdmYzemxQVHJKZXNzcm0tX2g3UEJqVExoUnNjRTV2aHhFQlYxUFIxLVV2bVBCVVNjeExadG14eHJFQlp2VERlaFJnQlVRZjdqY0RuT1EzTEFmUE9lRnh2NDBCdw?oc=5)
+
+2026-12-10
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlNuSC1Ed2dSakNKdmJhX3NGOFhoS3NLeVhRX0pvR0xKelkteW5Eem9jMWZTRmFNRmZWcF9relNoTEV2TVdMengxX2JleEg3TFAxRUIySUhjRFcxX2NKcmRqVEtuWFBNdmYzemxQVHJKZXNzcm0tX2g3UEJqVExoUnNjRTV2aHhFQlYxUFIxLVV2bVBCVVNjeExadG14eHJFQlp2VERlaFJnQlVRZjdqY0RuT1EzTEFmUE9lRnh2NDBCdw?oc=5)
+
+---
 
 ### [중증 천식약 효과 예측 임상연구 실시](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
 

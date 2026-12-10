@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluocinonide 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/fluocinonide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Fluocinonide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Fluocinonide 관련 뉴스는 무엇인가요?">
-<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/fluocinonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
+
+### [일명 ‘땜빵’ 원형탈모 방심하면 안 되는 이유 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L5)</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5)
+
+---
 
 ### [최명수 의원, 중증 아토피피부염 환자 치료비 부담 완화 촉구…건의안 본회의 통과](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdTk0d0N5SWpKUEpPMVRfckU1dXAyQ2dpOGdrY2pmbFlkNUNKYXNlRG9QTUxfanZuMDZRa2cwVG1yR0k5by1ybUpXVFFmRkRsS1Zrcm5UdVVLeE13aFA1Sk9yQUstNmQ5czJhS9IBcEFVX3lxTE9rTFFsY2ZnOXpEQ3VUSm9qQ1JYamRXTGtNSUMyVHdqQ2xrZDhDVkNrUjdFZU9SS0JVTGc2QUo4TDhyVkVyYnh2WXhSR2d6TnR3M29VVm90MXVZQmlkbnE0NmJCWmNZNXlzZW5fbklMMnA?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Lacosamide 관련 뉴스는 무엇인가요?">
-<strong>Lacosamide</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Lacosamide</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [[아침마다 지혜 #565] 투렛 증후군 연기한 배우, 대사보다 사람을 먼저 배웠다 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GN3lMYngzOUQwVEtJU3FlLUhnN05CT2l6ZXFGcHpNOXYxWjR4US1rSzY0ME95UVV1eTNoZ1VlUF9sUndweVhRZW9DWWVGUUdxU3RIX004c2phenQ5eW1kWWFfakhhSmhLSGpYdXN3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">투렛 증후군</span>
+
+<span class="news-basis">연결 근거: “투렛 증후군” → 예측 적응증 ‘투렛 증후군 (Tourette syndrome)’ (L5)</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GN3lMYngzOUQwVEtJU3FlLUhnN05CT2l6ZXFGcHpNOXYxWjR4US1rSzY0ME95UVV1eTNoZ1VlUF9sUndweVhRZW9DWWVGUUdxU3RIX004c2phenQ5eW1kWWFfakhhSmhLSGpYdXN3?oc=5)
+
+---
 
 ### [편두통 때문에 자퇴? ‘꾀병’ 오해받는 아이들의 ‘뇌 신호’ [건강한겨레]](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
 

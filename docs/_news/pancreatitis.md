@@ -3,9 +3,9 @@ layout: default
 title: "췌장염 (pancreatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 3개."
+description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 3개."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # 췌장염 (pancreatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="췌장염 (pancreatitis) 관련 뉴스는 무엇인가요?">
-<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 3개입니다.
+<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (3건)
+
+### [“술 마신 다음 날 배가 너무 아파”…숙취로 넘기기 쉬운 췌장염 신호](https://news.google.com/rss/articles/CBMiQkFVX3lxTE05dGRCT3BXVTB2bFBrRGtzMUFncnZmeWFwM2JIdkw4VW96TVNqVVdtR056Z3NISmlpS0R6RUpUdVpfQQ?oc=5)
+
+2026-12-08
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE05dGRCT3BXVTB2bFBrRGtzMUFncnZmeWFwM2JIdkw4VW96TVNqVVdtR056Z3NISmlpS0R6RUpUdVpfQQ?oc=5)
+
+---
 
 ### [[이윤수의 성] 체중 줄이고 운동했더니 발기 기능 개선…복부비만 관리 중요](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHBSUWxTaGlLeFZfMVNnVnV4cHgxdXlpZ0lxZFBjVzBjdTBhMDZ6ZjNELVM4OW9kdk5BMEEtQzVodm9zNXMxamxPYm1MU1RSeDY1MmktUmxvcEppWWoza1dKdWppVEpLTXloanBzcUtra2p3dGFfYm5oZ3V3RW5DeQ?oc=5)
 
 2026-12-04
 
 출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHBSUWxTaGlLeFZfMVNnVnV4cHgxdXlpZ0lxZFBjVzBjdTBhMDZ6ZjNELVM4OW9kdk5BMEEtQzVodm9zNXMxamxPYm1MU1RSeDY1MmktUmxvcEppWWoza1dKdWppVEpLTXloanBzcUtra2p3dGFfYm5oZ3V3RW5DeQ?oc=5)
+
+---
+
+### [[명의] 비만 주사제, 췌장염∙시력상실 등 부작용에 대한 진실은? - Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWUFNINnFlMld5eGZVRzcyM1ZYTmIySzd5SWhnOFAtUzk1aDV0VzU3LVlvTzlyTnM3NTNfeDhTTVJ4bWRkaDhGN0ZoOFNENFdjejdpcG9PRTdlVGtkWFZnVzZnYlg2LVpa?oc=5)
+
+2026-12-04
+
+출처: [Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWUFNINnFlMld5eGZVRzcyM1ZYTmIySzd5SWhnOFAtUzk1aDV0VzU3LVlvTzlyTnM3NTNfeDhTTVJ4bWRkaDhGN0ZoOFNENFdjejdpcG9PRTdlVGtkWFZnVzZnYlg2LVpa?oc=5)
 
 ---
 

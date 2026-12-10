@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lanadelumab 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Lanadelumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Lanadelumab 관련 뉴스는 무엇인가요?">
-<strong>Lanadelumab</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Lanadelumab</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (3건)
+
+### [“술 마신 다음 날 배가 너무 아파”…숙취로 넘기기 쉬운 췌장염 신호](https://news.google.com/rss/articles/CBMiQkFVX3lxTE05dGRCT3BXVTB2bFBrRGtzMUFncnZmeWFwM2JIdkw4VW96TVNqVVdtR056Z3NISmlpS0R6RUpUdVpfQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">췌장염</span>
+
+<span class="news-basis">연결 근거: “췌장염” → 예측 적응증 ‘췌장염 (pancreatitis)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE05dGRCT3BXVTB2bFBrRGtzMUFncnZmeWFwM2JIdkw4VW96TVNqVVdtR056Z3NISmlpS0R6RUpUdVpfQQ?oc=5)
+
+---
 
 ### [[이윤수의 성] 체중 줄이고 운동했더니 발기 기능 개선…복부비만 관리 중요](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHBSUWxTaGlLeFZfMVNnVnV4cHgxdXlpZ0lxZFBjVzBjdTBhMDZ6ZjNELVM4OW9kdk5BMEEtQzVodm9zNXMxamxPYm1MU1RSeDY1MmktUmxvcEppWWoza1dKdWppVEpLTXloanBzcUtra2p3dGFfYm5oZ3V3RW5DeQ?oc=5)
 
@@ -50,6 +60,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">연결 근거: “췌장염” → 예측 적응증 ‘췌장염 (pancreatitis)’ (L5)</span>
 
 출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHBSUWxTaGlLeFZfMVNnVnV4cHgxdXlpZ0lxZFBjVzBjdTBhMDZ6ZjNELVM4OW9kdk5BMEEtQzVodm9zNXMxamxPYm1MU1RSeDY1MmktUmxvcEppWWoza1dKdWppVEpLTXloanBzcUtra2p3dGFfYm5oZ3V3RW5DeQ?oc=5)
+
+---
+
+### [[명의] 비만 주사제, 췌장염∙시력상실 등 부작용에 대한 진실은? - Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWUFNINnFlMld5eGZVRzcyM1ZYTmIySzd5SWhnOFAtUzk1aDV0VzU3LVlvTzlyTnM3NTNfeDhTTVJ4bWRkaDhGN0ZoOFNENFdjejdpcG9PRTdlVGtkWFZnVzZnYlg2LVpa?oc=5)
+
+2026-12-04 <span class="news-indication-tag">췌장염</span>
+
+<span class="news-basis">연결 근거: “췌장염” → 예측 적응증 ‘췌장염 (pancreatitis)’ (L5)</span>
+
+출처: [Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWUFNINnFlMld5eGZVRzcyM1ZYTmIySzd5SWhnOFAtUzk1aDV0VzU3LVlvTzlyTnM3NTNfeDhTTVJ4bWRkaDhGN0ZoOFNENFdjejdpcG9PRTdlVGtkWFZnVzZnYlg2LVpa?oc=5)
 
 ---
 

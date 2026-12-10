@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "원형탈모증 (alopecia areata) 관련 뉴스"
+title: "원형탈모 (alopecia areata) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "원형탈모증 (alopecia areata) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 5개."
+description: "원형탈모 (alopecia areata) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 5개."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# 원형탈모증 (alopecia areata) 관련 뉴스
+# 원형탈모 (alopecia areata) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="원형탈모증 (alopecia areata) 관련 뉴스는 무엇인가요?">
-<strong>원형탈모증 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 5개입니다.
+<p class="key-answer" data-question="원형탈모 (alopecia areata) 관련 뉴스는 무엇인가요?">
+<strong>원형탈모 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘원형탈모증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘원형탈모’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [일명 ‘땜빵’ 원형탈모 방심하면 안 되는 이유 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5)
+
+2026-12-10
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5)
+
+---
 
 ### [중증 원형탈모증 치료 새 강자 ‘린버크’…기존 JAK 억제제와 차별화된 빠른 발모 효과 주목](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GTUk5MG50bGFvSmpLazRWT2M3UGpZajVGQ2I5eVZlM1psRDZXcTBSTUVYSkZPLU9MRnNTVDhnRWNrUjZyU2N5Qko2aDRwRkJjUUl5eWpVa2ZfYzdZU2RUeHdxZldfcTI2UGtNdEVyTkdOektiNEE?oc=5)
 

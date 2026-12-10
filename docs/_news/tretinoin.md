@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Tretinoin 관련 뉴스는 무엇인가요?">
-<strong>Tretinoin</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Tretinoin</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (15건)
+
+### [12월 추워지는 날씨에 심해지는 퇴행성 관절염, 초기 치료 중요 [강영훈 원장 칼럼]](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">퇴행성 관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성 관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
+
+출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
+
+---
 
 ### [[건강라이프] 피지ㆍ염증ㆍ흉터까지…여드름 치료, 타이밍이 중요해](https://news.google.com/rss/articles/CBMickFVX3lxTE0xRER0bXBKbVZQWmhUNmFCNWNqLXBFaFlTbFpaTkZud0p1S3JSY0FzQ2ZXZVdXQ3VRa0stUHg2TVlMRXBmaUI0Q1plNFN3TTV4dlI1RXp6RnVsQkNOWFhRRnlnR2tIUnM2Ym82S1JKbUgtZw?oc=5)
 
@@ -53,6 +63,16 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [무릎 통증에 계단 오르내리기 힘들다면… 골관절염 신호일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
+
+---
+
 ### [여드름 패인 흉터, 피부 아래 섬유성 유착이 치료 방향 좌우](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XejF4OXlDWHNjeFJrbjNZcDVYVWM3d1Q2b1dtbkNzbEJkbUdzV0VpX3hZQVNwTkk4eFNYNUdFNTZRYktJcnIyZW9DanNfaVBxUDl2WjRENWxzOEZMdFJjOE9KdmktR0lVeUEzcHNFMA?oc=5)
 
 2026-12-09 <span class="news-indication-tag">여드름</span>
@@ -60,6 +80,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
 
 출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XejF4OXlDWHNjeFJrbjNZcDVYVWM3d1Q2b1dtbkNzbEJkbUdzV0VpX3hZQVNwTkk4eFNYNUdFNTZRYktJcnIyZW9DanNfaVBxUDl2WjRENWxzOEZMdFJjOE9KdmktR0lVeUEzcHNFMA?oc=5)
+
+---
+
+### [[정형외과 수술 바로알기]무릎이 보내는 신호 ‘퇴행성 관절염’ 초기 확인 핵심](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
+
+2026-12-08 <span class="news-indication-tag">퇴행성 관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성 관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
 
 ---
 
@@ -150,6 +180,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
 
 출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xSEMtUDJEYVVZTFVCYkNsODZTZFdxSEhsOXBsZWhGWmJ3aG1zYmhtU3pwWEhFRzNuQ2lQdGtaN29VblkyTG1nQVNDS04yaS1Ld2JWUU9BbGM2U3EzT0MybQ?oc=5)
+
+---
+
+### ['생리 건너뛰기' 스트레스 탓? 자궁내막암 부르는 '이 병' 신호일 수도](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CM2M2UmhxcFBhMmc3Q3lwdlN5TGVjS29mV2xPQjFjM3d6Um5RZVpBMmpNMHdvWFdnUWFqdFZlbTM4a1RWeW5tVGxiRy1lSGhrUUxjZnRTR1ZfS0czUTdjZmZOeGQ3bjM5cXfSAW9BVV95cUxQYWFHTHgwV09GaUZ6SHdyS3pkVkcyTmM4MWpnaldsTFo5SGwtV2l3QkZIUFFwUjBqOXJyQ2dtamc3UUNyZ1FDZWItS3F5NnBQSUl6SHUyUThJLTQyR1lmSnZmaW9GXzhNdS01d3hQb2c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CM2M2UmhxcFBhMmc3Q3lwdlN5TGVjS29mV2xPQjFjM3d6Um5RZVpBMmpNMHdvWFdnUWFqdFZlbTM4a1RWeW5tVGxiRy1lSGhrUUxjZnRTR1ZfS0czUTdjZmZOeGQ3bjM5cXfSAW9BVV95cUxQYWFHTHgwV09GaUZ6SHdyS3pkVkcyTmM4MWpnaldsTFo5SGwtV2l3QkZIUFFwUjBqOXJyQ2dtamc3UUNyZ1FDZWItS3F5NnBQSUl6SHUyUThJLTQyR1lmSnZmaW9GXzhNdS01d3hQb2c?oc=5)
 
 ---
 

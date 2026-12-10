@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Famciclovir 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Famciclovir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Famciclovir 관련 뉴스는 무엇인가요?">
-<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [롱코비드 환자 4년 진료비 1,805달러 더 들었다…美 8만 명 분석](https://news.google.com/rss/articles/CBMibkFVX3lxTE1rS0FDWF9QRldYZk9iNnJndWJYU2w4X0JkbXBqZVRsNU04YlJWdUxmLVk3TnM3V09ua0JkUTZyME5nanJkUlR6a2UyUjYxZ2JvRzZCX2ZNZ2N1MXl1TVJfdjVSLXpFZVJOU21SakFR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">롱코비드</span>
+
+<span class="news-basis">연결 근거: “롱코비드” → 예측 적응증 ‘sequela of COVID-19’ (L5)</span>
+
+출처: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTE1rS0FDWF9QRldYZk9iNnJndWJYU2w4X0JkbXBqZVRsNU04YlJWdUxmLVk3TnM3V09ua0JkUTZyME5nanJkUlR6a2UyUjYxZ2JvRzZCX2ZNZ2N1MXl1TVJfdjVSLXpFZVJOU21SakFR?oc=5)
+
+---
 
 ### [“딸꾹질 두 달 간 멈추지 않더니”⋯35세男 사망, 뇌에 수두 바이러스 때문?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VZXJEdzVFbVBLVERCWFprVzJiYlRyZlgzb2lvV2x2ei1nWWlBQkVvS2haMzBQMTRHUkphVzM2U0dLZw?oc=5)
 
