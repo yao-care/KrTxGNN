@@ -3,9 +3,9 @@ layout: default
 title: "관절염 (arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 29개."
+description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 29개."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # 관절염 (arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="관절염 (arthritis) 관련 뉴스는 무엇인가요?">
-<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 29개입니다.
+<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 29개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -56,7 +56,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### ['O다리' 방치땐 관절염·척추질환까지 부른다](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cc3NacmNNMFY1YXh0V0c1cDIwMTA3MzFudGp0VElnV1JaSXpCNE91RWN2MFRqZXQ3NnBlc0FOTm9WLTlUZWNNeWl6N2hudEhBeG5MQzBzN3djdw?oc=5)
+
+2026-12-11
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cc3NacmNNMFY1YXh0V0c1cDIwMTA3MzFudGp0VElnV1JaSXpCNE91RWN2MFRqZXQ3NnBlc0FOTm9WLTlUZWNNeWl6N2hudEhBeG5MQzBzN3djdw?oc=5)
+
+---
 
 ### ["추워서 무릎 시큰한 줄 알았는데"…관절염 아닌 '이 질환'일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
 

@@ -1,8 +1,20 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T23:21:10.766045+00:00",
-  "count": 37,
+  "fetched_at": "2026-12-11T15:37:03.564153+00:00",
+  "count": 45,
   "queries": [
+    "척수소뇌변성증",
+    "척수소뇌실조증",
+    "척수염",
+    "척추 이상 및 가변적 내분비·T세포 기능장애",
+    "척추관절염",
+    "척추질환",
+    "청색 발가락 증후군",
+    "체부백선",
+    "추위 알레르기",
+    "추체외로 장애",
+    "추체외로 질환",
+    "축농증",
     "췌관내유두점액종양",
     "췌장 고형 가성유두암",
     "췌장 고형 가성유두종양",
@@ -50,22 +62,231 @@
     "태아 적아구증",
     "태아순환지속증",
     "태아적아구증",
-    "터너 증후군",
-    "터너증후군",
-    "털뽑기장애",
-    "털세포 백혈병",
-    "테이-삭스병",
-    "테이삭스병",
-    "테타니성 백내장",
-    "토끼눈증",
-    "토안",
-    "통풍",
-    "퇴행성 관절염",
-    "투렛 증후군",
-    "투렛증후군"
+    "터너 증후군"
   ],
-  "failed": 4,
+  "failed": 1,
   "news": [
+    {
+      "id": "f5e60dd54c1e",
+      "title": "22세 연상과 결혼→4년 만에 이혼→마약 인정…유명 女배우의 '굴곡진 인생' 재조명 [MHN:글로벌] - MHN스포츠",
+      "published": "2026-12-11T06:22:23+00:00",
+      "summary": "22세 연상과 결혼→4년 만에 이혼→마약 인정…유명 女배우의 '굴곡진 인생' 재조명 [MHN:글로벌]&nbsp;&nbsp;MHN스포츠",
+      "sources": [
+        {
+          "name": "MHN스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iOWtxVkZpcGtvRktzSVllSDNxeF9IbTFCVlkyN3ZZSHppMXhUN01XeDRoT2tzN3VlSFdfeFdnZVA1SFhqUzJ2NUhMN1F6TEVGZi1VZW5IRFJvVmd5TTdQclphaw?oc=5"
+        }
+      ],
+      "query": "척수소뇌변성증"
+    },
+    {
+      "id": "397d16c67ffb",
+      "title": "“재발 막으려면 중증 재발해야”...시신경척수염 후속 치료제 급여 기준의 역설 - 의학신문",
+      "published": "2026-12-07T21:00:00+00:00",
+      "summary": "“재발 막으려면 중증 재발해야”...시신경척수염 후속 치료제 급여 기준의 역설&nbsp;&nbsp;의학신문",
+      "sources": [
+        {
+          "name": "의학신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOHFzc044TkhpR2tGNGJyRmlYVXoySDdtME9ENUlLVmZrdklXODNBaW0wMVNkN20zSkJpMHRIVWNWSGlBMGZCdHVSbGdNTjNwc3dUanM2Q05TQ2JOYWg3X1FjR1BUNkVVUHc?oc=5"
+        }
+      ],
+      "query": "척수염"
+    },
+    {
+      "id": "39e3d7a46e21",
+      "title": "허가 임상에도 없는 ‘중증 재발’ 기준 왜?...울토미리스 급여기준 재설계 필요 - 의학신문",
+      "published": "2026-12-07T21:00:00+00:00",
+      "summary": "허가 임상에도 없는 ‘중증 재발’ 기준 왜?...울토미리스 급여기준 재설계 필요&nbsp;&nbsp;의학신문",
+      "sources": [
+        {
+          "name": "의학신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hWUpMdjZ2QVpBQ1V5cXE5Si1ReUVFU0wxWHF0M3BfSDNFVmNQcUtiNG5wbXNyaUtQR3JvR210emJZdkxCdnBhdW1Tc1JiVHE3bGZhbVJfZkc1R09TanpGbXBWNVRtajllRkE?oc=5"
+        }
+      ],
+      "query": "척수염"
+    },
+    {
+      "id": "f20667007863",
+      "title": "'O다리' 방치땐 관절염·척추질환까지 부른다 - 파이낸셜뉴스",
+      "published": "2026-12-11T05:17:45+00:00",
+      "summary": "'O다리' 방치땐 관절염·척추질환까지 부른다&nbsp;&nbsp;파이낸셜뉴스",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cc3NacmNNMFY1YXh0V0c1cDIwMTA3MzFudGp0VElnV1JaSXpCNE91RWN2MFRqZXQ3NnBlc0FOTm9WLTlUZWNNeWl6N2hudEhBeG5MQzBzN3djdw?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "874ab479179a",
+      "title": "에이스병원 정재훈 대표원장, ‘2026 대한민국 의료인 대상’ 수상…관절·척추 의료 전문성 인정 - 얼리어답터뉴스",
+      "published": "2026-12-11T02:43:07+00:00",
+      "summary": "에이스병원 정재훈 대표원장, ‘2026 대한민국 의료인 대상’ 수상…관절·척추 의료 전문성 인정&nbsp;&nbsp;얼리어답터뉴스",
+      "sources": [
+        {
+          "name": "얼리어답터뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hc3JVNFN0NVhKMjMwTVhxVkJ4azZzOFZQOTFJZEtfT1FqMnBGcnZveTdIZ2YtYmZidHJkWnR5bkdNcVJET0tUbVl3?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "80af053d378b",
+      "title": "추간공확장술 후 관리 중요... 척추질환 특성에 따라 포인트 달라 - 제민일보",
+      "published": "2026-12-11T01:21:53+00:00",
+      "summary": "추간공확장술 후 관리 중요... 척추질환 특성에 따라 포인트 달라&nbsp;&nbsp;제민일보",
+      "sources": [
+        {
+          "name": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HVi1Gc3M5WXRUSzZQeW5TUjdfZThmeGN4V0NxQ19QUnpRT2ZkMFJRdW5GUGE2ODV4c0NWdlh2VmtackwtbWtOTDVzTktMazA5bWcwWFdOeDlOZnpUbVNRUmF6UEVob2s?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "72229c5d4b9a",
+      "title": "\"척추 MRI 결과만 보지 않고 환자 인생을 보고 진료하죠\" [Weekend 헬스] - 파이낸셜뉴스",
+      "published": "2026-12-10T19:00:00+00:00",
+      "summary": "\"척추 MRI 결과만 보지 않고 환자 인생을 보고 진료하죠\" [Weekend 헬스]&nbsp;&nbsp;파이낸셜뉴스",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85LTE5UUdUSHA5cE5reE1xLWVoUUNSN18zSHpFYS1Dc1NRdGZYc0hRd3pKMldJcFJiUlFVaWJWenVRM011Rkt4Z3hfXzlJUjJTVktOUDY3NF9DZw?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "5e7be13340a6",
+      "title": "고대 안암병원 척추내시경센터 개소 - 메디칼업저버",
+      "published": "2026-12-10T07:44:29+00:00",
+      "summary": "고대 안암병원 척추내시경센터 개소&nbsp;&nbsp;메디칼업저버",
+      "sources": [
+        {
+          "name": "메디칼업저버",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CRlRTUm8zaXB1WWlqanpzU0dNdHVzUjNPRWd3RE50MmJITHNXSXZQUjVxT3ItajFyWnJ5QjNPSGwzMEdjSlZydDJnT2ZTdkZSSnh4dEcyQ25Bemh1SnVJQmpKbnlYZkVvTGVN?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "29972ab29702",
+      "title": "고려대 안암병원 척추내시경센터 개소 - 서울동북신문",
+      "published": "2026-12-10T07:19:12+00:00",
+      "summary": "고려대 안암병원 척추내시경센터 개소&nbsp;&nbsp;서울동북신문",
+      "sources": [
+        {
+          "name": "서울동북신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LYlQ2NnRNY0hOLTZlcVVGbFFEX1VLY0xpd2xqVGYzUHRZaGZEUGhZNmRZVVJGckNjbzFzV0JKRm9DUHlsRGNaUU5UZHRLaXhiR2Z1SXZWelFiYXdMNGdGbjhxRnF2cHhxQlo2cA?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "92c160e51b8d",
+      "title": "팔다리에 근력 약화와 마비 증상을 앓던 73세 환자에게 성공적으로 경추 수술을 시행했습니다. - Vietnam.vn",
+      "published": "2026-12-10T06:41:04+00:00",
+      "summary": "팔다리에 근력 약화와 마비 증상을 앓던 73세 환자에게 성공적으로 경추 수술을 시행했습니다.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVVxQzBLbXVIWkprNEl5RFZnWlJhQ0dSR2N5aGRMVEp4ZF9kMXRBbnNTYi1RZG5LWW55Njg1QVdwODVPV2FGUy1jaExzd05TTFA5WFMxclR4R0JSZXM0aTVoaXhlWnRiamFfdVJRMjB5cjFhMy03RGdCMnU4dXFOc0pOR0EwclBRWlhPbGxOZTE4bzRfZ2psUGRGajlFdXUzWXdpcA?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "211703355006",
+      "title": "[메디컬금강]겨울비는 그쳐도 허리통증은 남는다, 주말 영하권 추위에 척추 건강 비상 - 금강일보",
+      "published": "2026-12-10T05:05:47+00:00",
+      "summary": "[메디컬금강]겨울비는 그쳐도 허리통증은 남는다, 주말 영하권 추위에 척추 건강 비상&nbsp;&nbsp;금강일보",
+      "sources": [
+        {
+          "name": "금강일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42Yk1LdVZiYy1iY1lNUjNGNUlTMkozdWlKX2F4d0pmckhBcHVIQmI4YkR5dTU0T1F3aFZkYkpQUmZlRXZuNE5PR2pkY04wcEE5Mll4VzdRcnI1NGI1WWpIVkduckNIYVNfUVE?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "0b74218e0bdb",
+      "title": "동탄시티병원, 멕시코 의료진 대상 척추내시경 수술 참관 진행…글로벌 의료 기술 교류 확대 - 바이오타임즈",
+      "published": "2026-12-10T02:43:56+00:00",
+      "summary": "동탄시티병원, 멕시코 의료진 대상 척추내시경 수술 참관 진행…글로벌 의료 기술 교류 확대&nbsp;&nbsp;바이오타임즈",
+      "sources": [
+        {
+          "name": "바이오타임즈",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvTlhlUDk5bjhDZTc1UVpWNnE1bU9ZWnFMMmZzSHZqYlRra1ZudHI1Y1ZSdnlNcE5JRE82ai1GQ2E0d1VRRVBCWjNDak1yYkxiSjBoZ0w2UHpKcjRMUGhGLUpPbGF3dzRoMnpXMw?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "d085d4855f9c",
+      "title": "우리들병원, 척추 인대재건술·최소침습 내시경 수술 집중 조명 - 글로벌경제신문",
+      "published": "2026-12-10T02:41:56+00:00",
+      "summary": "우리들병원, 척추 인대재건술·최소침습 내시경 수술 집중 조명&nbsp;&nbsp;글로벌경제신문",
+      "sources": [
+        {
+          "name": "글로벌경제신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMF95M3hCV1d0cFh0REZtYkM5YXZFOHB1MzJFcDdpOU9aX1l4WkVPUTZIaWtrbG5Za18wTTA4RzE4dnRmUmFHdHg1QmRWMHd0cl8yUHlRVlI3em9iZ29rRkx3YTFTR1NUVHl6MdIBcEFVX3lxTE1uN0NKWDh4ZGlsbjlhZXJKZnFuWXVpVEhCdXFaRkEwWTFQRm9xTl94eUV5empHN081aEw3cEozSDRMRzhLNHdwSHd2OER6ME9oaldMY2pQajBndG1BelpKTmJ0YVlYV3Z6Z29WZ2J5OXA?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "aa11beae7df7",
+      "title": "(97) 추워서 생기는 알레르기?…찬바람 불면 붉고 가렵다면 ‘한랭 두드러기’ - 농민신문",
+      "published": "2026-12-10T02:00:00+00:00",
+      "summary": "(97) 추워서 생기는 알레르기?…찬바람 불면 붉고 가렵다면 ‘한랭 두드러기’&nbsp;&nbsp;농민신문",
+      "sources": [
+        {
+          "name": "농민신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiWDlkWnRFam02eHhPWFVTSVpQQUVTTjI0cTBkb0czLVRXejU3bGE2Wmh5bWRLY3MxQk9neFFVVElLbG5pNEUxZ2N4bVExLWZrX21SMlU3Z1NYUQ?oc=5"
+        }
+      ],
+      "query": "추위 알레르기"
+    },
+    {
+      "id": "624f4cc126ee",
+      "title": "“감기인 줄 알았는데 석 달째”…축농증 급성·만성 가르는 12주 기준 - 뉴스와",
+      "published": "2026-12-10T12:13:00+00:00",
+      "summary": "“감기인 줄 알았는데 석 달째”…축농증 급성·만성 가르는 12주 기준&nbsp;&nbsp;뉴스와",
+      "sources": [
+        {
+          "name": "뉴스와",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNXdVb05fNEU0aW1lbXZ0Rnh4LVF2WU5EUURSc2wzZ1Y1dmFULUg2UFlfeDZfWEhrOUswRmx5UnJqaGdCcnBzWU11bm5HcnZReUg4dUVKVGNGN2Q0ZzRiaG4zdll4WW1fTndreEJQRjdQM09MM3Z0SA?oc=5"
+        }
+      ],
+      "query": "축농증"
+    },
+    {
+      "id": "cf3f22eeb892",
+      "title": "하나손해보험, 장기 보장성상품 ‘우선’ - 보험신보",
+      "published": "2026-12-06T15:00:00+00:00",
+      "summary": "하나손해보험, 장기 보장성상품 ‘우선’&nbsp;&nbsp;보험신보",
+      "sources": [
+        {
+          "name": "보험신보",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiajB3MjctWjBnVS1JQ080OUY4YVcxNll0R1RObUFsRFA0VnMtSG5UcEd4XzRPV2tZaWpLNGhyM1JsZGtvbzZhSDFlYzlNanFTUERmMXJJcmFhVHBqLUtlNHpLYUN3LUE2MTRr?oc=5"
+        }
+      ],
+      "query": "축농증"
+    },
+    {
+      "id": "26046743ca50",
+      "title": "“술에는 장사가 없다”…알코올이 우리 몸에 미치는 영향 - 코메디닷컴",
+      "published": "2026-12-11T00:15:00+00:00",
+      "summary": "“술에는 장사가 없다”…알코올이 우리 몸에 미치는 영향&nbsp;&nbsp;코메디닷컴",
+      "sources": [
+        {
+          "name": "코메디닷컴",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBnaUNRM3k2Qm1nLVo2S3hNcWFpLUpxZG0tMGwyRXpFNEtGTmpSWS05Nmt4cXROUkExLXA5MGJCTDdtZw?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
     {
       "id": "606121b87d4a",
       "title": "우엉조림에 씌운 췌장암 누명…흡연·비만 등 위험 요인 점검 - 뉴스와",
@@ -93,56 +314,17 @@
       "query": "췌장염"
     },
     {
-      "id": "411a81ce0d66",
-      "title": "위고비·마운자로 맞고 송년회 간다면?⋯술 마실 때 꼭 지켜야 할 3가지 - 코메디닷컴",
-      "published": "2026-12-07T08:50:00+00:00",
-      "summary": "위고비·마운자로 맞고 송년회 간다면?⋯술 마실 때 꼭 지켜야 할 3가지&nbsp;&nbsp;코메디닷컴",
+      "id": "879aad2cda36",
+      "title": "만 19세 성인, 연말까지 놓치지 말아야 할 '건보혜택'은? - 매경헬스",
+      "published": "2026-12-07T20:00:00+00:00",
+      "summary": "만 19세 성인, 연말까지 놓치지 말아야 할 '건보혜택'은?&nbsp;&nbsp;매경헬스",
       "sources": [
         {
-          "name": "코메디닷컴",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1MWVJ4ZU9heU9peUo3MmJ5TmJYS2JzVjlYS2hSb0lWM2N3S01Kc2VXLW1fYnZBNVpEZ2EyZU02UG9yUQ?oc=5"
+          "name": "매경헬스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EQnVrOUVpVjNpaDZPUDJmRjlvR3ZwY281cWdIOFRrZ3MyOXBVRWxfeXpCQUY5NXpPXzdYcV9INkFCUWo5UVJqZUI2V1lMa293VGxVY2dZcHhESndSXzBycmN5TGJJbFB1NkFNWA?oc=5"
         }
       ],
-      "query": "췌장염"
-    },
-    {
-      "id": "11f6bf6234fe",
-      "title": "38세 여성의 혈액이 우윳빛처럼 하얀색을 띠는 사건이 발생해 많은 사람들을 놀라게 하고 있다. - Vietnam.vn",
-      "published": "2026-12-06T21:34:07+00:00",
-      "summary": "38세 여성의 혈액이 우윳빛처럼 하얀색을 띠는 사건이 발생해 많은 사람들을 놀라게 하고 있다.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFpaTXdpUjZGcXhYNTl1akZIdUNHUE04T3RDU3hlYVhKRklkaVdWSVdhdjdMVFdCUV9ZMVdJbmdmMWFBQ3VXV0ZEQlRwR29Ydmpka0wtbmZqZi1wVGdhWXh2NlFLX1QyR2puQVJaOGc3MlUydUVBUnZMLTROMnZLdG1QNDRJa3VDbXozLUljdlE1NDB2Um11VW9TaThnWDFDUWJJUmtYVmhmQjRkTjVlMURB?oc=5"
-        }
-      ],
-      "query": "췌장염"
-    },
-    {
-      "id": "026d0eb349d1",
-      "title": "[명의] 비만 주사제, 췌장염∙시력상실 등 부작용에 대한 진실은? - Queen 이코노미퀸",
-      "published": "2026-12-04T08:30:00+00:00",
-      "summary": "[명의] 비만 주사제, 췌장염∙시력상실 등 부작용에 대한 진실은?&nbsp;&nbsp;Queen 이코노미퀸",
-      "sources": [
-        {
-          "name": "Queen 이코노미퀸",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWUFNINnFlMld5eGZVRzcyM1ZYTmIySzd5SWhnOFAtUzk1aDV0VzU3LVlvTzlyTnM3NTNfeDhTTVJ4bWRkaDhGN0ZoOFNENFdjejdpcG9PRTdlVGtkWFZnVzZnYlg2LVpa?oc=5"
-        }
-      ],
-      "query": "췌장염"
-    },
-    {
-      "id": "02aaa71f96b5",
-      "title": "\"약값 아끼려다 눈 멀라\"…'스시·마라자로' 원정대의 위험한 도박 - 뉴스1",
-      "published": "2026-12-04T05:04:35+00:00",
-      "summary": "\"약값 아끼려다 눈 멀라\"…'스시·마라자로' 원정대의 위험한 도박&nbsp;&nbsp;뉴스1",
-      "sources": [
-        {
-          "name": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mSXN0bmxjM3IyZVd5Tk1raUlTQ2s3NEhwTlFBUzlySjJCbmRrUWRVbkMyRWd4N2JFNVN0S0pQbjNjcXUxLWU4ZGtCVG10VGptSkE?oc=5"
-        }
-      ],
-      "query": "췌장염"
+      "query": "치은염"
     },
     {
       "id": "5333231faf2a",
@@ -184,6 +366,19 @@
       "query": "침습성 칸디다증"
     },
     {
+      "id": "94c748f0994c",
+      "title": "겨울철 질염, 옷차림과 생활 습관에 따른 증상 특징 - 공감신문",
+      "published": "2026-12-11T03:05:00+00:00",
+      "summary": "겨울철 질염, 옷차림과 생활 습관에 따른 증상 특징&nbsp;&nbsp;공감신문",
+      "sources": [
+        {
+          "name": "공감신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfektIblBsYTZMS3h1U1pmQUw5eW5Qbm1XRDdNTENFN2p5WGtjbnFlMnhJdG16cXMtV2QxbkN3VklNUGxUV3ZkZGUyZTJ6VlhiWWhHUGk1dFRMYWtwV0pyVklDVElxZWJM?oc=5"
+        }
+      ],
+      "query": "칸디다 질염"
+    },
+    {
       "id": "ec4461e82f43",
       "title": "[만화 그리는 의사들]〈433〉재발성 칸디다의 치료 방법 - 동아일보",
       "published": "2026-12-09T19:30:00+00:00",
@@ -192,6 +387,19 @@
         {
           "name": "동아일보",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrNkpfazZiTlBnd1lJR3Y4WVh6aTJCNlh0aVAwdDNpWGtncENwTUdVU2dFQUtCRnpaLUsweEtzQjY4WDYwellHMXJqSTEzSmY3YTBLZHNGVUJaTHF5N2pEY2RfaUxnenBlSVNad09oUdIBZkFVX3lxTE5WLWxFN3lXbEpxVmxUaWlFRUJpdUFhczFEcHhxTUhsa2cySE5Ed2hWc1VQRS03MFp6eGdDdXMwOVotVFdRZ3dHdHMtRnM2S1RJMC1XY1hLU1U1TzFVc0liaFhuRmNEZw?oc=5"
+        }
+      ],
+      "query": "칸디다 질염"
+    },
+    {
+      "id": "2c8776616950",
+      "title": "질염, 원인에 따라 증상과 치료법 달라 - 비건뉴스",
+      "published": "2026-12-08T06:24:05+00:00",
+      "summary": "질염, 원인에 따라 증상과 치료법 달라&nbsp;&nbsp;비건뉴스",
+      "sources": [
+        {
+          "name": "비건뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qRW9GSFF6Y2tJX2dBUDRiVUpzLUc4bm1hdFhfMkM0Q1dsdFRRd3ZQNWt3TlNGWk1kVXFYM2Ixa2VfbW0zbEMzcGhmZ1B6cUFYR1hGUjY2UVlOdE9uYWliLVd5V21lZw?oc=5"
         }
       ],
       "query": "칸디다 질염"
@@ -210,6 +418,58 @@
       "query": "칸디다증"
     },
     {
+      "id": "ccaaabebdd94",
+      "title": "복지 현장을 묵묵히 지켜온 사회복지인 20명… ‘제11회 사회복지실천가대상’ 수상 - 베이비뉴스",
+      "published": "2026-12-09T02:15:07+00:00",
+      "summary": "복지 현장을 묵묵히 지켜온 사회복지인 20명… ‘제11회 사회복지실천가대상’ 수상&nbsp;&nbsp;베이비뉴스",
+      "sources": [
+        {
+          "name": "베이비뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WckFfTU84Wm5pX2E2YW5GWF9XQzhxYkRzcHowa0RGQkZ2bFNFWE1XNkg4RDZ2SEpXNTNINWk1ak1nYkk4RXc5X1BBbGVFQmwzVEt4OTFBX0czQnRYRnhZcmxyekd1TV9Zbjd1Rw?oc=5"
+        }
+      ],
+      "query": "코감기"
+    },
+    {
+      "id": "2018d98b48b7",
+      "title": "\"담배 줄이려 전자담배까지 피웠는데\"…이 위험 최대 2.37배? - 매경헬스",
+      "published": "2026-12-05T07:00:00+00:00",
+      "summary": "\"담배 줄이려 전자담배까지 피웠는데\"…이 위험 최대 2.37배?&nbsp;&nbsp;매경헬스",
+      "sources": [
+        {
+          "name": "매경헬스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yenBYSzdzX0dVOGVoel9JWEpocFdhM0h0LTQ3cEJGTjlkOGRZeVdvRlYyZE96bzdzRkY2S3lVZHZfTzNsM1REZ2swUDlJcjBxX0xZbF92bzhyZVJDNHlHYmhLNkhaVGVOUUVXcA?oc=5"
+        }
+      ],
+      "query": "코감기"
+    },
+    {
+      "id": "401e3e9ee52b",
+      "title": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전 - 메디코파마",
+      "published": "2026-12-11T00:22:56+00:00",
+      "summary": "노보노디스크, 비만약으로 코로나19 후유증 치료 도전&nbsp;&nbsp;메디코파마",
+      "sources": [
+        {
+          "name": "메디코파마",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XQ2JzOEZWYlUyeXhwdDZIdmN0R1diZnZvaVpmakJSSXdNWE1tQXktc0xZVkNQeWNHVWUwZ3FGTXVvTHhlT01ubVJsdnV6XzBHdEpoQ180dmM2eFFSVk5ydkhHVk93eDN0X1IyMWdackNQQQ?oc=5"
+        }
+      ],
+      "query": "코로나19 후유증"
+    },
+    {
+      "id": "e9865c858664",
+      "title": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을 것 - 메디컬투데이",
+      "published": "2026-12-10T23:18:12+00:00",
+      "summary": "코로나19 백신 배분 시 성별 사망 위험 고려했다면 사망률 격차 줄었을 것&nbsp;&nbsp;메디컬투데이",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lbmNOOEdncVZEVC1MVTdyVUpWazhDdkpRUU50d29pdDFqdjJDNU01Z3ZpVWFkbDJUcGZ0UVNnOWVYdUdURV9qNW9kNXRDcnpzQ3dDTUtrZ1pqTE5fNE5xbFdvVGpxWDgzOUtxdA?oc=5"
+        }
+      ],
+      "query": "코로나19 후유증"
+    },
+    {
       "id": "c0187cb578dd",
       "title": "롱코비드 환자 4년 진료비 1,805달러 더 들었다…美 8만 명 분석 - www.famtimes.co.kr",
       "published": "2026-12-07T23:58:00+00:00",
@@ -223,131 +483,131 @@
       "query": "코로나19 후유증"
     },
     {
-      "id": "c911b2f9a835",
-      "title": "54세 이윤석, 충격 탈모 근황…이경규 “짠하다 윤형빈 때문에 들통나”[핫피플] - OSEN",
-      "published": "2026-12-10T22:50:00+00:00",
-      "summary": "54세 이윤석, 충격 탈모 근황…이경규 “짠하다 윤형빈 때문에 들통나”[핫피플]&nbsp;&nbsp;OSEN",
+      "id": "214f8fe869f3",
+      "title": "풍성한 줄 알았는데…이윤석·하하, 가발부터 탈모약까지 '웃픈 고백' [엑's 이슈] - 엑스포츠뉴스",
+      "published": "2026-12-11T11:45:01+00:00",
+      "summary": "풍성한 줄 알았는데…이윤석·하하, 가발부터 탈모약까지 '웃픈 고백' [엑's 이슈]&nbsp;&nbsp;엑스포츠뉴스",
       "sources": [
         {
-          "name": "OSEN",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4MEVfSjZVVjg5bURnUjZXN0FhcXdxdHphSTR1TXpSTUZQaE5HQ1hPdmxSdC03VFpqN0JENEVXdlJLUjBabzJ0aXpseWgyQW95TmU0Vg?oc=5"
+          "name": "엑스포츠뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnajgtVXVXNmJvUFlNSXVubXpVckE2MUI2WlhEQ2RDZnR5V1pYZ0tUZGQ0dkR5NnpJTGU2dWo1aGNxcFVqVlN2WUhmQjJvQzRBX3RMUw?oc=5"
         }
       ],
       "query": "탈모"
     },
     {
-      "id": "3822525b52fa",
-      "title": "54세 이윤석 맞아? 충격 탈모 비주얼 \"어머니가 우셨다\" 먹먹 근황[스타이슈] - 스타뉴스",
-      "published": "2026-12-10T22:49:54+00:00",
-      "summary": "54세 이윤석 맞아? 충격 탈모 비주얼 \"어머니가 우셨다\" 먹먹 근황[스타이슈]&nbsp;&nbsp;스타뉴스",
+      "id": "913b4b607464",
+      "title": "두피 스케일링과 샴푸를 한 번에…니즈테크 ‘보엘브 가르디앙’ 출시 - 뉴스탭",
+      "published": "2026-12-11T11:18:22+00:00",
+      "summary": "두피 스케일링과 샴푸를 한 번에…니즈테크 ‘보엘브 가르디앙’ 출시&nbsp;&nbsp;뉴스탭",
       "sources": [
         {
-          "name": "스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5eDBEMWhzdkp1Yll6WDU2ZFMxbU05cDBtVVVhYkhIaW5Pbm1sVmF1aFZFX3FiT2ktRDV0ZnhlYlVVMFFCZ3VSVW41QThxVG56SUJzX2l3U3pqbFVCRGEyM2JpYm1xNzdndmx2TmFpZDRTT2c?oc=5"
+          "name": "뉴스탭",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05MGh3QkZRUWd5YTZMUllZRUVtdm84ZWpmcmxtZGNxcVIxRDdDeURvQXMzWHl5UzdvQ0lfdmJXbWlsLVJUTHRZUVp5TldYeWJmOW9sRDhDcEM3Sm5zQmVWWWFFRlBpYmxGOFB3Uw?oc=5"
         }
       ],
       "query": "탈모"
     },
     {
-      "id": "f5a07f604683",
-      "title": "이윤석, 30대부터 시작된 탈모…“미용실 가도 스타일링 안 나와” - 세계일보",
-      "published": "2026-12-10T22:39:29+00:00",
-      "summary": "이윤석, 30대부터 시작된 탈모…“미용실 가도 스타일링 안 나와”&nbsp;&nbsp;세계일보",
+      "id": "9ef3d845c685",
+      "title": "이윤석, 모자 벗고 탈모 공개…30년 만 처음 본 이경규 “가슴이 찡하다” - 일간스포츠",
+      "published": "2026-12-11T10:27:00+00:00",
+      "summary": "이윤석, 모자 벗고 탈모 공개…30년 만 처음 본 이경규 “가슴이 찡하다”&nbsp;&nbsp;일간스포츠",
       "sources": [
         {
-          "name": "세계일보",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13OHpMTXJzczNtNTVDNVJfSy1lWUJHVTFUM3Z3SmxOUDRWZkdIbGVEaVhzRE10dnM2ekNQQ3Y0T21KS2h6VWFlTWRYNjcyYURQdjJ5ZHppZkTSAVRBVV95cUxNVDFwbndnSHktXzZFUG5CUTlpenVodlItTlVTRU00cG1TY004Tmh6Y2k1RUt0N0tnTlJlX3Q1dWt6WG9yWlFaY3dWdWdZV2xHXzJGQUM?oc=5"
+          "name": "일간스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ZV9RR0hZU1BrZ09KTmk2dDZ3Q3YtUTdiNHljc1dXcTAzbXBYRkJmN3FqMy02Tmo3ZWRrWHFDd2cxQVlrS1lFQ1pxN3VmWkd3QURSOHRxUHlJWDg?oc=5"
         }
       ],
       "query": "탈모"
     },
     {
-      "id": "8945e127098d",
-      "title": "\"30년 지기 이경규도 가슴 찡해졌다\" 모자 벗고 충격적인 탈모 실태 공개한 이윤석의 근황 - 애니멀플래닛",
-      "published": "2026-12-10T21:26:00+00:00",
-      "summary": "\"30년 지기 이경규도 가슴 찡해졌다\" 모자 벗고 충격적인 탈모 실태 공개한 이윤석의 근황&nbsp;&nbsp;애니멀플래닛",
+      "id": "f2ceb4b94df1",
+      "title": "탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도 - 보건신문",
+      "published": "2026-12-11T07:26:40+00:00",
+      "summary": "탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도&nbsp;&nbsp;보건신문",
       "sources": [
         {
-          "name": "애니멀플래닛",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXaUI2Y2FBWXVvU2taN2tWY3k2anNPTXhyaGtfalZ1RTFOOTVjN0tlQ1dGWU43QThtNFpIQm5mSmtlQkV5WW5Yci00V09xUEJnalFYMzNOZFNKbTdvVi1F?oc=5"
+          "name": "보건신문",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5"
         }
       ],
       "query": "탈모"
     },
     {
-      "id": "5c49d25acc4f",
-      "title": "일명 ‘땜빵’ 원형탈모 방심하면 안 되는 이유 [kuki 건강] - 쿠키뉴스",
-      "published": "2026-12-10T21:00:04+00:00",
-      "summary": "일명 ‘땜빵’ 원형탈모 방심하면 안 되는 이유 [kuki 건강]&nbsp;&nbsp;쿠키뉴스",
+      "id": "d1976033fa58",
+      "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 ‘보엘브 가르디앙’ 출시 - BBS",
+      "published": "2026-12-11T07:20:50+00:00",
+      "summary": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 ‘보엘브 가르디앙’ 출시&nbsp;&nbsp;BBS",
       "sources": [
         {
-          "name": "쿠키뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5"
+          "name": "BBS",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tZXRieEpIMkZnU0NYX0hjOUljN3JRU0hKU3BpUi1UOExMVl9jRHlBU1VCM0tZMlhaZFpKT3NZY0JQZUd3VEp3aV96Zkl1eTNBQ3YyQnRsYmppUVlmMjhsaDVSR29zdGdDYzNN?oc=5"
         }
       ],
       "query": "탈모"
     },
     {
-      "id": "020d9a830502",
-      "title": "이윤석, 가발 벗고 탈모 공개…“30대부터 시작” - 재경일보",
-      "published": "2026-12-10T19:41:00+00:00",
-      "summary": "이윤석, 가발 벗고 탈모 공개…“30대부터 시작”&nbsp;&nbsp;재경일보",
+      "id": "2be2c427c9d4",
+      "title": "이윤석, 20년 넘게 숨겨온 탈모 고민…이경규의 특별한 연말 선물 - 메디컬투데이",
+      "published": "2026-12-11T07:02:22+00:00",
+      "summary": "이윤석, 20년 넘게 숨겨온 탈모 고민…이경규의 특별한 연말 선물&nbsp;&nbsp;메디컬투데이",
       "sources": [
         {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMnVmZDFQSUt6bnMwOE5hUDZLdmhHWVIyTVVpUHBKemtaY3BUM0wzdGtiV0lHZnZZY3hFNjZ1UGhDTnkxY2VEV0haUQ?oc=5"
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZakZ6MUNJQU5UWHB3U1B4YTdKVTR3dXBZd0pjLUZDM2pLUlkwLTh1N0lJSklYRUd1UE12Mmwxc25fc3VNRTNyanBqMUg4T2tTMTVoblBBbWlLOFczdS1oVm9JeGZLQThJS2Z0Yg?oc=5"
         }
       ],
       "query": "탈모"
     },
     {
-      "id": "9b36d0fa7207",
-      "title": "‘탈모’ 이윤석, 최산 스타일 가발 쓰고 만족 “나 잘생겼네” - iMBC 연예",
-      "published": "2026-12-10T16:41:00+00:00",
-      "summary": "‘탈모’ 이윤석, 최산 스타일 가발 쓰고 만족 “나 잘생겼네”&nbsp;&nbsp;iMBC 연예",
+      "id": "39b5850965a6",
+      "title": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 출시…두피·모발 관리 시장 진출 - 뉴스플릭스",
+      "published": "2026-12-11T06:18:17+00:00",
+      "summary": "샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 출시…두피·모발 관리 시장 진출&nbsp;&nbsp;뉴스플릭스",
       "sources": [
         {
-          "name": "iMBC 연예",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hUFJhX2ZPeW9QTUtnVU1rNjJ2SDhoTFYtSnAwdFZxRmZfVTNRZEdITklkMjRLa2NqOHp1OEhDM2ZPcjNFbmFvbmw1STBsYkhtU0dlbw?oc=5"
+          "name": "뉴스플릭스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pZW9ZdldQMWh3M1lwN09NRTJXa0xmMXZzeV92UGtoYVBZdmJ3SUVwSWtpRWNveGtlWDg2LW9JcmxnQUVwb1VhVHl2b0lNUm1RNHZjYUJBeUp2bzA2MVY1Z25sbEVOSUJaQjNvbQ?oc=5"
         }
       ],
       "query": "탈모"
     },
     {
-      "id": "d2870cf50fe5",
-      "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\" - 뉴시스",
-      "published": "2026-12-10T15:00:00+00:00",
-      "summary": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"&nbsp;&nbsp;뉴시스",
+      "id": "4f65ab8f81ea",
+      "title": "마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 점검 - 이코노미사이언스",
+      "published": "2026-12-11T05:25:00+00:00",
+      "summary": "마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 점검&nbsp;&nbsp;이코노미사이언스",
       "sources": [
         {
-          "name": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12bUlHOGdYZG5NNlphUG1pcG91c2VFbzZuMDNNOTR1LXFOdGhqWnFtbWN5S3Q4bk8yN3lBcmdUY2dIRklfTWI5djVyVEQ3bkxZYnkwZFpWaTFfbF9kRFdGX9IBeEFVX3lxTFBtc0dzb180V3E4aGZZNURlUlE5WTlHSnNsUk5tZmNHSG5zRjVCMnVZM011RXB5MW9BTGVZSlRuY1AyZy1XbFVPU3VONEhqTDlJc0dWSVFJcTVINXgtSWhVcHdlMlhQQjdJYWdZUV9rYUhMNkQ2a3VXWg?oc=5"
+          "name": "이코노미사이언스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51NDRzN0dFUjVFdU9zaUNNd0NLbjVhMEFxTkZHelJ5aXdhdEo2cVVkelBCQnFqbFd3aDlSemxyZVoyMUlZT3EzUmgycm1aUVFSTGVISnZ5XzdJSHdRY1pUU21rYURvMnFhUmRHcFd2QQ?oc=5"
         }
       ],
       "query": "탈모"
     },
     {
-      "id": "74301804b59d",
-      "title": "이윤석, 고작 50대인데···탈모로 어머니까지 울렸다('갓경규') - Chosunbiz",
-      "published": "2026-12-10T14:33:00+00:00",
-      "summary": "이윤석, 고작 50대인데···탈모로 어머니까지 울렸다('갓경규')&nbsp;&nbsp;Chosunbiz",
+      "id": "34828a04c2ce",
+      "title": "가발 벗은 이윤석, 탈모 상태 '충격'…\"어머니가 우시더라\" - 머니투데이",
+      "published": "2026-12-11T05:05:53+00:00",
+      "summary": "가발 벗은 이윤석, 탈모 상태 '충격'…\"어머니가 우시더라\"&nbsp;&nbsp;머니투데이",
       "sources": [
         {
-          "name": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tnc9IBpwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tncw?oc=5"
+          "name": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5"
         }
       ],
       "query": "탈모"
     },
     {
-      "id": "3f3aababfc5d",
-      "title": "이윤석, 가발 벗고 탈모 상태 공개 \"어머니도 우셔\" (갓경규) - 티브이데일리",
-      "published": "2026-12-10T14:03:40+00:00",
-      "summary": "이윤석, 가발 벗고 탈모 상태 공개 \"어머니도 우셔\" (갓경규)&nbsp;&nbsp;티브이데일리",
+      "id": "b0321a1563cd",
+      "title": "이윤석, 오랜 탈모 고민 고백…가발 벗은 아들 모습에 어머니 눈물 - 파이낸셜뉴스",
+      "published": "2026-12-11T04:36:19+00:00",
+      "summary": "이윤석, 오랜 탈모 고민 고백…가발 벗은 아들 모습에 어머니 눈물&nbsp;&nbsp;파이낸셜뉴스",
       "sources": [
         {
-          "name": "티브이데일리",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEVzZZNDhzMHI2NkdGa21YTTZPeXRUVTdSMXB1WU5VZEpIUDNtUDJvUEozYm9jNDh2eDE4cFJPT2FDTnNWandnUUk5c0VESEpRTjRUUTlzR0hyUmtjRlp0MWxqLVVOZUxySXBj?oc=5"
+          "name": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TWxtdnVoZ2h4RWRObjJ3SGJhRnE2WXBhR2lITXFnOXVLenhLT0lnTnpTV3QxRmJGZThud1o5M2FIVE5IVHAtUnhqVWpIS25iRWp1NXZlcHNNdw?oc=5"
         }
       ],
       "query": "탈모"
@@ -390,162 +650,6 @@
         }
       ],
       "query": "터너 증후군"
-    },
-    {
-      "id": "0150ceb4e83e",
-      "title": "성형에 4억 원 넘게 쓴 日 미용클리닉 원장… “잠잘 때 눈 안 감겨” - 코메디닷컴",
-      "published": "2026-12-09T02:19:00+00:00",
-      "summary": "성형에 4억 원 넘게 쓴 日 미용클리닉 원장… “잠잘 때 눈 안 감겨”&nbsp;&nbsp;코메디닷컴",
-      "sources": [
-        {
-          "name": "코메디닷컴",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5DTUtmZU8xSlA5Z1Z5OGgwNTNJZWhINzh0NkNabDU3Z1lUUEpSVXV5dnZnTkw0c2ZuN25GVlI0aEZUdw?oc=5"
-        }
-      ],
-      "query": "토끼눈증"
-    },
-    {
-      "id": "3c04491549fa",
-      "title": "[건강올레길] “의자에서 일어설 때마다 무릎이 시큰” 무릎관절증 환자 335만 명, 60~70대가 65% - 스포츠동아",
-      "published": "2026-12-10T09:16:43+00:00",
-      "summary": "[건강올레길] “의자에서 일어설 때마다 무릎이 시큰” 무릎관절증 환자 335만 명, 60~70대가 65%&nbsp;&nbsp;스포츠동아",
-      "sources": [
-        {
-          "name": "스포츠동아",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jM1pINWF0M3JaTDI4ZkUxUzlJYTZQbmJCV1kxTXE2bHdlcjRCcGlwbWJGRnl4bnFtNmJRLUdTNjFLU2xOUWczUVp1SnhVSDB6LXBtY0ZtT3Z3SFQ5b0J2NGVJN2psSnBldHFhMkJ1OA?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "5142e953bc20",
-      "title": "12월 추워지는 날씨에 심해지는 퇴행성 관절염, 초기 치료 중요 [강영훈 원장 칼럼] - 미디어파인",
-      "published": "2026-12-10T06:42:37+00:00",
-      "summary": "12월 추워지는 날씨에 심해지는 퇴행성 관절염, 초기 치료 중요 [강영훈 원장 칼럼]&nbsp;&nbsp;미디어파인",
-      "sources": [
-        {
-          "name": "미디어파인",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "b099acc1b4cd",
-      "title": "기온 떨어지면 무릎도 아프다... 주사치료·운동은 언제? - 스포츠월드",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "기온 떨어지면 무릎도 아프다... 주사치료·운동은 언제?&nbsp;&nbsp;스포츠월드",
-      "sources": [
-        {
-          "name": "스포츠월드",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KNWFzemFKclNhWlRjMmNuRGs3TkV1YVM1bzNFUzNXRjJjZVhhWi1CcFFGYmc0NFltRTJWUU9ldUg5elBZdExDcXJScUNKTmhPc2VwMmZpYWs5cG85OTRUMHdB?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "48db93c0114e",
-      "title": "네이처셀, 조인트스템 미 허가 신청...FDA CMC 검토 답변 수령 - 글로벌경제신문",
-      "published": "2026-12-10T00:04:49+00:00",
-      "summary": "네이처셀, 조인트스템 미 허가 신청...FDA CMC 검토 답변 수령&nbsp;&nbsp;글로벌경제신문",
-      "sources": [
-        {
-          "name": "글로벌경제신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10cm5MbUl1ZE5uTnRDNzBOaFQtdVU3dXE1UTNibFkyR2xKaXZPS1FEQ0I1VkJYS0daNHc3LXNVLVZkU1FyZDZFVXBseVpJNkYxbl9oZjlFT1Ftb25rbS1FN3BnX3I4OTc0c3ByUNIBcEFVX3lxTFB2bldER3N6WjJsSktLM3RJVmJnR1Rha2hSWUVHZHgtNUlpM2doUVpNSzgxUlBLV1I2ejIybXFmLUtmMjlrcGhzb3lNSk9NdWRBSkVhQnpIekhxbm5LYkltQXpWcGVQYnpJNjVCZ1VvOXQ?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "8048fac62f66",
-      "title": "\"추워서 무릎 시큰한 줄 알았는데\"…관절염 아닌 '이 질환'일 수도 - 매경헬스",
-      "published": "2026-12-09T20:00:00+00:00",
-      "summary": "\"추워서 무릎 시큰한 줄 알았는데\"…관절염 아닌 '이 질환'일 수도&nbsp;&nbsp;매경헬스",
-      "sources": [
-        {
-          "name": "매경헬스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "f4be36301dad",
-      "title": "일어날때 아이고 내 무릎…\"쪼그려 앉지 마세요\" - 뉴시스",
-      "published": "2026-12-09T16:01:00+00:00",
-      "summary": "일어날때 아이고 내 무릎…\"쪼그려 앉지 마세요\"&nbsp;&nbsp;뉴시스",
-      "sources": [
-        {
-          "name": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43V2dwQmJJazl3Z3IxdzE2akFJLTFVbHQzQVBjZWUySTRrU2FNdVZHdElrQU1SSFV0MFIwbmNIdzA4QjBTZGtMQUxudVM4RXBLZmdsR0dya1p2eUZVaWpRT9IBeEFVX3lxTE1oekpaX19kNVhud21WSUc4ZjRGaWJhZXpTRk0wY2xMQWI4T1Z6RFJsS0lpbWgtQ2t1c3dveVdNT1d5NWFUOFF2N1FwRm42RXR0WU9NQ1MxaFZyZHh3YVFpTWotSmY2c2lxLU1Bbk1FX1lfNFl2WUxkZg?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "f65402ec7332",
-      "title": "무릎 통증에 계단 오르내리기 힘들다면… 골관절염 신호일 수도 - 메디컬투데이",
-      "published": "2026-12-09T02:23:02+00:00",
-      "summary": "무릎 통증에 계단 오르내리기 힘들다면… 골관절염 신호일 수도&nbsp;&nbsp;메디컬투데이",
-      "sources": [
-        {
-          "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "18eebeef50cf",
-      "title": "[정형외과 수술 바로알기]무릎이 보내는 신호 ‘퇴행성 관절염’ 초기 확인 핵심 - https://www.medicalworldnews.co.kr/",
-      "published": "2026-12-08T08:17:46+00:00",
-      "summary": "[정형외과 수술 바로알기]무릎이 보내는 신호 ‘퇴행성 관절염’ 초기 확인 핵심&nbsp;&nbsp;https://www.medicalworldnews.co.kr/",
-      "sources": [
-        {
-          "name": "https://www.medicalworldnews.co.kr/",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "bdeb369464b7",
-      "title": "-줄기세포 2-1 - 파주시대",
-      "published": "2026-12-08T06:27:00+00:00",
-      "summary": "-줄기세포 2-1&nbsp;&nbsp;파주시대",
-      "sources": [
-        {
-          "name": "파주시대",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnSlNNdUhsbnB1RFFnNDJadzEtQWplUmpLaVdibDFEbEdvbUVjVTlTNkh5UzgyVEVYZTlldzhiMnRQN2xvLWZtQmk1TQ?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "30b28c63e627",
-      "title": "[메디컬금강]비 오면 쑤시고 추워지면 시린 무릎, 그 이유가 있었다 - 금강일보",
-      "published": "2026-12-08T05:16:30+00:00",
-      "summary": "[메디컬금강]비 오면 쑤시고 추워지면 시린 무릎, 그 이유가 있었다&nbsp;&nbsp;금강일보",
-      "sources": [
-        {
-          "name": "금강일보",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nYzAyc3hVRGw2Q1RFWE0wb3VFRG9BMU03RHdpRWpLWVJSbG0tWlVuMXBwX3Ywc2g2XzVmQVd5X2JjSnoxeUhFWmN6MFVjNXluSnA5R3ozbXhGLXA0LWxfTVFxdlJQck9jMHc?oc=5"
-        }
-      ],
-      "query": "퇴행성 관절염"
-    },
-    {
-      "id": "d4f40193068c",
-      "title": "[아침마다 지혜 #565] 투렛 증후군 연기한 배우, 대사보다 사람을 먼저 배웠다 - 캐어유 뉴스",
-      "published": "2026-12-10T21:00:00+00:00",
-      "summary": "[아침마다 지혜 #565] 투렛 증후군 연기한 배우, 대사보다 사람을 먼저 배웠다&nbsp;&nbsp;캐어유 뉴스",
-      "sources": [
-        {
-          "name": "캐어유 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GN3lMYngzOUQwVEtJU3FlLUhnN05CT2l6ZXFGcHpNOXYxWjR4US1rSzY0ME95UVV1eTNoZ1VlUF9sUndweVhRZW9DWWVGUUdxU3RIX004c2phenQ5eW1kWWFfakhhSmhLSGpYdXN3?oc=5"
-        }
-      ],
-      "query": "투렛 증후군"
     }
   ]
 }

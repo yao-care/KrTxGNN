@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Prednisolone 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Prednisolone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Prednisolone 관련 뉴스는 무엇인가요?">
-<strong>Prednisolone</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Prednisolone</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/prednisolone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
+
+### [탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
+
+---
 
 ### [일명 ‘땜빵’ 원형탈모 방심하면 안 되는 이유 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5)
 

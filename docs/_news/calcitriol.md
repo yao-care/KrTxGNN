@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Calcitriol 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/calcitriol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Calcitriol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Calcitriol 관련 뉴스는 무엇인가요?">
-<strong>Calcitriol</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Calcitriol</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/calcitriol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8teUlDSWVtWWIzVlQ1UmNySG8yaGtOR0IzYlBJVGNwZ2tYZ2hENml4cUtpeS1WV2FGN1p1bjlJUUdKaHlwN3NWbnlkV1RoZ0JBTlVrRm54NTQ1V0phMXJ5RXVtcDEwQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">비타민D 결핍</span>
+
+<span class="news-basis">연결 근거: “비타민D 결핍” → 예측 적응증 ‘비타민 D 결핍 (obsolete vitamin D deficiency)’ (L5)</span>
+
+출처: [데일리대구경북뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8teUlDSWVtWWIzVlQ1UmNySG8yaGtOR0IzYlBJVGNwZ2tYZ2hENml4cUtpeS1WV2FGN1p1bjlJUUdKaHlwN3NWbnlkV1RoZ0JBTlVrRm54NTQ1V0phMXJ5RXVtcDEwQQ?oc=5)
+
+---
 
 ### [겨울철 소아청소년 ‘비타민D 결핍’ 주의…“햇빛·식단으로 챙기세요”](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVS254azlPcEV3U3IwZVpRQ1QyY3lTbWZjU2cxcFQtYU5Ta3ViYy1CeVZlRnlHaVpXZi01RkNFVHFGeGZURzltM0tQZloxUQ?oc=5)
 

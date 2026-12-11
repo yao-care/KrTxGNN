@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Venetoclax 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Venetoclax 관련 뉴스
@@ -40,6 +40,36 @@ last_modified_at: 2026-12-10
 
 ## 관련 뉴스 (50건)
 
+### [지방간 환자, 혈액검사서 '이 수치' 높으면 사망 위험 45% 높다](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Md2puMlFaVFRkcDdGYzVDb2t3SlliMkFJckU1M2lHNjVOTERMZVlsQllrbnJ2Q0ZzMWJ2NWFocUFVcEN2M1pLdEpvTDhna2JSOFJNNk15SkZyZnMyN2UzeHFnNHI3VlE2am0tVE130gFzQVVfeXFMT2txWDV5ck50SWF6eEtHNE5ubUEzZG1LUHp1VElsZjRja2hwRzluM1FvSUc3SXFVaFhudTNKb3FRU1NLbmVXZWYxWk5lek56WENBYjRMU0F4ZC15Um9GYk1PeE9iM2hFM0RYeGVIblJETUMtZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Md2puMlFaVFRkcDdGYzVDb2t3SlliMkFJckU1M2lHNjVOTERMZVlsQllrbnJ2Q0ZzMWJ2NWFocUFVcEN2M1pLdEpvTDhna2JSOFJNNk15SkZyZnMyN2UzeHFnNHI3VlE2am0tVE130gFzQVVfeXFMT2txWDV5ck50SWF6eEtHNE5ubUEzZG1LUHp1VElsZjRja2hwRzluM1FvSUc3SXFVaFhudTNKb3FRU1NLbmVXZWYxWk5lek56WENBYjRMU0F4ZC15Um9GYk1PeE9iM2hFM0RYeGVIblJETUMtZw?oc=5)
+
+---
+
+### [50세 미만 대장암, ‘4기 진단’ 비중 커… “정기검진 소홀한 탓”](https://news.google.com/rss/articles/CBMif0FVX3lxTE5MUDRzSmJESklCbVp5NWRXNHowc0hIN2hxaS1OUzlqZmRkbWpoeFNLWVpRSWdjQm9TLWllTzdpV29iQ1RDdVp4SmhMLTFkY080d0NucWxjX1B4a0tuXzFna0lUYS1Ea3laM2p1S0pnVkZ2aGpSVjk2bC1UcTluZU0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5MUDRzSmJESklCbVp5NWRXNHowc0hIN2hxaS1OUzlqZmRkbWpoeFNLWVpRSWdjQm9TLWllTzdpV29iQ1RDdVp4SmhMLTFkY080d0NucWxjX1B4a0tuXzFna0lUYS1Ea3laM2p1S0pnVkZ2aGpSVjk2bC1UcTluZU0?oc=5)
+
+---
+
+### [이러한 종류의 고기를 많이 섭취하면 암으로 사망할 위험이 높아집니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUEs5NzBUeGhGZW5oREZncWJvYWMzTU9MTmZlOXExS2xYZnJuNi1NMEttQzY3d0RrRlFoX1FrMkxpWkU0UDE4U0FTSHZaUVA2dDdZSk9MM21mME92V3NuRkIzR3c2V2VObUR4a2FvbzJQM1VPSUw5cUdSQUlZN29IU3BMTUt4MTNUaWVZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUEs5NzBUeGhGZW5oREZncWJvYWMzTU9MTmZlOXExS2xYZnJuNi1NMEttQzY3d0RrRlFoX1FrMkxpWkU0UDE4U0FTSHZaUVA2dDdZSk9MM21mME92V3NuRkIzR3c2V2VObUR4a2FvbzJQM1VPSUw5cUdSQUlZN29IU3BMTUt4MTNUaWVZ?oc=5)
+
+---
+
 ### [WHO 산하 IARC, 대마초 연소 흡연을 발암 가능 등급으로 공식 분류… 합법화 열풍 뒤 가려진 위험](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ISG8xelhwemFET0QzRGJTOU5oZTFVMDRwSTFyN2EtMElnOFI5Qk4xN29KY21BQmpVd05tLS1PZnMzLW83RU9Gc04tME5KYnNZNTFn?oc=5)
 
 2026-12-10 <span class="news-indication-tag">암</span>
@@ -47,6 +77,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ISG8xelhwemFET0QzRGJTOU5oZTFVMDRwSTFyN2EtMElnOFI5Qk4xN29KY21BQmpVd05tLS1PZnMzLW83RU9Gc04tME5KYnNZNTFn?oc=5)
+
+---
+
+### [고대 안암병원 척추내시경센터 개소](https://news.google.com/rss/articles/CBMia0FVX3lxTE9CRlRTUm8zaXB1WWlqanpzU0dNdHVzUjNPRWd3RE50MmJITHNXSXZQUjVxT3ItajFyWnJ5QjNPSGwzMEdjSlZydDJnT2ZTdkZSSnh4dEcyQ25Bemh1SnVJQmpKbnlYZkVvTGVN?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9CRlRTUm8zaXB1WWlqanpzU0dNdHVzUjNPRWd3RE50MmJITHNXSXZQUjVxT3ItajFyWnJ5QjNPSGwzMEdjSlZydDJnT2ZTdkZSSnh4dEcyQ25Bemh1SnVJQmpKbnlYZkVvTGVN?oc=5) · [서울동북신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE1LYlQ2NnRNY0hOLTZlcVVGbFFEX1VLY0xpd2xqVGYzUHRZaGZEUGhZNmRZVVJGckNjbzFzV0JKRm9DUHlsRGNaUU5UZHRLaXhiR2Z1SXZWelFiYXdMNGdGbjhxRnF2cHhxQlo2cA?oc=5)
 
 ---
 
@@ -117,6 +157,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTE1kRlYyV3prekJNYjl2VmxfeV9HN3hkNDJmeUMyN1ZHeE1iOHRDR20welE2VURYakNDTl91YjRGM0tnSDBvSzBtTDhaWW5QRWhMNnBZemRCdi0tYnhUaUlveUJFQnNLaUZCbE9oOGNueFFER2tvWmFxaw?oc=5)
+
+---
+
+### [[글로벌 이슈/김상운]AI 암호 해독 쇼크… 86년 전 ‘암호 전쟁’의 교훈](https://news.google.com/rss/articles/CBMidkFVX3lxTE03Y2Q0WUpmdXQxSmdzWndJWXd6X1FvVkVPSlQ2Mk5RaGFPQVNRdy0xS25RSldZVWdtbmtDZERRWml6cXNsZzVZQU5JMzZKVXJoVzAxWDdtRkNub25jam9DT2JfNE5Ddk5qVlFOZXVMbm41a3I3b3fSAWZBVV95cUxNV21uX2R1MzRBYnZWRFpEUGk2WERub09OcXQ2WmMxX2NraUhkSS1CM2lfNWtTcFVGTjBRdTBaSWpOQnZKYlJJa0poU3BmVTBYRDZ6Q0VmTnE0Qmk1cXU2WDNxOEtVeUE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE03Y2Q0WUpmdXQxSmdzWndJWXd6X1FvVkVPSlQ2Mk5RaGFPQVNRdy0xS25RSldZVWdtbmtDZERRWml6cXNsZzVZQU5JMzZKVXJoVzAxWDdtRkNub25jam9DT2JfNE5Ddk5qVlFOZXVMbm41a3I3b3fSAWZBVV95cUxNV21uX2R1MzRBYnZWRFpEUGk2WERub09OcXQ2WmMxX2NraUhkSS1CM2lfNWtTcFVGTjBRdTBaSWpOQnZKYlJJa0poU3BmVTBYRDZ6Q0VmTnE0Qmk1cXU2WDNxOEtVeUE?oc=5)
 
 ---
 
@@ -487,56 +537,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWd3TEtRck9ScUE2dG5NN0xIV2Z5X1lWaEk2SFJmQjRHNW54VkRranZfZU50ZmJUeTREOFplMlZsUnBiYVZOVmRqb3o5bjBKeEZsLVRTQXc1cDlhQkJhbVUzMXdjSVQ2SWY4dENWYzdCeE50N3pLLUozSTdneXRfazZUcWhrOGpfbzB1Y3NHeDZPckFyU25VU3F3?oc=5)
-
----
-
-### [젊은 사람들에게 지속적인 두통이 나타난다면 뇌종양과 위험한 곰팡이 감염을 의심해 봐야 합니다.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTZCVl96Y2hPZXVSQzFKRFVpTHdRX1ZsWm1EX1lBLVVPLUthZmRjZzhVNk5JSnprRnAycDZpTm9qcFMzeFJoSjF6clJ1NkhSSVBRSHdta0pQQ0xLRVJEd0JfMlVnX1ZUS1FfM0pVaWN2RzFuTDlfZzZIRGlOMm5oYXpYNFN5X3k5dm5QM0MwNnFoVUk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">종양</span>
-
-<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTZCVl96Y2hPZXVSQzFKRFVpTHdRX1ZsWm1EX1lBLVVPLUthZmRjZzhVNk5JSnprRnAycDZpTm9qcFMzeFJoSjF6clJ1NkhSSVBRSHdta0pQQ0xLRVJEd0JfMlVnX1ZUS1FfM0pVaWN2RzFuTDlfZzZIRGlOMm5oYXpYNFN5X3k5dm5QM0MwNnFoVUk?oc=5)
-
----
-
-### [예방 가능한 암의 거의 절반이 이 두 가지 습관과 관련이 있습니다.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0g3cnZUUm1ZaTA5Z3hQd0ZIbzFlYUM4VGZwOUlOT043TXhIUnF4VVpGM3VvLUg2c3FOSlUxbFVGaGRjUXBUdDcxdkltY05ONFg3N3VnNXNHUWx0VEVvalFESHNRUXh6U25WRjh2WFJRR2lzSXdWbnBfZTMxWThRbEc4azN2cjlQemgxVzAxV05SdWZ4Ym5WMjVuNHAwZTVk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0g3cnZUUm1ZaTA5Z3hQd0ZIbzFlYUM4VGZwOUlOT043TXhIUnF4VVpGM3VvLUg2c3FOSlUxbFVGaGRjUXBUdDcxdkltY05ONFg3N3VnNXNHUWx0VEVvalFESHNRUXh6U25WRjh2WFJRR2lzSXdWbnBfZTMxWThRbEc4azN2cjlQemgxVzAxV05SdWZ4Ym5WMjVuNHAwZTVk?oc=5)
-
----
-
-### [암 진행 위험 51% 낮춘 애브비·젠맵, 혈액암 신약 허가 신청 한 템포 늦춘 사연](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdk9KeWlLcV9HQXIxSW9IUTZqUmFFb1k0OGtkcEZjMG02bXdoczdJSkNtazJaSkZKMUp4YzNoUExrTzNVVEdVVnpZV3FLdDFVRzM4a3VtT2xiSm92bE9zOXlldWdxQ0JpRmFtV21qZ0xPVnA3U0V3cGtZY0JRcGFXbHc2b0Y?oc=5)
-
-2026-12-06 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdk9KeWlLcV9HQXIxSW9IUTZqUmFFb1k0OGtkcEZjMG02bXdoczdJSkNtazJaSkZKMUp4YzNoUExrTzNVVEdVVnpZV3FLdDFVRzM4a3VtT2xiSm92bE9zOXlldWdxQ0JpRmFtV21qZ0xPVnA3U0V3cGtZY0JRcGFXbHc2b0Y?oc=5)
-
----
-
-### [암 성장 스위치 '켜짐·꺼짐' 모두 겨냥⋯먹는 신약 후보, 폐암 환자 46% 종양 줄어](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1UOGoyV1VnOFJacE9zQlFmcnB5c3VZN3Jsa0FUWG43SlZiaDNTRTJ6aDNmY2JNekkwNGctR3FuNkpXUQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1UOGoyV1VnOFJacE9zQlFmcnB5c3VZN3Jsa0FUWG43SlZiaDNTRTJ6aDNmY2JNekkwNGctR3FuNkpXUQ?oc=5)
-
----
-
-### [[포인트 건강칼럼] 하루 종일 가만히 앉아 있어도 '허리는 힘들다'](https://news.google.com/rss/articles/CBMicEFVX3lxTE9PM3FER3hlSW5mUnEwZklISThTMi1PLWxOUXlrX25XWlpDSExNb0VXMEJXeHYxRHc4d3F3YVJ1RkpoWV9LaUpCM1ZJcHFRVlppbmt4MDBxNC1uTER2UUtza3k2Rlp5cjVVWGE0bmN6c1bSAXRBVV95cUxNYk5nY0RwekR3aEJtUE1YUGNwV3ZLWWM1SWs4cUlfWmtqcGdGRFVMYTdmUk5wNDBZd3R2YlFTNDByRS10bnYwSlNJcW5MV2RsVUVBRkl0UnhCdGc3QV9obGhQeUhpUkFnTmtwSlM1SWlWczRuOQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [포인트데일리](https://news.google.com/rss/articles/CBMicEFVX3lxTE9PM3FER3hlSW5mUnEwZklISThTMi1PLWxOUXlrX25XWlpDSExNb0VXMEJXeHYxRHc4d3F3YVJ1RkpoWV9LaUpCM1ZJcHFRVlppbmt4MDBxNC1uTER2UUtza3k2Rlp5cjVVWGE0bmN6c1bSAXRBVV95cUxNYk5nY0RwekR3aEJtUE1YUGNwV3ZLWWM1SWs4cUlfWmtqcGdGRFVMYTdmUk5wNDBZd3R2YlFTNDByRS10bnYwSlNJcW5MV2RsVUVBRkl0UnhCdGc3QV9obGhQeUhpUkFnTmtwSlM1SWlWczRuOQ?oc=5)
 
 ---
 

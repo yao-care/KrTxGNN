@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Guselkumab 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/guselkumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Guselkumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Guselkumab 관련 뉴스는 무엇인가요?">
-<strong>Guselkumab</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Guselkumab</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/guselkumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
+
+---
 
 ### [염증성 피부질환 각종 신약 유망](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZM3FoTHAyWW9fV2NVV0V3aklZZlVQblV4Z3o0V3M0bC1hdFR4U3RPQzhybHU5VlNpeXpxZWZLUmNEelhzckpZcHhveDdlVjB4dURwblZzZ3dWZWtzTkdISE9zSnBDcEE0YlE?oc=5)
 

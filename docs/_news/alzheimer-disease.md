@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "알츠하이머병 (alzheimer disease) 관련 뉴스"
+title: "치매 (alzheimer disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "알츠하이머병 (alzheimer disease) 관련 건강 뉴스. 뉴스 44건, 관련 의약품 3개."
+description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 46건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# 알츠하이머병 (alzheimer disease) 관련 뉴스
+# 치매 (alzheimer disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="알츠하이머병 (alzheimer disease) 관련 뉴스는 무엇인가요?">
-<strong>알츠하이머병 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 관련 의약품은 3개입니다.
+<p class="key-answer" data-question="치매 (alzheimer disease) 관련 뉴스는 무엇인가요?">
+<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘알츠하이머병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘치매’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (46건)
+
+### [‘하루 4.5분’에 치매 위험 50% 뚝… 연구로 밝혀진 비밀](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
+
+2026-12-11
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
+
+---
 
 ### [입술포진 바이러스, 이제 알츠하이머병의 주요 원인 후보로 떠오름](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVY1lYNGNPd0JVQjVJRW1KMFdaX25FUmxwcUZDQXhaZUxKUDVFOWdOcFdLZTdOQ1NMTUNsLXc2TDZDREY4M1FsVTYxYw?oc=5)
 
@@ -87,6 +95,14 @@ last_modified_at: 2026-12-10
 2026-12-09
 
 출처: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVkozdGpXZVptcWwzWmZmWk8yUlBRcnpKVERLeFNNOE94bWRBZEtrZWN5UnZoYUNRaUI5dHBySzBlTnNEblB5V2dmbl81RE5JS05CTlQ5ZmNwYkQzSGNISU9kNGYyZmc?oc=5)
+
+---
+
+### [레켐비, 국내 실제 임상서 안전성 양호···유전자형·기저 MRI 평가 중요](https://news.google.com/rss/articles/CBMia0FVX3lxTFBONC1PeGNiWXNjYkZQQ3VTeWJJZURsX0RDLTRmM1N4X0RwNkczcTZXZmdWYmRlbEEzQXhVbHZGRkQ0YVdhMFU4bklZMVpncTVXNndqTGRjemNrMEU4V21JaUs4VkZsVE9qNmZV?oc=5)
+
+2026-12-08
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBONC1PeGNiWXNjYkZQQ3VTeWJJZURsX0RDLTRmM1N4X0RwNkczcTZXZmdWYmRlbEEzQXhVbHZGRkQ0YVdhMFU4bklZMVpncTVXNndqTGRjemNrMEU4V21JaUs4VkZsVE9qNmZV?oc=5)
 
 ---
 

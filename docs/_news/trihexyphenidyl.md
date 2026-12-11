@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Trihexyphenidyl 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Trihexyphenidyl 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 관련 뉴스는 무엇인가요?">
-<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
 
 ### [[제주, 제주인의 건강보고서 Ⅷ 건강다이어리] (178)파킨슨병의 올바른 이해와 치료](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13S21CcXFBRUNReXFEYzZMRm9la3dQSUdORU92TDJCdkVWTVc2X090U24tMkdZV004RzBTbS01RVRJQlNmTkVFOEM2bkZNWmJMU0ZHWnUxZHpXal9qY2ZLQm4wNUM3aDlo?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
 
 출처: [충청뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NngtVk9pTkd2dDMxbXA4bU80VmgwcEpSWWJfS1Rubk5lSkR5TFd0WktKbi1MZGpJaTJDT3ZWenZXaEJMcXhfZUUtcFhKZlk4YU4tUVU5R1FydjFZQUU1REtCVGtlLXZDRDJIUw?oc=5)
+
+---
+
+### [“재발 막으려면 중증 재발해야”...시신경척수염 후속 치료제 급여 기준의 역설](https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOHFzc044TkhpR2tGNGJyRmlYVXoySDdtME9ENUlLVmZrdklXODNBaW0wMVNkN20zSkJpMHRIVWNWSGlBMGZCdHVSbGdNTjNwc3dUanM2Q05TQ2JOYWg3X1FjR1BUNkVVUHc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">척수염</span>
+
+<span class="news-basis">연결 근거: “척수염” → 예측 적응증 ‘척수염 (myelitis)’ (L5)</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOHFzc044TkhpR2tGNGJyRmlYVXoySDdtME9ENUlLVmZrdklXODNBaW0wMVNkN20zSkJpMHRIVWNWSGlBMGZCdHVSbGdNTjNwc3dUanM2Q05TQ2JOYWg3X1FjR1BUNkVVUHc?oc=5)
 
 ---
 

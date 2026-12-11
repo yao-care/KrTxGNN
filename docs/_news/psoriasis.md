@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "피부질환 (psoriasis) 관련 뉴스"
+title: "건선 (psoriasis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "피부질환 (psoriasis) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 11개."
+description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 11개."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# 피부질환 (psoriasis) 관련 뉴스
+# 건선 (psoriasis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="피부질환 (psoriasis) 관련 뉴스는 무엇인가요?">
-<strong>피부질환 (psoriasis)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 11개입니다.
+<p class="key-answer" data-question="건선 (psoriasis) 관련 뉴스는 무엇인가요?">
+<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘피부질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘건선’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
+
+2026-12-11
+
+출처: [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
+
+---
 
 ### [염증성 피부질환 각종 신약 유망](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZM3FoTHAyWW9fV2NVV0V3aklZZlVQblV4Z3o0V3M0bC1hdFR4U3RPQzhybHU5VlNpeXpxZWZLUmNEelhzckpZcHhveDdlVjB4dURwblZzZ3dWZWtzTkdISE9zSnBDcEE0YlE?oc=5)
 

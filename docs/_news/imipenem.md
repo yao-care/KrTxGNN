@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Imipenem 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Imipenem 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Imipenem 관련 뉴스는 무엇인가요?">
-<strong>Imipenem</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Imipenem</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-06
 <li>전신 피부경화증 (diffuse scleroderma)</li>
 <li>파라티푸스 (paratyphoid fever)</li>
 <li>살모넬라증 (salmonellosis)</li>
-<li>sinusitis</li>
+<li class="indication-matched">sinusitis<span class="indication-tag">📰 축농증</span></li>
 <li>만성 비부비동염 (chronic rhinosinusitis)</li>
 <li>typhoid fever</li>
 <li>chronic ethmoidal sinusitis</li>
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [“감기인 줄 알았는데 석 달째”…축농증 급성·만성 가르는 12주 기준](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNXdVb05fNEU0aW1lbXZ0Rnh4LVF2WU5EUURSc2wzZ1Y1dmFULUg2UFlfeDZfWEhrOUswRmx5UnJqaGdCcnBzWU11bm5HcnZReUg4dUVKVGNGN2Q0ZzRiaG4zdll4WW1fTndreEJQRjdQM09MM3Z0SA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">축농증</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “축농증” → 예측 적응증 ‘sinusitis’ (L5)</span>
+
+출처: [뉴스와](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNXdVb05fNEU0aW1lbXZ0Rnh4LVF2WU5EUURSc2wzZ1Y1dmFULUg2UFlfeDZfWEhrOUswRmx5UnJqaGdCcnBzWU11bm5HcnZReUg4dUVKVGNGN2Q0ZzRiaG4zdll4WW1fTndreEJQRjdQM09MM3Z0SA?oc=5)
+
+---
 
 ### [전신경화증 시장 ‘꾸준한’ 성장 전망](https://news.google.com/rss/articles/CBMiakFVX3lxTFBUQ3lCdGZnai1xWmhhQTFqdHpJckkxYjRwT3ZCRFIyWjBEMkFURDNDSC04UjlfSmM0anFHSVo3Wl80OEhNZWNhR2NRVnd2OS1xU0ZyaVJIb0o1MU1uNVRQd1gyX1dIdDhMRGc?oc=5)
 

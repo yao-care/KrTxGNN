@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Safinamide 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/safinamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # Safinamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Safinamide 관련 뉴스는 무엇인가요?">
-<strong>Safinamide</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Safinamide</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/safinamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [“재발 막으려면 중증 재발해야”...시신경척수염 후속 치료제 급여 기준의 역설](https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOHFzc044TkhpR2tGNGJyRmlYVXoySDdtME9ENUlLVmZrdklXODNBaW0wMVNkN20zSkJpMHRIVWNWSGlBMGZCdHVSbGdNTjNwc3dUanM2Q05TQ2JOYWg3X1FjR1BUNkVVUHc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">척수염</span>
+
+<span class="news-basis">연결 근거: “척수염” → 예측 적응증 ‘척수염 (myelitis)’ (L5)</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOHFzc044TkhpR2tGNGJyRmlYVXoySDdtME9ENUlLVmZrdklXODNBaW0wMVNkN20zSkJpMHRIVWNWSGlBMGZCdHVSbGdNTjNwc3dUanM2Q05TQ2JOYWg3X1FjR1BUNkVVUHc?oc=5)
+
+---
 
 ### [국산 CAR-T ‘림카토’ 건보 적용…시신경척수염은 첫 치료부터 리툭시맙 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oV1BzUnVaS01MVkxnb3pyUEdSQ291Skhrem5ycUF6VmxxQUpkUTRDVzRTN3dhbU00NUN5U1pCUHRUY1V0SU53V3RRbHJTVVVDLUVsbVd1aw?oc=5)
 

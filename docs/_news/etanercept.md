@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etanercept 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/etanercept/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Etanercept 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Etanercept 관련 뉴스는 무엇인가요?">
-<strong>Etanercept</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Etanercept</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,33 @@ last_modified_at: 2026-12-10
 <li><strong>예측 적응증 (3개)</strong>:<ul>
 <li>미골 과운동성 (hypermobility of coccyx)</li>
 <li>Kummell disease</li>
-<li>vertebral disease</li>
+<li class="indication-matched">vertebral disease<span class="indication-tag">📰 척추질환</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/etanercept/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (12건)
+
+### ['O다리' 방치땐 관절염·척추질환까지 부른다](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cc3NacmNNMFY1YXh0V0c1cDIwMTA3MzFudGp0VElnV1JaSXpCNE91RWN2MFRqZXQ3NnBlc0FOTm9WLTlUZWNNeWl6N2hudEhBeG5MQzBzN3djdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">척추질환</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증; “척추질환” → 예측 적응증 ‘vertebral disease’ (L5)</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cc3NacmNNMFY1YXh0V0c1cDIwMTA3MzFudGp0VElnV1JaSXpCNE91RWN2MFRqZXQ3NnBlc0FOTm9WLTlUZWNNeWl6N2hudEhBeG5MQzBzN3djdw?oc=5)
+
+---
+
+### [추간공확장술 후 관리 중요... 척추질환 특성에 따라 포인트 달라](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HVi1Gc3M5WXRUSzZQeW5TUjdfZThmeGN4V0NxQ19QUnpRT2ZkMFJRdW5GUGE2ODV4c0NWdlh2VmtackwtbWtOTDVzTktMazA5bWcwWFdOeDlOZnpUbVNRUmF6UEVob2s?oc=5)
+
+2026-12-11 <span class="news-indication-tag">척추질환</span>
+
+<span class="news-basis">연결 근거: “척추질환” → 예측 적응증 ‘vertebral disease’ (L5)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HVi1Gc3M5WXRUSzZQeW5TUjdfZThmeGN4V0NxQ19QUnpRT2ZkMFJRdW5GUGE2ODV4c0NWdlh2VmtackwtbWtOTDVzTktMazA5bWcwWFdOeDlOZnpUbVNRUmF6UEVob2s?oc=5)
+
+---
 
 ### ["추워서 무릎 시큰한 줄 알았는데"…관절염 아닌 '이 질환'일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "척수염 (myelitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "척수염 (myelitis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 6개."
+description: "척수염 (myelitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 6개."
 permalink: /news/myelitis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # 척수염 (myelitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="척수염 (myelitis) 관련 뉴스는 무엇인가요?">
-<strong>척수염 (myelitis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 6개입니다.
+<strong>척수염 (myelitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [“재발 막으려면 중증 재발해야”...시신경척수염 후속 치료제 급여 기준의 역설](https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOHFzc044TkhpR2tGNGJyRmlYVXoySDdtME9ENUlLVmZrdklXODNBaW0wMVNkN20zSkJpMHRIVWNWSGlBMGZCdHVSbGdNTjNwc3dUanM2Q05TQ2JOYWg3X1FjR1BUNkVVUHc?oc=5)
+
+2026-12-07
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOHFzc044TkhpR2tGNGJyRmlYVXoySDdtME9ENUlLVmZrdklXODNBaW0wMVNkN20zSkJpMHRIVWNWSGlBMGZCdHVSbGdNTjNwc3dUanM2Q05TQ2JOYWg3X1FjR1BUNkVVUHc?oc=5)
+
+---
 
 ### [국산 CAR-T ‘림카토’ 건보 적용…시신경척수염은 첫 치료부터 리툭시맙 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oV1BzUnVaS01MVkxnb3pyUEdSQ291Skhrem5ycUF6VmxxQUpkUTRDVzRTN3dhbU00NUN5U1pCUHRUY1V0SU53V3RRbHJTVVVDLUVsbVd1aw?oc=5)
 

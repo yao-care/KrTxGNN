@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "롱코비드 (sequela of covid-19) 관련 뉴스"
+title: "코로나19 후유증 (sequela of covid-19) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "롱코비드 (sequela of covid-19) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 2개."
+description: "코로나19 후유증 (sequela of covid-19) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# 롱코비드 (sequela of covid-19) 관련 뉴스
+# 코로나19 후유증 (sequela of covid-19) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="롱코비드 (sequela of covid-19) 관련 뉴스는 무엇인가요?">
-<strong>롱코비드 (sequela of covid-19)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 2개입니다.
+<p class="key-answer" data-question="코로나19 후유증 (sequela of covid-19) 관련 뉴스는 무엇인가요?">
+<strong>코로나19 후유증 (sequela of covid-19)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘롱코비드’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘코로나19 후유증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [노보노디스크, 비만약으로 코로나19 후유증 치료 도전](https://news.google.com/rss/articles/CBMickFVX3lxTE9XQ2JzOEZWYlUyeXhwdDZIdmN0R1diZnZvaVpmakJSSXdNWE1tQXktc0xZVkNQeWNHVWUwZ3FGTXVvTHhlT01ubVJsdnV6XzBHdEpoQ180dmM2eFFSVk5ydkhHVk93eDN0X1IyMWdackNQQQ?oc=5)
+
+2026-12-11
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE9XQ2JzOEZWYlUyeXhwdDZIdmN0R1diZnZvaVpmakJSSXdNWE1tQXktc0xZVkNQeWNHVWUwZ3FGTXVvTHhlT01ubVJsdnV6XzBHdEpoQ180dmM2eFFSVk5ydkhHVk93eDN0X1IyMWdackNQQQ?oc=5)
+
+---
 
 ### [롱코비드 환자 4년 진료비 1,805달러 더 들었다…美 8만 명 분석](https://news.google.com/rss/articles/CBMibkFVX3lxTE1rS0FDWF9QRldYZk9iNnJndWJYU2w4X0JkbXBqZVRsNU04YlJWdUxmLVk3TnM3V09ua0JkUTZyME5nanJkUlR6a2UyUjYxZ2JvRzZCX2ZNZ2N1MXl1TVJfdjVSLXpFZVJOU21SakFR?oc=5)
 
