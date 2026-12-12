@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Molsidomine 관련 뉴스는 무엇인가요?">
-<strong>Molsidomine</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Molsidomine</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/molsidomine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (34건)
+## 관련 뉴스 (38건)
 
 ### [가발 벗은 이윤석, 탈모 상태 '충격'…"어머니가 우시더라"](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
 
@@ -134,6 +134,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [겨울철 위급 혈관 환자 증가! 침묵의 살인자 혈관 질환](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QazBmcWZ3ME50RjQtYjFoUFNiMEJPV1NwM0ZxRk9PRHhQWGJZQnl3M2RaZzNHYl9PNDRFX3RWTVRGOFI3N29tV3g0b1BkbjdScXFkOE1OZTAyaWlhQnE0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈관 질환</span>
+
+<span class="news-basis">연결 근거: “혈관 질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QazBmcWZ3ME50RjQtYjFoUFNiMEJPV1NwM0ZxRk9PRHhQWGJZQnl3M2RaZzNHYl9PNDRFX3RWTVRGOFI3N29tV3g0b1BkbjdScXFkOE1OZTAyaWlhQnE0?oc=5)
+
+---
+
 ### [탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
 
 2026-12-11 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">탈모</span>
@@ -164,6 +174,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [주안6동, 명예사회복지공무원 대상 심뇌혈관질환 예방 교육](https://news.google.com/rss/articles/CBMiY0FVX3lxTE41MXQtNExkYUx0Tl9QVEw0bjJyZXdsTWlqUFhaWjlMem1jU0NwY3hzQ2R1Vk5Vd3dveVVQc1RwMElLcGhqaXRjYUhvME45VGgwekd5eXFJVmJRR2Nkc0k0UTY5SdIBZ0FVX3lxTE9RR0lfcEgwS1BwVG5VS0E0TndzbVQ4M0VOZS11VU11bGw4ai1OUzhRSzZEa0pET3ByWjFXeXFJVzVlLVhnSmZ0R2x2UW5VTmNwNnhpOFdzdjdfWkNHYkhMbmJtbi12OU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [국민기자뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE41MXQtNExkYUx0Tl9QVEw0bjJyZXdsTWlqUFhaWjlMem1jU0NwY3hzQ2R1Vk5Vd3dveVVQc1RwMElLcGhqaXRjYUhvME45VGgwekd5eXFJVmJRR2Nkc0k0UTY5SdIBZ0FVX3lxTE9RR0lfcEgwS1BwVG5VS0E0TndzbVQ4M0VOZS11VU11bGw4ai1OUzhRSzZEa0pET3ByWjFXeXFJVzVlLVhnSmZ0R2x2UW5VTmNwNnhpOFdzdjdfWkNHYkhMbmJtbi12OU0?oc=5) · [인천교육일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqc1k3alY3TlpTUHBrSlV6NGc1UTUzQmV0S3I5blh0SGlIaVloLUdTT0c1RGhPTE0yRUx1SHRHeTZMS1BWeEFxWlowYXYyQklNTW03ekVRbFdKVXdNLWFZdGxjeEt5aWVX?oc=5) · [세정포커스](https://news.google.com/rss/articles/CBMibkFVX3lxTE16clZzbWpMX1hvRkItVThGOWNYZnpseW1IOFd5N0M2VTBOWlFJSU12eWxMNmlrX3B1ZlZvTU0yOVhSOFNPYTRlcjZkRkFXdU5JMXZBY3dXX2ZyUU5rNXUxX0doa3BSd2JEbElSb3RB?oc=5)
+
+---
+
 ### [샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 출시…두피·모발 관리 시장 진출](https://news.google.com/rss/articles/CBMibEFVX3lxTE5pZW9ZdldQMWh3M1lwN09NRTJXa0xmMXZzeV92UGtoYVBZdmJ3SUVwSWtpRWNveGtlWDg2LW9JcmxnQUVwb1VhVHl2b0lNUm1RNHZjYUJBeUp2bzA2MVY1Z25sbEVOSUJaQjNvbQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">탈모</span>
@@ -184,6 +204,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [성주군보건소, 심뇌혈관질환 예방·금연사업 성과 인정받아](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IX3JZb3RTbTZ0TUpxVWpTLVpaZzFjNE5RSWpDR21Qa3BBODJCSWlyQ3BxdHR3ZXV0eXB2dEFfTl82eGtWSFRZeV9UcWtyTzMxOTd6bFJpbw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [성주신문](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IX3JZb3RTbTZ0TUpxVWpTLVpaZzFjNE5RSWpDR21Qa3BBODJCSWlyQ3BxdHR3ZXV0eXB2dEFfTl82eGtWSFRZeV9UcWtyTzMxOTd6bFJpbw?oc=5)
+
+---
+
 ### [이윤석, 오랜 탈모 고민 고백…가발 벗은 아들 모습에 어머니 눈물](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TWxtdnVoZ2h4RWRObjJ3SGJhRnE2WXBhR2lITXFnOXVLenhLT0lnTnpTV3QxRmJGZThud1o5M2FIVE5IVHAtUnhqVWpIS25iRWp1NXZlcHNNdw?oc=5)
 
 2026-12-11 <span class="news-indication-tag">탈모</span>
@@ -191,6 +221,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TWxtdnVoZ2h4RWRObjJ3SGJhRnE2WXBhR2lITXFnOXVLenhLT0lnTnpTV3QxRmJGZThud1o5M2FIVE5IVHAtUnhqVWpIS25iRWp1NXZlcHNNdw?oc=5)
+
+---
+
+### [﻿한미약품 "로수젯, '1·2차 예방 대상 환자의 LDL-C 관리 치료' 옵션'…'대한심뇌혈관질환예방학회 국제학술대회 런천 심포지엄' 참가](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc2t2YkYtQk82TkFIVDlFNHA3YVIwYVU4RVNRYVBQMlpTRE90TElkdzMxeU9pYnY5S29JaXZBdVQtX0lXWjk1QWRBcGw4ZDRVZXVyT01xVGVQdjBaTkJmdUhWWTdFbWJVSDVF0gFvQVVfeXFMTkxMeXgxaW54RmNwUEJSNFlLUklJZEZ5WnZOZlRNOGkwazZwR2ktUC15RF9fRmtVWVZESzNTNmc5OUZ3MHd1XzdmX1k5S0pvNW45MjhXWndiN2VRZTZFWXdMMldLVHAxeExJZ0UwVlln?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc2t2YkYtQk82TkFIVDlFNHA3YVIwYVU4RVNRYVBQMlpTRE90TElkdzMxeU9pYnY5S29JaXZBdVQtX0lXWjk1QWRBcGw4ZDRVZXVyT01xVGVQdjBaTkJmdUhWWTdFbWJVSDVF0gFvQVVfeXFMTkxMeXgxaW54RmNwUEJSNFlLUklJZEZ5WnZOZlRNOGkwazZwR2ktUC15RF9fRmtVWVZESzNTNmc5OUZ3MHd1XzdmX1k5S0pvNW45MjhXWndiN2VRZTZFWXdMMldLVHAxeExJZ0UwVlln?oc=5)
 
 ---
 

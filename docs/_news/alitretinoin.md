@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alitretinoin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/alitretinoin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Alitretinoin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Alitretinoin 관련 뉴스는 무엇인가요?">
-<strong>Alitretinoin</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Alitretinoin</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/alitretinoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
+
+### [시에라피부과의원, 개원…리프팅·여드름 진료 체계 구축](https://news.google.com/rss/articles/CBMib0FVX3lxTE82QTdUMjRCUm1lQjBsdEZnUlRyR3hQYVBnTjJjZDNiNmFIS2FNeTNkdllVX0FLRVRObmt5MHh0UkJUY24xaFFVYmlPYVotZDR5UlJCSlpFbnNkZXkyUVA5SmdTQTdQUmpMaTV2VlRJTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE82QTdUMjRCUm1lQjBsdEZnUlRyR3hQYVBnTjJjZDNiNmFIS2FNeTNkdllVX0FLRVRObmt5MHh0UkJUY24xaFFVYmlPYVotZDR5UlJCSlpFbnNkZXkyUVA5SmdTQTdQUmpMaTV2VlRJTQ?oc=5)
+
+---
 
 ### [[건강라이프] 피지ㆍ염증ㆍ흉터까지…여드름 치료, 타이밍이 중요해](https://news.google.com/rss/articles/CBMickFVX3lxTE0xRER0bXBKbVZQWmhUNmFCNWNqLXBFaFlTbFpaTkZud0p1S3JSY0FzQ2ZXZVdXQ3VRa0stUHg2TVlMRXBmaUI0Q1plNFN3TTV4dlI1RXp6RnVsQkNOWFhRRnlnR2tIUnM2Ym82S1JKbUgtZw?oc=5)
 

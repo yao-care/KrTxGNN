@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluvastatin 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/fluvastatin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Fluvastatin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Fluvastatin 관련 뉴스는 무엇인가요?">
-<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/fluvastatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (17건)
+
+### [겨울철 위급 혈관 환자 증가! 침묵의 살인자 혈관 질환](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QazBmcWZ3ME50RjQtYjFoUFNiMEJPV1NwM0ZxRk9PRHhQWGJZQnl3M2RaZzNHYl9PNDRFX3RWTVRGOFI3N29tV3g0b1BkbjdScXFkOE1OZTAyaWlhQnE0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈관 질환</span>
+
+<span class="news-basis">연결 근거: “혈관 질환” → 기존 적응증</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QazBmcWZ3ME50RjQtYjFoUFNiMEJPV1NwM0ZxRk9PRHhQWGJZQnl3M2RaZzNHYl9PNDRFX3RWTVRGOFI3N29tV3g0b1BkbjdScXFkOE1OZTAyaWlhQnE0?oc=5)
+
+---
+
+### [주안6동, 명예사회복지공무원 대상 심뇌혈관질환 예방 교육](https://news.google.com/rss/articles/CBMiY0FVX3lxTE41MXQtNExkYUx0Tl9QVEw0bjJyZXdsTWlqUFhaWjlMem1jU0NwY3hzQ2R1Vk5Vd3dveVVQc1RwMElLcGhqaXRjYUhvME45VGgwekd5eXFJVmJRR2Nkc0k0UTY5SdIBZ0FVX3lxTE9RR0lfcEgwS1BwVG5VS0E0TndzbVQ4M0VOZS11VU11bGw4ai1OUzhRSzZEa0pET3ByWjFXeXFJVzVlLVhnSmZ0R2x2UW5VTmNwNnhpOFdzdjdfWkNHYkhMbmJtbi12OU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [국민기자뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE41MXQtNExkYUx0Tl9QVEw0bjJyZXdsTWlqUFhaWjlMem1jU0NwY3hzQ2R1Vk5Vd3dveVVQc1RwMElLcGhqaXRjYUhvME45VGgwekd5eXFJVmJRR2Nkc0k0UTY5SdIBZ0FVX3lxTE9RR0lfcEgwS1BwVG5VS0E0TndzbVQ4M0VOZS11VU11bGw4ai1OUzhRSzZEa0pET3ByWjFXeXFJVzVlLVhnSmZ0R2x2UW5VTmNwNnhpOFdzdjdfWkNHYkhMbmJtbi12OU0?oc=5) · [인천교육일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqc1k3alY3TlpTUHBrSlV6NGc1UTUzQmV0S3I5blh0SGlIaVloLUdTT0c1RGhPTE0yRUx1SHRHeTZMS1BWeEFxWlowYXYyQklNTW03ekVRbFdKVXdNLWFZdGxjeEt5aWVX?oc=5) · [세정포커스](https://news.google.com/rss/articles/CBMibkFVX3lxTE16clZzbWpMX1hvRkItVThGOWNYZnpseW1IOFd5N0M2VTBOWlFJSU12eWxMNmlrX3B1ZlZvTU0yOVhSOFNPYTRlcjZkRkFXdU5JMXZBY3dXX2ZyUU5rNXUxX0doa3BSd2JEbElSb3RB?oc=5)
+
+---
+
+### [성주군보건소, 심뇌혈관질환 예방·금연사업 성과 인정받아](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IX3JZb3RTbTZ0TUpxVWpTLVpaZzFjNE5RSWpDR21Qa3BBODJCSWlyQ3BxdHR3ZXV0eXB2dEFfTl82eGtWSFRZeV9UcWtyTzMxOTd6bFJpbw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [성주신문](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IX3JZb3RTbTZ0TUpxVWpTLVpaZzFjNE5RSWpDR21Qa3BBODJCSWlyQ3BxdHR3ZXV0eXB2dEFfTl82eGtWSFRZeV9UcWtyTzMxOTd6bFJpbw?oc=5)
+
+---
+
+### [﻿한미약품 "로수젯, '1·2차 예방 대상 환자의 LDL-C 관리 치료' 옵션'…'대한심뇌혈관질환예방학회 국제학술대회 런천 심포지엄' 참가](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc2t2YkYtQk82TkFIVDlFNHA3YVIwYVU4RVNRYVBQMlpTRE90TElkdzMxeU9pYnY5S29JaXZBdVQtX0lXWjk1QWRBcGw4ZDRVZXVyT01xVGVQdjBaTkJmdUhWWTdFbWJVSDVF0gFvQVVfeXFMTkxMeXgxaW54RmNwUEJSNFlLUklJZEZ5WnZOZlRNOGkwazZwR2ktUC15RF9fRmtVWVZESzNTNmc5OUZ3MHd1XzdmX1k5S0pvNW45MjhXWndiN2VRZTZFWXdMMldLVHAxeExJZ0UwVlln?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc2t2YkYtQk82TkFIVDlFNHA3YVIwYVU4RVNRYVBQMlpTRE90TElkdzMxeU9pYnY5S29JaXZBdVQtX0lXWjk1QWRBcGw4ZDRVZXVyT01xVGVQdjBaTkJmdUhWWTdFbWJVSDVF0gFvQVVfeXFMTkxMeXgxaW54RmNwUEJSNFlLUklJZEZ5WnZOZlRNOGkwazZwR2ktUC15RF9fRmtVWVZESzNTNmc5OUZ3MHd1XzdmX1k5S0pvNW45MjhXWndiN2VRZTZFWXdMMldLVHAxeExJZ0UwVlln?oc=5)
+
+---
 
 ### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
 

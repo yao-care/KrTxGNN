@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Procyclidine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Procyclidine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Procyclidine 관련 뉴스는 무엇인가요?">
-<strong>Procyclidine</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Procyclidine</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/procyclidine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
+
+### [‘백 투 더 퓨처’ 주인공의 35년 싸움… “손 떨리기 전, 파킨슨병을 막아라”](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVJZWDF2X3JzSEFfSXVWSmtuNkNTOVAwTVhCMHpUNmstQ3ZFeUlaV0xlOHc2T1lNRWQxdE04bXVUTWtIY1p4RFg0QXFud05GaGllNy1DOXUzd1VIT2JBbUpDOUZmZ3J4dU56VU8yYmJMVlUyTUo4Mk5FbVNVRkw1TjF6Zw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVJZWDF2X3JzSEFfSXVWSmtuNkNTOVAwTVhCMHpUNmstQ3ZFeUlaV0xlOHc2T1lNRWQxdE04bXVUTWtIY1p4RFg0QXFud05GaGllNy1DOXUzd1VIT2JBbUpDOUZmZ3J4dU56VU8yYmJMVlUyTUo4Mk5FbVNVRkw1TjF6Zw?oc=5)
+
+---
 
 ### [[제주, 제주인의 건강보고서 Ⅷ 건강다이어리] (178)파킨슨병의 올바른 이해와 치료](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13S21CcXFBRUNReXFEYzZMRm9la3dQSUdORU92TDJCdkVWTVc2X090U24tMkdZV004RzBTbS01RVRJQlNmTkVFOEM2bkZNWmJMU0ZHWnUxZHpXal9qY2ZLQm4wNUM3aDlo?oc=5)
 

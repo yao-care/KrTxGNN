@@ -3,9 +3,9 @@ layout: default
 title: "혈우병 (hemophilia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈우병 (hemophilia) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 5개."
+description: "혈우병 (hemophilia) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 5개."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # 혈우병 (hemophilia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="혈우병 (hemophilia) 관련 뉴스는 무엇인가요?">
-<strong>혈우병 (hemophilia)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 5개입니다.
+<strong>혈우병 (hemophilia)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,71 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (13건)
+
+### ["출혈없는 일상 원하지만"…혈우병 환자 73% "신약 급여 시급"](https://news.google.com/rss/articles/CBMiXEFVX3lxTE42MTJQTEhFZ3FUa2NyV005TkFWWWNDV0JDX2hycm5jNFZkbG56T3NVWG1TNWhXdG5CUTlqS2VmZEwyaHZmUEZWS0twOFZEbmdLMjd3YjYwNWRjVmM4?oc=5)
+
+2026-12-11
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiXEFVX3lxTE42MTJQTEhFZ3FUa2NyV005TkFWWWNDV0JDX2hycm5jNFZkbG56T3NVWG1TNWhXdG5CUTlqS2VmZEwyaHZmUEZWS0twOFZEbmdLMjd3YjYwNWRjVmM4?oc=5)
+
+---
+
+### [혈우병 환자 10명 중 6명, "치료 목표는 무출혈"](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ab2hKajA0bnFxNldaMXdDdm05cWZUZDRhRFQ2UVpOVFJMM3JtRDB5RDZHazRYa1hCSGFBX3E0bzdDUkdKQy05aWI0V2FqTUhISFVSQTg0MWg3LVIxMnhlcWtMNThoVkYwNTlv0gFvQVVfeXFMTi1rVkpUWEpud2JVTkRSTmFaTGlCMEFOcnIxNjRfZ3NyakNTYkxDRXQ4cC1wQUZJUnhNelB3N3VVRDBGMnBMeGRTYkNZSW96a29UTVNVRFFWeUlTSWVfR092Q2g1dGQtaWF5U1VERGw4?oc=5)
+
+2026-12-11
+
+출처: [e-의료정보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ab2hKajA0bnFxNldaMXdDdm05cWZUZDRhRFQ2UVpOVFJMM3JtRDB5RDZHazRYa1hCSGFBX3E0bzdDUkdKQy05aWI0V2FqTUhISFVSQTg0MWg3LVIxMnhlcWtMNThoVkYwNTlv0gFvQVVfeXFMTi1rVkpUWEpud2JVTkRSTmFaTGlCMEFOcnIxNjRfZ3NyakNTYkxDRXQ4cC1wQUZJUnhNelB3N3VVRDBGMnBMeGRTYkNZSW96a29UTVNVRFFWeUlTSWVfR092Q2g1dGQtaWF5U1VERGw4?oc=5)
+
+---
+
+### [한국코헴회, 혈우병 환자 설문 결과 발표…혁신신약 급여 촉구 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjYkd0MTRuNERIc3k5Rm9TcmZUQUY0WmlQMjlCYlFSOWtvT1Vwek1IZFlKZUxNTnJzaVZaYWRZa3B5M3VES1NhMWtxWVlIQktvWWg2TFA2UQ?oc=5)
+
+2026-12-11
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjYkd0MTRuNERIc3k5Rm9TcmZUQUY0WmlQMjlCYlFSOWtvT1Vwek1IZFlKZUxNTnJzaVZaYWRZa3B5M3VES1NhMWtxWVlIQktvWWg2TFA2UQ?oc=5)
+
+---
+
+### [혈우병환자가 바라는 ‘출혈 없는 일상’…치료현실은 여전히 간극](https://news.google.com/rss/articles/CBMia0FVX3lxTE1hSDgzc25lYXFVa1dZZWN3M0NpTGQ5Z3MyQVlENUVaMF9pTS0xb1V5VzlCTmIwdzVTTUtFRndwci1qVnlSNkdpNDgtaGFrMFNpeVZ6cjhrRDA3blMxa3BLbGhIeEtFSHJSS01j?oc=5)
+
+2026-12-10
+
+출처: [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE1hSDgzc25lYXFVa1dZZWN3M0NpTGQ5Z3MyQVlENUVaMF9pTS0xb1V5VzlCTmIwdzVTTUtFRndwci1qVnlSNkdpNDgtaGFrMFNpeVZ6cjhrRDA3blMxa3BLbGhIeEtFSHJSS01j?oc=5)
+
+---
+
+### [혈우병 치료 '무출혈' 시대라는데…신약 급여 시계 제자리](https://news.google.com/rss/articles/CBMicEFVX3lxTE4yRFlsMnpJWnQ5NlppUzFLOTY5RDg0amp3UFlaSWR4bUdkVVRjYzZaLUZvT0lBazBXdnBpYmI1YW5laUdPRmJmMnFnbEpVcHhhUnRFZUhvdHpVTlZOLTJHSkwzLWxRc1pRZERFb3RPRTU?oc=5)
+
+2026-12-10
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE4yRFlsMnpJWnQ5NlppUzFLOTY5RDg0amp3UFlaSWR4bUdkVVRjYzZaLUZvT0lBazBXdnBpYmI1YW5laUdPRmJmMnFnbEpVcHhhUnRFZUhvdHpVTlZOLTJHSkwzLWxRc1pRZERFb3RPRTU?oc=5)
+
+---
+
+### [혈우병 환자·보호자 72.6% “혁신신약 신속한 건강보험 적용 필요”](https://news.google.com/rss/articles/CBMib0FVX3lxTE5nSUFvVEZxbkgwSjFQS2xsTUtVVng2N0VxMTRja3I4dk5tZVhOZTVQTG9uYVJ3MkxrMC0teDFtU2tTdE9GTGV5ZUR3bndidVpxTVJQR0VZNWNJWWUyQnFCcjFqMmlpVHQxQ3JMOHRLYw?oc=5)
+
+2026-12-10
+
+출처: [의사신문](https://news.google.com/rss/articles/CBMib0FVX3lxTE5nSUFvVEZxbkgwSjFQS2xsTUtVVng2N0VxMTRja3I4dk5tZVhOZTVQTG9uYVJ3MkxrMC0teDFtU2tTdE9GTGV5ZUR3bndidVpxTVJQR0VZNWNJWWUyQnFCcjFqMmlpVHQxQ3JMOHRLYw?oc=5) · [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFB1X3VBemhtTzlDRVNKNEJkaFBaZ19wRkhST0lQZENBVmQ5cW1pU1haU2tzN1haRHl5eklmbko3MlctS0RFT29sbFZwRl8tRTliZ2dxbzVQcTA0TW9Kd2xsOEZlOWVOMjU2aklR?oc=5)
+
+---
+
+### [혈우병 환자 4명 중 1명 연 10회 이상 출혈…“혁신신약 신속 급여 필요”](https://news.google.com/rss/articles/CBMibEFVX3lxTE1EZlNta2UxWFpYRHRmZzE1QkYwX0tWQkhkUjRfUzNqTEM3ZW9XQmRiLVVnakRSVVhmamdWcDdSM3V4M2VpNXVVYWZka0REWTBLT2NLM0Q5c3VkazVHcWFuXzJuWlhQWlJiV0ZoTg?oc=5)
+
+2026-12-10
+
+출처: [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE1EZlNta2UxWFpYRHRmZzE1QkYwX0tWQkhkUjRfUzNqTEM3ZW9XQmRiLVVnakRSVVhmamdWcDdSM3V4M2VpNXVVYWZka0REWTBLT2NLM0Q5c3VkazVHcWFuXzJuWlhQWlJiV0ZoTg?oc=5)
+
+---
+
+### [한국코헴회 설문서 72.6% “혈우병 신약 신속 급여”](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZQmJxRE56R09yQWJXQ0ZQbU1ROEJzR2JNRUdPRmc1cktPcWY5WHl4WUNLZGU4M0FKZXdYdzhzSUx6V0duTURrT3Flb3BqTkgxSzFPb01zUEZjekhUdGFaeENyY1Q?oc=5)
+
+2026-12-10
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZQmJxRE56R09yQWJXQ0ZQbU1ROEJzR2JNRUdPRmc1cktPcWY5WHl4WUNLZGU4M0FKZXdYdzhzSUx6V0duTURrT3Flb3BqTkgxSzFPb01zUEZjekhUdGFaeENyY1Q?oc=5)
+
+---
 
 ### [섞고 합치는 과정 생략 혈우병 신약 '알헤모' 등장 환자 환영](https://news.google.com/rss/articles/CBMibEFVX3lxTE8yMldqUVNfZVRSd3VVTktiQmJtYVlYODlJZU9Zd0NiNE5GTWxLdGsyc3lfVjN1eU00dzZZVk8xUi1kNEJSLW5XQ19tdHZtRHZ0aHU5WXZyekV5WEVvMEZhQzc4QWtKVzhIUDFmdA?oc=5)
 

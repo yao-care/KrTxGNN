@@ -3,7 +3,7 @@ layout: default
 title: "불안 (anxiety) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 16개."
+description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 16개."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="불안 (anxiety) 관련 뉴스는 무엇인가요?">
-<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 16개입니다.
+<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,13 +50,21 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
 
 ### [품절 겪던 '토파맥스' 얀센으로 판권 이관…수급 불안 이어지나](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
 
 2026-12-11
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+---
+
+### [마그네슘 보충제, 수면·불안 개선 효과 근거 제한적](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
+
+2026-12-09
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
 
 ---
 

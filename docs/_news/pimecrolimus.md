@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pimecrolimus 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/pimecrolimus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Pimecrolimus 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Pimecrolimus 관련 뉴스는 무엇인가요?">
-<strong>Pimecrolimus</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Pimecrolimus</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (9건)
+
+### [소아 아토피 피부염 관리를 지원하는 솔루션에 대한 접근성 향상.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+2026-12-11 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+---
+
+### [술 안 마셨는데 붉은 얼굴… 겨울에 심해지는 ‘주사 피부염’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [쿠키메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
+
+---
 
 ### [알미랄 아토피 피부염 후보물질 임상 2상 고무적](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1lZZy1pOG1xeGVGTU8yTzZPSEdsWUJoUmNTY1RHbERMMDR2RG1HOHFGbndDOEZVYVM0Uk1JUEh6enVhSk1kQXg0Um00MTVSU1g2b0o0V2ZDODhVNV9MZG1CVU04Ym5OVEM2MjBOR0NybXdCNHRiUGFsLWNtbnJwbmhOYk1lVG1LdVc3NjIxMFQwZHhsOGd4UmFXbmxOdw?oc=5)
 

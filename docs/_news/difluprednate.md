@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Difluprednate 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Difluprednate 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Difluprednate 관련 뉴스는 무엇인가요?">
-<strong>Difluprednate</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Difluprednate</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (15건)
+
+### [소아 아토피 피부염 관리를 지원하는 솔루션에 대한 접근성 향상.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+2026-12-11 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+---
+
+### [술 안 마셨는데 붉은 얼굴… 겨울에 심해지는 ‘주사 피부염’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [쿠키메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
+
+---
 
 ### [최명수 의원, 중증 아토피피부염 환자 치료비 부담 완화 촉구…건의안 본회의 통과](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdTk0d0N5SWpKUEpPMVRfckU1dXAyQ2dpOGdrY2pmbFlkNUNKYXNlRG9QTUxfanZuMDZRa2cwVG1yR0k5by1ybUpXVFFmRkRsS1Zrcm5UdVVLeE13aFA1Sk9yQUstNmQ5czJhS9IBcEFVX3lxTE9rTFFsY2ZnOXpEQ3VUSm9qQ1JYamRXTGtNSUMyVHdqQ2xrZDhDVkNrUjdFZU9SS0JVTGc2QUo4TDhyVkVyYnh2WXhSR2d6TnR3M29VVm90MXVZQmlkbnE0NmJCWmNZNXlzZW5fbklMMnA?oc=5)
 

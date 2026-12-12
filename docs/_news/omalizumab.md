@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Omalizumab 관련 뉴스는 무엇인가요?">
-<strong>Omalizumab</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Omalizumab</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (22건)
 
 ### [정량 흡입기 장치 시장 2035년 전망: 천식·만성 폐쇄성 폐질환 부담이 성장 뒷받침 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
 
@@ -50,6 +50,66 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
+
+---
+
+### [소아 아토피 피부염 관리를 지원하는 솔루션에 대한 접근성 향상.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+2026-12-11 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+---
+
+### [[경기도 소식] 아토피·천식 안심학교 982개교로 확대 건강 안전망 강화 등](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QYk5FZWxoWk4waXJhRGItZmxpRFpmMU4tYzFQYWUxd2pwNXV6Y0dOUWYxWFVmQlZUMGdCbkVRR1c5dEhmM2ZIWlp4OGQ1TTRjcFJWNkJqUGRGN1JRV0JoVWRiWHAwT2lC0gFrQVVfeXFMTTJLb255c2p2Y3VDbVhTdms1azJLN1hFRFptV0xBWXJ2X1hMUnF3SENXY0R0UWdHVndma1o3SG1FTW95cjM0c0Z6NnBva25NQUp3Y3cyOURMcXhjdDVrQmVJWkppQ0lDX1doeVU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [민주신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QYk5FZWxoWk4waXJhRGItZmxpRFpmMU4tYzFQYWUxd2pwNXV6Y0dOUWYxWFVmQlZUMGdCbkVRR1c5dEhmM2ZIWlp4OGQ1TTRjcFJWNkJqUGRGN1JRV0JoVWRiWHAwT2lC0gFrQVVfeXFMTTJLb255c2p2Y3VDbVhTdms1azJLN1hFRFptV0xBWXJ2X1hMUnF3SENXY0R0UWdHVndma1o3SG1FTW95cjM0c0Z6NnBva25NQUp3Y3cyOURMcXhjdDVrQmVJWkppQ0lDX1doeVU?oc=5)
+
+---
+
+### [경기도, 아토피·천식 안심학교 982개교로 확대…전국 최다 규모·보건교사 1,655명 교육](https://news.google.com/rss/articles/CBMidkFVX3lxTE00MzZsamptdXdOWk9aOXRYbHl5b2pUUGVSMGppN0dDQ3hjR25FQmQ3UE1LQTRoR0t4S3VsMTNYUVNkTUpPX0IxRjlDQTJaQTJvdUR5TmNSaTFsUHkzdjVXZDZnWjZ1eHo5SzdEQnRQMkhWWjl4LVHSAXZBVV95cUxNNDM2bGpqbXV3TlpPWjl0WGx5eW9qVFBlUjBqaTdHQ0N4Y0duRUJkN1BNS0E0aEdLeEt1bDEzWFFTZE1KT19CMUY5Q0EyWkEyb3VEeU5jUmkxbFB5M3Y1V2Q2Z1o2dXh6OUs3REJ0UDJIVlo5eC1R?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [발리볼코리아닷컴](https://news.google.com/rss/articles/CBMidkFVX3lxTE00MzZsamptdXdOWk9aOXRYbHl5b2pUUGVSMGppN0dDQ3hjR25FQmQ3UE1LQTRoR0t4S3VsMTNYUVNkTUpPX0IxRjlDQTJaQTJvdUR5TmNSaTFsUHkzdjVXZDZnWjZ1eHo5SzdEQnRQMkhWWjl4LVHSAXZBVV95cUxNNDM2bGpqbXV3TlpPWjl0WGx5eW9qVFBlUjBqaTdHQ0N4Y0duRUJkN1BNS0E0aEdLeEt1bDEzWFFTZE1KT19CMUY5Q0EyWkEyb3VEeU5jUmkxbFB5M3Y1V2Q2Z1o2dXh6OUs3REJ0UDJIVlo5eC1R?oc=5)
+
+---
+
+### [경기도, 아토피·천식 안심학교 982곳 운영...알레르기질환 예방관리 강화](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YeklaUFV5dk9vUGZ3OXhmeXNORGtudkZWb2t0WjdNTWxTb3ZqRTJ2LXpvZW9HVDJPVmJLMnFXd0lJelRkeUpWODRueUxoTzNaWS1OaEtmbnjSAWhBVV95cUxQODZjY2V0NFd1MkpBUm45cHROVnVOMGV1VHVjUlZBMUszOWVraTduMllMbXYzUFdtQlN3dElMMkFxa3ZEZUpZQVBMLTlzMTkta0dSLTJ2ZTBqcElJTUlLMXJOS2xsUDRHaQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [매일안전신문](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YeklaUFV5dk9vUGZ3OXhmeXNORGtudkZWb2t0WjdNTWxTb3ZqRTJ2LXpvZW9HVDJPVmJLMnFXd0lJelRkeUpWODRueUxoTzNaWS1OaEtmbnjSAWhBVV95cUxQODZjY2V0NFd1MkpBUm45cHROVnVOMGV1VHVjUlZBMUszOWVraTduMllMbXYzUFdtQlN3dElMMkFxa3ZEZUpZQVBMLTlzMTkta0dSLTJ2ZTBqcElJTUlLMXJOS2xsUDRHaQ?oc=5)
+
+---
+
+### [경기도, 아토피·천식 안심학교 982곳 운영… 전국 최다](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdkYzWXdQQjdONEpVVnY1WW9VR19YSE1XUnJMUUdLQ2lEVHdJOXNkaEpLNVJuRTVwSGZfOUNWNlFCTjlINE9RTVc5R0lGTDFVZ3R2bkNVRk9tMmZSdEpBTUNRWGlaMkxJSHVN?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [뉴스저널리즘](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdkYzWXdQQjdONEpVVnY1WW9VR19YSE1XUnJMUUdLQ2lEVHdJOXNkaEpLNVJuRTVwSGZfOUNWNlFCTjlINE9RTVc5R0lGTDFVZ3R2bkNVRk9tMmZSdEpBTUNRWGlaMkxJSHVN?oc=5)
+
+---
+
+### [경기도, 아토피·천식 안심학교 982개교 운영…학교 응급대응 역량 강화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5c9IBbEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5cw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [필드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5c9IBbEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5cw?oc=5)
 
 ---
 
@@ -90,6 +150,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [더팩트](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcno2amRLVFJOaHBUc08xM1d0QUJ1cmlIOEItYURkYkYzeDJ1YmdKLVV3bWItZGp5MUVraU5zWXY0WlhrZWk4MVd1aU83WjZSaVZWbTdLVU1DODjSAVZBVV95cUxNRHdjTm5GNlZoZ0E1LW50bHdnTHpfRU9zQU1xR1kxSUZtZ1N4OWlDdE9nM1M3Y2xUTVprVnpSYW4tYUczVW02TXB6RTl4cmZGVDc4eGY0QQ?oc=5)
+
+---
+
+### [술 안 마셨는데 붉은 얼굴… 겨울에 심해지는 ‘주사 피부염’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
+
+출처: [쿠키메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
 
 ---
 

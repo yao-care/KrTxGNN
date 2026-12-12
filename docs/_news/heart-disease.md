@@ -3,9 +3,9 @@ layout: default
 title: "심혈관질환 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 38건, 관련 의약품 4개."
+description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 40건, 관련 의약품 4개."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # 심혈관질환 (heart disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="심혈관질환 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 관련 의약품은 4개입니다.
+<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (38건)
+## 관련 뉴스 (40건)
+
+### [나이 들수록 혈액도 늙는다… 클론성 조혈, 혈액암·심혈관질환 위험 높이는 이유](https://news.google.com/rss/articles/CBMickFVX3lxTE5ESFVzbXJEQ3ZvdEpYZWJyQ0sxTnJMV0M5LThGcmFkNWtUMXIwWm5Ga1kwNl9QdHhfQnRqNGs4NUN2ZDc0djNfdWtleFlIeEZRSzlfN1BiOFhUbUpVV2M3LXNuZ0poVXYwY2h4NF9SdGZVUQ?oc=5)
+
+2026-12-11
+
+출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5ESFVzbXJEQ3ZvdEpYZWJyQ0sxTnJMV0M5LThGcmFkNWtUMXIwWm5Ga1kwNl9QdHhfQnRqNGs4NUN2ZDc0djNfdWtleFlIeEZRSzlfN1BiOFhUbUpVV2M3LXNuZ0poVXYwY2h4NF9SdGZVUQ?oc=5)
+
+---
+
+### [한미약품 ‘로수젯’, 심혈관질환 고위험군 맞춤형 LDL-C 치료 옵션 주목](https://news.google.com/rss/articles/CBMibEFVX3lxTE55R0ZjNU9vS3dIR1k1MTZDZWNSRzh6aDZOOEdhbnlQXzBVOHRIcHJoQ1J5U0dwVXhwSjBDQnlJcUNBTU9SYUsyWFJzTXJWUUstOFREblpWVnFvdVFBelgyNnZzdDVhemdUNFJCaQ?oc=5)
+
+2026-12-11
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE55R0ZjNU9vS3dIR1k1MTZDZWNSRzh6aDZOOEdhbnlQXzBVOHRIcHJoQ1J5U0dwVXhwSjBDQnlJcUNBTU9SYUsyWFJzTXJWUUstOFREblpWVnFvdVFBelgyNnZzdDVhemdUNFJCaQ?oc=5)
+
+---
 
 ### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
 

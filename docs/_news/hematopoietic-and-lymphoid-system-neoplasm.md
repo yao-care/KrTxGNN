@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 20건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 25건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (25건)
+
+### [1700만 인플루언서, 혈액암 투병 끝에…23세로 별세 [MHN:글로벌]](https://news.google.com/rss/articles/CBMiY0FVX3lxTFByNkhXNE1KcTZodjVmYnNKd0hTVzJ6LTh5cDNlYmd0SDEzUnZRU1phb3NYLVJIc1lSbmRwWXJRTF91R2ZyeW13bThwVHBGdGVGckV5ekhrRkNrRTZZZ2IxNzltQQ?oc=5)
+
+2026-12-12
+
+출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTFByNkhXNE1KcTZodjVmYnNKd0hTVzJ6LTh5cDNlYmd0SDEzUnZRU1phb3NYLVJIc1lSbmRwWXJRTF91R2ZyeW13bThwVHBGdGVGckV5ekhrRkNrRTZZZ2IxNzltQQ?oc=5)
+
+---
+
+### [HLB이노베이션 "CAR-T 치료제 美 혈액암 전문가 주목"](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2OHdkbUNKZjNkQV9JSlhWbUZqamVRUldkcndNLVBuS3hPVktYRDRYM045cE45UDROako2aVFYMTZEOENlMzkxOWdWV2VHZmZadVRjRW4tMHc5S3NWSVE?oc=5)
+
+2026-12-11
+
+출처: [아시아타임즈](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2OHdkbUNKZjNkQV9JSlhWbUZqamVRUldkcndNLVBuS3hPVktYRDRYM045cE45UDROako2aVFYMTZEOENlMzkxOWdWV2VHZmZadVRjRW4tMHc5S3NWSVE?oc=5)
+
+---
+
+### [나이 들수록 혈액도 늙는다… 클론성 조혈, 혈액암·심혈관질환 위험 높이는 이유](https://news.google.com/rss/articles/CBMickFVX3lxTE5ESFVzbXJEQ3ZvdEpYZWJyQ0sxTnJMV0M5LThGcmFkNWtUMXIwWm5Ga1kwNl9QdHhfQnRqNGs4NUN2ZDc0djNfdWtleFlIeEZRSzlfN1BiOFhUbUpVV2M3LXNuZ0poVXYwY2h4NF9SdGZVUQ?oc=5)
+
+2026-12-11
+
+출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5ESFVzbXJEQ3ZvdEpYZWJyQ0sxTnJMV0M5LThGcmFkNWtUMXIwWm5Ga1kwNl9QdHhfQnRqNGs4NUN2ZDc0djNfdWtleFlIeEZRSzlfN1BiOFhUbUpVV2M3LXNuZ0poVXYwY2h4NF9SdGZVUQ?oc=5)
+
+---
+
+### [늙으면 피도 늙는다⋯혈액암·심근경색 부르는 ‘혈액 변이’ 정체](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
+
+2026-12-11
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
+
+---
+
+### [서울성모병원, 신저로부터 혈액암 환자 위한 모자 기부받아](https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZnh4QWJBMWhOUkk5b2VPTktIcXFKcV9McVVBMjlKSlc3czlOY1ZZRGp2Y0xMeFlrQVlJOVJXZXFQTG9xUkYtU29XeDdfTlVzQ3dFaUxJYko4b1ZxYjdRel9KcFRBUlJGMnc?oc=5)
+
+2026-12-11
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZnh4QWJBMWhOUkk5b2VPTktIcXFKcV9McVVBMjlKSlc3czlOY1ZZRGp2Y0xMeFlrQVlJOVJXZXFQTG9xUkYtU29XeDdfTlVzQ3dFaUxJYko4b1ZxYjdRel9KcFRBUlJGMnc?oc=5)
+
+---
 
 ### [[ASH] AZ, 혈액암 신약 파이프라인 총출동…이중항체·CAR-T·ADC 임상 성과 공개](https://news.google.com/rss/articles/CBMibEFVX3lxTE91QnJfRmRPa0ZiR2FyS0Fiblh1b01NWU1KQnpUQVZ5ZlBtOFMzU3NObGc3UVdyTkJrLXp3bzJOSnEtYVdfZ3NseHE2dW1TeXRobTZwOXg5YWdLeVRoNWRCQmtxaFFPVkRFWjg4NdIBcEFVX3lxTE1LMFVFRms2SEZTakp4Tnp5eVVNSl9DbWwxX01pOUctblc4NGlYWnJoU3Jlai1oUXZPVUliM1BzMjRnMk1PNXlDS2NxaHhzOXc3aXF4WV9weW5lcEg4NEkyZ0QxYmhXbDR2REFXdk1vSVU?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Digoxin 관련 뉴스는 무엇인가요?">
-<strong>Digoxin</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Digoxin</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/digoxin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (48건)
+## 관련 뉴스 (50건)
 
 ### [정량 흡입기 장치 시장 2035년 전망: 천식·만성 폐쇄성 폐질환 부담이 성장 뒷받침 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
 
@@ -45,6 +45,66 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
+
+---
+
+### [늙으면 피도 늙는다⋯혈액암·심근경색 부르는 ‘혈액 변이’ 정체](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
+
+---
+
+### [[경기도 소식] 아토피·천식 안심학교 982개교로 확대 건강 안전망 강화 등](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QYk5FZWxoWk4waXJhRGItZmxpRFpmMU4tYzFQYWUxd2pwNXV6Y0dOUWYxWFVmQlZUMGdCbkVRR1c5dEhmM2ZIWlp4OGQ1TTRjcFJWNkJqUGRGN1JRV0JoVWRiWHAwT2lC0gFrQVVfeXFMTTJLb255c2p2Y3VDbVhTdms1azJLN1hFRFptV0xBWXJ2X1hMUnF3SENXY0R0UWdHVndma1o3SG1FTW95cjM0c0Z6NnBva25NQUp3Y3cyOURMcXhjdDVrQmVJWkppQ0lDX1doeVU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [민주신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QYk5FZWxoWk4waXJhRGItZmxpRFpmMU4tYzFQYWUxd2pwNXV6Y0dOUWYxWFVmQlZUMGdCbkVRR1c5dEhmM2ZIWlp4OGQ1TTRjcFJWNkJqUGRGN1JRV0JoVWRiWHAwT2lC0gFrQVVfeXFMTTJLb255c2p2Y3VDbVhTdms1azJLN1hFRFptV0xBWXJ2X1hMUnF3SENXY0R0UWdHVndma1o3SG1FTW95cjM0c0Z6NnBva25NQUp3Y3cyOURMcXhjdDVrQmVJWkppQ0lDX1doeVU?oc=5)
+
+---
+
+### [경기도, 아토피·천식 안심학교 982개교로 확대…전국 최다 규모·보건교사 1,655명 교육](https://news.google.com/rss/articles/CBMidkFVX3lxTE00MzZsamptdXdOWk9aOXRYbHl5b2pUUGVSMGppN0dDQ3hjR25FQmQ3UE1LQTRoR0t4S3VsMTNYUVNkTUpPX0IxRjlDQTJaQTJvdUR5TmNSaTFsUHkzdjVXZDZnWjZ1eHo5SzdEQnRQMkhWWjl4LVHSAXZBVV95cUxNNDM2bGpqbXV3TlpPWjl0WGx5eW9qVFBlUjBqaTdHQ0N4Y0duRUJkN1BNS0E0aEdLeEt1bDEzWFFTZE1KT19CMUY5Q0EyWkEyb3VEeU5jUmkxbFB5M3Y1V2Q2Z1o2dXh6OUs3REJ0UDJIVlo5eC1R?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [발리볼코리아닷컴](https://news.google.com/rss/articles/CBMidkFVX3lxTE00MzZsamptdXdOWk9aOXRYbHl5b2pUUGVSMGppN0dDQ3hjR25FQmQ3UE1LQTRoR0t4S3VsMTNYUVNkTUpPX0IxRjlDQTJaQTJvdUR5TmNSaTFsUHkzdjVXZDZnWjZ1eHo5SzdEQnRQMkhWWjl4LVHSAXZBVV95cUxNNDM2bGpqbXV3TlpPWjl0WGx5eW9qVFBlUjBqaTdHQ0N4Y0duRUJkN1BNS0E0aEdLeEt1bDEzWFFTZE1KT19CMUY5Q0EyWkEyb3VEeU5jUmkxbFB5M3Y1V2Q2Z1o2dXh6OUs3REJ0UDJIVlo5eC1R?oc=5)
+
+---
+
+### [경기도, 아토피·천식 안심학교 982곳 운영...알레르기질환 예방관리 강화](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YeklaUFV5dk9vUGZ3OXhmeXNORGtudkZWb2t0WjdNTWxTb3ZqRTJ2LXpvZW9HVDJPVmJLMnFXd0lJelRkeUpWODRueUxoTzNaWS1OaEtmbnjSAWhBVV95cUxQODZjY2V0NFd1MkpBUm45cHROVnVOMGV1VHVjUlZBMUszOWVraTduMllMbXYzUFdtQlN3dElMMkFxa3ZEZUpZQVBMLTlzMTkta0dSLTJ2ZTBqcElJTUlLMXJOS2xsUDRHaQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [매일안전신문](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YeklaUFV5dk9vUGZ3OXhmeXNORGtudkZWb2t0WjdNTWxTb3ZqRTJ2LXpvZW9HVDJPVmJLMnFXd0lJelRkeUpWODRueUxoTzNaWS1OaEtmbnjSAWhBVV95cUxQODZjY2V0NFd1MkpBUm45cHROVnVOMGV1VHVjUlZBMUszOWVraTduMllMbXYzUFdtQlN3dElMMkFxa3ZEZUpZQVBMLTlzMTkta0dSLTJ2ZTBqcElJTUlLMXJOS2xsUDRHaQ?oc=5)
+
+---
+
+### [경기도, 아토피·천식 안심학교 982곳 운영… 전국 최다](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdkYzWXdQQjdONEpVVnY1WW9VR19YSE1XUnJMUUdLQ2lEVHdJOXNkaEpLNVJuRTVwSGZfOUNWNlFCTjlINE9RTVc5R0lGTDFVZ3R2bkNVRk9tMmZSdEpBTUNRWGlaMkxJSHVN?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [뉴스저널리즘](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdkYzWXdQQjdONEpVVnY1WW9VR19YSE1XUnJMUUdLQ2lEVHdJOXNkaEpLNVJuRTVwSGZfOUNWNlFCTjlINE9RTVc5R0lGTDFVZ3R2bkNVRk9tMmZSdEpBTUNRWGlaMkxJSHVN?oc=5)
+
+---
+
+### [경기도, 아토피·천식 안심학교 982개교 운영…학교 응급대응 역량 강화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5c9IBbEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5cw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [필드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5c9IBbEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5cw?oc=5)
 
 ---
 
@@ -475,46 +535,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
-
----
-
-### [심근경색 후 베타차단제, 환자 위험도 따라 효과 차이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aEFBNkJvSUZVclktSDV0V0JoR3N5MkViUEp5SFVtQXFUMnBXTk9LTkVna2gtc3ZybVZObWZIM0p6UWdHZWhTZks1SFRfdWhjYjFGSTg2OHpwN3dXM1hjTjZiLWFXVUlSOXZpR9IBb0FVX3lxTE5zM2VrQTFfeXlzRGp4N2hSZ2Z1WUd2d1RKZkdhTnk0X3ZDZlI3cmtVMS02LWNCR1RQNy1DdlhkYzVUazVlS1FiaGhZeUZnSDJMelZOckdNenAtc2Vqc3ZPUUVqSGdQRWF6Z214MDFZcw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [e-의료정보](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aEFBNkJvSUZVclktSDV0V0JoR3N5MkViUEp5SFVtQXFUMnBXTk9LTkVna2gtc3ZybVZObWZIM0p6UWdHZWhTZks1SFRfdWhjYjFGSTg2OHpwN3dXM1hjTjZiLWFXVUlSOXZpR9IBb0FVX3lxTE5zM2VrQTFfeXlzRGp4N2hSZ2Z1WUd2d1RKZkdhTnk0X3ZDZlI3cmtVMS02LWNCR1RQNy1DdlhkYzVUazVlS1FiaGhZeUZnSDJMelZOckdNenAtc2Vqc3ZPUUVqSGdQRWF6Z214MDFZcw?oc=5)
-
----
-
-### [임신 중 고혈압, 출산 후 심혈관질환 위험 높여 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
-
----
-
-### [세 명이 연이어 급성 심근경색을 겪었습니다. 의사들은 심근경색의 징후를 설명하며 신속한 응급 치료의 중요성을 강조했습니다.](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcUp3elZxZ1htZHktN1FhYmlEaUhINEdnSkdKM2U3V0o2SVE4cDI4Qm5MYWJjb3VzR041NlIxYnRnSGhtYTM3UWd2dS1tTTFDUGEzWG1HNE1SeXh0bVVNc3VRRjZvUWR5OHJmUi16RWhPV29YUDNqRlJ1RGZzcXlLZ2o0UDFVTTZkRjM3Z3JxRUY1WE1heXZQdlZXUkFjR3J1YjRrM2V2Y01WN0VsLUZOZnFoX0pMWVZ3ZHhSYk90YWFpbHZlc1lRY0VKMDREbGNM?oc=5)
-
-2026-11-29 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcUp3elZxZ1htZHktN1FhYmlEaUhINEdnSkdKM2U3V0o2SVE4cDI4Qm5MYWJjb3VzR041NlIxYnRnSGhtYTM3UWd2dS1tTTFDUGEzWG1HNE1SeXh0bVVNc3VRRjZvUWR5OHJmUi16RWhPV29YUDNqRlJ1RGZzcXlLZ2o0UDFVTTZkRjM3Z3JxRUY1WE1heXZQdlZXUkFjR3J1YjRrM2V2Y01WN0VsLUZOZnFoX0pMWVZ3ZHhSYk90YWFpbHZlc1lRY0VKMDREbGNM?oc=5)
-
----
-
-### [“뇌졸중 위험 오른다”… 내과 의사가 경고한 ‘정제 탄수화물’ 식품](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
 
 ---
 

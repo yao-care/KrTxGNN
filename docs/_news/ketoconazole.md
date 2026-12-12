@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ketoconazole 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/ketoconazole/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Ketoconazole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Ketoconazole 관련 뉴스는 무엇인가요?">
-<strong>Ketoconazole</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Ketoconazole</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (22건)
+
+### [소아 아토피 피부염 관리를 지원하는 솔루션에 대한 접근성 향상.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+2026-12-11 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+---
+
+### [시에라피부과의원, 개원…리프팅·여드름 진료 체계 구축](https://news.google.com/rss/articles/CBMib0FVX3lxTE82QTdUMjRCUm1lQjBsdEZnUlRyR3hQYVBnTjJjZDNiNmFIS2FNeTNkdllVX0FLRVRObmt5MHh0UkJUY24xaFFVYmlPYVotZDR5UlJCSlpFbnNkZXkyUVA5SmdTQTdQUmpMaTV2VlRJTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L4)</span>
+
+출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE82QTdUMjRCUm1lQjBsdEZnUlRyR3hQYVBnTjJjZDNiNmFIS2FNeTNkdllVX0FLRVRObmt5MHh0UkJUY24xaFFVYmlPYVotZDR5UlJCSlpFbnNkZXkyUVA5SmdTQTdQUmpMaTV2VlRJTQ?oc=5)
+
+---
 
 ### [[건강라이프] 피지ㆍ염증ㆍ흉터까지…여드름 치료, 타이밍이 중요해](https://news.google.com/rss/articles/CBMickFVX3lxTE0xRER0bXBKbVZQWmhUNmFCNWNqLXBFaFlTbFpaTkZud0p1S3JSY0FzQ2ZXZVdXQ3VRa0stUHg2TVlMRXBmaUI0Q1plNFN3TTV4dlI1RXp6RnVsQkNOWFhRRnlnR2tIUnM2Ym82S1JKbUgtZw?oc=5)
 
@@ -62,6 +82,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L4)</span>
 
 출처: [더리포트](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eEw3dExIMHFJT1lmak1jNWYtZ0FuOE9pdldiYnF3czE3Tk9lVFN3ZmxqR0hYOGxHdjJVSkNmeEFpNmtMYUtPMlBGb09yejVfWlJPSVM3MkVxNnU1aTJ1R3ZQRXB3S01pdUdBMmlR?oc=5)
+
+---
+
+### [술 안 마셨는데 붉은 얼굴… 겨울에 심해지는 ‘주사 피부염’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [쿠키메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
 
 ---
 

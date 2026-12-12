@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Bromazepam 관련 뉴스는 무엇인가요?">
-<strong>Bromazepam</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Bromazepam</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/bromazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
 
 ### [[COMEUP 2026 Booth Tour] 태국 스마일 마이그레인, 편두통 환자 위한 무료 관리 앱 소개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
 
@@ -122,6 +122,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0tyOW1mU0E4RGV4VHVPN2FLby12ZkF1YzhOS0tCQ0dxWkM5YW1mNnF6Z1kwcy1adUVpeWNmWFZScm9naU1oMEJ2OWhJdW1OYXRadUFENnVtZjVFSWNOdDJkLWhiRnpjWFlfVkw2U2tKc3pjU09JV19vb3ZhUTFGUDZQa0MwR3k5WS11Z2dYNWxMT2ppS2JKYUVLVTZnYzRhZ0NzZnBhUU9SWUpzemhCRTBnUQ?oc=5)
+
+---
+
+### [마그네슘 보충제, 수면·불안 개선 효과 근거 제한적](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
 
 ---
 

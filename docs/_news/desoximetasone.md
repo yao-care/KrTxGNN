@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Desoximetasone 관련 뉴스는 무엇인가요?">
-<strong>Desoximetasone</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Desoximetasone</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/desoximetasone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (18건)
+
+### [美 FDA, 반다 파마슈티컬스 희귀 피부질환 치료제 승인 불발…제조시설 문제 지적](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOXJQNDR3NXRsbXlJQ1ZsbklXS0lPYTJuME9JenVUTzVlUHkxTXJLckJlSk1zNGI0SGFSMjhrUHp1NFNpby1YZXc0Z1ZpOGkxd0NvWUNsYk5tYmVpc04tNnh6OVpfdEt0UkFlZg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">피부질환</span>
+
+<span class="news-basis">연결 근거: “피부질환” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOXJQNDR3NXRsbXlJQ1ZsbklXS0lPYTJuME9JenVUTzVlUHkxTXJLckJlSk1zNGI0SGFSMjhrUHp1NFNpby1YZXc0Z1ZpOGkxd0NvWUNsYk5tYmVpc04tNnh6OVpfdEt0UkFlZg?oc=5)
+
+---
 
 ### [미용실에서 처음 들은 뒷머리 빈자리, 원형탈모 크기 변화 확인 필요](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBa0dxMnNsNmtPd0cyck9YZ3MyUS1uVndYQ1RvSVdtSjFTaG1WTmdPaUJNdnFELVNmSm9pRDROVFNXR3MwTWo3QW9aTHVPX3pqQzJXLThYRG1RcWx1dmF5TVhna1NhMzR2aE0ySQ?oc=5)
 
@@ -64,6 +74,26 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [건선은 만성 염증질환…“피부 넘어 관절·심뇌혈관까지 위협” [건강한겨레]](https://news.google.com/rss/articles/CBMia0FVX3lxTE0tblFrOFRLWlp5TGY2LTl5NVZzLTFKRjVYcmRDWWwtR1ZYTVVFemRlYllROUwxXzJ6ZEhkVWhjdUUzak9zS1cyR2ZQNnlVNXpZbGF5SGJtcGxmQWE4aVJBdkV1T0FocWI5V1ZB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMia0FVX3lxTE0tblFrOFRLWlp5TGY2LTl5NVZzLTFKRjVYcmRDWWwtR1ZYTVVFemRlYllROUwxXzJ6ZEhkVWhjdUUzak9zS1cyR2ZQNnlVNXpZbGF5SGJtcGxmQWE4aVJBdkV1T0FocWI5V1ZB?oc=5)
+
+---
+
+### [AI로 피부 속 면역세포 지도 구축…습진·건선 재발 방지 치료 가능성 제시](https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRlhuSXZoZ1JBRTY1M1ROcHl4ZTQ4QVNUbmJhMlU5NkNjZVRJUEpYQXplX0ZaWl96d1RLMm1ITjJJdG01dzE2ZVJfZW92ZDlXMjA5TXpvWmZIWmliWm1VNk1udlJ4enhiUGZRZg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRlhuSXZoZ1JBRTY1M1ROcHl4ZTQ4QVNUbmJhMlU5NkNjZVRJUEpYQXplX0ZaWl96d1RLMm1ITjJJdG01dzE2ZVJfZW92ZDlXMjA5TXpvWmZIWmliWm1VNk1udlJ4enhiUGZRZg?oc=5)
+
+---
+
 ### [일명 ‘땜빵’ 원형탈모 방심하면 안 되는 이유 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">원형탈모</span>
@@ -71,6 +101,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
 
 출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5)
+
+---
+
+### [만성 피부질환 보던 부산 원장의 피부 노화 실험, 논문 첫 저자 정병한 수의학 박사](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mZlhqdnh5S3dBODl4RGpxVlRERUJRbHlJYjVUREp5QkIyN2FnRkVudmFWTG5tdHpFZXpxQ2F3TUg5WjZvcHNfX19DZk4?oc=5)
+
+2026-12-10 <span class="news-indication-tag">피부질환</span>
+
+<span class="news-basis">연결 근거: “피부질환” → 기존 적응증</span>
+
+출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mZlhqdnh5S3dBODl4RGpxVlRERUJRbHlJYjVUREp5QkIyN2FnRkVudmFWTG5tdHpFZXpxQ2F3TUg5WjZvcHNfX19DZk4?oc=5)
 
 ---
 

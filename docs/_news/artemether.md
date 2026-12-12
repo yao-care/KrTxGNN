@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Artemether 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/artemether/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Artemether 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Artemether 관련 뉴스는 무엇인가요?">
-<strong>Artemether</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Artemether</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ last_modified_at: 2026-12-08
 <li><strong>예측 적응증 (8개)</strong>:<ul>
 <li>후천성 혈관부종 (acquired angioedema)</li>
 <li>angioedema</li>
-<li>hereditary angioedema</li>
+<li class="indication-matched">hereditary angioedema<span class="indication-tag">📰 유전성 혈관부종</span></li>
 <li>신성 항이뇨 부적절 증후군 (nephrogenic syndrome of inappropriate antidiuresis)</li>
 <li>급성 전염성 결막염 (acute contagious conjunctivitis)</li>
 <li>scleroderma (disease)</li>
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [유전성 혈관부종(HAE) 장기 예방 치료의 경구제 전환 가시화… 파바리스 듀크릭티반트, 약 3년간 발작 억제 및 삶의 질 개선](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kczhOdXZpRFdlUjRQczBvN3UwVkhfSWo5aWMtS0ZzN1c1cy14azhUQjBsMnNDWXFZQVMzRXFIeEptbkJsX3pjRVJZUVhMb3YyaE5NUVZTZURDOWNMTzRpYU9NZ1pVYmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">유전성 혈관부종</span>
+
+<span class="news-basis">연결 근거: “유전성 혈관부종” → 예측 적응증 ‘hereditary angioedema’ (L5)</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kczhOdXZpRFdlUjRQczBvN3UwVkhfSWo5aWMtS0ZzN1c1cy14azhUQjBsMnNDWXFZQVMzRXFIeEptbkJsX3pjRVJZUVhMb3YyaE5NUVZTZURDOWNMTzRpYU9NZ1pVYmc?oc=5)
+
+---
 
 ### [세 명이 아프리카에서 돌아온 후 말라리아에 걸렸습니다.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zMVRDanlsa2VmRjdBb2JlUHBvNXQyeHVydXRnZjZvZkFUdFJ0M1l2cWZSODJ1aDJqYVJUUEgxaEMzVFd2SVBvaWR0bzNOQy0wc3paWmVNNnYzS0J0X19LY2lHQXF2ZVVTWXBJMU1wZ29fYUVrcW5TM09FTmc3Zw?oc=5)
 

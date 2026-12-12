@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ustekinumab 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Ustekinumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Ustekinumab 관련 뉴스는 무엇인가요?">
-<strong>Ustekinumab</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Ustekinumab</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (22건)
+
+### [美 FDA, 반다 파마슈티컬스 희귀 피부질환 치료제 승인 불발…제조시설 문제 지적](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOXJQNDR3NXRsbXlJQ1ZsbklXS0lPYTJuME9JenVUTzVlUHkxTXJLckJlSk1zNGI0SGFSMjhrUHp1NFNpby1YZXc0Z1ZpOGkxd0NvWUNsYk5tYmVpc04tNnh6OVpfdEt0UkFlZg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">피부질환</span>
+
+<span class="news-basis">연결 근거: “피부질환” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOXJQNDR3NXRsbXlJQ1ZsbklXS0lPYTJuME9JenVUTzVlUHkxTXJLckJlSk1zNGI0SGFSMjhrUHp1NFNpby1YZXc0Z1ZpOGkxd0NvWUNsYk5tYmVpc04tNnh6OVpfdEt0UkFlZg?oc=5)
+
+---
 
 ### [탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
 
@@ -54,6 +64,46 @@ last_modified_at: 2026-12-11
 
 ---
 
+### [소아 아토피 피부염 관리를 지원하는 솔루션에 대한 접근성 향상.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+2026-12-11 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L2)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+---
+
+### [건선은 만성 염증질환…“피부 넘어 관절·심뇌혈관까지 위협” [건강한겨레]](https://news.google.com/rss/articles/CBMia0FVX3lxTE0tblFrOFRLWlp5TGY2LTl5NVZzLTFKRjVYcmRDWWwtR1ZYTVVFemRlYllROUwxXzJ6ZEhkVWhjdUUzak9zS1cyR2ZQNnlVNXpZbGF5SGJtcGxmQWE4aVJBdkV1T0FocWI5V1ZB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMia0FVX3lxTE0tblFrOFRLWlp5TGY2LTl5NVZzLTFKRjVYcmRDWWwtR1ZYTVVFemRlYllROUwxXzJ6ZEhkVWhjdUUzak9zS1cyR2ZQNnlVNXpZbGF5SGJtcGxmQWE4aVJBdkV1T0FocWI5V1ZB?oc=5)
+
+---
+
+### [AI로 피부 속 면역세포 지도 구축…습진·건선 재발 방지 치료 가능성 제시](https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRlhuSXZoZ1JBRTY1M1ROcHl4ZTQ4QVNUbmJhMlU5NkNjZVRJUEpYQXplX0ZaWl96d1RLMm1ITjJJdG01dzE2ZVJfZW92ZDlXMjA5TXpvWmZIWmliWm1VNk1udlJ4enhiUGZRZg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRlhuSXZoZ1JBRTY1M1ROcHl4ZTQ4QVNUbmJhMlU5NkNjZVRJUEpYQXplX0ZaWl96d1RLMm1ITjJJdG01dzE2ZVJfZW92ZDlXMjA5TXpvWmZIWmliWm1VNk1udlJ4enhiUGZRZg?oc=5)
+
+---
+
+### [만성 피부질환 보던 부산 원장의 피부 노화 실험, 논문 첫 저자 정병한 수의학 박사](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mZlhqdnh5S3dBODl4RGpxVlRERUJRbHlJYjVUREp5QkIyN2FnRkVudmFWTG5tdHpFZXpxQ2F3TUg5WjZvcHNfX19DZk4?oc=5)
+
+2026-12-10 <span class="news-indication-tag">피부질환</span>
+
+<span class="news-basis">연결 근거: “피부질환” → 기존 적응증</span>
+
+출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mZlhqdnh5S3dBODl4RGpxVlRERUJRbHlJYjVUREp5QkIyN2FnRkVudmFWTG5tdHpFZXpxQ2F3TUg5WjZvcHNfX19DZk4?oc=5)
+
+---
+
 ### [염증성 피부질환 각종 신약 유망](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZM3FoTHAyWW9fV2NVV0V3aklZZlVQblV4Z3o0V3M0bC1hdFR4U3RPQzhybHU5VlNpeXpxZWZLUmNEelhzckpZcHhveDdlVjB4dURwblZzZ3dWZWtzTkdISE9zSnBDcEE0YlE?oc=5)
 
 2026-12-10 <span class="news-indication-tag">피부질환</span>
@@ -61,6 +111,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">연결 근거: “피부질환” → 기존 적응증</span>
 
 출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZM3FoTHAyWW9fV2NVV0V3aklZZlVQblV4Z3o0V3M0bC1hdFR4U3RPQzhybHU5VlNpeXpxZWZLUmNEelhzckpZcHhveDdlVjB4dURwblZzZ3dWZWtzTkdISE9zSnBDcEE0YlE?oc=5)
+
+---
+
+### [술 안 마셨는데 붉은 얼굴… 겨울에 심해지는 ‘주사 피부염’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L2)</span>
+
+출처: [쿠키메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
 
 ---
 
