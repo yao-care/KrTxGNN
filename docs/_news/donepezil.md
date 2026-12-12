@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Donepezil 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Donepezil 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Donepezil 관련 뉴스는 무엇인가요?">
-<strong>Donepezil</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Donepezil</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (46건)
+## 관련 뉴스 (48건)
+
+### [치매 위험 요인 1위는 ‘청력 저하’…이어폰 즐겨 쓴다면 주의해야](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5)
+
+---
+
+### [치매 청소세포, 도구는 늘었는데 스위치 꺼져…치료 패러다임 전환](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJS0dsXzdaWGZnU2JlVWRSUUt2SF9OUGxQZ1hVRUNrWnExY28zNFFYYUlaMFNJa0JFN0prZ19DQ3hxXzg2UjBiQjZSRl9wMERhcy05T1NR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJS0dsXzdaWGZnU2JlVWRSUUt2SF9OUGxQZ1hVRUNrWnExY28zNFFYYUlaMFNJa0JFN0prZ19DQ3hxXzg2UjBiQjZSRl9wMERhcy05T1NR?oc=5)
+
+---
 
 ### [‘하루 4.5분’에 치매 위험 50% 뚝… 연구로 밝혀진 비밀](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flurbiprofen 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/flurbiprofen/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Flurbiprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Flurbiprofen 관련 뉴스는 무엇인가요?">
-<strong>Flurbiprofen</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Flurbiprofen</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/flurbiprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [[칼람] O자로 휜 무릎, ‘퇴행성관절염’이 문제?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdEdvcHhSVnZhbnlDU2JVSmE3TDZtNFNDVW82Y0FnTzZXSXU2Y3p2MmlfWmw5MHJwRUxlWEtaM1dHRmowQXB2WHdRQXZCM2dOM3F0a0psc3BsazVweGRBSGprU0FXQVIwc1BOVmxn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">퇴행성관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdEdvcHhSVnZhbnlDU2JVSmE3TDZtNFNDVW82Y0FnTzZXSXU2Y3p2MmlfWmw5MHJwRUxlWEtaM1dHRmowQXB2WHdRQXZCM2dOM3F0a0psc3BsazVweGRBSGprU0FXQVIwc1BOVmxn?oc=5)
+
+---
 
 ### ['O다리' 방치땐 관절염·척추질환까지 부른다](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cc3NacmNNMFY1YXh0V0c1cDIwMTA3MzFudGp0VElnV1JaSXpCNE91RWN2MFRqZXQ3NnBlc0FOTm9WLTlUZWNNeWl6N2hudEhBeG5MQzBzN3djdw?oc=5)
 

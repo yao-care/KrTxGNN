@@ -3,9 +3,9 @@ layout: default
 title: "폐고혈압 (pulmonary hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "폐고혈압 (pulmonary hypertension) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 16개."
+description: "폐고혈압 (pulmonary hypertension) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 16개."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # 폐고혈압 (pulmonary hypertension) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="폐고혈압 (pulmonary hypertension) 관련 뉴스는 무엇인가요?">
-<strong>폐고혈압 (pulmonary hypertension)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 16개입니다.
+<strong>폐고혈압 (pulmonary hypertension)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [[대한폐고혈압학회-메디컬월드뉴스⑦]소아 폐고혈압 ‘삼중 사각지대’](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNUZ1dE03Rjdxd2NVWF9UUXlFZ1FGRzFKbS03MFBnUlJ1a2RrS3pmS0d0eGdXQzAtUFMtdGFJNXFtb3FCcGk0RTZCRmdBV0JvZmRKQXVVWlR1TzNMNHpkN25GTUhxNGpBejdIampPRTY?oc=5)
+
+2026-12-07
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNUZ1dE03Rjdxd2NVWF9UUXlFZ1FGRzFKbS03MFBnUlJ1a2RrS3pmS0d0eGdXQzAtUFMtdGFJNXFtb3FCcGk0RTZCRmdBV0JvZmRKQXVVWlR1TzNMNHpkN25GTUhxNGpBejdIampPRTY?oc=5)
+
+---
 
 ### [[대한폐고혈압학회-메디컬월드뉴스⑥]코드 하나에 묶인 폐고혈압](https://news.google.com/rss/articles/CBMicEFVX3lxTE4xdk1fQkFpYmw4eXhkcjF1VGgyejQzLTh6WHNSOXU0QWxCYmkwYmtoMWVwX01CRllyMGV3VEYzc1ZESWV2MUVuM18yQm42VlRjMS14OVRyUHo5SldabW1mZkJrU19KSThFVXJMMS1ybUU?oc=5)
 

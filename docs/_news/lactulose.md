@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lactulose 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Lactulose 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Lactulose 관련 뉴스는 무엇인가요?">
-<strong>Lactulose</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Lactulose</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+
+<span class="news-basis">연결 근거: “신장결석” → 예측 적응증 ‘nephrolithiasis’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+---
 
 ### [[굿클리닉] 2cm 신장결석도 AI로봇이 제거…환자 안전성·회복 속도 높인다](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHI2dmszczJvdGpoM1NlazhuV2lqR3JzYmcxTFc3VEVnSkQ5ZFRVbV9JNmE3ekxqd1VyRkhPVXE0YUV4NDNza2tjZlljQ1NtZl9mSUtDMXdxQ0M2OTNxU2Z2VnVNVUFHM0p2SDNWY2ttU0daNzlwRHpXMkZaMTVGYw?oc=5)
 

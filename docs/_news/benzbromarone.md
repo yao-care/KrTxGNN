@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Benzbromarone 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/benzbromarone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Benzbromarone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Benzbromarone 관련 뉴스는 무엇인가요?">
-<strong>Benzbromarone</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Benzbromarone</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/benzbromarone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (30건)
+
+### [통풍 환자들은 자가 치료로 인해 관절 변형과 부신 기능 부전을 겪게 됩니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFlXNmwxZGdrYkNqSW9vRjdCQnhBS3VJdmhWZERZQThKZHJPTnBoZmNLM1dXbTRQbXREZ1lZdEF3MS1Sb1FsdXpyN3lGYlpGeTBtOGNwaDlhTHNXaDhMSWRQVE5wZmI2dUJQbHo5TEtuaGE1bnZpM2FxbENGYnhGY040NFV0aktpcFhodVdhMGFwVmVhZjVOYTFYOA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFlXNmwxZGdrYkNqSW9vRjdCQnhBS3VJdmhWZERZQThKZHJPTnBoZmNLM1dXbTRQbXREZ1lZdEF3MS1Sb1FsdXpyN3lGYlpGeTBtOGNwaDlhTHNXaDhMSWRQVE5wZmI2dUJQbHo5TEtuaGE1bnZpM2FxbENGYnhGY040NFV0aktpcFhodVdhMGFwVmVhZjVOYTFYOA?oc=5)
+
+---
+
+### [“뒷좌석은 넓어졌는데 통풍은 앞에서 끝”…7천만원대 렉서스 ES 350h](https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWx3UWJ2WXdtV1dGVDVjcU1PeVFORzQtYWt2eVVTYkpLblZEanZSUnMwQkxvbDQ2cG1jZzZIT3gyd0hXNDhQSmg3MU9hYVFIYkdzMU9uSmZfV0N4ZGJYSlNxMF9tU1lteDVXTmZjZHJPcjR3aEdmdnItVllaN1JLNUtZdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [뉴스와](https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWx3UWJ2WXdtV1dGVDVjcU1PeVFORzQtYWt2eVVTYkpLblZEanZSUnMwQkxvbDQ2cG1jZzZIT3gyd0hXNDhQSmg3MU9hYVFIYkdzMU9uSmZfV0N4ZGJYSlNxMF9tU1lteDVXTmZjZHJPcjR3aEdmdnItVllaN1JLNUtZdw?oc=5)
+
+---
+
+### [연말 술자리 잦고 과식 늘고…비만·통풍 위험, 30·40대도 예외 없다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVlJ4ekIyeEJfRWx0T2J5UGpUaVZzR21uR2VBdm5SS1NNU0xoXzZQR1BXWnhMRlRnRDJHUmRFVnhwNFdMVVlVWDRFNG8weHc3dkw5Rnd2NlZCaUh2V2NZZjJQN3ZPTGZwU20ybQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVlJ4ekIyeEJfRWx0T2J5UGpUaVZzR21uR2VBdm5SS1NNU0xoXzZQR1BXWnhMRlRnRDJHUmRFVnhwNFdMVVlVWDRFNG8weHc3dkw5Rnd2NlZCaUh2V2NZZjJQN3ZPTGZwU20ybQ?oc=5)
+
+---
+
+### ["통풍으로 부은 발, 찜질팩부터 데우지 마세요" 통풍 관절에는 오히려 해가 될 수 있습니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSjJ2cm03Ny02cm83QnpTd3JOZnVVMkp1NTB1RGZoSzZvZENTbFoza0dHUTIzMzVjRXlhMUtQNTZXR1p6QmFJN2pMWTJSYmlQVXUxUDBVcTA1RkpIWDBfRDRULVJTTkxq0gFsQVVfeXFMTkhHVm1Yb2RtalFDTUF3eWhWUlZiQWlXSkpKYldpcnZOQWVPRkNQSlg1S0ZiTWpiQnVDcXZreHktRk1sU1MwX1ltYThJZUEtb0ZYeTlSOUZqNkNJTHR4LWR1UUdrd1BoSTVoRHZS?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSjJ2cm03Ny02cm83QnpTd3JOZnVVMkp1NTB1RGZoSzZvZENTbFoza0dHUTIzMzVjRXlhMUtQNTZXR1p6QmFJN2pMWTJSYmlQVXUxUDBVcTA1RkpIWDBfRDRULVJTTkxq0gFsQVVfeXFMTkhHVm1Yb2RtalFDTUF3eWhWUlZiQWlXSkpKYldpcnZOQWVPRkNQSlg1S0ZiTWpiQnVDcXZreHktRk1sU1MwX1ltYThJZUEtb0ZYeTlSOUZqNkNJTHR4LWR1UUdrd1BoSTVoRHZS?oc=5)
+
+---
+
+### [감자 저장 상자에 빛 차단과 통풍이 필요한 이유](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Uy1IOWlpZkFLcWlaNk9DdUtrZllSU2hVV2lSTm44VGdwdTVUNEs2bTBqWWtKc2hHRngzZnJpbnkzWEs5YkliamVJWDlSUDVvejRZNERlQjVWaDg0S1hIbmh3eW1ndw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Uy1IOWlpZkFLcWlaNk9DdUtrZllSU2hVV2lSTm44VGdwdTVUNEs2bTBqWWtKc2hHRngzZnJpbnkzWEs5YkliamVJWDlSUDVvejRZNERlQjVWaDg0S1hIbmh3eW1ndw?oc=5)
+
+---
 
 ### [[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필터' 활성화](https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOWl0aUtGUUp4ZC15RTNhVWM0bkF3cWZ2SEpfbWwySy1RcnE5RGZEY0xxLWctNW1iRlk5NUhYckdtc2h6OEVRY2oxMUNDV21BeXR3a09OVS1SRUJDRUVVelRObkd5RGZGQkxVUnR4LUd0UlHSAXdBVV95cUxNamgwS1hOdjZfQ3EyTFB3Uk1qWnRXdU43MjQ5YVVDNkN2Sm03ZTZwRW1RM0otRjREZTRzRHVqQUNtN3hLdEJmYjN3NC0zMmNRWU45cGF2dGJURTBLQkF0TnFCSW1fUXkwYS11UUtCcTZhd0x2eHpRQQ?oc=5)
 

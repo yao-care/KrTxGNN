@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rivastigmine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Rivastigmine 관련 뉴스
@@ -34,6 +34,26 @@ last_modified_at: 2026-12-11
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [치매 위험 요인 1위는 ‘청력 저하’…이어폰 즐겨 쓴다면 주의해야](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5)
+
+---
+
+### [치매 청소세포, 도구는 늘었는데 스위치 꺼져…치료 패러다임 전환](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJS0dsXzdaWGZnU2JlVWRSUUt2SF9OUGxQZ1hVRUNrWnExY28zNFFYYUlaMFNJa0JFN0prZ19DQ3hxXzg2UjBiQjZSRl9wMERhcy05T1NR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJS0dsXzdaWGZnU2JlVWRSUUt2SF9OUGxQZ1hVRUNrWnExY28zNFFYYUlaMFNJa0JFN0prZ19DQ3hxXzg2UjBiQjZSRl9wMERhcy05T1NR?oc=5)
+
+---
 
 ### [‘하루 4.5분’에 치매 위험 50% 뚝… 연구로 밝혀진 비밀](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-11
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [e-의료정보](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IaklTMTA2dm43R2l4YTljRE94a1h4RFpkd2NUZ1hlUHB0c2w1amF6ZUFVNnhhUjE2aG5NYWxzRGNaNVN1aGtBVkF0M05kSWlGNmhCd3ZSUlVraGFZYXlvRXk2S3VPd290bV9uZ9IBb0FVX3lxTFBpeUdYVHNTbkFLdGhTbU5vRm9FdVpjcWxoNU04TzR2SWdoMzJxVVBNeFMzYlNkeENubERGWDV0NHZxT29SY0lJS2VyVFJPT2UtZU4xa3pMNU9OY1RUSlFEeDUwVVd3UktmdXc5N3hvaw?oc=5)
-
----
-
-### [치매 초기 증상, 놓치면 안 되는 기억력 변화 세 가지 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5saUNPM181eEx5aEZMampXcXZFeTBnVDk3aXZYNWhobDVVclFhRTB3YjVnQUdOWUo4M0x0TUt3dDZxUXZnSTNkSHVta1dfNUJGcGdZWDMyZ3RvTlJwT3Z2VzdBVjdDNWJXZFBGUDdn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5saUNPM181eEx5aEZMampXcXZFeTBnVDk3aXZYNWhobDVVclFhRTB3YjVnQUdOWUo4M0x0TUt3dDZxUXZnSTNkSHVta1dfNUJGcGdZWDMyZ3RvTlJwT3Z2VzdBVjdDNWJXZFBGUDdn?oc=5)
-
----
-
-### [알츠하이머병 진행될수록 약해지는 ‘뇌 속 청소부’의 면역 신호](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUgxRGNPTnFDdTBlcDZ2TlA0SlJwNnVXY0JZWTh2TVY1U29NbS1seEp0OTZzRVZXRzdTNTBLZWFVOExFVnYxRVRaUkpLbk9yc0xSTXpyLW0tNFVvRlF0dVd2RGQ5TklIREVpODh3UVJYVVF5cUEyUU1vWTRvdDVZSVUyaXBmMHlsOUtwdnpPa2Z0ZE1SbTdWWHF6cFhXR0k5ZE9lWlJuenk5dw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUgxRGNPTnFDdTBlcDZ2TlA0SlJwNnVXY0JZWTh2TVY1U29NbS1seEp0OTZzRVZXRzdTNTBLZWFVOExFVnYxRVRaUkpLbk9yc0xSTXpyLW0tNFVvRlF0dVd2RGQ5TklIREVpODh3UVJYVVF5cUEyUU1vWTRvdDVZSVUyaXBmMHlsOUtwdnpPa2Z0ZE1SbTdWWHF6cFhXR0k5ZE9lWlJuenk5dw?oc=5)
 
 ---
 

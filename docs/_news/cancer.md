@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "암 (cancer) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 18개."
 permalink: /news/cancer/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # 암 (cancer) 관련 뉴스
@@ -47,11 +47,43 @@ last_modified_at: 2026-12-11
 
 ## 관련 뉴스 (50건)
 
+### [운동·식단관리 하는데 '당뇨병 전단계'? 원인 찾아봤더니](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
+
+2026-12-12
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
+
+---
+
+### [“절반 가까이 4기에 발견”…젊은 대장암 환자에게 더 흔한 증상 4가지](https://news.google.com/rss/articles/CBMiQkFVX3lxTE05ekN6OXg1LVc0Y2lkeHlLSTdVRGlwdWNJVFpabFZRaE04WDJzcHVPVTFoSVBEbEpzTDd5T1Y4MEM0UQ?oc=5)
+
+2026-12-12
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE05ekN6OXg1LVc0Y2lkeHlLSTdVRGlwdWNJVFpabFZRaE04WDJzcHVPVTFoSVBEbEpzTDd5T1Y4MEM0UQ?oc=5)
+
+---
+
+### ["양자컴퓨터가 암호 다 뚫는다"…美, 양자 기술 전 세계 수출 빗장 걸었다](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGRsZ1NFNEkzTHdHMXp1RlQ5dWM1V0g1RlcxcGY4N21pV25JbjdveTV6ZFhHN3pBdVQ2b2ZKR3pwYU9aWjJtLVZPMHBRQXdCYkVXcXIyVXU2akNQdnBzVkFkU2RLaExTcVVoYk5Gc2tPR015V2FtWlA1cndhRThPQllR?oc=5)
+
+2026-12-11
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGRsZ1NFNEkzTHdHMXp1RlQ5dWM1V0g1RlcxcGY4N21pV25JbjdveTV6ZFhHN3pBdVQ2b2ZKR3pwYU9aWjJtLVZPMHBRQXdCYkVXcXIyVXU2akNQdnBzVkFkU2RLaExTcVVoYk5Gc2tPR015V2FtWlA1cndhRThPQllR?oc=5)
+
+---
+
 ### [지방간 환자, 혈액검사서 '이 수치' 높으면 사망 위험 45% 높다](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Md2puMlFaVFRkcDdGYzVDb2t3SlliMkFJckU1M2lHNjVOTERMZVlsQllrbnJ2Q0ZzMWJ2NWFocUFVcEN2M1pLdEpvTDhna2JSOFJNNk15SkZyZnMyN2UzeHFnNHI3VlE2am0tVE130gFzQVVfeXFMT2txWDV5ck50SWF6eEtHNE5ubUEzZG1LUHp1VElsZjRja2hwRzluM1FvSUc3SXFVaFhudTNKb3FRU1NLbmVXZWYxWk5lek56WENBYjRMU0F4ZC15Um9GYk1PeE9iM2hFM0RYeGVIblJETUMtZw?oc=5)
 
 2026-12-11
 
 출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Md2puMlFaVFRkcDdGYzVDb2t3SlliMkFJckU1M2lHNjVOTERMZVlsQllrbnJ2Q0ZzMWJ2NWFocUFVcEN2M1pLdEpvTDhna2JSOFJNNk15SkZyZnMyN2UzeHFnNHI3VlE2am0tVE130gFzQVVfeXFMT2txWDV5ck50SWF6eEtHNE5ubUEzZG1LUHp1VElsZjRja2hwRzluM1FvSUc3SXFVaFhudTNKb3FRU1NLbmVXZWYxWk5lek56WENBYjRMU0F4ZC15Um9GYk1PeE9iM2hFM0RYeGVIblJETUMtZw?oc=5)
+
+---
+
+### [지아이이노베이션, '면역세포 5.1배 증가'에 '종양 100% 소멸'…"美 FDA 가속승인 기대"](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IMnhSYTdOU01LSDgzQTZBbmFDWGI5ZU5BTDVOdDYtLVNHdHBWcG0wQWUyZzZyNWlwMy0xZHVCdVZkdTh6NGFIZ0RLNGViT2REbUFIZ1h2SVJMR3NtMVEzNWZ0TW9ZWlRFY2JhTA?oc=5)
+
+2026-12-11
+
+출처: [프라임경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IMnhSYTdOU01LSDgzQTZBbmFDWGI5ZU5BTDVOdDYtLVNHdHBWcG0wQWUyZzZyNWlwMy0xZHVCdVZkdTh6NGFIZ0RLNGViT2REbUFIZ1h2SVJMR3NtMVEzNWZ0TW9ZWlRFY2JhTA?oc=5)
 
 ---
 
@@ -412,38 +444,6 @@ last_modified_at: 2026-12-11
 2026-12-06
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9iQ0M1aUo3bjVTZjRaME5hY2d0eUx5R01KQ253cFBudFR6NHRZenFkWjJsajBhaFlETjJTMVBGeWhJZGhfTWZOdFJDeDNrdXZhUi1hVzM5LXNFbFZxZWo3Tld2SDNTcjVOZjlVN2ZHbkZ2bVk2aXB6alA1VnZCUlU?oc=5)
-
----
-
-### [호치민시: 3,000명 이상이 무료 건강검진과 위장관암 검진을 받았습니다.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2tFR1NwTUhNaTJPVEV6ZExKbkRTVmhWN1pJRmNoRHhvNXV0cjJkRmVZY2hfWGNpMmgzR0pwVURJY3BFWlQ2Yi1LR1duVG1EelU2ejlXeDdzRzlxVnlMX3dHU1UxcGU4R2hwYnN4ckxKZmI5UXl3R1o0bk5HNzZ5NHhMRlZ1QWdkbnVzVjZ6N3NfTzJvbEM1dmVKNFczdzkwc19JWVJpZlcxMWI0cVR6VGVpTGk?oc=5)
-
-2026-12-06
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2tFR1NwTUhNaTJPVEV6ZExKbkRTVmhWN1pJRmNoRHhvNXV0cjJkRmVZY2hfWGNpMmgzR0pwVURJY3BFWlQ2Yi1LR1duVG1EelU2ejlXeDdzRzlxVnlMX3dHU1UxcGU4R2hwYnN4ckxKZmI5UXl3R1o0bk5HNzZ5NHhMRlZ1QWdkbnVzVjZ6N3NfTzJvbEM1dmVKNFczdzkwc19JWVJpZlcxMWI0cVR6VGVpTGk?oc=5)
-
----
-
-### [[성주원의 건강산책] 현대 항암치료의 한계와 암을 이기는 새로운 전략](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iVTZrdUlxSWxRenZOaVpfZUI4d1d4UHRGOHFqRkZ0RmE3T2lLbVJvQnllNUdiNkZjSjNvV2tYUmVKTDNQdzhqaXktRFlQZXlueGxTMWlLOTN0bXgzNncxcjVLbkVKUQ?oc=5)
-
-2026-12-06
-
-출처: [울산제일일보](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iVTZrdUlxSWxRenZOaVpfZUI4d1d4UHRGOHFqRkZ0RmE3T2lLbVJvQnllNUdiNkZjSjNvV2tYUmVKTDNQdzhqaXktRFlQZXlueGxTMWlLOTN0bXgzNncxcjVLbkVKUQ?oc=5)
-
----
-
-### [운암한국병원, “시설 확장·AI 활용, 환자중심 진료 실현”](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXVUp6bXh5UnhxWHdYT0Y3Ny1zbl92VmNsU05mRk5leWVBdzJEbGQyNDg3UEFhaE5QODA1LU1aSEs5MEFRMUZiNlZFUnhGTzBlRDl3?oc=5)
-
-2026-12-06
-
-출처: [무등일보](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXVUp6bXh5UnhxWHdYT0Y3Ny1zbl92VmNsU05mRk5leWVBdzJEbGQyNDg3UEFhaE5QODA1LU1aSEs5MEFRMUZiNlZFUnhGTzBlRDl3?oc=5)
-
----
-
-### [회복력 있는 여성 네트워크: 유방암 환자를 위한 든든한 지원군.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWd3TEtRck9ScUE2dG5NN0xIV2Z5X1lWaEk2SFJmQjRHNW54VkRranZfZU50ZmJUeTREOFplMlZsUnBiYVZOVmRqb3o5bjBKeEZsLVRTQXc1cDlhQkJhbVUzMXdjSVQ2SWY4dENWYzdCeE50N3pLLUozSTdneXRfazZUcWhrOGpfbzB1Y3NHeDZPckFyU25VU3F3?oc=5)
-
-2026-12-06
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWd3TEtRck9ScUE2dG5NN0xIV2Z5X1lWaEk2SFJmQjRHNW54VkRranZfZU50ZmJUeTREOFplMlZsUnBiYVZOVmRqb3o5bjBKeEZsLVRTQXc1cDlhQkJhbVUzMXdjSVQ2SWY4dENWYzdCeE50N3pLLUozSTdneXRfazZUcWhrOGpfbzB1Y3NHeDZPckFyU25VU3F3?oc=5)
 
 ---
 

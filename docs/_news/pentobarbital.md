@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pentobarbital 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/pentobarbital/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Pentobarbital 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Pentobarbital 관련 뉴스는 무엇인가요?">
-<strong>Pentobarbital</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pentobarbital</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/pentobarbital/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [품절 겪던 '토파맥스' 얀센으로 판권 이관…수급 불안 이어지나](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+2026-12-11 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+---
 
 ### [명인제약, ‘라모스탈’ 저용량 추가 … 뇌전증 시장 ‘촘촘 그물망’](https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSzhFNi1OUEZ3QWxXRzJydzN4R3BIc09LQXJGSGhPOUt6MlJONVY0NnF0ajRxZ3pzMmF0V0VxTFBidU1FTHYxQnJ4UTRGOWRvU0M1RHl5MGxNX0Y1TFdja083SVQ5Mmx2N2pGQndoNXIwM05zbWfSAXZBVV95cUxOZEs4RTYtTlBGd0FsV0cycnczeEdwSHNPS0FyRkhoTzlLejJSTjVWNDZxdGo0cWd6czJhdFdFcUxQYnVNRUx2MUJyeFE0Rjlkb1NDNUR5eTBsTV9GNUxXY2tPN0lUOTJsdjdqRkJ3aDVyMDNOc21n?oc=5)
 

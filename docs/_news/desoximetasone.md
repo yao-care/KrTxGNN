@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desoximetasone 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/desoximetasone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Desoximetasone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Desoximetasone 관련 뉴스는 무엇인가요?">
-<strong>Desoximetasone</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Desoximetasone</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/desoximetasone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
+
+### [미용실에서 처음 들은 뒷머리 빈자리, 원형탈모 크기 변화 확인 필요](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBa0dxMnNsNmtPd0cyck9YZ3MyUS1uVndYQ1RvSVdtSjFTaG1WTmdPaUJNdnFELVNmSm9pRDROVFNXR3MwTWo3QW9aTHVPX3pqQzJXLThYRG1RcWx1dmF5TVhna1NhMzR2aE0ySQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBa0dxMnNsNmtPd0cyck9YZ3MyUS1uVndYQ1RvSVdtSjFTaG1WTmdPaUJNdnFELVNmSm9pRDROVFNXR3MwTWo3QW9aTHVPX3pqQzJXLThYRG1RcWx1dmF5TVhna1NhMzR2aE0ySQ?oc=5)
+
+---
 
 ### [탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
 

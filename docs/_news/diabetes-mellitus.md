@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "혈당 (diabetes mellitus) 관련 뉴스"
+title: "당뇨 (diabetes mellitus) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈당 (diabetes mellitus) 관련 건강 뉴스. 뉴스 48건, 관련 의약품 19개."
+description: "당뇨 (diabetes mellitus) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 19개."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
-# 혈당 (diabetes mellitus) 관련 뉴스
+# 당뇨 (diabetes mellitus) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="혈당 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
-<strong>혈당 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 관련 의약품은 19개입니다.
+<p class="key-answer" data-question="당뇨 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
+<strong>당뇨 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 19개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘혈당’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘당뇨’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,39 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (48건)
+## 관련 뉴스 (50건)
+
+### [서인숙, 20kg 증량 후 찾아온 요요와 당뇨·탈모 고통 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQ09nVUMxalpScXJZQ3JqeHhBd0VLNUg2ejMxdS1tcTgzMkxPcmZEQXI3MG5idkpYd2I0b0hyZGdYWVBWdnJkV3VqNTRIN2lzclVRMDhZVGxvaURhV25lTldRZTBodjFDVWxzVW9n?oc=5)
+
+2026-12-12
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQ09nVUMxalpScXJZQ3JqeHhBd0VLNUg2ejMxdS1tcTgzMkxPcmZEQXI3MG5idkpYd2I0b0hyZGdYWVBWdnJkV3VqNTRIN2lzclVRMDhZVGxvaURhV25lTldRZTBodjFDVWxzVW9n?oc=5)
+
+---
+
+### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+2026-12-12
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+---
+
+### [운동·식단관리 하는데 '당뇨병 전단계'? 원인 찾아봤더니](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
+
+2026-12-12
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
+
+---
+
+### [비만 치료제, 오십견도 치료 가능성…동물실험서 관절 운동범위 개선 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iMFhrSHFvRXo4Qkc3RVo5QWY1d3haTlk4eHh5dlhhMEx4WDJsYnVpSnQtZ1Y5bnVUdnVxbFFuODYyWGJmVW5CXy1rTm5mZTQyekHSAVNBVV95cUxNMkVoVjBZZk5wM19iZHdWUEFOdlIzdHJINmhudUd1c0Z3cmlyc2tEZnA2c2JuaDhHdzVMRWdyc1QwWnU1NXlxMjJqTFpHVmt1Y01WOA?oc=5)
+
+2026-12-11
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iMFhrSHFvRXo4Qkc3RVo5QWY1d3haTlk4eHh5dlhhMEx4WDJsYnVpSnQtZ1Y5bnVUdnVxbFFuODYyWGJmVW5CXy1rTm5mZTQyekHSAVNBVV95cUxNMkVoVjBZZk5wM19iZHdWUEFOdlIzdHJINmhudUd1c0Z3cmlyc2tEZnA2c2JuaDhHdzVMRWdyc1QwWnU1NXlxMjJqTFpHVmt1Y01WOA?oc=5)
+
+---
 
 ### [“기름진 맛 시원해지고, 식후혈당 잡는다” 케이윌이 라멘에 넣은 ‘식초’의 효과](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Bcm9kS1JhMDR1QmM5OFkteTFjRFFZYTEzc1k0UTBmVjZxaWMtNmRabFRTT0NGVW5KOTR6Ulh2aEdveVhTeGw5SU53eFJVSVNHMjE2M3htNzNYRXdzWmRwdkFCVnRCam55OGxrRms3Mk9XRS11VmdpYi16eHB3Q2s?oc=5)
 
@@ -161,6 +193,14 @@ last_modified_at: 2026-12-10
 2026-12-07
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1Tc29mU1FYVHJsa0ZpLWxwVFJqT0syakpHZEt0SlZuUVB6YlRndXFONmxjRkNLd0dONWtEUWNZejBtOFlnV3pnRTNUcUFxYzVBQWhFRE5QUnVOVzhqdHNPQ0ctNjRkMFBzMmJGOFQ1QnR4d9IBdkFVX3lxTFBYeThia0ZtbUd6bHlacnN2R3pMc2xINmdMM2ZaOHFEUkUzN0FlT3E4QjZoT0djZF9xd0lPcDBXclUwb1pqWTgwOHlnYjZGV0JYQ0tFQ0RmRXY2emtqUC10S21LWkNkM3YydkthLWpLbEFuMzNjaEE?oc=5)
+
+---
+
+### [식후 혈당 관리에 물보다 채소 착즙주스가 효과적](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KODNsb2ZjWndGOE9nTFZRS3o5YlhYeXZWRDF3Tk1zOFhacHB2ZXI3RnJ5eHFWS3V1V0pRcWVQSWVwaWs3YmplV29yeHUzTGFGNUwxWFpn?oc=5)
+
+2026-12-07
+
+출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KODNsb2ZjWndGOE9nTFZRS3o5YlhYeXZWRDF3Tk1zOFhacHB2ZXI3RnJ5eHFWS3V1V0pRcWVQSWVwaWs3YmplV29yeHUzTGFGNUwxWFpn?oc=5)
 
 ---
 
@@ -401,30 +441,6 @@ last_modified_at: 2026-12-10
 2026-11-29
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBQa3VJQzR2YjNkSDQ0blZmcnJKaFh4VFoyRzlIaC1kOEhVbF9SUXVab2Vucm9UWWlBczRtOUswcHozQQ?oc=5)
-
----
-
-### ["걷지 않고, 뛰지 않아도 혈당 떨어져"⋯달리기보다 효과 좋은 '이 운동' [주말엔 운동]](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zT3RKMERJU2t2VWVlZ1docVlCMHluRi0taXVleWFVck1obTZCTXlTNHFzclVmVGE3d1dWbkJRdkQ0b1dNT2l2Y3lnRQ?oc=5)
-
-2026-11-29
-
-출처: [아이뉴스24](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zT3RKMERJU2t2VWVlZ1docVlCMHluRi0taXVleWFVck1obTZCTXlTNHFzclVmVGE3d1dWbkJRdkQ0b1dNT2l2Y3lnRQ?oc=5)
-
----
-
-### ["운동 순서만 바꿔도 혈당 잡는다"…당뇨 환자에게 유리한 순서는](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uWjB4SThmb3E1MTlVaWpyQUZ1RFp1enJCcnRTb2s3d2F1ckR6NERyVFBQalVMeS1pd3VGb2N4SDZiMzdPTFpOa3RZTGVLTmlHVEpIS0tB?oc=5)
-
-2026-11-28
-
-출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uWjB4SThmb3E1MTlVaWpyQUZ1RFp1enJCcnRTb2s3d2F1ckR6NERyVFBQalVMeS1pd3VGb2N4SDZiMzdPTFpOa3RZTGVLTmlHVEpIS0tB?oc=5)
-
----
-
-### [“뇌졸중 위험 오른다”… 내과 의사가 경고한 ‘정제 탄수화물’ 식품](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
-
-2026-11-26
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
 
 ---
 

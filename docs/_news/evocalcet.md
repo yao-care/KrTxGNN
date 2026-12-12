@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Evocalcet 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/evocalcet/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Evocalcet 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Evocalcet 관련 뉴스는 무엇인가요?">
-<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+
+<span class="news-basis">연결 근거: “신장질환” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+---
 
 ### [“술 마신 다음 날 배가 너무 아파”…숙취로 넘기기 쉬운 췌장염 신호](https://news.google.com/rss/articles/CBMiQkFVX3lxTE05dGRCT3BXVTB2bFBrRGtzMUFncnZmeWFwM2JIdkw4VW96TVNqVVdtR056Z3NISmlpS0R6RUpUdVpfQQ?oc=5)
 

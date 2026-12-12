@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Allopurinol 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Allopurinol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Allopurinol 관련 뉴스는 무엇인가요?">
-<strong>Allopurinol</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Allopurinol</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (12건)
+
+### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+
+<span class="news-basis">연결 근거: “신장질환” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+---
+
+### [통풍 환자들은 자가 치료로 인해 관절 변형과 부신 기능 부전을 겪게 됩니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFlXNmwxZGdrYkNqSW9vRjdCQnhBS3VJdmhWZERZQThKZHJPTnBoZmNLM1dXbTRQbXREZ1lZdEF3MS1Sb1FsdXpyN3lGYlpGeTBtOGNwaDlhTHNXaDhMSWRQVE5wZmI2dUJQbHo5TEtuaGE1bnZpM2FxbENGYnhGY040NFV0aktpcFhodVdhMGFwVmVhZjVOYTFYOA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFlXNmwxZGdrYkNqSW9vRjdCQnhBS3VJdmhWZERZQThKZHJPTnBoZmNLM1dXbTRQbXREZ1lZdEF3MS1Sb1FsdXpyN3lGYlpGeTBtOGNwaDlhTHNXaDhMSWRQVE5wZmI2dUJQbHo5TEtuaGE1bnZpM2FxbENGYnhGY040NFV0aktpcFhodVdhMGFwVmVhZjVOYTFYOA?oc=5)
+
+---
+
+### [“뒷좌석은 넓어졌는데 통풍은 앞에서 끝”…7천만원대 렉서스 ES 350h](https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWx3UWJ2WXdtV1dGVDVjcU1PeVFORzQtYWt2eVVTYkpLblZEanZSUnMwQkxvbDQ2cG1jZzZIT3gyd0hXNDhQSmg3MU9hYVFIYkdzMU9uSmZfV0N4ZGJYSlNxMF9tU1lteDVXTmZjZHJPcjR3aEdmdnItVllaN1JLNUtZdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [뉴스와](https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWx3UWJ2WXdtV1dGVDVjcU1PeVFORzQtYWt2eVVTYkpLblZEanZSUnMwQkxvbDQ2cG1jZzZIT3gyd0hXNDhQSmg3MU9hYVFIYkdzMU9uSmZfV0N4ZGJYSlNxMF9tU1lteDVXTmZjZHJPcjR3aEdmdnItVllaN1JLNUtZdw?oc=5)
+
+---
+
+### [연말 술자리 잦고 과식 늘고…비만·통풍 위험, 30·40대도 예외 없다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVlJ4ekIyeEJfRWx0T2J5UGpUaVZzR21uR2VBdm5SS1NNU0xoXzZQR1BXWnhMRlRnRDJHUmRFVnhwNFdMVVlVWDRFNG8weHc3dkw5Rnd2NlZCaUh2V2NZZjJQN3ZPTGZwU20ybQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVlJ4ekIyeEJfRWx0T2J5UGpUaVZzR21uR2VBdm5SS1NNU0xoXzZQR1BXWnhMRlRnRDJHUmRFVnhwNFdMVVlVWDRFNG8weHc3dkw5Rnd2NlZCaUh2V2NZZjJQN3ZPTGZwU20ybQ?oc=5)
+
+---
+
+### ["통풍으로 부은 발, 찜질팩부터 데우지 마세요" 통풍 관절에는 오히려 해가 될 수 있습니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSjJ2cm03Ny02cm83QnpTd3JOZnVVMkp1NTB1RGZoSzZvZENTbFoza0dHUTIzMzVjRXlhMUtQNTZXR1p6QmFJN2pMWTJSYmlQVXUxUDBVcTA1RkpIWDBfRDRULVJTTkxq0gFsQVVfeXFMTkhHVm1Yb2RtalFDTUF3eWhWUlZiQWlXSkpKYldpcnZOQWVPRkNQSlg1S0ZiTWpiQnVDcXZreHktRk1sU1MwX1ltYThJZUEtb0ZYeTlSOUZqNkNJTHR4LWR1UUdrd1BoSTVoRHZS?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSjJ2cm03Ny02cm83QnpTd3JOZnVVMkp1NTB1RGZoSzZvZENTbFoza0dHUTIzMzVjRXlhMUtQNTZXR1p6QmFJN2pMWTJSYmlQVXUxUDBVcTA1RkpIWDBfRDRULVJTTkxq0gFsQVVfeXFMTkhHVm1Yb2RtalFDTUF3eWhWUlZiQWlXSkpKYldpcnZOQWVPRkNQSlg1S0ZiTWpiQnVDcXZreHktRk1sU1MwX1ltYThJZUEtb0ZYeTlSOUZqNkNJTHR4LWR1UUdrd1BoSTVoRHZS?oc=5)
+
+---
+
+### [감자 저장 상자에 빛 차단과 통풍이 필요한 이유](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Uy1IOWlpZkFLcWlaNk9DdUtrZllSU2hVV2lSTm44VGdwdTVUNEs2bTBqWWtKc2hHRngzZnJpbnkzWEs5YkliamVJWDlSUDVvejRZNERlQjVWaDg0S1hIbmh3eW1ndw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Uy1IOWlpZkFLcWlaNk9DdUtrZllSU2hVV2lSTm44VGdwdTVUNEs2bTBqWWtKc2hHRngzZnJpbnkzWEs5YkliamVJWDlSUDVvejRZNERlQjVWaDg0S1hIbmh3eW1ndw?oc=5)
+
+---
 
 ### [내장지방 적으면 건강할까?⋯심부전·신부전 환자 살펴보니](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aRjUyUGkzTUVfQVM5MWxwX0g4cjViU3lRYk1mZ0s1V1dRNGpPcXphVGdGX2o5dFRkU1RpZ2RFRERTQQ?oc=5)
 

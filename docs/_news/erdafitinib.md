@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Erdafitinib 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Erdafitinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Erdafitinib 관련 뉴스는 무엇인가요?">
-<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
 
 ### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
+
+---
+
+### [[대한폐고혈압학회-메디컬월드뉴스⑦]소아 폐고혈압 ‘삼중 사각지대’](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNUZ1dE03Rjdxd2NVWF9UUXlFZ1FGRzFKbS03MFBnUlJ1a2RrS3pmS0d0eGdXQzAtUFMtdGFJNXFtb3FCcGk0RTZCRmdBV0JvZmRKQXVVWlR1TzNMNHpkN25GTUhxNGpBejdIampPRTY?oc=5)
+
+2026-12-07 <span class="news-indication-tag">폐고혈압</span>
+
+<span class="news-basis">연결 근거: “폐고혈압” → 예측 적응증 ‘폐고혈압 (pulmonary hypertension)’ (L5)</span>
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNUZ1dE03Rjdxd2NVWF9UUXlFZ1FGRzFKbS03MFBnUlJ1a2RrS3pmS0d0eGdXQzAtUFMtdGFJNXFtb3FCcGk0RTZCRmdBV0JvZmRKQXVVWlR1TzNMNHpkN25GTUhxNGpBejdIampPRTY?oc=5)
 
 ---
 

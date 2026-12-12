@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Aprepitant 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Aprepitant 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Aprepitant 관련 뉴스는 무엇인가요?">
-<strong>Aprepitant</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Aprepitant</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
+
+### [[대한폐고혈압학회-메디컬월드뉴스⑦]소아 폐고혈압 ‘삼중 사각지대’](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNUZ1dE03Rjdxd2NVWF9UUXlFZ1FGRzFKbS03MFBnUlJ1a2RrS3pmS0d0eGdXQzAtUFMtdGFJNXFtb3FCcGk0RTZCRmdBV0JvZmRKQXVVWlR1TzNMNHpkN25GTUhxNGpBejdIampPRTY?oc=5)
+
+2026-12-07 <span class="news-indication-tag">폐고혈압</span>
+
+<span class="news-basis">연결 근거: “폐고혈압” → 예측 적응증 ‘폐고혈압 (pulmonary hypertension)’ (L5)</span>
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNUZ1dE03Rjdxd2NVWF9UUXlFZ1FGRzFKbS03MFBnUlJ1a2RrS3pmS0d0eGdXQzAtUFMtdGFJNXFtb3FCcGk0RTZCRmdBV0JvZmRKQXVVWlR1TzNMNHpkN25GTUhxNGpBejdIampPRTY?oc=5)
+
+---
 
 ### [[대한폐고혈압학회-메디컬월드뉴스⑥]코드 하나에 묶인 폐고혈압](https://news.google.com/rss/articles/CBMicEFVX3lxTE4xdk1fQkFpYmw4eXhkcjF1VGgyejQzLTh6WHNSOXU0QWxCYmkwYmtoMWVwX01CRllyMGV3VEYzc1ZESWV2MUVuM18yQm42VlRjMS14OVRyUHo5SldabW1mZkJrU19KSThFVXJMMS1ybUU?oc=5)
 

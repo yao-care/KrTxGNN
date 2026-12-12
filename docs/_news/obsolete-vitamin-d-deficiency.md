@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
+title: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 2개."
+description: "비타민 D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 2개."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
-# 비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스
+# 비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
-<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 2개입니다.
+<p class="key-answer" data-question="비타민 D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
+<strong>비타민 D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘비타민D 결핍’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘비타민 D 결핍’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">

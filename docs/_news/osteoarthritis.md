@@ -3,9 +3,9 @@ layout: default
 title: "퇴행성 관절염 (osteoarthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "퇴행성 관절염 (osteoarthritis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 31개."
+description: "퇴행성 관절염 (osteoarthritis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 31개."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # 퇴행성 관절염 (osteoarthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="퇴행성 관절염 (osteoarthritis) 관련 뉴스는 무엇인가요?">
-<strong>퇴행성 관절염 (osteoarthritis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 31개입니다.
+<strong>퇴행성 관절염 (osteoarthritis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 31개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -65,7 +65,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
+
+2026-12-11
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
+
+---
 
 ### [12월 추워지는 날씨에 심해지는 퇴행성 관절염, 초기 치료 중요 [강영훈 원장 칼럼]](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
 

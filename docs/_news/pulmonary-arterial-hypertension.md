@@ -3,9 +3,9 @@ layout: default
 title: "폐동맥고혈압 (pulmonary arterial hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "폐동맥고혈압 (pulmonary arterial hypertension) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 7개."
+description: "폐동맥고혈압 (pulmonary arterial hypertension) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 7개."
 permalink: /news/pulmonary-arterial-hypertension/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # 폐동맥고혈압 (pulmonary arterial hypertension) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="폐동맥고혈압 (pulmonary arterial hypertension) 관련 뉴스는 무엇인가요?">
-<strong>폐동맥고혈압 (pulmonary arterial hypertension)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 7개입니다.
+<strong>폐동맥고혈압 (pulmonary arterial hypertension)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (3건)
+
+### [‘숨통 조이는’ 폐동맥고혈압, 병 키우는 진짜 주범은 ‘혈관 벽의 변절자’](https://news.google.com/rss/articles/CBMiakFVX3lxTE9IWUxlWmJmMl9OSkxid3NDdXRpakJDV214UFhjNTBiT0c5RWVxTWU3X1hlQWs4UTBHQllJQmNjSXlVZ3hoOHZDMUtSVG5EZ3pKYlotUEE5TFc4cFJ1ZHlOX1RRYXo5MW15dkHSAW5BVV95cUxNZHRfVDEyRDgyS3RiY3NFNTF6Q3d5bXAtVkVnSjVmNnUtS2E2ZzNlZnM0ekNGSHhVcHFlUXI4bEE0UkpsVk5TTDUxZkpPR1dQQmJsU3F1QUZ0dEU2eHVCMUVDSXFXRU1lRzlJa2tmdw?oc=5)
+
+2026-12-10
+
+출처: [한국인터넷뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE9IWUxlWmJmMl9OSkxid3NDdXRpakJDV214UFhjNTBiT0c5RWVxTWU3X1hlQWs4UTBHQllJQmNjSXlVZ3hoOHZDMUtSVG5EZ3pKYlotUEE5TFc4cFJ1ZHlOX1RRYXo5MW15dkHSAW5BVV95cUxNZHRfVDEyRDgyS3RiY3NFNTF6Q3d5bXAtVkVnSjVmNnUtS2E2ZzNlZnM0ekNGSHhVcHFlUXI4bEE0UkpsVk5TTDUxZkpPR1dQQmJsU3F1QUZ0dEU2eHVCMUVDSXFXRU1lRzlJa2tmdw?oc=5)
+
+---
+
+### [폐동맥고혈압 악화 주범 세포 찾았다 [언박싱 연구실]](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hZ3UtSG9palpyN3lqOG5uWTZEQjZyVEt1MjFFeERpTmF4bk9STkpwN3J4OWNPa1NON1BoZnppUWtHUFI1Vy14SERJTWZFZU05WEwzNEh2YldEZw?oc=5)
+
+2026-12-09
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hZ3UtSG9palpyN3lqOG5uWTZEQjZyVEt1MjFFeERpTmF4bk9STkpwN3J4OWNPa1NON1BoZnppUWtHUFI1Vy14SERJTWZFZU05WEwzNEh2YldEZw?oc=5)
+
+---
 
 ### [지아이이노베이션, 폐동맥고혈압 신약 기술이전 물밑 협상](https://news.google.com/rss/articles/CBMickFVX3lxTE9aSXM4Qk1jRXBfWU9rRFh2R2dmTXRUXzVkekJiTll0UVBULUEwcTY3YnA2MU9Hb2lnNklJSl9hcGxnOEYzSUtObExtRmpINHJEN1NZX3VSUFNyR1o4clVJMTlQQ2hoR052czd5eUtWOHBLQQ?oc=5)
 

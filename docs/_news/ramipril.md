@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Ramipril 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [품절 겪던 '토파맥스' 얀센으로 판권 이관…수급 불안 이어지나](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+2026-12-11 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+---
 
 ### [[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필터' 활성화](https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOWl0aUtGUUp4ZC15RTNhVWM0bkF3cWZ2SEpfbWwySy1RcnE5RGZEY0xxLWctNW1iRlk5NUhYckdtc2h6OEVRY2oxMUNDV21BeXR3a09OVS1SRUJDRUVVelRObkd5RGZGQkxVUnR4LUd0UlHSAXdBVV95cUxNamgwS1hOdjZfQ3EyTFB3Uk1qWnRXdU43MjQ5YVVDNkN2Sm03ZTZwRW1RM0otRjREZTRzRHVqQUNtN3hLdEJmYjN3NC0zMmNRWU45cGF2dGJURTBLQkF0TnFCSW1fUXkwYS11UUtCcTZhd0x2eHpRQQ?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBnOHV6RDVxN3FJUFgwdExKM1hBRHByYnNwOXRvTmxwcThzWnQ0SGY5bmhCU240M1hTOXZUNWg5QjJ3ZTZtaVhiclljZXNGbkdMVVp3Z08tbVBQMVM0Q04tWmVGeUNNOHZRak1J?oc=5)
-
----
-
-### [세 명이 연이어 급성 심근경색을 겪었습니다. 의사들은 심근경색의 징후를 설명하며 신속한 응급 치료의 중요성을 강조했습니다.](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcUp3elZxZ1htZHktN1FhYmlEaUhINEdnSkdKM2U3V0o2SVE4cDI4Qm5MYWJjb3VzR041NlIxYnRnSGhtYTM3UWd2dS1tTTFDUGEzWG1HNE1SeXh0bVVNc3VRRjZvUWR5OHJmUi16RWhPV29YUDNqRlJ1RGZzcXlLZ2o0UDFVTTZkRjM3Z3JxRUY1WE1heXZQdlZXUkFjR3J1YjRrM2V2Y01WN0VsLUZOZnFoX0pMWVZ3ZHhSYk90YWFpbHZlc1lRY0VKMDREbGNM?oc=5)
-
-2026-11-29 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcUp3elZxZ1htZHktN1FhYmlEaUhINEdnSkdKM2U3V0o2SVE4cDI4Qm5MYWJjb3VzR041NlIxYnRnSGhtYTM3UWd2dS1tTTFDUGEzWG1HNE1SeXh0bVVNc3VRRjZvUWR5OHJmUi16RWhPV29YUDNqRlJ1RGZzcXlLZ2o0UDFVTTZkRjM3Z3JxRUY1WE1heXZQdlZXUkFjR3J1YjRrM2V2Y01WN0VsLUZOZnFoX0pMWVZ3ZHhSYk90YWFpbHZlc1lRY0VKMDREbGNM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Minoxidil 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Minoxidil 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Minoxidil 관련 뉴스는 무엇인가요?">
-<strong>Minoxidil</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Minoxidil</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (30건)
+
+### [가발 벗은 이윤석, 탈모 상태 '충격'…"어머니가 우시더라"](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
+
+---
+
+### [서인숙, 20kg 증량 후 찾아온 요요와 당뇨·탈모 고통 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQ09nVUMxalpScXJZQ3JqeHhBd0VLNUg2ejMxdS1tcTgzMkxPcmZEQXI3MG5idkpYd2I0b0hyZGdYWVBWdnJkV3VqNTRIN2lzclVRMDhZVGxvaURhV25lTldRZTBodjFDVWxzVW9n?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQ09nVUMxalpScXJZQ3JqeHhBd0VLNUg2ejMxdS1tcTgzMkxPcmZEQXI3MG5idkpYd2I0b0hyZGdYWVBWdnJkV3VqNTRIN2lzclVRMDhZVGxvaURhV25lTldRZTBodjFDVWxzVW9n?oc=5)
+
+---
+
+### [이윤석, '갓경규' 출연해 탈모 고백…영상 조회수 117만 회 돌파](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TN294ZHozdk0tTGFUWFAzZW9QdnlfaXZKa0w2a2FfenBuX09zZ3c0MjVYQkhwa3E0a2RKU095Mjh0WEVZWVRfX2F6cjI2aFpKeFF4X2tJWmNxTTRRUjV6QUpnN2VqVTI0ZzV4Qm9SRkRMSDQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [스페셜타임스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TN294ZHozdk0tTGFUWFAzZW9QdnlfaXZKa0w2a2FfenBuX09zZ3c0MjVYQkhwa3E0a2RKU095Mjh0WEVZWVRfX2F6cjI2aFpKeFF4X2tJWmNxTTRRUjV6QUpnN2VqVTI0ZzV4Qm9SRkRMSDQ?oc=5)
+
+---
+
+### [탈모 고민 코미디언 이윤석, 가발 착용 경험 털어놔](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVHhnSS1NMUVmampNb1owSE5kNzVzRDMxVE5acFIzZjhDY2RFTU8zelZ6emlsWmE2dlRCODNyalhqVUJ5bFJyNlpzdmpRckxvbFJPYWVnc1V6d2pQ0gFcQVVfeXFMTmZUeGdJLU0xRWZqak1vWjBITmQ3NXNEMzFUTlpwUjNmOENjZEVNTzN6Vnp6aWxaYTZ2VEI4M3JqWGpVQnlsUnI2WnN2alFyTG9sUk9hZWdzVXp3alA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [기독일보](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVHhnSS1NMUVmampNb1owSE5kNzVzRDMxVE5acFIzZjhDY2RFTU8zelZ6emlsWmE2dlRCODNyalhqVUJ5bFJyNlpzdmpRckxvbFJPYWVnc1V6d2pQ0gFcQVVfeXFMTmZUeGdJLU0xRWZqak1vWjBITmQ3NXNEMzFUTlpwUjNmOENjZEVNTzN6Vnp6aWxaYTZ2VEI4M3JqWGpVQnlsUnI2WnN2alFyTG9sUk9hZWdzVXp3alA?oc=5)
+
+---
+
+### [탈모! 속보여 속상한 당신, 모근 심폐소생 골든타임 잡아라](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UQ?oc=5)
+
+---
+
+### ["가발 벗은 모습에 어머니 눈물"…'탈모' 이윤석의 경고 [건강!톡]](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VnlPQWFiQ2RPNWlEaHczLTJYSGd1RE5jbkpkQ19ZNTJhVmhSX0JISXpCZWtjMGplUzhfLWJFRmdOLVlPUjhXT0FEWVI2cDBoaU5CaDczVVVPUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VnlPQWFiQ2RPNWlEaHczLTJYSGd1RE5jbkpkQ19ZNTJhVmhSX0JISXpCZWtjMGplUzhfLWJFRmdOLVlPUjhXT0FEWVI2cDBoaU5CaDczVVVPUQ?oc=5)
+
+---
+
+### [‘탈모’ 이윤석, 가발 벗은 동영상 하루만에 100만 돌파했다…이경규 ‘활짝’[Oh!쎈 이슈]](https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWdIBpwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWdIBpwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWQ?oc=5) · [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SYzZVOUdjUDRlOG0wU0VqRVJMcFFoQWplbzFzNHNhb3BTU1ZoLWlQTWIxWC1kZXg1QktYMkJkaElpdVU1RlpwcXVwY0wxMS1QR2szYw?oc=5)
+
+---
 
 ### [풍성한 줄 알았는데…이윤석·하하, 가발부터 탈모약까지 '웃픈 고백' [엑's 이슈]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnajgtVXVXNmJvUFlNSXVubXpVckE2MUI2WlhEQ2RDZnR5V1pYZ0tUZGQ0dkR5NnpJTGU2dWo1aGNxcFVqVlN2WUhmQjJvQzRBX3RMUw?oc=5)
 
@@ -114,16 +184,6 @@ last_modified_at: 2026-12-11
 
 ---
 
-### [가발 벗은 이윤석, 탈모 상태 '충격'…"어머니가 우시더라"](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
-
-출처: [머니투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
-
----
-
 ### [이윤석, 오랜 탈모 고민 고백…가발 벗은 아들 모습에 어머니 눈물](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TWxtdnVoZ2h4RWRObjJ3SGJhRnE2WXBhR2lITXFnOXVLenhLT0lnTnpTV3QxRmJGZThud1o5M2FIVE5IVHAtUnhqVWpIS25iRWp1NXZlcHNNdw?oc=5)
 
 2026-12-11 <span class="news-indication-tag">탈모</span>
@@ -161,6 +221,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13OHpMTXJzczNtNTVDNVJfSy1lWUJHVTFUM3Z3SmxOUDRWZkdIbGVEaVhzRE10dnM2ekNQQ3Y0T21KS2h6VWFlTWRYNjcyYURQdjJ5ZHppZkTSAVRBVV95cUxNVDFwbndnSHktXzZFUG5CUTlpenVodlItTlVTRU00cG1TY004Tmh6Y2k1RUt0N0tnTlJlX3Q1dWt6WG9yWlFaY3dWdWdZV2xHXzJGQUM?oc=5)
+
+---
+
+### [‘숨통 조이는’ 폐동맥고혈압, 병 키우는 진짜 주범은 ‘혈관 벽의 변절자’](https://news.google.com/rss/articles/CBMiakFVX3lxTE9IWUxlWmJmMl9OSkxid3NDdXRpakJDV214UFhjNTBiT0c5RWVxTWU3X1hlQWs4UTBHQllJQmNjSXlVZ3hoOHZDMUtSVG5EZ3pKYlotUEE5TFc4cFJ1ZHlOX1RRYXo5MW15dkHSAW5BVV95cUxNZHRfVDEyRDgyS3RiY3NFNTF6Q3d5bXAtVkVnSjVmNnUtS2E2ZzNlZnM0ekNGSHhVcHFlUXI4bEE0UkpsVk5TTDUxZkpPR1dQQmJsU3F1QUZ0dEU2eHVCMUVDSXFXRU1lRzlJa2tmdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">폐동맥고혈압</span>
+
+<span class="news-basis">연결 근거: “폐동맥고혈압” → 예측 적응증 ‘폐동맥 고혈압 (pulmonary arterial hypertension)’ (L5)</span>
+
+출처: [한국인터넷뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE9IWUxlWmJmMl9OSkxid3NDdXRpakJDV214UFhjNTBiT0c5RWVxTWU3X1hlQWs4UTBHQllJQmNjSXlVZ3hoOHZDMUtSVG5EZ3pKYlotUEE5TFc4cFJ1ZHlOX1RRYXo5MW15dkHSAW5BVV95cUxNZHRfVDEyRDgyS3RiY3NFNTF6Q3d5bXAtVkVnSjVmNnUtS2E2ZzNlZnM0ekNGSHhVcHFlUXI4bEE0UkpsVk5TTDUxZkpPR1dQQmJsU3F1QUZ0dEU2eHVCMUVDSXFXRU1lRzlJa2tmdw?oc=5)
 
 ---
 
@@ -221,6 +291,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
 
 출처: [티브이데일리](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEVzZZNDhzMHI2NkdGa21YTTZPeXRUVTdSMXB1WU5VZEpIUDNtUDJvUEozYm9jNDh2eDE4cFJPT2FDTnNWandnUUk5c0VESEpRTjRUUTlzR0hyUmtjRlp0MWxqLVVOZUxySXBj?oc=5)
+
+---
+
+### [폐동맥고혈압 악화 주범 세포 찾았다 [언박싱 연구실]](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hZ3UtSG9palpyN3lqOG5uWTZEQjZyVEt1MjFFeERpTmF4bk9STkpwN3J4OWNPa1NON1BoZnppUWtHUFI1Vy14SERJTWZFZU05WEwzNEh2YldEZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">폐동맥고혈압</span>
+
+<span class="news-basis">연결 근거: “폐동맥고혈압” → 예측 적응증 ‘폐동맥 고혈압 (pulmonary arterial hypertension)’ (L5)</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hZ3UtSG9palpyN3lqOG5uWTZEQjZyVEt1MjFFeERpTmF4bk9STkpwN3J4OWNPa1NON1BoZnppUWtHUFI1Vy14SERJTWZFZU05WEwzNEh2YldEZw?oc=5)
 
 ---
 

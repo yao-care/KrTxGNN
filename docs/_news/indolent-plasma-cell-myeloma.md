@@ -3,9 +3,9 @@ layout: default
 title: "무증상 (indolent plasma cell myeloma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "무증상 (indolent plasma cell myeloma) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
+description: "무증상 (indolent plasma cell myeloma) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 2개."
 permalink: /news/indolent-plasma-cell-myeloma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # 무증상 (indolent plasma cell myeloma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="무증상 (indolent plasma cell myeloma) 관련 뉴스는 무엇인가요?">
-<strong>무증상 (indolent plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
+<strong>무증상 (indolent plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (5건)
+
+### [무증상 승모판 역류증…"6개월 내 수술, 생존율↑"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zQkVXS05XTUxjRnl4Si1jdkN0Y254Q3RyRGZNaHc1aWtEeGUxM1pXQkxZQTZyMDhXUktuOVJSbTMwZUJqc2RRMjNmZFlPSEJKemROWGViN25icFFTQ0NkN9IBeEFVX3lxTFBXSTQ4ZVZoT25tVENQMEl0dU1UY3VoUDRXd1I4OHdETXMyRHFldmVBS3cybHo2amo5UFcyakJzU2tULVJRZWdHbkp1bm93eV96N1hqSEJZOHZOT0JuY0RvMlBBRVlDaTBFeEw4NHU2eWFjVWZaRGgxRw?oc=5)
+
+2026-12-09
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zQkVXS05XTUxjRnl4Si1jdkN0Y254Q3RyRGZNaHc1aWtEeGUxM1pXQkxZQTZyMDhXUktuOVJSbTMwZUJqc2RRMjNmZFlPSEJKemROWGViN25icFFTQ0NkN9IBeEFVX3lxTFBXSTQ4ZVZoT25tVENQMEl0dU1UY3VoUDRXd1I4OHdETXMyRHFldmVBS3cybHo2amo5UFcyakJzU2tULVJRZWdHbkp1bm93eV96N1hqSEJZOHZOT0JuY0RvMlBBRVlDaTBFeEw4NHU2eWFjVWZaRGgxRw?oc=5)
+
+---
+
+### [무증상 중증 승모판 역류증, 조기 수술군 장기 생존율 높아](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aTFZyUU9acHhaNVBNS053cWFlLTZFaVZJeE1EdkdoRHJvU2Q3X2tDSVQ4U01RTnhpeGpCV2FjMVFXYzdrQU9iZGtPYkZFdTUwRlF6TDdoZDJIemFybk95azMzUmpqQ2hOdjlR0gFvQVVfeXFMTnpBOEFlZGRZZ21Ydi1USTZWc05YaEVDblY0dzJqUnQ2SUl5NThGVnBsXy05RllHcl9Hc0pycHRKVlNFS0NoQi1aMVN0NElwM1BORHVNbENHMUtNR3hTRmNMWVFUaWpKNzZmWjdHblo4?oc=5)
+
+2026-12-09
+
+출처: [e-의료정보](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aTFZyUU9acHhaNVBNS053cWFlLTZFaVZJeE1EdkdoRHJvU2Q3X2tDSVQ4U01RTnhpeGpCV2FjMVFXYzdrQU9iZGtPYkZFdTUwRlF6TDdoZDJIemFybk95azMzUmpqQ2hOdjlR0gFvQVVfeXFMTnpBOEFlZGRZZ21Ydi1USTZWc05YaEVDblY0dzJqUnQ2SUl5NThGVnBsXy05RllHcl9Hc0pycHRKVlNFS0NoQi1aMVN0NElwM1BORHVNbENHMUtNR3hTRmNMWVFUaWpKNzZmWjdHblo4?oc=5)
+
+---
+
+### [무증상 중증 승모판 역류증, 조기 수술하면 장기 사망 위험 31% 감소](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MRXo5RW9xdHZ3XzdqSVZuUmJlNEFMNlRvcXhhU1FMWEpveHJ6WVd6SjFHdUtxMkVFQkE2Q3ZpMXdadmFPT2c0eDEyeHJzM1RueEVmTFJRZGg?oc=5)
+
+2026-12-09
+
+출처: [헬스오](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MRXo5RW9xdHZ3XzdqSVZuUmJlNEFMNlRvcXhhU1FMWEpveHJ6WVd6SjFHdUtxMkVFQkE2Q3ZpMXdadmFPT2c0eDEyeHJzM1RueEVmTFJRZGg?oc=5)
+
+---
 
 ### [수백 명의 사람들이 수막구균성 질환 예방을 위해 예방적 항생제를 복용해야 하므로 감염 위험에 대한 우려가 커지고 있습니다.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNLTJnZ1FpZkRuQ2c2M2FUdHYzQlpkM0FDNm5Ld3RaVTU4VTV2b0UzdW85bHE3LU5wR2EtRndxVWZUZHk4QTJ6UldrTGE5YzNQeTdESlViTWlWNk9LZzBoS2lQclhNOHBhb1NVeTNlYUswR1doSW82ZXVIWTVvUG52TTNBUzNTWDhjWHI0NTQteHNYdm9uRDNaYzB0NFZ5Y2lQcllIZDAtWmwyY0U4a0JLYlVDSjk?oc=5)
 

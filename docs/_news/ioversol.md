@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ioversol 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Ioversol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Ioversol 관련 뉴스는 무엇인가요?">
-<strong>Ioversol</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ioversol</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (35건)
+
+### [가발 벗은 이윤석, 탈모 상태 '충격'…"어머니가 우시더라"](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
+
+---
+
+### [서인숙, 20kg 증량 후 찾아온 요요와 당뇨·탈모 고통 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQ09nVUMxalpScXJZQ3JqeHhBd0VLNUg2ejMxdS1tcTgzMkxPcmZEQXI3MG5idkpYd2I0b0hyZGdYWVBWdnJkV3VqNTRIN2lzclVRMDhZVGxvaURhV25lTldRZTBodjFDVWxzVW9n?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQ09nVUMxalpScXJZQ3JqeHhBd0VLNUg2ejMxdS1tcTgzMkxPcmZEQXI3MG5idkpYd2I0b0hyZGdYWVBWdnJkV3VqNTRIN2lzclVRMDhZVGxvaURhV25lTldRZTBodjFDVWxzVW9n?oc=5)
+
+---
+
+### [이윤석, '갓경규' 출연해 탈모 고백…영상 조회수 117만 회 돌파](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TN294ZHozdk0tTGFUWFAzZW9QdnlfaXZKa0w2a2FfenBuX09zZ3c0MjVYQkhwa3E0a2RKU095Mjh0WEVZWVRfX2F6cjI2aFpKeFF4X2tJWmNxTTRRUjV6QUpnN2VqVTI0ZzV4Qm9SRkRMSDQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [스페셜타임스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TN294ZHozdk0tTGFUWFAzZW9QdnlfaXZKa0w2a2FfenBuX09zZ3c0MjVYQkhwa3E0a2RKU095Mjh0WEVZWVRfX2F6cjI2aFpKeFF4X2tJWmNxTTRRUjV6QUpnN2VqVTI0ZzV4Qm9SRkRMSDQ?oc=5)
+
+---
+
+### [탈모 고민 코미디언 이윤석, 가발 착용 경험 털어놔](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVHhnSS1NMUVmampNb1owSE5kNzVzRDMxVE5acFIzZjhDY2RFTU8zelZ6emlsWmE2dlRCODNyalhqVUJ5bFJyNlpzdmpRckxvbFJPYWVnc1V6d2pQ0gFcQVVfeXFMTmZUeGdJLU0xRWZqak1vWjBITmQ3NXNEMzFUTlpwUjNmOENjZEVNTzN6Vnp6aWxaYTZ2VEI4M3JqWGpVQnlsUnI2WnN2alFyTG9sUk9hZWdzVXp3alA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [기독일보](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVHhnSS1NMUVmampNb1owSE5kNzVzRDMxVE5acFIzZjhDY2RFTU8zelZ6emlsWmE2dlRCODNyalhqVUJ5bFJyNlpzdmpRckxvbFJPYWVnc1V6d2pQ0gFcQVVfeXFMTmZUeGdJLU0xRWZqak1vWjBITmQ3NXNEMzFUTlpwUjNmOENjZEVNTzN6Vnp6aWxaYTZ2VEI4M3JqWGpVQnlsUnI2WnN2alFyTG9sUk9hZWdzVXp3alA?oc=5)
+
+---
+
+### [탈모! 속보여 속상한 당신, 모근 심폐소생 골든타임 잡아라](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UQ?oc=5)
+
+---
+
+### ["가발 벗은 모습에 어머니 눈물"…'탈모' 이윤석의 경고 [건강!톡]](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VnlPQWFiQ2RPNWlEaHczLTJYSGd1RE5jbkpkQ19ZNTJhVmhSX0JISXpCZWtjMGplUzhfLWJFRmdOLVlPUjhXT0FEWVI2cDBoaU5CaDczVVVPUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VnlPQWFiQ2RPNWlEaHczLTJYSGd1RE5jbkpkQ19ZNTJhVmhSX0JISXpCZWtjMGplUzhfLWJFRmdOLVlPUjhXT0FEWVI2cDBoaU5CaDczVVVPUQ?oc=5)
+
+---
+
+### [‘탈모’ 이윤석, 가발 벗은 동영상 하루만에 100만 돌파했다…이경규 ‘활짝’[Oh!쎈 이슈]](https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWdIBpwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWdIBpwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWQ?oc=5) · [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SYzZVOUdjUDRlOG0wU0VqRVJMcFFoQWplbzFzNHNhb3BTU1ZoLWlQTWIxWC1kZXg1QktYMkJkaElpdVU1RlpwcXVwY0wxMS1QR2szYw?oc=5)
+
+---
 
 ### [풍성한 줄 알았는데…이윤석·하하, 가발부터 탈모약까지 '웃픈 고백' [엑's 이슈]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnajgtVXVXNmJvUFlNSXVubXpVckE2MUI2WlhEQ2RDZnR5V1pYZ0tUZGQ0dkR5NnpJTGU2dWo1aGNxcFVqVlN2WUhmQjJvQzRBX3RMUw?oc=5)
 
@@ -113,16 +183,6 @@ last_modified_at: 2026-12-11
 
 ---
 
-### [가발 벗은 이윤석, 탈모 상태 '충격'…"어머니가 우시더라"](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [머니투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
-
----
-
 ### [이윤석, 오랜 탈모 고민 고백…가발 벗은 아들 모습에 어머니 눈물](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TWxtdnVoZ2h4RWRObjJ3SGJhRnE2WXBhR2lITXFnOXVLenhLT0lnTnpTV3QxRmJGZThud1o5M2FIVE5IVHAtUnhqVWpIS25iRWp1NXZlcHNNdw?oc=5)
 
 2026-12-11 <span class="news-indication-tag">탈모</span>
@@ -130,6 +190,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TWxtdnVoZ2h4RWRObjJ3SGJhRnE2WXBhR2lITXFnOXVLenhLT0lnTnpTV3QxRmJGZThud1o5M2FIVE5IVHAtUnhqVWpIS25iRWp1NXZlcHNNdw?oc=5)
+
+---
+
+### [무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">퇴행성 관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성 관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
 
 ---
 

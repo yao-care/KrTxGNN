@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Hydrocortisone 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Hydrocortisone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Hydrocortisone 관련 뉴스는 무엇인가요?">
-<strong>Hydrocortisone</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Hydrocortisone</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [미용실에서 처음 들은 뒷머리 빈자리, 원형탈모 크기 변화 확인 필요](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBa0dxMnNsNmtPd0cyck9YZ3MyUS1uVndYQ1RvSVdtSjFTaG1WTmdPaUJNdnFELVNmSm9pRDROVFNXR3MwTWo3QW9aTHVPX3pqQzJXLThYRG1RcWx1dmF5TVhna1NhMzR2aE0ySQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBa0dxMnNsNmtPd0cyck9YZ3MyUS1uVndYQ1RvSVdtSjFTaG1WTmdPaUJNdnFELVNmSm9pRDROVFNXR3MwTWo3QW9aTHVPX3pqQzJXLThYRG1RcWx1dmF5TVhna1NhMzR2aE0ySQ?oc=5)
+
+---
 
 ### [일명 ‘땜빵’ 원형탈모 방심하면 안 되는 이유 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5)
 
