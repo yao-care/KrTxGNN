@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Diazepam 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Diazepam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Diazepam 관련 뉴스는 무엇인가요?">
-<strong>Diazepam</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Diazepam</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (11건)
 
 ### [품절 겪던 '토파맥스' 얀센으로 판권 이관…수급 불안 이어지나](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+---
+
+### [반려견과 깊은 유대감, 우울·불안 관련 혈액 지표 낮았다 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
 
 ---
 
@@ -64,6 +74,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
+
+---
+
 ### [방미심위 질환 불안감 자극한 홈쇼핑 4곳 주의 의결](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
 
 2026-12-07 <span class="news-indication-tag">불안</span>
@@ -71,6 +91,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
+
+---
+
+### [노대영 일산백병원 교수, ‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
 
 ---
 

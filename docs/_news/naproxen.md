@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Naproxen 관련 뉴스는 무엇인가요?">
-<strong>Naproxen</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Naproxen</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/naproxen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (26건)
+## 관련 뉴스 (29건)
 
 ### [2035년 요산 측정용 진단 시약 키트 시장: 통풍 부담과 바이오공정 품질관리가 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUFphMkpZMXFVTmh5c1VSVFBSSk55THQ0OFd3NWNxdm5WRFYyUjNlYjM5YXFaVmhXNGNKR1dsaktUY0FYNlVMblZWZm1BN1lrX0pWZGxwNjZheTVpMDNkVmRrVm1rZGFXZjFjdk1hMzRvak1VM3JMNTlXeTBwNEJNR2FHTU44WkNtV3duRUlQRmlwVGtNNzMzT2dEdkRYbTA4NDNCR3BKOWx0ZFE3UURzUUVwOVdYN3JNZkliOEEwYzM2elNBSS1xd2hxaDlVRW9XYXZ6OQ?oc=5)
 
@@ -65,6 +65,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdEdvcHhSVnZhbnlDU2JVSmE3TDZtNFNDVW82Y0FnTzZXSXU2Y3p2MmlfWmw5MHJwRUxlWEtaM1dHRmowQXB2WHdRQXZCM2dOM3F0a0psc3BsazVweGRBSGprU0FXQVIwc1BOVmxn?oc=5)
+
+---
+
+### [겨울철 러닝, 아킬레스건염과 발목 염좌는 어떻게 다를까](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TOGlxcmhSNENieE5SYURtcVBROVRwdy0yaEhWRGhkclR2OGpSenpMNHBUbnBuX0tUWDdjX1YyU3JLRHFFaXhEcUlsdkNCOEk0cFlsbDJlallnVEdocWxXMlNVNDk4UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건염</span>
+
+<span class="news-basis">연결 근거: “건염” → 기존 적응증</span>
+
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TOGlxcmhSNENieE5SYURtcVBROVRwdy0yaEhWRGhkclR2OGpSenpMNHBUbnBuX0tUWDdjX1YyU3JLRHFFaXhEcUlsdkNCOEk0cFlsbDJlallnVEdocWxXMlNVNDk4UQ?oc=5)
 
 ---
 
@@ -128,6 +138,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [제주해녀 무릎관절염 진행 느리고 수술위험성 낮다!!](https://news.google.com/rss/articles/CBMibEFVX3lxTE96eW5kOWREeWpraGxYbDVaNlM1cXI4MTByTlh1Ny1NZUcwZEliV0FYZGpvR2dMbE5IcWtYOWJLWGdSdXh0enVOeFRPWDBKZ1ZaN1BWMGtNYV9VNURlbTNDNXhhT1dKeGZfdGJRVA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [일간제주](https://news.google.com/rss/articles/CBMibEFVX3lxTE96eW5kOWREeWpraGxYbDVaNlM1cXI4MTByTlh1Ny1NZUcwZEliV0FYZGpvR2dMbE5IcWtYOWJLWGdSdXh0enVOeFRPWDBKZ1ZaN1BWMGtNYV9VNURlbTNDNXhhT1dKeGZfdGJRVA?oc=5)
+
+---
+
 ### [12월 추워지는 날씨에 심해지는 퇴행성 관절염, 초기 치료 중요 [강영훈 원장 칼럼]](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
 
 2026-12-10 <span class="news-indication-tag">퇴행성 관절염</span>
@@ -135,6 +155,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
 
 출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
+
+---
+
+### [무릎 관절염, 걸음걸이와 팔 흔들림까지 바꾼다...보행 기능 회복이 중요](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
+
+2026-12-10 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [글로벌경제신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
 
 ---
 

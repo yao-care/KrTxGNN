@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Plerixafor 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # Plerixafor 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Plerixafor 관련 뉴스는 무엇인가요?">
-<strong>Plerixafor</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Plerixafor</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [만성골수성백혈병 약물 내성 해법, 투여 순서 바꿨더니 치료 길 열렸다](https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2VmbVo3b2JoUm5wSXdlcUwtakZVQ0VpdzY2bnN2MnBqZ3JXYmVKZGZlSmN4RmhtdUl0VmRPdm1WcV9MLTFianJQa2V1TU9GYjFEYlYzVG16WkxjaGxsV29UQVVwQzZUdTg5WTZyY2dOTExwUmZmWkM5cXQ0QlJQMjFDZDQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L5)</span>
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2VmbVo3b2JoUm5wSXdlcUwtakZVQ0VpdzY2bnN2MnBqZ3JXYmVKZGZlSmN4RmhtdUl0VmRPdm1WcV9MLTFianJQa2V1TU9GYjFEYlYzVG16WkxjaGxsV29UQVVwQzZUdTg5WTZyY2dOTExwUmZmWkM5cXQ0QlJQMjFDZDQ?oc=5)
+
+---
 
 ### [희귀 질환 및 암 치료 목록에 새로운 약물이 계속 추가되고 있습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Moxifloxacin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Moxifloxacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Moxifloxacin 관련 뉴스는 무엇인가요?">
-<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (29건)
 
 ### [1700만 인플루언서, 혈액암 투병 끝에…23세로 별세 [MHN:글로벌]](https://news.google.com/rss/articles/CBMiY0FVX3lxTFByNkhXNE1KcTZodjVmYnNKd0hTVzJ6LTh5cDNlYmd0SDEzUnZRU1phb3NYLVJIc1lSbmRwWXJRTF91R2ZyeW13bThwVHBGdGVGckV5ekhrRkNrRTZZZ2IxNzltQQ?oc=5)
 
@@ -90,6 +90,46 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
 
 출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZnh4QWJBMWhOUkk5b2VPTktIcXFKcV9McVVBMjlKSlc3czlOY1ZZRGp2Y0xMeFlrQVlJOVJXZXFQTG9xUkYtU29XeDdfTlVzQ3dFaUxJYko4b1ZxYjdRel9KcFRBUlJGMnc?oc=5)
+
+---
+
+### [BMS, 특허절벽 대비 18억달러 베팅…차세대 혈액암 치료제 확보](https://news.google.com/rss/articles/CBMickFVX3lxTE1RVFY0dUFMWXVNQjZ1OXRLd0xmTGlYaktDeElCeWdabFlGQ3l5MVQ1TlBONFU0RzROTHVOaWN6ZDlaRVBvNThETXpFSGhZalZIRHgyVmtQMkxPLVdaMjVmc3pmVDFsRm5CaEFITXZ0eXRiQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE1RVFY0dUFMWXVNQjZ1OXRLd0xmTGlYaktDeElCeWdabFlGQ3l5MVQ1TlBONFU0RzROTHVOaWN6ZDlaRVBvNThETXpFSGhZalZIRHgyVmtQMkxPLVdaMjVmc3pmVDFsRm5CaEFITXZ0eXRiQQ?oc=5)
+
+---
+
+### [BMS, 혈액암 신약사 할리아 2조4000억원 인수](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESVZCTFpZbDJlWl8tcUdGWlBGUU1VWm40TzFzYWFDckxvem5LelFIMGJ6NnktUXdzaVNlUVJTTjJtM01PLWpzWDVHLWhfaXZuUWlJVWt3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESVZCTFpZbDJlWl8tcUdGWlBGUU1VWm40TzFzYWFDckxvem5LelFIMGJ6NnktUXdzaVNlUVJTTjJtM01PLWpzWDVHLWhfaXZuUWlJVWt3?oc=5)
+
+---
+
+### [브리스톨마이어스스퀴브, 할리아 18억달러 인수…NLRP3 혈액암 신약 확보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVVVLZG1SeU9fRmVqRmhMQjJSWl83ZUpLWWhXbjM1OHFmdVppRHRZTEQ0NWVHYkhNQWRUdWMzLXdJb0hnRmNVNDBYYXJsa2M2SE9IVGRn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBVVVLZG1SeU9fRmVqRmhMQjJSWl83ZUpLWWhXbjM1OHFmdVppRHRZTEQ0NWVHYkhNQWRUdWMzLXdJb0hnRmNVNDBYYXJsa2M2SE9IVGRn?oc=5) · [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80S3pIVk5FTDZMajRBYkl6aFFCTDB3VjcwSTZEM2Y1WlpkcnFraG5Pa3FTemx0MUNOWE5ENjRsQ2k2Ml9ZTlU0MVJxUWR1OGpPM01kWldR?oc=5)
+
+---
+
+### [BMS, 2.4조원에 할리아 인수…혈액암 신약 확보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2d2dXZUZHaENicE1OX0g3VEtWbFJhcEVVQ184QTA1NUdYLUVFaTF1VWptQzBfRW5qcERWc2dDZlRBbHQtdy11aDEyUTNRYnJSZjVBQmpn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2d2dXZUZHaENicE1OX0g3VEtWbFJhcEVVQ184QTA1NUdYLUVFaTF1VWptQzBfRW5qcERWc2dDZlRBbHQtdy11aDEyUTNRYnJSZjVBQmpn?oc=5)
 
 ---
 

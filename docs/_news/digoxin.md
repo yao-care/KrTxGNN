@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Digoxin 관련 뉴스
@@ -175,6 +175,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [더팩트](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcno2amRLVFJOaHBUc08xM1d0QUJ1cmlIOEItYURkYkYzeDJ1YmdKLVV3bWItZGp5MUVraU5zWXY0WlhrZWk4MVd1aU83WjZSaVZWbTdLVU1DODjSAVZBVV95cUxNRHdjTm5GNlZoZ0E1LW50bHdnTHpfRU9zQU1xR1kxSUZtZ1N4OWlDdE9nM1M3Y2xUTVprVnpSYW4tYUczVW02TXB6RTl4cmZGVDc4eGY0QQ?oc=5)
+
+---
+
+### [“협심증·심근경색 주의” 커피, 하루에 네 잔 마시면 위험](https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcXVsTnJNd3ZsTllLYVdaVmNYNEVxelJmR2pOcGF1RjZuYkpESzdxRThQb0M1bDFzOXkwX1NsTU9xbEtIS1lFZVJzc2s5LUc2cUFIVTFiQS1qTk1fa1dPYzVQODd0MmlFenhlbVpaekJ1QWVoQU02ZDkweVlPQ0U?oc=5)
+
+2026-12-08 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcXVsTnJNd3ZsTllLYVdaVmNYNEVxelJmR2pOcGF1RjZuYkpESzdxRThQb0M1bDFzOXkwX1NsTU9xbEtIS1lFZVJzc2s5LUc2cUFIVTFiQS1qTk1fa1dPYzVQODd0MmlFenhlbVpaekJ1QWVoQU02ZDkweVlPQ0U?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
----
-
-### [[건강포커스] "임신 중 고혈압 겪은 여성, 이후 주요 심혈관 사건 위험 2배"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
-
-2026-12-02 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
 
 ---
 

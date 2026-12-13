@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Ramipril 관련 뉴스
@@ -102,6 +102,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [반려견과 깊은 유대감, 우울·불안 관련 혈액 지표 낮았다 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
+
+---
+
 ### [[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필터' 활성화](https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOWl0aUtGUUp4ZC15RTNhVWM0bkF3cWZ2SEpfbWwySy1RcnE5RGZEY0xxLWctNW1iRlk5NUhYckdtc2h6OEVRY2oxMUNDV21BeXR3a09OVS1SRUJDRUVVelRObkd5RGZGQkxVUnR4LUd0UlHSAXdBVV95cUxNamgwS1hOdjZfQ3EyTFB3Uk1qWnRXdU43MjQ5YVVDNkN2Sm03ZTZwRW1RM0otRjREZTRzRHVqQUNtN3hLdEJmYjN3NC0zMmNRWU45cGF2dGJURTBLQkF0TnFCSW1fUXkwYS11UUtCcTZhd0x2eHpRQQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">고혈압</span>
@@ -139,6 +149,26 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
+
+---
+
+### [‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
+
+---
+
+### [“협심증·심근경색 주의” 커피, 하루에 네 잔 마시면 위험](https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcXVsTnJNd3ZsTllLYVdaVmNYNEVxelJmR2pOcGF1RjZuYkpESzdxRThQb0M1bDFzOXkwX1NsTU9xbEtIS1lFZVJzc2s5LUc2cUFIVTFiQS1qTk1fa1dPYzVQODd0MmlFenhlbVpaekJ1QWVoQU02ZDkweVlPQ0U?oc=5)
+
+2026-12-08 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcXVsTnJNd3ZsTllLYVdaVmNYNEVxelJmR2pOcGF1RjZuYkpESzdxRThQb0M1bDFzOXkwX1NsTU9xbEtIS1lFZVJzc2s5LUc2cUFIVTFiQS1qTk1fa1dPYzVQODd0MmlFenhlbVpaekJ1QWVoQU02ZDkweVlPQ0U?oc=5)
 
 ---
 
@@ -199,6 +229,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
+
+---
+
+### [노대영 일산백병원 교수, ‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DOWRaV05JVGRkV3BvX21wdHVuWHBSMURVOVkwN0puZTNfOUkxVDJEWjh2YXBSbXQ1QVFLQzd0dnpjMXU1VnJ4ZVhqTDVYMW1qLWlTdjdkVk1iUjktRVhhaFFFWGRtc2ZXTnNiXw?oc=5)
-
----
-
-### [몸 많이 움직여야 건강에 좋다더니 “상식 깨졌다”…日서 나온 연구 결과 보니](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
-
----
-
-### [심근경색·뇌졸중, 30년 전부터 징후 있었다…연구](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdkNucXlnYy04dmxtb1VTbFd6MndCV2MwNTJ2ZXNhTzRuRnV1VFM2SjY5ZmhfU1hFekdCUEdHQkpHQlBXR28yc201WjhteWI5RXJkeXhnZkpTb2NGMVEwbWVwS1U3WUJMeVp5LVVNVE9uck0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [디지털투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdkNucXlnYy04dmxtb1VTbFd6MndCV2MwNTJ2ZXNhTzRuRnV1VFM2SjY5ZmhfU1hFekdCUEdHQkpHQlBXR28yc201WjhteWI5RXJkeXhnZkpTb2NGMVEwbWVwS1U3WUJMeVp5LVVNVE9uck0?oc=5)
-
----
-
-### [불안은 심혈관 질환과 유사한 증상을 유발할 수 있습니다](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGpuWkFodm5EMFZqaFNSeTk5SFhndkNrZzFrbzJ5SGRqaEpCQVdBQ3lRMVRRZ0k3eXBseExDa3R6YjBTSW5BYUd4aTF4Z1FVTm5tbW81UTBPZlhoQXZIbk1PWjVTNjc3Z2NZMmN0Wm9OMmJsVlpPcFlmNTY2SUlEaFMxRVdHYmU5alJHR2txRHFPQVZt?oc=5)
-
-2026-12-03 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGpuWkFodm5EMFZqaFNSeTk5SFhndkNrZzFrbzJ5SGRqaEpCQVdBQ3lRMVRRZ0k3eXBseExDa3R6YjBTSW5BYUd4aTF4Z1FVTm5tbW81UTBPZlhoQXZIbk1PWjVTNjc3Z2NZMmN0Wm9OMmJsVlpPcFlmNTY2SUlEaFMxRVdHYmU5alJHR2txRHFPQVZt?oc=5)
-
----
-
-### [임신 중 고혈압, 출산 후 심혈관 질환 위험 높인다…인종별 장기 추적 결과 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nYVlVX1FCdXVLclhlR1RuRFp0TjVoTE41VzdGdVBiZkxyRDFjeF9ybVpMOW9wdm9OcXdrWVNfSUwySmlTbzdhMC1RSENWZ2Q4alllcw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nYVlVX1FCdXVLclhlR1RuRFp0TjVoTE41VzdGdVBiZkxyRDFjeF9ybVpMOW9wdm9OcXdrWVNfSUwySmlTbzdhMC1RSENWZ2Q4alllcw?oc=5)
 
 ---
 

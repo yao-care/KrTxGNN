@@ -3,9 +3,9 @@ layout: default
 title: "불안 (anxiety) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 16개."
+description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 16개."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 불안 (anxiety) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="불안 (anxiety) 관련 뉴스는 무엇인가요?">
-<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 16개입니다.
+<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,13 +50,21 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (9건)
 
 ### [품절 겪던 '토파맥스' 얀센으로 판권 이관…수급 불안 이어지나](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
 
 2026-12-11
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+---
+
+### [반려견과 깊은 유대감, 우울·불안 관련 혈액 지표 낮았다 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
+
+2026-12-11
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
 
 ---
 
@@ -68,11 +76,27 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
+
+2026-12-08
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
+
+---
+
 ### [방미심위 질환 불안감 자극한 홈쇼핑 4곳 주의 의결](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
 
 2026-12-07
 
 출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
+
+---
+
+### [노대영 일산백병원 교수, ‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
+
+2026-12-07
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
 
 ---
 

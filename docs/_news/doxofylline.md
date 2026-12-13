@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Doxofylline 관련 뉴스
@@ -134,6 +134,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [유방동맥 석회화 발견 사실 통보, 여성 심혈관질환 조기 진단에 도움](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWnEyc0piRGU2MjdxMmRQVVc5ejIwQm5uWEthSjVzLTdVaDVLcXo4bVEyZV9yckRwdFhuRW4xeHluT1ZzSWhJeUhnbVNSU2xtT3otTmlzUm8zWVQyLXhHTXFZOHg0SmNEb21MTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWnEyc0piRGU2MjdxMmRQVVc5ejIwQm5uWEthSjVzLTdVaDVLcXo4bVEyZV9yckRwdFhuRW4xeHluT1ZzSWhJeUhnbVNSU2xtT3otTmlzUm8zWVQyLXhHTXFZOHg0SmNEb21MTQ?oc=5)
+
+---
+
 ### [베트남의 천식 치료 정책 및 관리 분야의 발전.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWY0bnlEbzdROFc1ZEM5eFo3RXdlOExLNnR2bjFNMmthYVVRVjVfZF9jTWxCUWpOREJxVEdpeEdvY3daX01NekpUNWhXRmRKNjFycm0xY1dleXlMRWwtSmx6Tjd1UkVYYjRYcGpwbTlEZWdRN0hJVWxwMS1CRXR4WnNzNmhlNnpTNWJoNTBpVjduMTVMOEVnMkxhNFRMYWFUb3ZTdlg4TUNWUQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">천식</span>
@@ -191,6 +201,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [더팩트](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcno2amRLVFJOaHBUc08xM1d0QUJ1cmlIOEItYURkYkYzeDJ1YmdKLVV3bWItZGp5MUVraU5zWXY0WlhrZWk4MVd1aU83WjZSaVZWbTdLVU1DODjSAVZBVV95cUxNRHdjTm5GNlZoZ0E1LW50bHdnTHpfRU9zQU1xR1kxSUZtZ1N4OWlDdE9nM1M3Y2xUTVprVnpSYW4tYUczVW02TXB6RTl4cmZGVDc4eGY0QQ?oc=5)
+
+---
+
+### [[스타트UP] 심전도 데이터로 심장질환 찾는다…아슬론, AI 진단 기술 개발](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGRBamtJbzdlcXdyZDVlTUgyay1mTE50R3k5UTB3NHZQNXcwRG52RnVWLW5uMklJT1hNWExibm00T1pXTU8tSkhkR01aRTVkTUFodkJQemhJN1laVV9rX1J1VTFDbkQtbkg0Tk93bHIyeGRyaEZ0WUlHaVQ0VmlYQXc5TzNMbDlPYmMzUzdrX0nSAaQBQVVfeXFMUGk3LUZHWHdNNWJNQm9JWGFacmtKbTJCXzdTODE4TDc1YkNrXzVCQ1dlN1hsbW9PNEJUbGkyVjFJSHQzZDRTQXh0SHBNcTFQa0lmS3BTZDdRbHNMVTJaLTE3YWpLRDFlbHVlZWd3WDFPWkprcGF1LXF2M25oaTNWc1RRUHg3bnZRT0dESklfZ2xfelZRUG9YQ1pOS1ByQkdISEtFbGQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">심장질환</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGRBamtJbzdlcXdyZDVlTUgyay1mTE50R3k5UTB3NHZQNXcwRG52RnVWLW5uMklJT1hNWExibm00T1pXTU8tSkhkR01aRTVkTUFodkJQemhJN1laVV9rX1J1VTFDbkQtbkg0Tk93bHIyeGRyaEZ0WUlHaVQ0VmlYQXc5TzNMbDlPYmMzUzdrX0nSAaQBQVVfeXFMUGk3LUZHWHdNNWJNQm9JWGFacmtKbTJCXzdTODE4TDc1YkNrXzVCQ1dlN1hsbW9PNEJUbGkyVjFJSHQzZDRTQXh0SHBNcTFQa0lmS3BTZDdRbHNMVTJaLTE3YWpLRDFlbHVlZWd3WDFPWkprcGF1LXF2M25oaTNWc1RRUHg3bnZRT0dESklfZ2xfelZRUG9YQ1pOS1ByQkdISEtFbGQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yaFVTZk9TVnVNZVlGcXcycTVpeV9TN1Fpa1lmQ2QwcnVaM291ekVBa0t3UDhOMkJ0VXF5RUxkMllnRm1kTnFRcXlwVWlWU2YyT3ZkMWQ0ZWlEcFBuazhVTUNpT1ZRTkM5WkRn?oc=5)
-
----
-
-### [고양이에게 팔뚝 물렸을 뿐인데⋯70대女, 심장병에 골수염까지?](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBTZVhMZVRWeDZzWUxYbDRYZ0Y1OEJNcWIyZ3hPUl9hLTFwWk5DY3F1QTRRQm1aaHZwb1NUZi1zaHdTQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBTZVhMZVRWeDZzWUxYbDRYZ0Y1OEJNcWIyZ3hPUl9hLTFwWk5DY3F1QTRRQm1aaHZwb1NUZi1zaHdTQQ?oc=5)
-
----
-
-### [명지병원, 고난도 심혈관질환 치료 경험 공유](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Oa01BLTFQb05DUlR3SGRncGJxU1hYd0JFTElrTGtId1pzRFhrQmxuVnY5eF9MZGhFcUNzOHRhS3RyckVEUTY3UmQ3bWlvVGR1UDdIaTBKOXFsLUxZdVRFNFVvSQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Oa01BLTFQb05DUlR3SGRncGJxU1hYd0JFTElrTGtId1pzRFhrQmxuVnY5eF9MZGhFcUNzOHRhS3RyckVEUTY3UmQ3bWlvVGR1UDdIaTBKOXFsLUxZdVRFNFVvSQ?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LeUp3OHpVakN1bEUyXy1WMlNOX2pLWWZFTUdDRlRRNXU2V0s1SlJoaHdzS1oyQXBrTmxCSmJvY3ExVjdFaEVndTlHLUV6NUNHX2VfcE5WSE10NVZfY3haeFBOS1hCNWlFUWZzTQ?oc=5)
 
 ---
 

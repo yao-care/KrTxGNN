@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Mesalazine 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Mesalazine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Mesalazine 관련 뉴스는 무엇인가요?">
-<strong>Mesalazine</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Mesalazine</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (12건)
 
 ### [무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [차승원, "검버섯 폈다" 박명수 민낯 저격... 필사적 얼굴 사수](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLLWxQLWljblhXampWdTVLSUJmSWt4anpQdjEyUWFYR3AtREZCQzRWX25lQ2JUNl9NRkpodnJ1bEJnYVMyaTZ1YVNNcmVDQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
+
+출처: [인사이트](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLLWxQLWljblhXampWdTVLSUJmSWt4anpQdjEyUWFYR3AtREZCQzRWX25lQ2JUNl9NRkpodnJ1bEJnYVMyaTZ1YVNNcmVDQQ?oc=5)
+
+---
+
 ### [12월 추워지는 날씨에 심해지는 퇴행성 관절염, 초기 치료 중요 [강영훈 원장 칼럼]](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
 
 2026-12-10 <span class="news-indication-tag">퇴행성 관절염</span>
@@ -57,6 +67,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “퇴행성 관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
 
 출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
+
+---
+
+### [차승원, '검버섯 폈다'는 박명수 민낯 지적 "얼굴 왜 그래?"](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmV2TW1vRlpHcF9JM3loWlMwcWxPZXFDT0pDZlVkVEU2bVNjY1dxRFczeUZCbktMaFAzcE5EeWRkZ2ZNZXNEZzd2TXVDQU5HRjRnYlkxeExVaF9ZNFZEMUVyZzUwRTN0dTlMQ2ZWR0Z1OElZMEtNNUhJMWpDWkVLd3lnVlA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmV2TW1vRlpHcF9JM3loWlMwcWxPZXFDT0pDZlVkVEU2bVNjY1dxRFczeUZCbktMaFAzcE5EeWRkZ2ZNZXNEZzd2TXVDQU5HRjRnYlkxeExVaF9ZNFZEMUVyZzUwRTN0dTlMQ2ZWR0Z1OElZMEtNNUhJMWpDWkVLd3lnVlA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etizolam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/etizolam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Etizolam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Etizolam 관련 뉴스는 무엇인가요?">
-<strong>Etizolam</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Etizolam</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/etizolam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (34건)
+
+### [건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">우울장애</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+
+---
 
 ### [품절 겪던 '토파맥스' 얀센으로 판권 이관…수급 불안 이어지나](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
 
@@ -42,6 +52,36 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+---
+
+### [반려견과 깊은 유대감, 우울·불안 관련 혈액 지표 낮았다 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
+
+---
+
+### [뇌파·맥파로 우울증·공황장애 구분한다... AI 분류 정확도 74.9%](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYjlyNmx4dHBFSTdKX1h6QXV0blFqRGtMZ3pIWE9YVlczLUpCTVBHdlRoS1pWMWRtV2NGQ21MYkM2UUhtZHk2eWpWeFF2cERINHRGNW0tR0Z6YzI0OFdIQTdDV0wxSlNj?oc=5)
+
+2026-12-10 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYjlyNmx4dHBFSTdKX1h6QXV0blFqRGtMZ3pIWE9YVlczLUpCTVBHdlRoS1pWMWRtV2NGQ21MYkM2UUhtZHk2eWpWeFF2cERINHRGNW0tR0Z6YzI0OFdIQTdDV0wxSlNj?oc=5)
+
+---
+
+### [설문만으론 놓치는 우울증 환자⋯뇌파·맥파 5분 검사 더했더니](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
 
 ---
 
@@ -185,6 +225,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
+
+---
+
 ### [BrainsWay, PTSD 증상 동반 우울증 치료에 Deep TMS FDA 허가 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMk4tc1EzQzlSZ1Y5ZnBqU2w1MEJyNGxtWWl4bjZpR3N0X09pcm9laHBJbXIwdS11aEFvd19COUo0S0VlMWtqSmZCazJHMUUxa0N5VU1TdW5TemNDaVJ5Q2xuNmNBTFBIZDNucW9QN1Q?oc=5)
 
 2026-12-07 <span class="news-indication-tag">우울증</span>
@@ -202,6 +252,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
+
+---
+
+### [노대영 일산백병원 교수, ‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
 
 ---
 

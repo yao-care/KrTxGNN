@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ifosfamide 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Ifosfamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Ifosfamide 관련 뉴스는 무엇인가요?">
-<strong>Ifosfamide</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ifosfamide</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/ifosfamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (4건)
+
+### [BMS, 美 할리아 2.6조원에 인수…저위험 골수형성이상증후군 후보약 확보](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TQzBEckpLWWVfTzlvNUJRYkhyaXZ6YXVaTlRIeGZOLTdoMUNLRERKYzh3X2JRbERTLW9xdGdSSU1qVUtuUjZ5ZlNqdC1YNm5DLWhGajNjajFLUC0xc3BxTUFrOW93eWY1MFFEVdIBcEFVX3lxTFBVVm01MzhhME5NZ0Rsd3FzaDRKTm0ybUQ3ZmZqamhtckR6U19PQ2pEbW10Rk1JeDV3M180MGVZdnNOT2dIWl9JVi1hR3hiUnhpVzUwQVF6LWh4YzlReVVObVdFMFRpSUo0M1QxUkdYTFE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">골수형성이상증후군</span>
+
+<span class="news-basis">연결 근거: “골수형성이상증후군” → 예측 적응증 ‘골수이형성증후군 (myelodysplastic syndrome)’ (L5)</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TQzBEckpLWWVfTzlvNUJRYkhyaXZ6YXVaTlRIeGZOLTdoMUNLRERKYzh3X2JRbERTLW9xdGdSSU1qVUtuUjZ5ZlNqdC1YNm5DLWhGajNjajFLUC0xc3BxTUFrOW93eWY1MFFEVdIBcEFVX3lxTFBVVm01MzhhME5NZ0Rsd3FzaDRKTm0ybUQ3ZmZqamhtckR6U19PQ2pEbW10Rk1JeDV3M180MGVZdnNOT2dIWl9JVi1hR3hiUnhpVzUwQVF6LWh4YzlReVVObVdFMFRpSUo0M1QxUkdYTFE?oc=5)
+
+---
+
+### [[기획, 젊은 암환자③] 젊은 골수형성이상증후군 환자, 고령보다 여성 비율 높아](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RjQ3ZTNkdjVvMmZZUldQWG05d1RLdldaTW9UdTNrcXczakhXVGFwRVBoZ2RvUExPbEYyenMtM1NZVV9tTjE1Z0g2bV9YS3U2TDRLZElB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span> <span class="news-indication-tag">골수형성이상증후군</span>
+
+<span class="news-basis">연결 근거: “골수형성이상증후군” → 예측 적응증 ‘골수이형성증후군 (myelodysplastic syndrome)’ (L5)</span>
+
+출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RjQ3ZTNkdjVvMmZZUldQWG05d1RLdldaTW9UdTNrcXczakhXVGFwRVBoZ2RvUExPbEYyenMtM1NZVV9tTjE1Z0g2bV9YS3U2TDRLZElB?oc=5)
+
+---
 
 ### [발견 어렵고 재발 잦은 난소암…'엘라히어', 치료의 벽을 허물다[약전약후]](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSTURJNFJSVzJsTDJKaDNITjMySUFjRDVPSFpiQVdpUWo4QmhDUTd3aU0xTXdIbnZYYmJJWlpKQnhyWl8xNUNYRWhDZEZ5WjRzcEg1RDhfa2xnd2llc0ItQg?oc=5)
 

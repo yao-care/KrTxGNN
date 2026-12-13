@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cyclosporine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Cyclosporine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Cyclosporine 관련 뉴스는 무엇인가요?">
-<strong>Cyclosporine</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Cyclosporine</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [5분 만에 풀렸다고? 시한폭탄 터집니다](https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yZEstQU01eW1faDF0MHFoakwyaHplLWRKOTBJckJtZm9SanBJN29GUUVPMUhMV1BNeDF3SmRNS0JOU01zU1RRQTJR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">뇌동맥류</span>
+
+<span class="news-basis">연결 근거: “뇌동맥류” → 예측 적응증 ‘brain aneurysm’ (L5)</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yZEstQU01eW1faDF0MHFoakwyaHplLWRKOTBJckJtZm9SanBJN29GUUVPMUhMV1BNeDF3SmRNS0JOU01zU1RRQTJR?oc=5)
+
+---
 
 ### [예고 없는 ‘뇌동맥류 파열’…진화하는 치료, 달라지는 전략](https://news.google.com/rss/articles/CBMia0FVX3lxTE55NzFnS2oxd05PZHJYa1htcThKUUtaeWJqb2tNbmFWcXlCT3ZBN0JxZllJcTdJb0h6S3pHT0VSaG9KVEhRMU5MMXdYUUJvNXBBSFRWTVNqMmN2WXBHcXBucjdTdUtRVXhxQzJJ?oc=5)
 

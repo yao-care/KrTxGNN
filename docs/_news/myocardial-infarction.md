@@ -3,9 +3,9 @@ layout: default
 title: "심근경색 (myocardial infarction) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 11개."
+description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 19건, 관련 의약품 11개."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 심근경색 (myocardial infarction) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="심근경색 (myocardial infarction) 관련 뉴스는 무엇인가요?">
-<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 11개입니다.
+<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,21 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
 
 ### [늙으면 피도 늙는다⋯혈액암·심근경색 부르는 ‘혈액 변이’ 정체](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
 
 2026-12-11
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
+
+---
+
+### [“협심증·심근경색 주의” 커피, 하루에 네 잔 마시면 위험](https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcXVsTnJNd3ZsTllLYVdaVmNYNEVxelJmR2pOcGF1RjZuYkpESzdxRThQb0M1bDFzOXkwX1NsTU9xbEtIS1lFZVJzc2s5LUc2cUFIVTFiQS1qTk1fa1dPYzVQODd0MmlFenhlbVpaekJ1QWVoQU02ZDkweVlPQ0U?oc=5)
+
+2026-12-08
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcXVsTnJNd3ZsTllLYVdaVmNYNEVxelJmR2pOcGF1RjZuYkpESzdxRThQb0M1bDFzOXkwX1NsTU9xbEtIS1lFZVJzc2s5LUc2cUFIVTFiQS1qTk1fa1dPYzVQODd0MmlFenhlbVpaekJ1QWVoQU02ZDkweVlPQ0U?oc=5)
 
 ---
 

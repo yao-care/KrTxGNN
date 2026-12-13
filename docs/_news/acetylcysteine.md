@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetylcysteine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Acetylcysteine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Acetylcysteine 관련 뉴스는 무엇인가요?">
-<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-12
 <li>혈전성 질환 (thrombotic disease)</li>
 <li>closed-angle glaucoma</li>
 <li>비강 질환 (nasal cavity disease)</li>
-<li>dry eye syndrome</li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 안구건조증</span></li>
 <li>인두염 (pharyngitis)</li>
 <li>급성 후두인두염 (acute laryngopharyngitis)</li>
 <li>tracheal disease</li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
 
 ### [정량 흡입기 장치 시장 2035년 전망: 천식·만성 폐쇄성 폐질환 부담이 성장 뒷받침 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
 
@@ -161,6 +161,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
+
+---
+
+### [한미약품 '아이커비스' 후발약 허가…안구건조증 시장 선점](https://news.google.com/rss/articles/CBMic0FVX3lxTE85bkVGNXlZZC1NME5LX3ZueV9YcDZHS21Ob09LdXpwMklmWlAzZjF6TTRWSUZ2Y0laamZiREJneGJ4WTZ3UlVnYjRRcGtBT2IzZHMteTJOcTQ0VFBTamY3M082a3lXX0ZnTzZYU1h4M1VGZ0k?oc=5)
+
+2026-12-06 <span class="news-indication-tag">안구건조증</span>
+
+<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE85bkVGNXlZZC1NME5LX3ZueV9YcDZHS21Ob09LdXpwMklmWlAzZjF6TTRWSUZ2Y0laamZiREJneGJ4WTZ3UlVnYjRRcGtBT2IzZHMteTJOcTQ0VFBTamY3M082a3lXX0ZnTzZYU1h4M1VGZ0k?oc=5)
 
 ---
 

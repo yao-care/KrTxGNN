@@ -35,6 +35,26 @@ last_modified_at: 2026-12-13
 
 ## 관련 뉴스 (50건)
 
+### [비만치료제가 오십견 치료에도?... 동물실험서 어깨 관절 운동 개선](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pMVJSZFljSHVPWGZCRXpybXpTODI4VThQQjBTYk1IYTdJanBYVGhsTDZKZXY4ZVZjZE8xUFgxQUFXQUZHVk9abHpfdVBNUVJZQnlQbVI1SWRvRFBZRUo5SmRRLTJtOEZMcWdlc0Vn0gFzQVVfeXFMUFYwbEFJcUhfTU5hMHl6cGI3YmhZQllxemlCQWJwRlk3aEdQWm9qSXAzcjFwczBlaTZNQzJsRnRLUzZGMzFOUWZsLXdZQ2Mxc09jeEFucUhGbWhJZDRBZ3RwWGdIaGpHLUwwclIycVhac3Vobw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pMVJSZFljSHVPWGZCRXpybXpTODI4VThQQjBTYk1IYTdJanBYVGhsTDZKZXY4ZVZjZE8xUFgxQUFXQUZHVk9abHpfdVBNUVJZQnlQbVI1SWRvRFBZRUo5SmRRLTJtOEZMcWdlc0Vn0gFzQVVfeXFMUFYwbEFJcUhfTU5hMHl6cGI3YmhZQllxemlCQWJwRlk3aEdQWm9qSXAzcjFwczBlaTZNQzJsRnRLUzZGMzFOUWZsLXdZQ2Mxc09jeEFucUhGbWhJZDRBZ3RwWGdIaGpHLUwwclIycVhac3Vobw?oc=5)
+
+---
+
+### [당뇨약 복용 6개월 내 인슐린 전환…췌장암 위험 26.5배 높았다](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
+
+---
+
 ### [노보의 비만·당뇨약 위고비·오젬픽 성분, 코로나19 후유증 치료 길 열까](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
 
 2026-12-12 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">코로나19 후유증</span>
@@ -42,16 +62,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
-
----
-
-### [당뇨약 먹다 6개월 안에 인슐린…췌장암 위험 26.5배](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
-
-2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
 
 ---
 
@@ -305,6 +315,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [“혈당 폭등하고, 염증 퍼질라”… 내과 의사가 경고한 ‘빨간 소스’](https://news.google.com/rss/articles/CBMif0FVX3lxTFBuNzA1bm10U0hfZ3BWeTZldmotRF9ia0pjYnZaZzZYRm5ORlpQYkNWaWxFeDJrNHVJaVRrUld0OC0wSzRIS0RCSEJRSUZ5aTVqN3daQUZhSXZJbTBoTkFPUGJXUUExajk3YXlycTAzUF9xZENINll3WktUcUp6TUU?oc=5)
+
+2026-12-06 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBuNzA1bm10U0hfZ3BWeTZldmotRF9ia0pjYnZaZzZYRm5ORlpQYkNWaWxFeDJrNHVJaVRrUld0OC0wSzRIS0RCSEJRSUZ5aTVqN3daQUZhSXZJbTBoTkFPUGJXUUExajk3YXlycTAzUF9xZENINll3WktUcUp6TUU?oc=5)
+
+---
+
 ### [당뇨병 환자, 이유 없이 살 빠지면 위·대장 내시경 검사를](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtNEY0YzZfcU52S3RaazRNVlpibUxsdkQ3cnlJOHFaYV8yb0puZE1RRlcxcFlqaEVjbVktLTBMMG8ycU5DVUt1R2d2azdtX3FxeEhZM1dn?oc=5)
 
 2026-12-06 <span class="news-indication-tag">당뇨병</span>
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hSlUyM2RsYUs3ckxDWHJQaEVOZHl2d2FKZDJfVVB6eVVsZWpGQXhkUmxCdmJqVjgyOTBFTUtkcE5HUmk5alVaRVljMVBxbGJuSFhlYnBYSllBSGfSAWBBVV95cUxNelJzWkdxT2FLM3BrSUgtOHdDSVA1OGhEWGc2U1JUa3hkMk9UTzhQY04tR25NQzZobTRwb19OQ1YtSTNHU0l3WXhJYmxDenJzeUF6b2NEMVY2RnNTWmFPblY?oc=5)
-
----
-
-### [디지털 경보 시스템, 중증 정신질환 환자 혈당 이상 조기 발견에 도움](https://news.google.com/rss/articles/CBMibEFVX3lxTE96LUlKaE0xMzRpZGh3cmtRNnVqT05EVThmMlF6ZFNCMEVjaWlELWpEUTV4VWJnSDVoSGV3c1EyOF9Ud0kzNmR5RWZ2ajhxZ0dUTnh3V01ocFlxUTl4UHdETTYtZkQxU3lhY0hXLQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE96LUlKaE0xMzRpZGh3cmtRNnVqT05EVThmMlF6ZFNCMEVjaWlELWpEUTV4VWJnSDVoSGV3c1EyOF9Ud0kzNmR5RWZ2ajhxZ0dUTnh3V01ocFlxUTl4UHdETTYtZkQxU3lhY0hXLQ?oc=5)
-
----
-
-### [희귀·난치질환자 136만명 의료비 부담 준다···중증당뇨·혈우병 등 지원](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTjg1Yk1fZndJWEs4bmc2UUtKRDBOS2pTa1JpVkNqZ0NzeDQwV1B6S1p4UmxOckJMeWVCNHVqV1VHUS12aHFwWTgzWC1ZMTVZZ0FZNTlaUUtIQVF6UnVCZW13WEVOLUFLbFE5U0pMSG_SAXRBVV95cUxPdVF2cFhxbXdnOEhqZDFKQTE0YmVTMFNnTW4za2M0WmhiSW9EQ0RMUDRkcmdjLTZ0TVUwWnFhTXJWVnRsUTkxd1l1OEhEcHZ0b3Z3c2R0dzEwX1kwblUzNS1FVVU5VEgwdG9EdExwSWxjLTJMZQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">혈우병</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [이뉴스투데이](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTjg1Yk1fZndJWEs4bmc2UUtKRDBOS2pTa1JpVkNqZ0NzeDQwV1B6S1p4UmxOckJMeWVCNHVqV1VHUS12aHFwWTgzWC1ZMTVZZ0FZNTlaUUtIQVF6UnVCZW13WEVOLUFLbFE5U0pMSG_SAXRBVV95cUxPdVF2cFhxbXdnOEhqZDFKQTE0YmVTMFNnTW4za2M0WmhiSW9EQ0RMUDRkcmdjLTZ0TVUwWnFhTXJWVnRsUTkxd1l1OEhEcHZ0b3Z3c2R0dzEwX1kwblUzNS1FVVU5VEgwdG9EdExwSWxjLTJMZQ?oc=5)
 
 ---
 

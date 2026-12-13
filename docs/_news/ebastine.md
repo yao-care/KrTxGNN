@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ebastine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Ebastine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Ebastine 관련 뉴스는 무엇인가요?">
-<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (17건)
 
 ### [소아 아토피 피부염 관리를 지원하는 솔루션에 대한 접근성 향상.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
 
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+---
+
+### [카디오 다이어그노스틱스, 비폐색성 관상동맥질환 감지 데이터 공개…FDA 혁신의료기기 지정 신청 계획](https://news.google.com/rss/articles/CBMic0FVX3lxTE1fbDVya3NvTm5NVzVqWmtsYWhsazBBOGhOTFJPT01tZEhOMjdINDBVZ19xWHJtUHZNVTNQbHNPZk9MSGxjd3JkbkJiN3lwTVo4MkluV1Y5a2liejk5U2prYjNNbWlsNG5wS1ZiTkxyYmdQTmc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">관상동맥질환</span>
+
+<span class="news-basis">연결 근거: “관상동맥질환” → 예측 적응증 ‘관상동맥질환 (coronary artery disease)’ (L5)</span>
+
+출처: [데이터투자](https://news.google.com/rss/articles/CBMic0FVX3lxTE1fbDVya3NvTm5NVzVqWmtsYWhsazBBOGhOTFJPT01tZEhOMjdINDBVZ19xWHJtUHZNVTNQbHNPZk9MSGxjd3JkbkJiN3lwTVo4MkluV1Y5a2liejk5U2prYjNNbWlsNG5wS1ZiTkxyYmdQTmc?oc=5)
 
 ---
 
@@ -56,6 +66,26 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [“커피 하루 3잔 넘기면 심장에 해로울까?”… 관상동맥질환 위험 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTFBMVDV4WW5mWS1ybUhaRXhaOW1FZXFUOVNSQWZXTk5XZGw2NDdIblh6N2k4Q3pIQk5JNXdZOVo0ZTZvTjEzWHZIY0dvdmNFdVRLVkFZNExsRVM1RDRsQXJwVHFmZEFlQkpZNGc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">관상동맥질환</span>
+
+<span class="news-basis">연결 근거: “관상동맥질환” → 예측 적응증 ‘관상동맥질환 (coronary artery disease)’ (L5)</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBMVDV4WW5mWS1ybUhaRXhaOW1FZXFUOVNSQWZXTk5XZGw2NDdIblh6N2k4Q3pIQk5JNXdZOVo0ZTZvTjEzWHZIY0dvdmNFdVRLVkFZNExsRVM1RDRsQXJwVHFmZEFlQkpZNGc?oc=5)
+
+---
+
+### [커피 하루 3잔 넘게 마시면 관상동맥질환 위험 커진다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tSlBpQjVjZ0VFZmxyWXhIQjg2c3V0LS1SLUtqSlZsd25VN3Awc0hrZGJDNUVZN3BYSjhEZVBDTU9Ib2E4QU11XzMza2pJX3gtTEhyZURzdkvSAVRBVV95cUxPeGxfclpkUG1xVFRnNzNzZGRRRlEwaWI0ZnhZUEJSblZQNXlIVVB1VlZlaVVVUzdXcFBGbGRtU1Z2NzA4OVZLTUYzLVV1RGJlVjBGX3o?oc=5)
+
+2026-12-09 <span class="news-indication-tag">관상동맥질환</span>
+
+<span class="news-basis">연결 근거: “관상동맥질환” → 예측 적응증 ‘관상동맥질환 (coronary artery disease)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tSlBpQjVjZ0VFZmxyWXhIQjg2c3V0LS1SLUtqSlZsd25VN3Awc0hrZGJDNUVZN3BYSjhEZVBDTU9Ib2E4QU11XzMza2pJX3gtTEhyZURzdkvSAVRBVV95cUxPeGxfclpkUG1xVFRnNzNzZGRRRlEwaWI0ZnhZUEJSblZQNXlIVVB1VlZlaVVVUzdXcFBGbGRtU1Z2NzA4OVZLTUYzLVV1RGJlVjBGX3o?oc=5)
+
+---
+
 ### [술 안 마셨는데 붉은 얼굴… 겨울에 심해지는 ‘주사 피부염’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
 
 2026-12-07 <span class="news-indication-tag">피부염</span>
@@ -63,6 +93,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [쿠키메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
+
+---
+
+### [커피 하루 3잔 넘으면 관상동맥질환 고위험 가능성 상승 : 건강](https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wT0RWa2JqdmFQZ3J4U25RQThHZEZDZ2h4S1B0WmJXb215WFBBWlBVNUJ6VE1ST0JveGhvbDFvbHFNYVFYaHJsNzhfOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">관상동맥질환</span>
+
+<span class="news-basis">연결 근거: “관상동맥질환” → 예측 적응증 ‘관상동맥질환 (coronary artery disease)’ (L5)</span>
+
+출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wT0RWa2JqdmFQZ3J4U25RQThHZEZDZ2h4S1B0WmJXb215WFBBWlBVNUJ6VE1ST0JveGhvbDFvbHFNYVFYaHJsNzhfOA?oc=5)
 
 ---
 

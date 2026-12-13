@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Hydroxyurea 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Hydroxyurea 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Hydroxyurea 관련 뉴스는 무엇인가요?">
-<strong>Hydroxyurea</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Hydroxyurea</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [만성골수성백혈병 약물 내성 해법, 투여 순서 바꿨더니 치료 길 열렸다](https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2VmbVo3b2JoUm5wSXdlcUwtakZVQ0VpdzY2bnN2MnBqZ3JXYmVKZGZlSmN4RmhtdUl0VmRPdm1WcV9MLTFianJQa2V1TU9GYjFEYlYzVG16WkxjaGxsV29UQVVwQzZUdTg5WTZyY2dOTExwUmZmWkM5cXQ0QlJQMjFDZDQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 기존 적응증</span>
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2VmbVo3b2JoUm5wSXdlcUwtakZVQ0VpdzY2bnN2MnBqZ3JXYmVKZGZlSmN4RmhtdUl0VmRPdm1WcV9MLTFianJQa2V1TU9GYjFEYlYzVG16WkxjaGxsV29UQVVwQzZUdTg5WTZyY2dOTExwUmZmWkM5cXQ0QlJQMjFDZDQ?oc=5)
+
+---
 
 ### [발견 어렵고 재발 잦은 난소암…'엘라히어', 치료의 벽을 허물다[약전약후]](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSTURJNFJSVzJsTDJKaDNITjMySUFjRDVPSFpiQVdpUWo4QmhDUTd3aU0xTXdIbnZYYmJJWlpKQnhyWl8xNUNYRWhDZEZ5WjRzcEg1RDhfa2xnd2llc0ItQg?oc=5)
 

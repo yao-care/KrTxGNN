@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cycloserine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Cycloserine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Cycloserine 관련 뉴스는 무엇인가요?">
-<strong>Cycloserine</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Cycloserine</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
 
 ### [시에라피부과의원, 개원…리프팅·여드름 진료 체계 구축](https://news.google.com/rss/articles/CBMib0FVX3lxTE82QTdUMjRCUm1lQjBsdEZnUlRyR3hQYVBnTjJjZDNiNmFIS2FNeTNkdllVX0FLRVRObmt5MHh0UkJUY24xaFFVYmlPYVotZDR5UlJCSlpFbnNkZXkyUVA5SmdTQTdQUmpMaTV2VlRJTQ?oc=5)
 
@@ -68,6 +68,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
 
 출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XejF4OXlDWHNjeFJrbjNZcDVYVWM3d1Q2b1dtbkNzbEJkbUdzV0VpX3hZQVNwTkk4eFNYNUdFNTZRYktJcnIyZW9DanNfaVBxUDl2WjRENWxzOEZMdFJjOE9KdmktR0lVeUEzcHNFMA?oc=5)
+
+---
+
+### [변비와 설사 모두 과민대장증후군이다! 장이 과민해지는 원인이 떨어진 소화력!?](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvS3M2UldNWE1zTk1RVXp2TmtFT205THQyZ1dZWDBEWDZZODlHMG95Sm03N1BTZ0ZuZXZ5SXlIWGlYbkVUaXRSYjZoM0xRcE9RUUEtWFFUVU90b0lWbTlV?oc=5)
+
+2026-12-08 <span class="news-indication-tag">과민대장증후군</span>
+
+<span class="news-basis">연결 근거: “과민대장증후군” → 예측 적응증 ‘과민성 장 증후군 (irritable bowel syndrome)’ (L5)</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvS3M2UldNWE1zTk1RVXp2TmtFT205THQyZ1dZWDBEWDZZODlHMG95Sm03N1BTZ0ZuZXZ5SXlIWGlYbkVUaXRSYjZoM0xRcE9RUUEtWFFUVU90b0lWbTlV?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTE1YMFdES2lhWFFBNkd1b0JmUjhqMlpNdHl2Q09SdUpiWDU3QkQ0OEZGelVIc3BHNUxfRWVoblpYOVdRM3RzSTk2cDRzRkJEZ0NSTWFybk5IT2YwZllyMXpTY2t6eE91N2Q1ZFBhYTZBTQ?oc=5)
 
 ---
 

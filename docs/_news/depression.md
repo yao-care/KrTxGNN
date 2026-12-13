@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "우울증 (depression) 관련 뉴스"
+title: "우울장애 (depression) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "우울증 (depression) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 7개."
+description: "우울장애 (depression) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
-# 우울증 (depression) 관련 뉴스
+# 우울장애 (depression) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="우울증 (depression) 관련 뉴스는 무엇인가요?">
-<strong>우울증 (depression)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 7개입니다.
+<p class="key-answer" data-question="우울장애 (depression) 관련 뉴스는 무엇인가요?">
+<strong>우울장애 (depression)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘우울증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘우울장애’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -43,7 +43,31 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (24건)
+
+### [건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+
+2026-12-12
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+
+---
+
+### [뇌파·맥파로 우울증·공황장애 구분한다... AI 분류 정확도 74.9%](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYjlyNmx4dHBFSTdKX1h6QXV0blFqRGtMZ3pIWE9YVlczLUpCTVBHdlRoS1pWMWRtV2NGQ21MYkM2UUhtZHk2eWpWeFF2cERINHRGNW0tR0Z6YzI0OFdIQTdDV0wxSlNj?oc=5)
+
+2026-12-10
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYjlyNmx4dHBFSTdKX1h6QXV0blFqRGtMZ3pIWE9YVlczLUpCTVBHdlRoS1pWMWRtV2NGQ21MYkM2UUhtZHk2eWpWeFF2cERINHRGNW0tR0Z6YzI0OFdIQTdDV0wxSlNj?oc=5)
+
+---
+
+### [설문만으론 놓치는 우울증 환자⋯뇌파·맥파 5분 검사 더했더니](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
+
+2026-12-10
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
+
+---
 
 ### [우울증 치료받는 여성, 임신하기 더 어려울까…난임환자 1만3101명 분석](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ck1FOEtyZ0xtbEtzSWMyb2VZQ054VFVDLVNoUC03R0t1cG16NlRmZHBiVDNSSWZ5T3VsVnVZWlNabGZpUE1iaFc1RVprRlBRUC1kUlFRYm41ay0yT2QtN3hndlQ?oc=5)
 

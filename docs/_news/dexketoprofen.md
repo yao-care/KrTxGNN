@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexketoprofen 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Dexketoprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Dexketoprofen 관련 뉴스는 무엇인가요?">
-<strong>Dexketoprofen</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexketoprofen</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
 
 ### [[COMEUP 2026 Booth Tour] 태국 스마일 마이그레인, 편두통 환자 위한 무료 관리 앱 소개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [에이빙](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
+
+---
+
+### [겨울철 러닝, 아킬레스건염과 발목 염좌는 어떻게 다를까](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TOGlxcmhSNENieE5SYURtcVBROVRwdy0yaEhWRGhkclR2OGpSenpMNHBUbnBuX0tUWDdjX1YyU3JLRHFFaXhEcUlsdkNCOEk0cFlsbDJlallnVEdocWxXMlNVNDk4UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건염</span>
+
+<span class="news-basis">연결 근거: “건염” → 예측 적응증 ‘건염 (tendinitis)’ (L5)</span>
+
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TOGlxcmhSNENieE5SYURtcVBROVRwdy0yaEhWRGhkclR2OGpSenpMNHBUbnBuX0tUWDdjX1YyU3JLRHFFaXhEcUlsdkNCOEk0cFlsbDJlallnVEdocWxXMlNVNDk4UQ?oc=5)
 
 ---
 

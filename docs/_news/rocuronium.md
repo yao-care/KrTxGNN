@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rocuronium 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/rocuronium/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Rocuronium 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Rocuronium 관련 뉴스는 무엇인가요?">
-<strong>Rocuronium</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Rocuronium</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/rocuronium/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
 
 ### [[COMEUP 2026 Booth Tour] 태국 스마일 마이그레인, 편두통 환자 위한 무료 관리 앱 소개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
 
@@ -130,6 +130,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE92eGo1QUl2WVY4a3BiTU0taHZ6TVltdjc4eXE1QTB4cllUM0sxbzJSeXZWdExFVFFTdDJQdFlzSVU0OFY0WVU0bG9OZGtXT2lwTU52RzQwYW9GRHZ2ZUFnNU1VMW1YM0M3S1B3?oc=5)
+
+---
+
+### [변비와 설사 모두 과민대장증후군이다! 장이 과민해지는 원인이 떨어진 소화력!?](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvS3M2UldNWE1zTk1RVXp2TmtFT205THQyZ1dZWDBEWDZZODlHMG95Sm03N1BTZ0ZuZXZ5SXlIWGlYbkVUaXRSYjZoM0xRcE9RUUEtWFFUVU90b0lWbTlV?oc=5)
+
+2026-12-08 <span class="news-indication-tag">과민대장증후군</span>
+
+<span class="news-basis">연결 근거: “과민대장증후군” → 예측 적응증 ‘과민성 장 증후군 (irritable bowel syndrome)’ (L5)</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvS3M2UldNWE1zTk1RVXp2TmtFT205THQyZ1dZWDBEWDZZODlHMG95Sm03N1BTZ0ZuZXZ5SXlIWGlYbkVUaXRSYjZoM0xRcE9RUUEtWFFUVU90b0lWbTlV?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTE1YMFdES2lhWFFBNkd1b0JmUjhqMlpNdHl2Q09SdUpiWDU3QkQ0OEZGelVIc3BHNUxfRWVoblpYOVdRM3RzSTk2cDRzRkJEZ0NSTWFybk5IT2YwZllyMXpTY2t6eE91N2Q1ZFBhYTZBTQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "후천성면역결핍증 (aids) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "후천성면역결핍증 (aids) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 4개."
+description: "후천성면역결핍증 (aids) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 4개."
 permalink: /news/aids/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # 후천성면역결핍증 (aids) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="후천성면역결핍증 (aids) 관련 뉴스는 무엇인가요?">
-<strong>후천성면역결핍증 (aids)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 4개입니다.
+<strong>후천성면역결핍증 (aids)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [구리시, 구리전통시장에서 겨울철 감염병·에이즈 예방 홍보 > 뉴스](https://news.google.com/rss/articles/CBMiREFVX3lxTE9SbklRdi1NdkRnSEQ4MHRURWViaWgySjl1X0ZwQ0hiREMxYUtDUndocE1OSUttMzJQei12S19oODlOTjR4?oc=5)
+
+2026-12-13
+
+출처: [더코리아](https://news.google.com/rss/articles/CBMiREFVX3lxTE9SbklRdi1NdkRnSEQ4MHRURWViaWgySjl1X0ZwQ0hiREMxYUtDUndocE1OSUttMzJQei12S19oODlOTjR4?oc=5)
+
+---
 
 ### [에이즈 명칭 변경 반대](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05dmpPOGx2dEJTYlNIclVpWmlfUmk3clJfZUVaOE9UYnRfNGpiYTBHckNMaVJmbUFSb1VxN19KWG9NQW5SSUtPc2R3R296MEswdGNacjRwZmJuUlVLTFIycDVWQ2V3NzQ?oc=5)
 

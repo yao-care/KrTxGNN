@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluoxetine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Fluoxetine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Fluoxetine 관련 뉴스는 무엇인가요?">
-<strong>Fluoxetine</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Fluoxetine</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,124 @@ last_modified_at: 2026-12-10
 <li>schizoid personality disorder</li>
 <li>영아 양성 발작성 사경 (benign paroxysmal torticollis of infancy)</li>
 <li>조증 양극성장애 (manic bipolar affective disorder)</li>
-<li>phobic disorder</li>
+<li class="indication-matched">phobic disorder<span class="indication-tag">📰 공포증</span></li>
 <li>Ohdo 증후군 및 변이형 (Ohdo syndrome and variants)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (32건)
+
+### [김우빈, 배우 생활 어떻게 했나 "주목 공포증 있어…촬영 중 보지 말아달라고" (혤's club)](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZTFRIaGk5Q3FhbF92RFg5c1NYbzVFYzlIc3NhQ3FMQlZkd2FuSUE1X0daVzhucVNnVEM2TmdaNC1jYWJJZEFSY01Ob1lzYmxpb0ZaNQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [엑스포츠뉴스](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZTFRIaGk5Q3FhbF92RFg5c1NYbzVFYzlIc3NhQ3FMQlZkd2FuSUE1X0daVzhucVNnVEM2TmdaNC1jYWJJZEFSY01Ob1lzYmxpb0ZaNQ?oc=5)
+
+---
+
+### [건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">우울장애</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+
+---
+
+### [김우빈, 야구 감독 역할인데 “주목공포증, 시구는 내 인생에 없다”(혤s club)](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5QkYzTFVPekZvNU1ReXo2NTEzVXZuZWh1QXN2RFBmclVmZTg2X2hVMUxnN1dodjNfT2ZmZDRfWDZoNHFjQ2FnYmlibFBnczdOVnlHZnJiX1JCeGpKellxbUpXd05UaEpl?oc=5)
+
+2026-12-12 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5QkYzTFVPekZvNU1ReXo2NTEzVXZuZWh1QXN2RFBmclVmZTg2X2hVMUxnN1dodjNfT2ZmZDRfWDZoNHFjQ2FnYmlibFBnczdOVnlHZnJiX1JCeGpKellxbUpXd05UaEpl?oc=5)
+
+---
+
+### [김우빈, 뜻밖의 '주목 공포증' 고백…"두려움 몰려 올 때 있다"](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlNJb2NnV0x5LTluWUd5MDlxSTJNUFVYUzNwdG9ZRWxyTldIT3poS2tpYVdTYnFZbUd5WmhsYmNTM2RMUGtIM0JaaC1fSHptcWxDMDBYeGtxR0o0WnFiZ3pkVFRROWJTVk84c1ZzOEZIWjhEb2w0V3BoWkp0RWNNUl9tYlQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlNJb2NnV0x5LTluWUd5MDlxSTJNUFVYUzNwdG9ZRWxyTldIT3poS2tpYVdTYnFZbUd5WmhsYmNTM2RMUGtIM0JaaC1fSHptcWxDMDBYeGtxR0o0WnFiZ3pkVFRROWJTVk84c1ZzOEZIWjhEb2w0V3BoWkp0RWNNUl9tYlQ?oc=5)
+
+---
+
+### [주목공포증 고백한 김우빈 "팬미팅 해도 시구는 못해"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vcTlmM0NQYmRKbzRoc3ZJT25wSlJGUUlKZU11aUFNQk91Q1o0YXk0NTNYMVNRZWh0ekVXZUtjMjFMMjRiN1dIVXBYU0lUTDFnbk92ZDBYcHZXU29rcHhJWdIBeEFVX3lxTE9ENTNmMVJqT1ZQUllpd2U3cjJ6VmJXOVBubElxZEZkd2VaWW9FMVdqb016OWdSMUNsUVZVUk5qM00zbVZjMGdzeVJGejZTbHBrWWtSNWF6SUl5NGtwZC1JeTBxejhhV2lqUm9Rc0lBZmJqQlVQNkRZVA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vcTlmM0NQYmRKbzRoc3ZJT25wSlJGUUlKZU11aUFNQk91Q1o0YXk0NTNYMVNRZWh0ekVXZUtjMjFMMjRiN1dIVXBYU0lUTDFnbk92ZDBYcHZXU29rcHhJWdIBeEFVX3lxTE9ENTNmMVJqT1ZQUllpd2U3cjJ6VmJXOVBubElxZEZkd2VaWW9FMVdqb016OWdSMUNsUVZVUk5qM00zbVZjMGdzeVJGejZTbHBrWWtSNWF6SUl5NGtwZC1JeTBxejhhV2lqUm9Rc0lBZmJqQlVQNkRZVA?oc=5)
+
+---
+
+### [“저 좀 보지 말아주세요”…김우빈·이종석도 고백한 ‘주목 공포증’](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5) · [헤럴드경제 미주판](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIc2hQT2VCTXBYLVdNSVlpOEliVEoydnRmdnpzajZwWlAtX0sydTNQYXk5TkRuN1hkeFRxZVJUelJBRzZxN3NtTVlTV0tXN2N6OElXaXB0SVdCdw?oc=5)
+
+---
+
+### ['주목 공포증' 있다는 김우빈, 팬미팅은 해도 시구는 "불가능하다"](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HbG5wVnFnTGFGVDQ2YkZra3k4UFh4U1BfRG1wY1phRDg0dE1raGFTNG5LbmM0d1ViUDBYWGJqMS1TdzgwdnExR2pCNW5hamtqWTg0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [네이트](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HbG5wVnFnTGFGVDQ2YkZra3k4UFh4U1BfRG1wY1phRDg0dE1raGFTNG5LbmM0d1ViUDBYWGJqMS1TdzgwdnExR2pCNW5hamtqWTg0?oc=5)
+
+---
+
+### [김우빈, ‘주목 공포증’ 고백..“촬영할 때? 스태프에 보지 말아달라고” (혜리)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01QlF5a1Vxd2lsZDFkWVV2N3ZOQm16MEVmTzdIeE1jMlpOYTBlZjhFSlowcFpMam5XZGJVQ29WX05kMTR4RXllR2h3SUdLS2RPdjB3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01QlF5a1Vxd2lsZDFkWVV2N3ZOQm16MEVmTzdIeE1jMlpOYTBlZjhFSlowcFpMam5XZGJVQ29WX05kMTR4RXllR2h3SUdLS2RPdjB3?oc=5) · [Chosunbiz](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUdzd0VUZ0U5MmNLcnZNVTdONHhnMTgxSFZoR0trUGdQZ3Zfb2ljRDBDRExtWkdmRkFrZk1veXY0RE93QnRndzRGU213ckxjWlRPdzBBcnNxb3FvdEVWMHY1T2l6VTRnSDgwNkhsR1NCWUMxYVRrTFVOa2h0UF9zdFl3dG41M1R5bW5kMmM0SFZSMFZrbVZ0SDNWTU9FU21VTjRsa0YzZ9IBpwFBVV95cUxOYUdzd0VUZ0U5MmNLcnZNVTdONHhnMTgxSFZoR0trUGdQZ3Zfb2ljRDBDRExtWkdmRkFrZk1veXY0RE93QnRndzRGU213ckxjWlRPdzBBcnNxb3FvdEVWMHY1T2l6VTRnSDgwNkhsR1NCWUMxYVRrTFVOa2h0UF9zdFl3dG41M1R5bW5kMmM0SFZSMFZrbVZ0SDNWTU9FU21VTjRsa0YzZw?oc=5)
+
+---
+
+### [김우빈, ‘주목 공포증’ 털어놨다… “야구장 시구는 인생에 없는 것”](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxdEJoZTlwVkxBR1BmOV85TGw3UzdQZm91U3JxRWd5R2ZqczU5blZUOExkWWk4S01aWmlqRGFJVlN3NVFRR1h5TXdDeWdaVzg5TEVaSU1zbHE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [스포츠서울](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxdEJoZTlwVkxBR1BmOV85TGw3UzdQZm91U3JxRWd5R2ZqczU5blZUOExkWWk4S01aWmlqRGFJVlN3NVFRR1h5TXdDeWdaVzg5TEVaSU1zbHE?oc=5)
+
+---
+
+### [뇌파·맥파로 우울증·공황장애 구분한다... AI 분류 정확도 74.9%](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYjlyNmx4dHBFSTdKX1h6QXV0blFqRGtMZ3pIWE9YVlczLUpCTVBHdlRoS1pWMWRtV2NGQ21MYkM2UUhtZHk2eWpWeFF2cERINHRGNW0tR0Z6YzI0OFdIQTdDV0wxSlNj?oc=5)
+
+2026-12-10 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYjlyNmx4dHBFSTdKX1h6QXV0blFqRGtMZ3pIWE9YVlczLUpCTVBHdlRoS1pWMWRtV2NGQ21MYkM2UUhtZHk2eWpWeFF2cERINHRGNW0tR0Z6YzI0OFdIQTdDV0wxSlNj?oc=5)
+
+---
+
+### [설문만으론 놓치는 우울증 환자⋯뇌파·맥파 5분 검사 더했더니](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
+
+---
 
 ### [우울증 치료받는 여성, 임신하기 더 어려울까…난임환자 1만3101명 분석](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ck1FOEtyZ0xtbEtzSWMyb2VZQ054VFVDLVNoUC03R0t1cG16NlRmZHBiVDNSSWZ5T3VsVnVZWlNabGZpUE1iaFc1RVprRlBRUC1kUlFRYm41ay0yT2QtN3hndlQ?oc=5)
 

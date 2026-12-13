@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pentamidine 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/pentamidine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Pentamidine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Pentamidine 관련 뉴스는 무엇인가요?">
-<strong>Pentamidine</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Pentamidine</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/pentamidine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [구리시, 구리전통시장에서 겨울철 감염병·에이즈 예방 홍보 > 뉴스](https://news.google.com/rss/articles/CBMiREFVX3lxTE9SbklRdi1NdkRnSEQ4MHRURWViaWgySjl1X0ZwQ0hiREMxYUtDUndocE1OSUttMzJQei12S19oODlOTjR4?oc=5)
+
+2026-12-13 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">연결 근거: “aids” → 기존 적응증</span>
+
+출처: [더코리아](https://news.google.com/rss/articles/CBMiREFVX3lxTE9SbklRdi1NdkRnSEQ4MHRURWViaWgySjl1X0ZwQ0hiREMxYUtDUndocE1OSUttMzJQei12S19oODlOTjR4?oc=5)
+
+---
 
 ### [에이즈 명칭 변경 반대](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05dmpPOGx2dEJTYlNIclVpWmlfUmk3clJfZUVaOE9UYnRfNGpiYTBHckNMaVJmbUFSb1VxN19KWG9NQW5SSUtPc2R3R296MEswdGNacjRwZmJuUlVLTFIycDVWQ2V3NzQ?oc=5)
 

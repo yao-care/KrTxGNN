@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Difluprednate 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Difluprednate 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Difluprednate 관련 뉴스는 무엇인가요?">
-<strong>Difluprednate</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Difluprednate</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (17건)
 
 ### [소아 아토피 피부염 관리를 지원하는 솔루션에 대한 접근성 향상.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
 
@@ -51,6 +51,26 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
+
+---
+
+### [차승원, "검버섯 폈다" 박명수 민낯 저격... 필사적 얼굴 사수](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLLWxQLWljblhXampWdTVLSUJmSWt4anpQdjEyUWFYR3AtREZCQzRWX25lQ2JUNl9NRkpodnJ1bEJnYVMyaTZ1YVNNcmVDQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
+
+출처: [인사이트](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLLWxQLWljblhXampWdTVLSUJmSWt4anpQdjEyUWFYR3AtREZCQzRWX25lQ2JUNl9NRkpodnJ1bEJnYVMyaTZ1YVNNcmVDQQ?oc=5)
+
+---
+
+### [차승원, '검버섯 폈다'는 박명수 민낯 지적 "얼굴 왜 그래?"](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmV2TW1vRlpHcF9JM3loWlMwcWxPZXFDT0pDZlVkVEU2bVNjY1dxRFczeUZCbktMaFAzcE5EeWRkZ2ZNZXNEZzd2TXVDQU5HRjRnYlkxeExVaF9ZNFZEMUVyZzUwRTN0dTlMQ2ZWR0Z1OElZMEtNNUhJMWpDWkVLd3lnVlA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmV2TW1vRlpHcF9JM3loWlMwcWxPZXFDT0pDZlVkVEU2bVNjY1dxRFczeUZCbktMaFAzcE5EeWRkZ2ZNZXNEZzd2TXVDQU5HRjRnYlkxeExVaF9ZNFZEMUVyZzUwRTN0dTlMQ2ZWR0Z1OElZMEtNNUhJMWpDWkVLd3lnVlA?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Glycerin 관련 뉴스는 무엇인가요?">
-<strong>Glycerin</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Glycerin</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/glycerin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (39건)
+## 관련 뉴스 (40건)
 
 ### [‘54세’ 이윤석, 충격 탈모 상태…“가발 벗으니 어머니 우셨다”](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
 
@@ -401,6 +401,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE92eGo1QUl2WVY4a3BiTU0taHZ6TVltdjc4eXE1QTB4cllUM0sxbzJSeXZWdExFVFFTdDJQdFlzSVU0OFY0WVU0bG9OZGtXT2lwTU52RzQwYW9GRHZ2ZUFnNU1VMW1YM0M3S1B3?oc=5)
+
+---
+
+### [변비와 설사 모두 과민대장증후군이다! 장이 과민해지는 원인이 떨어진 소화력!?](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvS3M2UldNWE1zTk1RVXp2TmtFT205THQyZ1dZWDBEWDZZODlHMG95Sm03N1BTZ0ZuZXZ5SXlIWGlYbkVUaXRSYjZoM0xRcE9RUUEtWFFUVU90b0lWbTlV?oc=5)
+
+2026-12-08 <span class="news-indication-tag">과민대장증후군</span>
+
+<span class="news-basis">연결 근거: “과민대장증후군” → 예측 적응증 ‘과민성 장 증후군 (irritable bowel syndrome)’ (L5)</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvS3M2UldNWE1zTk1RVXp2TmtFT205THQyZ1dZWDBEWDZZODlHMG95Sm03N1BTZ0ZuZXZ5SXlIWGlYbkVUaXRSYjZoM0xRcE9RUUEtWFFUVU90b0lWbTlV?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTE1YMFdES2lhWFFBNkd1b0JmUjhqMlpNdHl2Q09SdUpiWDU3QkQ0OEZGelVIc3BHNUxfRWVoblpYOVdRM3RzSTk2cDRzRkJEZ0NSTWFybk5IT2YwZllyMXpTY2t6eE91N2Q1ZFBhYTZBTQ?oc=5)
 
 ---
 

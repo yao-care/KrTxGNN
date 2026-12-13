@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fludarabine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # Fludarabine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Fludarabine 관련 뉴스는 무엇인가요?">
-<strong>Fludarabine</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Fludarabine</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (3건)
+
+### [BMS, 美 할리아 2.6조원에 인수…저위험 골수형성이상증후군 후보약 확보](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TQzBEckpLWWVfTzlvNUJRYkhyaXZ6YXVaTlRIeGZOLTdoMUNLRERKYzh3X2JRbERTLW9xdGdSSU1qVUtuUjZ5ZlNqdC1YNm5DLWhGajNjajFLUC0xc3BxTUFrOW93eWY1MFFEVdIBcEFVX3lxTFBVVm01MzhhME5NZ0Rsd3FzaDRKTm0ybUQ3ZmZqamhtckR6U19PQ2pEbW10Rk1JeDV3M180MGVZdnNOT2dIWl9JVi1hR3hiUnhpVzUwQVF6LWh4YzlReVVObVdFMFRpSUo0M1QxUkdYTFE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">골수형성이상증후군</span>
+
+<span class="news-basis">연결 근거: “골수형성이상증후군” → 예측 적응증 ‘골수이형성증후군 (myelodysplastic syndrome)’ (L2)</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TQzBEckpLWWVfTzlvNUJRYkhyaXZ6YXVaTlRIeGZOLTdoMUNLRERKYzh3X2JRbERTLW9xdGdSSU1qVUtuUjZ5ZlNqdC1YNm5DLWhGajNjajFLUC0xc3BxTUFrOW93eWY1MFFEVdIBcEFVX3lxTFBVVm01MzhhME5NZ0Rsd3FzaDRKTm0ybUQ3ZmZqamhtckR6U19PQ2pEbW10Rk1JeDV3M180MGVZdnNOT2dIWl9JVi1hR3hiUnhpVzUwQVF6LWh4YzlReVVObVdFMFRpSUo0M1QxUkdYTFE?oc=5)
+
+---
+
+### [[기획, 젊은 암환자③] 젊은 골수형성이상증후군 환자, 고령보다 여성 비율 높아](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RjQ3ZTNkdjVvMmZZUldQWG05d1RLdldaTW9UdTNrcXczakhXVGFwRVBoZ2RvUExPbEYyenMtM1NZVV9tTjE1Z0g2bV9YS3U2TDRLZElB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span> <span class="news-indication-tag">골수형성이상증후군</span>
+
+<span class="news-basis">연결 근거: “골수형성이상증후군” → 예측 적응증 ‘골수이형성증후군 (myelodysplastic syndrome)’ (L2)</span>
+
+출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RjQ3ZTNkdjVvMmZZUldQWG05d1RLdldaTW9UdTNrcXczakhXVGFwRVBoZ2RvUExPbEYyenMtM1NZVV9tTjE1Z0g2bV9YS3U2TDRLZElB?oc=5)
+
+---
 
 ### [희귀 질환 및 암 치료 목록에 새로운 약물이 계속 추가되고 있습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
 

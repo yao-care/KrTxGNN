@@ -1,16 +1,94 @@
 ---
-layout: id_redirect
-permalink: /news/tropicamide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Tropicamide 관련 뉴스"
+parent: 건강 뉴스
 nav_exclude: true
+description: "Tropicamide 관련 건강 뉴스. 예측 적응증 3개."
+permalink: /news/tropicamide/
+last_modified_at: 2026-12-13
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tropicamide/">
-<meta http-equiv="refresh" content="0; url=/drugs/tropicamide/">
-<script>location="/drugs/tropicamide/"</script>
-<a href="/drugs/tropicamide/">/drugs/tropicamide/</a>
-</html>
+
+# Tropicamide 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Tropicamide 관련 뉴스는 무엇인가요?">
+<strong>Tropicamide</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 3개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 Tropicamide의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L5</li>
+<li><strong>예측 적응증 (3개)</strong>:<ul>
+<li>마미증후군 (cauda equina syndrome)</li>
+<li>obsolete neurogenic bladder (disease)</li>
+<li>과민성 장 증후군 (irritable bowel syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tropicamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (1건)
+
+### [변비와 설사 모두 과민대장증후군이다! 장이 과민해지는 원인이 떨어진 소화력!?](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvS3M2UldNWE1zTk1RVXp2TmtFT205THQyZ1dZWDBEWDZZODlHMG95Sm03N1BTZ0ZuZXZ5SXlIWGlYbkVUaXRSYjZoM0xRcE9RUUEtWFFUVU90b0lWbTlV?oc=5)
+
+2026-12-08 <span class="news-indication-tag">과민대장증후군</span>
+
+<span class="news-basis">연결 근거: “과민대장증후군” → 예측 적응증 ‘과민성 장 증후군 (irritable bowel syndrome)’ (L5)</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvS3M2UldNWE1zTk1RVXp2TmtFT205THQyZ1dZWDBEWDZZODlHMG95Sm03N1BTZ0ZuZXZ5SXlIWGlYbkVUaXRSYjZoM0xRcE9RUUEtWFFUVU90b0lWbTlV?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTE1YMFdES2lhWFFBNkd1b0JmUjhqMlpNdHl2Q09SdUpiWDU3QkQ0OEZGelVIc3BHNUxfRWVoblpYOVdRM3RzSTk2cDRzRkJEZ0NSTWFybk5IT2YwZllyMXpTY2t6eE91N2Q1ZFBhYTZBTQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

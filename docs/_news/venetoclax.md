@@ -50,7 +50,7 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [당뇨약 먹다 6개월 안에 인슐린…췌장암 위험 26.5배](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
+### [당뇨약 복용 6개월 내 인슐린 전환…췌장암 위험 26.5배 높았다](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
 
 2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
 
@@ -250,6 +250,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [[기획, 젊은 암환자③] 젊은 골수형성이상증후군 환자, 고령보다 여성 비율 높아](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RjQ3ZTNkdjVvMmZZUldQWG05d1RLdldaTW9UdTNrcXczakhXVGFwRVBoZ2RvUExPbEYyenMtM1NZVV9tTjE1Z0g2bV9YS3U2TDRLZElB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">암</span> <span class="news-indication-tag">골수형성이상증후군</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RjQ3ZTNkdjVvMmZZUldQWG05d1RLdldaTW9UdTNrcXczakhXVGFwRVBoZ2RvUExPbEYyenMtM1NZVV9tTjE1Z0g2bV9YS3U2TDRLZElB?oc=5)
+
+---
+
 ### [고대 안암병원 척추내시경센터 개소](https://news.google.com/rss/articles/CBMia0FVX3lxTE9CRlRTUm8zaXB1WWlqanpzU0dNdHVzUjNPRWd3RE50MmJITHNXSXZQUjVxT3ItajFyWnJ5QjNPSGwzMEdjSlZydDJnT2ZTdkZSSnh4dEcyQ25Bemh1SnVJQmpKbnlYZkVvTGVN?oc=5)
 
 2026-12-10 <span class="news-indication-tag">암</span>
@@ -327,6 +337,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTE1kRlYyV3prekJNYjl2VmxfeV9HN3hkNDJmeUMyN1ZHeE1iOHRDR20welE2VURYakNDTl91YjRGM0tnSDBvSzBtTDhaWW5QRWhMNnBZemRCdi0tYnhUaUlveUJFQnNLaUZCbE9oOGNueFFER2tvWmFxaw?oc=5)
+
+---
+
+### [담도암, 초기 증상 거의 없어… 황달·소변색 변화 땐 즉시 검사해야](https://news.google.com/rss/articles/CBMibkFVX3lxTFBRWjZWeGxqWkFxZGl6cG9YZlhjRjV5RHhPY1g1M0g5emJ4bXBzdzNvNGtmbXNLSG5ocFJ1TVdreGtaRDd4RkJMZU1KVFRNblJaZzllRDd3eUVTYkstQXZFMXVRZlhkTXJMZ1hnaFdR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [부천신문](https://news.google.com/rss/articles/CBMibkFVX3lxTFBRWjZWeGxqWkFxZGl6cG9YZlhjRjV5RHhPY1g1M0g5emJ4bXBzdzNvNGtmbXNLSG5ocFJ1TVdreGtaRDd4RkJMZU1KVFRNblJaZzllRDd3eUVTYkstQXZFMXVRZlhkTXJMZ1hnaFdR?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FQ2NOa3NWY3B6RzRFQ01jNVFPeDNiVlViR2NPWmZQUUV4OHJOdzZXSGJScnVaQ3ZlRjZPUVlNX0IwemZRQ0JSY3RIVDYwbVpRWXpBRUVydGhUejFqWl9jX2pYX216WnJMdDlPNV93?oc=5)
-
----
-
-### [국립암센터-국제암연구소, 9일 조기 발병 대장암 원인 규명 위한 국제심포지엄 개최](https://news.google.com/rss/articles/CBMia0FVX3lxTFBiSlFnUXdCc1lNQld1eElGOWZ1MGpzd0VoRU5GY2RVZkxiZkJTWWhxa1gzT2NDRS1iQkt6b0pBT1RHWDZCbGNnbWk1eXRyTUhfeUc5cDdMWW1CelZ6N0F4ekZxenAyQlNjekNB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [재활뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFBiSlFnUXdCc1lNQld1eElGOWZ1MGpzd0VoRU5GY2RVZkxiZkJTWWhxa1gzT2NDRS1iQkt6b0pBT1RHWDZCbGNnbWk1eXRyTUhfeUc5cDdMWW1CelZ6N0F4ekZxenAyQlNjekNB?oc=5)
-
----
-
-### [살 빠지고 혈당 오르자 4년간 당뇨 탓…췌장암 4기 진단 2시간 만에 숨졌다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUHhFallRVlZfUmI4YXlJT1Q1azNMODBpNDRlQTJnMWpuTi1YeEd2S3NmaDUxLVh5b2Z5aEpiRkRFdFpGbzZBbjVTRktsVlVMTmloVmUwa1XSAVRBVV95cUxNeDk4c1BQOGZVTlJacDFsdkxqUV82VXdjaXFkaW1wS28zbFhyNkJLMDA1cXpMMjZWTnlwdWlPclpGUkVSa25nNUNSaEw2cFZrZUh4RGY?oc=5)
-
-2026-12-07 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUHhFallRVlZfUmI4YXlJT1Q1azNMODBpNDRlQTJnMWpuTi1YeEd2S3NmaDUxLVh5b2Z5aEpiRkRFdFpGbzZBbjVTRktsVlVMTmloVmUwa1XSAVRBVV95cUxNeDk4c1BQOGZVTlJacDFsdkxqUV82VXdjaXFkaW1wS28zbFhyNkJLMDA1cXpMMjZWTnlwdWlPclpGUkVSa25nNUNSaEw2cFZrZUh4RGY?oc=5)
 
 ---
 

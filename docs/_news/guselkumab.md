@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Guselkumab 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/guselkumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Guselkumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Guselkumab 관련 뉴스는 무엇인가요?">
-<strong>Guselkumab</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Guselkumab</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/guselkumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (21건)
+
+### [건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">우울장애</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+
+---
 
 ### [美 FDA, 반다 파마슈티컬스 희귀 피부질환 치료제 승인 불발…제조시설 문제 지적](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hOXJQNDR3NXRsbXlJQ1ZsbklXS0lPYTJuME9JenVUTzVlUHkxTXJLckJlSk1zNGI0SGFSMjhrUHp1NFNpby1YZXc0Z1ZpOGkxd0NvWUNsYk5tYmVpc04tNnh6OVpfdEt0UkFlZg?oc=5)
 
@@ -52,6 +62,56 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [Vanda Pharmaceuticals, 건선 치료제 BLA에서 FDA 제조 문제 지적 - 데일리바이트(DAILY BYTE)](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVG5ORzB5VnFCdy1zbk55SUVYVVQtTWFVaWtiRXBwTUNNSjF2T3k0SVRkZElESndWQjlmbXVHQlcxNWFMZzJTMDZIZE5hZERXVURoVld1dEk3ZC0waWNST2dNNXI3X3RIdE96T09LWl9BLW5Mc29zSHVSaFVvTmo3QTRlem5yQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [데일리바이트(DAILY BYTE)](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVG5ORzB5VnFCdy1zbk55SUVYVVQtTWFVaWtiRXBwTUNNSjF2T3k0SVRkZElESndWQjlmbXVHQlcxNWFMZzJTMDZIZE5hZERXVURoVld1dEk3ZC0waWNST2dNNXI3X3RIdE96T09LWl9BLW5Mc29zSHVSaFVvTmo3QTRlem5yQQ?oc=5)
+
+---
+
+### [먹는 건선약 '아이코타이드' 국내 허가…12세 청소년도 하루 한 알 - 데일리 이코노미](https://news.google.com/rss/articles/CBMia0FVX3lxTE5UOHA1RkQyX1dyY2RqUnlsSkNZWlI0dFJjb0tlZTZWcjVJQ1k3S1J2TndUYUxHT0VnUk9rNzRybVRlcTd6SXpqbS1JRWIwRWdsd0ZOWEo5YWJ0ekdKMkhTTlJoc1VtQjlFVExv?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [데일리 이코노미](https://news.google.com/rss/articles/CBMia0FVX3lxTE5UOHA1RkQyX1dyY2RqUnlsSkNZWlI0dFJjb0tlZTZWcjVJQ1k3S1J2TndUYUxHT0VnUk9rNzRybVRlcTd6SXpqbS1JRWIwRWdsd0ZOWEo5YWJ0ekdKMkhTTlJoc1VtQjlFVExv?oc=5)
+
+---
+
+### [존슨앤드존슨, 판상 건선 치료제 ‘아이코타이드™정’ 허가](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DdGYtSnExTGJscnExRFN4bDZBQ25YZkVCZjhZSHpPYVRVT0t1SGdlSXI0YVREb3FhOUo4anhRcVpWWHo1T1JUV2RvWUFJcXNNLUlZNHU1ZXRuX3pWWmtEeHBxZ3ZxSnRITFc1MQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DdGYtSnExTGJscnExRFN4bDZBQ25YZkVCZjhZSHpPYVRVT0t1SGdlSXI0YVREb3FhOUo4anhRcVpWWHo1T1JUV2RvWUFJcXNNLUlZNHU1ZXRuX3pWWmtEeHBxZ3ZxSnRITFc1MQ?oc=5)
+
+---
+
+### [한국얀센, 경구 건선 치료제 아이코타이드 국내 도입](https://news.google.com/rss/articles/CBMibEFVX3lxTE1YZkxmc0NmSURaRkcyRDJoTUR0cE5wODBjbmpJU2lBSjJhTTREMWdxLTR3X3hDck9fdm5GRUpuaGEtMTNDZDBzLVc2dkgtN1p0VHlscXVaeXZmNU1aOVhEMDB0YnpLOUQxX1psZg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE1YZkxmc0NmSURaRkcyRDJoTUR0cE5wODBjbmpJU2lBSjJhTTREMWdxLTR3X3hDck9fdm5GRUpuaGEtMTNDZDBzLVc2dkgtN1p0VHlscXVaeXZmNU1aOVhEMDB0YnpLOUQxX1psZg?oc=5)
+
+---
+
+### [한국얀센 판상 건선 치료제 ‘아이코타이드정’ 국내 허가](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KSUZBSGQ0LThYLVF3by16Mm1YY3dsS0puZ19FeUtyRlZyQ3JLZlFhRkJXQW4zY25pMmdKckFXS050WEhicjgtcURsYUtUdFlnTG5EalNUX09CZWZZY3c0bW05dGw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KSUZBSGQ0LThYLVF3by16Mm1YY3dsS0puZ19FeUtyRlZyQ3JLZlFhRkJXQW4zY25pMmdKckFXS050WEhicjgtcURsYUtUdFlnTG5EalNUX09CZWZZY3c0bW05dGw?oc=5) · [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0ZDdhYUg2Z2p6UVk4QVlMNjE0WnNTa3VIajItazdnMDBBcVh1MW9CejFfRzNVaFdhNG9vX3V6ZE9FSERHcW9JbjJ3M1daS2N6Wk9HWGttdjM?oc=5)
+
+---
+
 ### [탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
 
 2026-12-11 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">탈모</span>
@@ -59,6 +119,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
 출처: [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
+
+---
+
+### [건선 치료 경구제 아이코타이드…생물학적제제 아성 넘을까](https://news.google.com/rss/articles/CBMiakFVX3lxTFBhTnNVbGZvYW00SkZnZFRFcm5PeS0tYnVUMVl2R1FWRHl5SGpVUGhQaVFXU0gzd1NXSHdPWU1aVmctbXQyRnhHYmJ4eGVybC1mbm04eG1IMjEyUkhhNVdPaUdXR1FKdHdLQlE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBhTnNVbGZvYW00SkZnZFRFcm5PeS0tYnVUMVl2R1FWRHl5SGpVUGhQaVFXU0gzd1NXSHdPWU1aVmctbXQyRnhHYmJ4eGVybC1mbm04eG1IMjEyUkhhNVdPaUdXR1FKdHdLQlE?oc=5)
 
 ---
 
