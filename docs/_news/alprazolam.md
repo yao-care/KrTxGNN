@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Alprazolam 관련 뉴스는 무엇인가요?">
-<strong>Alprazolam</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Alprazolam</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (37건)
+## 관련 뉴스 (38건)
+
+### [불안은 ‘뇌’ 아닌 ‘심장’에서 비롯된다](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
+
+---
 
 ### [건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Molsidomine 관련 뉴스는 무엇인가요?">
-<strong>Molsidomine</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Molsidomine</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/molsidomine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (41건)
+## 관련 뉴스 (43건)
+
+### [삼성창원병원, 경남 의료진과 심뇌혈관질환 치료·협력 방안 논의](https://news.google.com/rss/articles/CBMieEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWNIBeEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMieEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWNIBeEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWA?oc=5)
+
+---
 
 ### [‘54세’ 이윤석, 충격 탈모 상태…“가발 벗으니 어머니 우셨다”](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
 
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zRHZ5RVJLY21aazlDSzRscThMV0prTXBqMjlSLWtYYUFhY3NZLW43WHZkQTNWcHFUOTVPOFNXWlRuUQ?oc=5)
+
+---
+
+### [뇌 소혈관질환, 혈압·혈당 함께 관리하세요 [김태정의 진료실은 오늘도 맑음]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
+
+2026-12-12 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
 
 ---
 

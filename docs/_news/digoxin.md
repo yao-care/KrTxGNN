@@ -38,6 +38,16 @@ last_modified_at: 2026-12-13
 
 ## 관련 뉴스 (50건)
 
+### [뇌 소혈관질환, 혈압·혈당 함께 관리하세요 [김태정의 진료실은 오늘도 맑음]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
+
+2026-12-12 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
+
+---
+
 ### [정량 흡입기 장치 시장 2035년 전망: 천식·만성 폐쇄성 폐질환 부담이 성장 뒷받침 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
 
 2026-12-11 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">폐쇄성 폐질환</span>
@@ -175,6 +185,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [더팩트](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcno2amRLVFJOaHBUc08xM1d0QUJ1cmlIOEItYURkYkYzeDJ1YmdKLVV3bWItZGp5MUVraU5zWXY0WlhrZWk4MVd1aU83WjZSaVZWbTdLVU1DODjSAVZBVV95cUxNRHdjTm5GNlZoZ0E1LW50bHdnTHpfRU9zQU1xR1kxSUZtZ1N4OWlDdE9nM1M3Y2xUTVprVnpSYW4tYUczVW02TXB6RTl4cmZGVDc4eGY0QQ?oc=5)
+
+---
+
+### [일상 속 가벼운 움직임에도 숨 차고 발목 붓는다면…‘심부전’ 적신호](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXVpbmZ0Uy1HV0Fab3BwRkc5S3NXLXJGMjdIMjBvcm52QnZsSlk0d2hXanhEYXdVZ3dMZENySzAtQVNqTldLRmdOeWlGSGZidXVQRGhOV19ZYUUySGgzT1ZWTjV2SWFBYTFORA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [와이드경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXVpbmZ0Uy1HV0Fab3BwRkc5S3NXLXJGMjdIMjBvcm52QnZsSlk0d2hXanhEYXdVZ3dMZENySzAtQVNqTldLRmdOeWlGSGZidXVQRGhOV19ZYUUySGgzT1ZWTjV2SWFBYTFORA?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nYVlVX1FCdXVLclhlR1RuRFp0TjVoTE41VzdGdVBiZkxyRDFjeF9ybVpMOW9wdm9OcXdrWVNfSUwySmlTbzdhMC1RSENWZ2Q4alllcw?oc=5)
-
----
-
-### [임신 중 고혈압 위험한 이유…"이후 주요 심혈관 사건 위험 2배"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZzViVThCUURtbDFTV0tac21xY28xcjBPRWl2OTQzNDNPVnVrNVdKbDlxYml6SzlTWGM4dVlwUFRFemhyOU15Njg3ODd4YmtxekZGQkh0R0VSUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZzViVThCUURtbDFTV0tac21xY28xcjBPRWl2OTQzNDNPVnVrNVdKbDlxYml6SzlTWGM4dVlwUFRFemhyOU15Njg3ODd4YmtxekZGQkh0R0VSUQ?oc=5)
-
----
-
-### [“심근경색부터 부정맥까지”… 서울 동부권 심장질환 치료 인프라 강화](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
 
 ---
 

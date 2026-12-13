@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Irbesartan 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Irbesartan 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Irbesartan 관련 뉴스는 무엇인가요?">
-<strong>Irbesartan</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Irbesartan</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/irbesartan/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (24건)
+
+### [뇌 소혈관질환, 혈압·혈당 함께 관리하세요 [김태정의 진료실은 오늘도 맑음]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
+
+2026-12-12 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
+
+---
 
 ### [[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필터' 활성화](https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOWl0aUtGUUp4ZC15RTNhVWM0bkF3cWZ2SEpfbWwySy1RcnE5RGZEY0xxLWctNW1iRlk5NUhYckdtc2h6OEVRY2oxMUNDV21BeXR3a09OVS1SRUJDRUVVelRObkd5RGZGQkxVUnR4LUd0UlHSAXdBVV95cUxNamgwS1hOdjZfQ3EyTFB3Uk1qWnRXdU43MjQ5YVVDNkN2Sm03ZTZwRW1RM0otRjREZTRzRHVqQUNtN3hLdEJmYjN3NC0zMmNRWU45cGF2dGJURTBLQkF0TnFCSW1fUXkwYS11UUtCcTZhd0x2eHpRQQ?oc=5)
 

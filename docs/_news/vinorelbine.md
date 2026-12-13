@@ -42,6 +42,46 @@ last_modified_at: 2026-12-13
 
 ## 관련 뉴스 (50건)
 
+### [청도, 청소년 에이즈 및 성매개감염병 예방교육](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qN1RldHVERWxOWllpN0dBWXpHd25hVDFzRG1kTHFvX21tSUlaMktEVXdteEZJQ094NC05a0c5Z01reVFOZkgyTm9kTEVBd1pfTi1CWGtURng?oc=5)
+
+2026-12-13 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [대구광역일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qN1RldHVERWxOWllpN0dBWXpHd25hVDFzRG1kTHFvX21tSUlaMktEVXdteEZJQ094NC05a0c5Z01reVFOZkgyTm9kTEVBd1pfTi1CWGtURng?oc=5)
+
+---
+
+### [다발골수종 초기 치료 후 남은 암세포, 단기 면역요법 받은 37명 중 34명서 미검출](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sV3JrSXU1MDUwU25hWXp6ME9SZnloa3NqZTRoUDM3NFQ5ckdXdnpBcms5Qk05MlZDYVVuV2ZRMF85bjBsU3h1ZWs3Um1wWjZoanVIVHdJWlRUSnA0UnZFSWtFaF9zTzRJR016Mw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">암</span> <span class="news-indication-tag">다발골수종</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sV3JrSXU1MDUwU25hWXp6ME9SZnloa3NqZTRoUDM3NFQ5ckdXdnpBcms5Qk05MlZDYVVuV2ZRMF85bjBsU3h1ZWs3Um1wWjZoanVIVHdJWlRUSnA0UnZFSWtFaF9zTzRJR016Mw?oc=5)
+
+---
+
+### [“췌장암 덜 걸렸다” 하루 두 시간 햇빛에 나가야 할 이유](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kY3VyVlh0TVJseEtON0Zic20tT1VkaEVHUktHUkFXRHFyWE1NZk1Rc1d0LS1pTWU4Y3RNT2hVZXM1S3F4eWRQdWQ5LWUwT1ZXX3pkdEFldTZTVlZ0YnF3S1lsRVVzVEs2a1JIRTR6RThIcnN0c21VSHEyM3p2bGM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5kY3VyVlh0TVJseEtON0Zic20tT1VkaEVHUktHUkFXRHFyWE1NZk1Rc1d0LS1pTWU4Y3RNT2hVZXM1S3F4eWRQdWQ5LWUwT1ZXX3pkdEFldTZTVlZ0YnF3S1lsRVVzVEs2a1JIRTR6RThIcnN0c21VSHEyM3p2bGM?oc=5)
+
+---
+
+### [“투석 받는 것도 힘든데, 암 발생률까지 높아진다고?”… 투석 환자 암 발생률 일반인 3배 이상](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tc0p3VW5qQzNXbVowQjZ0NC1NV1pCVjI5bmtmeVdCd2dTUTZlRWNXbVpZWGZDaW93bWgtYkphalBSMVRpSm1pWGd1WkZkQWtXanhJX2lFLUNHdEhEMl9lcml5X1JWOHJDTEE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tc0p3VW5qQzNXbVowQjZ0NC1NV1pCVjI5bmtmeVdCd2dTUTZlRWNXbVpZWGZDaW93bWgtYkphalBSMVRpSm1pWGd1WkZkQWtXanhJX2lFLUNHdEhEMl9lcml5X1JWOHJDTEE?oc=5)
+
+---
+
 ### [[김수연의 헬스업] 연말 술자리, 다음 날까지 술 냄새 난다면…‘간’ 점검해야](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrM3hVQTdWckZDcV9PS2k3Tnd6SW81dWtmenBYTEZvRG1EcGVOeWpBSWc1bVJ5alBrZEY1TTN5cTRwdnFSSlBxRkQtaXlTQQ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">암</span>
@@ -49,6 +89,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [www.dt.co.kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrM3hVQTdWckZDcV9PS2k3Tnd6SW81dWtmenBYTEZvRG1EcGVOeWpBSWc1bVJ5alBrZEY1TTN5cTRwdnFSSlBxRkQtaXlTQQ?oc=5)
+
+---
+
+### [모더나 mRNA 암 치료제, 다발성 골수종 임상서 반응률 45% - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9JZ01FYUxUNm1LNnAxX0hkbFhtREZFWEF4Z2tEZ2VWUC1iMEdXRDY5SFAxTTBBSS1tZ245dW16X0YwZzZVWlRzWWJBRzRPaVhHbHJCWkx6ODU3Ym5pZFcyckk4T1BSNXJLdC1yT3VuMkY?oc=5)
+
+2026-12-12 <span class="news-indication-tag">암</span> <span class="news-indication-tag">다발성 골수종</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9JZ01FYUxUNm1LNnAxX0hkbFhtREZFWEF4Z2tEZ2VWUC1iMEdXRDY5SFAxTTBBSS1tZ245dW16X0YwZzZVWlRzWWJBRzRPaVhHbHJCWkx6ODU3Ym5pZFcyckk4T1BSNXJLdC1yT3VuMkY?oc=5)
 
 ---
 
@@ -302,6 +352,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [단백질 제거하고 면역 활성화…항암신약 개발 기술 확대](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYl8yX0ZYckt2OTdsMEQxNkx6YXJ6S25ZbjJENEF0RUNDb2RiOVVhdnNIU1U3RkV4LVlNdGd5QXRHQ2gyRU5tQ0I4anEwS2c2SU02Z2p3azY2dm5IRzlGZ3BBdnpBMmd4SW1tem1BLUs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">항암</span>
+
+<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [애플경제](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYl8yX0ZYckt2OTdsMEQxNkx6YXJ6S25ZbjJENEF0RUNDb2RiOVVhdnNIU1U3RkV4LVlNdGd5QXRHQ2gyRU5tQ0I4anEwS2c2SU02Z2p3azY2dm5IRzlGZ3BBdnpBMmd4SW1tem1BLUs?oc=5)
+
+---
+
 ### [항암제 효과 높여주는 "비타민 D 유도체"](https://news.google.com/rss/articles/CBMiREFVX3lxTFBoSjk5eEdGandaVWZjXzN2dUtNbUtneldySU5IOFFxczlCSk0wbExPYW56TWx5UTVzTktEaG9hYzk4ZVlZ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">항암</span>
@@ -319,6 +379,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE5sNTNpb19RRG1penJ5TjNvOHdjNkUzeUpNZnlNNVZ3SnBYTEt1eXhELWtaeVlFLW1RWW9aMHMzSVRBMnZpRFJGcWw2OFRfM1VhWHcyYU9TcjRpN2lrVFl4SVF2ZkI4Y3JaSmFxXy11eDhxZw?oc=5)
+
+---
+
+### [다발성경화증 모델서 뇌 면역반응 분포, 암수 생쥐 달랐다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBtWXZTQVBsYVBtbDMtQTRvSUhycXVCRUhhZlNRUlp4aVNrWE1menVKbjBYd1lSOThaZUs5Q3VjOVJBUUtMbHBiUGNEX21kNmtFOUtNano5MndmemR3bGFqTGFnanIxRExEeGM2Qw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span> <span class="news-indication-tag">다발성경화증</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBtWXZTQVBsYVBtbDMtQTRvSUhycXVCRUhhZlNRUlp4aVNrWE1menVKbjBYd1lSOThaZUs5Q3VjOVJBUUtMbHBiUGNEX21kNmtFOUtNano5MndmemR3bGFqTGFnanIxRExEeGM2Qw?oc=5)
 
 ---
 
@@ -469,76 +539,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QcXNNamlyaURaWldhYjlSbmI4RlVOaW9qTDQ0bi1ZQXdrbFFqcXRZaXZPQzg4Ulo3ZWZ1XzcwU0NXNmZneHdIRDNZLXM0c2NEbURiTDlVU1h4QmIweUxCaEFLbHZ5VlNKWUE?oc=5)
-
----
-
-### ["1년내 암호체계 싹 바꿔야"… AI 해독에 美기업 패닉](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQWUlIenNmVE9KVUY1RnhOVnZPU0hRbmJWS0dLNW14UVpPYU5YYm1CbUZ2VkFMVlI4ZnREaG5uZ2JTM1lTaWk1NXlLenJTUEVBc3c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQWUlIenNmVE9KVUY1RnhOVnZPU0hRbmJWS0dLNW14UVpPYU5YYm1CbUZ2VkFMVlI4ZnREaG5uZ2JTM1lTaWk1NXlLenJTUEVBc3c?oc=5)
-
----
-
-### [길리어드, ‘비긴어게인 오픈마이크’와 HIV 인식 개선 캠페인](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xMnZZY2c3dFVRdDBLUWM1YllGc3RHSm1ZSkFzb3ZYMkpPQmlQMnBWdnJuT1dEWDVmeU9LQ0pFOXU5cUtUb08zeWJTTEk4ZmowSkQteXR0dUZFUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xMnZZY2c3dFVRdDBLUWM1YllGc3RHSm1ZSkFzb3ZYMkpPQmlQMnBWdnJuT1dEWDVmeU9LQ0pFOXU5cUtUb08zeWJTTEk4ZmowSkQteXR0dUZFUQ?oc=5)
-
----
-
-### [지방간 환자 사망 위험, 일반 혈액검사로 예측](https://news.google.com/rss/articles/CBMidEFVX3lxTFBfNlZpLW9ZRGdOcF9udE9SRzN4M2praTdEQ1pvRXR2U0RrWVlwME40U1Vjcmh5NTlmTFRVNjBLMzZGV0tGWF92R0NQemJuU1JwMTNjVC1oa1RFYl80cDlURjh1dU5SOUxfbkxkZm43SzFIeFN4?oc=5)
-
-2026-12-08 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTFBfNlZpLW9ZRGdOcF9udE9SRzN4M2praTdEQ1pvRXR2U0RrWVlwME40U1Vjcmh5NTlmTFRVNjBLMzZGV0tGWF92R0NQemJuU1JwMTNjVC1oa1RFYl80cDlURjh1dU5SOUxfbkxkZm43SzFIeFN4?oc=5)
-
----
-
-### [국립암센터, 개원 25주년 기념 국제 심포지엄 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTE5MM3RyRVR1eHByUmljdUJhTGFnZzZlcGhwdElQWUNHcjg3aGhkWDRpNGtiZEQweFdENWJfVWtiS0RTMWZlYzdpTjBlV29uanZjYlpVLUI5WHFxM20ybm5ldXRnM181WkMxV1lKYg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE5MM3RyRVR1eHByUmljdUJhTGFnZzZlcGhwdElQWUNHcjg3aGhkWDRpNGtiZEQweFdENWJfVWtiS0RTMWZlYzdpTjBlV29uanZjYlpVLUI5WHFxM20ybm5ldXRnM181WkMxV1lKYg?oc=5)
-
----
-
-### [지방간 환자, 적혈구 크기 편차 크면 사망 위험 45% 높아](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVlQ1VmhFRVFkZ3FQaGRlVzZiLUx4WE9qVjlLUzdPcnk0WVNIM2E2N0NQcEd1N1F2cUF6WnFOS3NOUlRPb0t3Ukw4RnhKU2taWmVUNlJSZ2dSeFHSAWBBVV95cUxORlZjeWlZMUtvUi1sRGVmb1RSU2t4MlZuQ2ZfTmNjWVhUT09kcXNZMUExcllQRTRDU3JhUWJqME9xLUN3LUZoOEdqaklNSFdfdzdIWEtfc1FPSDJVemVxTzI?oc=5)
-
-2026-12-08 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZVlQ1VmhFRVFkZ3FQaGRlVzZiLUx4WE9qVjlLUzdPcnk0WVNIM2E2N0NQcEd1N1F2cUF6WnFOS3NOUlRPb0t3Ukw4RnhKU2taWmVUNlJSZ2dSeFHSAWBBVV95cUxORlZjeWlZMUtvUi1sRGVmb1RSU2t4MlZuQ2ZfTmNjWVhUT09kcXNZMUExcllQRTRDU3JhUWJqME9xLUN3LUZoOEdqaklNSFdfdzdIWEtfc1FPSDJVemVxTzI?oc=5)
-
----
-
-### [다낭성난소증후군 환자 4년 새 33% 증가…생리불순 반복 땐 진료 필요](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVBoVjRvUjYwZFFBd1FSQzRKbkVpb3loSFBMcEU0WUNYVG5WTkRYR0pRTGhVc08zTjZUUTJnS29vMDlwclVsS25Va2pDZDYwZXNoNU94MGFPcmtMc2M1eDBxeFgweXlvcmloTDVTd3pNVTdXLU1RLVFEc1hheHdPNQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVBoVjRvUjYwZFFBd1FSQzRKbkVpb3loSFBMcEU0WUNYVG5WTkRYR0pRTGhVc08zTjZUUTJnS29vMDlwclVsS25Va2pDZDYwZXNoNU94MGFPcmtMc2M1eDBxeFgweXlvcmloTDVTd3pNVTdXLU1RLVFEc1hheHdPNQ?oc=5)
-
----
-
-### [성빈센트병원, 제8회 암병원 심포지엄 성료](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FQ2NOa3NWY3B6RzRFQ01jNVFPeDNiVlViR2NPWmZQUUV4OHJOdzZXSGJScnVaQ3ZlRjZPUVlNX0IwemZRQ0JSY3RIVDYwbVpRWXpBRUVydGhUejFqWl9jX2pYX216WnJMdDlPNV93?oc=5)
-
-2026-12-07 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FQ2NOa3NWY3B6RzRFQ01jNVFPeDNiVlViR2NPWmZQUUV4OHJOdzZXSGJScnVaQ3ZlRjZPUVlNX0IwemZRQ0JSY3RIVDYwbVpRWXpBRUVydGhUejFqWl9jX2pYX216WnJMdDlPNV93?oc=5)
 
 ---
 

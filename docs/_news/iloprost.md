@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Iloprost 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/iloprost/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Iloprost 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Iloprost 관련 뉴스는 무엇인가요?">
-<strong>Iloprost</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Iloprost</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/iloprost/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (26건)
+## 관련 뉴스 (27건)
+
+### [뇌 소혈관질환, 혈압·혈당 함께 관리하세요 [김태정의 진료실은 오늘도 맑음]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
+
+2026-12-12 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
+
+---
 
 ### [‘숨통 조이는’ 폐동맥고혈압, 병 키우는 진짜 주범은 ‘혈관 벽의 변절자’](https://news.google.com/rss/articles/CBMiakFVX3lxTE9IWUxlWmJmMl9OSkxid3NDdXRpakJDV214UFhjNTBiT0c5RWVxTWU3X1hlQWs4UTBHQllJQmNjSXlVZ3hoOHZDMUtSVG5EZ3pKYlotUEE5TFc4cFJ1ZHlOX1RRYXo5MW15dkHSAW5BVV95cUxNZHRfVDEyRDgyS3RiY3NFNTF6Q3d5bXAtVkVnSjVmNnUtS2E2ZzNlZnM0ekNGSHhVcHFlUXI4bEE0UkpsVk5TTDUxZkpPR1dQQmJsU3F1QUZ0dEU2eHVCMUVDSXFXRU1lRzlJa2tmdw?oc=5)
 

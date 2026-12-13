@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Denosumab 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Denosumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Denosumab 관련 뉴스는 무엇인가요?">
-<strong>Denosumab</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Denosumab</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMSGNZbmdFbzU5RnotMEh3YS14bUs3b1EtTUpHY0VtcG50eHZpTGFyVk5wYTFoel9qM01iUlN2bUJWQllpMUp2VWQyQUt0dldQbDA1a2Q5UU00ZmhPNVlBT2hLV2xuMVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨망막병증</span>
+
+<span class="news-basis">연결 근거: “당뇨망막병증” → 예측 적응증 ‘당뇨망막병증 (diabetic retinopathy)’ (L5)</span>
+
+출처: [인공지능신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMSGNZbmdFbzU5RnotMEh3YS14bUs3b1EtTUpHY0VtcG50eHZpTGFyVk5wYTFoel9qM01iUlN2bUJWQllpMUp2VWQyQUt0dldQbDA1a2Q5UU00ZmhPNVlBT2hLV2xuMVE?oc=5)
+
+---
 
 ### [척추 골밀도 낮을수록 뇌 백질 손상 빨라진다—존스홉킨스대 6년 추적 연구](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2d1I3dW5zbjA4bTBuOWh1VUJwZUNCcFM2WmJZMkNjbHBOb3lvank5VVFXbms1cUhad0hNZzh4MGRYUzVkQzFFUzIwcS1kZW4wbDhZ?oc=5)
 

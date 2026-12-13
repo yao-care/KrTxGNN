@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Travoprost 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Travoprost 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Travoprost 관련 뉴스는 무엇인가요?">
-<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (21건)
+
+### [삼성창원병원, 경남 의료진과 심뇌혈관질환 치료·협력 방안 논의](https://news.google.com/rss/articles/CBMieEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWNIBeEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMieEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWNIBeEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWA?oc=5)
+
+---
+
+### [뇌 소혈관질환, 혈압·혈당 함께 관리하세요 [김태정의 진료실은 오늘도 맑음]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
+
+2026-12-12 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
+
+---
 
 ### [겨울철 위급 혈관 환자 증가! 침묵의 살인자 혈관 질환](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QazBmcWZ3ME50RjQtYjFoUFNiMEJPV1NwM0ZxRk9PRHhQWGJZQnl3M2RaZzNHYl9PNDRFX3RWTVRGOFI3N29tV3g0b1BkbjdScXFkOE1OZTAyaWlhQnE0?oc=5)
 
@@ -64,6 +84,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [AI 활용한 녹내장 선별검사, 전문 판독 인력보다 높은 예측 성능 보여](https://news.google.com/rss/articles/CBMibEFVX3lxTFA3NkFqZDktdHRScTRSZm4wSkdkbjY4MW4zVFJvY2JLYW1SWDhjblBFU2R4b1ZULXFkZnVWWl8wc0FEdlNGRnZOWDBHcGZYejkxaWNaVHBxZXpYbzJBcjJKOHZOejdNSVdFSkFWdA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA3NkFqZDktdHRScTRSZm4wSkdkbjY4MW4zVFJvY2JLYW1SWDhjblBFU2R4b1ZULXFkZnVWWl8wc0FEdlNGRnZOWDBHcGZYejkxaWNaVHBxZXpYbzJBcjJKOHZOejdNSVdFSkFWdA?oc=5)
+
+---
+
 ### [성주군보건소, 심뇌혈관질환 예방·금연사업 성과 인정받아](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IX3JZb3RTbTZ0TUpxVWpTLVpaZzFjNE5RSWpDR21Qa3BBODJCSWlyQ3BxdHR3ZXV0eXB2dEFfTl82eGtWSFRZeV9UcWtyTzMxOTd6bFJpbw?oc=5)
 
 2026-12-11 <span class="news-indication-tag">혈관질환</span>
@@ -81,6 +111,36 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
 
 출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc2t2YkYtQk82TkFIVDlFNHA3YVIwYVU4RVNRYVBQMlpTRE90TElkdzMxeU9pYnY5S29JaXZBdVQtX0lXWjk1QWRBcGw4ZDRVZXVyT01xVGVQdjBaTkJmdUhWWTdFbWJVSDVF0gFvQVVfeXFMTkxMeXgxaW54RmNwUEJSNFlLUklJZEZ5WnZOZlRNOGkwazZwR2ktUC15RF9fRmtVWVZESzNTNmc5OUZ3MHd1XzdmX1k5S0pvNW45MjhXWndiN2VRZTZFWXdMMldLVHAxeExJZ0UwVlln?oc=5)
+
+---
+
+### [“어두운 곳에서 스마트폰보다 최악입니다” 실명 부르는 백내장·녹내장 유발 최악의 습관](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
+
+---
+
+### [뉴롭티카, 신규 기전 녹내장·황반변성 신약 개발 본격화…영장류 검증 돌입](https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVUFEVzZMQnNQZmRRTC1pQWFvdFBxOVIwY2tITHY0bnZrSHFyQlRLM0tpQkl6b0h3NmtaOWROdVVzbmZOVWdzQzZmRlJQVFppb1o2TFh0N3dkSy1aczk0VC00cXZwSTYxRWh2UNIBcEFVX3lxTE9SUDdWclZ5QXhoR2sxTWtJX0NJc2FaUVB6emFQemdFWXg4QVpyekljb0wyTndtT01JalJhaHhsVGlOeHpiOU9QVjdhNlIzRTA3QTdlRzhoX1g2U3JlS1pQNHlrTF84UUF1N2g2aHZtUEQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVUFEVzZMQnNQZmRRTC1pQWFvdFBxOVIwY2tITHY0bnZrSHFyQlRLM0tpQkl6b0h3NmtaOWROdVVzbmZOVWdzQzZmRlJQVFppb1o2TFh0N3dkSy1aczk0VC00cXZwSTYxRWh2UNIBcEFVX3lxTE9SUDdWclZ5QXhoR2sxTWtJX0NJc2FaUVB6emFQemdFWXg4QVpyekljb0wyTndtT01JalJhaHhsVGlOeHpiOU9QVjdhNlIzRTA3QTdlRzhoX1g2U3JlS1pQNHlrTF84UUF1N2g2aHZtUEQ?oc=5)
+
+---
+
+### [한림대성심병원 백성욱 교수, 한국녹내장학회 '우수연구자상' 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRFBURl9DSWJxT05BU2xhRXplQW90MzhxZDR1U0tiOFpRVVNXUERNaGpBbmNoUmlBVUNFaHVpR2xtNjJKamRMbkdfMzRlcXNBZzUwYk9aYnpaUWNnVWw0NVg1bVZOaFJPeXc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRFBURl9DSWJxT05BU2xhRXplQW90MzhxZDR1U0tiOFpRVVNXUERNaGpBbmNoUmlBVUNFaHVpR2xtNjJKamRMbkdfMzRlcXNBZzUwYk9aYnpaUWNnVWw0NVg1bVZOaFJPeXc?oc=5) · [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VeWVWOVZOeVVpTFBVbmFsTFZ6VmktRXlNTVdhcGhKellvNldxTm1zRUVvM1ROZUNRVzhVbjRBQU93SUh3eHhwLTE3QURCRUU0Vnd4OEhKZGI?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNVo2TUxzdHJ2V3RPN3pJNnp1WDF2WDh4R3pvclZ1MkJ6eDdseGsxdjF5V2NaUXo1ejFtd0VkSmlkRWU5aHNvTnpsTW82WGlVcjNkR1k3V2ltQ0JBa2FMemYzdVhmVWd2MUE?oc=5) · [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBwTDVLYlVMdWJacGt4UG9OR1N6R3I4WUlSNlhaWWpEaHlXSkduVk0tc0FOS1dla3pjZmRpZHdPSXRFVkZFYlJUaDBzUUgtUlEzblZrc0ZOR1Q5RjlmTkp4Q0NmaWdOVUJDZUE?oc=5) · [헬스비즈](https://news.google.com/rss/articles/CBMibkFVX3lxTE9KMTBHYlhCYnUxRU5IdHMzRVdBTWlPUEJFbUt2aHY1UjVlbDk0aXZmVHB4ZzRLajZJMUFndldpWnV4LVEySm9DWFduTkJELS1ERzE1cG9tUUNxNy1rUGJZZk1FVHZXbTdqUC1GRFpR?oc=5)
 
 ---
 

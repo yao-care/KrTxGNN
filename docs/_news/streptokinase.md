@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Streptokinase 관련 뉴스는 무엇인가요?">
-<strong>Streptokinase</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Streptokinase</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/streptokinase/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (21건)
 
 ### [늙으면 피도 늙는다⋯혈액암·심근경색 부르는 ‘혈액 변이’ 정체](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
 
@@ -46,6 +46,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
+
+---
+
+### [일상 속 가벼운 움직임에도 숨 차고 발목 붓는다면…‘심부전’ 적신호](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXVpbmZ0Uy1HV0Fab3BwRkc5S3NXLXJGMjdIMjBvcm52QnZsSlk0d2hXanhEYXdVZ3dMZENySzAtQVNqTldLRmdOeWlGSGZidXVQRGhOV19ZYUUySGgzT1ZWTjV2SWFBYTFORA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [와이드경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXVpbmZ0Uy1HV0Fab3BwRkc5S3NXLXJGMjdIMjBvcm52QnZsSlk0d2hXanhEYXdVZ3dMZENySzAtQVNqTldLRmdOeWlGSGZidXVQRGhOV19ZYUUySGgzT1ZWTjV2SWFBYTFORA?oc=5)
 
 ---
 

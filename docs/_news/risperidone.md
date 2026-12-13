@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risperidone 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Risperidone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Risperidone 관련 뉴스는 무엇인가요?">
-<strong>Risperidone</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Risperidone</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (49건)
+## 관련 뉴스 (50건)
+
+### [잠을 너무 많이 자는 것이 건강 문제의 징후일까요?](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
+
+---
+
+### [하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [건강+]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVXdVcWhKeWo3YTZ6Tl91enByNzFfYlBoV21LSXJsaHBuVUJsakwzSXJlamxyY3NMeXNnQUFvNkV1ZG1vd2RONFR6NnZkTG1PNGtaeEJjTk_SAVRBVV95cUxQdFp2Qkw2QUlOTzV3aWF1eDU1TkZkby1RVU9XNzBEZ0NnYmJOcHhibjYxMnU0LXJWblV0WTdSTmhES2JMNzdjNzZyeTdnOUQ4WlI1UHQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVXdVcWhKeWo3YTZ6Tl91enByNzFfYlBoV21LSXJsaHBuVUJsakwzSXJlamxyY3NMeXNnQUFvNkV1ZG1vd2RONFR6NnZkTG1PNGtaeEJjTk_SAVRBVV95cUxQdFp2Qkw2QUlOTzV3aWF1eDU1TkZkby1RVU9XNzBEZ0NnYmJOcHhibjYxMnU0LXJWblV0WTdSTmhES2JMNzdjNzZyeTdnOUQ4WlI1UHQ?oc=5)
+
+---
+
+### [서울대학교 묵인희 교수팀, 알츠하이머병 미세아교세포의 AXL 기능 저하 원인 규명](https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTUI3c2Y5T0hZM1R1YUFLb0VQZ1ExanBLdjdSemVaMmxDQmY2TFlzTmFpT01UR0drd2RwZDNweVh2eXBSZHRHTU9vckx4U3FrUlctYXA5M2diZzlEQ3ZBR2hXVW15RGFUWWdvQmtVVkM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [한국강사신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTUI3c2Y5T0hZM1R1YUFLb0VQZ1ExanBLdjdSemVaMmxDQmY2TFlzTmFpT01UR0drd2RwZDNweVh2eXBSZHRHTU9vckx4U3FrUlctYXA5M2diZzlEQ3ZBR2hXVW15RGFUWWdvQmtVVkM?oc=5)
+
+---
 
 ### [운동 안해도 된다? 하루 2분만 `이것`하면 치매 위험 28% `뚝` [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SanNPZmcwVm1CYjZ1eW9tYTVQNnFqYVhfMzZwY1lYNThLb0JPNVJfYTNLUmtEdmx1TUhmYnR4Vnh4RjNpR0N6ZjZuTUhadkk4ZG5iZ3k5THp4RGZhMk5LRkRB?oc=5)
 
@@ -505,26 +535,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
 
 출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ncGRGZ0h4RnlYNEFFUVBMTU85VVB1aHJ4WVA5aDhEc2tKRmNFMWQ2c2s1RXlZeFYwSTVRb0ZISnJhN05qdTFUVTdMNWxvWV9lZ3VBckx3bTZHaDVBanhPTUhBTFZNTlVQNlE?oc=5)
-
----
-
-### [수면장애가 곧 치매 위험은 아니지만…수면의 질은 인지기능에 영향](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbjZfMnA3dFFjNXY5c0pyQy05VkVKQVI4NmVuQTdZQkQwZ1RNVnpuMzNHOE1jNkNTb1RJQjRZTDliRTQ1LVNRLVhicHYtOWxrYjBpbkR1d1lQQ0tGM3hSX2o0bVJuWEJXYmZMMFpXRE1WNTI1Yl83c0FxT2Ewam1JMw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbjZfMnA3dFFjNXY5c0pyQy05VkVKQVI4NmVuQTdZQkQwZ1RNVnpuMzNHOE1jNkNTb1RJQjRZTDliRTQ1LVNRLVhicHYtOWxrYjBpbkR1d1lQQ0tGM3hSX2o0bVJuWEJXYmZMMFpXRE1WNTI1Yl83c0FxT2Ewam1JMw?oc=5)
-
----
-
-### [국립보건연구원, 치매·파킨슨병 연구자료 3468명 규모 구축](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TNEwtRnh2V21idmpEdzI3c0xLeUFuRTAxaDdJV3p6T3ZreUh2MkkwSHpGVWtTZHQyWGViQ0tocnZtVVkwZUt4UlhMUjRoS3V3TVRXZWUyNmxKREg2bzlSNTY3d2M?oc=5)
-
-2026-11-26 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TNEwtRnh2V21idmpEdzI3c0xLeUFuRTAxaDdJV3p6T3ZreUh2MkkwSHpGVWtTZHQyWGViQ0tocnZtVVkwZUt4UlhMUjRoS3V3TVRXZWUyNmxKREg2bzlSNTY3d2M?oc=5)
 
 ---
 

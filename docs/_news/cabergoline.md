@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cabergoline 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Cabergoline 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Cabergoline 관련 뉴스는 무엇인가요?">
-<strong>Cabergoline</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Cabergoline</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (8건)
+
+### [AI 활용한 녹내장 선별검사, 전문 판독 인력보다 높은 예측 성능 보여](https://news.google.com/rss/articles/CBMibEFVX3lxTFA3NkFqZDktdHRScTRSZm4wSkdkbjY4MW4zVFJvY2JLYW1SWDhjblBFU2R4b1ZULXFkZnVWWl8wc0FEdlNGRnZOWDBHcGZYejkxaWNaVHBxZXpYbzJBcjJKOHZOejdNSVdFSkFWdA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA3NkFqZDktdHRScTRSZm4wSkdkbjY4MW4zVFJvY2JLYW1SWDhjblBFU2R4b1ZULXFkZnVWWl8wc0FEdlNGRnZOWDBHcGZYejkxaWNaVHBxZXpYbzJBcjJKOHZOejdNSVdFSkFWdA?oc=5)
+
+---
+
+### [“어두운 곳에서 스마트폰보다 최악입니다” 실명 부르는 백내장·녹내장 유발 최악의 습관](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
+
+---
+
+### [뉴롭티카, 신규 기전 녹내장·황반변성 신약 개발 본격화…영장류 검증 돌입](https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVUFEVzZMQnNQZmRRTC1pQWFvdFBxOVIwY2tITHY0bnZrSHFyQlRLM0tpQkl6b0h3NmtaOWROdVVzbmZOVWdzQzZmRlJQVFppb1o2TFh0N3dkSy1aczk0VC00cXZwSTYxRWh2UNIBcEFVX3lxTE9SUDdWclZ5QXhoR2sxTWtJX0NJc2FaUVB6emFQemdFWXg4QVpyekljb0wyTndtT01JalJhaHhsVGlOeHpiOU9QVjdhNlIzRTA3QTdlRzhoX1g2U3JlS1pQNHlrTF84UUF1N2g2aHZtUEQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVUFEVzZMQnNQZmRRTC1pQWFvdFBxOVIwY2tITHY0bnZrSHFyQlRLM0tpQkl6b0h3NmtaOWROdVVzbmZOVWdzQzZmRlJQVFppb1o2TFh0N3dkSy1aczk0VC00cXZwSTYxRWh2UNIBcEFVX3lxTE9SUDdWclZ5QXhoR2sxTWtJX0NJc2FaUVB6emFQemdFWXg4QVpyekljb0wyTndtT01JalJhaHhsVGlOeHpiOU9QVjdhNlIzRTA3QTdlRzhoX1g2U3JlS1pQNHlrTF84UUF1N2g2aHZtUEQ?oc=5)
+
+---
+
+### [한림대성심병원 백성욱 교수, 한국녹내장학회 '우수연구자상' 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRFBURl9DSWJxT05BU2xhRXplQW90MzhxZDR1U0tiOFpRVVNXUERNaGpBbmNoUmlBVUNFaHVpR2xtNjJKamRMbkdfMzRlcXNBZzUwYk9aYnpaUWNnVWw0NVg1bVZOaFJPeXc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
+
+출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRFBURl9DSWJxT05BU2xhRXplQW90MzhxZDR1U0tiOFpRVVNXUERNaGpBbmNoUmlBVUNFaHVpR2xtNjJKamRMbkdfMzRlcXNBZzUwYk9aYnpaUWNnVWw0NVg1bVZOaFJPeXc?oc=5) · [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VeWVWOVZOeVVpTFBVbmFsTFZ6VmktRXlNTVdhcGhKellvNldxTm1zRUVvM1ROZUNRVzhVbjRBQU93SUh3eHhwLTE3QURCRUU0Vnd4OEhKZGI?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNVo2TUxzdHJ2V3RPN3pJNnp1WDF2WDh4R3pvclZ1MkJ6eDdseGsxdjF5V2NaUXo1ejFtd0VkSmlkRWU5aHNvTnpsTW82WGlVcjNkR1k3V2ltQ0JBa2FMemYzdVhmVWd2MUE?oc=5) · [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBwTDVLYlVMdWJacGt4UG9OR1N6R3I4WUlSNlhaWWpEaHlXSkduVk0tc0FOS1dla3pjZmRpZHdPSXRFVkZFYlJUaDBzUUgtUlEzblZrc0ZOR1Q5RjlmTkp4Q0NmaWdOVUJDZUE?oc=5) · [헬스비즈](https://news.google.com/rss/articles/CBMibkFVX3lxTE9KMTBHYlhCYnUxRU5IdHMzRVdBTWlPUEJFbUt2aHY1UjVlbDk0aXZmVHB4ZzRLajZJMUFndldpWnV4LVEySm9DWFduTkJELS1ERzE1cG9tUUNxNy1rUGJZZk1FVHZXbTdqUC1GRFpR?oc=5)
+
+---
 
 ### [인제니아 "녹내장 신약, 자체 개발로 사업화 앞당길 것"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NU1jMS1WY3h6M0FxM2ZDc3YwZUlLZS15ZEloV29KS0hJdkJUN3dZZEc0MEpYcFJvSkxyMHM5TmZZV044OVR3cGl5enA1QlNhQ2lnMzg1aW13dw?oc=5)
 

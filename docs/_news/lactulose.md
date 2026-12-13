@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Lactulose 관련 뉴스는 무엇인가요?">
-<strong>Lactulose</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Lactulose</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-13
 <li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 신장결석</span></li>
 <li>폐쇄성 황달 (obstructive jaundice)</li>
 <li>bile duct disease</li>
-<li>biliary tract disease</li>
+<li class="indication-matched">biliary tract disease<span class="indication-tag">📰 담도 질환</span></li>
 <li>고인산혈증 (Hyperphosphatemia) (hyperphosphatemia (disease))</li>
 <li>운동 유발성 악성 고열증 (exercise-induced malignant hyperthermia)</li>
 <li>bile duct neoplasm</li>
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [국제 학술 회의 "2026년 소화기 및 간담도 질환 최신 정보"](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXctbl9VbXRmVDlBTV95dmV3UDJRVm50N2FFcFlPYkRvS3MwSEZTenJNWDY4eC1LR3FyTG8ybnF3aTdieV9GNnJQWVp0a1VtVXFfZDEyeFlwemlTSFhiSlNsT0ZJYl94RUJpWnYyUzY3UkhzRlZ2b2xuV2sxcjllVlhPd0ljSkNBUTVldTlkRkU3Vmc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">담도 질환</span>
+
+<span class="news-basis">연결 근거: “담도 질환” → 예측 적응증 ‘biliary tract disease’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXctbl9VbXRmVDlBTV95dmV3UDJRVm50N2FFcFlPYkRvS3MwSEZTenJNWDY4eC1LR3FyTG8ybnF3aTdieV9GNnJQWVp0a1VtVXFfZDEyeFlwemlTSFhiSlNsT0ZJYl94RUJpWnYyUzY3UkhzRlZ2b2xuV2sxcjllVlhPd0ljSkNBUTVldTlkRkU3Vmc?oc=5)
+
+---
 
 ### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
 

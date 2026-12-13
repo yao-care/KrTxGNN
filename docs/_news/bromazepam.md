@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Bromazepam 관련 뉴스는 무엇인가요?">
-<strong>Bromazepam</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Bromazepam</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/bromazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (21건)
+
+### [불안은 ‘뇌’ 아닌 ‘심장’에서 비롯된다](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
+
+---
 
 ### [[COMEUP 2026 Booth Tour] 태국 스마일 마이그레인, 편두통 환자 위한 무료 관리 앱 소개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
 
@@ -72,6 +82,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YSEVsSjc0RDdSMjZrR09FRnBDWnAxUXotdjBsdk5qUzBYRHJfXzRuUTFwU2tSNHM2OFIwTGRVMktHazNqQktTb3I3OE5KcjBCT3hzQ19RVUFWWnVPaTc2ZjZPczZGMDNHV1pn?oc=5)
+
+---
+
+### [[기자수첩] KS 노이로제, 수입업체는 왜 안 걸리나](https://news.google.com/rss/articles/CBMicEFVX3lxTE9HNy1XVFhTQUtRUzcxMVB0U3FONTdWMVJHN3RqcFVXejhYYVpxTFMyMWE3RnN3MjRBNXA4b3dKTDRlUEJxcmF3OVlJRHpqbTItZG1May1xMUpNYjZreW91VnhLQWJraTlUVHdVZWhQR1_SAXRBVV95cUxQMGkwNkVWelJXSkN1WERTd1k1cUZ1czF3VzV1d1hhYkhOdEN5TndMS0l4MUlRaTFMa0dhTTRlOHMwU0VXeUVLd1JnR3NIblpSV0t4TnE0UzNqS3F4VHJsUDZFYXFROUprS0hwSWVzRzhIT1JsNg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">노이로제</span>
+
+<span class="news-basis">연결 근거: “노이로제” → 기존 적응증</span>
+
+출처: [스틸데일리](https://news.google.com/rss/articles/CBMicEFVX3lxTE9HNy1XVFhTQUtRUzcxMVB0U3FONTdWMVJHN3RqcFVXejhYYVpxTFMyMWE3RnN3MjRBNXA4b3dKTDRlUEJxcmF3OVlJRHpqbTItZG1May1xMUpNYjZreW91VnhLQWJraTlUVHdVZWhQR1_SAXRBVV95cUxQMGkwNkVWelJXSkN1WERTd1k1cUZ1czF3VzV1d1hhYkhOdEN5TndMS0l4MUlRaTFMa0dhTTRlOHMwU0VXeUVLd1JnR3NIblpSV0t4TnE0UzNqS3F4VHJsUDZFYXFROUprS0hwSWVzRzhIT1JsNg?oc=5)
 
 ---
 

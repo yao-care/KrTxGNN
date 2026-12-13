@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Baclofen 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Baclofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Baclofen 관련 뉴스는 무엇인가요?">
-<strong>Baclofen</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Baclofen</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,77 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (10건)
+
+### [한국로슈 다발성경화증 치료제 오크레부스②](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcVNydG5sd01ZeDZOWjVOU0NuSnlxLVZGTjcwOTZ1eElkQ19nYnpVUVJSOVZ3T2ZnLW1HalpBNjhmSEdqVzlzSVJxVUo2UDRlZFhpNFh0ekFvVVh0Y0pBS2ZoWFFnM1Z1d0E?oc=5)
+
+2026-12-13 <span class="news-indication-tag">다발성경화증</span>
+
+<span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcVNydG5sd01ZeDZOWjVOU0NuSnlxLVZGTjcwOTZ1eElkQ19nYnpVUVJSOVZ3T2ZnLW1HalpBNjhmSEdqVzlzSVJxVUo2UDRlZFhpNFh0ekFvVVh0Y0pBS2ZoWFFnM1Z1d0E?oc=5)
+
+---
+
+### [로슈, 美 프로젠토스 최대 1.9조원에 인수…다발성경화증 신약 개발 강화](https://news.google.com/rss/articles/CBMibEFVX3lxTE45WlA0QmFpLTkwMml6bVVEd3FNVV9xbi1PTUM4cHoxeGZVYngwVWNLT0tYaDlBZnlxd3lydDFqUUpXSnBfWWlGVGhjUnpuZjF5WE5kbWhtdkhfRE9vZTZzc0c5VlFKXzNLTHptbNIBcEFVX3lxTFBLa0ZxU1hzODhtbklrTFlZMWZ4Nkpqcld6SThCbDRZb09OTFZZYVhJUl9lOW10NEcwd1lTbGJZclJwZDhNNnlfVy1MalVJNTdmRnp2XzdDcFF0cjVJVVFZZ1Rzd3JXRFBnRkRGaFBFLV8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">다발성경화증</span>
+
+<span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE45WlA0QmFpLTkwMml6bVVEd3FNVV9xbi1PTUM4cHoxeGZVYngwVWNLT0tYaDlBZnlxd3lydDFqUUpXSnBfWWlGVGhjUnpuZjF5WE5kbWhtdkhfRE9vZTZzc0c5VlFKXzNLTHptbNIBcEFVX3lxTFBLa0ZxU1hzODhtbklrTFlZMWZ4Nkpqcld6SThCbDRZb09OTFZZYVhJUl9lOW10NEcwd1lTbGJZclJwZDhNNnlfVy1MalVJNTdmRnp2XzdDcFF0cjVJVVFZZ1Rzd3JXRFBnRkRGaFBFLV8?oc=5)
+
+---
+
+### [로슈, 프로젠토스 최대 14.5億弗에 인수…다발성경화증 기능 회복 도전](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGUXlaZklKTGZrS0ZqTm9GNUJMaEFsRUhpWkdHZ3N1a2tCRUJraVZCMmhKeGdRTWViVmJVOHdsODFhQlB3MGw3RThCV1hQanpnV1h3Q1pYX3ltTl9MUzdrWnM2ODNZVkNXTVBiRw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">다발성경화증</span>
+
+<span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGUXlaZklKTGZrS0ZqTm9GNUJMaEFsRUhpWkdHZ3N1a2tCRUJraVZCMmhKeGdRTWViVmJVOHdsODFhQlB3MGw3RThCV1hQanpnV1h3Q1pYX3ltTl9MUzdrWnM2ODNZVkNXTVBiRw?oc=5)
+
+---
+
+### [신경세포 보호하던 희소돌기아교세포가 수초 손상 유발…다발성 경화증 새 치료 표적 발견](https://news.google.com/rss/articles/CBMibEFVX3lxTE9OSlFPTDZURVFjTlJSdlc2S0FGM0JzNmZmRWhiX0pQMUYxSDFiTjhSVXhObGd4cmREdi1aLTlkX2VVVllTelhxYXVoOEZ2ZmdWLUE5T0JzLTZuMmd0TXJiSXRLTDExYlhlX0Q4dA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">다발성 경화증</span>
+
+<span class="news-basis">연결 근거: “다발성 경화증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9OSlFPTDZURVFjTlJSdlc2S0FGM0JzNmZmRWhiX0pQMUYxSDFiTjhSVXhObGd4cmREdi1aLTlkX2VVVllTelhxYXVoOEZ2ZmdWLUE5T0JzLTZuMmd0TXJiSXRLTDExYlhlX0Q4dA?oc=5)
+
+---
+
+### [다발성경화증 모델서 뇌 면역반응 분포, 암수 생쥐 달랐다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBtWXZTQVBsYVBtbDMtQTRvSUhycXVCRUhhZlNRUlp4aVNrWE1menVKbjBYd1lSOThaZUs5Q3VjOVJBUUtMbHBiUGNEX21kNmtFOUtNano5MndmemR3bGFqTGFnanIxRExEeGM2Qw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">암</span> <span class="news-indication-tag">다발성경화증</span>
+
+<span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBtWXZTQVBsYVBtbDMtQTRvSUhycXVCRUhhZlNRUlp4aVNrWE1menVKbjBYd1lSOThaZUs5Q3VjOVJBUUtMbHBiUGNEX21kNmtFOUtNano5MndmemR3bGFqTGFnanIxRExEeGM2Qw?oc=5)
+
+---
+
+### [로슈, 프로젠토스 인수로 다발성 경화증 신경 재생 치료제 파이프라인 확보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XX2daZEhLc0RnZ0xfVzUtc2hMRkdzbHdSbFM0c2FRMFRJZnRfdUNKejJvYVpNUmJKNlVBOG81Wm5xX1hDc3RVR0IwdWhPRHB4OEhhVkVMWDR0ZDR4aml0ZXRFMDZZVVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">다발성 경화증</span>
+
+<span class="news-basis">연결 근거: “다발성 경화증” → 기존 적응증</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XX2daZEhLc0RnZ0xfVzUtc2hMRkdzbHdSbFM0c2FRMFRJZnRfdUNKejJvYVpNUmJKNlVBOG81Wm5xX1hDc3RVR0IwdWhPRHB4OEhhVkVMWDR0ZDR4aml0ZXRFMDZZVVE?oc=5)
+
+---
+
+### [로슈, 재수초화 다발성경화증 신약개발사 美 프로젠토스 최대 14억5000만달러에 인수](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SWmFYc09hMDE5WUhEUndlQWVDRW96TExITTVTb2d3ZS1Lc2hiQS1rT09FZFlyLWZCaXIwX3BTamxwNkFKVWIzUWRpdnZFdE5nTzByVld1RjU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">다발성경화증</span>
+
+<span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
+
+출처: [헬스오](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SWmFYc09hMDE5WUhEUndlQWVDRW96TExITTVTb2d3ZS1Lc2hiQS1rT09FZFlyLWZCaXIwX3BTamxwNkFKVWIzUWRpdnZFdE5nTzByVld1RjU?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTF9teTBmNU93U2dXcFZ4UDkzOUxoNndfdGs5b05wbjNYRVh6a0txNVJCVkk0a1hvVnhpSmJ3YXZjR0VwNXFNUnVIVVpmaWEtUmZIbmNGc2JiRTFZNWZYcEh2dmo4YzdpdzMwcG5kdE5ybWpXRlBscVJzaVZ0NVYxYTZ0TDhFR2RUR2lURWp0T3JWX1p6eGVsUjAxdk02TlYwR2c?oc=5)
+
+---
 
 ### [다발성경화증, 재발 억제돼도 장애 진행…리툭시맙 치료 10년 내 34.4%](https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdllualluYVNkNlFTNG5wTVNhNmtFM21RQjM3d1hubkVoRkI5OW5Nb0EzMWp6WXFXMVRnYXlqT0FpYW4tZFVtNUdETmp0SHNOT1RSQkpwOGczbTR3elhwbjJRZTQxbXhZMC1WeA?oc=5)
 

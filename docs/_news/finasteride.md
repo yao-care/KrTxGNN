@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Finasteride 관련 뉴스는 무엇인가요?">
-<strong>Finasteride</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Finasteride</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/finasteride/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (30건)
+## 관련 뉴스 (31건)
 
 ### [‘54세’ 이윤석, 충격 탈모 상태…“가발 벗으니 어머니 우셨다”](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
 
@@ -277,6 +277,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
 
 출처: [iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hUFJhX2ZPeW9QTUtnVU1rNjJ2SDhoTFYtSnAwdFZxRmZfVTNRZEdITklkMjRLa2NqOHp1OEhDM2ZPcjNFbmFvbmw1STBsYkhtU0dlbw?oc=5)
+
+---
+
+### [“남자인 줄”… 20년간 수염 자란 ‘다모증 여성’, 결국 제모 택했다](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMy1EY1ZHRkJvcWNtcERLNUN3elZieE9JUGVLaVJ5TG55RnRzRDFiUkVtVEl5cTBuSHZRc2UyWnZvZl9VRW9hSmlfdnpwZEt6SUZ3SXBIbzFzX290NWJ3dkxrbmxjWmh5UTZ5cEFtcHdIdDdsaXZpcDUtc01DdUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">다모증</span>
+
+<span class="news-basis">연결 근거: “다모증” → 예측 적응증 ‘다모증 (hypertrichosis) (hypertrichosis (disease))’ (L5)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMy1EY1ZHRkJvcWNtcERLNUN3elZieE9JUGVLaVJ5TG55RnRzRDFiUkVtVEl5cTBuSHZRc2UyWnZvZl9VRW9hSmlfdnpwZEt6SUZ3SXBIbzFzX290NWJ3dkxrbmxjWmh5UTZ5cEFtcHdIdDdsaXZpcDUtc01DdUE?oc=5)
 
 ---
 
