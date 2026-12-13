@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nitroprusside 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/nitroprusside/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nitroprusside 관련 뉴스
@@ -42,6 +42,36 @@ last_modified_at: 2026-12-12
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [‘54세’ 이윤석, 충격 탈모 상태…“가발 벗으니 어머니 우셨다”](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [매일경제](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
+
+---
+
+### [6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zRHZ5RVJLY21aazlDSzRscThMV0prTXBqMjlSLWtYYUFhY3NZLW43WHZkQTNWcHFUOTVPOFNXWlRuUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zRHZ5RVJLY21aazlDSzRscThMV0prTXBqMjlSLWtYYUFhY3NZLW43WHZkQTNWcHFUOTVPOFNXWlRuUQ?oc=5)
+
+---
+
+### [[BIO톡]샤페론, 탈모 완화 샴푸 ‘보엘브 가르디앙’ 출시 外 라메디텍·셀트릭스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rRFdQZ2RZTE5JNUxqRW8zaXZXUFk5eTBJTDdsOUVlNktDc254NGZxVTBJX1NPdU8xOC1BZHlNemJpOW1RY1A1QjBwNjVyek9fZ2MwMmVwMG9XZmhkYU9jT0VoajlSR21EdEs2btIBcEFVX3lxTE4tNkRGdDRmWjRWM0ctckx0ejJueTBsdFZQS1NjUjEtcmlERVZjdzlNVGZORjZpT2RJcWV3V2F0UWJ2VlpGNnBzeWRZMHF0czdVYk1ydU9ZXzF4TTZ1dlNqaVRUb3M4WnNGT3dBQmdQNHo?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [글로벌경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rRFdQZ2RZTE5JNUxqRW8zaXZXUFk5eTBJTDdsOUVlNktDc254NGZxVTBJX1NPdU8xOC1BZHlNemJpOW1RY1A1QjBwNjVyek9fZ2MwMmVwMG9XZmhkYU9jT0VoajlSR21EdEs2btIBcEFVX3lxTE4tNkRGdDRmWjRWM0ctckx0ejJueTBsdFZQS1NjUjEtcmlERVZjdzlNVGZORjZpT2RJcWV3V2F0UWJ2VlpGNnBzeWRZMHF0czdVYk1ydU9ZXzF4TTZ1dlNqaVRUb3M4WnNGT3dBQmdQNHo?oc=5)
+
+---
 
 ### [가발 벗은 이윤석, 탈모 상태 '충격'…"어머니가 우시더라"](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
----
-
-### [“하루 양치 3번? 횟수에 집중하지 마세요”…치주과 전문의 박정철 원장이 알려주는 치아 관리법 [의사소통]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RWUpoOHlsUHhzbnAxMERBUExlVlV0cnR0REphcWk4TVFWQzFhbnhNeHl1S1FLTGRkR0ZVWnZHbURndkZwR2U4M05UcWtCVk9jc1RPLW9n0gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RWUpoOHlsUHhzbnAxMERBUExlVlV0cnR0REphcWk4TVFWQzFhbnhNeHl1S1FLTGRkR0ZVWnZHbURndkZwR2U4M05UcWtCVk9jc1RPLW9n0gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
----
-
-### [“하루 양치 3번? 횟수에 집중하지 마세요”…치주과 전문의 박정철 원장이 알려주는 치아 관리법 [의사소통]](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalNLX3IwWXVlODlnMmVZQnVublhKZmF4ZkM2RGhpNDdjdlR1enhtNGE5MVRNbWFHbHFGd1BNNXFnT2dhRk1ubzFWRjN6Nkp5UjJkNEhILThlZ25hZHJjNlM4OUNhYUEyZlc00gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalNLX3IwWXVlODlnMmVZQnVublhKZmF4ZkM2RGhpNDdjdlR1enhtNGE5MVRNbWFHbHFGd1BNNXFnT2dhRk1ubzFWRjN6Nkp5UjJkNEhILThlZ25hZHJjNlM4OUNhYUEyZlc00gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
----
-
-### [양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’ 위험도 커진다](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
 
 ---
 

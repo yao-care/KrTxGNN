@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Voglibose 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/voglibose/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Voglibose 관련 뉴스
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-12
 
 ## 관련 뉴스 (50건)
 
+### [노보의 비만·당뇨약 위고비·오젬픽 성분, 코로나19 후유증 치료 길 열까](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">코로나19 후유증</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
+
+---
+
+### [당뇨약 먹다 6개월 안에 인슐린…췌장암 위험 26.5배](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
+
+---
+
 ### [서인숙, 20kg 증량 후 찾아온 요요와 당뇨·탈모 고통 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQ09nVUMxalpScXJZQ3JqeHhBd0VLNUg2ejMxdS1tcTgzMkxPcmZEQXI3MG5idkpYd2I0b0hyZGdYWVBWdnJkV3VqNTRIN2lzclVRMDhZVGxvaURhV25lTldRZTBodjFDVWxzVW9n?oc=5)
 
 2026-12-12 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">탈모</span>
@@ -55,7 +75,7 @@ last_modified_at: 2026-12-12
 
 ### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
 
-2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
 
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GQldFYzNTaTRzeUE3T2Y3ZU9ibEJxTHlaRkc3a3IydGVDSE04ZUZOX3dUV1VYaUMwZzZqeXZIbkg4WG1GY3N1SFh1cnJBVGJfY0JnaWZuWVdyUdIBX0FVX3lxTE9hd0lwUUZreDcxMnA3UjBFQ0xybXNhejFkYWJOS1lPUG5kcl8wQWtWS3ZpQkh2eWRaTVcyMm9fY2ZNTV9GVjRiWUFhOFEtY2cyQ2RjTUtQY3hPTkFBUmhB?oc=5)
-
----
-
-### [0칼로리 음료…당뇨병·뇌건강 경고등](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FMjVIaG5yZmJDcGs3aWU2Y1hJMFdUQnQ2dW5uNUpMSi1FYll2RVkxUXAzRDhseTBmdTlzWEJsdHRMUTluVFIwRDhwV2g5bWdrZ0NlZ2tweHp0LWd4em5OOThfQkVVdWRFSzN6eWJR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [https://www.yonhapmidas.com/](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FMjVIaG5yZmJDcGs3aWU2Y1hJMFdUQnQ2dW5uNUpMSi1FYll2RVkxUXAzRDhseTBmdTlzWEJsdHRMUTluVFIwRDhwV2g5bWdrZ0NlZ2tweHp0LWd4em5OOThfQkVVdWRFSzN6eWJR?oc=5)
-
----
-
-### ["2형 당뇨 환자, 저체중이면 비만보다 위장관암 사망 위험 커"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hSlUyM2RsYUs3ckxDWHJQaEVOZHl2d2FKZDJfVVB6eVVsZWpGQXhkUmxCdmJqVjgyOTBFTUtkcE5HUmk5alVaRVljMVBxbGJuSFhlYnBYSllBSGfSAWBBVV95cUxNelJzWkdxT2FLM3BrSUgtOHdDSVA1OGhEWGc2U1JUa3hkMk9UTzhQY04tR25NQzZobTRwb19OQ1YtSTNHU0l3WXhJYmxDenJzeUF6b2NEMVY2RnNTWmFPblY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hSlUyM2RsYUs3ckxDWHJQaEVOZHl2d2FKZDJfVVB6eVVsZWpGQXhkUmxCdmJqVjgyOTBFTUtkcE5HUmk5alVaRVljMVBxbGJuSFhlYnBYSllBSGfSAWBBVV95cUxNelJzWkdxT2FLM3BrSUgtOHdDSVA1OGhEWGc2U1JUa3hkMk9UTzhQY04tR25NQzZobTRwb19OQ1YtSTNHU0l3WXhJYmxDenJzeUF6b2NEMVY2RnNTWmFPblY?oc=5)
 
 ---
 

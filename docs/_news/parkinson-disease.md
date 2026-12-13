@@ -3,9 +3,9 @@ layout: default
 title: "파킨슨병 (parkinson disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "파킨슨병 (parkinson disease) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 4개."
+description: "파킨슨병 (parkinson disease) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 4개."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 파킨슨병 (parkinson disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="파킨슨병 (parkinson disease) 관련 뉴스는 무엇인가요?">
-<strong>파킨슨병 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 4개입니다.
+<strong>파킨슨병 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (10건)
 
 ### [‘백 투 더 퓨처’ 주인공의 35년 싸움… “손 떨리기 전, 파킨슨병을 막아라”](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVJZWDF2X3JzSEFfSXVWSmtuNkNTOVAwTVhCMHpUNmstQ3ZFeUlaV0xlOHc2T1lNRWQxdE04bXVUTWtIY1p4RFg0QXFud05GaGllNy1DOXUzd1VIT2JBbUpDOUZmZ3J4dU56VU8yYmJMVlUyTUo4Mk5FbVNVRkw1TjF6Zw?oc=5)
 
@@ -64,14 +64,6 @@ last_modified_at: 2026-12-12
 2026-12-09
 
 출처: [LG헬로비전](https://news.google.com/rss/articles/CBMickFVX3lxTE5wZFNobUxmT2VvVGVOYWFTQ3Fxa21IMmxaTEFQZWlYN3ppVk5aN2pCWmR3N29oMmd5TXdFRUE2U1FOeEFWckJjTHBGNGdPdDVsSUswdnJzLU0wenRobHlzbThUZ2FHenhmR0R6VkVBWGlPUdIBdkFVX3lxTE5VMUtLSmlHd25CZjIwc1c5U2k0QkRtTmF4NDdxV1hEWThGdDdpa2dxWkFFUzZGOXhLNzR2QUdxSk9RX3Rld0dZelNQb3g1Smg1Q1RtMUR1Q2lqN29LMkFIbnE1YnZtWnFHQWRnSGpwQ2c3bXpoRXc?oc=5)
-
----
-
-### [한의학연, 신장 손상과 뇌 신경세포 염증반응 연관 가능성 규명](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NngtVk9pTkd2dDMxbXA4bU80VmgwcEpSWWJfS1Rubk5lSkR5TFd0WktKbi1MZGpJaTJDT3ZWenZXaEJMcXhfZUUtcFhKZlk4YU4tUVU5R1FydjFZQUU1REtCVGtlLXZDRDJIUw?oc=5)
-
-2026-12-08
-
-출처: [충청뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NngtVk9pTkd2dDMxbXA4bU80VmgwcEpSWWJfS1Rubk5lSkR5TFd0WktKbi1MZGpJaTJDT3ZWenZXaEJMcXhfZUUtcFhKZlk4YU4tUVU5R1FydjFZQUU1REtCVGtlLXZDRDJIUw?oc=5)
 
 ---
 

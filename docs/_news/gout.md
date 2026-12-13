@@ -3,9 +3,9 @@ layout: default
 title: "통풍 (gout) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "통풍 (gout) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 16개."
+description: "통풍 (gout) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 16개."
 permalink: /news/gout/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 통풍 (gout) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="통풍 (gout) 관련 뉴스는 무엇인가요?">
-<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 16개입니다.
+<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [2035년 요산 측정용 진단 시약 키트 시장: 통풍 부담과 바이오공정 품질관리가 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUFphMkpZMXFVTmh5c1VSVFBSSk55THQ0OFd3NWNxdm5WRFYyUjNlYjM5YXFaVmhXNGNKR1dsaktUY0FYNlVMblZWZm1BN1lrX0pWZGxwNjZheTVpMDNkVmRrVm1rZGFXZjFjdk1hMzRvak1VM3JMNTlXeTBwNEJNR2FHTU44WkNtV3duRUlQRmlwVGtNNzMzT2dEdkRYbTA4NDNCR3BKOWx0ZFE3UURzUUVwOVdYN3JNZkliOEEwYzM2elNBSS1xd2hxaDlVRW9XYXZ6OQ?oc=5)
+
+2026-12-12
+
+출처: [IndexBox](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUFphMkpZMXFVTmh5c1VSVFBSSk55THQ0OFd3NWNxdm5WRFYyUjNlYjM5YXFaVmhXNGNKR1dsaktUY0FYNlVMblZWZm1BN1lrX0pWZGxwNjZheTVpMDNkVmRrVm1rZGFXZjFjdk1hMzRvak1VM3JMNTlXeTBwNEJNR2FHTU44WkNtV3duRUlQRmlwVGtNNzMzT2dEdkRYbTA4NDNCR3BKOWx0ZFE3UURzUUVwOVdYN3JNZkliOEEwYzM2elNBSS1xd2hxaDlVRW9XYXZ6OQ?oc=5)
+
+---
 
 ### [통풍 환자들은 자가 치료로 인해 관절 변형과 부신 기능 부전을 겪게 됩니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFlXNmwxZGdrYkNqSW9vRjdCQnhBS3VJdmhWZERZQThKZHJPTnBoZmNLM1dXbTRQbXREZ1lZdEF3MS1Sb1FsdXpyN3lGYlpGeTBtOGNwaDlhTHNXaDhMSWRQVE5wZmI2dUJQbHo5TEtuaGE1bnZpM2FxbENGYnhGY040NFV0aktpcFhodVdhMGFwVmVhZjVOYTFYOA?oc=5)
 

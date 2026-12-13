@@ -3,9 +3,9 @@ layout: default
 title: "탈모 (alopecia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 27건, 관련 의약품 18개."
+description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 30건, 관련 의약품 18개."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 탈모 (alopecia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="탈모 (alopecia) 관련 뉴스는 무엇인가요?">
-<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 관련 의약품은 18개입니다.
+<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 관련 의약품은 18개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,31 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (30건)
+
+### [‘54세’ 이윤석, 충격 탈모 상태…“가발 벗으니 어머니 우셨다”](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
+
+2026-12-12
+
+출처: [매일경제](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
+
+---
+
+### [6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zRHZ5RVJLY21aazlDSzRscThMV0prTXBqMjlSLWtYYUFhY3NZLW43WHZkQTNWcHFUOTVPOFNXWlRuUQ?oc=5)
+
+2026-12-12
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zRHZ5RVJLY21aazlDSzRscThMV0prTXBqMjlSLWtYYUFhY3NZLW43WHZkQTNWcHFUOTVPOFNXWlRuUQ?oc=5)
+
+---
+
+### [[BIO톡]샤페론, 탈모 완화 샴푸 ‘보엘브 가르디앙’ 출시 外 라메디텍·셀트릭스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rRFdQZ2RZTE5JNUxqRW8zaXZXUFk5eTBJTDdsOUVlNktDc254NGZxVTBJX1NPdU8xOC1BZHlNemJpOW1RY1A1QjBwNjVyek9fZ2MwMmVwMG9XZmhkYU9jT0VoajlSR21EdEs2btIBcEFVX3lxTE4tNkRGdDRmWjRWM0ctckx0ejJueTBsdFZQS1NjUjEtcmlERVZjdzlNVGZORjZpT2RJcWV3V2F0UWJ2VlpGNnBzeWRZMHF0czdVYk1ydU9ZXzF4TTZ1dlNqaVRUb3M4WnNGT3dBQmdQNHo?oc=5)
+
+2026-12-12
+
+출처: [글로벌경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rRFdQZ2RZTE5JNUxqRW8zaXZXUFk5eTBJTDdsOUVlNktDc254NGZxVTBJX1NPdU8xOC1BZHlNemJpOW1RY1A1QjBwNjVyek9fZ2MwMmVwMG9XZmhkYU9jT0VoajlSR21EdEs2btIBcEFVX3lxTE4tNkRGdDRmWjRWM0ctckx0ejJueTBsdFZQS1NjUjEtcmlERVZjdzlNVGZORjZpT2RJcWV3V2F0UWJ2VlpGNnBzeWRZMHF0czdVYk1ydU9ZXzF4TTZ1dlNqaVRUb3M4WnNGT3dBQmdQNHo?oc=5)
+
+---
 
 ### [가발 벗은 이윤석, 탈모 상태 '충격'…"어머니가 우시더라"](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iX0c4dUZYZWpWb1hFeEREMUI4THhqYV9ldDZXdnA4U2RZMGJkYlhiQ2pqQXRCMXJXMjFwdm5EblNldUNqbmxkci16SVdKdk9yV3pqRVBrX2RYaEdaQjdJajVYdUs3SURpcEk2aVNJclQ4aUnSAXhBVV95cUxPengwV0xtbGtMdU11UldmR2N5S24yNE9SSTAteHpOQnhISGxvMHFBdnVpcEo5YmxjQ2xxTkJPSTk4dllILWJuSHVsNVNLNExtOFNEd2pnRzVTd3BCRVlGbnJHeWhfdVFJLXlBUlQtTVVWcndnQmJjNTc?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Simvastatin 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Simvastatin 관련 뉴스
@@ -39,6 +39,26 @@ last_modified_at: 2026-12-12
 
 ## 관련 뉴스 (50건)
 
+### [노보의 비만·당뇨약 위고비·오젬픽 성분, 코로나19 후유증 치료 길 열까](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">코로나19 후유증</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
+
+---
+
+### [당뇨약 먹다 6개월 안에 인슐린…췌장암 위험 26.5배](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
+
+---
+
 ### [서인숙, 20kg 증량 후 찾아온 요요와 당뇨·탈모 고통 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQ09nVUMxalpScXJZQ3JqeHhBd0VLNUg2ejMxdS1tcTgzMkxPcmZEQXI3MG5idkpYd2I0b0hyZGdYWVBWdnJkV3VqNTRIN2lzclVRMDhZVGxvaURhV25lTldRZTBodjFDVWxzVW9n?oc=5)
 
 2026-12-12 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">탈모</span>
@@ -51,7 +71,7 @@ last_modified_at: 2026-12-12
 
 ### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
 
-2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
 
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1VfdEtCZTMxLTMwQmZ2QmVCSVlIT3V5aW9vZVBmd21ta0RoMlZrLUstdk1mTW1oekN4bFpFbUpXRjdIZXVQRTBxbTYwaXJLNkdZbElSc3FLR05xTTViak9jZ3NUR1laZVRBWFFhMDVTSHd5RUEwWlFCa0tiaUI4SHI5MTMxZld2UVRIdWtEOGhJa2JfcktSWEhQRXc4VXBiZ2NIdU01T1F6dVpu?oc=5)
-
----
-
-### [덴마크 연구진, 혈액 단백질 13종으로 당뇨 등 만성질환 예측](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
-
----
-
-### [[이엠디] 고혈압 위험과도 연관된 잇몸병 예방하려면 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
 
 ---
 

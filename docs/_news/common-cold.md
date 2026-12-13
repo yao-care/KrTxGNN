@@ -3,9 +3,9 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 4개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 4개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 4개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
+
+### [초겨울 약국 감기약 시장, 액제 '판콜·판피린' 2강 구도 속 연질캡슐·시럽제 약진](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMUR6Um16emRWd0lWWDlNNGtBX1ZKUF9WTnU5UXVUSWdzQnoyaDc0dE5pazg4Y2daVkZrV3ZSOUpIcXhZYzRQVUNXYjBwb3FJdWN6TnJMZERiYXBmUThXSnZEYWhiUVlkckxZ?oc=5)
+
+2026-12-12
+
+출처: [한국의약통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMUR6Um16emRWd0lWWDlNNGtBX1ZKUF9WTnU5UXVUSWdzQnoyaDc0dE5pazg4Y2daVkZrV3ZSOUpIcXhZYzRQVUNXYjBwb3FJdWN6TnJMZERiYXBmUThXSnZEYWhiUVlkckxZ?oc=5)
+
+---
 
 ### [“감기인 줄 알았는데 석 달째”…축농증 급성·만성 가르는 12주 기준](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNXdVb05fNEU0aW1lbXZ0Rnh4LVF2WU5EUURSc2wzZ1Y1dmFULUg2UFlfeDZfWEhrOUswRmx5UnJqaGdCcnBzWU11bm5HcnZReUg4dUVKVGNGN2Q0ZzRiaG4zdll4WW1fTndreEJQRjdQM09MM3Z0SA?oc=5)
 

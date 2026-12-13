@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rivastigmine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Rivastigmine 관련 뉴스
@@ -222,16 +222,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4b0tqQ1pEUXdKRDluT2NaWFA2VF9xbnEzNlZFUUgyS3BYZzVtQ0M4cURPd2tCaUpZNWoxeVF6WW1IbTJrUEZOV0h5aGJhZzVYUXMyaVVrVDlPV08za1U2MEtIbmRMdjNEVkE?oc=5)
-
----
-
-### [한의학연, 신장 손상과 뇌 신경세포 염증반응 연관 가능성 규명](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NngtVk9pTkd2dDMxbXA4bU80VmgwcEpSWWJfS1Rubk5lSkR5TFd0WktKbi1MZGpJaTJDT3ZWenZXaEJMcXhfZUUtcFhKZlk4YU4tUVU5R1FydjFZQUU1REtCVGtlLXZDRDJIUw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
-
-출처: [충청뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NngtVk9pTkd2dDMxbXA4bU80VmgwcEpSWWJfS1Rubk5lSkR5TFd0WktKbi1MZGpJaTJDT3ZWenZXaEJMcXhfZUUtcFhKZlk4YU4tUVU5R1FydjFZQUU1REtCVGtlLXZDRDJIUw?oc=5)
 
 ---
 
@@ -532,6 +522,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5nQU5fc1d4SzlPejctUUJjMVdfMjNJX2owSVpGYjFaTXpzTl9NWnpyVFI4b2dYS0JSeUpqSC1Sdmk5OTJ6UXpieGx4UVBjV3JJc1JEaW1zVEhLenN2VG9ZdWRVQ250bDhFVmFSZw?oc=5)
+
+---
+
+### [중앙보훈병원 서제현 전문의, 한국녹내장학회 연암학술상 수상 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TZ3JsTU9EZXRTY3BGN2NfdjVUcVVPbFJWelhodlozZ0dJdnpIbUtkV0pkbjcxQ1h0andGWDVYTzNtc3BaUXJiUlFESGpCRmVVYS0xRQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">암</span> <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TZ3JsTU9EZXRTY3BGN2NfdjVUcVVPbFJWelhodlozZ0dJdnpIbUtkV0pkbjcxQ1h0andGWDVYTzNtc3BaUXJiUlFESGpCRmVVYS0xRQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dasatinib 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Dasatinib 관련 뉴스
@@ -42,6 +42,36 @@ last_modified_at: 2026-12-12
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[김수연의 헬스업] 연말 술자리, 다음 날까지 술 냄새 난다면…‘간’ 점검해야](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrM3hVQTdWckZDcV9PS2k3Tnd6SW81dWtmenBYTEZvRG1EcGVOeWpBSWc1bVJ5alBrZEY1TTN5cTRwdnFSSlBxRkQtaXlTQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L3)</span>
+
+출처: [www.dt.co.kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrM3hVQTdWckZDcV9PS2k3Tnd6SW81dWtmenBYTEZvRG1EcGVOeWpBSWc1bVJ5alBrZEY1TTN5cTRwdnFSSlBxRkQtaXlTQQ?oc=5)
+
+---
+
+### [당뇨약 먹다 6개월 안에 인슐린…췌장암 위험 26.5배](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L3)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
+
+---
+
+### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L3)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
+
+---
 
 ### [운동·식단관리 하는데 '당뇨병 전단계'? 원인 찾아봤더니](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L3)</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUHhFallRVlZfUmI4YXlJT1Q1azNMODBpNDRlQTJnMWpuTi1YeEd2S3NmaDUxLVh5b2Z5aEpiRkRFdFpGbzZBbjVTRktsVlVMTmloVmUwa1XSAVRBVV95cUxNeDk4c1BQOGZVTlJacDFsdkxqUV82VXdjaXFkaW1wS28zbFhyNkJLMDA1cXpMMjZWTnlwdWlPclpGUkVSa25nNUNSaEw2cFZrZUh4RGY?oc=5)
-
----
-
-### [말기 요로상피암·자궁경부암 신약 후보, 임상 3상서 효과 입증…허가 절차 착수](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MMFZmSlJqdHh4RjRwOU5JX1F0NDQ1eE5OT3VMTTUzMENHdTM3bFp5QUJ0ZV9wM0MxZU9TaWg4R0xNSHpiQ3ZEU1otbU5wOWJfTjhHWjRn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">암</span> <span class="news-indication-tag">요로상피암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L3)</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MMFZmSlJqdHh4RjRwOU5JX1F0NDQ1eE5OT3VMTTUzMENHdTM3bFp5QUJ0ZV9wM0MxZU9TaWg4R0xNSHpiQ3ZEU1otbU5wOWJfTjhHWjRn?oc=5)
-
----
-
-### [유명 男디자이너, 이혼 20년 만에 전처와 재혼…"암 투병 중에 돌봐줘" [MHN:글로벌]](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwUTlsX2laNkYwQ29sNkFsU3ZxQjdfNEJCUk1KLUVKY25aZVpyTjVpLVZkeHJiYUdWVFpFX3FHanotb3BKOVpGQVM4NzN0dXZfRmhPZ0s5S05ycDZ3c3Y2WTRYYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L3)</span>
-
-출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwUTlsX2laNkYwQ29sNkFsU3ZxQjdfNEJCUk1KLUVKY25aZVpyTjVpLVZkeHJiYUdWVFpFX3FHanotb3BKOVpGQVM4NzN0dXZfRmhPZ0s5S05ycDZ3c3Y2WTRYYw?oc=5)
-
----
-
-### [삼성바이오스-알테오젠 “항암제 이어 안질환제”](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMQnNhakJvYkVKczBDd09qM0RWVGl2SlczaWh6d2pBZkctcGVUR29rYXZHbXpDQngyd3lpNndRYTlURlI2RWU0NFlXUnZGV1diOFM1SURVcWlvay1Jamk1cW9IMA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">안질환</span>
-
-<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L3)</span>
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMQnNhakJvYkVKczBDd09qM0RWVGl2SlczaWh6d2pBZkctcGVUR29rYXZHbXpDQngyd3lpNndRYTlURlI2RWU0NFlXUnZGV1diOFM1SURVcWlvay1Jamk1cW9IMA?oc=5)
 
 ---
 

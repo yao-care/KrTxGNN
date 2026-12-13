@@ -3,9 +3,9 @@ layout: default
 title: "코로나19 후유증 (sequela of covid-19) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "코로나19 후유증 (sequela of covid-19) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
+description: "코로나19 후유증 (sequela of covid-19) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 2개."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # 코로나19 후유증 (sequela of covid-19) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="코로나19 후유증 (sequela of covid-19) 관련 뉴스는 무엇인가요?">
-<strong>코로나19 후유증 (sequela of covid-19)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
+<strong>코로나19 후유증 (sequela of covid-19)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [노보의 비만·당뇨약 위고비·오젬픽 성분, 코로나19 후유증 치료 길 열까](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
+
+2026-12-12
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
+
+---
 
 ### [노보노디스크, 비만약으로 코로나19 후유증 치료 도전](https://news.google.com/rss/articles/CBMickFVX3lxTE9XQ2JzOEZWYlUyeXhwdDZIdmN0R1diZnZvaVpmakJSSXdNWE1tQXktc0xZVkNQeWNHVWUwZ3FGTXVvTHhlT01ubVJsdnV6XzBHdEpoQ180dmM2eFFSVk5ydkhHVk93eDN0X1IyMWdackNQQQ?oc=5)
 

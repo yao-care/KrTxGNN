@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Ibuprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Ibuprofen 관련 뉴스는 무엇인가요?">
-<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (34건)
+## 관련 뉴스 (35건)
+
+### [초겨울 약국 감기약 시장, 액제 '판콜·판피린' 2강 구도 속 연질캡슐·시럽제 약진](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMUR6Um16emRWd0lWWDlNNGtBX1ZKUF9WTnU5UXVUSWdzQnoyaDc0dE5pazg4Y2daVkZrV3ZSOUpIcXhZYzRQVUNXYjBwb3FJdWN6TnJMZERiYXBmUThXSnZEYWhiUVlkckxZ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [한국의약통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMUR6Um16emRWd0lWWDlNNGtBX1ZKUF9WTnU5UXVUSWdzQnoyaDc0dE5pazg4Y2daVkZrV3ZSOUpIcXhZYzRQVUNXYjBwb3FJdWN6TnJMZERiYXBmUThXSnZEYWhiUVlkckxZ?oc=5)
+
+---
 
 ### [[칼람] O자로 휜 무릎, ‘퇴행성관절염’이 문제?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdEdvcHhSVnZhbnlDU2JVSmE3TDZtNFNDVW82Y0FnTzZXSXU2Y3p2MmlfWmw5MHJwRUxlWEtaM1dHRmowQXB2WHdRQXZCM2dOM3F0a0psc3BsazVweGRBSGprU0FXQVIwc1BOVmxn?oc=5)
 
