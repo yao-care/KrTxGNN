@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Simvastatin 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Simvastatin 관련 뉴스
@@ -39,6 +39,46 @@ last_modified_at: 2026-12-13
 
 ## 관련 뉴스 (50건)
 
+### [전국적으로 19만 2천 명 이상의 HIV 감염자가 항레트로바이러스 치료를 받고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
+
+---
+
+### [당뇨병 환자, ‘마음 건강’도 함께 살펴야… 정신질환 있으면 사망 위험 47% 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5)
+
+---
+
+### [혈당만 잡으면 끝(?)...심장·신장까지 지키는 당뇨병 치료](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pMHdSVlZMVXBTdUU4R283SGxyRUlRcmlTMXJZdlAxcW56T0JqbjhpMUJVZ3dzZm95dXp0YzM5aU1hcWN1UGJ3bzlzRVY2cTN5bE5wMUNhM09IeW5ERUYtb0xZeXhnNFROY2pTRTV3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [데일리메디팜](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pMHdSVlZMVXBTdUU4R283SGxyRUlRcmlTMXJZdlAxcW56T0JqbjhpMUJVZ3dzZm95dXp0YzM5aU1hcWN1UGJ3bzlzRVY2cTN5bE5wMUNhM09IeW5ERUYtb0xZeXhnNFROY2pTRTV3?oc=5)
+
+---
+
+### [삼성창원병원, ‘심뇌혈관질환 심포지엄 2026’ 개최](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdVZPM05XLTY3LXI2OWtKaTVrTWU0a0cwbmVZMi1lMEpjNk1RNk9EbXk5UGFPZEljNlQweEpQV0pUbXNCVHo1VzBXb1FwZGwtTjhrcnBOcThsMFlHbllILTFNT245RmNyT0E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdVZPM05XLTY3LXI2OWtKaTVrTWU0a0cwbmVZMi1lMEpjNk1RNk9EbXk5UGFPZEljNlQweEpQV0pUbXNCVHo1VzBXb1FwZGwtTjhrcnBOcThsMFlHbllILTFNT245RmNyT0E?oc=5)
+
+---
+
 ### [삼성창원병원, 경남 의료진과 심뇌혈관질환 치료·협력 방안 논의](https://news.google.com/rss/articles/CBMieEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWNIBeEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWA?oc=5)
 
 2026-12-13 <span class="news-indication-tag">혈관질환</span>
@@ -56,16 +96,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvN2NWa2gzdFZVcWxjTGEwMndERUJJOFVJYVpzdlJKSkdTMmhRQ2VJbjBxUjJRRmRoeEZVR1pCS3ZMR3l6dHo1dElNSXdtT2tnSXfSAVNBVV95cUxORWg4NnZPb0lfd2Y2WlFsaDdCdnkzMDh0SGR0ZkI3RE5PY1Q0Ti1SbS1lYjVzZ3BWNjZsdDFxNEY5dHN1V3E4eklxTnhPQzNoZWF6VQ?oc=5)
-
----
-
-### [비만치료제가 오십견 치료에도?... 동물실험서 어깨 관절 운동 개선](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pMVJSZFljSHVPWGZCRXpybXpTODI4VThQQjBTYk1IYTdJanBYVGhsTDZKZXY4ZVZjZE8xUFgxQUFXQUZHVk9abHpfdVBNUVJZQnlQbVI1SWRvRFBZRUo5SmRRLTJtOEZMcWdlc0Vn0gFzQVVfeXFMUFYwbEFJcUhfTU5hMHl6cGI3YmhZQllxemlCQWJwRlk3aEdQWm9qSXAzcjFwczBlaTZNQzJsRnRLUzZGMzFOUWZsLXdZQ2Mxc09jeEFucUhGbWhJZDRBZ3RwWGdIaGpHLUwwclIycVhac3Vobw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">당뇨</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pMVJSZFljSHVPWGZCRXpybXpTODI4VThQQjBTYk1IYTdJanBYVGhsTDZKZXY4ZVZjZE8xUFgxQUFXQUZHVk9abHpfdVBNUVJZQnlQbVI1SWRvRFBZRUo5SmRRLTJtOEZMcWdlc0Vn0gFzQVVfeXFMUFYwbEFJcUhfTU5hMHl6cGI3YmhZQllxemlCQWJwRlk3aEdQWm9qSXAzcjFwczBlaTZNQzJsRnRLUzZGMzFOUWZsLXdZQ2Mxc09jeEFucUhGbWhJZDRBZ3RwWGdIaGpHLUwwclIycVhac3Vobw?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
 
 출처: [중앙이코노미뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBBd3hDOW44YkgxSmg5ck9UZHAwRDdQTk1wV2hIdnhIRXV4VUd3cmk2SnpNd2V0US1IcXExTzU5UGhhUDM2bWlueVF3WU9wYVN1RkRPZHhuNnVDQUJlQnk1SnB1b0MzTEdkSl9TQTNRNHZTZw?oc=5)
-
----
-
-### [10년간 인슐린 주사를 맞아온 36세 여성은 새로운 유형의 당뇨병 진단을 다시 받았습니다.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
-
----
-
-### [매일 차 마시면 혈관질환 11%↓…단, 설탕·우유 넣으면 효과 뚝](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
-
-출처: [엔지오프레스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
-
----
-
-### [매일 차 마시면 혈관질환 11%↓…단, 설탕·우유 넣으면 효과 뚝](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14OS1yQmJvNUtZeEVfbndJc0pKN0wwS3gtdmtYSXVJYnlsNXdNYVpkTEJaZDBzUXlVY1ZzdXNtaTN0QXM1amhsUlAzaXB5cC0tRHB1OEhic3UxVXlYWGkyekRGZWVXU2Fq0gFsQVVfeXFMUFpDcWk2cHdGNmdmSUw4XzdkOWJGTXgyenVGWTNBM05TQk9qX0tPUWJTTDBCSGpEUG1raW9oY2tOcFUwTmptMUVwNE1UUmF4bzBQRVYtbGNaaGpoUjZCTnN0Zk81aFIwajZUaFFQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
-
-출처: [엔지오프레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14OS1yQmJvNUtZeEVfbndJc0pKN0wwS3gtdmtYSXVJYnlsNXdNYVpkTEJaZDBzUXlVY1ZzdXNtaTN0QXM1amhsUlAzaXB5cC0tRHB1OEhic3UxVXlYWGkyekRGZWVXU2Fq0gFsQVVfeXFMUFpDcWk2cHdGNmdmSUw4XzdkOWJGTXgyenVGWTNBM05TQk9qX0tPUWJTTDBCSGpEUG1raW9oY2tOcFUwTmptMUVwNE1UUmF4bzBQRVYtbGNaaGpoUjZCTnN0Zk81aFIwajZUaFFQ?oc=5)
 
 ---
 

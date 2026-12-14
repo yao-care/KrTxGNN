@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Norepinephrine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Norepinephrine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Norepinephrine 관련 뉴스는 무엇인가요?">
-<strong>Norepinephrine</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Norepinephrine</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (48건)
+## 관련 뉴스 (50건)
+
+### [30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’ 관리](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+---
+
+### [뇌졸중 5명 중 1명 ‘1년 내 사망’, 심근경색은 10년새 23% 늘어](https://news.google.com/rss/articles/CBMijwFBVV95cUxONjM0bjNjZ0xVeG9UODdnYVpPR0hHUmpTWThraXVMdzBvZS1kSUZrYWI4UDNwYl95M2JQUkhpcDNGZmlONG5rQ2xHRGNvU01VMURNS0Z3cUVrTV9NOXA3ZlhUNHlyZFV6di1XZ2Y1V0pzUUY3RHF3eU1pZTlVd0RQNWtqbmpEMFNtUTYtb2pNOA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMijwFBVV95cUxONjM0bjNjZ0xVeG9UODdnYVpPR0hHUmpTWThraXVMdzBvZS1kSUZrYWI4UDNwYl95M2JQUkhpcDNGZmlONG5rQ2xHRGNvU01VMURNS0Z3cUVrTV9NOXA3ZlhUNHlyZFV6di1XZ2Y1V0pzUUY3RHF3eU1pZTlVd0RQNWtqbmpEMFNtUTYtb2pNOA?oc=5)
+
+---
 
 ### [뇌 소혈관질환, 혈압·혈당 함께 관리하세요 [김태정의 진료실은 오늘도 맑음]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
 

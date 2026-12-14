@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lurbinectedin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # Lurbinectedin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Lurbinectedin 관련 뉴스는 무엇인가요?">
-<strong>Lurbinectedin</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Lurbinectedin</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
+
+### [전국적으로 19만 2천 명 이상의 HIV 감염자가 항레트로바이러스 치료를 받고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
+
+---
 
 ### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
 

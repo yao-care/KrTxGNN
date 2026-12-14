@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Olmesartan 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/olmesartan/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Olmesartan 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’ 관리](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+---
 
 ### [‘54세’ 이윤석, 충격 탈모 상태…“가발 벗으니 어머니 우셨다”](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
-
----
-
-### [혈압약, 심혈관 저위험군에서도 예방 효과…절대 이득은 고위험군서 더 커](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5)
 
 ---
 

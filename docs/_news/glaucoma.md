@@ -3,9 +3,9 @@ layout: default
 title: "녹내장 (glaucoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "녹내장 (glaucoma) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 8개."
+description: "녹내장 (glaucoma) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 8개."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # 녹내장 (glaucoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="녹내장 (glaucoma) 관련 뉴스는 무엇인가요?">
-<strong>녹내장 (glaucoma)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 8개입니다.
+<strong>녹내장 (glaucoma)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [40대 이후 백내장, 녹내장 발생하는 이유](https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOTJLQWdhVERQeWJkLWxkUkI0WkVzQ2NhU1VqTGl2SmxvS0JwRy1uSFd0ZVF6czctTTlwdFhqdGhRcnpHTUQ0SWhYQnEwNVRrQUNsbnhvb1pvQ0tmSUNzajYxUjdOMEo1a3I4N9IBcEFVX3lxTE9sdUYyaTNpODRqWG90MTE0YTR3Y09oYk1WNUZRclo2WC02RU5aTDlTd3JDeU1pbDVta0pNa01Ba1JmdnVWUGJ6bDdmWDdZbGRaT2JNZjh0dXd4RGpwSV9SbnFUdVFaSW8yeFZoUFFrZGU?oc=5)
+
+2026-12-14
+
+출처: [톱클래스](https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOTJLQWdhVERQeWJkLWxkUkI0WkVzQ2NhU1VqTGl2SmxvS0JwRy1uSFd0ZVF6czctTTlwdFhqdGhRcnpHTUQ0SWhYQnEwNVRrQUNsbnhvb1pvQ0tmSUNzajYxUjdOMEo1a3I4N9IBcEFVX3lxTE9sdUYyaTNpODRqWG90MTE0YTR3Y09oYk1WNUZRclo2WC02RU5aTDlTd3JDeU1pbDVta0pNa01Ba1JmdnVWUGJ6bDdmWDdZbGRaT2JNZjh0dXd4RGpwSV9SbnFUdVFaSW8yeFZoUFFrZGU?oc=5)
+
+---
 
 ### [AI 활용한 녹내장 선별검사, 전문 판독 인력보다 높은 예측 성능 보여](https://news.google.com/rss/articles/CBMibEFVX3lxTFA3NkFqZDktdHRScTRSZm4wSkdkbjY4MW4zVFJvY2JLYW1SWDhjblBFU2R4b1ZULXFkZnVWWl8wc0FEdlNGRnZOWDBHcGZYejkxaWNaVHBxZXpYbzJBcjJKOHZOejdNSVdFSkFWdA?oc=5)
 
@@ -52,11 +60,11 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [“어두운 곳에서 스마트폰보다 최악입니다” 실명 부르는 백내장·녹내장 유발 최악의 습관](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
+### [“어두운 곳에서 스마트폰보다 최악입니다” 실명 부르는 백내장·녹내장 유발 최악의 습관](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HRXRuN0ZJUmNuMU5VYTQ1RmNYMHVOUko5Z1lsdmYxMDZCcm9sTF9zYmE1azAybkZ0dU9lZHVKSWM3eGpsNE1DdUpVc283ZmpzRjdUbjFZc0dTTU8yQUxr?oc=5)
 
 2026-12-10
 
-출처: [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HRXRuN0ZJUmNuMU5VYTQ1RmNYMHVOUko5Z1lsdmYxMDZCcm9sTF9zYmE1azAybkZ0dU9lZHVKSWM3eGpsNE1DdUpVc283ZmpzRjdUbjFZc0dTTU8yQUxr?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
 
 ---
 
@@ -72,7 +80,7 @@ last_modified_at: 2026-12-13
 
 2026-12-08
 
-출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRFBURl9DSWJxT05BU2xhRXplQW90MzhxZDR1U0tiOFpRVVNXUERNaGpBbmNoUmlBVUNFaHVpR2xtNjJKamRMbkdfMzRlcXNBZzUwYk9aYnpaUWNnVWw0NVg1bVZOaFJPeXc?oc=5) · [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VeWVWOVZOeVVpTFBVbmFsTFZ6VmktRXlNTVdhcGhKellvNldxTm1zRUVvM1ROZUNRVzhVbjRBQU93SUh3eHhwLTE3QURCRUU0Vnd4OEhKZGI?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNVo2TUxzdHJ2V3RPN3pJNnp1WDF2WDh4R3pvclZ1MkJ6eDdseGsxdjF5V2NaUXo1ejFtd0VkSmlkRWU5aHNvTnpsTW82WGlVcjNkR1k3V2ltQ0JBa2FMemYzdVhmVWd2MUE?oc=5) · [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBwTDVLYlVMdWJacGt4UG9OR1N6R3I4WUlSNlhaWWpEaHlXSkduVk0tc0FOS1dla3pjZmRpZHdPSXRFVkZFYlJUaDBzUUgtUlEzblZrc0ZOR1Q5RjlmTkp4Q0NmaWdOVUJDZUE?oc=5) · [헬스비즈](https://news.google.com/rss/articles/CBMibkFVX3lxTE9KMTBHYlhCYnUxRU5IdHMzRVdBTWlPUEJFbUt2aHY1UjVlbDk0aXZmVHB4ZzRLajZJMUFndldpWnV4LVEySm9DWFduTkJELS1ERzE1cG9tUUNxNy1rUGJZZk1FVHZXbTdqUC1GRFpR?oc=5)
+출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRFBURl9DSWJxT05BU2xhRXplQW90MzhxZDR1U0tiOFpRVVNXUERNaGpBbmNoUmlBVUNFaHVpR2xtNjJKamRMbkdfMzRlcXNBZzUwYk9aYnpaUWNnVWw0NVg1bVZOaFJPeXc?oc=5) · [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VeWVWOVZOeVVpTFBVbmFsTFZ6VmktRXlNTVdhcGhKellvNldxTm1zRUVvM1ROZUNRVzhVbjRBQU93SUh3eHhwLTE3QURCRUU0Vnd4OEhKZGI?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNVo2TUxzdHJ2V3RPN3pJNnp1WDF2WDh4R3pvclZ1MkJ6eDdseGsxdjF5V2NaUXo1ejFtd0VkSmlkRWU5aHNvTnpsTW82WGlVcjNkR1k3V2ltQ0JBa2FMemYzdVhmVWd2MUE?oc=5)
 
 ---
 

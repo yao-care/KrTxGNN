@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "치매 (alzheimer disease) 관련 뉴스"
+title: "알츠하이머병 (alzheimer disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
+description: "알츠하이머병 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# 치매 (alzheimer disease) 관련 뉴스
+# 알츠하이머병 (alzheimer disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="치매 (alzheimer disease) 관련 뉴스는 무엇인가요?">
-<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 3개입니다.
+<p class="key-answer" data-question="알츠하이머병 (alzheimer disease) 관련 뉴스는 무엇인가요?">
+<strong>알츠하이머병 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘치매’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘알츠하이머병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,22 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[지식채널e] 늦게 나타난 알츠하이머병 증상, 뇌에서 찾은 치료의 실마리 - Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydUkzOFdYTmNfZlVfdXhsdXkzQ3BUWnduZGk5TWNqa1JkZU8wOVdNRm03WTlmLVptdjhkaXdEYXNlM2VlR0FjOUJzclVsa0Zab09uTzdzRjQtM3l6alBqMXRqRDZhc3hw?oc=5)
+
+2026-12-14
+
+출처: [Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydUkzOFdYTmNfZlVfdXhsdXkzQ3BUWnduZGk5TWNqa1JkZU8wOVdNRm03WTlmLVptdjhkaXdEYXNlM2VlR0FjOUJzclVsa0Zab09uTzdzRjQtM3l6alBqMXRqRDZhc3hw?oc=5)
+
+---
+
+### [소리만 키워주는 줄 알았는데…보청기가 노년기 낙상과 치매까지 막는다](https://news.google.com/rss/articles/CBMigwFBVV95cUxOblpCd1h6Q1Fuc1Ftb0tWSi01cFRieUJPSzEtQjlwZGtWSkE0alB0a0N3bkV6Rnh6WndDNjlNSV9JMXdYcmIycGhkWENtaUpoUG5vVXcxMXFqMnJOTVdjYjNTNS1qZGNDMDNfXy10dHB2R2hBZHdibVRST0Zfc3pKcnRXUQ?oc=5)
+
+2026-12-14
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxOblpCd1h6Q1Fuc1Ftb0tWSi01cFRieUJPSzEtQjlwZGtWSkE0alB0a0N3bkV6Rnh6WndDNjlNSV9JMXdYcmIycGhkWENtaUpoUG5vVXcxMXFqMnJOTVdjYjNTNS1qZGNDMDNfXy10dHB2R2hBZHdibVRST0Zfc3pKcnRXUQ?oc=5)
+
+---
 
 ### [잠을 너무 많이 자는 것이 건강 문제의 징후일까요?](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
 
@@ -135,6 +151,14 @@ last_modified_at: 2026-12-13
 2026-12-10
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzUGpFVnl5Y0tmZ3I4OFQ0aGY5Z0k4OF84ZnJhX2x6WWVfYVpobVhMajhaM1daZWJycU45RU9qMW5OcUV1VnFyVG54cjFOdGsxMmc4RHlvZ1N4UDNrQTlkd0dvLTFSWXR2c1E?oc=5)
+
+---
+
+### [“초콜릿 한 조각으론 부족했다”…치매 예방·지연과 맞물린 14개 위험 요인](https://news.google.com/rss/articles/CBMieEFVX3lxTE9PN1RERFNkODdSbUFMdWZUMWNBUExScUdVTWNBczdGbWtRWENacWpkVW9Ieldfd3pTNlIwTVJGZEEwbDJrUzJ0QmFGd3Q1OVBHM0NycHJOeXZGcVBZOHFHdGI0UFVfUjlPekhFc2Z4M05JT0tnRHM3bw?oc=5)
+
+2026-12-09
+
+출처: [뉴스와](https://news.google.com/rss/articles/CBMieEFVX3lxTE9PN1RERFNkODdSbUFMdWZUMWNBUExScUdVTWNBczdGbWtRWENacWpkVW9Ieldfd3pTNlIwTVJGZEEwbDJrUzJ0QmFGd3Q1OVBHM0NycHJOeXZGcVBZOHFHdGI0UFVfUjlPekhFc2Z4M05JT0tnRHM3bw?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ last_modified_at: 2026-12-13
 2026-11-29
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZE1rUm1sQkVucmNFT2p2Qk93M205WVJWdlJveTZZbjNwOEVGVnZKZF9KRXVfcmFzODBxWVlkNzFGQ0V3Z1h2c25mMGc5eGhLLTBLdHVPT2NfUnNPYkRvUzl5cWJDN09QS1pyN1lB?oc=5)
-
----
-
-### [만성적 외로움, 치매 위험 38% 높이는 것과 연관돼 - 연구 결과](https://news.google.com/rss/articles/CBMinAFBVV95cUxNejI5cGZfMDYwS2tJanBKLW1DdWlIUVJ0Y05XdmgyREFHN0xGaHRwOVFuUmt0eHFqLWpvSnVlVUJLZVpPRXVkdXJuR0ZuWC1nTUtqNlVnSVNsQnI5YUlpenNsNlRlbHJNRFpBdnhOdVJUNGtiN1gtanVFR3Brd21OVXpNdHBSVTd5RVVLQzhQdzNxMkVCMHhLTlZaSUE?oc=5)
-
-2026-11-28
-
-출처: [Mezha.net](https://news.google.com/rss/articles/CBMinAFBVV95cUxNejI5cGZfMDYwS2tJanBKLW1DdWlIUVJ0Y05XdmgyREFHN0xGaHRwOVFuUmt0eHFqLWpvSnVlVUJLZVpPRXVkdXJuR0ZuWC1nTUtqNlVnSVNsQnI5YUlpenNsNlRlbHJNRFpBdnhOdVJUNGtiN1gtanVFR3Brd21OVXpNdHBSVTd5RVVLQzhQdzNxMkVCMHhLTlZaSUE?oc=5)
-
----
-
-### [유발 하라리 "AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것"](https://news.google.com/rss/articles/CBMiakFVX3lxTE95RU1PNlNiY0JfcU5aeVZFektZcjFKdkpNQzFsWnBvUDROSmtZRUR2Vnk0TVppU0NXOENDdXhnc2M3Mjd3SUs1ZTBFY1BPNEViZmNjb3lkU0hqRkFjS1Q3WmxIcTNmWURsdkE?oc=5)
-
-2026-11-28
-
-출처: [AI타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE95RU1PNlNiY0JfcU5aeVZFektZcjFKdkpNQzFsWnBvUDROSmtZRUR2Vnk0TVppU0NXOENDdXhnc2M3Mjd3SUs1ZTBFY1BPNEViZmNjb3lkU0hqRkFjS1Q3WmxIcTNmWURsdkE?oc=5)
-
----
-
-### [“치매 단백질 없어도 기억력 저하”…뇌 소혈관 손상·인지장애 기전 규명](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ncGRGZ0h4RnlYNEFFUVBMTU85VVB1aHJ4WVA5aDhEc2tKRmNFMWQ2c2s1RXlZeFYwSTVRb0ZISnJhN05qdTFUVTdMNWxvWV9lZ3VBckx3bTZHaDVBanhPTUhBTFZNTlVQNlE?oc=5)
-
-2026-11-27
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ncGRGZ0h4RnlYNEFFUVBMTU85VVB1aHJ4WVA5aDhEc2tKRmNFMWQ2c2s1RXlZeFYwSTVRb0ZISnJhN05qdTFUVTdMNWxvWV9lZ3VBckx3bTZHaDVBanhPTUhBTFZNTlVQNlE?oc=5)
 
 ---
 

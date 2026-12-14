@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Atosiban 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Atosiban 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Atosiban 관련 뉴스는 무엇인가요?">
-<strong>Atosiban</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Atosiban</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (43건)
+## 관련 뉴스 (44건)
+
+### [삼성창원병원, ‘심뇌혈관질환 심포지엄 2026’ 개최](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdVZPM05XLTY3LXI2OWtKaTVrTWU0a0cwbmVZMi1lMEpjNk1RNk9EbXk5UGFPZEljNlQweEpQV0pUbXNCVHo1VzBXb1FwZGwtTjhrcnBOcThsMFlHbllILTFNT245RmNyT0E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdVZPM05XLTY3LXI2OWtKaTVrTWU0a0cwbmVZMi1lMEpjNk1RNk9EbXk5UGFPZEljNlQweEpQV0pUbXNCVHo1VzBXb1FwZGwtTjhrcnBOcThsMFlHbllILTFNT245RmNyT0E?oc=5)
+
+---
 
 ### [삼성창원병원, 경남 의료진과 심뇌혈관질환 치료·협력 방안 논의](https://news.google.com/rss/articles/CBMieEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWNIBeEFVX3lxTE4ybXZkeFlHaTNrZWxlaTBrbTdteUhpV3Jhdnh3RE8zZjV1MG1jR21uWHJlU2pIOWlkS2NjMldlckk1VkVoRVZLbDNyZDFLOUl1YnpGNU5HSGxJMGlTR3RuMUJPQ21WbUtpZzZMV0l6RjdiSW9xZnZuWA?oc=5)
 

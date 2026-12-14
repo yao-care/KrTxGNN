@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cholecalciferol 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/cholecalciferol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Cholecalciferol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Cholecalciferol 관련 뉴스는 무엇인가요?">
-<strong>Cholecalciferol</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Cholecalciferol</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/cholecalciferol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [매년 겨울 찾아오는 무기력감…‘계절성 정동장애’일까? [Isseu Pick]](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PYk5iVW8wdGdNM2FoRy1Bck1UNVRXU1drTS1FbG03LUd5SnJrbmR4R1pmVTFndURwcWFDY0RXblYwZXZ5Q2ZaZU45YU9hRGpfNGpORw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">비타민D 결핍</span>
+
+<span class="news-basis">연결 근거: “비타민D 결핍” → 기존 적응증</span>
+
+출처: [매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PYk5iVW8wdGdNM2FoRy1Bck1UNVRXU1drTS1FbG03LUd5SnJrbmR4R1pmVTFndURwcWFDY0RXblYwZXZ5Q2ZaZU45YU9hRGpfNGpORw?oc=5)
+
+---
 
 ### [잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8teUlDSWVtWWIzVlQ1UmNySG8yaGtOR0IzYlBJVGNwZ2tYZ2hENml4cUtpeS1WV2FGN1p1bjlJUUdKaHlwN3NWbnlkV1RoZ0JBTlVrRm54NTQ1V0phMXJ5RXVtcDEwQQ?oc=5)
 

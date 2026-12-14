@@ -3,9 +3,9 @@ layout: default
 title: "다발골수종 (plasma cell myeloma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "다발골수종 (plasma cell myeloma) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 7개."
+description: "다발골수종 (plasma cell myeloma) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 7개."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # 다발골수종 (plasma cell myeloma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="다발골수종 (plasma cell myeloma) 관련 뉴스는 무엇인가요?">
-<strong>다발골수종 (plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 7개입니다.
+<strong>다발골수종 (plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,71 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (22건)
+
+### [다발골수종 치료제 3종에 ‘다라투무맙’ 추가했더니…질병 진행·사망 위험 65% 감소](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WGNuSXN4bUo5T3ZFeENVcnppZWk3c2tkckxZbWlwUnpGMTcyNW5ETk92SnpmVkZYRXVPSm5xTmxQRHN0dzBJSjJsY1FLd3ZvX0Rvd3VJTjVXaFNvMWFPTG9meDlXS1k?oc=5)
+
+2026-12-14
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WGNuSXN4bUo5T3ZFeENVcnppZWk3c2tkckxZbWlwUnpGMTcyNW5ETk92SnpmVkZYRXVPSm5xTmxQRHN0dzBJSjJsY1FLd3ZvX0Rvd3VJTjVXaFNvMWFPTG9meDlXS1k?oc=5)
+
+---
+
+### [다발골수종 치료 지각변동…이중항체 전진 배치 본격화](https://news.google.com/rss/articles/CBMicEFVX3lxTFBoRFpieUllbS1uMDBHVWdtajFZX0NiT0pDWlBrSW02V0NSTU53R01ScEJKRXF5Vmd1NUQ3T3VURHprSDh5NGdhVV9hSEczRGR1M3Vpak1jUWdwS3NuVjRGLU9hamRLS2F6T1VQOFh1WUg?oc=5)
+
+2026-12-14
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTFBoRFpieUllbS1uMDBHVWdtajFZX0NiT0pDWlBrSW02V0NSTU53R01ScEJKRXF5Vmd1NUQ3T3VURHprSDh5NGdhVV9hSEczRGR1M3Vpak1jUWdwS3NuVjRGLU9hamRLS2F6T1VQOFh1WUg?oc=5)
+
+---
+
+### [[ASH] J&J, ‘테크베일리+탈베이’ 임상3상 다발골수종 진행·사망 위험 89%↓](https://news.google.com/rss/articles/CBMibEFVX3lxTFBCdnlodWU1b1E0c3B6OW9TS1JFWEVlcUFaWTBUZHBBeDRXMjVGYlh4dWJHUnVJSzBHaWIwSm1zZTM2b2hVMVdNUGM3WE5JdWFVSGFXZHdha3BJY2xYbFdvNzBjRERXX3BWMEJGadIBcEFVX3lxTE5YWFNial9ua3ZRZTdXSFlvd2dDUi01QkFWV1Btbko1c0tOcHZaamRvaTdNbmZFc0hmaURnWFdIb2ZvRWtKUXRxVlNBVGU5Y3MxSndoZGtmaUZyUlE2aEFsM0hUUlV1QlA4d2NYR0ZCZnE?oc=5)
+
+2026-12-14
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBCdnlodWU1b1E0c3B6OW9TS1JFWEVlcUFaWTBUZHBBeDRXMjVGYlh4dWJHUnVJSzBHaWIwSm1zZTM2b2hVMVdNUGM3WE5JdWFVSGFXZHdha3BJY2xYbFdvNzBjRERXX3BWMEJGadIBcEFVX3lxTE5YWFNial9ua3ZRZTdXSFlvd2dDUi01QkFWV1Btbko1c0tOcHZaamRvaTdNbmZFc0hmaURnWFdIb2ZvRWtKUXRxVlNBVGU5Y3MxSndoZGtmaUZyUlE2aEFsM0hUUlV1QlA4d2NYR0ZCZnE?oc=5)
+
+---
+
+### [J&J 삼중항체 '라만타미그', 다발골수종 2상서 ORR 100%…지아이이노 'GI-102' 병용 전략 주목](https://news.google.com/rss/articles/CBMibEFVX3lxTE5RWkFQQm9jdWkxa1JGZkgxbkJwYkllU1pRd3V2alJtcm9YbndxdmYxMUNRdTNjSHVDTkVzSkpSQjBROHZMUHUwZFllWkpVRHhUZmJaeGNENnVDNDEwMThhdkdUa1VOVTE1VGduONIBcEFVX3lxTE01RmFQN1dtdVR2YnhLSk5IX1MwMGVnZUxhSkQ2NERGYWlLTmkzWkpDYTJKUTF5M3Q5bDdxMTAtZ2FCeE41OEViNGVqeWdzZXhkNDRBOFJUeUsxczY3T0JLd2o3a0NacjhnUWY3ZmkwRng?oc=5)
+
+2026-12-14
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE5RWkFQQm9jdWkxa1JGZkgxbkJwYkllU1pRd3V2alJtcm9YbndxdmYxMUNRdTNjSHVDTkVzSkpSQjBROHZMUHUwZFllWkpVRHhUZmJaeGNENnVDNDEwMThhdkdUa1VOVTE1VGduONIBcEFVX3lxTE01RmFQN1dtdVR2YnhLSk5IX1MwMGVnZUxhSkQ2NERGYWlLTmkzWkpDYTJKUTF5M3Q5bDdxMTAtZ2FCeE41OEViNGVqeWdzZXhkNDRBOFJUeUsxczY3T0JLd2o3a0NacjhnUWY3ZmkwRng?oc=5)
+
+---
+
+### [화이자 엘렉스피오, 3제 병용 대비 다발골수종 진행 44% 낮춰](https://news.google.com/rss/articles/CBMibEFVX3lxTE44Wjl1eHpNMERFX1dtcUQwQnJiZzVoczBxY01FZWg3UE9WWW03NmdSaXZoYWo2YlpiZU96OHpEWnIyc0duaWpISjk0NkxuTzJMaUJqeWE0b0Z2X1Bsa2I3dXlTZF9LQWRHenpWQQ?oc=5)
+
+2026-12-14
+
+출처: [팜뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE44Wjl1eHpNMERFX1dtcUQwQnJiZzVoczBxY01FZWg3UE9WWW03NmdSaXZoYWo2YlpiZU96OHpEWnIyc0duaWpISjk0NkxuTzJMaUJqeWE0b0Z2X1Bsa2I3dXlTZF9LQWRHenpWQQ?oc=5)
+
+---
+
+### [J&J, 재발·신규 다발골수종 항체 병용 임상 성적표 공개](https://news.google.com/rss/articles/CBMibEFVX3lxTFAzRC04bkRhWGRRNG5Ld2VuMURRVVI5ZmlnZV9ocWFlcjZDQTlKaGl6bHFsZ3FYSFNQVUZDYmEtMmRUQ2tEbHpRMlRGaTgyNzhsVW9BVWR1MXFRUzVJbDdjd0ctQVZLNUhjWUZPVg?oc=5)
+
+2026-12-13
+
+출처: [팜뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTFAzRC04bkRhWGRRNG5Ld2VuMURRVVI5ZmlnZV9ocWFlcjZDQTlKaGl6bHFsZ3FYSFNQVUZDYmEtMmRUQ2tEbHpRMlRGaTgyNzhsVW9BVWR1MXFRUzVJbDdjd0ctQVZLNUhjWUZPVg?oc=5)
+
+---
+
+### [[ASH] BMS '젠벡서스' 병용요법, 다발골수종 3상서 PFS 2배 이상 연장](https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZ0IzUTRxVW5ZOVhMRWJEU29YYnFDR205ZmpuOTdZMHBtUV9PTTRpdVU1RWJXNXZaOTlFTFdMQkFkcEUybnpVT2JzdjhBM0ZFdEFtTzhvMWVTckhpYzg2bnp2cEVNVkViMDdHR9IBcEFVX3lxTE5WV2E5VEVUTFY2R2xSUUNWNkdoQThic0hlT1hvWFdPTnVDRjJfZGlFSXdnMGRRZWN1dnl3Z0MyYmNTZ0tkXzZhS3RRVTdRZVlxMUJpVFZqMXY1Ylk1aU5fak9zQy1yNHV0bTExb2hNamo?oc=5)
+
+2026-12-13
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZ0IzUTRxVW5ZOVhMRWJEU29YYnFDR205ZmpuOTdZMHBtUV9PTTRpdVU1RWJXNXZaOTlFTFdMQkFkcEUybnpVT2JzdjhBM0ZFdEFtTzhvMWVTckhpYzg2bnp2cEVNVkViMDdHR9IBcEFVX3lxTE5WV2E5VEVUTFY2R2xSUUNWNkdoQThic0hlT1hvWFdPTnVDRjJfZGlFSXdnMGRRZWN1dnl3Z0MyYmNTZ0tkXzZhS3RRVTdRZVlxMUJpVFZqMXY1Ylk1aU5fak9zQy1yNHV0bTExb2hNamo?oc=5)
+
+---
+
+### [J&J 삼중항체 '라만타믹' 병용, 신규 다발골수종 2상서 반응률 100%](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTVvTy1mRHpXX3VLYVhreUw0aW9qNWlidG4zc1NlRS1MclVwWjM4a2pkU2VkenpvY1JCTHBPNW9zU3VWdnpjb2pEb0lPWmI2LXdmRlBSMktqdC01Sml3NnRpeXpZcWE3Wkh3MGNnY1VwUWZrSVJIMGE4aFlUWHdiSEIxdHZ4Y1RqRFZzTVlDa19VdnJUQlgyX2ZqMllvQ0lWOVBMTzh4S0U?oc=5)
+
+2026-12-13
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTVvTy1mRHpXX3VLYVhreUw0aW9qNWlidG4zc1NlRS1MclVwWjM4a2pkU2VkenpvY1JCTHBPNW9zU3VWdnpjb2pEb0lPWmI2LXdmRlBSMktqdC01Sml3NnRpeXpZcWE3Wkh3MGNnY1VwUWZrSVJIMGE4aFlUWHdiSEIxdHZ4Y1RqRFZzTVlDa19VdnJUQlgyX2ZqMllvQ0lWOVBMTzh4S0U?oc=5)
+
+---
 
 ### [다발골수종 초기 치료 후 남은 암세포, 단기 면역요법 받은 37명 중 34명서 미검출](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sV3JrSXU1MDUwU25hWXp6ME9SZnloa3NqZTRoUDM3NFQ5ckdXdnpBcms5Qk05MlZDYVVuV2ZRMF85bjBsU3h1ZWs3Um1wWjZoanVIVHdJWlRUSnA0UnZFSWtFaF9zTzRJR016Mw?oc=5)
 
@@ -69,19 +133,19 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [[ASH 2026] 얀센 탈베이ㆍ텍베일리, 재발/불응성 다발골수종 사망 위험 62% ↓](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaQndhc0lyN00tdHlMbTcyWWNxNWRJUE1aSXR1WDZkdmp6NDdLTnFXeEROYldCWVNzaWIxdjFDdEh1UW5tdGpjQkNNSzNaaExzYkhuVEFOdnBURmhZMjBGU1BHazVKWFRY?oc=5)
-
-2026-12-12
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaQndhc0lyN00tdHlMbTcyWWNxNWRJUE1aSXR1WDZkdmp6NDdLTnFXeEROYldCWVNzaWIxdjFDdEh1UW5tdGpjQkNNSzNaaExzYkhuVEFOdnBURmhZMjBGU1BHazVKWFRY?oc=5)
-
----
-
 ### [J&J, 다발성 골수종 초기 치료서 탈베이·테크베일리 병용 효과 입증 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE04MGtFR0FiQlVuTmFvS1o1bjg4cVM1Vi1rVlN6VExfZDZoQWVkTzktMUZ5MTUxZ1l0MlJvQUVSQWkzLWlveldZSWY5eHA2Z1IwVktmTw?oc=5)
 
 2026-12-12
 
 출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE04MGtFR0FiQlVuTmFvS1o1bjg4cVM1Vi1rVlN6VExfZDZoQWVkTzktMUZ5MTUxZ1l0MlJvQUVSQWkzLWlveldZSWY5eHA2Z1IwVktmTw?oc=5)
+
+---
+
+### [[ASH 2026] 얀센 탈베이ㆍ텍베일리, 재발/불응성 다발골수종 사망 위험 62% ↓](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaQndhc0lyN00tdHlMbTcyWWNxNWRJUE1aSXR1WDZkdmp6NDdLTnFXeEROYldCWVNzaWIxdjFDdEh1UW5tdGpjQkNNSzNaaExzYkhuVEFOdnBURmhZMjBGU1BHazVKWFRY?oc=5)
+
+2026-12-12
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaQndhc0lyN00tdHlMbTcyWWNxNWRJUE1aSXR1WDZkdmp6NDdLTnFXeEROYldCWVNzaWIxdjFDdEh1UW5tdGpjQkNNSzNaaExzYkhuVEFOdnBURmhZMjBGU1BHazVKWFRY?oc=5)
 
 ---
 

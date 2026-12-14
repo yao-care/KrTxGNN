@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Ramipril 관련 뉴스
@@ -41,6 +41,36 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’ 관리](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+---
+
+### [뇌졸중 5명 중 1명 ‘1년 내 사망’, 심근경색은 10년새 23% 늘어](https://news.google.com/rss/articles/CBMijwFBVV95cUxONjM0bjNjZ0xVeG9UODdnYVpPR0hHUmpTWThraXVMdzBvZS1kSUZrYWI4UDNwYl95M2JQUkhpcDNGZmlONG5rQ2xHRGNvU01VMURNS0Z3cUVrTV9NOXA3ZlhUNHlyZFV6di1XZ2Y1V0pzUUY3RHF3eU1pZTlVd0RQNWtqbmpEMFNtUTYtb2pNOA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMijwFBVV95cUxONjM0bjNjZ0xVeG9UODdnYVpPR0hHUmpTWThraXVMdzBvZS1kSUZrYWI4UDNwYl95M2JQUkhpcDNGZmlONG5rQ2xHRGNvU01VMURNS0Z3cUVrTV9NOXA3ZlhUNHlyZFV6di1XZ2Y1V0pzUUY3RHF3eU1pZTlVd0RQNWtqbmpEMFNtUTYtb2pNOA?oc=5)
+
+---
+
+### [삼성창원병원, ‘심뇌혈관질환 심포지엄 2026’ 개최](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdVZPM05XLTY3LXI2OWtKaTVrTWU0a0cwbmVZMi1lMEpjNk1RNk9EbXk5UGFPZEljNlQweEpQV0pUbXNCVHo1VzBXb1FwZGwtTjhrcnBOcThsMFlHbllILTFNT245RmNyT0E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdVZPM05XLTY3LXI2OWtKaTVrTWU0a0cwbmVZMi1lMEpjNk1RNk9EbXk5UGFPZEljNlQweEpQV0pUbXNCVHo1VzBXb1FwZGwtTjhrcnBOcThsMFlHbllILTFNT245RmNyT0E?oc=5)
+
+---
 
 ### [불안은 ‘뇌’ 아닌 ‘심장’에서 비롯된다](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalNLX3IwWXVlODlnMmVZQnVublhKZmF4ZkM2RGhpNDdjdlR1enhtNGE5MVRNbWFHbHFGd1BNNXFnT2dhRk1ubzFWRjN6Nkp5UjJkNEhILThlZ25hZHJjNlM4OUNhYUEyZlc00gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
----
-
-### [양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’ 위험도 커진다](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
-
----
-
-### [광주시, 노인복지관서 심뇌혈관질환 예방 건강 강좌 개최](https://news.google.com/rss/articles/CBMickFVX3lxTE9nbmFPSGlrejctS2dZLVBBYnZRVnhrTjZzaWRkWmJ2Y0lVcjhCSnZzX1lXRmg0Rm84ZmFBd0pOQ3NSSm0yRnR0TnQzbHRRaVpEcGhzQXhMVkJoa2lDeWFINml5TDZtWndDeGRhc3dUVE5hUdIBckFVX3lxTE9nbmFPSGlrejctS2dZLVBBYnZRVnhrTjZzaWRkWmJ2Y0lVcjhCSnZzX1lXRmg0Rm84ZmFBd0pOQ3NSSm0yRnR0TnQzbHRRaVpEcGhzQXhMVkJoa2lDeWFINml5TDZtWndDeGRhc3dUVE5hUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
-
-출처: [엔디엔뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9nbmFPSGlrejctS2dZLVBBYnZRVnhrTjZzaWRkWmJ2Y0lVcjhCSnZzX1lXRmg0Rm84ZmFBd0pOQ3NSSm0yRnR0TnQzbHRRaVpEcGhzQXhMVkJoa2lDeWFINml5TDZtWndDeGRhc3dUVE5hUdIBckFVX3lxTE9nbmFPSGlrejctS2dZLVBBYnZRVnhrTjZzaWRkWmJ2Y0lVcjhCSnZzX1lXRmg0Rm84ZmFBd0pOQ3NSSm0yRnR0TnQzbHRRaVpEcGhzQXhMVkJoa2lDeWFINml5TDZtWndDeGRhc3dUVE5hUQ?oc=5)
-
----
-
-### [고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
 
 ---
 

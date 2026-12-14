@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Procyclidine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Procyclidine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Procyclidine 관련 뉴스는 무엇인가요?">
-<strong>Procyclidine</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Procyclidine</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/procyclidine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
 
 ### [‘백 투 더 퓨처’ 주인공의 35년 싸움… “손 떨리기 전, 파킨슨병을 막아라”](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVJZWDF2X3JzSEFfSXVWSmtuNkNTOVAwTVhCMHpUNmstQ3ZFeUlaV0xlOHc2T1lNRWQxdE04bXVUTWtIY1p4RFg0QXFud05GaGllNy1DOXUzd1VIT2JBbUpDOUZmZ3J4dU56VU8yYmJMVlUyTUo4Mk5FbVNVRkw1TjF6Zw?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
 
 출처: [LG헬로비전](https://news.google.com/rss/articles/CBMickFVX3lxTE5wZFNobUxmT2VvVGVOYWFTQ3Fxa21IMmxaTEFQZWlYN3ppVk5aN2pCWmR3N29oMmd5TXdFRUE2U1FOeEFWckJjTHBGNGdPdDVsSUswdnJzLU0wenRobHlzbThUZ2FHenhmR0R6VkVBWGlPUdIBdkFVX3lxTE5VMUtLSmlHd25CZjIwc1c5U2k0QkRtTmF4NDdxV1hEWThGdDdpa2dxWkFFUzZGOXhLNzR2QUdxSk9RX3Rld0dZelNQb3g1Smg1Q1RtMUR1Q2lqN29LMkFIbnE1YnZtWnFHQWRnSGpwQ2c3bXpoRXc?oc=5)
+
+---
+
+### [한의학연, 신장 손상과 뇌 신경세포 변화의 연관 가능성 제시 > 뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE84OHhEZnppbWhOUzIxbUtRZjh1dGJHblYxdldxRzBFSklMd0NmMk95QUZKOFJ0OW5EMTFESHBEMGYwa3M5ck5jZ1VEZVBZa2lhQlFiM2U3d1NqZ2lvcVFWVU5TVFhBU0lKSDhVXzYteXVsZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [한의신문](https://news.google.com/rss/articles/CBMickFVX3lxTE84OHhEZnppbWhOUzIxbUtRZjh1dGJHblYxdldxRzBFSklMd0NmMk95QUZKOFJ0OW5EMTFESHBEMGYwa3M5ck5jZ1VEZVBZa2lhQlFiM2U3d1NqZ2lvcVFWVU5TVFhBU0lKSDhVXzYteXVsZw?oc=5)
 
 ---
 

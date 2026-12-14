@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 29건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 30건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (30건)
+
+### [‘대규모 가스누출’ 포터랜치, 혈액암 75건 초과 발생 추정](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQZXctQ0VzV0NaeXdHUG5FT0ZxYUtCQTFEM1lCUXF5WVhDY2U4X1dCLXBtWGRiVTlycVMtcllBMlc4RzBqbVJVeFhaV2xxT0FNWjJLNGN0Zzk?oc=5)
+
+2026-12-14
+
+출처: [KNEWSLA](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQZXctQ0VzV0NaeXdHUG5FT0ZxYUtCQTFEM1lCUXF5WVhDY2U4X1dCLXBtWGRiVTlycVMtcllBMlc4RzBqbVJVeFhaV2xxT0FNWjJLNGN0Zzk?oc=5)
+
+---
 
 ### [1700만 인플루언서, 혈액암 투병 끝에…23세로 별세 [MHN:글로벌]](https://news.google.com/rss/articles/CBMiY0FVX3lxTFByNkhXNE1KcTZodjVmYnNKd0hTVzJ6LTh5cDNlYmd0SDEzUnZRU1phb3NYLVJIc1lSbmRwWXJRTF91R2ZyeW13bThwVHBGdGVGckV5ekhrRkNrRTZZZ2IxNzltQQ?oc=5)
 

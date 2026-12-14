@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cyclosporine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Cyclosporine 관련 뉴스
@@ -67,7 +67,7 @@ last_modified_at: 2026-12-13
 
 <span class="news-basis">연결 근거: “뇌동맥류” → 예측 적응증 ‘brain aneurysm’ (L5)</span>
 
-출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRc0x6d1BFMEI5dF9kdTZBM214TF9vYzFnbm9CcEJSVW15UnFlUWlob0xTS0kzRUp2NVpzZ1hWRmdVanRuYTVyYTMycDFsR2NsSnpIY2c0bnQ2ejJhc2M4?oc=5)
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRc0x6d1BFMEI5dF9kdTZBM214TF9vYzFnbm9CcEJSVW15UnFlUWlob0xTS0kzRUp2NVpzZ1hWRmdVanRuYTVyYTMycDFsR2NsSnpIY2c0bnQ2ejJhc2M4?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTFBPNjA4SUFUdVBONzdMamduVjlxYTF2bkJLZzNVV01JSmM4alNhb2NfY3BnaEpiNXQ0U2tvUXhsSkVXWWFObE9iOFVkM1FuWjhOeXlRVjdzY25qQ3FlUFFraGNPY0N5dllyNEEwdkV4WQ?oc=5)
 
 ---
 

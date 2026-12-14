@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "뇌전증 (epilepsy) 관련 뉴스"
+title: "경련 (epilepsy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "뇌전증 (epilepsy) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 24개."
+description: "경련 (epilepsy) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 24개."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
-# 뇌전증 (epilepsy) 관련 뉴스
+# 경련 (epilepsy) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="뇌전증 (epilepsy) 관련 뉴스는 무엇인가요?">
-<strong>뇌전증 (epilepsy)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 24개입니다.
+<p class="key-answer" data-question="경련 (epilepsy) 관련 뉴스는 무엇인가요?">
+<strong>경련 (epilepsy)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 24개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘뇌전증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘경련’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [반측성 안면경련 논문 세계 2위·9위… 건국대병원 박관 교수팀 연구 국제적 주목](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1VVNPQk1EVGMzbVFHQlJiTUxWUFJhUVRvd0pZSE9pTkR6czgtMTNLWDNPU0kxb0RCQ0NzYjZmWkhpdWg2U1FTNDVpSFlyVUJMdW5jZ0RoRnpBbDZ1TVVGU3ZxX2k?oc=5)
+
+2026-12-14
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1VVNPQk1EVGMzbVFHQlJiTUxWUFJhUVRvd0pZSE9pTkR6czgtMTNLWDNPU0kxb0RCQ0NzYjZmWkhpdWg2U1FTNDVpSFlyVUJMdW5jZ0RoRnpBbDZ1TVVGU3ZxX2k?oc=5)
+
+---
 
 ### [명인제약, ‘라모스탈’ 저용량 추가 … 뇌전증 시장 ‘촘촘 그물망’](https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSzhFNi1OUEZ3QWxXRzJydzN4R3BIc09LQXJGSGhPOUt6MlJONVY0NnF0ajRxZ3pzMmF0V0VxTFBidU1FTHYxQnJ4UTRGOWRvU0M1RHl5MGxNX0Y1TFdja083SVQ5Mmx2N2pGQndoNXIwM05zbWfSAXZBVV95cUxOZEs4RTYtTlBGd0FsV0cycnczeEdwSHNPS0FyRkhoTzlLejJSTjVWNDZxdGo0cWd6czJhdFdFcUxQYnVNRUx2MUJyeFE0Rjlkb1NDNUR5eTBsTV9GNUxXY2tPN0lUOTJsdjdqRkJ3aDVyMDNOc21n?oc=5)
 

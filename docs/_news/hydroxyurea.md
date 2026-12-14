@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Hydroxyurea 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Hydroxyurea 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Hydroxyurea 관련 뉴스는 무엇인가요?">
-<strong>Hydroxyurea</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Hydroxyurea</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (7건)
+
+### [‘난소암 3기’ 홍주, 림프샘·복막 전이→수술 9개월 만에…”발 디딜 때도 아파” (‘넘버원’)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tWVNBU2pWcFh1UDF1S081eFh5T1VueFh1QTM2VUNMZElJQlNoT3R5eDF2ejhQcHR2YWlfdG5XT3d5QzEyc2NqcF9DdDAtSGw2THhVQTZaaE1Ud0JNNTMzMTlwMNIBaEFVX3lxTE9YX3BuMjdCdFNaRS1PY1ZzTk5WdXRSOEprR0ZKUWNFNjlPLUVLTW84RzdjTjJYS21qTE90WHdwc0xNYm9DOEF1aW5zMVBhWmdZQTNRUGdNUTdIWENEUm9McERsOXNNS243?oc=5)
+
+2026-12-14 <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tWVNBU2pWcFh1UDF1S081eFh5T1VueFh1QTM2VUNMZElJQlNoT3R5eDF2ejhQcHR2YWlfdG5XT3d5QzEyc2NqcF9DdDAtSGw2THhVQTZaaE1Ud0JNNTMzMTlwMNIBaEFVX3lxTE9YX3BuMjdCdFNaRS1PY1ZzTk5WdXRSOEprR0ZKUWNFNjlPLUVLTW84RzdjTjJYS21qTE90WHdwc0xNYm9DOEF1aW5zMVBhWmdZQTNRUGdNUTdIWENEUm9McERsOXNNS243?oc=5)
+
+---
+
+### [[컴업 2026] "채혈 한 번으로 난소암 찾는다"…포어텔마이헬스, 혈소판 RNA·AI 액체생검 상용화 시동](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTXdKWjhCZEd3dnFjUThCQWJ3akJNTDNaRFlIeTVwSmJHOEZmNmxNeDFrYV9zSm9iT29MbkpJWWhqME8tS1R2ckNSZ0RzYVhpMUxEM1FkbFZwNy13a1M2UWdXY25TbXpyRWJyMUNUVGo1bmROeHFDVXUzeWluTTM3ZWFKRTNtZ2vSAXtBVV95cUxPZUpiQzlOd1VnMFZHcG1FaWp0WEpmcENpcmhBV0FWRFlCSFhNY2dKTGt6OERTT0VNajlvdHFkZjZtbGVMaXBBaUlnT2NBNlgzeHBDRV9wdXRrVjdiWHVtMXRGQ3NqcFI4YTlScHU5cmVka2ZqMURnM1ZBMW8?oc=5)
+
+2026-12-14 <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [디지틀조선일보](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTXdKWjhCZEd3dnFjUThCQWJ3akJNTDNaRFlIeTVwSmJHOEZmNmxNeDFrYV9zSm9iT29MbkpJWWhqME8tS1R2ckNSZ0RzYVhpMUxEM1FkbFZwNy13a1M2UWdXY25TbXpyRWJyMUNUVGo1bmROeHFDVXUzeWluTTM3ZWFKRTNtZ2vSAXtBVV95cUxPZUpiQzlOd1VnMFZHcG1FaWp0WEpmcENpcmhBV0FWRFlCSFhNY2dKTGt6OERTT0VNajlvdHFkZjZtbGVMaXBBaUlnT2NBNlgzeHBDRV9wdXRrVjdiWHVtMXRGQ3NqcFI4YTlScHU5cmVka2ZqMURnM1ZBMW8?oc=5)
+
+---
+
+### [‘난소암 3기’ 홍주 항암치료중 근황 “발 디딜 때도 아파”(넘버원)](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XWllLa1dxZlhmRHF2b2wtaVRsVlVDNFBJQjNrV2drOHVrenJka0l6cHpEMXRveFliekVMUEJSaV9xNFJCNmJEUTh3NHQwOHFRNUd3TS1sRThiY2l5Q19lY01faE1hQU1F?oc=5)
+
+2026-12-14 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XWllLa1dxZlhmRHF2b2wtaVRsVlVDNFBJQjNrV2drOHVrenJka0l6cHpEMXRveFliekVMUEJSaV9xNFJCNmJEUTh3NHQwOHFRNUd3TS1sRThiY2l5Q19lY01faE1hQU1F?oc=5)
+
+---
+
+### [난소암 복막 전이, FAPI PET가 조영 CT보다 잘 찾아…상복부서 차이 뚜렷](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lT3JWc1YtUl90dkhvTElrWkc0RlhKNWQ1WGc0NXdYVVROMjBFQjd5aGlNTVNOMVp2SWdSUzR0OHAyb0pHeEwtbU5WcHJOb1l0WFZKWllINEhRdXBZdmdEYTJUWm9Ib015ZFpQaA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lT3JWc1YtUl90dkhvTElrWkc0RlhKNWQ1WGc0NXdYVVROMjBFQjd5aGlNTVNOMVp2SWdSUzR0OHAyb0pHeEwtbU5WcHJOb1l0WFZKWllINEhRdXBZdmdEYTJUWm9Ib015ZFpQaA?oc=5)
+
+---
 
 ### [만성골수성백혈병 약물 내성 해법, 투여 순서 바꿨더니 치료 길 열렸다](https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2VmbVo3b2JoUm5wSXdlcUwtakZVQ0VpdzY2bnN2MnBqZ3JXYmVKZGZlSmN4RmhtdUl0VmRPdm1WcV9MLTFianJQa2V1TU9GYjFEYlYzVG16WkxjaGxsV29UQVVwQzZUdTg5WTZyY2dOTExwUmZmWkM5cXQ0QlJQMjFDZDQ?oc=5)
 
