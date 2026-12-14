@@ -1617,17 +1617,6 @@
     "x": 0
    },
    {
-    "t": "Gemcitabine",
-    "u": "/drugs/gemcitabine/",
-    "l": "L5",
-    "i": "rectum mucinous adenocarcinoma",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "단일·복합 표기: “한국 식품의약품안전처(MFDS)에 등록된 단일 성분 허가가 20건 확인되…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표)",
-    "x": 0
-   },
-   {
     "t": "Glimepiride",
     "u": "/drugs/glimepiride/",
     "l": "L5",
@@ -1735,17 +1724,6 @@
     "lv": 20,
     "r": 2,
     "rs": "단일·복합 표기: “전체 20건 모두 유효한 단일제 허가이며, 이 중 일부는 수출용입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표)",
-    "x": 0
-   },
-   {
-    "t": "Lamotrigine",
-    "u": "/drugs/lamotrigine/",
-    "l": "L5",
-    "i": "삼차신경 종양",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
    },
    {
@@ -2684,6 +2662,17 @@
     "x": 0
    },
    {
+    "t": "Gemcitabine",
+    "u": "/drugs/gemcitabine/",
+    "l": "L5",
+    "i": "rectum mucinous adenocarcinoma",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "단일·복합 표기: “한국 식품의약품안전처(MFDS)에 등록된 단일 성분 허가가 20건 확인되…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표)",
+    "x": 0
+   },
+   {
     "t": "Ginseng",
     "u": "/drugs/ginseng/",
     "l": "L5",
@@ -2794,17 +2783,6 @@
     "x": 0
    },
    {
-    "t": "Sucralfate",
-    "u": "/drugs/sucralfate/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 0,
-    "lv": 18,
-    "r": 3,
-    "rs": "제형: 정제 외에 현탁액",
-    "x": 0
-   },
-   {
     "t": "Talc",
     "u": "/drugs/talc/",
     "l": "L5",
@@ -2904,6 +2882,17 @@
     "x": 0
    },
    {
+    "t": "Lamotrigine",
+    "u": "/drugs/lamotrigine/",
+    "l": "L5",
+    "i": "삼차신경 종양",
+    "lt": 0,
+    "lv": 17,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
     "t": "Metronidazole",
     "u": "/drugs/metronidazole/",
     "l": "L5",
@@ -2923,6 +2912,17 @@
     "lv": 17,
     "r": 1,
     "rs": "삭제: “한국에는 단일 성분 제제 15건이 유효 허가 상태입니다(취소 0건)”",
+    "x": 0
+   },
+   {
+    "t": "Sucralfate",
+    "u": "/drugs/sucralfate/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 0,
+    "lv": 17,
+    "r": 3,
+    "rs": "제형: 정제 외에 현탁액",
     "x": 0
    },
    {

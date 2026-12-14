@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "SUCRALFATE"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Sucralfate: 예측 신규 적응증 십이지장 폐쇄 (Duodenal Obstruction) (근거 수준 L5). 기존 적응증: 1. 주효능 효과 . 위산과다, 위 십이지장궤양, 다음 질환의 위점막 병변(미란, 출혈, 발적, 부종)의…"
 ---
 
@@ -55,7 +55,7 @@ TxGNN 모델은 **십이지장 폐쇄(Duodenal Obstruction)**에 효과가 있�
 | 예측 신규 적응증 | 십이지장 폐쇄 (Duodenal Obstruction) |
 | TxGNN 예측 점수 | 0.9930 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 최소 18건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 17건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
