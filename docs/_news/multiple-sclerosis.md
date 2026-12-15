@@ -3,9 +3,9 @@ layout: default
 title: "다발성경화증 (multiple sclerosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "다발성경화증 (multiple sclerosis) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 6개."
+description: "다발성경화증 (multiple sclerosis) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 6개."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # 다발성경화증 (multiple sclerosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="다발성경화증 (multiple sclerosis) 관련 뉴스는 무엇인가요?">
-<strong>다발성경화증 (multiple sclerosis)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 6개입니다.
+<strong>다발성경화증 (multiple sclerosis)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
 
 ### [한국로슈 다발성경화증 치료제 오크레부스②](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcVNydG5sd01ZeDZOWjVOU0NuSnlxLVZGTjcwOTZ1eElkQ19nYnpVUVJSOVZ3T2ZnLW1HalpBNjhmSEdqVzlzSVJxVUo2UDRlZFhpNFh0ekFvVVh0Y0pBS2ZoWFFnM1Z1d0E?oc=5)
 
@@ -89,6 +89,14 @@ last_modified_at: 2026-12-13
 2026-12-09
 
 출처: [헬스오](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SWmFYc09hMDE5WUhEUndlQWVDRW96TExITTVTb2d3ZS1Lc2hiQS1rT09FZFlyLWZCaXIwX3BTamxwNkFKVWIzUWRpdnZFdE5nTzByVld1RjU?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTF9teTBmNU93U2dXcFZ4UDkzOUxoNndfdGs5b05wbjNYRVh6a0txNVJCVkk0a1hvVnhpSmJ3YXZjR0VwNXFNUnVIVVpmaWEtUmZIbmNGc2JiRTFZNWZYcEh2dmo4YzdpdzMwcG5kdE5ybWpXRlBscVJzaVZ0NVYxYTZ0TDhFR2RUR2lURWp0T3JWX1p6eGVsUjAxdk02TlYwR2c?oc=5)
+
+---
+
+### [Immunic, 다발성경화증 치료제 3상 실패에 Stifel 투자의견 하향 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE5FVXdIdnp4TlVjY3VVZ0tDX2dBMW5haGx3Nlh0Z3VpalAwSVhXYVlWUU96elRVY1h0RlVpTWhHaDNyZ05KYy1UcmJhYy1Zanc4b1M1MnFvQnkxNmlnQ2NGS3ZRS2pqN3ZrMFRqUm5PcUFYOFZO?oc=5)
+
+2026-12-08
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE5FVXdIdnp4TlVjY3VVZ0tDX2dBMW5haGx3Nlh0Z3VpalAwSVhXYVlWUU96elRVY1h0RlVpTWhHaDNyZ05KYy1UcmJhYy1Zanc4b1M1MnFvQnkxNmlnQ2NGS3ZRS2pqN3ZrMFRqUm5PcUFYOFZO?oc=5)
 
 ---
 

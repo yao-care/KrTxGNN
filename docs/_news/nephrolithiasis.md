@@ -3,9 +3,9 @@ layout: default
 title: "신장결석 (nephrolithiasis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장결석 (nephrolithiasis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 1개."
+description: "신장결석 (nephrolithiasis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 1개."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # 신장결석 (nephrolithiasis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="신장결석 (nephrolithiasis) 관련 뉴스는 무엇인가요?">
-<strong>신장결석 (nephrolithiasis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 1개입니다.
+<strong>신장결석 (nephrolithiasis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+2026-12-15
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+---
 
 ### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
 

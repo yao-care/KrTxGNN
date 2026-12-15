@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Simvastatin 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Simvastatin 관련 뉴스
@@ -39,6 +39,36 @@ last_modified_at: 2026-12-14
 
 ## 관련 뉴스 (50건)
 
+### [“혈당 관리, 체중보다 내장지방이 관건”... 당뇨병 위험 최대 10배까지 차이](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
+
+---
+
+### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+---
+
+### [걸음 느려지고 팔 흔들림 줄어…파킨슨병이 보내는 신호일 수도](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
+
+---
+
 ### [전국적으로 19만 2천 명 이상의 HIV 감염자가 항레트로바이러스 치료를 받고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
 
 2026-12-14 <span class="news-indication-tag">HIV 감염</span>
@@ -46,6 +76,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
+
+---
+
+### [2030 청년층 위협하는 암·만성질환, 건강검진으로 조기 진단에 힘써야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
 
 ---
 
@@ -156,16 +196,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
-
----
-
-### [비만 치료제, 오십견도 치료 가능성…동물실험서 관절 운동범위 개선 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iMFhrSHFvRXo4Qkc3RVo5QWY1d3haTlk4eHh5dlhhMEx4WDJsYnVpSnQtZ1Y5bnVUdnVxbFFuODYyWGJmVW5CXy1rTm5mZTQyekHSAVNBVV95cUxNMkVoVjBZZk5wM19iZHdWUEFOdlIzdHJINmhudUd1c0Z3cmlyc2tEZnA2c2JuaDhHdzVMRWdyc1QwWnU1NXlxMjJqTFpHVmt1Y01WOA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iMFhrSHFvRXo4Qkc3RVo5QWY1d3haTlk4eHh5dlhhMEx4WDJsYnVpSnQtZ1Y5bnVUdnVxbFFuODYyWGJmVW5CXy1rTm5mZTQyekHSAVNBVV95cUxNMkVoVjBZZk5wM19iZHdWUEFOdlIzdHJINmhudUd1c0Z3cmlyc2tEZnA2c2JuaDhHdzVMRWdyc1QwWnU1NXlxMjJqTFpHVmt1Y01WOA?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
 
 출처: [대구경북일보](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUszeFBRSlJNZm9UR2pwaERvdmVRcXg4d3dzUkZTNG9PdlEybzcxZVRMYVZaRXlId09RblRXb2FtSjNFMjMySmVLQnJFTFJpa0NiWkU1b0VPXzU0TndFT1JhVFlnSmRVS1M0Y21xTDktYnJNcFhyeWNWT3Yyc3NmUU1JeTJndw?oc=5)
-
----
-
-### [“당뇨병 있는데, 오십견 조심해야겠네”… 유전적 특성 확인](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
-
-2026-12-05 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">건염</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
-
----
-
-### [산전 진료기록으로 임신 12주에 합병증 예측…임신성 당뇨병 판별 성능 가장 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLUkwTG9WT1NuUHBtb0MzRlVLS2NOOVFxUjE0S1BDdVJxSWJpREdUQkhNSjZHaDFUOXotdjJ3Ulp0bnJMUlk5M0V4d0xUSkE4NUxmRGhta3VXVTFUOGNBWWw2MjlsZXQyOERPcA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLUkwTG9WT1NuUHBtb0MzRlVLS2NOOVFxUjE0S1BDdVJxSWJpREdUQkhNSjZHaDFUOXotdjJ3Ulp0bnJMUlk5M0V4d0xUSkE4NUxmRGhta3VXVTFUOGNBWWw2MjlsZXQyOERPcA?oc=5)
-
----
-
-### [화순군, 심뇌혈관질환·감염병 예방관리 성과…우수기관 표창](https://news.google.com/rss/articles/CBMickFVX3lxTFBBd3hDOW44YkgxSmg5ck9UZHAwRDdQTk1wV2hIdnhIRXV4VUd3cmk2SnpNd2V0US1IcXExTzU5UGhhUDM2bWlueVF3WU9wYVN1RkRPZHhuNnVDQUJlQnk1SnB1b0MzTEdkSl9TQTNRNHZTZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
-
-출처: [중앙이코노미뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBBd3hDOW44YkgxSmg5ck9UZHAwRDdQTk1wV2hIdnhIRXV4VUd3cmk2SnpNd2V0US1IcXExTzU5UGhhUDM2bWlueVF3WU9wYVN1RkRPZHhuNnVDQUJlQnk1SnB1b0MzTEdkSl9TQTNRNHZTZw?oc=5)
 
 ---
 

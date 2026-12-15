@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Orlistat 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Orlistat 관련 뉴스
@@ -34,6 +34,46 @@ last_modified_at: 2026-12-14
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“혈당 관리, 체중보다 내장지방이 관건”... 당뇨병 위험 최대 10배까지 차이](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
+
+---
+
+### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+---
+
+### [걸음 느려지고 팔 흔들림 줄어…파킨슨병이 보내는 신호일 수도](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
+
+---
+
+### [2030 청년층 위협하는 암·만성질환, 건강검진으로 조기 진단에 힘써야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
+
+---
 
 ### [당뇨병 환자, ‘마음 건강’도 함께 살펴야… 정신질환 있으면 사망 위험 47% 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5)
 
@@ -132,16 +172,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
-
----
-
-### [비만 치료제, 오십견도 치료 가능성…동물실험서 관절 운동범위 개선 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iMFhrSHFvRXo4Qkc3RVo5QWY1d3haTlk4eHh5dlhhMEx4WDJsYnVpSnQtZ1Y5bnVUdnVxbFFuODYyWGJmVW5CXy1rTm5mZTQyekHSAVNBVV95cUxNMkVoVjBZZk5wM19iZHdWUEFOdlIzdHJINmhudUd1c0Z3cmlyc2tEZnA2c2JuaDhHdzVMRWdyc1QwWnU1NXlxMjJqTFpHVmt1Y01WOA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iMFhrSHFvRXo4Qkc3RVo5QWY1d3haTlk4eHh5dlhhMEx4WDJsYnVpSnQtZ1Y5bnVUdnVxbFFuODYyWGJmVW5CXy1rTm5mZTQyekHSAVNBVV95cUxNMkVoVjBZZk5wM19iZHdWUEFOdlIzdHJINmhudUd1c0Z3cmlyc2tEZnA2c2JuaDhHdzVMRWdyc1QwWnU1NXlxMjJqTFpHVmt1Y01WOA?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5)
-
----
-
-### [10년간 인슐린 주사를 맞아온 36세 여성은 새로운 유형의 당뇨병 진단을 다시 받았습니다.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhMTzlDWGhreFp0Wk9PYi0xR2ZlZ0oxZUhqTmV0NUV4WDFuekZia0dRWmpWc0ZZc3RYZTlXRlMzSkIyMDQweXBQUGR4bGFramJfX3l6aGVsRnRoVEw2cW9KTVA2dUtkU2dxOVJuVm9lT3VlQnRrYWRfSnZKdWQ5dXEzQlRoQ2l5Rk5vNjJHa3Zaa3JvWFZzN2NXSmZqRmw3WDVRYzFxT0dBMk1KRkE?oc=5)
-
----
-
-### [비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVkxENENGRWI0bUh3aFI1UWNnY3FYZUstQS1QQW15TUd0dG9aXzJ3aDNadUdySjdOZnJDQTJxdENzeml6dUNKYWNCQlRITlQ3czU3WnNERVVRSWhnS0czSXlYTFNycklybEtYd2F2SUx5WDkzRUc3Wi1Rdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVkxENENGRWI0bUh3aFI1UWNnY3FYZUstQS1QQW15TUd0dG9aXzJ3aDNadUdySjdOZnJDQTJxdENzeml6dUNKYWNCQlRITlQ3czU3WnNERVVRSWhnS0czSXlYTFNycklybEtYd2F2SUx5WDkzRUc3Wi1Rdw?oc=5)
-
----
-
-### [비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]](https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [www.twig24.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5)
 
 ---
 

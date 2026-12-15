@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lenalidomide 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Lenalidomide 관련 뉴스
@@ -38,6 +38,36 @@ last_modified_at: 2026-12-14
 
 ## 관련 뉴스 (50건)
 
+### [한국노바티스, 전립선암 인식 개선 캠페인 ‘아버지의 하루’ 전개 外](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80Tjg1SV9NUy1NaWFtd1VneE93WGJMemMtNkRXUUNzOFYwUjY0NjQyYW9SaVd1eklEVGl5WW8yOVFWS0I2Yi15Y2pZa2Rxd3FjZEdCdkp1a1d0dGZYZGhPYW9URU1XMUU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80Tjg1SV9NUy1NaWFtd1VneE93WGJMemMtNkRXUUNzOFYwUjY0NjQyYW9SaVd1eklEVGl5WW8yOVFWS0I2Yi15Y2pZa2Rxd3FjZEdCdkp1a1d0dGZYZGhPYW9URU1XMUU?oc=5)
+
+---
+
+### [간 전이 대장암, 항암치료 먼저 할까 수술 먼저 할까 [암쏭달쏭]](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oQ1pBZzBUeGdsZEd1SzlJVGpIVGl6NjF6SDROYkJkdFRJNE1YVmZZVHpKLWNzamdYOTJJQnhOTWtmaDcxMjNDY0dKemJaaXFQTzlvcDYwOC1VendYdXVTaGhkelBSVzk1MmFJVzNoRDA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
+
+출처: [캔서앤서](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oQ1pBZzBUeGdsZEd1SzlJVGpIVGl6NjF6SDROYkJkdFRJNE1YVmZZVHpKLWNzamdYOTJJQnhOTWtmaDcxMjNDY0dKemJaaXFQTzlvcDYwOC1VendYdXVTaGhkelBSVzk1MmFJVzNoRDA?oc=5)
+
+---
+
+### [[밴쿠버 조선일보]50세 미만 대장암, ‘4기 진단’ 비중 커··· "정기검진 소홀한 탓" | 밴쿠버 뉴스 - 밴쿠버 조선일보](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFFpX0VsM2xQdzQ4U0dpOXVUQm5UMWpTWjBJOWpmb3R0M3dxN3I3MHA5RzR6dWRJVnZMUkczaElVNXBESXVnWEhKbUhfU0ZZU2RrMTdVeG1PUlJ3N2RrVldVbTU1WVlkaWduTVFOSXMtZEdhMWg4OFFaUVNYODhzMS1Pbmw4WTFvSU5qNFRJbV91OGVudkkw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
+
+출처: [밴쿠버 조선일보](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFFpX0VsM2xQdzQ4U0dpOXVUQm5UMWpTWjBJOWpmb3R0M3dxN3I3MHA5RzR6dWRJVnZMUkczaElVNXBESXVnWEhKbUhfU0ZZU2RrMTdVeG1PUlJ3N2RrVldVbTU1WVlkaWduTVFOSXMtZEdhMWg4OFFaUVNYODhzMS1Pbmw4WTFvSU5qNFRJbV91OGVudkkw?oc=5)
+
+---
+
 ### [다발골수종 치료제 3종에 ‘다라투무맙’ 추가했더니…질병 진행·사망 위험 65% 감소](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WGNuSXN4bUo5T3ZFeENVcnppZWk3c2tkckxZbWlwUnpGMTcyNW5ETk92SnpmVkZYRXVPSm5xTmxQRHN0dzBJSjJsY1FLd3ZvX0Rvd3VJTjVXaFNvMWFPTG9meDlXS1k?oc=5)
 
 2026-12-14 <span class="news-indication-tag">다발골수종</span>
@@ -55,6 +85,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQb21LZDlDUHZIXzFOWEpOX2pwWlpidWttZFV3LVJPano1Z3JEWVYzRC1PQzNFTWlOQ2lKWWF1dzdYZ0FrNUdhRUR1Ym1UckFWY3FXM2QwRHo0T3Jwclp6bzgzcFVZZ1dFSlM5WVVjcFFwREVrX0dydWhUSTlXNVVKSzJyaVdYTk1jUzhoNGJxNVdIMmg2ekRPeGZiYTZkZw?oc=5)
+
+---
+
+### [2030 청년층 위협하는 암·만성질환, 건강검진으로 조기 진단에 힘써야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
+
+출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
 
 출처: [PRESS9](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxcmxCT1lmeUFZbjU0aXRJV3lVaEFzZlcyYzg1aUFvUFUtQ282Xy1Ma2RiUnZETHV5QmtYa0tjQkI5MThHalpQaEZYRjdEVU1BY2VmV2dST2xNOVU4MFBVNQ?oc=5)
-
----
-
-### [지아이이노베이션, '면역세포 5.1배 증가'에 '종양 100% 소멸'…"美 FDA 가속승인 기대"](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IMnhSYTdOU01LSDgzQTZBbmFDWGI5ZU5BTDVOdDYtLVNHdHBWcG0wQWUyZzZyNWlwMy0xZHVCdVZkdTh6NGFIZ0RLNGViT2REbUFIZ1h2SVJMR3NtMVEzNWZ0TW9ZWlRFY2JhTA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">종양</span>
-
-<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
-
-출처: [프라임경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IMnhSYTdOU01LSDgzQTZBbmFDWGI5ZU5BTDVOdDYtLVNHdHBWcG0wQWUyZzZyNWlwMy0xZHVCdVZkdTh6NGFIZ0RLNGViT2REbUFIZ1h2SVJMR3NtMVEzNWZ0TW9ZWlRFY2JhTA?oc=5)
-
----
-
-### [50세 미만 대장암, ‘4기 진단’ 비중 커… “정기검진 소홀한 탓”](https://news.google.com/rss/articles/CBMif0FVX3lxTE5MUDRzSmJESklCbVp5NWRXNHowc0hIN2hxaS1OUzlqZmRkbWpoeFNLWVpRSWdjQm9TLWllTzdpV29iQ1RDdVp4SmhMLTFkY080d0NucWxjX1B4a0tuXzFna0lUYS1Ea3laM2p1S0pnVkZ2aGpSVjk2bC1UcTluZU0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5MUDRzSmJESklCbVp5NWRXNHowc0hIN2hxaS1OUzlqZmRkbWpoeFNLWVpRSWdjQm9TLWllTzdpV29iQ1RDdVp4SmhMLTFkY080d0NucWxjX1B4a0tuXzFna0lUYS1Ea3laM2p1S0pnVkZ2aGpSVjk2bC1UcTluZU0?oc=5)
-
----
-
-### [이러한 종류의 고기를 많이 섭취하면 암으로 사망할 위험이 높아집니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUEs5NzBUeGhGZW5oREZncWJvYWMzTU9MTmZlOXExS2xYZnJuNi1NMEttQzY3d0RrRlFoX1FrMkxpWkU0UDE4U0FTSHZaUVA2dDdZSk9MM21mME92V3NuRkIzR3c2V2VObUR4a2FvbzJQM1VPSUw5cUdSQUlZN29IU3BMTUt4MTNUaWVZ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUEs5NzBUeGhGZW5oREZncWJvYWMzTU9MTmZlOXExS2xYZnJuNi1NMEttQzY3d0RrRlFoX1FrMkxpWkU0UDE4U0FTSHZaUVA2dDdZSk9MM21mME92V3NuRkIzR3c2V2VObUR4a2FvbzJQM1VPSUw5cUdSQUlZN29IU3BMTUt4MTNUaWVZ?oc=5)
-
----
-
-### [WHO 산하 IARC, 대마초 연소 흡연을 발암 가능 등급으로 공식 분류… 합법화 열풍 뒤 가려진 위험](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ISG8xelhwemFET0QzRGJTOU5oZTFVMDRwSTFyN2EtMElnOFI5Qk4xN29KY21BQmpVd05tLS1PZnMzLW83RU9Gc04tME5KYnNZNTFn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L2)</span>
-
-출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ISG8xelhwemFET0QzRGJTOU5oZTFVMDRwSTFyN2EtMElnOFI5Qk4xN29KY21BQmpVd05tLS1PZnMzLW83RU9Gc04tME5KYnNZNTFn?oc=5)
 
 ---
 

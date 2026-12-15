@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Digoxin 관련 뉴스
@@ -37,6 +37,26 @@ last_modified_at: 2026-12-14
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [심근경색 및 뇌졸중 수일 전 예측: PREDICT-HS, 비포 헬스 인텔리전스의 AI 기술 평가](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWDc3OTMtNHJxX3VyWFQ2U2ZSZmkzUVp2T0YwRS03MXRnNjF0bWRCaVdKMzFDZ0ctcUc3d3VnQ1JoRmM2WkdsUmFnTm5HVnJxUmozWjhGUUdmeGwtaGxxdEtycEhuLXFnUl9RdDM5OUg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [굿모닝베트남미디어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWDc3OTMtNHJxX3VyWFQ2U2ZSZmkzUVp2T0YwRS03MXRnNjF0bWRCaVdKMzFDZ0ctcUc3d3VnQ1JoRmM2WkdsUmFnTm5HVnJxUmozWjhGUUdmeGwtaGxxdEtycEhuLXFnUl9RdDM5OUg?oc=5)
+
+---
+
+### [2030 청년층 위협하는 암·만성질환, 건강검진으로 조기 진단에 힘써야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
+
+출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
+
+---
 
 ### [30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’ 관리](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DOWRaV05JVGRkV3BvX21wdHVuWHBSMURVOVkwN0puZTNfOUkxVDJEWjh2YXBSbXQ1QVFLQzd0dnpjMXU1VnJ4ZVhqTDVYMW1qLWlTdjdkVk1iUjktRVhhaFFFWGRtc2ZXTnNiXw?oc=5)
-
----
-
-### [포항 구정초, 아토피·천식 예방관리 우수학교 선정](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVUxpSWRiNGJIUVNTc1oxdGxveWt6bGRQWTVqaXRVUW40X0hOSl80eWtsY1c0UUdkRmQ0SjFjT1UwMmd4S3FzVklqOEhlYnVyZmE2OUZOdnVya0VQWUZGcl9KQkgtZDlzR2c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [www.hidomin.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVUxpSWRiNGJIUVNTc1oxdGxveWt6bGRQWTVqaXRVUW40X0hOSl80eWtsY1c0UUdkRmQ0SjFjT1UwMmd4S3FzVklqOEhlYnVyZmE2OUZOdnVya0VQWUZGcl9KQkgtZDlzR2c?oc=5)
-
----
-
-### [몸 많이 움직여야 건강에 좋다더니 “상식 깨졌다”…日서 나온 연구 결과 보니](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
 
 ---
 

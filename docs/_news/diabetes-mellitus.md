@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "당뇨병 (diabetes mellitus) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 19개."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # 당뇨병 (diabetes mellitus) 관련 뉴스
@@ -43,6 +43,30 @@ last_modified_at: 2026-12-14
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“혈당 관리, 체중보다 내장지방이 관건”... 당뇨병 위험 최대 10배까지 차이](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
+
+2026-12-15
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
+
+---
+
+### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+2026-12-15
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+---
+
+### [걸음 느려지고 팔 흔들림 줄어…파킨슨병이 보내는 신호일 수도](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
+
+2026-12-14
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
+
+---
 
 ### [당뇨병 환자, ‘마음 건강’도 함께 살펴야… 정신질환 있으면 사망 위험 47% 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5)
 
@@ -113,14 +137,6 @@ last_modified_at: 2026-12-14
 2026-12-12
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
-
----
-
-### [비만 치료제, 오십견도 치료 가능성…동물실험서 관절 운동범위 개선 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iMFhrSHFvRXo4Qkc3RVo5QWY1d3haTlk4eHh5dlhhMEx4WDJsYnVpSnQtZ1Y5bnVUdnVxbFFuODYyWGJmVW5CXy1rTm5mZTQyekHSAVNBVV95cUxNMkVoVjBZZk5wM19iZHdWUEFOdlIzdHJINmhudUd1c0Z3cmlyc2tEZnA2c2JuaDhHdzVMRWdyc1QwWnU1NXlxMjJqTFpHVmt1Y01WOA?oc=5)
-
-2026-12-11
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iMFhrSHFvRXo4Qkc3RVo5QWY1d3haTlk4eHh5dlhhMEx4WDJsYnVpSnQtZ1Y5bnVUdnVxbFFuODYyWGJmVW5CXy1rTm5mZTQyekHSAVNBVV95cUxNMkVoVjBZZk5wM19iZHdWUEFOdlIzdHJINmhudUd1c0Z3cmlyc2tEZnA2c2JuaDhHdzVMRWdyc1QwWnU1NXlxMjJqTFpHVmt1Y01WOA?oc=5)
 
 ---
 
@@ -425,22 +441,6 @@ last_modified_at: 2026-12-14
 2026-12-03
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NejQ4ZkdVUmtaVUQ3c25aaWtvZ0YzWlJuQ0VRNmlOS2MxRDFTbEh2aENULXFoMnV5NkRka3pjSzMyYXJkdkZqYXE3WDFmUzYxZWpBemZ3NzkwWTBOZWI0VXJ6eWEzWEduR3otVQ?oc=5)
-
----
-
-### [몸 많이 움직여야 건강에 좋다더니 “상식 깨졌다”…日서 나온 연구 결과 보니](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
-
-2026-12-03
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
-
----
-
-### [비만치료제 'GLP-1' 복용 시 유방촬영술 합병증 주의보 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1LW5aU2xKUFc5d2RDNTdDYkt5SUw4bmJNUW83aS1VNGlqbmFZYk5nd09xWnM5dzB2czRwV3pCaVlLOTc0eW0zS1h5ejJtSGJkdG9yWg?oc=5)
-
-2026-12-02
-
-출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1LW5aU2xKUFc5d2RDNTdDYkt5SUw4bmJNUW83aS1VNGlqbmFZYk5nd09xWnM5dzB2czRwV3pCaVlLOTc0eW0zS1h5ejJtSGJkdG9yWg?oc=5)
 
 ---
 

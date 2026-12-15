@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risperidone 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Risperidone 관련 뉴스
@@ -38,6 +38,66 @@ last_modified_at: 2026-12-14
 
 ## 관련 뉴스 (50건)
 
+### [따로 운동 안 해도…하루 2분 ‘숨찬 움직임’에 치매 위험 28% 낮았다](https://news.google.com/rss/articles/CBMicEFVX3lxTE9vRE9RRWhSM1Q4b0lHTGRYU0hVWFVWQkRqdy0wdF8xQU9ZVEpXYlFkSGdHcjNhQndwYlJQbHVyMUNtci1PdHp0YUM1VFprYzdTNk5FUXF3aEJjWlJvcXNFaXVpcU92VkRLaUJISXh4dXHSAXNBVV95cUxNMUpwdGtYZEVxc05mRTVRV01ROGRZYkZEWl9aUjFEdGpqNlJtMWthVko4Y1hWSlhXcGM4RnBVYmVMZHZvWTlCdkpUNVFmTkhsNWlsM0dZRU9aaHBZN25rTlpmOE9GTEVOVFZDWXNReEdrSnU4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [시애틀코리안데일리](https://news.google.com/rss/articles/CBMicEFVX3lxTE9vRE9RRWhSM1Q4b0lHTGRYU0hVWFVWQkRqdy0wdF8xQU9ZVEpXYlFkSGdHcjNhQndwYlJQbHVyMUNtci1PdHp0YUM1VFprYzdTNk5FUXF3aEJjWlJvcXNFaXVpcU92VkRLaUJISXh4dXHSAXNBVV95cUxNMUpwdGtYZEVxc05mRTVRV01ROGRZYkZEWl9aUjFEdGpqNlJtMWthVko4Y1hWSlhXcGM4RnBVYmVMZHZvWTlCdkpUNVFmTkhsNWlsM0dZRU9aaHBZN25rTlpmOE9GTEVOVFZDWXNReEdrSnU4?oc=5)
+
+---
+
+### [“치매 위험 낮추는 과일 따로 있다”…전문가가 권장한 일주일 섭취량](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IM2R1SmMwTTNFMDVRV3FGVXVoVXVvb3EySGlHLWc0YzhUc2MtXzdUQlo1VW1pWTRVSk0wN1h2YmJjUkxCWmhBYzVBUFhXZWoxZUR3QU54REJPMWtwaWxWTFJXdko?oc=5)
+
+2026-12-15 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IM2R1SmMwTTNFMDVRV3FGVXVoVXVvb3EySGlHLWc0YzhUc2MtXzdUQlo1VW1pWTRVSk0wN1h2YmJjUkxCWmhBYzVBUFhXZWoxZUR3QU54REJPMWtwaWxWTFJXdko?oc=5)
+
+---
+
+### [﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
+
+---
+
+### [생쥐로 풀지 못한 치매 비밀, 반려견 통해 밝힐 수 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTFBCVHYwWThaaFNJZy1kdmY0VmR5QzUxOHljYTlmWjJoWTEyNWRhWGxlVkNBb0J1WTB5OVNTTkRXQkhjSk1KSHRub3lKd0s1T3cwc0Z5SnV5a3NhTVN1cHpnemdGNENIeVd5c2dpcWVQMC1CQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBCVHYwWThaaFNJZy1kdmY0VmR5QzUxOHljYTlmWjJoWTEyNWRhWGxlVkNBb0J1WTB5OVNTTkRXQkhjSk1KSHRub3lKd0s1T3cwc0Z5SnV5a3NhTVN1cHpnemdGNENIeVd5c2dpcWVQMC1CQQ?oc=5)
+
+---
+
+### [치매 상병자 104만명 시대…경도인지장애 조기 관리, 치료 선택지는](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rUkRTTXNTY1daMkR5am9aZEtSdkk2eHZ0UzJ3X2U1UVBTUXRwTDdMcFpSYmhzYVdhSXN0QVVma1ZQVHZzYnJERk9mTnAydk1tRlpia0hqX3lfY0pNVXQyUWxpOA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rUkRTTXNTY1daMkR5am9aZEtSdkk2eHZ0UzJ3X2U1UVBTUXRwTDdMcFpSYmhzYVdhSXN0QVVma1ZQVHZzYnJERk9mTnAydk1tRlpia0hqX3lfY0pNVXQyUWxpOA?oc=5)
+
+---
+
+### [“설마 나도?”…한국인 70% 몸속 ‘이 바이러스’, 치매 위험 48% 껑충 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoUmdmRC1zZnNmTV9xS21pSkp5aXluaXNQMmtTbFRya21IM0ZuWWktMl9Tc3d2anlyQU9PUEgzczZzVzZ5NXdGaV9IeTV2U0lDLTNNZURqWlpZQWlJYk42bVlpS2NfMTlseUdJVThRTjFyZjFKTVRBbFdUdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoUmdmRC1zZnNmTV9xS21pSkp5aXluaXNQMmtTbFRya21IM0ZuWWktMl9Tc3d2anlyQU9PUEgzczZzVzZ5NXdGaV9IeTV2U0lDLTNNZURqWlpZQWlJYk42bVlpS2NfMTlseUdJVThRTjFyZjFKTVRBbFdUdw?oc=5)
+
+---
+
 ### [[지식채널e] 늦게 나타난 알츠하이머병 증상, 뇌에서 찾은 치료의 실마리 - Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydUkzOFdYTmNfZlVfdXhsdXkzQ3BUWnduZGk5TWNqa1JkZU8wOVdNRm03WTlmLVptdjhkaXdEYXNlM2VlR0FjOUJzclVsa0Zab09uTzdzRjQtM3l6alBqMXRqRDZhc3hw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">알츠하이머병</span>
@@ -55,6 +115,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxOblpCd1h6Q1Fuc1Ftb0tWSi01cFRieUJPSzEtQjlwZGtWSkE0alB0a0N3bkV6Rnh6WndDNjlNSV9JMXdYcmIycGhkWENtaUpoUG5vVXcxMXFqMnJOTVdjYjNTNS1qZGNDMDNfXy10dHB2R2hBZHdibVRST0Zfc3pKcnRXUQ?oc=5)
+
+---
+
+### [“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
 
 ---
 
@@ -465,76 +535,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE1EeWEzMGNIdzZPRGVMQi1ZLUFUUzlENThXemNEWDNOUFRJdXh2dDFBVFpiN1pQWnRxaTV4ODBaRjVqaVVHZ2lCTEM5clZ2UEVqNTlDdWVtbGtJV3MzWlBBZy1LajJOazhfY0FCZHZ3Tmpjdw?oc=5)
-
----
-
-### [피부 조직 3mm로 ‘치매 원인’ 찾을까...알츠하이머병은 ‘아직’](https://news.google.com/rss/articles/CBMickFVX3lxTE41YlVSZUdOXy0xTWdubHB6Ry1QVDJLQ3RfLS11dDk0bS1BaW9FTk5GWXhkWlJLS3puUTFaSy1xeXpGemJweW1zWF9NS3VlcFNWZk5GUExWRjVvbUE3WE1CLTlScE1qeElYdHR3dmhFX0MxQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE41YlVSZUdOXy0xTWdubHB6Ry1QVDJLQ3RfLS11dDk0bS1BaW9FTk5GWXhkWlJLS3puUTFaSy1xeXpGemJweW1zWF9NS3VlcFNWZk5GUExWRjVvbUE3WE1CLTlScE1qeElYdHR3dmhFX0MxQQ?oc=5)
-
----
-
-### [구리의 단백질 손상 기전 규명, 치매 연구 새 단서 제시](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IaklTMTA2dm43R2l4YTljRE94a1h4RFpkd2NUZ1hlUHB0c2w1amF6ZUFVNnhhUjE2aG5NYWxzRGNaNVN1aGtBVkF0M05kSWlGNmhCd3ZSUlVraGFZYXlvRXk2S3VPd290bV9uZ9IBb0FVX3lxTFBpeUdYVHNTbkFLdGhTbU5vRm9FdVpjcWxoNU04TzR2SWdoMzJxVVBNeFMzYlNkeENubERGWDV0NHZxT29SY0lJS2VyVFJPT2UtZU4xa3pMNU9OY1RUSlFEeDUwVVd3UktmdXc5N3hvaw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [e-의료정보](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IaklTMTA2dm43R2l4YTljRE94a1h4RFpkd2NUZ1hlUHB0c2w1amF6ZUFVNnhhUjE2aG5NYWxzRGNaNVN1aGtBVkF0M05kSWlGNmhCd3ZSUlVraGFZYXlvRXk2S3VPd290bV9uZ9IBb0FVX3lxTFBpeUdYVHNTbkFLdGhTbU5vRm9FdVpjcWxoNU04TzR2SWdoMzJxVVBNeFMzYlNkeENubERGWDV0NHZxT29SY0lJS2VyVFJPT2UtZU4xa3pMNU9OY1RUSlFEeDUwVVd3UktmdXc5N3hvaw?oc=5)
-
----
-
-### [치매 초기 증상, 놓치면 안 되는 기억력 변화 세 가지 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5saUNPM181eEx5aEZMampXcXZFeTBnVDk3aXZYNWhobDVVclFhRTB3YjVnQUdOWUo4M0x0TUt3dDZxUXZnSTNkSHVta1dfNUJGcGdZWDMyZ3RvTlJwT3Z2VzdBVjdDNWJXZFBGUDdn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5saUNPM181eEx5aEZMampXcXZFeTBnVDk3aXZYNWhobDVVclFhRTB3YjVnQUdOWUo4M0x0TUt3dDZxUXZnSTNkSHVta1dfNUJGcGdZWDMyZ3RvTlJwT3Z2VzdBVjdDNWJXZFBGUDdn?oc=5)
-
----
-
-### [알츠하이머병 진행될수록 약해지는 ‘뇌 속 청소부’의 면역 신호](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUgxRGNPTnFDdTBlcDZ2TlA0SlJwNnVXY0JZWTh2TVY1U29NbS1seEp0OTZzRVZXRzdTNTBLZWFVOExFVnYxRVRaUkpLbk9yc0xSTXpyLW0tNFVvRlF0dVd2RGQ5TklIREVpODh3UVJYVVF5cUEyUU1vWTRvdDVZSVUyaXBmMHlsOUtwdnpPa2Z0ZE1SbTdWWHF6cFhXR0k5ZE9lWlJuenk5dw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUgxRGNPTnFDdTBlcDZ2TlA0SlJwNnVXY0JZWTh2TVY1U29NbS1seEp0OTZzRVZXRzdTNTBLZWFVOExFVnYxRVRaUkpLbk9yc0xSTXpyLW0tNFVvRlF0dVd2RGQ5TklIREVpODh3UVJYVVF5cUEyUU1vWTRvdDVZSVUyaXBmMHlsOUtwdnpPa2Z0ZE1SbTdWWHF6cFhXR0k5ZE9lWlJuenk5dw?oc=5)
-
----
-
-### [서울대 묵인희 교수팀, 알츠하이머병 진행에 따른 뇌 속 면역세포 신호 변화 규명](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2c3hvU3dtakdRV2pYU1A5bjlHMEJtSWVxc0VxaFdrYU1xNDNmSzhaazdZdXRpMU1PZmItMWE2ai1sZldyeFoyQUtNaGhSU281SzVUT2pqcFJkMVBPbmlnOENPX05mZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [한국대학신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2c3hvU3dtakdRV2pYU1A5bjlHMEJtSWVxc0VxaFdrYU1xNDNmSzhaazdZdXRpMU1PZmItMWE2ai1sZldyeFoyQUtNaGhSU281SzVUT2pqcFJkMVBPbmlnOENPX05mZw?oc=5)
-
----
-
-### [치매도 AI로 잡아내는 시대 올까… 전 세계서 연구 활발](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Wa2NBUE05Rm90TXNubXhBbUo5Z1dWX3FocXB3ZFVUZ3h4TjNEdTB6SW1Nd0Q5Rl8xRFZFemNrQ0RQSGpqQmlMa2dXam9qRGZBdzNkRmhwbEpIUENNLVNxUmc2WWRId1U1bFBfcDZxVnUxb1VZcUhDQWM2WTY1eEU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Wa2NBUE05Rm90TXNubXhBbUo5Z1dWX3FocXB3ZFVUZ3h4TjNEdTB6SW1Nd0Q5Rl8xRFZFemNrQ0RQSGpqQmlMa2dXam9qRGZBdzNkRmhwbEpIUENNLVNxUmc2WWRId1U1bFBfcDZxVnUxb1VZcUhDQWM2WTY1eEU?oc=5)
-
----
-
-### [“MRI 속 작은 혈관 손상이 기억력 저하의 원인”](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZE1rUm1sQkVucmNFT2p2Qk93M205WVJWdlJveTZZbjNwOEVGVnZKZF9KRXVfcmFzODBxWVlkNzFGQ0V3Z1h2c25mMGc5eGhLLTBLdHVPT2NfUnNPYkRvUzl5cWJDN09QS1pyN1lB?oc=5)
-
-2026-11-29 <span class="news-indication-tag">알츠하이머</span>
-
-<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
-
-출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lZE1rUm1sQkVucmNFT2p2Qk93M205WVJWdlJveTZZbjNwOEVGVnZKZF9KRXVfcmFzODBxWVlkNzFGQ0V3Z1h2c25mMGc5eGhLLTBLdHVPT2NfUnNPYkRvUzl5cWJDN09QS1pyN1lB?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "신부전 (kidney disease) 관련 뉴스"
+title: "신장질환 (kidney disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신부전 (kidney disease) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 8개."
+description: "신장질환 (kidney disease) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 8개."
 permalink: /news/kidney-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
-# 신부전 (kidney disease) 관련 뉴스
+# 신장질환 (kidney disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="신부전 (kidney disease) 관련 뉴스는 무엇인가요?">
-<strong>신부전 (kidney disease)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 8개입니다.
+<p class="key-answer" data-question="신장질환 (kidney disease) 관련 뉴스는 무엇인가요?">
+<strong>신장질환 (kidney disease)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘신부전’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘신장질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+2026-12-15
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+---
 
 ### [한 젊은 남성이 단 한 번의 실수로 신부전을 너무 늦게 발견했습니다.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWW4yNDYtcVlZLU5lWTNtVkd1c1BjN2gtVW9LblhVV3JndzBXTDdrVDdlLVQ0M0xRcnZuNzB4dVgyWUw3bkhPdWxKOU9QT3l1N1lKWUlHUnB2TVlhNVlzT1FEMk10aGpjc0hLT2ZxUEJsYmI3T05EbG9iQ2FiNURsTkZNbEo4UVpNTFJhaw?oc=5)
 

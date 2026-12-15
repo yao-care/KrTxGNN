@@ -3,9 +3,9 @@ layout: default
 title: "파킨슨병 (parkinson disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "파킨슨병 (parkinson disease) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 4개."
+description: "파킨슨병 (parkinson disease) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 4개."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # 파킨슨병 (parkinson disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="파킨슨병 (parkinson disease) 관련 뉴스는 무엇인가요?">
-<strong>파킨슨병 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 4개입니다.
+<strong>파킨슨병 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
+
+### [걸음 느려지고 팔 흔들림 줄어…파킨슨병이 보내는 신호일 수도](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
+
+2026-12-14
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
+
+---
 
 ### [‘백 투 더 퓨처’ 주인공의 35년 싸움… “손 떨리기 전, 파킨슨병을 막아라”](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVJZWDF2X3JzSEFfSXVWSmtuNkNTOVAwTVhCMHpUNmstQ3ZFeUlaV0xlOHc2T1lNRWQxdE04bXVUTWtIY1p4RFg0QXFud05GaGllNy1DOXUzd1VIT2JBbUpDOUZmZ3J4dU56VU8yYmJMVlUyTUo4Mk5FbVNVRkw1TjF6Zw?oc=5)
 

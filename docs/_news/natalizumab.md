@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Natalizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Natalizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Natalizumab 관련 뉴스는 무엇인가요?">
-<strong>Natalizumab</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Natalizumab</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (31건)
+## 관련 뉴스 (32건)
 
 ### [한국로슈 다발성경화증 치료제 오크레부스②](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcVNydG5sd01ZeDZOWjVOU0NuSnlxLVZGTjcwOTZ1eElkQ19nYnpVUVJSOVZ3T2ZnLW1HalpBNjhmSEdqVzlzSVJxVUo2UDRlZFhpNFh0ekFvVVh0Y0pBS2ZoWFFnM1Z1d0E?oc=5)
 
@@ -236,6 +236,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
 
 출처: [헬스오](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SWmFYc09hMDE5WUhEUndlQWVDRW96TExITTVTb2d3ZS1Lc2hiQS1rT09FZFlyLWZCaXIwX3BTamxwNkFKVWIzUWRpdnZFdE5nTzByVld1RjU?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTF9teTBmNU93U2dXcFZ4UDkzOUxoNndfdGs5b05wbjNYRVh6a0txNVJCVkk0a1hvVnhpSmJ3YXZjR0VwNXFNUnVIVVpmaWEtUmZIbmNGc2JiRTFZNWZYcEh2dmo4YzdpdzMwcG5kdE5ybWpXRlBscVJzaVZ0NVYxYTZ0TDhFR2RUR2lURWp0T3JWX1p6eGVsUjAxdk02TlYwR2c?oc=5)
+
+---
+
+### [Immunic, 다발성경화증 치료제 3상 실패에 Stifel 투자의견 하향 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE5FVXdIdnp4TlVjY3VVZ0tDX2dBMW5haGx3Nlh0Z3VpalAwSVhXYVlWUU96elRVY1h0RlVpTWhHaDNyZ05KYy1UcmJhYy1Zanc4b1M1MnFvQnkxNmlnQ2NGS3ZRS2pqN3ZrMFRqUm5PcUFYOFZO?oc=5)
+
+2026-12-08 <span class="news-indication-tag">다발성경화증</span>
+
+<span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE5FVXdIdnp4TlVjY3VVZ0tDX2dBMW5haGx3Nlh0Z3VpalAwSVhXYVlWUU96elRVY1h0RlVpTWhHaDNyZ05KYy1UcmJhYy1Zanc4b1M1MnFvQnkxNmlnQ2NGS3ZRS2pqN3ZrMFRqUm5PcUFYOFZO?oc=5)
 
 ---
 
