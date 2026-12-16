@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Dexrazoxane 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,43 @@ last_modified_at: 2026-12-08
 <li>후두염 (laryngitis)</li>
 <li>요로감염 (urinary tract infection (disease))</li>
 <li>신우신염 (pyelonephritis)</li>
-<li>cystitis</li>
+<li class="indication-matched">cystitis<span class="indication-tag">📰 방광염</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (6건)
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlubVBGZ09MZlVLN2tuVFJ1VzJvUHY3aVRNUmZJMi0ySVFZTXFFRmEtWktYSExXLTlwaldRbmR5WnJiRGhuMjZGcDdLYk05ZFJtX1hqNmhqVFFWWFFnd1BCemFfTjFrXy04SmJSblJMQ01za1k1X2xVVXNrbHhOZHBjSzhack1renFXYmVNRWZ5MTBjb211QkhR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlubVBGZ09MZlVLN2tuVFJ1VzJvUHY3aVRNUmZJMi0ySVFZTXFFRmEtWktYSExXLTlwaldRbmR5WnJiRGhuMjZGcDdLYk05ZFJtX1hqNmhqVFFWWFFnd1BCemFfTjFrXy04SmJSblJMQ01za1k1X2xVVXNrbHhOZHBjSzhack1renFXYmVNRWZ5MTBjb211QkhR?oc=5)
+
+---
+
+### [중국, VABOREM 요로감염 치료 승인…CorMedix, 출시 시 €500만 기대 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE81MC1CdzJJV3RQVElIQVZpSDRJQmpQN3lXR29naXdWWTh3QTBGcTNETmtvNURLcjlqQU9aQUhsMFI0TjNBLUVMbmdXX1hLRjRzZ05xdTQ5U2xhampWZ0xpSXZvTncxRW5FNmRvYmZfZlY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE81MC1CdzJJV3RQVElIQVZpSDRJQmpQN3lXR29naXdWWTh3QTBGcTNETmtvNURLcjlqQU9aQUhsMFI0TjNBLUVMbmdXX1hLRjRzZ05xdTQ5U2xhampWZ0xpSXZvTncxRW5FNmRvYmZfZlY?oc=5)
+
+---
+
+### [방광염인 줄만 알았는데 … 고열·통증, 급성신우신염?](https://news.google.com/rss/articles/CBMiTkFVX3lxTE56amVKbmQxWnU1NjhzSDl6VXYtYTREX2daVE9iM1UxZ2IwZlNQQUZQa1pDREhNR0tCZktEWDdSQ2RnWXBWM2J2T2JvM1VFUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">방광염</span>
+
+<span class="news-basis">연결 근거: “방광염” → 예측 적응증 ‘cystitis’ (L5)</span>
+
+출처: [매일경제](https://news.google.com/rss/articles/CBMiTkFVX3lxTE56amVKbmQxWnU1NjhzSDl6VXYtYTREX2daVE9iM1UxZ2IwZlNQQUZQa1pDREhNR0tCZktEWDdSQ2RnWXBWM2J2T2JvM1VFUQ?oc=5)
+
+---
 
 ### [크론병 치료제 스카이리치·요로감염 예방제 유로렉스, 약평위 통과](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zdDVlZ1A0OGI0SDJ4TzRLTU1sV2x2ODNlWTlkYmQtZ1Jsenc3b2dXQk5PeFUwNER1V0pla3N5Y0ZSNFFuSW9MWUt1MkpDWnhnTkRmR2hvOHdUc3ExQXBwVG92WXM?oc=5)
 

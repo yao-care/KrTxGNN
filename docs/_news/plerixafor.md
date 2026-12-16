@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Plerixafor 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Plerixafor 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Plerixafor 관련 뉴스는 무엇인가요?">
-<strong>Plerixafor</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Plerixafor</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (24건)
+
+### [메나리니 그룹과 리부 테라퓨틱스, 2026년 미국혈액학회(ASH) 연례 학술대회에서 다수의 선행 치료 경험 재발성/불응성 공격성 B세포 비호지킨 림프종 환자 대상 초기 제2상 JASPIS-01 임상 데이터 발표](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRFV1UUhCUnJqZzJuT0lSRl9nTVZLV2RyX2NyY3BCcW1hWktFYzVGR0NPSkNLQlRuMC16WEQtdlBvLVd6UXVrOE1RUnowUHN2ZzlpYU9kX0x1Z0U?oc=5)
+
+2026-12-15 <span class="news-indication-tag">호지킨 림프종</span>
+
+<span class="news-basis">연결 근거: “호지킨 림프종” → 기존 적응증</span>
+
+출처: [ACROFAN](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRFV1UUhCUnJqZzJuT0lSRl9nTVZLV2RyX2NyY3BCcW1hWktFYzVGR0NPSkNLQlRuMC16WEQtdlBvLVd6UXVrOE1RUnowUHN2ZzlpYU9kX0x1Z0U?oc=5)
+
+---
 
 ### [다발골수종 치료제 3종에 ‘다라투무맙’ 추가했더니…질병 진행·사망 위험 65% 감소](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WGNuSXN4bUo5T3ZFeENVcnppZWk3c2tkckxZbWlwUnpGMTcyNW5ETk92SnpmVkZYRXVPSm5xTmxQRHN0dzBJSjJsY1FLd3ZvX0Rvd3VJTjVXaFNvMWFPTG9meDlXS1k?oc=5)
 

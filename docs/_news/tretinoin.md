@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tretinoin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Tretinoin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Tretinoin 관련 뉴스는 무엇인가요?">
-<strong>Tretinoin</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Tretinoin</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (20건)
+
+### [좁쌀여드름부터 붉은 여드름·흉터까지…동아제약,피부 고민별 솔루션 강화](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBla1NwcWNLT2Y4S3FaZGltaVJzVm5OUVlhU3ZrRjI1TjFHZVdFekZMX1lBSE1jbEtvMzlpM2xkVWZQNEp3cUxWaDJ6dl9wWkdQMEx4Mi1YeGVwR0JkUGdIZ0NNQ3FkZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBla1NwcWNLT2Y4S3FaZGltaVJzVm5OUVlhU3ZrRjI1TjFHZVdFekZMX1lBSE1jbEtvMzlpM2xkVWZQNEp3cUxWaDJ6dl9wWkdQMEx4Mi1YeGVwR0JkUGdIZ0NNQ3FkZw?oc=5)
+
+---
+
+### [반복되는 여드름, 단순 피부 트러블로 여기지 말고 초기부터 체계적인 치료 필요](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUi1hZzgzYzdVbVVLQ3FNVWpodW1WQlgzRm9NSkRyNHN2YThUNjNxM213UElEX283b3FrNHhtUjlPdEVWM01kZlg5aTZGVGNyc1N3b0RiMHF1NEJqRmdaQVN6YTJtT0hjdVRhQw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUi1hZzgzYzdVbVVLQ3FNVWpodW1WQlgzRm9NSkRyNHN2YThUNjNxM213UElEX283b3FrNHhtUjlPdEVWM01kZlg5aTZGVGNyc1N3b0RiMHF1NEJqRmdaQVN6YTJtT0hjdVRhQw?oc=5)
+
+---
+
+### [[칼럼] 좁쌀여드름인 줄 알았는데 번지는 ‘편평사마귀’, 확인해야](https://news.google.com/rss/articles/CBMickFVX3lxTE9fT3ZYYW1HTi01d19pOHpvVWRhZDNrT0NHa1pzN2dYU05BamlBS2ZELWVMeFZoSFl3ZHpsZDZRbXVObVRQd3cyQi1BeEk4VExRVk9QVmxBYnZHU0V6aGtIZG5wdEV6cUcwZmJZUklLd01RZ9IBdkFVX3lxTE1JakJOdFpuQVdwNlRPSXRZc3Q5dkdMNW9uUUVtNmtHTC12M1V6QXVUOVhLeVUzMEZjTHFUUDNXSWdLMDdTdy1VQnI3bkw5WC02M2ZrZFVsNi15YVdpUGhxVVNzN19fNWluVGVYbEhSMDc4ckR5YUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9fT3ZYYW1HTi01d19pOHpvVWRhZDNrT0NHa1pzN2dYU05BamlBS2ZELWVMeFZoSFl3ZHpsZDZRbXVObVRQd3cyQi1BeEk4VExRVk9QVmxBYnZHU0V6aGtIZG5wdEV6cUcwZmJZUklLd01RZ9IBdkFVX3lxTE1JakJOdFpuQVdwNlRPSXRZc3Q5dkdMNW9uUUVtNmtHTC12M1V6QXVUOVhLeVUzMEZjTHFUUDNXSWdLMDdTdy1VQnI3bkw5WC02M2ZrZFVsNi15YVdpUGhxVVNzN19fNWluVGVYbEhSMDc4ckR5YUE?oc=5)
+
+---
 
 ### [무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
 

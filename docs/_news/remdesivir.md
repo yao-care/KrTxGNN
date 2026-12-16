@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Remdesivir 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/remdesivir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Remdesivir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Remdesivir 관련 뉴스는 무엇인가요?">
-<strong>Remdesivir</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Remdesivir</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/remdesivir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
 
 ### [전국적으로 19만 2천 명 이상의 HIV 감염자가 항레트로바이러스 치료를 받고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L4)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
+
+---
+
+### [“20~30대 젊은 층에 집중된 국내 신규 HIV 감염”](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tVmtDUm4yME44WHdHeVprbkNEcXVLcXFvN3o4ZExObFJIeEZYQ3M0LXJyV1RZeVZxSkMtdU50SkF3NWJvb1JPRFNlTTBmb3VTSGw1Wm90RdIBXEFVX3lxTE1zaFVXSTVyNS14UlNHbDhNQjlpbmxWVWV1Z2w4VVc2SWtrQ3dEeGQtVXdtV3pKZjlmZTc4YTZmcTh3RkJaZ2JNb0otV2JzSW12aUhCQzZ4VXE1ZTRY?oc=5)
+
+2026-12-10 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L4)</span>
+
+출처: [기독일보](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tVmtDUm4yME44WHdHeVprbkNEcXVLcXFvN3o4ZExObFJIeEZYQ3M0LXJyV1RZeVZxSkMtdU50SkF3NWJvb1JPRFNlTTBmb3VTSGw1Wm90RdIBXEFVX3lxTE1zaFVXSTVyNS14UlNHbDhNQjlpbmxWVWV1Z2w4VVc2SWtrQ3dEeGQtVXdtV3pKZjlmZTc4YTZmcTh3RkJaZ2JNb0otV2JzSW12aUhCQzZ4VXE1ZTRY?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Olanzapine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Olanzapine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Olanzapine 관련 뉴스는 무엇인가요?">
-<strong>Olanzapine</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Olanzapine</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (5건)
+
+### [“두 아들, 10년 간격으로 조울증”…아빠가 찾은 공통점](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MREpISGVwa0E5OEFTMXlmdEtJZGhfZGYxRGJILVUwS3otVk9mVXBMNEJZa1pRVnFuSkVLcXk3aUlmdENVT09RUkgyNFF2bWd2Y29ZeGpiamJlb2lzOWpLYWFn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">조울증</span>
+
+<span class="news-basis">연결 근거: “조울증” → 기존 적응증</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MREpISGVwa0E5OEFTMXlmdEtJZGhfZGYxRGJILVUwS3otVk9mVXBMNEJZa1pRVnFuSkVLcXk3aUlmdENVT09RUkgyNFF2bWd2Y29ZeGpiamJlb2lzOWpLYWFn?oc=5)
+
+---
+
+### [뇌 신경신호 조절 수용체 구조 규명…조현병·우울증 새 치료제 개발 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
+
+---
 
 ### [조울증 특](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUHU3QkZieW1EZjB4YWlrc1poZFJFd09TNzFVdHhnMHhEdk5qcFRpZUFJa0VwZ3Rvek8wQzczS1VXOHZ1VlpUR2tCZVQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Famciclovir 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Famciclovir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Famciclovir 관련 뉴스는 무엇인가요?">
-<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
+
+### [[Dr.이은봉의 의학 연구 다이제스트] ‘마운자로’ 맞을 땐 근력 운동해야 근육 지켜](https://news.google.com/rss/articles/CBMieEFVX3lxTE1rdnVEbzhyOGRGTElINzFkemxPaDVnMTFlMTQyN1pUZFE1VHFuV25yUWUwNllzUFhGOFg5Z0t6QnI2YXE2LUVJNklCUzdKLVJidXVSS2dIVWw4TWZpUnk4aUNiV3dpcWtGclk1ZHdhUWJEZ1B0dVNrbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTE1rdnVEbzhyOGRGTElINzFkemxPaDVnMTFlMTQyN1pUZFE1VHFuV25yUWUwNllzUFhGOFg5Z0t6QnI2YXE2LUVJNklCUzdKLVJidXVSS2dIVWw4TWZpUnk4aUNiV3dpcWtGclk1ZHdhUWJEZ1B0dVNrbw?oc=5)
+
+---
 
 ### [노보의 비만·당뇨약 위고비·오젬픽 성분, 코로나19 후유증 치료 길 열까](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
 

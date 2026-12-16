@@ -38,6 +38,26 @@ last_modified_at: 2026-12-16
 
 ## 관련 뉴스 (50건)
 
+### [위장약 먹어도 계속 메스껍다면…하루 24명 숨지는 췌장암의 경고](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
+
+---
+
+### [“단 음식 안 먹는데 당뇨?”… 생체리듬 무너지면 당뇨 위험 1.54배](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2eGdtRk1NUk5sMHMtS3pIM0YyeHdNVlhMVlNzcVV4Vkg5SnNLazk4bm9fTVU0MmZZZ1BVbnUybk85Q0wzeFJwWElDMjJ3enc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2eGdtRk1NUk5sMHMtS3pIM0YyeHdNVlhMVlNzcVV4Vkg5SnNLazk4bm9fTVU0MmZZZ1BVbnUybk85Q0wzeFJwWElDMjJ3enc?oc=5)
+
+---
+
 ### [손발 끝 저리고 감각 무뎌진다면… 당뇨성 말초신경병증 주의보](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6X2l3TS1VX091X05sSU5iMHhlWUtxeUJFQ2lGRVNyTG1fOE9GdnlHVGdlMFViRzJKeXUwcUVSQm1FdXhTbkJPSUx6VTRJek0?oc=5)
 
 2026-12-16 <span class="news-indication-tag">당뇨</span>
@@ -55,6 +75,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [조세금융신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4R2QtbXZqYTljY3hCSzNYb0V3Ujk1VGxoNWp3bzVZdGpNNVRmeEIyUGtORlVUX0tkbWROcTFCUUVYYzhBNmFRR2lhTnA0VUhYRVNqRXBJMi1PNll6THpoLUxVNA?oc=5)
+
+---
+
+### [체중은 정상인데 혈당이 높다면… 당뇨 위험 10배 키우는 내장지방의 실체](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zUTlsOURiZ1lEUkM3M290TGZES09DaW9pYTVFZlNTb3VTYlQwSktRMmRiMnlTUFZOZDVUSDVzaUVnb1p3d3lfRTJnTmJUM0xiTE9n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zUTlsOURiZ1lEUkM3M290TGZES09DaW9pYTVFZlNTb3VTYlQwSktRMmRiMnlTUFZOZDVUSDVzaUVnb1p3d3lfRTJnTmJUM0xiTE9n?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalNLX3IwWXVlODlnMmVZQnVublhKZmF4ZkM2RGhpNDdjdlR1enhtNGE5MVRNbWFHbHFGd1BNNXFnT2dhRk1ubzFWRjN6Nkp5UjJkNEhILThlZ25hZHJjNlM4OUNhYUEyZlc00gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
----
-
-### [양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’ 위험도 커진다](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
-
----
-
-### [12월 4일 건강 뉴스 업데이트: 당뇨병 부담 증가, 조기 예방이 매우 중요합니다.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1VfdEtCZTMxLTMwQmZ2QmVCSVlIT3V5aW9vZVBmd21ta0RoMlZrLUstdk1mTW1oekN4bFpFbUpXRjdIZXVQRTBxbTYwaXJLNkdZbElSc3FLR05xTTViak9jZ3NUR1laZVRBWFFhMDVTSHd5RUEwWlFCa0tiaUI4SHI5MTMxZld2UVRIdWtEOGhJa2JfcktSWEhQRXc4VXBiZ2NIdU01T1F6dVpu?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1VfdEtCZTMxLTMwQmZ2QmVCSVlIT3V5aW9vZVBmd21ta0RoMlZrLUstdk1mTW1oekN4bFpFbUpXRjdIZXVQRTBxbTYwaXJLNkdZbElSc3FLR05xTTViak9jZ3NUR1laZVRBWFFhMDVTSHd5RUEwWlFCa0tiaUI4SHI5MTMxZld2UVRIdWtEOGhJa2JfcktSWEhQRXc4VXBiZ2NIdU01T1F6dVpu?oc=5)
-
----
-
-### [덴마크 연구진, 혈액 단백질 13종으로 당뇨 등 만성질환 예측](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
 
 ---
 

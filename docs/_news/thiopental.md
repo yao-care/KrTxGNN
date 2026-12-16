@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Thiopental 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Thiopental 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Thiopental 관련 뉴스는 무엇인가요?">
-<strong>Thiopental</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Thiopental</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (15건)
+
+### [안장성, 학교 내 약물 남용 방지 '방어막' 구축.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXQ1bDgyblF2SlZzdjVUWU4wMXFrWU1KUkFqYzZrenRrcU05S2VBOFRhdmpmSi1aUzduYXRxRk43aXg1SEROSkw2VExGQW5CU2d4N2czT1R3d1FZUmV5THdlWmxQS3ZUTjhuSExqS0V3cGhtc2tkOTN3cHRYV2hHSVg0SXM5RllUS3ozYjE3ZGE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">약물 남용</span>
+
+<span class="news-basis">연결 근거: “약물 남용” → 예측 적응증 ‘substance abuse/dependence’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXQ1bDgyblF2SlZzdjVUWU4wMXFrWU1KUkFqYzZrenRrcU05S2VBOFRhdmpmSi1aUzduYXRxRk43aXg1SEROSkw2VExGQW5CU2d4N2czT1R3d1FZUmV5THdlWmxQS3ZUTjhuSExqS0V3cGhtc2tkOTN3cHRYV2hHSVg0SXM5RllUS3ozYjE3ZGE?oc=5)
+
+---
+
+### [베트남 해안경비대: 학교 내 약물 남용 방지를 위한 "방패" 구축에 힘을 합치다.](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDhyTVpia2QyMm00S2g1Y3NLR2RVNm1Mc1lBTUhXNEZYSVZ3Q0x5YjlDa1dlbmZJQnZfVlpXU21jN09zS3VEVW9fMkVHbGNXRnh2N3Bsb2pfVjJyZV9kZF9TUGN2My0zcFY0YzJxcnZMSFdQUGxpcG9hTlF6aDc4WTVMa1Mwc2hpU0Z3WVdmNFNJYTItTVlMRGtiODI4M2RoeHY0eWs0RQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">약물 남용</span>
+
+<span class="news-basis">연결 근거: “약물 남용” → 예측 적응증 ‘substance abuse/dependence’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDhyTVpia2QyMm00S2g1Y3NLR2RVNm1Mc1lBTUhXNEZYSVZ3Q0x5YjlDa1dlbmZJQnZfVlpXU21jN09zS3VEVW9fMkVHbGNXRnh2N3Bsb2pfVjJyZV9kZF9TUGN2My0zcFY0YzJxcnZMSFdQUGxpcG9hTlF6aDc4WTVMa1Mwc2hpU0Z3WVdmNFNJYTItTVlMRGtiODI4M2RoeHY0eWs0RQ?oc=5)
+
+---
+
+### [약물 남용을 예방하는 데에는 여러 가지 해결책이 있습니다.](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3SVllaThXYzJ2Sl84SGJkajJpbDdEQWFJdnRpTnNVV0xqT2FFMWpJWlI1RThBMFBDblNmUGpjRTRoRUZnZW1lRXVCNExNRTdMVTR3U1IyX2lVWE9XYWY5SnI1d2c5Szl5Zmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">약물 남용</span>
+
+<span class="news-basis">연결 근거: “약물 남용” → 예측 적응증 ‘substance abuse/dependence’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3SVllaThXYzJ2Sl84SGJkajJpbDdEQWFJdnRpTnNVV0xqT2FFMWpJWlI1RThBMFBDblNmUGpjRTRoRUZnZW1lRXVCNExNRTdMVTR3U1IyX2lVWE9XYWY5SnI1d2c5Szl5Zmc?oc=5)
+
+---
 
 ### [[COMEUP 2026 Booth Tour] 태국 스마일 마이그레인, 편두통 환자 위한 무료 관리 앱 소개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
 

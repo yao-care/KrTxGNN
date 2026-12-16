@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Arginine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/arginine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Arginine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Arginine 관련 뉴스는 무엇인가요?">
-<strong>Arginine</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Arginine</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/arginine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [하모니, 뉴렐리스 최대 11.4억달러 인수…뇌전증 치료제 확보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxY2MtWUktTzdoel83N0R1V1RhMTJLMk1OeWJZbVBIS0pMZVI2MUdQRWdNajJ1TkxFbUJqUUVnU3c1NnUxLVdSbW43aDdzMno1bDhGYThn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">뇌전증</span>
+
+<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxY2MtWUktTzdoel83N0R1V1RhMTJLMk1OeWJZbVBIS0pMZVI2MUdQRWdNajJ1TkxFbUJqUUVnU3c1NnUxLVdSbW43aDdzMno1bDhGYThn?oc=5)
+
+---
 
 ### [반측성 안면경련 논문 세계 2위·9위… 건국대병원 박관 교수팀 연구 국제적 주목](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1VVNPQk1EVGMzbVFHQlJiTUxWUFJhUVRvd0pZSE9pTkR6czgtMTNLWDNPU0kxb0RCQ0NzYjZmWkhpdWg2U1FTNDVpSFlyVUJMdW5jZ0RoRnpBbDZ1TVVGU3ZxX2k?oc=5)
 

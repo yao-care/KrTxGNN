@@ -38,6 +38,16 @@ last_modified_at: 2026-12-16
 
 ## 관련 뉴스 (50건)
 
+### [침술·전침·뜸, 경도인지장애 환자 인지 기능 점수 높였다…33개 임상시험 메타분석 결과](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56ZGR1Vlo2UE82Ty1ncGowWlJoSHlZZ19BRW5VOWJwb2RSdFFWZ2taanhYcTdBWWIxdXFqaUJBcXFERmJrSlhneU12aVp0U1h5bEJr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56ZGR1Vlo2UE82Ty1ncGowWlJoSHlZZ19BRW5VOWJwb2RSdFFWZ2taanhYcTdBWWIxdXFqaUJBcXFERmJrSlhneU12aVp0U1h5bEJr?oc=5)
+
+---
+
 ### [“치매까지…변비가 이렇게 무섭다니” 이런데도 생선·채소 안 먹어? [식탐]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iaFl5MEoyOHBHNXdLU1ZHRGFzSXpxRlR6cEktZlZrbTBTcXZDa2FTcnc5d01hLWRIdG9tT3preTJoWUdTLS1LWF9jTUFaUWJ6d0o0Njd3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">치매</span>
@@ -45,6 +55,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iaFl5MEoyOHBHNXdLU1ZHRGFzSXpxRlR6cEktZlZrbTBTcXZDa2FTcnc5d01hLWRIdG9tT3preTJoWUdTLS1LWF9jTUFaUWJ6d0o0Njd3?oc=5)
+
+---
+
+### [[허프 US] 노년층 잦은 낮잠, 치매 위험 '신호'일 수 있다 : 의사 권장 '적정 낮잠 시간'은 45분](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [허프포스트코리아](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5)
 
 ---
 
@@ -235,6 +255,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
+
+---
+
+### [뇌 신경신호 조절 수용체 구조 규명…조현병·우울증 새 치료제 개발 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tc2lCakVGZUhsRmkxZ3RzRUJudWlNWHdiVEE2eTVfTXdQV1NPRXBHTVJhLTd3SDU1aVcyMHROajJnWFhOZVNSdUlLQmJUT2dCTlhrcFdxa2NabUJuNGM3anhXMGFueUprVERXTA?oc=5)
-
----
-
-### [[HIF 2026] “피 검사로 알츠하이머병 조기 진단…치료 골든타임 확보”](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWldkQ25hS1hmZDNjWGh0RHdzZ2VodDJtRHFmbUJSdFpFYVBQRmNER25ncTBGeEtRZG03UWdUZW5IRTlVTTg2aFJlUW9uclhuRnhtNXlkOHVyMlN4WThCaXgxbC1iUzNsaU9EU0lPd2lRNC1mZVVqZlJVSjliOE9xTGh5OGU2Z1llWXBGSE4wZzcwUV80N3U40gGrAUFVX3lxTE92ZzJOenFNZjRyY1hocnBzdk9hQUhFMmllbEVBMkk2STEyQS1oTTBqSTd3YlNaTFAxcXByMjQ0TFpNZklxaWpNYmV2YU9PcjRzdXIwZC1HelBZeDNSZS1BRDFOZ1NvVTRQMFNEZnRNeG1feW5qODJ6aWM0TGdvODRVV0lSSmhtWjJKOC03WkR2aEwxSmFNbG9fZkpLY3Y4S1oxOGp3ZmxUSWl5cw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [Chosunbiz](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWldkQ25hS1hmZDNjWGh0RHdzZ2VodDJtRHFmbUJSdFpFYVBQRmNER25ncTBGeEtRZG03UWdUZW5IRTlVTTg2aFJlUW9uclhuRnhtNXlkOHVyMlN4WThCaXgxbC1iUzNsaU9EU0lPd2lRNC1mZVVqZlJVSjliOE9xTGh5OGU2Z1llWXBGSE4wZzcwUV80N3U40gGrAUFVX3lxTE92ZzJOenFNZjRyY1hocnBzdk9hQUhFMmllbEVBMkk2STEyQS1oTTBqSTd3YlNaTFAxcXByMjQ0TFpNZklxaWpNYmV2YU9PcjRzdXIwZC1HelBZeDNSZS1BRDFOZ1NvVTRQMFNEZnRNeG1feW5qODJ6aWM0TGdvODRVV0lSSmhtWjJKOC03WkR2aEwxSmFNbG9fZkpLY3Y4S1oxOGp3ZmxUSWl5cw?oc=5)
-
----
-
-### [[허프 US] 하루 커피 한 잔, 치매 예방에 도움 된다 : 너무 많이 마시는 건 곤란하다](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyRDFybG1pTDd1M3BldFd6UjlmbHhjbXc0Y1VvTjNLNUlucE9RSkg0bDROTy04MUFBRER3ZDJuUjlEclB3enFpT0RXQWNKOUJYUmJSbnlfWQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [허프포스트코리아](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyRDFybG1pTDd1M3BldFd6UjlmbHhjbXc0Y1VvTjNLNUlucE9RSkg0bDROTy04MUFBRER3ZDJuUjlEclB3enFpT0RXQWNKOUJYUmJSbnlfWQ?oc=5)
-
----
-
-### [뇌졸중 후 치매 발생률은 줄었지만 대조군의 2배 수준 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zb1d3UFRBYWMzNl8xS1R0TW1fdjd3UTBURWh4OWhjRGpsZzZlS3BNS0MweFNYV2RSUnZTREZYMnVCdWpjbDVvcVBZU3BNQkVGN2RVQVd0cElTX18tRUFKaUlYTktXblk0RTFzYll3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE0zb1d3UFRBYWMzNl8xS1R0TW1fdjd3UTBURWh4OWhjRGpsZzZlS3BNS0MweFNYV2RSUnZTREZYMnVCdWpjbDVvcVBZU3BNQkVGN2RVQVd0cElTX18tRUFKaUlYTktXblk0RTFzYll3?oc=5)
 
 ---
 

@@ -178,6 +178,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [고혈압·이상지질혈증 복합제 '네비로스타' 허가 손본다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNnRQRUdVYWZNS3ZYbHctSWlkbnVNN3JkM0Z0N2I3eGotcUFxT3htSzJDT1Jsel9WaTg2eDRadE1CQ3RlQXlLX3pZU1hoR2JCTU9IUnl3clBFTEpmYWVmZGRLQk9WeVd3b3p3Xw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNnRQRUdVYWZNS3ZYbHctSWlkbnVNN3JkM0Z0N2I3eGotcUFxT3htSzJDT1Jsel9WaTg2eDRadE1CQ3RlQXlLX3pZU1hoR2JCTU9IUnl3clBFTEpmYWVmZGRLQk9WeVd3b3p3Xw?oc=5)
+
+---
+
 ### [APAAACI 2026 국제 의학 포럼: 롱 차우, 기관지 천식 예방 및 관리 모델 소개.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlNuSC1Ed2dSakNKdmJhX3NGOFhoS3NLeVhRX0pvR0xKelkteW5Eem9jMWZTRmFNRmZWcF9relNoTEV2TVdMengxX2JleEg3TFAxRUIySUhjRFcxX2NKcmRqVEtuWFBNdmYzemxQVHJKZXNzcm0tX2g3UEJqVExoUnNjRTV2aHhFQlYxUFIxLVV2bVBCVVNjeExadG14eHJFQlp2VERlaFJnQlVRZjdqY0RuT1EzTEFmUE9lRnh2NDBCdw?oc=5)
 
 2026-12-10 <span class="news-indication-tag">천식</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
-
----
-
-### [고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
 
 ---
 

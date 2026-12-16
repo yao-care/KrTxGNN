@@ -54,6 +54,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [탈모 급여화 지시 1년…제도는 멈추고 기술은 '붙인다'](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWm9tbTVmMVA5cmw3dTltb0ZIcUpoRXFieUdiZDRJa0RyMjZSVzN2eklaZXFnZmJwWnE4X0xBWTBXOU5rY3lBSTR6RllXYldvTmhYWG41V3hEMkc0NW43VVkycVdGZlNlUXE0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [일간투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWm9tbTVmMVA5cmw3dTltb0ZIcUpoRXFieUdiZDRJa0RyMjZSVzN2eklaZXFnZmJwWnE4X0xBWTBXOU5rY3lBSTR6RllXYldvTmhYWG41V3hEMkc0NW43VVkycVdGZlNlUXE0?oc=5)
+
+---
+
 ### [건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
 
 2026-12-15 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
@@ -131,6 +141,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [기독일보](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVHhnSS1NMUVmampNb1owSE5kNzVzRDMxVE5acFIzZjhDY2RFTU8zelZ6emlsWmE2dlRCODNyalhqVUJ5bFJyNlpzdmpRckxvbFJPYWVnc1V6d2pQ0gFcQVVfeXFMTmZUeGdJLU0xRWZqak1vWjBITmQ3NXNEMzFUTlpwUjNmOENjZEVNTzN6Vnp6aWxaYTZ2VEI4M3JqWGpVQnlsUnI2WnN2alFyTG9sUk9hZWdzVXp3alA?oc=5)
+
+---
+
+### [탈모! 속보여 속상한 당신, 모근 심폐소생 골든타임 잡아라](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UdIBX0FVX3lxTE9SaFJHam5FWEVkeC1ST0ZSQXFuQk1JSGlyN1RxbWNmMm1GU1RFQ3NjVGtzSGRJYl9NcG9CY1NIaFUtY2ttWWpfOHJSU3dxMHVtcDYteFpveGs5SmlDQXVr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UdIBX0FVX3lxTE9SaFJHam5FWEVkeC1ST0ZSQXFuQk1JSGlyN1RxbWNmMm1GU1RFQ3NjVGtzSGRJYl9NcG9CY1NIaFUtY2ttWWpfOHJSU3dxMHVtcDYteFpveGs5SmlDQXVr?oc=5)
 
 ---
 
@@ -434,6 +454,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [한올 신약, 난치성 관절염 반응 확인…3상 설계가 고비](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
+
+---
+
 ### [셀트리온, 美 CMO 품목 베일 벗다…릴리 편두통 치료제 원료 제조](https://news.google.com/rss/articles/CBMickFVX3lxTE16NmNfeHU0SHNCSTFhUUZQZFB1bFRBV0NVRHlVeXB2UGt2Z09CS19fV1M5eVlHSDdDeGhQQ0ptbGFXMlJFM18xYTFSUjdxUS1jMm5fbTU1S2w2VnIydndZRVprb0hJNGExT3Bmc2dkLTg0dw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">편두통</span>
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE92eGo1QUl2WVY4a3BiTU0taHZ6TVltdjc4eXE1QTB4cllUM0sxbzJSeXZWdExFVFFTdDJQdFlzSVU0OFY0WVU0bG9OZGtXT2lwTU52RzQwYW9GRHZ2ZUFnNU1VMW1YM0M3S1B3?oc=5)
-
----
-
-### [[정형외과 수술 바로알기]무릎이 보내는 신호 ‘퇴행성 관절염’ 초기 확인 핵심](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
-2026-12-08 <span class="news-indication-tag">퇴행성 관절염</span>
-
-<span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
----
-
-### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">류마티스관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
-
----
-
-### [“어깨 아프면 혈당 재보세요”…오십견과 ‘이 병’ 의외의 연결고리 나왔다 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ncHN4RFZQbUVwcmF5M1lPNjFrYkJVa1c2MXRodFN0MFZxZFJVdHJpUWp2ay15T3FweGgwdjJwd19OZUlyVWwycmZDaFR2WHE1TXRqT0JRTE03M0lIMTl3UlU4ME9jVVdZUkxlTl9JOVJZVmdvNEJYSGNGdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">건염</span>
-
-<span class="news-basis">연결 근거: “건염” → 예측 적응증 ‘건염 (tendinitis)’ (L5)</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ncHN4RFZQbUVwcmF5M1lPNjFrYkJVa1c2MXRodFN0MFZxZFJVdHJpUWp2ay15T3FweGgwdjJwd19OZUlyVWwycmZDaFR2WHE1TXRqT0JRTE03M0lIMTl3UlU4ME9jVVdZUkxlTl9JOVJZVmdvNEJYSGNGdw?oc=5)
 
 ---
 

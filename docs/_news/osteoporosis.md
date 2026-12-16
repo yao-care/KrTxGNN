@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "골밀도 (osteoporosis) 관련 뉴스"
+title: "골다공증 (osteoporosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골밀도 (osteoporosis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 2개."
+description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 2개."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
-# 골밀도 (osteoporosis) 관련 뉴스
+# 골다공증 (osteoporosis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="골밀도 (osteoporosis) 관련 뉴스는 무엇인가요?">
-<strong>골밀도 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 2개입니다.
+<p class="key-answer" data-question="골다공증 (osteoporosis) 관련 뉴스는 무엇인가요?">
+<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘골밀도’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘골다공증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [[더 건강한 나] 겨울철 고령층 ‘골다공증성 골절’ 주의보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zRXZSWmprb0RDN0E3ZVo3UDFEbGtlUXNZalg2cGI2QU5zeWJVX3NkSWtRLTBvQnVILWRqUTZJU243VkhXMm05LTJUcUVHU1lYdy1MS0NWQkdmR0nSAWBBVV95cUxOZFdIc1BzbEZwc0VvZXhnTlpYU0x5SlBoX0txYXdKelVpR0tfMzlpMHVmRXdyTjkyYUxkQmRtZHJFTy1DZ2tja0UyWnVQVU00YU1BQ05RZ1ltc2VVX2F0R3o?oc=5)
+
+2026-12-12
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zRXZSWmprb0RDN0E3ZVo3UDFEbGtlUXNZalg2cGI2QU5zeWJVX3NkSWtRLTBvQnVILWRqUTZJU243VkhXMm05LTJUcUVHU1lYdy1MS0NWQkdmR0nSAWBBVV95cUxOZFdIc1BzbEZwc0VvZXhnTlpYU0x5SlBoX0txYXdKelVpR0tfMzlpMHVmRXdyTjkyYUxkQmRtZHJFTy1DZ2tja0UyWnVQVU00YU1BQ05RZ1ltc2VVX2F0R3o?oc=5)
+
+---
 
 ### [척추 골밀도 낮을수록 뇌 백질 손상 빨라진다—존스홉킨스대 6년 추적 연구](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2d1I3dW5zbjA4bTBuOWh1VUJwZUNCcFM2WmJZMkNjbHBOb3lvank5VVFXbms1cUhad0hNZzh4MGRYUzVkQzFFUzIwcS1kZW4wbDhZ?oc=5)
 

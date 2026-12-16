@@ -3,9 +3,9 @@ layout: default
 title: "말라리아 (malaria) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "말라리아 (malaria) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 4개."
+description: "말라리아 (malaria) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 4개."
 permalink: /news/malaria/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # 말라리아 (malaria) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="말라리아 (malaria) 관련 뉴스는 무엇인가요?">
-<strong>말라리아 (malaria)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 4개입니다.
+<strong>말라리아 (malaria)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [겸상적혈구빈혈 소아, 주 1회 예방약 복용군서 말라리아 관련 입원율 55% 낮아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWmRXMUdsT0lieGczeHdwcXJwR3d6S0RFNTdDWS1XU2R2U2VZb240MmxYMDFHUEoxVWNuaUxKUFQtZDJSM09zdXBQMk1HcFp0bXhvZ3pfLW1Ec3l6eHpZUzNfTk5EM2s4NHphVQ?oc=5)
+
+2026-12-15
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWmRXMUdsT0lieGczeHdwcXJwR3d6S0RFNTdDWS1XU2R2U2VZb240MmxYMDFHUEoxVWNuaUxKUFQtZDJSM09zdXBQMk1HcFp0bXhvZ3pfLW1Ec3l6eHpZUzNfTk5EM2s4NHphVQ?oc=5)
+
+---
 
 ### [세 명이 아프리카에서 돌아온 후 말라리아에 걸렸습니다.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zMVRDanlsa2VmRjdBb2JlUHBvNXQyeHVydXRnZjZvZkFUdFJ0M1l2cWZSODJ1aDJqYVJUUEgxaEMzVFd2SVBvaWR0bzNOQy0wc3paWmVNNnYzS0J0X19LY2lHQXF2ZVVTWXBJMU1wZ29fYUVrcW5TM09FTmc3Zw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "약물 남용 (substance abuse/dependence) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "약물 남용 (substance abuse/dependence) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 1개."
+description: "약물 남용 (substance abuse/dependence) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 1개."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # 약물 남용 (substance abuse/dependence) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="약물 남용 (substance abuse/dependence) 관련 뉴스는 무엇인가요?">
-<strong>약물 남용 (substance abuse/dependence)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 1개입니다.
+<strong>약물 남용 (substance abuse/dependence)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (5건)
+
+### [안장성, 학교 내 약물 남용 방지 '방어막' 구축.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXQ1bDgyblF2SlZzdjVUWU4wMXFrWU1KUkFqYzZrenRrcU05S2VBOFRhdmpmSi1aUzduYXRxRk43aXg1SEROSkw2VExGQW5CU2d4N2czT1R3d1FZUmV5THdlWmxQS3ZUTjhuSExqS0V3cGhtc2tkOTN3cHRYV2hHSVg0SXM5RllUS3ozYjE3ZGE?oc=5)
+
+2026-12-16
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXQ1bDgyblF2SlZzdjVUWU4wMXFrWU1KUkFqYzZrenRrcU05S2VBOFRhdmpmSi1aUzduYXRxRk43aXg1SEROSkw2VExGQW5CU2d4N2czT1R3d1FZUmV5THdlWmxQS3ZUTjhuSExqS0V3cGhtc2tkOTN3cHRYV2hHSVg0SXM5RllUS3ozYjE3ZGE?oc=5)
+
+---
+
+### [베트남 해안경비대: 학교 내 약물 남용 방지를 위한 "방패" 구축에 힘을 합치다.](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDhyTVpia2QyMm00S2g1Y3NLR2RVNm1Mc1lBTUhXNEZYSVZ3Q0x5YjlDa1dlbmZJQnZfVlpXU21jN09zS3VEVW9fMkVHbGNXRnh2N3Bsb2pfVjJyZV9kZF9TUGN2My0zcFY0YzJxcnZMSFdQUGxpcG9hTlF6aDc4WTVMa1Mwc2hpU0Z3WVdmNFNJYTItTVlMRGtiODI4M2RoeHY0eWs0RQ?oc=5)
+
+2026-12-16
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDhyTVpia2QyMm00S2g1Y3NLR2RVNm1Mc1lBTUhXNEZYSVZ3Q0x5YjlDa1dlbmZJQnZfVlpXU21jN09zS3VEVW9fMkVHbGNXRnh2N3Bsb2pfVjJyZV9kZF9TUGN2My0zcFY0YzJxcnZMSFdQUGxpcG9hTlF6aDc4WTVMa1Mwc2hpU0Z3WVdmNFNJYTItTVlMRGtiODI4M2RoeHY0eWs0RQ?oc=5)
+
+---
+
+### [약물 남용을 예방하는 데에는 여러 가지 해결책이 있습니다.](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3SVllaThXYzJ2Sl84SGJkajJpbDdEQWFJdnRpTnNVV0xqT2FFMWpJWlI1RThBMFBDblNmUGpjRTRoRUZnZW1lRXVCNExNRTdMVTR3U1IyX2lVWE9XYWY5SnI1d2c5Szl5Zmc?oc=5)
+
+2026-12-15
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3SVllaThXYzJ2Sl84SGJkajJpbDdEQWFJdnRpTnNVV0xqT2FFMWpJWlI1RThBMFBDblNmUGpjRTRoRUZnZW1lRXVCNExNRTdMVTR3U1IyX2lVWE9XYWY5SnI1d2c5Szl5Zmc?oc=5)
+
+---
 
 ### [호치민시: 학교에 약물 남용 방지 "방패"를 장착하다.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOa05wQ3pxR0V1alJJb1A5eUxCelVyWFRFb0Q2YlI1VjFmX0gzTnZTUWZYUVZoQzVtMFlDMnFBN3VoV3RBOEo3VVA2X05VUE1XaTNGWUFEZ2JZeGFmcE9JRzVSNU9zTTQtMkVqRDRjWnN6MVZBMkY2Y3RYSnNrN2RrQzFiaE1FVy1YY0habg?oc=5)
 

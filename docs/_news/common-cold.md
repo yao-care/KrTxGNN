@@ -3,7 +3,7 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 25건, 관련 의약품 4개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 26건, 관련 의약품 4개."
 permalink: /news/common-cold/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 관련 의약품은 4개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (26건)
 
 ### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
 
 2026-12-16
 
 출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
+
+---
+
+### [美 펜실베이니아 홍역 확진 1930명…일주일 새 110명 늘어](https://news.google.com/rss/articles/CBMibEFVX3lxTE05U3RwME9mREx6NlJBc0RjRlA3QzVkUVgzZEQzS3FOR1NuRWpCTnFSTmxwVE5RZEw4SUdvdzNBaU5NYWRwSERrX0w3SGdiTWZYQXl1ZUIwRV9MYklVNlhubmRpWGQ3QjljUDNodA?oc=5)
+
+2026-12-14
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE05U3RwME9mREx6NlJBc0RjRlA3QzVkUVgzZEQzS3FOR1NuRWpCTnFSTmxwVE5RZEw4SUdvdzNBaU5NYWRwSERrX0w3SGdiTWZYQXl1ZUIwRV9MYklVNlhubmRpWGQ3QjljUDNodA?oc=5)
 
 ---
 

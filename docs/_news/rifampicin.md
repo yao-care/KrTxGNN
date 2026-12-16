@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rifampicin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Rifampicin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Rifampicin 관련 뉴스는 무엇인가요?">
-<strong>Rifampicin</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Rifampicin</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (28건)
+
+### [좁쌀여드름부터 붉은 여드름·흉터까지…동아제약,피부 고민별 솔루션 강화](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBla1NwcWNLT2Y4S3FaZGltaVJzVm5OUVlhU3ZrRjI1TjFHZVdFekZMX1lBSE1jbEtvMzlpM2xkVWZQNEp3cUxWaDJ6dl9wWkdQMEx4Mi1YeGVwR0JkUGdIZ0NNQ3FkZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBla1NwcWNLT2Y4S3FaZGltaVJzVm5OUVlhU3ZrRjI1TjFHZVdFekZMX1lBSE1jbEtvMzlpM2xkVWZQNEp3cUxWaDJ6dl9wWkdQMEx4Mi1YeGVwR0JkUGdIZ0NNQ3FkZw?oc=5)
+
+---
 
 ### [전국적으로 19만 2천 명 이상의 HIV 감염자가 항레트로바이러스 치료를 받고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
 
@@ -54,6 +64,26 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [반복되는 여드름, 단순 피부 트러블로 여기지 말고 초기부터 체계적인 치료 필요](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUi1hZzgzYzdVbVVLQ3FNVWpodW1WQlgzRm9NSkRyNHN2YThUNjNxM213UElEX283b3FrNHhtUjlPdEVWM01kZlg5aTZGVGNyc1N3b0RiMHF1NEJqRmdaQVN6YTJtT0hjdVRhQw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUi1hZzgzYzdVbVVLQ3FNVWpodW1WQlgzRm9NSkRyNHN2YThUNjNxM213UElEX283b3FrNHhtUjlPdEVWM01kZlg5aTZGVGNyc1N3b0RiMHF1NEJqRmdaQVN6YTJtT0hjdVRhQw?oc=5)
+
+---
+
+### [[칼럼] 좁쌀여드름인 줄 알았는데 번지는 ‘편평사마귀’, 확인해야](https://news.google.com/rss/articles/CBMickFVX3lxTE9fT3ZYYW1HTi01d19pOHpvVWRhZDNrT0NHa1pzN2dYU05BamlBS2ZELWVMeFZoSFl3ZHpsZDZRbXVObVRQd3cyQi1BeEk4VExRVk9QVmxBYnZHU0V6aGtIZG5wdEV6cUcwZmJZUklLd01RZ9IBdkFVX3lxTE1JakJOdFpuQVdwNlRPSXRZc3Q5dkdMNW9uUUVtNmtHTC12M1V6QXVUOVhLeVUzMEZjTHFUUDNXSWdLMDdTdy1VQnI3bkw5WC02M2ZrZFVsNi15YVdpUGhxVVNzN19fNWluVGVYbEhSMDc4ckR5YUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9fT3ZYYW1HTi01d19pOHpvVWRhZDNrT0NHa1pzN2dYU05BamlBS2ZELWVMeFZoSFl3ZHpsZDZRbXVObVRQd3cyQi1BeEk4VExRVk9QVmxBYnZHU0V6aGtIZG5wdEV6cUcwZmJZUklLd01RZ9IBdkFVX3lxTE1JakJOdFpuQVdwNlRPSXRZc3Q5dkdMNW9uUUVtNmtHTC12M1V6QXVUOVhLeVUzMEZjTHFUUDNXSWdLMDdTdy1VQnI3bkw5WC02M2ZrZFVsNi15YVdpUGhxVVNzN19fNWluVGVYbEhSMDc4ckR5YUE?oc=5)
+
+---
+
 ### [시에라피부과의원, 개원…리프팅·여드름 진료 체계 구축](https://news.google.com/rss/articles/CBMib0FVX3lxTE82QTdUMjRCUm1lQjBsdEZnUlRyR3hQYVBnTjJjZDNiNmFIS2FNeTNkdllVX0FLRVRObmt5MHh0UkJUY24xaFFVYmlPYVotZDR5UlJCSlpFbnNkZXkyUVA5SmdTQTdQUmpMaTV2VlRJTQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">여드름</span>
@@ -61,6 +91,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
 
 출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE82QTdUMjRCUm1lQjBsdEZnUlRyR3hQYVBnTjJjZDNiNmFIS2FNeTNkdllVX0FLRVRObmt5MHh0UkJUY24xaFFVYmlPYVotZDR5UlJCSlpFbnNkZXkyUVA5SmdTQTdQUmpMaTV2VlRJTQ?oc=5)
+
+---
+
+### [“20~30대 젊은 층에 집중된 국내 신규 HIV 감염”](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tVmtDUm4yME44WHdHeVprbkNEcXVLcXFvN3o4ZExObFJIeEZYQ3M0LXJyV1RZeVZxSkMtdU50SkF3NWJvb1JPRFNlTTBmb3VTSGw1Wm90RdIBXEFVX3lxTE1zaFVXSTVyNS14UlNHbDhNQjlpbmxWVWV1Z2w4VVc2SWtrQ3dEeGQtVXdtV3pKZjlmZTc4YTZmcTh3RkJaZ2JNb0otV2JzSW12aUhCQzZ4VXE1ZTRY?oc=5)
+
+2026-12-10 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [기독일보](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tVmtDUm4yME44WHdHeVprbkNEcXVLcXFvN3o4ZExObFJIeEZYQ3M0LXJyV1RZeVZxSkMtdU50SkF3NWJvb1JPRFNlTTBmb3VTSGw1Wm90RdIBXEFVX3lxTE1zaFVXSTVyNS14UlNHbDhNQjlpbmxWVWV1Z2w4VVc2SWtrQ3dEeGQtVXdtV3pKZjlmZTc4YTZmcTh3RkJaZ2JNb0otV2JzSW12aUhCQzZ4VXE1ZTRY?oc=5)
 
 ---
 

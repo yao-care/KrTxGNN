@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nitrofurantoin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nitrofurantoin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Nitrofurantoin 관련 뉴스는 무엇인가요?">
-<strong>Nitrofurantoin</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Nitrofurantoin</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlubVBGZ09MZlVLN2tuVFJ1VzJvUHY3aVRNUmZJMi0ySVFZTXFFRmEtWktYSExXLTlwaldRbmR5WnJiRGhuMjZGcDdLYk05ZFJtX1hqNmhqVFFWWFFnd1BCemFfTjFrXy04SmJSblJMQ01za1k1X2xVVXNrbHhOZHBjSzhack1renFXYmVNRWZ5MTBjb211QkhR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlubVBGZ09MZlVLN2tuVFJ1VzJvUHY3aVRNUmZJMi0ySVFZTXFFRmEtWktYSExXLTlwaldRbmR5WnJiRGhuMjZGcDdLYk05ZFJtX1hqNmhqVFFWWFFnd1BCemFfTjFrXy04SmJSblJMQ01za1k1X2xVVXNrbHhOZHBjSzhack1renFXYmVNRWZ5MTBjb211QkhR?oc=5)
+
+---
 
 ### [2035년 요산 측정용 진단 시약 키트 시장: 통풍 부담과 바이오공정 품질관리가 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUFphMkpZMXFVTmh5c1VSVFBSSk55THQ0OFd3NWNxdm5WRFYyUjNlYjM5YXFaVmhXNGNKR1dsaktUY0FYNlVMblZWZm1BN1lrX0pWZGxwNjZheTVpMDNkVmRrVm1rZGFXZjFjdk1hMzRvak1VM3JMNTlXeTBwNEJNR2FHTU44WkNtV3duRUlQRmlwVGtNNzMzT2dEdkRYbTA4NDNCR3BKOWx0ZFE3UURzUUVwOVdYN3JNZkliOEEwYzM2elNBSS1xd2hxaDlVRW9XYXZ6OQ?oc=5)
 

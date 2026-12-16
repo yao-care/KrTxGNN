@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Paclitaxel 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Paclitaxel 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Paclitaxel 관련 뉴스는 무엇인가요?">
-<strong>Paclitaxel</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Paclitaxel</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [고등급 장액성 난소암 환자 295명 중 285명서 종양 유전체 분석 성공](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYUV4MjlWRXBDTU1BeWJKZi1SVUs1NUlJZ3FOdXlfdWVYdmkxWjJmLTNibnJMNHBXN0xpbEl6WGF3TXNuaUFuTFpkRTFBYzN2Mlp6SnU2R0Q3VVd1azZBQWpyVzc3RDA5Z05rTw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">종양</span> <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYUV4MjlWRXBDTU1BeWJKZi1SVUs1NUlJZ3FOdXlfdWVYdmkxWjJmLTNibnJMNHBXN0xpbEl6WGF3TXNuaUFuTFpkRTFBYzN2Mlp6SnU2R0Q3VVd1azZBQWpyVzc3RDA5Z05rTw?oc=5)
+
+---
 
 ### [‘난소암 3기’ 홍주, 림프샘·복막 전이→수술 9개월 만에…”발 디딜 때도 아파” (‘넘버원’)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tWVNBU2pWcFh1UDF1S081eFh5T1VueFh1QTM2VUNMZElJQlNoT3R5eDF2ejhQcHR2YWlfdG5XT3d5QzEyc2NqcF9DdDAtSGw2THhVQTZaaE1Ud0JNNTMzMTlwMNIBaEFVX3lxTE9YX3BuMjdCdFNaRS1PY1ZzTk5WdXRSOEprR0ZKUWNFNjlPLUVLTW84RzdjTjJYS21qTE90WHdwc0xNYm9DOEF1aW5zMVBhWmdZQTNRUGdNUTdIWENEUm9McERsOXNNS243?oc=5)
 

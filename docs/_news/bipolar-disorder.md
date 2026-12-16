@@ -3,9 +3,9 @@ layout: default
 title: "조울증 (bipolar disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "조울증 (bipolar disorder) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 5개."
+description: "조울증 (bipolar disorder) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 5개."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # 조울증 (bipolar disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="조울증 (bipolar disorder) 관련 뉴스는 무엇인가요?">
-<strong>조울증 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 5개입니다.
+<strong>조울증 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [“두 아들, 10년 간격으로 조울증”…아빠가 찾은 공통점](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MREpISGVwa0E5OEFTMXlmdEtJZGhfZGYxRGJILVUwS3otVk9mVXBMNEJZa1pRVnFuSkVLcXk3aUlmdENVT09RUkgyNFF2bWd2Y29ZeGpiamJlb2lzOWpLYWFn?oc=5)
+
+2026-12-15
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MREpISGVwa0E5OEFTMXlmdEtJZGhfZGYxRGJILVUwS3otVk9mVXBMNEJZa1pRVnFuSkVLcXk3aUlmdENVT09RUkgyNFF2bWd2Y29ZeGpiamJlb2lzOWpLYWFn?oc=5)
+
+---
 
 ### [조울증 특](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUHU3QkZieW1EZjB4YWlrc1poZFJFd09TNzFVdHhnMHhEdk5qcFRpZUFJa0VwZ3Rvek8wQzczS1VXOHZ1VlpUR2tCZVQ?oc=5)
 

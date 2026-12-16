@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Denosumab 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Denosumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Denosumab 관련 뉴스는 무엇인가요?">
-<strong>Denosumab</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Denosumab</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
 
 ### [실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMSGNZbmdFbzU5RnotMEh3YS14bUs3b1EtTUpHY0VtcG50eHZpTGFyVk5wYTFoel9qM01iUlN2bUJWQllpMUp2VWQyQUt0dldQbDA1a2Q5UU00ZmhPNVlBT2hLV2xuMVE?oc=5)
 
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “당뇨망막병증” → 예측 적응증 ‘당뇨망막병증 (diabetic retinopathy)’ (L5)</span>
 
 출처: [인공지능신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMSGNZbmdFbzU5RnotMEh3YS14bUs3b1EtTUpHY0VtcG50eHZpTGFyVk5wYTFoel9qM01iUlN2bUJWQllpMUp2VWQyQUt0dldQbDA1a2Q5UU00ZmhPNVlBT2hLV2xuMVE?oc=5)
+
+---
+
+### [[더 건강한 나] 겨울철 고령층 ‘골다공증성 골절’ 주의보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zRXZSWmprb0RDN0E3ZVo3UDFEbGtlUXNZalg2cGI2QU5zeWJVX3NkSWtRLTBvQnVILWRqUTZJU243VkhXMm05LTJUcUVHU1lYdy1MS0NWQkdmR0nSAWBBVV95cUxOZFdIc1BzbEZwc0VvZXhnTlpYU0x5SlBoX0txYXdKelVpR0tfMzlpMHVmRXdyTjkyYUxkQmRtZHJFTy1DZ2tja0UyWnVQVU00YU1BQ05RZ1ltc2VVX2F0R3o?oc=5)
+
+2026-12-12 <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zRXZSWmprb0RDN0E3ZVo3UDFEbGtlUXNZalg2cGI2QU5zeWJVX3NkSWtRLTBvQnVILWRqUTZJU243VkhXMm05LTJUcUVHU1lYdy1MS0NWQkdmR0nSAWBBVV95cUxOZFdIc1BzbEZwc0VvZXhnTlpYU0x5SlBoX0txYXdKelVpR0tfMzlpMHVmRXdyTjkyYUxkQmRtZHJFTy1DZ2tja0UyWnVQVU00YU1BQ05RZ1ltc2VVX2F0R3o?oc=5)
 
 ---
 

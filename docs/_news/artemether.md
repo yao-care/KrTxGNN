@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Artemether 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/artemether/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Artemether 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Artemether 관련 뉴스는 무엇인가요?">
-<strong>Artemether</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Artemether</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [겸상적혈구빈혈 소아, 주 1회 예방약 복용군서 말라리아 관련 입원율 55% 낮아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWmRXMUdsT0lieGczeHdwcXJwR3d6S0RFNTdDWS1XU2R2U2VZb240MmxYMDFHUEoxVWNuaUxKUFQtZDJSM09zdXBQMk1HcFp0bXhvZ3pfLW1Ec3l6eHpZUzNfTk5EM2s4NHphVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">말라리아</span>
+
+<span class="news-basis">연결 근거: “말라리아” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWmRXMUdsT0lieGczeHdwcXJwR3d6S0RFNTdDWS1XU2R2U2VZb240MmxYMDFHUEoxVWNuaUxKUFQtZDJSM09zdXBQMk1HcFp0bXhvZ3pfLW1Ec3l6eHpZUzNfTk5EM2s4NHphVQ?oc=5)
+
+---
 
 ### [유전성 혈관부종(HAE) 장기 예방 치료의 경구제 전환 가시화… 파바리스 듀크릭티반트, 약 3년간 발작 억제 및 삶의 질 개선](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kczhOdXZpRFdlUjRQczBvN3UwVkhfSWo5aWMtS0ZzN1c1cy14azhUQjBsMnNDWXFZQVMzRXFIeEptbkJsX3pjRVJZUVhMb3YyaE5NUVZTZURDOWNMTzRpYU9NZ1pVYmc?oc=5)
 

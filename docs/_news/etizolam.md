@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etizolam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/etizolam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Etizolam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Etizolam 관련 뉴스는 무엇인가요?">
-<strong>Etizolam</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Etizolam</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,127 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/etizolam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (36건)
+## 관련 뉴스 (49건)
+
+### [제논 우울증 치료제, 후기 임상시험 성공…주가 급등](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
+
+---
+
+### [제논, 우울증 신약 3상 성공…안전성 우려 해소](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5) · [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJTXdlUm1CaksxcUVBWUJDbzdPSWVzN3JYTGdFVHdweTBiV3MzeUI0T0VTVHdnNFpILVZvYktaZ2ZBTFRla09DajgzaHJpdHhFVkRSVGFB?oc=5)
+
+---
+
+### [제논 파머슈티컬, 우울증 3상 임상 탑라인 성공…주요 평가변수 충족](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [데이터투자](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
+
+---
+
+### [FDA, Neuronetics의 NeuroStar 가속형 우울증 치료 허가 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlWmdwSUZxc0lhZHdEcjQ1TW00cWhRYmtjWUZhWjVHQndHWE1wNk5kQkthdE9QdmtnOU8xZHhDQ1I2WTNQeHRMaTRRdkJzNXg4b1htN3JNUENHcFR6dUkyM09QU0JpaXdwR09iVkNiTWU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlWmdwSUZxc0lhZHdEcjQ1TW00cWhRYmtjWUZhWjVHQndHWE1wNk5kQkthdE9QdmtnOU8xZHhDQ1I2WTNQeHRMaTRRdkJzNXg4b1htN3JNUENHcFR6dUkyM09QU0JpaXdwR09iVkNiTWU?oc=5)
+
+---
+
+### [Xenon, 우울증 치료제 3상 임상시험 긍정적 결과에 주가 20% 급등 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNHkyVE5FVU1MM0MwWFJYOVNfUmhkVHdhLXNCdlpEQU1mWW5oOXg2LWxSVk85ZFVKNTNlNDVxZk1Gd01Nc3NtZXpUU3lvYzc2M1I0d0lubWJrUTFBNUV4ellCd3JMRS14bHJ5MzZ4eGs?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNHkyVE5FVU1MM0MwWFJYOVNfUmhkVHdhLXNCdlpEQU1mWW5oOXg2LWxSVk85ZFVKNTNlNDVxZk1Gd01Nc3NtZXpUU3lvYzc2M1I0d0lubWJrUTFBNUV4ellCd3JMRS14bHJ5MzZ4eGs?oc=5)
+
+---
+
+### [Xenon, azetukalner 우울증 3상 시험서 1차 평가변수 달성 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOG9NT01WaVE3NVZxa3FEMkEwMFdNWjVBUFVzdE9uNEJiRWdnWkFBQWpURmZKSVVxeGcyR1JzdjRIc1phY0JnaTctUnJrcWdTa0lMRF95WGVqSy1ia254QU44SFF4bWc3MVpYQXN5akI?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOG9NT01WaVE3NVZxa3FEMkEwMFdNWjVBUFVzdE9uNEJiRWdnWkFBQWpURmZKSVVxeGcyR1JzdjRIc1phY0JnaTctUnJrcWdTa0lMRF95WGVqSy1ia254QU44SFF4bWc3MVpYQXN5akI?oc=5)
+
+---
+
+### [근무 중 중상·우울증 겪다 숨진 합천경찰 순직 인정 추진](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eUUyTVFKQ2F6eTZoVXBTRVA1dlRXZkNmZC1LdEFyUXh2NzVwdFRrTTVBNTNwVGE5b1VlQS1wY2duQ0JFZ05iMm5JRGw0OVhqcWthWWhPOUhnQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [경남신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eUUyTVFKQ2F6eTZoVXBTRVA1dlRXZkNmZC1LdEFyUXh2NzVwdFRrTTVBNTNwVGE5b1VlQS1wY2duQ0JFZ05iMm5JRGw0OVhqcWthWWhPOUhnQQ?oc=5)
+
+---
+
+### [직장 생활 멀쩡히 해내지만 주말엔 침대 밖 못 나오는 ‘고기능 우울증’의 실체](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wS1pwVXlXRWEySWZya1VqR0ZrYTVOTHZZNDdDQ2FSV1paSWVuQzdxQ1dtVHdnVGxWUzN4Q1hfdlFQdzNrd2VIWG5sX2c0Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [인사이트](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wS1pwVXlXRWEySWZya1VqR0ZrYTVOTHZZNDdDQ2FSV1paSWVuQzdxQ1dtVHdnVGxWUzN4Q1hfdlFQdzNrd2VIWG5sX2c0Zw?oc=5)
+
+---
+
+### [우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zbFBmWDgtaGN0cFc4MVVkcWs3SHBJTUd4TGEyNVE5RGtnaDRXTlF1OEZlSzVXUm1sbnBiaGotc0pqUUpGc3duei16Y0ZqZGRheDZMdGdNVmhjR2c0b0ZsLTg1SWdHVEx3QzR2LQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zbFBmWDgtaGN0cFc4MVVkcWs3SHBJTUd4TGEyNVE5RGtnaDRXTlF1OEZlSzVXUm1sbnBiaGotc0pqUUpGc3duei16Y0ZqZGRheDZMdGdNVmhjR2c0b0ZsLTg1SWdHVEx3QzR2LQ?oc=5)
+
+---
+
+### [해 짧아지면 무기력·폭식… 우울증 113만 명, 2주 넘으면 진료](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BODlHLS1wS0kwYjZZcE03Tnhaem1VeUdqQXdyRWgwV2pkWmxicWZDcktVTjFOdFhldl9zWmY5NTh2ay1rdHl1MkZEaDVBemc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BODlHLS1wS0kwYjZZcE03Tnhaem1VeUdqQXdyRWgwV2pkWmxicWZDcktVTjFOdFhldl9zWmY5NTh2ay1rdHl1MkZEaDVBemc?oc=5)
+
+---
+
+### [옴니씨앤에스, VR 우울장애 디지털 치료기기 과제로 한국전파진흥협회장상 수상](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
+
+2026-12-14 <span class="news-indication-tag">우울장애</span>
+
+<span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
+
+---
+
+### [빅파마, 환각제 기반 우울증 치료제 주목](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZnBGWWdkekNKVXJma1BHUUoxV1Bkb0I0QzNWVTIwQm1VbURzczEzZVlBbzB5MlRSTENDcFFTTDJBOFVvTUJDdXNEbnRXUzB3QnFDRk5zeG84QUdJSGl4SjRhVzZRVzNfTmNr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZnBGWWdkekNKVXJma1BHUUoxV1Bkb0I0QzNWVTIwQm1VbURzczEzZVlBbzB5MlRSTENDcFFTTDJBOFVvTUJDdXNEbnRXUzB3QnFDRk5zeG84QUdJSGl4SjRhVzZRVzNfTmNr?oc=5)
+
+---
 
 ### [불안은 ‘뇌’ 아닌 ‘심장’에서 비롯된다](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
 
@@ -62,6 +182,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+---
+
+### [뇌 신경신호 조절 수용체 구조 규명…조현병·우울증 새 치료제 개발 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
 
 ---
 

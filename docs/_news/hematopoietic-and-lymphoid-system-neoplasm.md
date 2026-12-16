@@ -3,7 +3,7 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 33건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 37건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (33건)
+## 관련 뉴스 (37건)
 
 ### [코로나19 백신 맞으면, 혈액암 위험 높아진다?!](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUnY0eko4SklIOER2a0FQYUhCR3pBMVR1d0hfSjBiRUZfSHU2a0JxNFZqZUFzRmxoeW91U0dLTmZVeVlNYkVYZDIyZEhRR2tiaWM4SlZ2YlpKZncxVWxBT051UDV4Mk85YllLWlItOFNsRGRlaWIxSnoxU19PRU0?oc=5)
 
@@ -48,6 +48,14 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [Truist, 혈액암 사업 전망 반영해 BeOne Medicines 목표주가 490달러로 상향 By Investing.com - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTFBUYlI4UUVvVFVXaTNQa2pXTlFsd0NUeVJFU0VyWVlJUTY5ck5mSk5YMzNkMnZmYkF0LXpZQ1NsOXJjX0lQNTNYdW5UbkQ1eFhPRERZQWZzRmozUjA3Y2NyWHVlLUxWMVk5alRsVnNOT0otYkxl?oc=5)
+
+2026-12-15
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTFBUYlI4UUVvVFVXaTNQa2pXTlFsd0NUeVJFU0VyWVlJUTY5ck5mSk5YMzNkMnZmYkF0LXpZQ1NsOXJjX0lQNTNYdW5UbkQ1eFhPRERZQWZzRmozUjA3Y2NyWHVlLUxWMVk5alRsVnNOT0otYkxl?oc=5)
+
+---
+
 ### [베리스모 KIR-CAR, 글로벌 혈액암 전문가 주목](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zVjR4bmFpaTBKMGc2NjdrejF5bHFRbmRicEFudjNFSnRsczNPWmJHbG95WnVYWGpSbzg1U1dRdG1qVUZLNGxjWnJoRndtMDgtZGsxSUs1ZHFDQ09pckY0TVg5X3V6Zw?oc=5)
 
 2026-12-15
@@ -56,11 +64,35 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [내성 벽 넘은 차세대 혈액암 신약…中 이노케어, 림프종 전체반응률 100% 찍었다](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkY2SVV1dVpFd2ZuTFU3c1ZxaGVYMUlrbFA2RkdWSE1WLXctQXlibXVPM3ZpYlR3MWxUNU9UQTRFYWsyQm1YS1lHclQ5cndkVllvc2RZQ09TWlAxRDk2ZW95ZmFtdmFGNXJOTFBUbGI0Mm56TUhZLWlWQVU2WG8wbHlDWGY?oc=5)
+
+2026-12-14
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkY2SVV1dVpFd2ZuTFU3c1ZxaGVYMUlrbFA2RkdWSE1WLXctQXlibXVPM3ZpYlR3MWxUNU9UQTRFYWsyQm1YS1lHclQ5cndkVllvc2RZQ09TWlAxRDk2ZW95ZmFtdmFGNXJOTFBUbGI0Mm56TUhZLWlWQVU2WG8wbHlDWGY?oc=5)
+
+---
+
+### [HLB 베리스모, 혈액암 CAR-T 임상 1상서 반응률 85.7%](https://news.google.com/rss/articles/CBMia0FVX3lxTFAxMHpoR0JMaHZNWC1BUVNNS1FPTU9nZ2pzNzFwX3pmMmVhdWlocEtlYlFLY21fTGJjQnBVVFRsYkt1aTR5eGMzLVZzSmtXZWhBX0U5ZUZzRXphRGFFTEswd2FmU2tHUFhjTVRz?oc=5)
+
+2026-12-14
+
+출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFAxMHpoR0JMaHZNWC1BUVNNS1FPTU9nZ2pzNzFwX3pmMmVhdWlocEtlYlFLY21fTGJjQnBVVFRsYkt1aTR5eGMzLVZzSmtXZWhBX0U5ZUZzRXphRGFFTEswd2FmU2tHUFhjTVRz?oc=5)
+
+---
+
 ### [‘대규모 가스누출’ 포터랜치, 혈액암 75건 초과 발생 추정](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQZXctQ0VzV0NaeXdHUG5FT0ZxYUtCQTFEM1lCUXF5WVhDY2U4X1dCLXBtWGRiVTlycVMtcllBMlc4RzBqbVJVeFhaV2xxT0FNWjJLNGN0Zzk?oc=5)
 
 2026-12-14
 
 출처: [KNEWSLA](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQZXctQ0VzV0NaeXdHUG5FT0ZxYUtCQTFEM1lCUXF5WVhDY2U4X1dCLXBtWGRiVTlycVMtcllBMlc4RzBqbVJVeFhaV2xxT0FNWjJLNGN0Zzk?oc=5)
+
+---
+
+### [HLB이노베이션 美 자회사, 혈액암 CAR-T 임상 1상서 객관적반응률 85.7%](https://news.google.com/rss/articles/CBMiakFVX3lxTE91ZDFtT3JONHlhcTlPOFRXMl9sbG9mUGN3emhHem5zZmd3NVpwYmNjNXk1RFhEZVdCS0MzeDY3NHg5dTZGbjllQ0IzQjNQTmFqS2dhd1ZqaTl5LTNpS3dPczZUYzQzclp3Wnc?oc=5)
+
+2026-12-14
+
+출처: [한국면세뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE91ZDFtT3JONHlhcTlPOFRXMl9sbG9mUGN3emhHem5zZmd3NVpwYmNjNXk1RFhEZVdCS0MzeDY3NHg5dTZGbjllQ0IzQjNQTmFqS2dhd1ZqaTl5LTNpS3dPczZUYzQzclp3Wnc?oc=5)
 
 ---
 

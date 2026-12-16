@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Fluvastatin 관련 뉴스는 무엇인가요?">
-<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/fluvastatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (24건)
 
 ### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
 
@@ -137,6 +137,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
 
 출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc2t2YkYtQk82TkFIVDlFNHA3YVIwYVU4RVNRYVBQMlpTRE90TElkdzMxeU9pYnY5S29JaXZBdVQtX0lXWjk1QWRBcGw4ZDRVZXVyT01xVGVQdjBaTkJmdUhWWTdFbWJVSDVF0gFvQVVfeXFMTkxMeXgxaW54RmNwUEJSNFlLUklJZEZ5WnZOZlRNOGkwazZwR2ktUC15RF9fRmtVWVZESzNTNmc5OUZ3MHd1XzdmX1k5S0pvNW45MjhXWndiN2VRZTZFWXdMMldLVHAxeExJZ0UwVlln?oc=5)
+
+---
+
+### [“20~30대 젊은 층에 집중된 국내 신규 HIV 감염”](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tVmtDUm4yME44WHdHeVprbkNEcXVLcXFvN3o4ZExObFJIeEZYQ3M0LXJyV1RZeVZxSkMtdU50SkF3NWJvb1JPRFNlTTBmb3VTSGw1Wm90RdIBXEFVX3lxTE1zaFVXSTVyNS14UlNHbDhNQjlpbmxWVWV1Z2w4VVc2SWtrQ3dEeGQtVXdtV3pKZjlmZTc4YTZmcTh3RkJaZ2JNb0otV2JzSW12aUhCQzZ4VXE1ZTRY?oc=5)
+
+2026-12-10 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [기독일보](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tVmtDUm4yME44WHdHeVprbkNEcXVLcXFvN3o4ZExObFJIeEZYQ3M0LXJyV1RZeVZxSkMtdU50SkF3NWJvb1JPRFNlTTBmb3VTSGw1Wm90RdIBXEFVX3lxTE1zaFVXSTVyNS14UlNHbDhNQjlpbmxWVWV1Z2w4VVc2SWtrQ3dEeGQtVXdtV3pKZjlmZTc4YTZmcTh3RkJaZ2JNb0otV2JzSW12aUhCQzZ4VXE1ZTRY?oc=5)
 
 ---
 

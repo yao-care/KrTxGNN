@@ -3,9 +3,9 @@ layout: default
 title: "수두 (chickenpox) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 1개."
+description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 1개."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 ---
 
 # 수두 (chickenpox) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="수두 (chickenpox) 관련 뉴스는 무엇인가요?">
-<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 1개입니다.
+<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [[Dr.이은봉의 의학 연구 다이제스트] ‘마운자로’ 맞을 땐 근력 운동해야 근육 지켜](https://news.google.com/rss/articles/CBMieEFVX3lxTE1rdnVEbzhyOGRGTElINzFkemxPaDVnMTFlMTQyN1pUZFE1VHFuV25yUWUwNllzUFhGOFg5Z0t6QnI2YXE2LUVJNklCUzdKLVJidXVSS2dIVWw4TWZpUnk4aUNiV3dpcWtGclk1ZHdhUWJEZ1B0dVNrbw?oc=5)
+
+2026-12-16
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTE1rdnVEbzhyOGRGTElINzFkemxPaDVnMTFlMTQyN1pUZFE1VHFuV25yUWUwNllzUFhGOFg5Z0t6QnI2YXE2LUVJNklCUzdKLVJidXVSS2dIVWw4TWZpUnk4aUNiV3dpcWtGclk1ZHdhUWJEZ1B0dVNrbw?oc=5)
+
+---
 
 ### [“딸꾹질 두 달 간 멈추지 않더니”⋯35세男 사망, 뇌에 수두 바이러스 때문?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VZXJEdzVFbVBLVERCWFprVzJiYlRyZlgzb2lvV2x2ei1nWWlBQkVvS2haMzBQMTRHUkphVzM2U0dLZw?oc=5)
 

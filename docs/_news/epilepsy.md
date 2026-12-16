@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "경련 (epilepsy) 관련 뉴스"
+title: "뇌전증 (epilepsy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "경련 (epilepsy) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 24개."
+description: "뇌전증 (epilepsy) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 24개."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
-# 경련 (epilepsy) 관련 뉴스
+# 뇌전증 (epilepsy) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="경련 (epilepsy) 관련 뉴스는 무엇인가요?">
-<strong>경련 (epilepsy)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 24개입니다.
+<p class="key-answer" data-question="뇌전증 (epilepsy) 관련 뉴스는 무엇인가요?">
+<strong>뇌전증 (epilepsy)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 24개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘경련’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘뇌전증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [하모니, 뉴렐리스 최대 11.4억달러 인수…뇌전증 치료제 확보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxY2MtWUktTzdoel83N0R1V1RhMTJLMk1OeWJZbVBIS0pMZVI2MUdQRWdNajJ1TkxFbUJqUUVnU3c1NnUxLVdSbW43aDdzMno1bDhGYThn?oc=5)
+
+2026-12-16
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxY2MtWUktTzdoel83N0R1V1RhMTJLMk1OeWJZbVBIS0pMZVI2MUdQRWdNajJ1TkxFbUJqUUVnU3c1NnUxLVdSbW43aDdzMno1bDhGYThn?oc=5)
+
+---
 
 ### [반측성 안면경련 논문 세계 2위·9위… 건국대병원 박관 교수팀 연구 국제적 주목](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1VVNPQk1EVGMzbVFHQlJiTUxWUFJhUVRvd0pZSE9pTkR6czgtMTNLWDNPU0kxb0RCQ0NzYjZmWkhpdWg2U1FTNDVpSFlyVUJMdW5jZ0RoRnpBbDZ1TVVGU3ZxX2k?oc=5)
 
