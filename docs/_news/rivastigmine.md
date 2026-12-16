@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rivastigmine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Rivastigmine 관련 뉴스
@@ -34,6 +34,46 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“치매까지…변비가 이렇게 무섭다니” 이런데도 생선·채소 안 먹어? [식탐]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iaFl5MEoyOHBHNXdLU1ZHRGFzSXpxRlR6cEktZlZrbTBTcXZDa2FTcnc5d01hLWRIdG9tT3preTJoWUdTLS1LWF9jTUFaUWJ6d0o0Njd3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iaFl5MEoyOHBHNXdLU1ZHRGFzSXpxRlR6cEktZlZrbTBTcXZDa2FTcnc5d01hLWRIdG9tT3preTJoWUdTLS1LWF9jTUFaUWJ6d0o0Njd3?oc=5)
+
+---
+
+### [[싱귤래리티헙] 이렇게 조작된 면역 세포는 쥐에서 독성 알츠하이머 플라크를 제거했다. CAR T 세포가 뇌에서 지속적인 활성을 유지하도록 하는 것은 알츠하이머병 및 기타 신경 질환 치료에 새로운 길을 열어줄 수 있](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tcFMxd1YycDlfVE1sNkdwejdOMV8zd256VzFyaFB2X3pSWDRwT2FZRXJJMmI2OERkQ2lkdjNFbTI?oc=5)
+
+2026-12-16 <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tcFMxd1YycDlfVE1sNkdwejdOMV8zd256VzFyaFB2X3pSWDRwT2FZRXJJMmI2OERkQ2lkdjNFbTI?oc=5)
+
+---
+
+### [[전문가 칼럼] 발이 땅에 붙은 듯 멈춘다, 파킨슨병 보행 동결 극복법](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4R2QtbXZqYTljY3hCSzNYb0V3Ujk1VGxoNWp3bzVZdGpNNVRmeEIyUGtORlVUX0tkbWROcTFCUUVYYzhBNmFRR2lhTnA0VUhYRVNqRXBJMi1PNll6THpoLUxVNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [조세금융신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4R2QtbXZqYTljY3hCSzNYb0V3Ujk1VGxoNWp3bzVZdGpNNVRmeEIyUGtORlVUX0tkbWROcTFCUUVYYzhBNmFRR2lhTnA0VUhYRVNqRXBJMi1PNll6THpoLUxVNA?oc=5)
+
+---
+
+### [뚝배기 달걀찜 바닥까지 긁어 먹었는데…의사가 꼽은 최악의 조리법](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
+
+2026-12-15 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
+
+---
 
 ### [따로 운동 안 해도…하루 2분 ‘숨찬 움직임’에 치매 위험 28% 낮았다](https://news.google.com/rss/articles/CBMicEFVX3lxTE9vRE9RRWhSM1Q4b0lHTGRYU0hVWFVWQkRqdy0wdF8xQU9ZVEpXYlFkSGdHcjNhQndwYlJQbHVyMUNtci1PdHp0YUM1VFprYzdTNk5FUXF3aEJjWlJvcXNFaXVpcU92VkRLaUJISXh4dXHSAXNBVV95cUxNMUpwdGtYZEVxc05mRTVRV01ROGRZYkZEWl9aUjFEdGpqNlJtMWthVko4Y1hWSlhXcGM4RnBVYmVMZHZvWTlCdkpUNVFmTkhsNWlsM0dZRU9aaHBZN25rTlpmOE9GTEVOVFZDWXNReEdrSnU4?oc=5)
 
@@ -72,6 +112,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBCVHYwWThaaFNJZy1kdmY0VmR5QzUxOHljYTlmWjJoWTEyNWRhWGxlVkNBb0J1WTB5OVNTTkRXQkhjSk1KSHRub3lKd0s1T3cwc0Z5SnV5a3NhTVN1cHpnemdGNENIeVd5c2dpcWVQMC1CQQ?oc=5)
+
+---
+
+### [과학적 연구에 따르면 남성이 아내의 장바구니를 들어주는 것을 도와주면 인지 기능 저하를 덜 겪을 수 있다고 합니다.](https://news.google.com/rss/articles/CBMingFBVV95cUxNeTFEZWY5SC1Fc0JKQkpXaWNGWWVMZGdnMGJDQ2FfU3p4SFBaNnpFYUlFM190QnhiUWtwTXV2MzFkRTNkeVBUcWczb3lDWWdwOEZDWnkzTzV5REtpS3ZKZi1sbTJyRXEyaTFMWklFaEhVbGFBS1FMVEhtc0tDckZsSDlXaTNwZmFGdGlYWnRpbGRoajlTbC1tbFZvaXB2UQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNeTFEZWY5SC1Fc0JKQkpXaWNGWWVMZGdnMGJDQ2FfU3p4SFBaNnpFYUlFM190QnhiUWtwTXV2MzFkRTNkeVBUcWczb3lDWWdwOEZDWnkzTzV5REtpS3ZKZi1sbTJyRXEyaTFMWklFaEhVbGFBS1FMVEhtc0tDckZsSDlXaTNwZmFGdGlYWnRpbGRoajlTbC1tbFZvaXB2UQ?oc=5)
 
 ---
 
@@ -315,16 +365,6 @@ last_modified_at: 2026-12-15
 
 ---
 
-### [신장 손상과 뇌 신경세포 변화의 연관 가능성 제시](https://news.google.com/rss/articles/CBMigANBVV95cUxPYUNUc1Utd2pMQXBzOW1qTFg0SHBYN2NQYVJPVDR0V1N3d2lWLU53RXhmemNrcjNMOEdVWDZKcEp1cWFrMHFqeUhaYXN0NGQzMVExWUNBbENSZWJEQnZXSjNiRzZUdDZTQjFTTjBLeWs0ZnZNU2tXWGVSMlBYMG93VFVUUzU2M0RLbWpNVGZKY1JLUTRaUVpNam40b2xtcFBfUG0zR3BpdEpnOUplZWdWUi1wR1BqekllNkN1OWI3dHlSQmlSdFQzTDJCS2V6MkI1NHU3V0ZjS2lmZGUxWjVFdGdXS0tkY1NjTG5FZ2szbk5pX1VwalZoSE90RUJ6NFlZOVVMaXRCcWVLZnBvb3c5QUFKQUxuRTNxampHWjBmVUVuMmZfUjdVLVBjSVlxcFMzUFVqeWRIWjNFOUtWbFZhYUtaR3c5VXNYcGJ1TVJGa3ZyQ2pZRmhQazNXSXdWYkR2R3o4X2JkMkdqY0VBZGRjYTRhaWIwNXhoeHNuWXpSM0U?oc=5)
-
-2026-12-09 <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
-
-출처: [BRIC](https://news.google.com/rss/articles/CBMigANBVV95cUxPYUNUc1Utd2pMQXBzOW1qTFg0SHBYN2NQYVJPVDR0V1N3d2lWLU53RXhmemNrcjNMOEdVWDZKcEp1cWFrMHFqeUhaYXN0NGQzMVExWUNBbENSZWJEQnZXSjNiRzZUdDZTQjFTTjBLeWs0ZnZNU2tXWGVSMlBYMG93VFVUUzU2M0RLbWpNVGZKY1JLUTRaUVpNam40b2xtcFBfUG0zR3BpdEpnOUplZWdWUi1wR1BqekllNkN1OWI3dHlSQmlSdFQzTDJCS2V6MkI1NHU3V0ZjS2lmZGUxWjVFdGdXS0tkY1NjTG5FZ2szbk5pX1VwalZoSE90RUJ6NFlZOVVMaXRCcWVLZnBvb3c5QUFKQUxuRTNxampHWjBmVUVuMmZfUjdVLVBjSVlxcFMzUFVqeWRIWjNFOUtWbFZhYUtaR3c5VXNYcGJ1TVJGa3ZyQ2pZRmhQazNXSXdWYkR2R3o4X2JkMkdqY0VBZGRjYTRhaWIwNXhoeHNuWXpSM0U?oc=5)
-
----
-
 ### [“초콜릿 한 조각으론 부족했다”…치매 예방·지연과 맞물린 14개 위험 요인](https://news.google.com/rss/articles/CBMieEFVX3lxTE9PN1RERFNkODdSbUFMdWZUMWNBUExScUdVTWNBczdGbWtRWENacWpkVW9Ieldfd3pTNlIwTVJGZEEwbDJrUzJ0QmFGd3Q1OVBHM0NycHJOeXZGcVBZOHFHdGI0UFVfUjlPekhFc2Z4M05JT0tnRHM3bw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">치매</span>
@@ -492,46 +532,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [시애틀코리안데일리](https://news.google.com/rss/articles/CBMib0FVX3lxTE1tb1JPbnF5czEzcEhpclBIZUl4VVJtVVRFWUdsUHZ6bDJ4SE1zQVU4WnB3Wm5uMTNyVTFTb1VLRnZYcXdWRmtrNG9nYnUwanZJYmhTWUFVMWM2am04OFhuallEeU9pOXdQblFONWJtcw?oc=5)
-
----
-
-### [非항정신성 약물 최초 치매 관련 초조 치료제](https://news.google.com/rss/articles/CBMingFBVV95cUxOblVQMElSblM1dGk1N2VtZzlpd2FaYkFIRUFBTkZsQm00REFmN2tZU0xaRDNGcDlDNGkwcFE0aUN5TzVBOFBHS3ZvaTMyNGVHWjNDa2pLeUVxQkVlZzdFcFhDRzRTUTNDeDh1SVZqODZWUU9HV0VGR2JuaktyM1JuSnFpMFRIc0xpazllMExIdE1HMWRhVkMwUWhERUhEUQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMingFBVV95cUxOblVQMElSblM1dGk1N2VtZzlpd2FaYkFIRUFBTkZsQm00REFmN2tZU0xaRDNGcDlDNGkwcFE0aUN5TzVBOFBHS3ZvaTMyNGVHWjNDa2pLeUVxQkVlZzdFcFhDRzRTUTNDeDh1SVZqODZWUU9HV0VGR2JuaktyM1JuSnFpMFRIc0xpazllMExIdE1HMWRhVkMwUWhERUhEUQ?oc=5)
-
----
-
-### [인제니아 "녹내장 신약, 자체 개발로 사업화 앞당길 것"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NU1jMS1WY3h6M0FxM2ZDc3YwZUlLZS15ZEloV29KS0hJdkJUN3dZZEc0MEpYcFJvSkxyMHM5TmZZV044OVR3cGl5enA1QlNhQ2lnMzg1aW13dw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">녹내장</span>
-
-<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
-
-출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NU1jMS1WY3h6M0FxM2ZDc3YwZUlLZS15ZEloV29KS0hJdkJUN3dZZEc0MEpYcFJvSkxyMHM5TmZZV044OVR3cGl5enA1QlNhQ2lnMzg1aW13dw?oc=5)
-
----
-
-### [3일 만에 기억력 돌아왔다…아산병원도 뛰어든 ‘치매 수술’](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94bk42OFMySjVCZUJyTHY2eVJwVmh3X18td3l1NmZWUU1hVGZLaGUzOVRyQXNmX1F0dExSazRTNU05dzdEeDRwWGtnME1XUjg5N3ZqUXNOdVZ5VkhhT3VxUWpn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94bk42OFMySjVCZUJyTHY2eVJwVmh3X18td3l1NmZWUU1hVGZLaGUzOVRyQXNmX1F0dExSazRTNU05dzdEeDRwWGtnME1XUjg5N3ZqUXNOdVZ5VkhhT3VxUWpn?oc=5)
-
----
-
-### [DGIST, 유전성 파킨슨병 신경세포 자체 보호 원리 규명](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ORHN0b2dtWGZwOWxTaThHZ2FiSXFnbDlBSnZZM2FKX0NLY2RSUjU3a1N6LTZ1aTJhV1J6R25ERkZfWmpoYlJrVmMxSVFTbmJoQ0hNYUcwUlpoX2gxUC0zTmdJMjVBeE43?oc=5)
-
-2026-12-06 <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
-
-출처: [대경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ORHN0b2dtWGZwOWxTaThHZ2FiSXFnbDlBSnZZM2FKX0NLY2RSUjU3a1N6LTZ1aTJhV1J6R25ERkZfWmpoYlJrVmMxSVFTbmJoQ0hNYUcwUlpoX2gxUC0zTmdJMjVBeE43?oc=5)
 
 ---
 

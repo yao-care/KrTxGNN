@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Proxyphylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/proxyphylline/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Proxyphylline 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Proxyphylline 관련 뉴스는 무엇인가요?">
-<strong>Proxyphylline</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Proxyphylline</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/proxyphylline/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (43건)
+## 관련 뉴스 (44건)
+
+### [뚝배기 달걀찜 바닥까지 긁어 먹었는데…의사가 꼽은 최악의 조리법](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
+
+2026-12-15 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
+
+---
 
 ### [“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
 

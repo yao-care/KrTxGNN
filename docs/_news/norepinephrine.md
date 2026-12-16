@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Norepinephrine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Norepinephrine 관련 뉴스
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
+
+---
 
 ### [심근경색 및 뇌졸중 수일 전 예측: PREDICT-HS, 비포 헬스 인텔리전스의 AI 기술 평가](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWDc3OTMtNHJxX3VyWFQ2U2ZSZmkzUVp2T0YwRS03MXRnNjF0bWRCaVdKMzFDZ0ctcUc3d3VnQ1JoRmM2WkdsUmFnTm5HVnJxUmozWjhGUUdmeGwtaGxxdEtycEhuLXFnUl9RdDM5OUg?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">연결 근거: “폐쇄성 폐질환” → 예측 적응증 ‘폐쇄성 폐질환 (obstructive lung disease)’ (L4)</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EMTlGVGxRUy10N1J6UC1aQ2g4eHpfR0pveS0xR1VtN01RXzRiVElEemRwOS1zejVkblhvcTF1LWh4M1FUOE1RM2xMU1JiWTdDRFR0MkE3XzM3LUtkRU9pU3pMbnZHSVRwcnc2WnJBbEcyVlhPTlk4Q3Y4eVgwRUk?oc=5)
-
----
-
-### [임신 중 고혈압, 출산 후 심혈관질환 위험 높여 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
 
 ---
 

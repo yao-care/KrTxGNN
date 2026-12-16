@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Vildagliptin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Vildagliptin 관련 뉴스
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-15
 
 ## 관련 뉴스 (50건)
 
+### [손발 끝 저리고 감각 무뎌진다면… 당뇨성 말초신경병증 주의보](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6X2l3TS1VX091X05sSU5iMHhlWUtxeUJFQ2lGRVNyTG1fOE9GdnlHVGdlMFViRzJKeXUwcUVSQm1FdXhTbkJPSUx6VTRJek0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6X2l3TS1VX091X05sSU5iMHhlWUtxeUJFQ2lGRVNyTG1fOE9GdnlHVGdlMFViRzJKeXUwcUVSQm1FdXhTbkJPSUx6VTRJek0?oc=5)
+
+---
+
+### [[전문가 칼럼] 발이 땅에 붙은 듯 멈춘다, 파킨슨병 보행 동결 극복법](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4R2QtbXZqYTljY3hCSzNYb0V3Ujk1VGxoNWp3bzVZdGpNNVRmeEIyUGtORlVUX0tkbWROcTFCUUVYYzhBNmFRR2lhTnA0VUhYRVNqRXBJMi1PNll6THpoLUxVNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [조세금융신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4R2QtbXZqYTljY3hCSzNYb0V3Ujk1VGxoNWp3bzVZdGpNNVRmeEIyUGtORlVUX0tkbWROcTFCUUVYYzhBNmFRR2lhTnA0VUhYRVNqRXBJMi1PNll6THpoLUxVNA?oc=5)
+
+---
+
 ### [“혈당 관리, 체중보다 내장지방이 관건”... 당뇨병 위험 최대 10배까지 차이](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
 
 2026-12-15 <span class="news-indication-tag">당뇨병</span>
@@ -50,6 +70,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
+
+---
+
+### [이 닦았을 뿐인데 혈당 오를 수도…매일 쓰는 칫솔에 이런 '비밀'이?](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMV95QXhUUzJETjJrOTZLM1Q4ZmtSSVJoemswcVhmUFNIUkYwNmZuUDc0bzIwUUpaTWpFRnJFNEo2ZTZLXzdYcEl1a3BHSFc4aHdnVTVRMS1KUV8xVVo0Zg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMV95QXhUUzJETjJrOTZLM1Q4ZmtSSVJoemswcVhmUFNIUkYwNmZuUDc0bzIwUUpaTWpFRnJFNEo2ZTZLXzdYcEl1a3BHSFc4aHdnVTVRMS1KUV8xVVo0Zg?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
-
----
-
-### [[이엠디] 고혈압 위험과도 연관된 잇몸병 예방하려면 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
-
----
-
-### [[기고] 유산소 운동과 근력 운동, 순서보다 먼저 생각할 것](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkMUI0c0FDVklfTUcyRzNQaWV5TXFRODM1OUpHQkRtYi04akVybVdDWWswMjE2VHhvQ1dtVTJLNnZabkxmTUtYbzdJdGdvc1RQRkJTeFA1WDI2VFE3LVBpWUdFRi0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkMUI0c0FDVklfTUcyRzNQaWV5TXFRODM1OUpHQkRtYi04akVybVdDWWswMjE2VHhvQ1dtVTJLNnZabkxmTUtYbzdJdGdvc1RQRkJTeFA1WDI2VFE3LVBpWUdFRi0?oc=5)
-
----
-
-### [망막 사진 한장으로 당뇨병 합병증·심혈관 위험 함께 본다](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NejQ4ZkdVUmtaVUQ3c25aaWtvZ0YzWlJuQ0VRNmlOS2MxRDFTbEh2aENULXFoMnV5NkRka3pjSzMyYXJkdkZqYXE3WDFmUzYxZWpBemZ3NzkwWTBOZWI0VXJ6eWEzWEduR3otVQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NejQ4ZkdVUmtaVUQ3c25aaWtvZ0YzWlJuQ0VRNmlOS2MxRDFTbEh2aENULXFoMnV5NkRka3pjSzMyYXJkdkZqYXE3WDFmUzYxZWpBemZ3NzkwWTBOZWI0VXJ6eWEzWEduR3otVQ?oc=5)
 
 ---
 

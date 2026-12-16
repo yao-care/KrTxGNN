@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluvastatin 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/fluvastatin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Fluvastatin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Fluvastatin 관련 뉴스는 무엇인가요?">
-<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/fluvastatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
+
+### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
+
+---
 
 ### [전국적으로 19만 2천 명 이상의 HIV 감염자가 항레트로바이러스 치료를 받고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
 

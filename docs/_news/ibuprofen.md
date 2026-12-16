@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Ibuprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Ibuprofen 관련 뉴스는 무엇인가요?">
-<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (37건)
+## 관련 뉴스 (41건)
+
+### [발 관절염 깔창 효과 크지 않다?… "오히려 새 통증 유발할 수도"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
+
+---
+
+### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
+
+---
+
+### [건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+---
+
+### [겨울철 감기 치료 후 나타난 질 가려움…항생제 복용과 질염의 연관성은?](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVmtvQzlRa2MwY1ZETUVzS2tIbVVDYUJkTXBLcUtzS0l5TWRtcW5NclNhbGpxWVJlZ1p5SHUtSXVUVEVrNWQxWHpIX19JR1pZdmdfaUE1Zlc5VjhSM2tJd1oxQzRVT1BremV1eQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVmtvQzlRa2MwY1ZETUVzS2tIbVVDYUJkTXBLcUtzS0l5TWRtcW5NclNhbGpxWVJlZ1p5SHUtSXVUVEVrNWQxWHpIX19JR1pZdmdfaUE1Zlc5VjhSM2tJd1oxQzRVT1BremV1eQ?oc=5)
+
+---
 
 ### [초겨울 약국 감기약 시장, 액제 '판콜·판피린' 2강 구도 속 연질캡슐·시럽제 약진](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMUR6Um16emRWd0lWWDlNNGtBX1ZKUF9WTnU5UXVUSWdzQnoyaDc0dE5pazg4Y2daVkZrV3ZSOUpIcXhZYzRQVUNXYjBwb3FJdWN6TnJMZERiYXBmUThXSnZEYWhiUVlkckxZ?oc=5)
 

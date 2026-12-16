@@ -3,9 +3,9 @@ layout: default
 title: "심근경색 (myocardial infarction) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 11개."
+description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 25건, 관련 의약품 11개."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # 심근경색 (myocardial infarction) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="심근경색 (myocardial infarction) 관련 뉴스는 무엇인가요?">
-<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 11개입니다.
+<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (25건)
+
+### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
+
+2026-12-15
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
+
+---
 
 ### [심근경색 및 뇌졸중 수일 전 예측: PREDICT-HS, 비포 헬스 인텔리전스의 AI 기술 평가](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWDc3OTMtNHJxX3VyWFQ2U2ZSZmkzUVp2T0YwRS03MXRnNjF0bWRCaVdKMzFDZ0ctcUc3d3VnQ1JoRmM2WkdsUmFnTm5HVnJxUmozWjhGUUdmeGwtaGxxdEtycEhuLXFnUl9RdDM5OUg?oc=5)
 

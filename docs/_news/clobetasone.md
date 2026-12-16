@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clobetasone 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Clobetasone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Clobetasone 관련 뉴스는 무엇인가요?">
-<strong>Clobetasone</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Clobetasone</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (15건)
+
+### [땀 빼려다 안면부만 ‘화끈’… 운동•사우나 후 악화될 수 있는 얼굴 지루성피부염](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S0RSVmczVEhjVDhzVzJCaTZzQnQ5YVlyUlRPMk1CRjcwOTVVUFZhejVka3k4dnZvMXVKaFRQUUx5dThxVVpoaWFvdXlOcmhnRU5fQUdjalJTaldXOGFFZEVGSUdyb3EwY29WZjh2RdIBc0FVX3lxTE83SElYNVEyV0FwRW1DLTZRbkowX1I0X1RPazRkSm9ndkFjNlBNNHIzTXB3UW1LeGlZTmJKX3ExeUpfOWRUR0ZCNmQ2MHhoN0Jkbm9kNUNsY2pZOEVYTFltVkJEY1Q4X3c5QWoxQ0hrYmdFcUU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S0RSVmczVEhjVDhzVzJCaTZzQnQ5YVlyUlRPMk1CRjcwOTVVUFZhejVka3k4dnZvMXVKaFRQUUx5dThxVVpoaWFvdXlOcmhnRU5fQUdjalJTaldXOGFFZEVGSUdyb3EwY29WZjh2RdIBc0FVX3lxTE83SElYNVEyV0FwRW1DLTZRbkowX1I0X1RPazRkSm9ndkFjNlBNNHIzTXB3UW1LeGlZTmJKX3ExeUpfOWRUR0ZCNmQ2MHhoN0Jkbm9kNUNsY2pZOEVYTFltVkJEY1Q4X3c5QWoxQ0hrYmdFcUU?oc=5)
+
+---
+
+### [전보다 더 번진 붉은 부위… 반복되는 지루성피부염 치료는](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ESWx3eHFfYURwandqa2ZXOXo4LU10cWRqaE1lVS1KcGdQVUNmeWFkYWNYOHZVM3BUZDlEOEY4TW5PZGo4RWxlUHQwanMxRHEwTVFtQjEzdmFwTFJ1TVZmSWRwajViTkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ESWx3eHFfYURwandqa2ZXOXo4LU10cWRqaE1lVS1KcGdQVUNmeWFkYWNYOHZVM3BUZDlEOEY4TW5PZGo4RWxlUHQwanMxRHEwTVFtQjEzdmFwTFJ1TVZmSWRwajViTkE?oc=5)
+
+---
 
 ### [소아 아토피 피부염 관리를 지원하는 솔루션에 대한 접근성 향상.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFRHd1U3REJXWDFsMTdWblFaYUwtWms1aXZQNHZ3aVFDUFpweTdGbjEyRHlUU1NpUVh3VFNRYmY5bEZPVHQ3clNlQ1NmTTBGNzJncU12SVhFWUVrQnpublFILUlWOC1kOC03emhFc05ZZGRlY0c1S3loQ3NzMkNjRzgxMGVLaEVGUktaUHc1bFJRV1U?oc=5)
 

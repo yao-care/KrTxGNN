@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Triflusal 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/triflusal/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Triflusal 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Triflusal 관련 뉴스는 무엇인가요?">
-<strong>Triflusal</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Triflusal</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/triflusal/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [“스무 살에 뇌졸중”… 두통으로 시작해 일상 멈추게 한 ‘뇌정맥동혈전증’](https://news.google.com/rss/articles/CBMif0FVX3lxTE84RFVuTVB3eUJ6WE1oQjRmcDR3MHFGZW9rQnA0RG02Z3dkRFc2a1YyTElqd3hRbW5DTHFiLUFibVBIcko1RVN6My0xbHJUNlN4blRsU1puTGJmZW82b08xd0l4SWJlSmFBOG5TempTOUJ5Nm1iSlNTVVREV3dsVE0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">혈전증</span>
+
+<span class="news-basis">연결 근거: “혈전증” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84RFVuTVB3eUJ6WE1oQjRmcDR3MHFGZW9rQnA0RG02Z3dkRFc2a1YyTElqd3hRbW5DTHFiLUFibVBIcko1RVN6My0xbHJUNlN4blRsU1puTGJmZW82b08xd0l4SWJlSmFBOG5TempTOUJ5Nm1iSlNTVVREV3dsVE0?oc=5)
+
+---
 
 ### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
 

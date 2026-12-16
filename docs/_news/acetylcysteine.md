@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetylcysteine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Acetylcysteine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Acetylcysteine 관련 뉴스는 무엇인가요?">
-<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (20건)
+
+### [“스무 살에 뇌졸중”… 두통으로 시작해 일상 멈추게 한 ‘뇌정맥동혈전증’](https://news.google.com/rss/articles/CBMif0FVX3lxTE84RFVuTVB3eUJ6WE1oQjRmcDR3MHFGZW9rQnA0RG02Z3dkRFc2a1YyTElqd3hRbW5DTHFiLUFibVBIcko1RVN6My0xbHJUNlN4blRsU1puTGJmZW82b08xd0l4SWJlSmFBOG5TempTOUJ5Nm1iSlNTVVREV3dsVE0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">혈전증</span>
+
+<span class="news-basis">연결 근거: “혈전증” → 예측 적응증 ‘혈전성 질환 (thrombotic disease)’ (L2)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84RFVuTVB3eUJ6WE1oQjRmcDR3MHFGZW9rQnA0RG02Z3dkRFc2a1YyTElqd3hRbW5DTHFiLUFibVBIcko1RVN6My0xbHJUNlN4blRsU1puTGJmZW82b08xd0l4SWJlSmFBOG5TempTOUJ5Nm1iSlNTVVREV3dsVE0?oc=5)
+
+---
+
+### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
+
+---
+
+### [코를 풀고 버텨도 도지는 축농증, 왜 자꾸 반복될까?](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGbm41eFZYYWh1YkFyN3lTdW5tOVBXLVJ1WDZvaThDeDVXZ0FDd1cyYTZzcWNOMlFQeVh3OWRsUFhCTmhBSjRsQlE1TmZ4c1l3aG1qMXRrVHBHR2h0WEtscWVQVl9RTE5UN1o1TNIBcEFVX3lxTE45T3FsT1NZUm9ETnFnT01mODg3aml4bE81NnhGUFdFQzJMbFFfNTF0cnBkNjdRRTYxNWFDSzNhcTNhZUM0amxkQlZfN0VwSnVKNVJuRXBlRE1adUEyb3VzdjBaOXhLbzFnaUdmMEJxdlU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [미디어스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGbm41eFZYYWh1YkFyN3lTdW5tOVBXLVJ1WDZvaThDeDVXZ0FDd1cyYTZzcWNOMlFQeVh3OWRsUFhCTmhBSjRsQlE1TmZ4c1l3aG1qMXRrVHBHR2h0WEtscWVQVl9RTE5UN1o1TNIBcEFVX3lxTE45T3FsT1NZUm9ETnFnT01mODg3aml4bE81NnhGUFdFQzJMbFFfNTF0cnBkNjdRRTYxNWFDSzNhcTNhZUM0amxkQlZfN0VwSnVKNVJuRXBlRE1adUEyb3VzdjBaOXhLbzFnaUdmMEJxdlU?oc=5)
+
+---
+
+### [축농증과 만성 입냄새는 어떤 관련이 있을까?](https://news.google.com/rss/articles/CBMibEFVX3lxTE5kMC1qbXIzVGxsenhacHFGTTVKeUZpc3N1dGpkR3JRRG5IZ1pRdmV0RkRPWFFSenh3MXNydER1d3VwaEFQOWphTThlMUJtQTFaS0JfUkR0MDdHZlEyTU5uUEtUZUduTERabkRtRtIBcEFVX3lxTE9KNTBEcEFfVnU5ajdlaE5ETUp1WXpkZmVjU1pfaFFHTC1TR3VpNXBzRnI3bGhWYms4c2xYWUgzYnJ4a1RLV2s3aE5FNHV0Tm41UzhmVzlHUmRlZkhGSG90M0hESGc0enBmcTBpbHllOVY?oc=5)
+
+2026-12-14 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [미디어스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5kMC1qbXIzVGxsenhacHFGTTVKeUZpc3N1dGpkR3JRRG5IZ1pRdmV0RkRPWFFSenh3MXNydER1d3VwaEFQOWphTThlMUJtQTFaS0JfUkR0MDdHZlEyTU5uUEtUZUduTERabkRtRtIBcEFVX3lxTE9KNTBEcEFfVnU5ajdlaE5ETUp1WXpkZmVjU1pfaFFHTC1TR3VpNXBzRnI3bGhWYms4c2xYWUgzYnJ4a1RLV2s3aE5FNHV0Tm41UzhmVzlHUmRlZkhGSG90M0hESGc0enBmcTBpbHllOVY?oc=5)
+
+---
 
 ### [정량 흡입기 장치 시장 2035년 전망: 천식·만성 폐쇄성 폐질환 부담이 성장 뒷받침 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
 

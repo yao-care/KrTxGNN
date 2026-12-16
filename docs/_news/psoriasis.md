@@ -3,9 +3,9 @@ layout: default
 title: "건선 (psoriasis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 11개."
+description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 11개."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # 건선 (psoriasis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="건선 (psoriasis) 관련 뉴스는 무엇인가요?">
-<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 11개입니다.
+<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (22건)
+
+### [건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+2026-12-15
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+---
 
 ### [건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
 

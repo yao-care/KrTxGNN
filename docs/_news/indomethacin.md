@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Indomethacin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/indomethacin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Indomethacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Indomethacin 관련 뉴스는 무엇인가요?">
-<strong>Indomethacin</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Indomethacin</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/indomethacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (16건)
+
+### [발 관절염 깔창 효과 크지 않다?… "오히려 새 통증 유발할 수도"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
+
+---
+
+### [건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+---
 
 ### [[칼람] O자로 휜 무릎, ‘퇴행성관절염’이 문제?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdEdvcHhSVnZhbnlDU2JVSmE3TDZtNFNDVW82Y0FnTzZXSXU2Y3p2MmlfWmw5MHJwRUxlWEtaM1dHRmowQXB2WHdRQXZCM2dOM3F0a0psc3BsazVweGRBSGprU0FXQVIwc1BOVmxn?oc=5)
 

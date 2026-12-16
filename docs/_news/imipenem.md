@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Imipenem 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Imipenem 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Imipenem 관련 뉴스는 무엇인가요?">
-<strong>Imipenem</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Imipenem</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (4건)
+
+### [코를 풀고 버텨도 도지는 축농증, 왜 자꾸 반복될까?](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGbm41eFZYYWh1YkFyN3lTdW5tOVBXLVJ1WDZvaThDeDVXZ0FDd1cyYTZzcWNOMlFQeVh3OWRsUFhCTmhBSjRsQlE1TmZ4c1l3aG1qMXRrVHBHR2h0WEtscWVQVl9RTE5UN1o1TNIBcEFVX3lxTE45T3FsT1NZUm9ETnFnT01mODg3aml4bE81NnhGUFdFQzJMbFFfNTF0cnBkNjdRRTYxNWFDSzNhcTNhZUM0amxkQlZfN0VwSnVKNVJuRXBlRE1adUEyb3VzdjBaOXhLbzFnaUdmMEJxdlU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 예측 적응증 ‘sinusitis’ (L5)</span>
+
+출처: [미디어스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGbm41eFZYYWh1YkFyN3lTdW5tOVBXLVJ1WDZvaThDeDVXZ0FDd1cyYTZzcWNOMlFQeVh3OWRsUFhCTmhBSjRsQlE1TmZ4c1l3aG1qMXRrVHBHR2h0WEtscWVQVl9RTE5UN1o1TNIBcEFVX3lxTE45T3FsT1NZUm9ETnFnT01mODg3aml4bE81NnhGUFdFQzJMbFFfNTF0cnBkNjdRRTYxNWFDSzNhcTNhZUM0amxkQlZfN0VwSnVKNVJuRXBlRE1adUEyb3VzdjBaOXhLbzFnaUdmMEJxdlU?oc=5)
+
+---
+
+### [축농증과 만성 입냄새는 어떤 관련이 있을까?](https://news.google.com/rss/articles/CBMibEFVX3lxTE5kMC1qbXIzVGxsenhacHFGTTVKeUZpc3N1dGpkR3JRRG5IZ1pRdmV0RkRPWFFSenh3MXNydER1d3VwaEFQOWphTThlMUJtQTFaS0JfUkR0MDdHZlEyTU5uUEtUZUduTERabkRtRtIBcEFVX3lxTE9KNTBEcEFfVnU5ajdlaE5ETUp1WXpkZmVjU1pfaFFHTC1TR3VpNXBzRnI3bGhWYms4c2xYWUgzYnJ4a1RLV2s3aE5FNHV0Tm41UzhmVzlHUmRlZkhGSG90M0hESGc0enBmcTBpbHllOVY?oc=5)
+
+2026-12-14 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 예측 적응증 ‘sinusitis’ (L5)</span>
+
+출처: [미디어스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5kMC1qbXIzVGxsenhacHFGTTVKeUZpc3N1dGpkR3JRRG5IZ1pRdmV0RkRPWFFSenh3MXNydER1d3VwaEFQOWphTThlMUJtQTFaS0JfUkR0MDdHZlEyTU5uUEtUZUduTERabkRtRtIBcEFVX3lxTE9KNTBEcEFfVnU5ajdlaE5ETUp1WXpkZmVjU1pfaFFHTC1TR3VpNXBzRnI3bGhWYms4c2xYWUgzYnJ4a1RLV2s3aE5FNHV0Tm41UzhmVzlHUmRlZkhGSG90M0hESGc0enBmcTBpbHllOVY?oc=5)
+
+---
 
 ### [“감기인 줄 알았는데 석 달째”…축농증 급성·만성 가르는 12주 기준](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNXdVb05fNEU0aW1lbXZ0Rnh4LVF2WU5EUURSc2wzZ1Y1dmFULUg2UFlfeDZfWEhrOUswRmx5UnJqaGdCcnBzWU11bm5HcnZReUg4dUVKVGNGN2Q0ZzRiaG4zdll4WW1fTndreEJQRjdQM09MM3Z0SA?oc=5)
 

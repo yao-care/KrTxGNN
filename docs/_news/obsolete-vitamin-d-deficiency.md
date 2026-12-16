@@ -3,9 +3,9 @@ layout: default
 title: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 2개."
+description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 2개."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # 비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
-<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 2개입니다.
+<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
 
 ### [매년 겨울 찾아오는 무기력감…‘계절성 정동장애’일까? [Isseu Pick]](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PYk5iVW8wdGdNM2FoRy1Bck1UNVRXU1drTS1FbG03LUd5SnJrbmR4R1pmVTFndURwcWFDY0RXblYwZXZ5Q2ZaZU45YU9hRGpfNGpORw?oc=5)
 
@@ -53,6 +53,14 @@ last_modified_at: 2026-12-14
 2026-12-11
 
 출처: [데일리대구경북뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8teUlDSWVtWWIzVlQ1UmNySG8yaGtOR0IzYlBJVGNwZ2tYZ2hENml4cUtpeS1WV2FGN1p1bjlJUUdKaHlwN3NWbnlkV1RoZ0JBTlVrRm54NTQ1V0phMXJ5RXVtcDEwQQ?oc=5)
+
+---
+
+### [잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5jQjJiQmxPalRIQ3c3b3hxZk5OOFF4Q2Vyb3hJTjAweDdUcU1wSm42OFR5akZqY3ppTUFWVmg0dEN5dw?oc=5)
+
+2026-12-10
+
+출처: [브레이크뉴스](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5jQjJiQmxPalRIQ3c3b3hxZk5OOFF4Q2Vyb3hJTjAweDdUcU1wSm42OFR5akZqY3ppTUFWVmg0dEN5dw?oc=5)
 
 ---
 

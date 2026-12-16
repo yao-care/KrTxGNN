@@ -1,0 +1,80 @@
+---
+layout: default
+title: "척추관절염 (inflammatory spondylopathy) 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "척추관절염 (inflammatory spondylopathy) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 4개."
+permalink: /news/inflammatory-spondylopathy/
+last_modified_at: 2026-12-16
+---
+
+# 척추관절염 (inflammatory spondylopathy) 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="척추관절염 (inflammatory spondylopathy) 관련 뉴스는 무엇인가요?">
+<strong>척추관절염 (inflammatory spondylopathy)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 4개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 ‘척추관절염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+</div>
+
+<div class="related-drugs-card">
+<strong>예측 적응증이 이 질환과 관련된 의약품</strong>
+<p>다음 의약품의 AI 예측 적응증에 이 질환이 포함됩니다. 예측은 임상적으로 검증되지 않았습니다:</p>
+<ul>
+<li><a href="{{ '/drugs/abatacept/' | relative_url }}">Abatacept</a></li>
+<li><a href="{{ '/drugs/balsalazide/' | relative_url }}">Balsalazide</a></li>
+<li><a href="{{ '/drugs/tocilizumab/' | relative_url }}">Tocilizumab</a></li>
+</ul>
+</div>
+
+## 관련 뉴스 (5건)
+
+### [‘축성척추관절염’ 치료 기준 개정…목표 설정 치료 제시](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ndFVxRjlVTmVib25URGtySU5yQWVkOFM3RWVNdHk4dlBSWFNoczRHQVdRWjFVQVd2dEJDOUd1UDBvMkFZOUd1R2R5ZFRvQV93Q0dvTWtOSzhpUEYyNHRfVXJmeHU0YnByNUoyeEhR?oc=5)
+
+2026-12-15
+
+출처: [라포르시안](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ndFVxRjlVTmVib25URGtySU5yQWVkOFM3RWVNdHk4dlBSWFNoczRHQVdRWjFVQVd2dEJDOUd1UDBvMkFZOUd1R2R5ZFRvQV93Q0dvTWtOSzhpUEYyNHRfVXJmeHU0YnByNUoyeEhR?oc=5) · [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Md1ZwVGYwSVlMZXNwcXRYSENpcDFQdVF3RFQzaEtzOU15RmY0S2w5R1FKejVnekstcHBNQXJDamhhTnppTjA2dzItQlJKMnA4OHdUS1RGS2NJZ3ZWVmdTN09wcC0?oc=5)
+
+---
+
+### [건국대병원 민홍기 교수, 축성척추관절염 치료 권고안 개정 참여](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HRlNKV2VnVDBlZ3Zaa3ltVVFhSWF2Y1lhSURyWlpSajJKRkhBTzRXZVpNY3RQdUppRlhlb1lVeW9jVGlLRGFNbjlGeEtQbFpwcThyN0xLOWZlMEZNamRLR0JwYVd2eWhpZVhqcHQ0QkYtY1V5MWoxcmRB?oc=5)
+
+2026-12-15
+
+출처: [로이슈](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HRlNKV2VnVDBlZ3Zaa3ltVVFhSWF2Y1lhSURyWlpSajJKRkhBTzRXZVpNY3RQdUppRlhlb1lVeW9jVGlLRGFNbjlGeEtQbFpwcThyN0xLOWZlMEZNamRLR0JwYVd2eWhpZVhqcHQ0QkYtY1V5MWoxcmRB?oc=5)
+
+---
+
+### [허리 뻣뻣해지는 축성척추관절염, 새 치료 기준 나왔다](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GT1RjWHZvc0I4SUpKQURwSS1QUV9NZDhVcllZdjR0VmFhdHNOamdHTW1zS3RBVzZVb01xajJUeUNuaGhsU3o2XzlLelgtd0EwYXQ3dm81c09nRUNaQWwwaGc4cEQ?oc=5)
+
+2026-12-15
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GT1RjWHZvc0I4SUpKQURwSS1QUV9NZDhVcllZdjR0VmFhdHNOamdHTW1zS3RBVzZVb01xajJUeUNuaGhsU3o2XzlLelgtd0EwYXQ3dm81c09nRUNaQWwwaGc4cEQ?oc=5)
+
+---
+
+### [소염제 불응 축성척추관절염, 생물학제제·JAK 억제제로 치료 확대](https://news.google.com/rss/articles/CBMiaEFVX3lxTE42TlBtVWtnZTliZi1JNnVjelRlYnNlVlEyOV9QUG1Vclo2MzcxZEVMMjNDMHZVdjFxYW9IQlYzTk5IWGdQUVhnVGpiWnNWU0dicW1qODZ5d3Mwb3dsbGhfNkFoNllHSFB6?oc=5)
+
+2026-12-15
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE42TlBtVWtnZTliZi1JNnVjelRlYnNlVlEyOV9QUG1Vclo2MzcxZEVMMjNDMHZVdjFxYW9IQlYzTk5IWGdQUVhnVGpiWnNWU0dicW1qODZ5d3Mwb3dsbGhfNkFoNllHSFB6?oc=5)
+
+---
+
+### [건국대병원 민홍기 교수, 축성척추관절염 새 치료 기준 제시](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQXNHSUV0eDI3SlJNUUQ1QWtyMHdobFJDQnh0eTU4NXRNLWJYOTJaT1RGZTlxMHMxdS1RLTY1WmppVERXOUtwbmlzNVhXdFQ1SDJHNHdlNEdsMlZlWlI5WkN6SVk0cW5XUjl4Zg?oc=5)
+
+2026-12-15
+
+출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQXNHSUV0eDI3SlJNUUQ1QWtyMHdobFJDQnh0eTU4NXRNLWJYOTJaT1RGZTlxMHMxdS1RLTY1WmppVERXOUtwbmlzNVhXdFQ1SDJHNHdlNEdsMlZlWlI5WkN6SVk0cW5XUjl4Zg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>

@@ -3,9 +3,9 @@ layout: default
 title: "췌장염 (pancreatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 3개."
+description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 3개."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # 췌장염 (pancreatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="췌장염 (pancreatitis) 관련 뉴스는 무엇인가요?">
-<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 3개입니다.
+<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [구토·설사부터 췌장염까지… 비만치료제 잘못 쓰면 독 된다 [건강+]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUtIBVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUg?oc=5)
+
+2026-12-13
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUtIBVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUg?oc=5)
+
+---
 
 ### [“술 마신 다음 날 배가 너무 아파”…숙취로 넘기기 쉬운 췌장염 신호](https://news.google.com/rss/articles/CBMiQkFVX3lxTE05dGRCT3BXVTB2bFBrRGtzMUFncnZmeWFwM2JIdkw4VW96TVNqVVdtR056Z3NISmlpS0R6RUpUdVpfQQ?oc=5)
 

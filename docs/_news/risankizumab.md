@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risankizumab 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Risankizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Risankizumab 관련 뉴스는 무엇인가요?">
-<strong>Risankizumab</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Risankizumab</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (32건)
+
+### [건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+---
+
+### [땀 빼려다 안면부만 ‘화끈’… 운동•사우나 후 악화될 수 있는 얼굴 지루성피부염](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S0RSVmczVEhjVDhzVzJCaTZzQnQ5YVlyUlRPMk1CRjcwOTVVUFZhejVka3k4dnZvMXVKaFRQUUx5dThxVVpoaWFvdXlOcmhnRU5fQUdjalJTaldXOGFFZEVGSUdyb3EwY29WZjh2RdIBc0FVX3lxTE83SElYNVEyV0FwRW1DLTZRbkowX1I0X1RPazRkSm9ndkFjNlBNNHIzTXB3UW1LeGlZTmJKX3ExeUpfOWRUR0ZCNmQ2MHhoN0Jkbm9kNUNsY2pZOEVYTFltVkJEY1Q4X3c5QWoxQ0hrYmdFcUU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L2)</span>
+
+출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S0RSVmczVEhjVDhzVzJCaTZzQnQ5YVlyUlRPMk1CRjcwOTVVUFZhejVka3k4dnZvMXVKaFRQUUx5dThxVVpoaWFvdXlOcmhnRU5fQUdjalJTaldXOGFFZEVGSUdyb3EwY29WZjh2RdIBc0FVX3lxTE83SElYNVEyV0FwRW1DLTZRbkowX1I0X1RPazRkSm9ndkFjNlBNNHIzTXB3UW1LeGlZTmJKX3ExeUpfOWRUR0ZCNmQ2MHhoN0Jkbm9kNUNsY2pZOEVYTFltVkJEY1Q4X3c5QWoxQ0hrYmdFcUU?oc=5)
+
+---
+
+### [전보다 더 번진 붉은 부위… 반복되는 지루성피부염 치료는](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ESWx3eHFfYURwandqa2ZXOXo4LU10cWRqaE1lVS1KcGdQVUNmeWFkYWNYOHZVM3BUZDlEOEY4TW5PZGo4RWxlUHQwanMxRHEwTVFtQjEzdmFwTFJ1TVZmSWRwajViTkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L2)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ESWx3eHFfYURwandqa2ZXOXo4LU10cWRqaE1lVS1KcGdQVUNmeWFkYWNYOHZVM3BUZDlEOEY4TW5PZGo4RWxlUHQwanMxRHEwTVFtQjEzdmFwTFJ1TVZmSWRwajViTkE?oc=5)
+
+---
 
 ### [건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
 

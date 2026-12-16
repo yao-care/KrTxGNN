@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Moxifloxacin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Moxifloxacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Moxifloxacin 관련 뉴스는 무엇인가요?">
-<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (31건)
+## 관련 뉴스 (33건)
+
+### [코로나19 백신 맞으면, 혈액암 위험 높아진다?!](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUnY0eko4SklIOER2a0FQYUhCR3pBMVR1d0hfSjBiRUZfSHU2a0JxNFZqZUFzRmxoeW91U0dLTmZVeVlNYkVYZDIyZEhRR2tiaWM4SlZ2YlpKZncxVWxBT051UDV4Mk85YllLWlItOFNsRGRlaWIxSnoxU19PRU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUnY0eko4SklIOER2a0FQYUhCR3pBMVR1d0hfSjBiRUZfSHU2a0JxNFZqZUFzRmxoeW91U0dLTmZVeVlNYkVYZDIyZEhRR2tiaWM4SlZ2YlpKZncxVWxBT051UDV4Mk85YllLWlItOFNsRGRlaWIxSnoxU19PRU0?oc=5)
+
+---
+
+### [“골수 속 ‘암의 싹’ 꼼짝 마!”⋯혈액암 예방·관리에 좋은 식품 3](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PV2w5YkJ1S2Jma3Vvd1BfXzkzSXZIU0dDMHdtR0cyeXJRS3JUSDZCLXFtbVUxY0dod1NicEgzSm1GQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PV2w5YkJ1S2Jma3Vvd1BfXzkzSXZIU0dDMHdtR0cyeXJRS3JUSDZCLXFtbVUxY0dod1NicEgzSm1GQQ?oc=5)
+
+---
 
 ### [베리스모 KIR-CAR, 글로벌 혈액암 전문가 주목](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zVjR4bmFpaTBKMGc2NjdrejF5bHFRbmRicEFudjNFSnRsczNPWmJHbG95WnVYWGpSbzg1U1dRdG1qVUZLNGxjWnJoRndtMDgtZGsxSUs1ZHFDQ09pckY0TVg5X3V6Zw?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Evocalcet 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/evocalcet/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Evocalcet 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Evocalcet 관련 뉴스는 무엇인가요?">
-<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
 
 ### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">연결 근거: “신장질환” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
+
+---
+
+### [구토·설사부터 췌장염까지… 비만치료제 잘못 쓰면 독 된다 [건강+]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUtIBVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">췌장염</span>
+
+<span class="news-basis">연결 근거: “췌장염” → 예측 적응증 ‘췌장염 (pancreatitis)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUtIBVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUg?oc=5)
 
 ---
 

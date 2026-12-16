@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 33건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 관련 뉴스 (31건)
+## 관련 뉴스 (33건)
+
+### [코로나19 백신 맞으면, 혈액암 위험 높아진다?!](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUnY0eko4SklIOER2a0FQYUhCR3pBMVR1d0hfSjBiRUZfSHU2a0JxNFZqZUFzRmxoeW91U0dLTmZVeVlNYkVYZDIyZEhRR2tiaWM4SlZ2YlpKZncxVWxBT051UDV4Mk85YllLWlItOFNsRGRlaWIxSnoxU19PRU0?oc=5)
+
+2026-12-16
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUnY0eko4SklIOER2a0FQYUhCR3pBMVR1d0hfSjBiRUZfSHU2a0JxNFZqZUFzRmxoeW91U0dLTmZVeVlNYkVYZDIyZEhRR2tiaWM4SlZ2YlpKZncxVWxBT051UDV4Mk85YllLWlItOFNsRGRlaWIxSnoxU19PRU0?oc=5)
+
+---
+
+### [“골수 속 ‘암의 싹’ 꼼짝 마!”⋯혈액암 예방·관리에 좋은 식품 3](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PV2w5YkJ1S2Jma3Vvd1BfXzkzSXZIU0dDMHdtR0cyeXJRS3JUSDZCLXFtbVUxY0dod1NicEgzSm1GQQ?oc=5)
+
+2026-12-15
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PV2w5YkJ1S2Jma3Vvd1BfXzkzSXZIU0dDMHdtR0cyeXJRS3JUSDZCLXFtbVUxY0dod1NicEgzSm1GQQ?oc=5)
+
+---
 
 ### [베리스모 KIR-CAR, 글로벌 혈액암 전문가 주목](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zVjR4bmFpaTBKMGc2NjdrejF5bHFRbmRicEFudjNFSnRsczNPWmJHbG95WnVYWGpSbzg1U1dRdG1qVUZLNGxjWnJoRndtMDgtZGsxSUs1ZHFDQ09pckY0TVg5X3V6Zw?oc=5)
 

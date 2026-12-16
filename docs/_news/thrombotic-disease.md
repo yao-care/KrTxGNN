@@ -3,9 +3,9 @@ layout: default
 title: "혈전증 (thrombotic disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈전증 (thrombotic disease) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 11개."
+description: "혈전증 (thrombotic disease) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 11개."
 permalink: /news/thrombotic-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # 혈전증 (thrombotic disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="혈전증 (thrombotic disease) 관련 뉴스는 무엇인가요?">
-<strong>혈전증 (thrombotic disease)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 11개입니다.
+<strong>혈전증 (thrombotic disease)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [“스무 살에 뇌졸중”… 두통으로 시작해 일상 멈추게 한 ‘뇌정맥동혈전증’](https://news.google.com/rss/articles/CBMif0FVX3lxTE84RFVuTVB3eUJ6WE1oQjRmcDR3MHFGZW9rQnA0RG02Z3dkRFc2a1YyTElqd3hRbW5DTHFiLUFibVBIcko1RVN6My0xbHJUNlN4blRsU1puTGJmZW82b08xd0l4SWJlSmFBOG5TempTOUJ5Nm1iSlNTVVREV3dsVE0?oc=5)
+
+2026-12-16
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84RFVuTVB3eUJ6WE1oQjRmcDR3MHFGZW9rQnA0RG02Z3dkRFc2a1YyTElqd3hRbW5DTHFiLUFibVBIcko1RVN6My0xbHJUNlN4blRsU1puTGJmZW82b08xd0l4SWJlSmFBOG5TempTOUJ5Nm1iSlNTVVREV3dsVE0?oc=5)
+
+---
 
 ### [[오릭스] 육성 선수 모토 켄타가 100만 엔 삭감된 900만 엔에 계약 완료 "불안이 거의 없는 상태로 임하고 있다" 우측 쇄골 하정맥 혈전증으로부터의 완전한 부활을 향해 | 퍼시픽 리그.com | 프로야구](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
 

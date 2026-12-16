@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lanadelumab 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Lanadelumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Lanadelumab 관련 뉴스는 무엇인가요?">
-<strong>Lanadelumab</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Lanadelumab</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [구토·설사부터 췌장염까지… 비만치료제 잘못 쓰면 독 된다 [건강+]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUtIBVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">췌장염</span>
+
+<span class="news-basis">연결 근거: “췌장염” → 예측 적응증 ‘췌장염 (pancreatitis)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUtIBVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUg?oc=5)
+
+---
 
 ### [유전성 혈관부종(HAE) 장기 예방 치료의 경구제 전환 가시화… 파바리스 듀크릭티반트, 약 3년간 발작 억제 및 삶의 질 개선](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kczhOdXZpRFdlUjRQczBvN3UwVkhfSWo5aWMtS0ZzN1c1cy14azhUQjBsMnNDWXFZQVMzRXFIeEptbkJsX3pjRVJZUVhMb3YyaE5NUVZTZURDOWNMTzRpYU9NZ1pVYmc?oc=5)
 

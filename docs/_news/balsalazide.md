@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Balsalazide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/balsalazide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Balsalazide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Balsalazide 관련 뉴스는 무엇인가요?">
-<strong>Balsalazide</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Balsalazide</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-13
 <li>류마티스 관절염 (rheumatoid arthritis)</li>
 <li>류마티스 혈관염 (rheumatoid vasculitis)</li>
 <li>미골 과운동성 (hypermobility of coccyx)</li>
-<li>inflammatory spondylopathy</li>
+<li class="indication-matched">inflammatory spondylopathy<span class="indication-tag">📰 척추관절염</span></li>
 <li>Kummell disease</li>
 <li>polyarticular juvenile rheumatoid arthritis</li>
 <li>anus disease</li>
@@ -42,7 +42,57 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/balsalazide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (22건)
+
+### [‘축성척추관절염’ 치료 기준 개정…목표 설정 치료 제시](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ndFVxRjlVTmVib25URGtySU5yQWVkOFM3RWVNdHk4dlBSWFNoczRHQVdRWjFVQVd2dEJDOUd1UDBvMkFZOUd1R2R5ZFRvQV93Q0dvTWtOSzhpUEYyNHRfVXJmeHU0YnByNUoyeEhR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [라포르시안](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ndFVxRjlVTmVib25URGtySU5yQWVkOFM3RWVNdHk4dlBSWFNoczRHQVdRWjFVQVd2dEJDOUd1UDBvMkFZOUd1R2R5ZFRvQV93Q0dvTWtOSzhpUEYyNHRfVXJmeHU0YnByNUoyeEhR?oc=5) · [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Md1ZwVGYwSVlMZXNwcXRYSENpcDFQdVF3RFQzaEtzOU15RmY0S2w5R1FKejVnekstcHBNQXJDamhhTnppTjA2dzItQlJKMnA4OHdUS1RGS2NJZ3ZWVmdTN09wcC0?oc=5)
+
+---
+
+### [건국대병원 민홍기 교수, 축성척추관절염 치료 권고안 개정 참여](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HRlNKV2VnVDBlZ3Zaa3ltVVFhSWF2Y1lhSURyWlpSajJKRkhBTzRXZVpNY3RQdUppRlhlb1lVeW9jVGlLRGFNbjlGeEtQbFpwcThyN0xLOWZlMEZNamRLR0JwYVd2eWhpZVhqcHQ0QkYtY1V5MWoxcmRB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [로이슈](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HRlNKV2VnVDBlZ3Zaa3ltVVFhSWF2Y1lhSURyWlpSajJKRkhBTzRXZVpNY3RQdUppRlhlb1lVeW9jVGlLRGFNbjlGeEtQbFpwcThyN0xLOWZlMEZNamRLR0JwYVd2eWhpZVhqcHQ0QkYtY1V5MWoxcmRB?oc=5)
+
+---
+
+### [허리 뻣뻣해지는 축성척추관절염, 새 치료 기준 나왔다](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GT1RjWHZvc0I4SUpKQURwSS1QUV9NZDhVcllZdjR0VmFhdHNOamdHTW1zS3RBVzZVb01xajJUeUNuaGhsU3o2XzlLelgtd0EwYXQ3dm81c09nRUNaQWwwaGc4cEQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GT1RjWHZvc0I4SUpKQURwSS1QUV9NZDhVcllZdjR0VmFhdHNOamdHTW1zS3RBVzZVb01xajJUeUNuaGhsU3o2XzlLelgtd0EwYXQ3dm81c09nRUNaQWwwaGc4cEQ?oc=5)
+
+---
+
+### [소염제 불응 축성척추관절염, 생물학제제·JAK 억제제로 치료 확대](https://news.google.com/rss/articles/CBMiaEFVX3lxTE42TlBtVWtnZTliZi1JNnVjelRlYnNlVlEyOV9QUG1Vclo2MzcxZEVMMjNDMHZVdjFxYW9IQlYzTk5IWGdQUVhnVGpiWnNWU0dicW1qODZ5d3Mwb3dsbGhfNkFoNllHSFB6?oc=5)
+
+2026-12-15 <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE42TlBtVWtnZTliZi1JNnVjelRlYnNlVlEyOV9QUG1Vclo2MzcxZEVMMjNDMHZVdjFxYW9IQlYzTk5IWGdQUVhnVGpiWnNWU0dicW1qODZ5d3Mwb3dsbGhfNkFoNllHSFB6?oc=5)
+
+---
+
+### [건국대병원 민홍기 교수, 축성척추관절염 새 치료 기준 제시](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQXNHSUV0eDI3SlJNUUQ1QWtyMHdobFJDQnh0eTU4NXRNLWJYOTJaT1RGZTlxMHMxdS1RLTY1WmppVERXOUtwbmlzNVhXdFQ1SDJHNHdlNEdsMlZlWlI5WkN6SVk0cW5XUjl4Zg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQXNHSUV0eDI3SlJNUUQ1QWtyMHdobFJDQnh0eTU4NXRNLWJYOTJaT1RGZTlxMHMxdS1RLTY1WmppVERXOUtwbmlzNVhXdFQ1SDJHNHdlNEdsMlZlWlI5WkN6SVk0cW5XUjl4Zg?oc=5)
+
+---
 
 ### [2035년 요산 측정용 진단 시약 키트 시장: 통풍 부담과 바이오공정 품질관리가 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUFphMkpZMXFVTmh5c1VSVFBSSk55THQ0OFd3NWNxdm5WRFYyUjNlYjM5YXFaVmhXNGNKR1dsaktUY0FYNlVMblZWZm1BN1lrX0pWZGxwNjZheTVpMDNkVmRrVm1rZGFXZjFjdk1hMzRvak1VM3JMNTlXeTBwNEJNR2FHTU44WkNtV3duRUlQRmlwVGtNNzMzT2dEdkRYbTA4NDNCR3BKOWx0ZFE3UURzUUVwOVdYN3JNZkliOEEwYzM2elNBSS1xd2hxaDlVRW9XYXZ6OQ?oc=5)
 
