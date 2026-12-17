@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluvastatin 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/fluvastatin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Fluvastatin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Fluvastatin 관련 뉴스는 무엇인가요?">
-<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/fluvastatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (25건)
 
 ### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
 
@@ -67,6 +67,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
 
 출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
+
+---
+
+### [30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’ 관리](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
 
 ---
 

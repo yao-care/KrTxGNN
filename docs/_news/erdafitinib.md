@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Erdafitinib 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Erdafitinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Erdafitinib 관련 뉴스는 무엇인가요?">
-<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,64 @@ last_modified_at: 2026-12-12
 <li>kyphoscoliotic heart disease</li>
 <li>무월경 (amenorrhea (disease))</li>
 <li>류마티스 관절염 (rheumatoid arthritis)</li>
-<li>amyotrophic lateral sclerosis</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 루게릭병</span></li>
 <li>단지증-합지증 증후군 (brachydactyly-syndactyly syndrome)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (11건)
+
+### [혈액 속 RNA에 루게릭병 진행 속도 단서…환자 226명서 확인](https://news.google.com/rss/articles/CBMibEFVX3lxTE92YUk0ZlpYS09SZ3ZFcjJ2TnBkVFBqYkh0a2VxY3YtVzgxdFZmMnkyZnlnWWxmN2tKeDBMUG55VndHWU03bzljSTJ2QV9GZFhENDdWc0lBTzJJM1VCcDYzb3RELW9ZcHg2ZlcwVg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE92YUk0ZlpYS09SZ3ZFcjJ2TnBkVFBqYkh0a2VxY3YtVzgxdFZmMnkyZnlnWWxmN2tKeDBMUG55VndHWU03bzljSTJ2QV9GZFhENDdWc0lBTzJJM1VCcDYzb3RELW9ZcHg2ZlcwVg?oc=5)
+
+---
+
+### ["5번 퇴짜" 사비 6,000달러 들여 원정 진료 후 루게릭병 판정 - 밴쿠버 중앙일보](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcXYySm1NQ1JRamNPdmQzMXNpMlJ4dXFKbEhsdUJvQ3YzdG5YNS14ZE9rRkZtQjhWWEdUYXA1czVuY1c3ZkpULTlJWV9hdTVYUV9TMnlMRUswZ2FtaWhLNGxQZFhXdzBkLXNzbFpVNkxSdURpZ3ozaVg5ZkpxQllpVTRlRDI?oc=5)
+
+2026-12-16 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [밴쿠버 중앙일보](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcXYySm1NQ1JRamNPdmQzMXNpMlJ4dXFKbEhsdUJvQ3YzdG5YNS14ZE9rRkZtQjhWWEdUYXA1czVuY1c3ZkpULTlJWV9hdTVYUV9TMnlMRUswZ2FtaWhLNGxQZFhXdzBkLXNzbFpVNkxSdURpZ3ozaVg5ZkpxQllpVTRlRDI?oc=5)
+
+---
+
+### [코야 테라퓨틱스 루게릭병(ALS) 신약 ‘COYA 302’, 2/3상 ALSTARS 첫 환자군 48주 투약 완료 및 공개 연장(OLE) 개시](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TWlZYXzVHa2JOWHRBZFRJZVNFdTVkX25Lc2RsVEtaWC13ZndsQU1hTTZNOFlma0wzQzl2SEoxT2E5ZlN1c0s2ZEhPamE2RTBpQXBjc3g3OGRHR3lYQURvLTAxOTRncHM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TWlZYXzVHa2JOWHRBZFRJZVNFdTVkX25Lc2RsVEtaWC13ZndsQU1hTTZNOFlma0wzQzl2SEoxT2E5ZlN1c0s2ZEhPamE2RTBpQXBjc3g3OGRHR3lYQURvLTAxOTRncHM?oc=5)
+
+---
+
+### [루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
+
+2026-12-13 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
+
+---
+
+### [루게릭병 치료제와 RNA 기술의 만남… 실렉시온-뉴로센스, ‘난공불락’ 교모세포종 정복 나서](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nZFNmN29RNG1ralA1d3JMOUI5VlNYX1VmYUo2S0k5Z01HUEF2Vm5xWEFnODF3SFd6OXdwRm1Wcy1aSUM1ZTdlbVJfVjhtendpR21yZDI2Z2NlbjQ2TGxsNExJWjBEZVk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nZFNmN29RNG1ralA1d3JMOUI5VlNYX1VmYUo2S0k5Z01HUEF2Vm5xWEFnODF3SFd6OXdwRm1Wcy1aSUM1ZTdlbVJfVjhtendpR21yZDI2Z2NlbjQ2TGxsNExJWjBEZVk?oc=5)
+
+---
 
 ### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
 

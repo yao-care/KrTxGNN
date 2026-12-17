@@ -252,6 +252,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [자폐 아동 40%가 겪는 ‘특정공포증’…3세부터 뇌 구조 차이 나타나](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KMHhvVEFNNi1ESExYY3pSSmRINnhhZXRxZmdCemhUZnJ2eEZFd2RZVW5GOFNwMWt6XzNma2lKM0hTYzN4WG84Vl9qWmRTTFhrLVZ1LUN6N1lza3IwRFRKU3I2MVpsbzFPMHk3dQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KMHhvVEFNNi1ESExYY3pSSmRINnhhZXRxZmdCemhUZnJ2eEZFd2RZVW5GOFNwMWt6XzNma2lKM0hTYzN4WG84Vl9qWmRTTFhrLVZ1LUN6N1lza3IwRFRKU3I2MVpsbzFPMHk3dQ?oc=5)
+
+---
+
 ### [해 짧아지면 무기력·폭식… 우울증 113만 명, 2주 넘으면 진료](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BODlHLS1wS0kwYjZZcE03Tnhaem1VeUdqQXdyRWgwV2pkWmxicWZDcktVTjFOdFhldl9zWmY5NTh2ay1rdHl1MkZEaDVBemc?oc=5)
 
 2026-12-15 <span class="news-indication-tag">우울증</span>
@@ -259,6 +269,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BODlHLS1wS0kwYjZZcE03Tnhaem1VeUdqQXdyRWgwV2pkWmxicWZDcktVTjFOdFhldl9zWmY5NTh2ay1rdHl1MkZEaDVBemc?oc=5)
+
+---
+
+### [제이블랙♥마리, 코로나로 3년간 무대 잃었다.."우울증·공황장애 겪어"[동상이몽2][★밤TV]](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [스타뉴스](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
 
 ---
 
@@ -312,6 +332,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [“저 좀 보지 말아주세요”…김우빈·이종석도 고백한 ‘주목 공포증’](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5)
+
+---
+
 ### [김우빈, 뜻밖의 '주목 공포증' 고백…"두려움 몰려 올 때 있다"](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlNJb2NnV0x5LTluWUd5MDlxSTJNUFVYUzNwdG9ZRWxyTldIT3poS2tpYVdTYnFZbUd5WmhsYmNTM2RMUGtIM0JaaC1fSHptcWxDMDBYeGtxR0o0WnFiZ3pkVFRROWJTVk84c1ZzOEZIWjhEb2w0V3BoWkp0RWNNUl9tYlQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">공포증</span>
@@ -332,16 +362,6 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [“저 좀 보지 말아주세요”…김우빈·이종석도 고백한 ‘주목 공포증’](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">공포증</span>
-
-<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
-
-출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5) · [헤럴드경제 미주판](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIc2hQT2VCTXBYLVdNSVlpOEliVEoydnRmdnpzajZwWlAtX0sydTNQYXk5TkRuN1hkeFRxZVJUelJBRzZxN3NtTVlTV0tXN2N6OElXaXB0SVdCdw?oc=5)
-
----
-
 ### ['주목 공포증' 있다는 김우빈, 팬미팅은 해도 시구는 "불가능하다"](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HbG5wVnFnTGFGVDQ2YkZra3k4UFh4U1BfRG1wY1phRDg0dE1raGFTNG5LbmM0d1ViUDBYWGJqMS1TdzgwdnExR2pCNW5hamtqWTg0?oc=5)
 
 2026-12-11 <span class="news-indication-tag">공포증</span>
@@ -358,7 +378,7 @@ last_modified_at: 2026-12-17
 
 <span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
 
-출처: [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01QlF5a1Vxd2lsZDFkWVV2N3ZOQm16MEVmTzdIeE1jMlpOYTBlZjhFSlowcFpMam5XZGJVQ29WX05kMTR4RXllR2h3SUdLS2RPdjB3?oc=5) · [Chosunbiz](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUdzd0VUZ0U5MmNLcnZNVTdONHhnMTgxSFZoR0trUGdQZ3Zfb2ljRDBDRExtWkdmRkFrZk1veXY0RE93QnRndzRGU213ckxjWlRPdzBBcnNxb3FvdEVWMHY1T2l6VTRnSDgwNkhsR1NCWUMxYVRrTFVOa2h0UF9zdFl3dG41M1R5bW5kMmM0SFZSMFZrbVZ0SDNWTU9FU21VTjRsa0YzZ9IBpwFBVV95cUxOYUdzd0VUZ0U5MmNLcnZNVTdONHhnMTgxSFZoR0trUGdQZ3Zfb2ljRDBDRExtWkdmRkFrZk1veXY0RE93QnRndzRGU213ckxjWlRPdzBBcnNxb3FvdEVWMHY1T2l6VTRnSDgwNkhsR1NCWUMxYVRrTFVOa2h0UF9zdFl3dG41M1R5bW5kMmM0SFZSMFZrbVZ0SDNWTU9FU21VTjRsa0YzZw?oc=5)
+출처: [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01QlF5a1Vxd2lsZDFkWVV2N3ZOQm16MEVmTzdIeE1jMlpOYTBlZjhFSlowcFpMam5XZGJVQ29WX05kMTR4RXllR2h3SUdLS2RPdjB3?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [뉴시스](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWdIBeEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWQ?oc=5)
-
----
-
-### [12화 우울증](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56QkpHX20xaUhsZ0NpTXcwY1VwUUVwMk1ybUJFMWgzc2REc1hEdk9qcVV3WWptM3diZlg1M0VJdEF3T1lZVTZta2NrWQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [브런치](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56QkpHX20xaUhsZ0NpTXcwY1VwUUVwMk1ybUJFMWgzc2REc1hEdk9qcVV3WWptM3diZlg1M0VJdEF3T1lZVTZta2NrWQ?oc=5)
-
----
-
-### [BrainsWay, PTSD 증상 동반 우울증 치료에 Deep TMS FDA 허가 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMk4tc1EzQzlSZ1Y5ZnBqU2w1MEJyNGxtWWl4bjZpR3N0X09pcm9laHBJbXIwdS11aEFvd19COUo0S0VlMWtqSmZCazJHMUUxa0N5VU1TdW5TemNDaVJ5Q2xuNmNBTFBIZDNucW9QN1Q?oc=5)
-
-2026-12-07 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMk4tc1EzQzlSZ1Y5ZnBqU2w1MEJyNGxtWWl4bjZpR3N0X09pcm9laHBJbXIwdS11aEFvd19COUo0S0VlMWtqSmZCazJHMUUxa0N5VU1TdW5TemNDaVJ5Q2xuNmNBTFBIZDNucW9QN1Q?oc=5)
 
 ---
 

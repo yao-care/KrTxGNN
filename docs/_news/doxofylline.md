@@ -74,6 +74,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [심장병 증상 없었는데…목·다리 5분 검사로 위험 신호 포착](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSmNDRnlldkFwQk1PMXBWZE1hQmVXVl9ybHZ3WnNZX0ZIX05DcTRWMXgwbXUzZ3Z0WWVDUVE3VHlYbF9Ea0gyV2dSTXN6VnozdnZYaWRn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSmNDRnlldkFwQk1PMXBWZE1hQmVXVl9ybHZ3WnNZX0ZIX05DcTRWMXgwbXUzZ3Z0WWVDUVE3VHlYbF9Ea0gyV2dSTXN6VnozdnZYaWRn?oc=5)
+
+---
+
 ### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
 
 2026-12-16 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">감기</span>
@@ -101,6 +111,56 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vX1hseWM1cGVLcURVUXJlbGp0a1dvelIzS0tqaWZpQkozbHBDdDlzeFF6c0pjRFdpRGZLajlFQWJMSVloSmQ3S01RekozTkFtOEVwbWQ3WE1mRlBBX0cwV0RJRTU0dWRMSHpNWg?oc=5)
+
+---
+
+### [경기도, 닭 전염성기관지염 바이러스 유전형 분석](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
+
+출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
+
+---
+
+### [경기도, 닭 전염성기관지염(IB) 방역체계 강화…유전형 분석으로 백신 효과 높인다](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXNHhQZVZaWTlLdWVWU0ZZYWYtVkJieHN0VjN6VTJNYXVEUWF2YzRQb3pxdDRsbVp4REhmSFFLc2tDajBxY3A2SWYwLTlyelJBVjJRbkJkOWE4Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
+
+출처: [서남투데이](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXNHhQZVZaWTlLdWVWU0ZZYWYtVkJieHN0VjN6VTJNYXVEUWF2YzRQb3pxdDRsbVp4REhmSFFLc2tDajBxY3A2SWYwLTlyelJBVjJRbkJkOWE4Zw?oc=5)
+
+---
+
+### [경기도, 닭 전염성기관지염 유행 바이러스 분석…농가별 맞춤 백신 선택 지원](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTzB0V190clZzWk1RZ2hOYmprN3BrdmJCRjJodmRqRVpkMFdNMjVHTmpVMENRdmptckhwVEVZNHBRWDlENFgyeFczYnc1Q21QYS1RUGtJYXRsUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
+
+출처: [데일리엔뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTzB0V190clZzWk1RZ2hOYmprN3BrdmJCRjJodmRqRVpkMFdNMjVHTmpVMENRdmptckhwVEVZNHBRWDlENFgyeFczYnc1Q21QYS1RUGtJYXRsUQ?oc=5)
+
+---
+
+### [경기도, 닭 전염성기관지염 유전형 분석으로 맞춤형 백신 방역체계 구축](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIZlBSUFFmZ082Y3ZlR0hUckgwNG5IeUNYT3pjWjI4UE5aV1BJaEJyZkNDYzNyRzVGUE91bEpxQmRQZ0hkNmxlVVJ0YnZIVkhfdzlsTzFEclVicUFDTzltSU5acjdMTXEw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
+
+출처: [경기도정신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIZlBSUFFmZ082Y3ZlR0hUckgwNG5IeUNYT3pjWjI4UE5aV1BJaEJyZkNDYzNyRzVGUE91bEpxQmRQZ0hkNmxlVVJ0YnZIVkhfdzlsTzFEclVicUFDTzltSU5acjdMTXEw?oc=5)
+
+---
+
+### [경기, 닭 전염성기관지염 맞춤형 방역체계 구축](https://news.google.com/rss/articles/CBMia0FVX3lxTE5GejBGMldlWDhES2lEWC1QTnZlWTlQQTllYndTOHdvTHExTE1fdVFBTG52SGFUblBDS1dUMzlUR3gzQ0NoY2J3MlNZSHNPMWNlaUJBOUk2M2ptZS1QMURXT1UtcGgtR1p2aXAw0gFvQVVfeXFMTlZGMG51MlJpQ0RhRFhkTWtFZW15T0oxYVNheXFZSmRqVnU3YTBlcnFIcjNSXzZLS2E3M3RTYlI4RGVLQWs1TW5RbC1BZE5PRzA1LUJDT0NvM0VOMTR1dDgzYjl4OFpacWJqcmFZLVRV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
+
+출처: [서울일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5GejBGMldlWDhES2lEWC1QTnZlWTlQQTllYndTOHdvTHExTE1fdVFBTG52SGFUblBDS1dUMzlUR3gzQ0NoY2J3MlNZSHNPMWNlaUJBOUk2M2ptZS1QMURXT1UtcGgtR1p2aXAw0gFvQVVfeXFMTlZGMG51MlJpQ0RhRFhkTWtFZW15T0oxYVNheXFZSmRqVnU3YTBlcnFIcjNSXzZLS2E3M3RTYlI4RGVLQWs1TW5RbC1BZE5PRzA1LUJDT0NvM0VOMTR1dDgzYjl4OFpacWJqcmFZLVRV?oc=5) · [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4WHV5bXpmNWljbnM2dnZXWnpucGE2MUdoWG1VWEtuOVVTbmhqLWkwbUtCcWRHS0hVOTNqX00wdTNoM1EwRzhsaExHSkg4dm5xR2doNjlja2pJRVNO?oc=5) · [데일리안](https://news.google.com/rss/articles/CBMijgJBVV95cUxQMktPcUdkVENkUUx2aFYyMTlwRVFiWnlVUDFqRXQ5eDZWdW9laF9qajZoaDBpSXgxUDBiYnBKRjFSNGZ6VGQweml2NE5aWlU5aTZuOUZaRzJ0cmQ4dUJnOWl2N19TdzNjUkF6MXdkQ2lDb19NUGtvYlNCczh0WDhzMGZKdGxWVS1Bd21OR0pkVEpDZkI0dF8yV3I5U1FPeEVvYW4wOFFuQ3FLZFpDeWxXeG1BcjFlUnRRSGtkMENQaWdlbHJHY3ZEaWl0R1NtVkx6Y1lPXzNqa2JidXg3cVRSejJJVDdTOVhXemtOZFJJdnJXOEVZUk50WXc0cWU3ZGJJTldoUFdSUVVRX1ZDekE?oc=5) · [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wT0RIaFRFcmVRODdzdDNiLXFvUzk3QXZoems0cnNEbFR1Z1BOZ2h4cWNuZXRWNjRBZjFBWmV2NE5oQ2xwQTFBX1p6c0ppSVViZ1FUY3ZR?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [팍스메디컬뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kMzI2MzZ5WkpWRllqSV94RlY5dlBtWWdwazJrcmlhOVRzQ0ZQX3otUGVBdm5SQmxpSTlhR0JDQVhpajVpUVEtQlVlM1dqZ1d0NEpkY1BnYlpxajNJSnRhQVVSeW5IQjZyMlg3TFVwUEM?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE50QmRuVnBuRmlMRzV6MWtiMnJXQnRIRFpSLTFuLUNUSUlmQk9mMmtzZ2VzVm5ibGtxRWQ4UGRpX2puV1pFNUwzRXlzdGZ0WHNLNmdEWUtjS2x3ZWVWallmM3BMUTBBTlVjREE?oc=5)
-
----
-
-### [울란바타르서 찾은 몽골 심장병 환아 4명, 인천서 수술 마쳐](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84YUhBRzhHckIyUGhPcDBEeG5JV3hYSXUwOFN4ZDEtWTZlVFVxZzhDTjNDY2NFOWRGcGJYWHY0d0JpSzA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84YUhBRzhHckIyUGhPcDBEeG5JV3hYSXUwOFN4ZDEtWTZlVFVxZzhDTjNDY2NFOWRGcGJYWHY0d0JpSzA?oc=5)
-
----
-
-### [‘Partners’ Day’ 성료… 글로벌 VIP와 함께 심장병 어린이 후원, 두윈그룹](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92RTdyNUIydklpR1BmYURQQ0MwaG02UkpZZ1UtM0NENmlaZ3BFTFZ6SERmWGw5SGd6clRhLUtrUFIzZnI0ZlpkTTI5ZnVBUGtVeVFn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92RTdyNUIydklpR1BmYURQQ0MwaG02UkpZZ1UtM0NENmlaZ3BFTFZ6SERmWGw5SGd6clRhLUtrUFIzZnI0ZlpkTTI5ZnVBUGtVeVFn?oc=5)
-
----
-
-### [필리핀 심장병 어린이들에게 희망 전해… 두윈그룹, 국제 자선 골프대회 성료](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnYWkzSklRQWhDZ2wzVEtOU1htSk1Lb3pRUExvQWNfLVV3a2p2Z2tsa203WHZhQWNacEFBODFDR1hXNTR3SGU3dU9EMi1OcmtTcDVj?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnYWkzSklRQWhDZ2wzVEtOU1htSk1Lb3pRUExvQWNfLVV3a2p2Z2tsa203WHZhQWNacEFBODFDR1hXNTR3SGU3dU9EMi1OcmtTcDVj?oc=5)
-
----
-
-### [두윈그룹, 스포츠 통한 기업 사회공헌 실천… 필리핀 심장병 어린이 치료비 후원](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WMkowV2wwYzdFSGhiekxSTUVHOHJvTnFrS0pLMlQ4UkF6SU01NHZZeVRBUVRsanZhZG5Zcm1sbWdzX3BNMVVrVTlwakw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WMkowV2wwYzdFSGhiekxSTUVHOHJvTnFrS0pLMlQ4UkF6SU01NHZZeVRBUVRsanZhZG5Zcm1sbWdzX3BNMVVrVTlwakw?oc=5)
-
----
-
-### [인천시, 몽골 심장병 환아 4명 수술 마쳐…아시아권 의료지원 이어가](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FTV9wWU0xNy1NemVOZDNaQnVVTEJjSnpmTTljNW9XNEFtOVJ0YmNxTG15Q2ItcXlwQmpKdDZOT2RVYk9jVkdSYWZlelB0eDZkSGd6MmprdFhCejJLc1paWDY4SGk1TmZVSGc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FTV9wWU0xNy1NemVOZDNaQnVVTEJjSnpmTTljNW9XNEFtOVJ0YmNxTG15Q2ItcXlwQmpKdDZOT2RVYk9jVkdSYWZlelB0eDZkSGd6MmprdFhCejJLc1paWDY4SGk1TmZVSGc?oc=5)
-
----
-
-### [선천성심장병 환우회 행사 - 서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQTk5RTVTa1JKd01pcWlDNXU2UnB2X0JZX05LUUxPaGpUNTFoVnNKM2hOaUUxcmNjWkRESGE1cHJKLXJwcUNJcEJfM3lJS0wwblhUNEFibFBHVlpickVDaU5OMHFsaDA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQTk5RTVTa1JKd01pcWlDNXU2UnB2X0JZX05LUUxPaGpUNTFoVnNKM2hOaUUxcmNjWkRESGE1cHJKLXJwcUNJcEJfM3lJS0wwblhUNEFibFBHVlpickVDaU5OMHFsaDA?oc=5)
 
 ---
 

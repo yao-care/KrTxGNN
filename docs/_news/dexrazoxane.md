@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (12건)
 
 ### [사람 소변에서 드러난 대장균의 치명적 약점…요로감염 새 치료법 개발 실마리](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sd0gxeVpmN0Y3Mm9CX1JxTjdXV2o2aDliUnNXanJDVF9ZVlBUYVA5WURyLTZIMTIyQXBoOTlRMWtCSWtSOF9qa0t0TDdkTHd3SlBKbVF2bUg4TkFjajhnRkdyWEtCR00ybENSLQ?oc=5)
 
@@ -81,6 +81,56 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “방광염” → 예측 적응증 ‘cystitis’ (L5)</span>
 
 출처: [매일경제](https://news.google.com/rss/articles/CBMiTkFVX3lxTE56amVKbmQxWnU1NjhzSDl6VXYtYTREX2daVE9iM1UxZ2IwZlNQQUZQa1pDREhNR0tCZktEWDdSQ2RnWXBWM2J2T2JvM1VFUQ?oc=5)
+
+---
+
+### [경기도, 닭 전염성기관지염 바이러스 유전형 분석](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L5)</span>
+
+출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
+
+---
+
+### [경기도, 닭 전염성기관지염(IB) 방역체계 강화…유전형 분석으로 백신 효과 높인다](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXNHhQZVZaWTlLdWVWU0ZZYWYtVkJieHN0VjN6VTJNYXVEUWF2YzRQb3pxdDRsbVp4REhmSFFLc2tDajBxY3A2SWYwLTlyelJBVjJRbkJkOWE4Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L5)</span>
+
+출처: [서남투데이](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXNHhQZVZaWTlLdWVWU0ZZYWYtVkJieHN0VjN6VTJNYXVEUWF2YzRQb3pxdDRsbVp4REhmSFFLc2tDajBxY3A2SWYwLTlyelJBVjJRbkJkOWE4Zw?oc=5)
+
+---
+
+### [경기도, 닭 전염성기관지염 유행 바이러스 분석…농가별 맞춤 백신 선택 지원](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTzB0V190clZzWk1RZ2hOYmprN3BrdmJCRjJodmRqRVpkMFdNMjVHTmpVMENRdmptckhwVEVZNHBRWDlENFgyeFczYnc1Q21QYS1RUGtJYXRsUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L5)</span>
+
+출처: [데일리엔뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTzB0V190clZzWk1RZ2hOYmprN3BrdmJCRjJodmRqRVpkMFdNMjVHTmpVMENRdmptckhwVEVZNHBRWDlENFgyeFczYnc1Q21QYS1RUGtJYXRsUQ?oc=5)
+
+---
+
+### [경기도, 닭 전염성기관지염 유전형 분석으로 맞춤형 백신 방역체계 구축](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIZlBSUFFmZ082Y3ZlR0hUckgwNG5IeUNYT3pjWjI4UE5aV1BJaEJyZkNDYzNyRzVGUE91bEpxQmRQZ0hkNmxlVVJ0YnZIVkhfdzlsTzFEclVicUFDTzltSU5acjdMTXEw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L5)</span>
+
+출처: [경기도정신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIZlBSUFFmZ082Y3ZlR0hUckgwNG5IeUNYT3pjWjI4UE5aV1BJaEJyZkNDYzNyRzVGUE91bEpxQmRQZ0hkNmxlVVJ0YnZIVkhfdzlsTzFEclVicUFDTzltSU5acjdMTXEw?oc=5)
+
+---
+
+### [경기, 닭 전염성기관지염 맞춤형 방역체계 구축](https://news.google.com/rss/articles/CBMia0FVX3lxTE5GejBGMldlWDhES2lEWC1QTnZlWTlQQTllYndTOHdvTHExTE1fdVFBTG52SGFUblBDS1dUMzlUR3gzQ0NoY2J3MlNZSHNPMWNlaUJBOUk2M2ptZS1QMURXT1UtcGgtR1p2aXAw0gFvQVVfeXFMTlZGMG51MlJpQ0RhRFhkTWtFZW15T0oxYVNheXFZSmRqVnU3YTBlcnFIcjNSXzZLS2E3M3RTYlI4RGVLQWs1TW5RbC1BZE5PRzA1LUJDT0NvM0VOMTR1dDgzYjl4OFpacWJqcmFZLVRV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L5)</span>
+
+출처: [서울일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5GejBGMldlWDhES2lEWC1QTnZlWTlQQTllYndTOHdvTHExTE1fdVFBTG52SGFUblBDS1dUMzlUR3gzQ0NoY2J3MlNZSHNPMWNlaUJBOUk2M2ptZS1QMURXT1UtcGgtR1p2aXAw0gFvQVVfeXFMTlZGMG51MlJpQ0RhRFhkTWtFZW15T0oxYVNheXFZSmRqVnU3YTBlcnFIcjNSXzZLS2E3M3RTYlI4RGVLQWs1TW5RbC1BZE5PRzA1LUJDT0NvM0VOMTR1dDgzYjl4OFpacWJqcmFZLVRV?oc=5) · [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4WHV5bXpmNWljbnM2dnZXWnpucGE2MUdoWG1VWEtuOVVTbmhqLWkwbUtCcWRHS0hVOTNqX00wdTNoM1EwRzhsaExHSkg4dm5xR2doNjlja2pJRVNO?oc=5) · [데일리안](https://news.google.com/rss/articles/CBMijgJBVV95cUxQMktPcUdkVENkUUx2aFYyMTlwRVFiWnlVUDFqRXQ5eDZWdW9laF9qajZoaDBpSXgxUDBiYnBKRjFSNGZ6VGQweml2NE5aWlU5aTZuOUZaRzJ0cmQ4dUJnOWl2N19TdzNjUkF6MXdkQ2lDb19NUGtvYlNCczh0WDhzMGZKdGxWVS1Bd21OR0pkVEpDZkI0dF8yV3I5U1FPeEVvYW4wOFFuQ3FLZFpDeWxXeG1BcjFlUnRRSGtkMENQaWdlbHJHY3ZEaWl0R1NtVkx6Y1lPXzNqa2JidXg3cVRSejJJVDdTOVhXemtOZFJJdnJXOEVZUk50WXc0cWU3ZGJJTldoUFdSUVVRX1ZDekE?oc=5) · [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wT0RIaFRFcmVRODdzdDNiLXFvUzk3QXZoems0cnNEbFR1Z1BOZ2h4cWNuZXRWNjRBZjFBWmV2NE5oQ2xwQTFBX1p6c0ppSVViZ1FUY3ZR?oc=5)
 
 ---
 

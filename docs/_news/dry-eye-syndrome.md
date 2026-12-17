@@ -3,7 +3,7 @@ layout: default
 title: "안구건조증 (dry eye syndrome) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "안구건조증 (dry eye syndrome) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 3개."
+description: "안구건조증 (dry eye syndrome) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 3개."
 permalink: /news/dry-eye-syndrome/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="안구건조증 (dry eye syndrome) 관련 뉴스는 무엇인가요?">
-<strong>안구건조증 (dry eye syndrome)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 3개입니다.
+<strong>안구건조증 (dry eye syndrome)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [눈 뻑뻑해 ‘오메가3’ 1년 먹었는데…가짜약과 큰 차이 없었다고?](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpOHVHXzJPek8zTEJlcHNOblpFY25Zc2lENVJyWDdYby1yR3RxY1RPY3BpaDlkbDk4dm9uejVJejJ3bWlPMlV3R043LWdyOTg2YnZwNnJiaVg?oc=5)
+
+2026-12-17
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpOHVHXzJPek8zTEJlcHNOblpFY25Zc2lENVJyWDdYby1yR3RxY1RPY3BpaDlkbDk4dm9uejVJejJ3bWlPMlV3R043LWdyOTg2YnZwNnJiaVg?oc=5)
+
+---
 
 ### [안구건조증 신약 ‘자이드라’ 특허 무효심판대 올랐다 … 한국 떠난 약, 국산 제네릭으로 돌아오나](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZGVnZW5pVTNySHVWcUttVmR2NUVVRUlVYnEtR3hjYng4aXBpTnpBeHU2UFd5dm93RDdWWTl4TlhrU1FKYnExSHVseHBxM1M4T0k2SC1PLWhQLUIzNTFwVHA5Y080bjA?oc=5)
 

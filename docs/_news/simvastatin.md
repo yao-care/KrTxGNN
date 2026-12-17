@@ -39,6 +39,26 @@ last_modified_at: 2026-12-17
 
 ## 관련 뉴스 (50건)
 
+### [당뇨·비만 치료제 엠파글리플로진, 복용 2주 만에 심혈관 염증 유발 혈액 세포 응집체 감소 확인](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RS0t6THZucTh6TkZfZE45LWtDYm4yTXJIT2ZmQzVkNmpZY0lCb2pnSzh0bThEc2ZWU0FNdVFYSXZFYkNLLTJTaloxZ1BOU0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [뉴스N연합](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RS0t6THZucTh6TkZfZE45LWtDYm4yTXJIT2ZmQzVkNmpZY0lCb2pnSzh0bThEc2ZWU0FNdVFYSXZFYkNLLTJTaloxZ1BOU0E?oc=5)
+
+---
+
+### [“의외로 혈당 폭등합니다”… 의사가 ‘멀리하라’는 음식](https://news.google.com/rss/articles/CBMif0FVX3lxTE9rRXZMRS1YbHY3SmNKT3lZZXkxeGVpcmpOU1E4THpYYnhjUmZjblBQZExsUWdjY09Ha2I1R3ZJc2tXUHNRMUQ2QUlWam83MTFIMTVHZkZQWWlHZ1FyZjNOa2ctREptRjJQYS1jZGZweXctQm8xRkZlZ2hDRmRmOG8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9rRXZMRS1YbHY3SmNKT3lZZXkxeGVpcmpOU1E4THpYYnhjUmZjblBQZExsUWdjY09Ha2I1R3ZJc2tXUHNRMUQ2QUlWam83MTFIMTVHZkZQWWlHZ1FyZjNOa2ctREptRjJQYS1jZGZweXctQm8xRkZlZ2hDRmRmOG8?oc=5)
+
+---
+
 ### [췌장암 더 일찍 발견할 순 없을까… 나이 들어 췌장 건강 지키는 식습관은?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KM1VuYktuTnpNZmkwNmJhUlNsNmdIb2lmdmRoZHBjbElzc1ZsdGlpQzFuaFRDTHh3WnZNX2JFZ2RtUQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
@@ -176,6 +196,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
 
 출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
+
+---
+
+### [30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’ 관리](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [팜이데일리](https://news.google.com/rss/articles/CBMibkFVX3lxTE5XalpENklXNUFRaVdLQUNYblR2QmZGbmxmSUJQUXRuWjFRNVFWYVJJdUluc3lyT0pFWElTWWhyWEF5cEZYTWxEQ2V6V2J5VnhuSTlVMjNESTZ6TW1KWF90eFFnMC04eE0xUmZ6aXFB?oc=5)
-
----
-
-### [비만‧당뇨병 치료제 ‘리라글루티드’, 오십견 치료에도 활용 가능](https://news.google.com/rss/articles/CBMickFVX3lxTE1Tc29mU1FYVHJsa0ZpLWxwVFJqT0syakpHZEt0SlZuUVB6YlRndXFONmxjRkNLd0dONWtEUWNZejBtOFlnV3pnRTNUcUFxYzVBQWhFRE5QUnVOVzhqdHNPQ0ctNjRkMFBzMmJGOFQ1QnR4d9IBdkFVX3lxTFBYeThia0ZtbUd6bHlacnN2R3pMc2xINmdMM2ZaOHFEUkUzN0FlT3E4QjZoT0djZF9xd0lPcDBXclUwb1pqWTgwOHlnYjZGV0JYQ0tFQ0RmRXY2emtqUC10S21LWkNkM3YydkthLWpLbEFuMzNjaEE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1Tc29mU1FYVHJsa0ZpLWxwVFJqT0syakpHZEt0SlZuUVB6YlRndXFONmxjRkNLd0dONWtEUWNZejBtOFlnV3pnRTNUcUFxYzVBQWhFRE5QUnVOVzhqdHNPQ0ctNjRkMFBzMmJGOFQ1QnR4d9IBdkFVX3lxTFBYeThia0ZtbUd6bHlacnN2R3pMc2xINmdMM2ZaOHFEUkUzN0FlT3E4QjZoT0djZF9xd0lPcDBXclUwb1pqWTgwOHlnYjZGV0JYQ0tFQ0RmRXY2emtqUC10S21LWkNkM3YydkthLWpLbEFuMzNjaEE?oc=5)
-
----
-
-### [식후 혈당 관리에 물보다 채소 착즙주스가 효과적](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KODNsb2ZjWndGOE9nTFZRS3o5YlhYeXZWRDF3Tk1zOFhacHB2ZXI3RnJ5eHFWS3V1V0pRcWVQSWVwaWs3YmplV29yeHUzTGFGNUwxWFpn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KODNsb2ZjWndGOE9nTFZRS3o5YlhYeXZWRDF3Tk1zOFhacHB2ZXI3RnJ5eHFWS3V1V0pRcWVQSWVwaWs3YmplV29yeHUzTGFGNUwxWFpn?oc=5)
-
----
-
-### [식사 30분 채소 착즙주스 마시면, 식후 최고혈당 16㎎/㎗ 낮춰](https://news.google.com/rss/articles/CBMiVkFVX3lxTE11Qk9reHhvc2xoSVdiOGFlRlZaU3A3V0xLWHZhcjFFRmJxXzRDeDVnbHEwMDFhLVUwdUhZb0RXSGhOZE55SzlXcHdZS3ZoR0NFUDVXREZB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTE11Qk9reHhvc2xoSVdiOGFlRlZaU3A3V0xLWHZhcjFFRmJxXzRDeDVnbHEwMDFhLVUwdUhZb0RXSGhOZE55SzlXcHdZS3ZoR0NFUDVXREZB?oc=5)
 
 ---
 

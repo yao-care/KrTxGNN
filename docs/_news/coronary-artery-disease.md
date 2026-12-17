@@ -3,9 +3,9 @@ layout: default
 title: "관상동맥질환 (coronary artery disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관상동맥질환 (coronary artery disease) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 3개."
+description: "관상동맥질환 (coronary artery disease) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 3개."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # 관상동맥질환 (coronary artery disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="관상동맥질환 (coronary artery disease) 관련 뉴스는 무엇인가요?">
-<strong>관상동맥질환 (coronary artery disease)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 3개입니다.
+<strong>관상동맥질환 (coronary artery disease)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [복잡한 관상동맥질환, 우회술 장기 이점은 심근경색·재시술 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVm44NGdpeC1CVzVEeDlvcXFhckxOWTEwblhGazliQlNndDJjeHBxaXBFVzlya2xMRlZuZTNMY0QzeFRQdE91NDJFTldNTTdBNHM4ZlNkQTVHcWlxVWpQMEJFLUpIZk5GRWw2NQ?oc=5)
+
+2026-12-16
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVm44NGdpeC1CVzVEeDlvcXFhckxOWTEwblhGazliQlNndDJjeHBxaXBFVzlya2xMRlZuZTNMY0QzeFRQdE91NDJFTldNTTdBNHM4ZlNkQTVHcWlxVWpQMEJFLUpIZk5GRWw2NQ?oc=5)
+
+---
 
 ### [카디오 다이어그노스틱스, 비폐색성 관상동맥질환 감지 데이터 공개…FDA 혁신의료기기 지정 신청 계획](https://news.google.com/rss/articles/CBMic0FVX3lxTE1fbDVya3NvTm5NVzVqWmtsYWhsazBBOGhOTFJPT01tZEhOMjdINDBVZ19xWHJtUHZNVTNQbHNPZk9MSGxjd3JkbkJiN3lwTVo4MkluV1Y5a2liejk5U2prYjNNbWlsNG5wS1ZiTkxyYmdQTmc?oc=5)
 

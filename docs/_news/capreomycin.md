@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Capreomycin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Capreomycin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Capreomycin 관련 뉴스는 무엇인가요?">
-<strong>Capreomycin</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Capreomycin</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [선제적 예방접종: 질병에 대한 "방어막"을 형성하고 수막구균 감염으로 인한 불행한 결과를 최소화합니다.](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjYyRW5ucmxTOVFVS1N1Qk1zekdPRHJWdUdzaGRQNFI3OVM4WlY4ZkVnRWt4Q3BqblhtMFVhUS1Db05fcjJoaFlqVnZfMm1INGVsczJiZFd4VGUtZXB1dUpna0VQeUtvODUxaktPVmFoMXlkLWlzbmhTb2pTWHNRMXU3NXBrV1BUZnkyZ2FwSDNUSkVCU0xyMXQ4VEVPOGpQVzRfOWlsU2ZfVjRBQzQ1aDFIWQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">수막구균 감염</span>
+
+<span class="news-basis">연결 근거: “수막구균 감염” → 예측 적응증 ‘수막구균 감염 (meningococcal infection)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjYyRW5ucmxTOVFVS1N1Qk1zekdPRHJWdUdzaGRQNFI3OVM4WlY4ZkVnRWt4Q3BqblhtMFVhUS1Db05fcjJoaFlqVnZfMm1INGVsczJiZFd4VGUtZXB1dUpna0VQeUtvODUxaktPVmFoMXlkLWlzbmhTb2pTWHNRMXU3NXBrV1BUZnkyZ2FwSDNUSkVCU0xyMXQ4VEVPOGpQVzRfOWlsU2ZfVjRBQzQ1aDFIWQ?oc=5)
+
+---
 
 ### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlubVBGZ09MZlVLN2tuVFJ1VzJvUHY3aVRNUmZJMi0ySVFZTXFFRmEtWktYSExXLTlwaldRbmR5WnJiRGhuMjZGcDdLYk05ZFJtX1hqNmhqVFFWWFFnd1BCemFfTjFrXy04SmJSblJMQ01za1k1X2xVVXNrbHhOZHBjSzhack1renFXYmVNRWZ5MTBjb211QkhR?oc=5)
 

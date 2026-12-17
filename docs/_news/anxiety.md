@@ -3,7 +3,7 @@ layout: default
 title: "불안 (anxiety) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 16개."
+description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 16개."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="불안 (anxiety) 관련 뉴스는 무엇인가요?">
-<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 16개입니다.
+<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,13 +50,21 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
 
 ### [임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
 
 2026-12-17
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
+
+---
+
+### [비만약 7종 비교했더니…두 복합제서 불안·우울·수면 이상 보고 두드러져](https://news.google.com/rss/articles/CBMiakFVX3lxTE41TUpaTEdDODlCZnJFRFRTdl9oZUFLSm1YRUQzTlBULWFsTjJURGtZbU5ndEJQWmw0LVU1ck1rdjNUUlJPRVBFQmE2S1RYaXU1LVZJakpaYk1QRF9PZGN4cXdUdU1PVTZLRXc?oc=5)
+
+2026-12-13
+
+출처: [뉴스더보이스헬스케어](https://news.google.com/rss/articles/CBMiakFVX3lxTE41TUpaTEdDODlCZnJFRFRTdl9oZUFLSm1YRUQzTlBULWFsTjJURGtZbU5ndEJQWmw0LVU1ck1rdjNUUlJPRVBFQmE2S1RYaXU1LVZJakpaYk1QRF9PZGN4cXdUdU1PVTZLRXc?oc=5)
 
 ---
 

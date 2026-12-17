@@ -65,6 +65,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlblFETXkzUmVYZDFjWjJxYkJRQWdNc0RFcHBoU1FCTHdFTjdscF9kQ2hYbzNFZkV2Q2Nta3Z1eUFEQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlblFETXkzUmVYZDFjWjJxYkJRQWdNc0RFcHBoU1FCTHdFTjdscF9kQ2hYbzNFZkV2Q2Nta3Z1eUFEQQ?oc=5)
+
+---
+
 ### [파킨슨병·우울증 '뇌 회로 조절'로 치료… 뇌심부자극술 영문 교과서 출간](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">파킨슨병</span>
@@ -122,6 +132,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tcFMxd1YycDlfVE1sNkdwejdOMV8zd256VzFyaFB2X3pSWDRwT2FZRXJJMmI2OERkQ2lkdjNFbTI?oc=5)
+
+---
+
+### [대기 중 극초미세입자, 1㎤당 1만개 많을수록 치매 사망 위험 22% 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE5fQkFmM3dVYXh3dWdCTzdKV1hZMC1KZlFqbzUxcWp1a0ExLVNhcm9VT3QxVnpkTGpTYVBKVWtVVzJjaFBSc3ZCcUt5VG1rSWRDbW9NM3Ewb214Tm0xTlBPWm5Jc1cxTURNWmx5RA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5fQkFmM3dVYXh3dWdCTzdKV1hZMC1KZlFqbzUxcWp1a0ExLVNhcm9VT3QxVnpkTGpTYVBKVWtVVzJjaFBSc3ZCcUt5VG1rSWRDbW9NM3Ewb214Tm0xTlBPWm5Jc1cxTURNWmx5RA?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
 
 출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRFBURl9DSWJxT05BU2xhRXplQW90MzhxZDR1U0tiOFpRVVNXUERNaGpBbmNoUmlBVUNFaHVpR2xtNjJKamRMbkdfMzRlcXNBZzUwYk9aYnpaUWNnVWw0NVg1bVZOaFJPeXc?oc=5) · [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VeWVWOVZOeVVpTFBVbmFsTFZ6VmktRXlNTVdhcGhKellvNldxTm1zRUVvM1ROZUNRVzhVbjRBQU93SUh3eHhwLTE3QURCRUU0Vnd4OEhKZGI?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNVo2TUxzdHJ2V3RPN3pJNnp1WDF2WDh4R3pvclZ1MkJ6eDdseGsxdjF5V2NaUXo1ejFtd0VkSmlkRWU5aHNvTnpsTW82WGlVcjNkR1k3V2ltQ0JBa2FMemYzdVhmVWd2MUE?oc=5)
-
----
-
-### [한의학연, 신장 손상과 뇌 신경세포 변화의 연관 가능성 제시 > 뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE84OHhEZnppbWhOUzIxbUtRZjh1dGJHblYxdldxRzBFSklMd0NmMk95QUZKOFJ0OW5EMTFESHBEMGYwa3M5ck5jZ1VEZVBZa2lhQlFiM2U3d1NqZ2lvcVFWVU5TVFhBU0lKSDhVXzYteXVsZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
-
-출처: [한의신문](https://news.google.com/rss/articles/CBMickFVX3lxTE84OHhEZnppbWhOUzIxbUtRZjh1dGJHblYxdldxRzBFSklMd0NmMk95QUZKOFJ0OW5EMTFESHBEMGYwa3M5ck5jZ1VEZVBZa2lhQlFiM2U3d1NqZ2lvcVFWVU5TVFhBU0lKSDhVXzYteXVsZw?oc=5)
-
----
-
-### [5분 전 얘기도 잊던 81세⋯치매 전 단계부터 치료했더니](https://news.google.com/rss/articles/CBMiQkFVX3lxTE82U3V5TlA4Y3FNM1owRzJRbDNvamRKckc4Vl9nM25nd0cwOUFmQnpVOVFsX1R6ZlFSUEpraGl3Zkc5UQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE82U3V5TlA4Y3FNM1owRzJRbDNvamRKckc4Vl9nM25nd0cwOUFmQnpVOVFsX1R6ZlFSUEpraGl3Zkc5UQ?oc=5)
 
 ---
 

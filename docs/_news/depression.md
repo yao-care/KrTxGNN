@@ -3,7 +3,7 @@ layout: default
 title: "우울증 (depression) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "우울증 (depression) 관련 건강 뉴스. 뉴스 49건, 관련 의약품 7개."
+description: "우울증 (depression) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 7개."
 permalink: /news/depression/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="우울증 (depression) 관련 뉴스는 무엇인가요?">
-<strong>우울증 (depression)</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 관련 의약품은 7개입니다.
+<strong>우울증 (depression)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (49건)
+## 관련 뉴스 (50건)
 
 ### [H.C. Wainwright, Xenon Pharmaceuticals 우울증 3상 호조에 매수 의견 유지 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
 
@@ -218,6 +218,14 @@ last_modified_at: 2026-12-17
 2026-12-15
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BODlHLS1wS0kwYjZZcE03Tnhaem1VeUdqQXdyRWgwV2pkWmxicWZDcktVTjFOdFhldl9zWmY5NTh2ay1rdHl1MkZEaDVBemc?oc=5)
+
+---
+
+### [제이블랙♥마리, 코로나로 3년간 무대 잃었다.."우울증·공황장애 겪어"[동상이몽2][★밤TV]](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
+
+2026-12-15
+
+출처: [스타뉴스](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
 
 ---
 

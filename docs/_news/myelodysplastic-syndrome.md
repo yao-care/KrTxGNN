@@ -3,9 +3,9 @@ layout: default
 title: "골수형성이상증후군 (myelodysplastic syndrome) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골수형성이상증후군 (myelodysplastic syndrome) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 5개."
+description: "골수형성이상증후군 (myelodysplastic syndrome) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 5개."
 permalink: /news/myelodysplastic-syndrome/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # 골수형성이상증후군 (myelodysplastic syndrome) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="골수형성이상증후군 (myelodysplastic syndrome) 관련 뉴스는 무엇인가요?">
-<strong>골수형성이상증후군 (myelodysplastic syndrome)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 5개입니다.
+<strong>골수형성이상증후군 (myelodysplastic syndrome)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HTzZjVVREV09lR282QnB2YTRrWEUzZkFFYm5tN0JfVjg1NkNoVmVMMkhDZmtSUUM4ZkZwaWt0NUdzMEZEQ1U2QmdXRQ?oc=5)
+
+2026-12-15
+
+출처: [GeekNews](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HTzZjVVREV09lR282QnB2YTRrWEUzZkFFYm5tN0JfVjg1NkNoVmVMMkhDZmtSUUM4ZkZwaWt0NUdzMEZEQ1U2QmdXRQ?oc=5)
+
+---
 
 ### [BMS, 美 할리아 2.6조원에 인수…저위험 골수형성이상증후군 후보약 확보](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TQzBEckpLWWVfTzlvNUJRYkhyaXZ6YXVaTlRIeGZOLTdoMUNLRERKYzh3X2JRbERTLW9xdGdSSU1qVUtuUjZ5ZlNqdC1YNm5DLWhGajNjajFLUC0xc3BxTUFrOW93eWY1MFFEVdIBcEFVX3lxTFBVVm01MzhhME5NZ0Rsd3FzaDRKTm0ybUQ3ZmZqamhtckR6U19PQ2pEbW10Rk1JeDV3M180MGVZdnNOT2dIWl9JVi1hR3hiUnhpVzUwQVF6LWh4YzlReVVObVdFMFRpSUo0M1QxUkdYTFE?oc=5)
 

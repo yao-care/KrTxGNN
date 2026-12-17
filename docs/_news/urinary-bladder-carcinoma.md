@@ -3,7 +3,7 @@ layout: default
 title: "방광암 (urinary bladder carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 2개."
+description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 2개."
 permalink: /news/urinary-bladder-carcinoma/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="방광암 (urinary bladder carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 2개입니다.
+<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
 
 ### [[美특징주]모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과](https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDVsZFVTdjY1RjA1QVNtZU9FNkhCcVRHMWsxc08wZGJTTldXckJ4UFktay00SVNZeVViOXBRYnJjOHd4WUJraFZ4ODJPZzI2QTNOWEpNSklwcnVqY1h2TFVJWXBTR1VLSXZwZDdhNzNGenAyVWhmS3RJX0xGeHlQQg?oc=5)
 
@@ -53,6 +53,14 @@ last_modified_at: 2026-12-17
 2026-12-17
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcmFwMXItekJvV2pmbWs3Q05leGIyQmNrc2o0YnR3cVpDVlF4RXJwUGhyOEdmaDcyNlVWQWd5YjE3MjFoRzBFRzkybmtlVEk4VUFVUnF0WGlscGRwNFFnMnBjWnUwdzloVU80LU5IWlA?oc=5)
+
+---
+
+### [[의료/건강] 방광암](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VNHA3b0VuTU92MVJ6b0tHV0R3a19JbFNpSnpKYTVUNEpYd1hnRHRZeF9CUkVibTA4WE5HdEVwTmFGOTlVWXpmUUJON2xwZlN6akRTRV9KbWJQUnhaVGxCZ0JJSUJFOGtFMWR6Q9IBcEFVX3lxTE9lVHZHUGUyLV94YS1qTHhTMmhsSDNzWGlUQ1BSXzlGYkNLQWpQUFJhLTU1T3lxazh2XzdzaXJtSkVLalJZaDlUdmp0NHA4YVJoZ3h3UklSNnBpdUp2V1VRWGNDeGJPczA1cFVadTRURHo?oc=5)
+
+2026-12-14
+
+출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VNHA3b0VuTU92MVJ6b0tHV0R3a19JbFNpSnpKYTVUNEpYd1hnRHRZeF9CUkVibTA4WE5HdEVwTmFGOTlVWXpmUUJON2xwZlN6akRTRV9KbWJQUnhaVGxCZ0JJSUJFOGtFMWR6Q9IBcEFVX3lxTE9lVHZHUGUyLV94YS1qTHhTMmhsSDNzWGlUQ1BSXzlGYkNLQWpQUFJhLTU1T3lxazh2XzdzaXJtSkVLalJZaDlUdmp0NHA4YVJoZ3h3UklSNnBpdUp2V1VRWGNDeGJPczA1cFVadTRURHo?oc=5)
 
 ---
 

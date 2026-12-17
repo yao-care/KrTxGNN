@@ -262,6 +262,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [제이블랙♥마리, 코로나로 3년간 무대 잃었다.."우울증·공황장애 겪어"[동상이몽2][★밤TV]](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [스타뉴스](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
+
+---
+
 ### [옴니씨앤에스, VR 우울장애 디지털 치료기기 과제로 한국전파진흥협회장상 수상](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
 
 2026-12-14 <span class="news-indication-tag">우울장애</span>
@@ -289,6 +299,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+
+---
+
+### [약을 먹어도 그대로인 것 같다면? | 강박증 치료를 시작한 뒤에 ①](https://news.google.com/rss/articles/CBMic0FVX3lxTE9SWERBdzJ1SEZFeWZXQm1UbF9oLXdIWnhlU0tZV0ZfeDR4S2RHcTVjOUNGdTNwTXFDQ3h0bXJKa1Y5VnJNOHA5dGxRUkxrVGpSSnVVdFc5cEk5RjFfdUw4dVJjekFXS0UxcmpfeG9FZlpoWms?oc=5)
+
+2026-12-12 <span class="news-indication-tag">강박증</span>
+
+<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L4)</span>
+
+출처: [정신의학신문](https://news.google.com/rss/articles/CBMic0FVX3lxTE9SWERBdzJ1SEZFeWZXQm1UbF9oLXdIWnhlU0tZV0ZfeDR4S2RHcTVjOUNGdTNwTXFDQ3h0bXJKa1Y5VnJNOHA5dGxRUkxrVGpSSnVVdFc5cEk5RjFfdUw4dVJjekFXS0UxcmpfeG9FZlpoWms?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L4)</span>
 
 출처: [경기평화신문](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBaZE5lNElVd3YwUll0QnJQOTFxM3dQRkNYaUNiSzdxUHVrMVl4ZVF2cG80THlfaC1GSGVjTEtPQkhBblQ2cnFrVnBn?oc=5)
-
----
-
-### [군대 갈 사람 없어지자 “우울증 있어도 현역 가능성↑”…국방부 새 병역 기준에 ‘시끌’](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NEVvQm1zVHNQX3piRDFsZDNHamh3VGZfbS1ibDUwMTVrV2RIYXBETzhvY1I2dXNGQ09EXzdCV2xnQncyUlNvYWhLbG16d3hSUGfSAVNBVV95cUxOY25vZ05pbVZRVlRRM21iTVFHMlIyRGdQZHp4enVJTTR6TEtlZGgxdjh6aEdTZnF4VThadGZqbjYyME9iV2cyZTJ3cFJJQkhWclpfTQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NEVvQm1zVHNQX3piRDFsZDNHamh3VGZfbS1ibDUwMTVrV2RIYXBETzhvY1I2dXNGQ09EXzdCV2xnQncyUlNvYWhLbG16d3hSUGfSAVNBVV95cUxOY25vZ05pbVZRVlRRM21iTVFHMlIyRGdQZHp4enVJTTR6TEtlZGgxdjh6aEdTZnF4VThadGZqbjYyME9iV2cyZTJ3cFJJQkhWclpfTQ?oc=5)
-
----
-
-### [“샤워하고 귀찮다고 ‘이것’ 안 발랐다간”…뇌 건강에도 적신호? [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVzJvcHB2UVdTTDIwZTAtR2dGWHdJOVV6enNtM3VMRWpCaWx2SHcwSENXb1RLcGFQSGNkdHJrUVFjdllrU3NPc0hYdGRWcXcxcGfSAVNBVV95cUxNWmRKX2RhZDg4UHF5c0ZIeGM1TXFfUXBNcnZjLTd2aFdCaEY0R25WWHJYMWNlRC1EbmJjSnAtY192X3pPSjRXWWI0VjZKSEgxVWc0WQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVzJvcHB2UVdTTDIwZTAtR2dGWHdJOVV6enNtM3VMRWpCaWx2SHcwSENXb1RLcGFQSGNkdHJrUVFjdllrU3NPc0hYdGRWcXcxcGfSAVNBVV95cUxNWmRKX2RhZDg4UHF5c0ZIeGM1TXFfUXBNcnZjLTd2aFdCaEY0R25WWHJYMWNlRC1EbmJjSnAtY192X3pPSjRXWWI0VjZKSEgxVWc0WQ?oc=5)
 
 ---
 

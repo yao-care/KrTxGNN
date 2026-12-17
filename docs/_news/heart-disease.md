@@ -3,7 +3,7 @@ layout: default
 title: "심장질환 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심장질환 (heart disease) 관련 건강 뉴스. 뉴스 46건, 관련 의약품 4개."
+description: "심장질환 (heart disease) 관련 건강 뉴스. 뉴스 47건, 관련 의약품 4개."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="심장질환 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심장질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 관련 의약품은 4개입니다.
+<strong>심장질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (46건)
+## 관련 뉴스 (47건)
 
 ### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
 
@@ -48,6 +48,14 @@ last_modified_at: 2026-12-17
 2026-12-17
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9NTzBSOHFscDRxTk4wQlN2dVA4SVNLSWFwcDRJb09feWlmdVlMNS1BZDlGS2RFTGF5OG9kbXQwOWgwZw?oc=5)
+
+---
+
+### [심장병 증상 없었는데…목·다리 5분 검사로 위험 신호 포착](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSmNDRnlldkFwQk1PMXBWZE1hQmVXVl9ybHZ3WnNZX0ZIX05DcTRWMXgwbXUzZ3Z0WWVDUVE3VHlYbF9Ea0gyV2dSTXN6VnozdnZYaWRn?oc=5)
+
+2026-12-16
+
+출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSmNDRnlldkFwQk1PMXBWZE1hQmVXVl9ybHZ3WnNZX0ZIX05DcTRWMXgwbXUzZ3Z0WWVDUVE3VHlYbF9Ea0gyV2dSTXN6VnozdnZYaWRn?oc=5)
 
 ---
 

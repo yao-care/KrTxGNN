@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Chlorprothixene 관련 뉴스는 무엇인가요?">
-<strong>Chlorprothixene</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Chlorprothixene</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/chlorprothixene/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
 
 ### [임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
+
+---
+
+### [비만약 7종 비교했더니…두 복합제서 불안·우울·수면 이상 보고 두드러져](https://news.google.com/rss/articles/CBMiakFVX3lxTE41TUpaTEdDODlCZnJFRFRTdl9oZUFLSm1YRUQzTlBULWFsTjJURGtZbU5ndEJQWmw0LVU1ck1rdjNUUlJPRVBFQmE2S1RYaXU1LVZJakpaYk1QRF9PZGN4cXdUdU1PVTZLRXc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [뉴스더보이스헬스케어](https://news.google.com/rss/articles/CBMiakFVX3lxTE41TUpaTEdDODlCZnJFRFRTdl9oZUFLSm1YRUQzTlBULWFsTjJURGtZbU5ndEJQWmw0LVU1ck1rdjNUUlJPRVBFQmE2S1RYaXU1LVZJakpaYk1QRF9PZGN4cXdUdU1PVTZLRXc?oc=5)
 
 ---
 

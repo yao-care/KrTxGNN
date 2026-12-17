@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tiotropium 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/tiotropium/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Tiotropium 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Tiotropium 관련 뉴스는 무엇인가요?">
-<strong>Tiotropium</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Tiotropium</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/tiotropium/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [한림제약 천연물 COPD 치료제 ‘브론패스정’ 임상 3상 돌입… 성공 시 장기 처방 기반 확보](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aVmZ1TVRSeWZLWU9uQkdaNFMtOW4xeXItQVJpd1YzOVBjVXhLUWt6VUlmYTZuaWs0UmVndjVGMmN5QXp2cUs3R2RGbU5fcVUwX0NsTHVCY2R0ektqV1pnLU5id09RTG11RUp1WlFNMTdlVEZ2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
+
+출처: [헬스케어N](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aVmZ1TVRSeWZLWU9uQkdaNFMtOW4xeXItQVJpd1YzOVBjVXhLUWt6VUlmYTZuaWs0UmVndjVGMmN5QXp2cUs3R2RGbU5fcVUwX0NsTHVCY2R0ektqV1pnLU5id09RTG11RUp1WlFNMTdlVEZ2?oc=5)
+
+---
 
 ### [[기고] 천식·만성폐쇄성폐질환 환자의 겨울나기, 찬 공기와 호흡기 감염 주의해야](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcno2amRLVFJOaHBUc08xM1d0QUJ1cmlIOEItYURkYkYzeDJ1YmdKLVV3bWItZGp5MUVraU5zWXY0WlhrZWk4MVd1aU83WjZSaVZWbTdLVU1DODjSAVZBVV95cUxNRHdjTm5GNlZoZ0E1LW50bHdnTHpfRU9zQU1xR1kxSUZtZ1N4OWlDdE9nM1M3Y2xUTVprVnpSYW4tYUczVW02TXB6RTl4cmZGVDc4eGY0QQ?oc=5)
 

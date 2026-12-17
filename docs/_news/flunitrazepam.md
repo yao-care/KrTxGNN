@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Flunitrazepam 관련 뉴스는 무엇인가요?">
-<strong>Flunitrazepam</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Flunitrazepam</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (26건)
+## 관련 뉴스 (34건)
 
 ### [임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
 
@@ -49,6 +49,86 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
+
+---
+
+### [박종석 "우울·공황장애 환자, 자신 성장 벨류업"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5aMUVpYVo0MlpTc1FMREt4MnFfQjh1eWhrYVZlamZCTzBXanBFaFU4ckxLRXhGTS1zellfSEd0WElLdHFEajBwNkFKbDFfSGVzRnFpRXJvRGhFZW5IeW5fNktfNW5ub3VCdUE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [국회뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5aMUVpYVo0MlpTc1FMREt4MnFfQjh1eWhrYVZlamZCTzBXanBFaFU4ckxLRXhGTS1zellfSEd0WElLdHFEajBwNkFKbDFfSGVzRnFpRXJvRGhFZW5IeW5fNktfNW5ub3VCdUE?oc=5)
+
+---
+
+### [[인터뷰] "우울·공황장애 환자도"…'주식중독 클리닉' 박종석 정신과 의사](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MdDNaRDF4LU9TWmMwdGFKZTRZc0tQWjlkTXVUWDJwdmN4T1pCNWtRU3pqSDRpUlZPQ3RTZmI3akZJX3NueEh6WmMyRzhKMTJ0VXdDRU1nWjdNb2PSAWBBVV95cUxONFI4ZmFMMGxNbElreUtPVlFNbUpXUTRlOWRHYjZaVUl6Qm1BcFU3ZlVqbVZtVG9Jd1kteUtVbzBmR0xXWEFYcWZ0VVdYTzZkREJnaTNnQ2ZmNmRwaHlScXU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MdDNaRDF4LU9TWmMwdGFKZTRZc0tQWjlkTXVUWDJwdmN4T1pCNWtRU3pqSDRpUlZPQ3RTZmI3akZJX3NueEh6WmMyRzhKMTJ0VXdDRU1nWjdNb2PSAWBBVV95cUxONFI4ZmFMMGxNbElreUtPVlFNbUpXUTRlOWRHYjZaVUl6Qm1BcFU3ZlVqbVZtVG9Jd1kteUtVbzBmR0xXWEFYcWZ0VVdYTzZkREJnaTNnQ2ZmNmRwaHlScXU?oc=5)
+
+---
+
+### [제이블랙♥마리, 코로나로 3년간 무대 잃었다.."우울증·공황장애 겪어"[동상이몽2][★밤TV]](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [스타뉴스](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
+
+---
+
+### [육중완, 공황장애 7년 숨어 지내던 시절 고백... 세상밖으로 끌어내준 특별한 은인들 공개](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtN2NUSEFfbzlfUjJ3RjBfZXFwZ1FaM1hoZ2RsRkFBSTZ2ekNkc0VadEFjcmhkMXFoZ052aGZXbW1QbTM5VEpMT1RnQWZrZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [인사이트](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtN2NUSEFfbzlfUjJ3RjBfZXFwZ1FaM1hoZ2RsRkFBSTZ2ekNkc0VadEFjcmhkMXFoZ052aGZXbW1QbTM5VEpMT1RnQWZrZw?oc=5)
+
+---
+
+### [육중완 "7년간 공황장애로 잠적…김광규·윤택, 술 사준다고 매일 불러내 '은인'"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VnZVUG9STEFEQ1lfTUdRYnJWSndJazNfNnVYWXNEQk9hVjIwLTRJRl9MdHIxOEdZQWdRSGllejM3X2VseVNBUTFvNUhHdk1KRE1mbERKUFVRZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VnZVUG9STEFEQ1lfTUdRYnJWSndJazNfNnVYWXNEQk9hVjIwLTRJRl9MdHIxOEdZQWdRSGllejM3X2VseVNBUTFvNUhHdk1KRE1mbERKUFVRZw?oc=5)
+
+---
+
+### [육중완, 무급 노동→공황장애로 힘겨웠던 7년…”김광규·윤택이 끝까지 붙잡아” (‘말자쇼’)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kSGV3b2VhUWRFemE0TUl1WGlQNC1pcElHZFlWaGRSS1BJeEQyQ1ZuMnl6VlI4cnRQUVlRaXI4QWhqdTJCLTZMUHJzQmE3ckZpUVB0ZWstbDVuTFBXdV9lTmZqVdIBaEFVX3lxTE5ISVZQdUZvMlEtdTNLdzYxakQtMWtYUERTRzlXR0N2UjJkYnQ0YlpPU0NwMEhWM05vbkQyVXRUQkpuU24wNzlVaHRud2ZaSXFhZzQ3QXh4Vnh3RFBiX25DWE90X244V2hE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kSGV3b2VhUWRFemE0TUl1WGlQNC1pcElHZFlWaGRSS1BJeEQyQ1ZuMnl6VlI4cnRQUVlRaXI4QWhqdTJCLTZMUHJzQmE3ckZpUVB0ZWstbDVuTFBXdV9lTmZqVdIBaEFVX3lxTE5ISVZQdUZvMlEtdTNLdzYxakQtMWtYUERTRzlXR0N2UjJkYnQ0YlpPU0NwMEhWM05vbkQyVXRUQkpuU24wNzlVaHRud2ZaSXFhZzQ3QXh4Vnh3RFBiX25DWE90X244V2hE?oc=5)
+
+---
+
+### [육중완, 공황장애로 힘들었던 7년과 김광규 윤택 향한 감사](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ba0VsbUtkbmNYUndMRW5OV2FKb1ZqekxQWFk0RWtGNC1SUDFoejd3U3JoZWF2NWpiNU5MME9KRVkzbFg2MGdvRHZZM08tenFhb0ROMjVScGs2aHcteTJnaFRVZGdKOXZac01aajg5S0F6QQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [톱스타뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ba0VsbUtkbmNYUndMRW5OV2FKb1ZqekxQWFk0RWtGNC1SUDFoejd3U3JoZWF2NWpiNU5MME9KRVkzbFg2MGdvRHZZM08tenFhb0ROMjVScGs2aHcteTJnaFRVZGdKOXZac01aajg5S0F6QQ?oc=5)
+
+---
+
+### [비만약 7종 비교했더니…두 복합제서 불안·우울·수면 이상 보고 두드러져](https://news.google.com/rss/articles/CBMiakFVX3lxTE41TUpaTEdDODlCZnJFRFRTdl9oZUFLSm1YRUQzTlBULWFsTjJURGtZbU5ndEJQWmw0LVU1ck1rdjNUUlJPRVBFQmE2S1RYaXU1LVZJakpaYk1QRF9PZGN4cXdUdU1PVTZLRXc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [뉴스더보이스헬스케어](https://news.google.com/rss/articles/CBMiakFVX3lxTE41TUpaTEdDODlCZnJFRFRTdl9oZUFLSm1YRUQzTlBULWFsTjJURGtZbU5ndEJQWmw0LVU1ck1rdjNUUlJPRVBFQmE2S1RYaXU1LVZJakpaYk1QRF9PZGN4cXdUdU1PVTZLRXc?oc=5)
 
 ---
 

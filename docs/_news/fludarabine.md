@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fludarabine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Fludarabine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Fludarabine 관련 뉴스는 무엇인가요?">
-<strong>Fludarabine</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Fludarabine</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (26건)
+
+### [Tempest, 다발성 골수종 CAR-T 임상서 평가 가능 환자 전원 반응 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heno5NDA1ZjIxck1jTTNadnF6MDRNakJyTWo2aW40WFRrWDZwbEl1YlJOZ21tV1AzSWhWWGx5R1ZPQk9tRzdJTHdEMTNyUjlFalA2anMwaEJJQkhrclZTZW81Tl94MnlUNDI0cTQ2bDY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">다발성 골수종</span>
+
+<span class="news-basis">연결 근거: “다발성 골수종” → 예측 적응증 ‘형질세포 골수종 (plasma cell myeloma)’ (L5)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heno5NDA1ZjIxck1jTTNadnF6MDRNakJyTWo2aW40WFRrWDZwbEl1YlJOZ21tV1AzSWhWWGx5R1ZPQk9tRzdJTHdEMTNyUjlFalA2anMwaEJJQkhrclZTZW81Tl94MnlUNDI0cTQ2bDY?oc=5)
+
+---
+
+### [고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HTzZjVVREV09lR282QnB2YTRrWEUzZkFFYm5tN0JfVjg1NkNoVmVMMkhDZmtSUUM4ZkZwaWt0NUdzMEZEQ1U2QmdXRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">골수형성이상증후군</span>
+
+<span class="news-basis">연결 근거: “골수형성이상증후군” → 예측 적응증 ‘골수이형성증후군 (myelodysplastic syndrome)’ (L2)</span>
+
+출처: [GeekNews](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HTzZjVVREV09lR282QnB2YTRrWEUzZkFFYm5tN0JfVjg1NkNoVmVMMkhDZmtSUUM4ZkZwaWt0NUdzMEZEQ1U2QmdXRQ?oc=5)
+
+---
 
 ### [다발골수종 치료제 3종에 ‘다라투무맙’ 추가했더니…질병 진행·사망 위험 65% 감소](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WGNuSXN4bUo5T3ZFeENVcnppZWk3c2tkckxZbWlwUnpGMTcyNW5ETk92SnpmVkZYRXVPSm5xTmxQRHN0dzBJSjJsY1FLd3ZvX0Rvd3VJTjVXaFNvMWFPTG9meDlXS1k?oc=5)
 

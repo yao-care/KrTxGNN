@@ -3,9 +3,9 @@ layout: default
 title: "공황장애 (anxiety disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공황장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 4개."
+description: "공황장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 4개."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # 공황장애 (anxiety disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="공황장애 (anxiety disorder) 관련 뉴스는 무엇인가요?">
-<strong>공황장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 4개입니다.
+<strong>공황장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,63 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (13건)
+
+### [박종석 "우울·공황장애 환자, 자신 성장 벨류업"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5aMUVpYVo0MlpTc1FMREt4MnFfQjh1eWhrYVZlamZCTzBXanBFaFU4ckxLRXhGTS1zellfSEd0WElLdHFEajBwNkFKbDFfSGVzRnFpRXJvRGhFZW5IeW5fNktfNW5ub3VCdUE?oc=5)
+
+2026-12-15
+
+출처: [국회뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5aMUVpYVo0MlpTc1FMREt4MnFfQjh1eWhrYVZlamZCTzBXanBFaFU4ckxLRXhGTS1zellfSEd0WElLdHFEajBwNkFKbDFfSGVzRnFpRXJvRGhFZW5IeW5fNktfNW5ub3VCdUE?oc=5)
+
+---
+
+### [[인터뷰] "우울·공황장애 환자도"…'주식중독 클리닉' 박종석 정신과 의사](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MdDNaRDF4LU9TWmMwdGFKZTRZc0tQWjlkTXVUWDJwdmN4T1pCNWtRU3pqSDRpUlZPQ3RTZmI3akZJX3NueEh6WmMyRzhKMTJ0VXdDRU1nWjdNb2PSAWBBVV95cUxONFI4ZmFMMGxNbElreUtPVlFNbUpXUTRlOWRHYjZaVUl6Qm1BcFU3ZlVqbVZtVG9Jd1kteUtVbzBmR0xXWEFYcWZ0VVdYTzZkREJnaTNnQ2ZmNmRwaHlScXU?oc=5)
+
+2026-12-15
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MdDNaRDF4LU9TWmMwdGFKZTRZc0tQWjlkTXVUWDJwdmN4T1pCNWtRU3pqSDRpUlZPQ3RTZmI3akZJX3NueEh6WmMyRzhKMTJ0VXdDRU1nWjdNb2PSAWBBVV95cUxONFI4ZmFMMGxNbElreUtPVlFNbUpXUTRlOWRHYjZaVUl6Qm1BcFU3ZlVqbVZtVG9Jd1kteUtVbzBmR0xXWEFYcWZ0VVdYTzZkREJnaTNnQ2ZmNmRwaHlScXU?oc=5)
+
+---
+
+### [제이블랙♥마리, 코로나로 3년간 무대 잃었다.."우울증·공황장애 겪어"[동상이몽2][★밤TV]](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
+
+2026-12-15
+
+출처: [스타뉴스](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
+
+---
+
+### [육중완, 공황장애 7년 숨어 지내던 시절 고백... 세상밖으로 끌어내준 특별한 은인들 공개](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtN2NUSEFfbzlfUjJ3RjBfZXFwZ1FaM1hoZ2RsRkFBSTZ2ekNkc0VadEFjcmhkMXFoZ052aGZXbW1QbTM5VEpMT1RnQWZrZw?oc=5)
+
+2026-12-15
+
+출처: [인사이트](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtN2NUSEFfbzlfUjJ3RjBfZXFwZ1FaM1hoZ2RsRkFBSTZ2ekNkc0VadEFjcmhkMXFoZ052aGZXbW1QbTM5VEpMT1RnQWZrZw?oc=5)
+
+---
+
+### [육중완 "7년간 공황장애로 잠적…김광규·윤택, 술 사준다고 매일 불러내 '은인'"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VnZVUG9STEFEQ1lfTUdRYnJWSndJazNfNnVYWXNEQk9hVjIwLTRJRl9MdHIxOEdZQWdRSGllejM3X2VseVNBUTFvNUhHdk1KRE1mbERKUFVRZw?oc=5)
+
+2026-12-15
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VnZVUG9STEFEQ1lfTUdRYnJWSndJazNfNnVYWXNEQk9hVjIwLTRJRl9MdHIxOEdZQWdRSGllejM3X2VseVNBUTFvNUhHdk1KRE1mbERKUFVRZw?oc=5)
+
+---
+
+### [육중완, 무급 노동→공황장애로 힘겨웠던 7년…”김광규·윤택이 끝까지 붙잡아” (‘말자쇼’)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kSGV3b2VhUWRFemE0TUl1WGlQNC1pcElHZFlWaGRSS1BJeEQyQ1ZuMnl6VlI4cnRQUVlRaXI4QWhqdTJCLTZMUHJzQmE3ckZpUVB0ZWstbDVuTFBXdV9lTmZqVdIBaEFVX3lxTE5ISVZQdUZvMlEtdTNLdzYxakQtMWtYUERTRzlXR0N2UjJkYnQ0YlpPU0NwMEhWM05vbkQyVXRUQkpuU24wNzlVaHRud2ZaSXFhZzQ3QXh4Vnh3RFBiX25DWE90X244V2hE?oc=5)
+
+2026-12-15
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kSGV3b2VhUWRFemE0TUl1WGlQNC1pcElHZFlWaGRSS1BJeEQyQ1ZuMnl6VlI4cnRQUVlRaXI4QWhqdTJCLTZMUHJzQmE3ckZpUVB0ZWstbDVuTFBXdV9lTmZqVdIBaEFVX3lxTE5ISVZQdUZvMlEtdTNLdzYxakQtMWtYUERTRzlXR0N2UjJkYnQ0YlpPU0NwMEhWM05vbkQyVXRUQkpuU24wNzlVaHRud2ZaSXFhZzQ3QXh4Vnh3RFBiX25DWE90X244V2hE?oc=5)
+
+---
+
+### [육중완, 공황장애로 힘들었던 7년과 김광규 윤택 향한 감사](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ba0VsbUtkbmNYUndMRW5OV2FKb1ZqekxQWFk0RWtGNC1SUDFoejd3U3JoZWF2NWpiNU5MME9KRVkzbFg2MGdvRHZZM08tenFhb0ROMjVScGs2aHcteTJnaFRVZGdKOXZac01aajg5S0F6QQ?oc=5)
+
+2026-12-15
+
+출처: [톱스타뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ba0VsbUtkbmNYUndMRW5OV2FKb1ZqekxQWFk0RWtGNC1SUDFoejd3U3JoZWF2NWpiNU5MME9KRVkzbFg2MGdvRHZZM08tenFhb0ROMjVScGs2aHcteTJnaFRVZGdKOXZac01aajg5S0F6QQ?oc=5)
+
+---
 
 ### [잠 못 드는 밤, 이유 없이 뛰는 심장…공황장애·자율신경실조증 의심된다면?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EbkxXY0lvdVVJMjJ1ZW1oOXZPMUE1UVRyU3dtT18zU2pocUxhZW5IRmxMdk5CcVlaQlU4TWNLcjkzaGJQUXJDeWJGQ09qYy1jeHBDeDFYTW9PcHRmdV9TcUZCVWxKeWNmZmgxMg?oc=5)
 

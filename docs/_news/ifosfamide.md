@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ifosfamide 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Ifosfamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Ifosfamide 관련 뉴스는 무엇인가요?">
-<strong>Ifosfamide</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ifosfamide</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/ifosfamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
 
 ### [고등급 장액성 난소암 환자 295명 중 285명서 종양 유전체 분석 성공](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYUV4MjlWRXBDTU1BeWJKZi1SVUs1NUlJZ3FOdXlfdWVYdmkxWjJmLTNibnJMNHBXN0xpbEl6WGF3TXNuaUFuTFpkRTFBYzN2Mlp6SnU2R0Q3VVd1azZBQWpyVzc3RDA5Z05rTw?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYUV4MjlWRXBDTU1BeWJKZi1SVUs1NUlJZ3FOdXlfdWVYdmkxWjJmLTNibnJMNHBXN0xpbEl6WGF3TXNuaUFuTFpkRTFBYzN2Mlp6SnU2R0Q3VVd1azZBQWpyVzc3RDA5Z05rTw?oc=5)
+
+---
+
+### [고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HTzZjVVREV09lR282QnB2YTRrWEUzZkFFYm5tN0JfVjg1NkNoVmVMMkhDZmtSUUM4ZkZwaWt0NUdzMEZEQ1U2QmdXRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">골수형성이상증후군</span>
+
+<span class="news-basis">연결 근거: “골수형성이상증후군” → 예측 적응증 ‘골수이형성증후군 (myelodysplastic syndrome)’ (L5)</span>
+
+출처: [GeekNews](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HTzZjVVREV09lR282QnB2YTRrWEUzZkFFYm5tN0JfVjg1NkNoVmVMMkhDZmtSUUM4ZkZwaWt0NUdzMEZEQ1U2QmdXRQ?oc=5)
 
 ---
 

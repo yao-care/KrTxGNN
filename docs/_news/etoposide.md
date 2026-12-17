@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Etoposide 관련 뉴스는 무엇인가요?">
-<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
 
 ### [[美특징주]모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과](https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDVsZFVTdjY1RjA1QVNtZU9FNkhCcVRHMWsxc08wZGJTTldXckJ4UFktay00SVNZeVViOXBRYnJjOHd4WUJraFZ4ODJPZzI2QTNOWEpNSklwcnVqY1h2TFVJWXBTR1VLSXZwZDdhNzNGenAyVWhmS3RJX0xGeHlQQg?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcmFwMXItekJvV2pmbWs3Q05leGIyQmNrc2o0YnR3cVpDVlF4RXJwUGhyOEdmaDcyNlVWQWd5YjE3MjFoRzBFRzkybmtlVEk4VUFVUnF0WGlscGRwNFFnMnBjWnUwdzloVU80LU5IWlA?oc=5)
+
+---
+
+### [[의료/건강] 방광암](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VNHA3b0VuTU92MVJ6b0tHV0R3a19JbFNpSnpKYTVUNEpYd1hnRHRZeF9CUkVibTA4WE5HdEVwTmFGOTlVWXpmUUJON2xwZlN6akRTRV9KbWJQUnhaVGxCZ0JJSUJFOGtFMWR6Q9IBcEFVX3lxTE9lVHZHUGUyLV94YS1qTHhTMmhsSDNzWGlUQ1BSXzlGYkNLQWpQUFJhLTU1T3lxazh2XzdzaXJtSkVLalJZaDlUdmp0NHA4YVJoZ3h3UklSNnBpdUp2V1VRWGNDeGJPczA1cFVadTRURHo?oc=5)
+
+2026-12-14 <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VNHA3b0VuTU92MVJ6b0tHV0R3a19JbFNpSnpKYTVUNEpYd1hnRHRZeF9CUkVibTA4WE5HdEVwTmFGOTlVWXpmUUJON2xwZlN6akRTRV9KbWJQUnhaVGxCZ0JJSUJFOGtFMWR6Q9IBcEFVX3lxTE9lVHZHUGUyLV94YS1qTHhTMmhsSDNzWGlUQ1BSXzlGYkNLQWpQUFJhLTU1T3lxazh2XzdzaXJtSkVLalJZaDlUdmp0NHA4YVJoZ3h3UklSNnBpdUp2V1VRWGNDeGJPczA1cFVadTRURHo?oc=5)
 
 ---
 

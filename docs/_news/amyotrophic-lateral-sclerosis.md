@@ -1,0 +1,90 @@
+---
+layout: default
+title: "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "루게릭병 (amyotrophic lateral sclerosis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 6개."
+permalink: /news/amyotrophic-lateral-sclerosis/
+last_modified_at: 2026-12-17
+---
+
+# 루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스는 무엇인가요?">
+<strong>루게릭병 (amyotrophic lateral sclerosis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 6개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 ‘루게릭병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+</div>
+
+<div class="related-drugs-card">
+<strong>예측 적응증이 이 질환과 관련된 의약품</strong>
+<p>다음 의약품의 AI 예측 적응증에 이 질환이 포함됩니다. 예측은 임상적으로 검증되지 않았습니다:</p>
+<ul>
+<li><a href="{{ '/drugs/avatrombopag/' | relative_url }}">Avatrombopag</a></li>
+<li><a href="{{ '/drugs/cabozantinib/' | relative_url }}">Cabozantinib</a></li>
+<li><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Erdafitinib</a></li>
+<li><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">Lurbinectedin</a></li>
+<li><a href="{{ '/drugs/pemigatinib/' | relative_url }}">Pemigatinib</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>기존 적응증에 이 질환이 언급된 의약품</strong>
+<p>다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:</p>
+<ul>
+<li><a href="{{ '/drugs/riluzole/' | relative_url }}">Riluzole</a></li>
+</ul>
+</div>
+
+## 관련 뉴스 (5건)
+
+### [혈액 속 RNA에 루게릭병 진행 속도 단서…환자 226명서 확인](https://news.google.com/rss/articles/CBMibEFVX3lxTE92YUk0ZlpYS09SZ3ZFcjJ2TnBkVFBqYkh0a2VxY3YtVzgxdFZmMnkyZnlnWWxmN2tKeDBMUG55VndHWU03bzljSTJ2QV9GZFhENDdWc0lBTzJJM1VCcDYzb3RELW9ZcHg2ZlcwVg?oc=5)
+
+2026-12-16
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE92YUk0ZlpYS09SZ3ZFcjJ2TnBkVFBqYkh0a2VxY3YtVzgxdFZmMnkyZnlnWWxmN2tKeDBMUG55VndHWU03bzljSTJ2QV9GZFhENDdWc0lBTzJJM1VCcDYzb3RELW9ZcHg2ZlcwVg?oc=5)
+
+---
+
+### ["5번 퇴짜" 사비 6,000달러 들여 원정 진료 후 루게릭병 판정 - 밴쿠버 중앙일보](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcXYySm1NQ1JRamNPdmQzMXNpMlJ4dXFKbEhsdUJvQ3YzdG5YNS14ZE9rRkZtQjhWWEdUYXA1czVuY1c3ZkpULTlJWV9hdTVYUV9TMnlMRUswZ2FtaWhLNGxQZFhXdzBkLXNzbFpVNkxSdURpZ3ozaVg5ZkpxQllpVTRlRDI?oc=5)
+
+2026-12-16
+
+출처: [밴쿠버 중앙일보](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcXYySm1NQ1JRamNPdmQzMXNpMlJ4dXFKbEhsdUJvQ3YzdG5YNS14ZE9rRkZtQjhWWEdUYXA1czVuY1c3ZkpULTlJWV9hdTVYUV9TMnlMRUswZ2FtaWhLNGxQZFhXdzBkLXNzbFpVNkxSdURpZ3ozaVg5ZkpxQllpVTRlRDI?oc=5)
+
+---
+
+### [코야 테라퓨틱스 루게릭병(ALS) 신약 ‘COYA 302’, 2/3상 ALSTARS 첫 환자군 48주 투약 완료 및 공개 연장(OLE) 개시](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TWlZYXzVHa2JOWHRBZFRJZVNFdTVkX25Lc2RsVEtaWC13ZndsQU1hTTZNOFlma0wzQzl2SEoxT2E5ZlN1c0s2ZEhPamE2RTBpQXBjc3g3OGRHR3lYQURvLTAxOTRncHM?oc=5)
+
+2026-12-14
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TWlZYXzVHa2JOWHRBZFRJZVNFdTVkX25Lc2RsVEtaWC13ZndsQU1hTTZNOFlma0wzQzl2SEoxT2E5ZlN1c0s2ZEhPamE2RTBpQXBjc3g3OGRHR3lYQURvLTAxOTRncHM?oc=5)
+
+---
+
+### [루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
+
+2026-12-13
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
+
+---
+
+### [루게릭병 치료제와 RNA 기술의 만남… 실렉시온-뉴로센스, ‘난공불락’ 교모세포종 정복 나서](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nZFNmN29RNG1ralA1d3JMOUI5VlNYX1VmYUo2S0k5Z01HUEF2Vm5xWEFnODF3SFd6OXdwRm1Wcy1aSUM1ZTdlbVJfVjhtendpR21yZDI2Z2NlbjQ2TGxsNExJWjBEZVk?oc=5)
+
+2026-12-11
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nZFNmN29RNG1ralA1d3JMOUI5VlNYX1VmYUo2S0k5Z01HUEF2Vm5xWEFnODF3SFd6OXdwRm1Wcy1aSUM1ZTdlbVJfVjhtendpR21yZDI2Z2NlbjQ2TGxsNExJWjBEZVk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>

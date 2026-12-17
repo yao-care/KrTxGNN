@@ -3,9 +3,9 @@ layout: default
 title: "공포증 (phobic disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 1개."
+description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 1개."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # 공포증 (phobic disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="공포증 (phobic disorder) 관련 뉴스는 무엇인가요?">
-<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 1개입니다.
+<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [자폐 아동 40%가 겪는 ‘특정공포증’…3세부터 뇌 구조 차이 나타나](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KMHhvVEFNNi1ESExYY3pSSmRINnhhZXRxZmdCemhUZnJ2eEZFd2RZVW5GOFNwMWt6XzNma2lKM0hTYzN4WG84Vl9qWmRTTFhrLVZ1LUN6N1lza3IwRFRKU3I2MVpsbzFPMHk3dQ?oc=5)
+
+2026-12-15
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KMHhvVEFNNi1ESExYY3pSSmRINnhhZXRxZmdCemhUZnJ2eEZFd2RZVW5GOFNwMWt6XzNma2lKM0hTYzN4WG84Vl9qWmRTTFhrLVZ1LUN6N1lza3IwRFRKU3I2MVpsbzFPMHk3dQ?oc=5)
+
+---
 
 ### [김우빈, 배우 생활 어떻게 했나 "주목 공포증 있어…촬영 중 보지 말아달라고" (혤's club)](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZTFRIaGk5Q3FhbF92RFg5c1NYbzVFYzlIc3NhQ3FMQlZkd2FuSUE1X0daVzhucVNnVEM2TmdaNC1jYWJJZEFSY01Ob1lzYmxpb0ZaNQ?oc=5)
 
@@ -45,6 +53,14 @@ last_modified_at: 2026-12-13
 2026-12-12
 
 출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5QkYzTFVPekZvNU1ReXo2NTEzVXZuZWh1QXN2RFBmclVmZTg2X2hVMUxnN1dodjNfT2ZmZDRfWDZoNHFjQ2FnYmlibFBnczdOVnlHZnJiX1JCeGpKellxbUpXd05UaEpl?oc=5)
+
+---
+
+### [“저 좀 보지 말아주세요”…김우빈·이종석도 고백한 ‘주목 공포증’](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5)
+
+2026-12-12
+
+출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5)
 
 ---
 
@@ -64,14 +80,6 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [“저 좀 보지 말아주세요”…김우빈·이종석도 고백한 ‘주목 공포증’](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5)
-
-2026-12-11
-
-출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zOWo4eXJLekt6V3dXVC1fdDByOTJiSWR1Vm5IWFZWTy1vRFJIRmRKZFJWZ2xoZDkyWFZkd2xRZ3FvM1dYLVdWRmxJZnU0OXRReDdiUHNn?oc=5) · [헤럴드경제 미주판](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIc2hQT2VCTXBYLVdNSVlpOEliVEoydnRmdnpzajZwWlAtX0sydTNQYXk5TkRuN1hkeFRxZVJUelJBRzZxN3NtTVlTV0tXN2N6OElXaXB0SVdCdw?oc=5)
-
----
-
 ### ['주목 공포증' 있다는 김우빈, 팬미팅은 해도 시구는 "불가능하다"](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HbG5wVnFnTGFGVDQ2YkZra3k4UFh4U1BfRG1wY1phRDg0dE1raGFTNG5LbmM0d1ViUDBYWGJqMS1TdzgwdnExR2pCNW5hamtqWTg0?oc=5)
 
 2026-12-11
@@ -84,7 +92,7 @@ last_modified_at: 2026-12-13
 
 2026-12-11
 
-출처: [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01QlF5a1Vxd2lsZDFkWVV2N3ZOQm16MEVmTzdIeE1jMlpOYTBlZjhFSlowcFpMam5XZGJVQ29WX05kMTR4RXllR2h3SUdLS2RPdjB3?oc=5) · [Chosunbiz](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUdzd0VUZ0U5MmNLcnZNVTdONHhnMTgxSFZoR0trUGdQZ3Zfb2ljRDBDRExtWkdmRkFrZk1veXY0RE93QnRndzRGU213ckxjWlRPdzBBcnNxb3FvdEVWMHY1T2l6VTRnSDgwNkhsR1NCWUMxYVRrTFVOa2h0UF9zdFl3dG41M1R5bW5kMmM0SFZSMFZrbVZ0SDNWTU9FU21VTjRsa0YzZ9IBpwFBVV95cUxOYUdzd0VUZ0U5MmNLcnZNVTdONHhnMTgxSFZoR0trUGdQZ3Zfb2ljRDBDRExtWkdmRkFrZk1veXY0RE93QnRndzRGU213ckxjWlRPdzBBcnNxb3FvdEVWMHY1T2l6VTRnSDgwNkhsR1NCWUMxYVRrTFVOa2h0UF9zdFl3dG41M1R5bW5kMmM0SFZSMFZrbVZ0SDNWTU9FU21VTjRsa0YzZw?oc=5)
+출처: [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01QlF5a1Vxd2lsZDFkWVV2N3ZOQm16MEVmTzdIeE1jMlpOYTBlZjhFSlowcFpMam5XZGJVQ29WX05kMTR4RXllR2h3SUdLS2RPdjB3?oc=5)
 
 ---
 

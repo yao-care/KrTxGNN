@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 37건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 41건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (37건)
+## 관련 뉴스 (41건)
+
+### [발달로 인한 관절통인 줄 알았는데, 검진 결과 혈액암 진단](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEctbmNLZDk5TkJlaGVEWjd2QWRDbnpxN3h6UVkzeWdWUHFOeXk3T01zRktBTGo0TEZ1VDlaZ05XdXBuREVMR3pDVXBvOEc3ZzkyUDNyY2E0dXBfNE1yNDBYY2xNcWNNRFRPQ25OaEx0TUVCU2NHd3hKTXVhYVY5c3VvZEc5bFhDOWJmOFhkd08yWVJzS1d0VXhaUDNTQlVPRUlNQVBfbDg3Yk11ZHBfMQ?oc=5)
+
+2026-12-16
+
+출처: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEctbmNLZDk5TkJlaGVEWjd2QWRDbnpxN3h6UVkzeWdWUHFOeXk3T01zRktBTGo0TEZ1VDlaZ05XdXBuREVMR3pDVXBvOEc3ZzkyUDNyY2E0dXBfNE1yNDBYY2xNcWNNRFRPQ25OaEx0TUVCU2NHd3hKTXVhYVY5c3VvZEc5bFhDOWJmOFhkd08yWVJzS1d0VXhaUDNTQlVPRUlNQVBfbDg3Yk11ZHBfMQ?oc=5)
+
+---
 
 ### [코로나19 백신 맞으면, 혈액암 위험 높아진다?!](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUnY0eko4SklIOER2a0FQYUhCR3pBMVR1d0hfSjBiRUZfSHU2a0JxNFZqZUFzRmxoeW91U0dLTmZVeVlNYkVYZDIyZEhRR2tiaWM4SlZ2YlpKZncxVWxBT051UDV4Mk85YllLWlItOFNsRGRlaWIxSnoxU19PRU0?oc=5)
 
@@ -80,6 +88,14 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [‘고엽제 노출’ 베트남전 참전용사, 혈액암 걸릴 위험 높다](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtdlNmQzBORHRieHJtMmwxbFlNNldTMmJ0OFZsZnRBdjRrOWt1VnE4Rm1TamtOQzNXSVdXZkU5Rjd2bjBlRnN3aTFZRHh6WDhWaXpKdFdEcEw?oc=5)
+
+2026-12-14
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtdlNmQzBORHRieHJtMmwxbFlNNldTMmJ0OFZsZnRBdjRrOWt1VnE4Rm1TamtOQzNXSVdXZkU5Rjd2bjBlRnN3aTFZRHh6WDhWaXpKdFdEcEw?oc=5)
+
+---
+
 ### [‘대규모 가스누출’ 포터랜치, 혈액암 75건 초과 발생 추정](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQZXctQ0VzV0NaeXdHUG5FT0ZxYUtCQTFEM1lCUXF5WVhDY2U4X1dCLXBtWGRiVTlycVMtcllBMlc4RzBqbVJVeFhaV2xxT0FNWjJLNGN0Zzk?oc=5)
 
 2026-12-14
@@ -93,6 +109,22 @@ last_modified_at: 2026-12-16
 2026-12-14
 
 출처: [한국면세뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE91ZDFtT3JONHlhcTlPOFRXMl9sbG9mUGN3emhHem5zZmd3NVpwYmNjNXk1RFhEZVdCS0MzeDY3NHg5dTZGbjllQ0IzQjNQTmFqS2dhd1ZqaTl5LTNpS3dPczZUYzQzclp3Wnc?oc=5)
+
+---
+
+### [[건강포커스] "베트남전 고엽제 노출 美군인, 혈액암 발생 가능성 30% 높아"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BWG5tLVFfRzI5bkM1YmZLYUdubzdvNlZ6NVhhTFROWUtnZFlsMWdYZVQyQ1Qwb2R1ck9mT1l5aVhCbHhfY0prTWV6Z0ZvdFBodGJNODNPdWNkRFXSAWBBVV95cUxPOTEyMWg5LXU0Wl92Nm45NXczWDRBWFlWN3Q2SWlfbGpnME1EMk1BY1daWWlqOGVERW1vNmNDSTQwZkNjaXVMYUhwZUZtRUluc3pKbG1idVFYSkh5MzM0OFY?oc=5)
+
+2026-12-13
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BWG5tLVFfRzI5bkM1YmZLYUdubzdvNlZ6NVhhTFROWUtnZFlsMWdYZVQyQ1Qwb2R1ck9mT1l5aVhCbHhfY0prTWV6Z0ZvdFBodGJNODNPdWNkRFXSAWBBVV95cUxPOTEyMWg5LXU0Wl92Nm45NXczWDRBWFlWN3Q2SWlfbGpnME1EMk1BY1daWWlqOGVERW1vNmNDSTQwZkNjaXVMYUhwZUZtRUluc3pKbG1idVFYSkh5MzM0OFY?oc=5)
+
+---
+
+### [베트남전 고엽제 노출 미 참전용사, 혈액암 발병 위험 30% 높아 - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16SnhfVW5lMEVRM2lXRVlSVW0tTDNyUzVibEVoZVBrMDV4ZzR2M0FWaWR4ZWJFZUxEdGlZLW92cGFIS09PT2dBZEV4My1mbi00ZWpjSWdWYVQ4MkNFdTB2dmh5WWY?oc=5)
+
+2026-12-13
+
+출처: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16SnhfVW5lMEVRM2lXRVlSVW0tTDNyUzVibEVoZVBrMDV4ZzR2M0FWaWR4ZWJFZUxEdGlZLW92cGFIS09PT2dBZEV4My1mbi00ZWpjSWdWYVQ4MkNFdTB2dmh5WWY?oc=5)
 
 ---
 
