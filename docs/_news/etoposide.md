@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etoposide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/etoposide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Etoposide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Etoposide 관련 뉴스는 무엇인가요?">
-<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (13건)
+
+### [[美특징주]모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과](https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDVsZFVTdjY1RjA1QVNtZU9FNkhCcVRHMWsxc08wZGJTTldXckJ4UFktay00SVNZeVViOXBRYnJjOHd4WUJraFZ4ODJPZzI2QTNOWEpNSklwcnVqY1h2TFVJWXBTR1VLSXZwZDdhNzNGenAyVWhmS3RJX0xGeHlQQg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDVsZFVTdjY1RjA1QVNtZU9FNkhCcVRHMWsxc08wZGJTTldXckJ4UFktay00SVNZeVViOXBRYnJjOHd4WUJraFZ4ODJPZzI2QTNOWEpNSklwcnVqY1h2TFVJWXBTR1VLSXZwZDdhNzNGenAyVWhmS3RJX0xGeHlQQg?oc=5)
+
+---
+
+### [Merck·모더나, 방광암 임상에서 후속 개발 확대 기준 충족 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcmFwMXItekJvV2pmbWs3Q05leGIyQmNrc2o0YnR3cVpDVlF4RXJwUGhyOEdmaDcyNlVWQWd5YjE3MjFoRzBFRzkybmtlVEk4VUFVUnF0WGlscGRwNFFnMnBjWnUwdzloVU80LU5IWlA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcmFwMXItekJvV2pmbWs3Q05leGIyQmNrc2o0YnR3cVpDVlF4RXJwUGhyOEdmaDcyNlVWQWd5YjE3MjFoRzBFRzkybmtlVEk4VUFVUnF0WGlscGRwNFFnMnBjWnUwdzloVU80LU5IWlA?oc=5)
+
+---
 
 ### [[AI 남동이] 증상 없는 반려견 방광암, 소변으로 '7.8개월' 먼저 포착](https://news.google.com/rss/articles/CBMic0FVX3lxTE02SlYtV2c3eU5KdXRMMUxzYmJuN1V3WFgtUVhtamRxVm9yY2JKencxZlFkd0lzNXJDQjRJLURQTDZ5bkpWVUdxaHlVZ0pNWTI4ZVlsVktMYmlHQXhzUDZ2N2xyZUM2VWtET3ZOVHkwUDloWlXSAXNBVV95cUxNNkpWLVdnN3lOSnV0TDFMc2JibjdVd1hYLVFYbWpkcVZvcmNiSnp3MWZRZHdJczVyQ0I0SS1EUEw2eW5KVlVHcWh5VWdKTVkyOGVZbFZLTGJpR0F4c1A2djdscmVDNlVrRE92TlR5MFA5aFpV?oc=5)
 

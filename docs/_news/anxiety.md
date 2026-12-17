@@ -3,9 +3,9 @@ layout: default
 title: "불안 (anxiety) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 16개."
+description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 16개."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # 불안 (anxiety) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="불안 (anxiety) 관련 뉴스는 무엇인가요?">
-<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 16개입니다.
+<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
+
+2026-12-17
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
+
+---
 
 ### [불안은 ‘뇌’ 아닌 ‘심장’에서 비롯된다](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
 

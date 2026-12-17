@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "조울증 (bipolar disorder) 관련 뉴스"
+title: "양극성장애 (bipolar disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "조울증 (bipolar disorder) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 5개."
+description: "양극성장애 (bipolar disorder) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 5개."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# 조울증 (bipolar disorder) 관련 뉴스
+# 양극성장애 (bipolar disorder) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="조울증 (bipolar disorder) 관련 뉴스는 무엇인가요?">
-<strong>조울증 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 5개입니다.
+<p class="key-answer" data-question="양극성장애 (bipolar disorder) 관련 뉴스는 무엇인가요?">
+<strong>양극성장애 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘조울증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘양극성장애’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [“양극성장애·조현 증상 악화”→’향년 29세’ 추락사 비보…故 진데님, 벌써 1년 [RE:멤버]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRjhkMTc4RXI1V256MkhlNi1QSDREdDB2ZnlYZk5JUnpvM1F2LURrX1FuazFUN2NCcmYxWnZQcThfek5aMjdPVTlBb3RHSWJQd0FJSDRGUVBGU0swYUc1d0gxVdIBaEFVX3lxTE5fTXdwN2dqc28zMHlhbGhVaW5Pb0lIcFYwVXNuVUdfbGlWQVRGUUlKWnlyS3hkYkpxVE5IaWpkM3lkY1p1SUdBQmNCc0trQWFZb2ttM2hROTY0N2xYdmwxZWxmS3hSTXF3?oc=5)
+
+2026-12-16
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRjhkMTc4RXI1V256MkhlNi1QSDREdDB2ZnlYZk5JUnpvM1F2LURrX1FuazFUN2NCcmYxWnZQcThfek5aMjdPVTlBb3RHSWJQd0FJSDRGUVBGU0swYUc1d0gxVdIBaEFVX3lxTE5fTXdwN2dqc28zMHlhbGhVaW5Pb0lIcFYwVXNuVUdfbGlWQVRGUUlKWnlyS3hkYkpxVE5IaWpkM3lkY1p1SUdBQmNCc0trQWFZb2ttM2hROTY0N2xYdmwxZWxmS3hSTXF3?oc=5)
+
+---
 
 ### [“두 아들, 10년 간격으로 조울증”…아빠가 찾은 공통점](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MREpISGVwa0E5OEFTMXlmdEtJZGhfZGYxRGJILVUwS3otVk9mVXBMNEJZa1pRVnFuSkVLcXk3aUlmdENVT09RUkgyNFF2bWd2Y29ZeGpiamJlb2lzOWpLYWFn?oc=5)
 

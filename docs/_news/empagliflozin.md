@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Empagliflozin 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Empagliflozin 관련 뉴스
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-16
 
 ## 관련 뉴스 (50건)
 
+### [췌장암 더 일찍 발견할 순 없을까… 나이 들어 췌장 건강 지키는 식습관은?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KM1VuYktuTnpNZmkwNmJhUlNsNmdIb2lmdmRoZHBjbElzc1ZsdGlpQzFuaFRDTHh3WnZNX2JFZ2RtUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KM1VuYktuTnpNZmkwNmJhUlNsNmdIb2lmdmRoZHBjbElzc1ZsdGlpQzFuaFRDTHh3WnZNX2JFZ2RtUQ?oc=5)
+
+---
+
 ### [위장약 먹어도 계속 메스껍다면…하루 24명 숨지는 췌장암의 경고](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
 
 2026-12-16 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
@@ -44,6 +54,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
+
+---
+
+### [내장지방 많은 사람, 당뇨병 위험 최대 10배 높아](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RVndzMmNkT1RmcFNTZkZETll2WmZzTjdNOS1jVGtYSXpRd2JhMXFEOVpCVzNVUFYycHNuRXNBcVplckdYTWFKcG9Ccw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RVndzMmNkT1RmcFNTZkZETll2WmZzTjdNOS1jVGtYSXpRd2JhMXFEOVpCVzNVUFYycHNuRXNBcVplckdYTWFKcG9Ccw?oc=5)
 
 ---
 
@@ -199,7 +219,7 @@ last_modified_at: 2026-12-16
 
 ### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
 
-2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
 
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVkxENENGRWI0bUh3aFI1UWNnY3FYZUstQS1QQW15TUd0dG9aXzJ3aDNadUdySjdOZnJDQTJxdENzeml6dUNKYWNCQlRITlQ3czU3WnNERVVRSWhnS0czSXlYTFNycklybEtYd2F2SUx5WDkzRUc3Wi1Rdw?oc=5)
-
----
-
-### [비만보다 무서운 ‘마른 당뇨’의 역습…식도암 사망 위험 무려 13배 [헬스픽]](https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [www.twig24.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNUVHdlhndjljc285UldLT2psQ0tPa0ctR2p2UmhJZ2s0ZW9oZ1JTVDZRemN3UTZ3SjlrcWg5UWlOSm5YN0lqS24zR05DZUIyRkZxMDU0ZWNidHY2SkRTUEFlYklYNzRGM3hjMDZYeThtYjFCSGxSQ1M2MGJfUlU?oc=5)
-
----
-
-### [“하루 양치 3번? 횟수에 집중하지 마세요”…치주과 전문의 박정철 원장이 알려주는 치아 관리법 [의사소통]](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalNLX3IwWXVlODlnMmVZQnVublhKZmF4ZkM2RGhpNDdjdlR1enhtNGE5MVRNbWFHbHFGd1BNNXFnT2dhRk1ubzFWRjN6Nkp5UjJkNEhILThlZ25hZHJjNlM4OUNhYUEyZlc00gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalNLX3IwWXVlODlnMmVZQnVublhKZmF4ZkM2RGhpNDdjdlR1enhtNGE5MVRNbWFHbHFGd1BNNXFnT2dhRk1ubzFWRjN6Nkp5UjJkNEhILThlZ25hZHJjNlM4OUNhYUEyZlc00gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
 
 ---
 

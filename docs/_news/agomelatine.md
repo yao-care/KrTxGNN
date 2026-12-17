@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Agomelatine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/agomelatine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Agomelatine 관련 뉴스
@@ -29,7 +29,7 @@ last_modified_at: 2026-12-16
 <li><strong>예측 적응증 (7개)</strong>:<ul>
 <li>영아 양성 발작성 사경 (benign paroxysmal torticollis of infancy)</li>
 <li>광장공포증 (agoraphobia)</li>
-<li class="indication-matched">neurotic disorder<span class="indication-tag">📰 신경증</span></li>
+<li class="indication-matched">neurotic disorder<span class="indication-tag">📰 노이로제</span></li>
 <li>Ohdo 증후군 및 변이형 (Ohdo syndrome and variants)</li>
 <li>ligneous conjunctivitis</li>
 <li>blepharophimosis - intellectual disability syndrome, Ohdo type</li>
@@ -40,6 +40,126 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [H.C. Wainwright, Xenon Pharmaceuticals 우울증 3상 호조에 매수 의견 유지 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
+
+---
+
+### [BofA, 우울증 임상 결과에 Xenon 목표주가 80달러로 상향 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSGwtWl94WkdjY1J4bzV3YUJ2X2lKT1QxTjVycU4tcHlYZXNSS2JDSlgxU0pWcUNJVEVTeW5fSEtXZFd1UWd3YlFia2ZsTVlEZG5TTzFzenFnWjk5UGQzOE1pZTRTVnlIT2M1NG5QNnVxOUdE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSGwtWl94WkdjY1J4bzV3YUJ2X2lKT1QxTjVycU4tcHlYZXNSS2JDSlgxU0pWcUNJVEVTeW5fSEtXZFd1UWd3YlFia2ZsTVlEZG5TTzFzenFnWjk5UGQzOE1pZTRTVnlIT2M1NG5QNnVxOUdE?oc=5) · [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1NT1N2cldBQkZWNnJ1eFdkb0pRTURJcnRIRzgyM1VUOVUyR3lvTldvS2JDaU9DRzRyRkdsdWtQc05lY0JIMGxtSGp3enNwQ2l5ZGtiOTZFbXlSaXNQSDlETW5aLUg2czRMRU5Gb2JBXzlNalha?oc=5)
+
+---
+
+### [제논 파머슈티컬(XENE), 우울증 신약 3상 1차 지표 충족...주가 24.88%↑](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCamFncW1oV1I3YjVPM3cyajNRb0hoQTh1T29OMGgzaldqYlh3YWNzaE9hVFpyeG41dTJpYmsyc0dtYk9KQ0dsTTZDY2VPcGgzNUxMOEdrMHZnVjZBdEp2Q3VVaHZad2hnXzZ0NXFYQnJ5MmNteFE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [인포스탁데일리](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCamFncW1oV1I3YjVPM3cyajNRb0hoQTh1T29OMGgzaldqYlh3YWNzaE9hVFpyeG41dTJpYmsyc0dtYk9KQ0dsTTZDY2VPcGgzNUxMOEdrMHZnVjZBdEp2Q3VVaHZad2hnXzZ0NXFYQnJ5MmNteFE?oc=5)
+
+---
+
+### [임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증; “불안” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
+
+---
+
+### [제논 '아제투칼너', 우울증 3상서 1차 지표 충족…투여 중단 19.8%](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVh0OUFxZTRTMkdjaktjRk9JMHBzX3YyTWRvNHJNUWc1TWxsb1liUEpVNXdTLTlXLWVXMW00R0s3VGVHbDdMYURVaXNyRUtNRUNHU0NkVXMtdnhYbDNYVENjR2pfWTdYUWU3TUl6NUpOOUE4c18tRHRwNG9VY2s0REVuYXFqN09MSkJZaVc1VlpKVVRfS3lVYkxMMTBrWklCMzl6Z3FGTEVwd3hI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVh0OUFxZTRTMkdjaktjRk9JMHBzX3YyTWRvNHJNUWc1TWxsb1liUEpVNXdTLTlXLWVXMW00R0s3VGVHbDdMYURVaXNyRUtNRUNHU0NkVXMtdnhYbDNYVENjR2pfWTdYUWU3TUl6NUpOOUE4c18tRHRwNG9VY2s0REVuYXFqN09MSkJZaVc1VlpKVVRfS3lVYkxMMTBrWklCMzl6Z3FGTEVwd3hI?oc=5)
+
+---
+
+### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">경련</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
+
+---
+
+### [김경아 "10개월 무직 ♥권재관 바빠지자 더 힘들었다"…산후우울증 속 벚꽃 내던진 사연](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk5EREkycnZXV21Ma0lidHNWUGRGTTdtai0tdEN0dHZVMG8xc3pCMFN6WW5heFNiRmViMVNGbFpXYjdEQVZDb05GU2ttcTdRV0JqeXp3dm5ZcVdYc01uWVowdzFSY0trd1ZLaG1Ndm54QmtVWTA4bkxHTkJJcjBHb3Uzc0g?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk5EREkycnZXV21Ma0lidHNWUGRGTTdtai0tdEN0dHZVMG8xc3pCMFN6WW5heFNiRmViMVNGbFpXYjdEQVZDb05GU2ttcTdRV0JqeXp3dm5ZcVdYc01uWVowdzFSY0trd1ZLaG1Ndm54QmtVWTA4bkxHTkJJcjBHb3Uzc0g?oc=5)
+
+---
+
+### [파킨슨병·우울증 '뇌 회로 조절'로 치료… 뇌심부자극술 영문 교과서 출간](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [뉴스프리존](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
+
+---
+
+### [주요우울장애 환자, MRI로 추정한 ‘뇌 나이 격차’ 대조군보다 평균 2년 커](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkLXEwQlo2d3c0TTFPYlJMUVVLT05TNl9FWU5zVUV0OWFzcS1FUHVfZ3RkRHo1Yk5jQVg0dzk5bmw2TDkwTzJnb0wxajBFcERvUHpaZkpzQm1jVkhua1M3eDM1Skc5R19kNjJXQg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울장애</span>
+
+<span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkLXEwQlo2d3c0TTFPYlJMUVVLT05TNl9FWU5zVUV0OWFzcS1FUHVfZ3RkRHo1Yk5jQVg0dzk5bmw2TDkwTzJnb0wxajBFcERvUHpaZkpzQm1jVkhua1M3eDM1Skc5R19kNjJXQg?oc=5)
+
+---
+
+### [[미국 특징주] 제논, 우울증 신약 3상 1차 평가지표 충족...25% 급등](https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eFhFemN6LXhUMTBPUnRMd3ZzQXRJMGFxN3QyOWlET2cyZnNDYmgwYWdlYXpGM1hCdzA1SmtQSkcyZmtwU2cxZ3dmU2RHZzZBQmg4bG5Wdi1hSWdo?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eFhFemN6LXhUMTBPUnRMd3ZzQXRJMGFxN3QyOWlET2cyZnNDYmgwYWdlYXpGM1hCdzA1SmtQSkcyZmtwU2cxZ3dmU2RHZzZBQmg4bG5Wdi1hSWdo?oc=5)
+
+---
+
+### [제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중 1명 중단](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWF9KRy1rRHg4Mmo1c2pNU08tXzdpenVBUGVzT0liUDluZFhJOGdfclVxRmstSjdycDdkRzN3VU5qRzRxZ2hxZGx1YWtueXlaa0xMNXJxQ0VTdWZfc09SSGdFNm41Ti1LZVVkQw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWF9KRy1rRHg4Mmo1c2pNU08tXzdpenVBUGVzT0liUDluZFhJOGdfclVxRmstSjdycDdkRzN3VU5qRzRxZ2hxZGx1YWtueXlaa0xMNXJxQ0VTdWZfc09SSGdFNm41Ti1LZVVkQw?oc=5)
+
+---
+
+### [“생선 많이 먹는 사람, 우울증 위험 17% 낮아” - VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
+
+---
 
 ### [제논 우울증 치료제, 후기 임상시험 성공…주가 급등](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
 
@@ -418,126 +538,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
-
----
-
-### [BrainsWay, PTSD 증상 동반 우울증 치료에 Deep TMS FDA 허가 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMk4tc1EzQzlSZ1Y5ZnBqU2w1MEJyNGxtWWl4bjZpR3N0X09pcm9laHBJbXIwdS11aEFvd19COUo0S0VlMWtqSmZCazJHMUUxa0N5VU1TdW5TemNDaVJ5Q2xuNmNBTFBIZDNucW9QN1Q?oc=5)
-
-2026-12-07 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMk4tc1EzQzlSZ1Y5ZnBqU2w1MEJyNGxtWWl4bjZpR3N0X09pcm9laHBJbXIwdS11aEFvd19COUo0S0VlMWtqSmZCazJHMUUxa0N5VU1TdW5TemNDaVJ5Q2xuNmNBTFBIZDNucW9QN1Q?oc=5)
-
----
-
-### [방미심위 질환 불안감 자극한 홈쇼핑 4곳 주의 의결](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
-
----
-
-### [노대영 일산백병원 교수, ‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
-
-2026-12-07 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
-
----
-
-### [겨울만 되면 무기력·과수면…혹시 계절성 우울증?](https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZk1JLUQyTU1ZYUJoQjZaZndHcHA1d21JR0hhMHRoOU9lVkhPQnJkZmdqU2U4MFRRNzVSLUcyYkNYb29LN0lFYlJTYjVlaWZ3aDhlMjYtMEhHTTJlZGc3czJoSFNVYmRMTkI3eg?oc=5)
-
-2026-12-06 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZk1JLUQyTU1ZYUJoQjZaZndHcHA1d21JR0hhMHRoOU9lVkhPQnJkZmdqU2U4MFRRNzVSLUcyYkNYb29LN0lFYlJTYjVlaWZ3aDhlMjYtMEhHTTJlZGc3czJoSFNVYmRMTkI3eg?oc=5)
-
----
-
-### [신경증 환자들을 위한 무대가 파리에 열립니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnQ5TmN1WlN0QmhBUjE1YUg1Vm96VkxZT2dYeUgtbE5wSmszd0ltNTVlRWpkNzVCZlltZHVzNFdiM0swRm9NZ0hxMTJtc3RtVG8wb0VtZUZ4ZklUUExnOG9XWDhxLU4zNk00eEJxMFpINUhfTHU1aVNoWU9xaVM2ckd5MDRkazd6N1JV?oc=5)
-
-2026-12-06 <span class="news-indication-tag">신경증</span>
-
-<span class="news-basis">연결 근거: “신경증” → 예측 적응증 ‘neurotic disorder’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnQ5TmN1WlN0QmhBUjE1YUg1Vm96VkxZT2dYeUgtbE5wSmszd0ltNTVlRWpkNzVCZlltZHVzNFdiM0swRm9NZ0hxMTJtc3RtVG8wb0VtZUZ4ZklUUExnOG9XWDhxLU4zNk00eEJxMFpINUhfTHU1aVNoWU9xaVM2ckd5MDRkazd6N1JV?oc=5)
-
----
-
-### [[건강 돋보기] 식사 특히 아침 자주 거르면 우울증 위험 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
----
-
-### [우울증의 원인은 뇌혈관에도 있을까…혈관주위세포에서 찾은 새로운 치료 가능성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UGhtOGRTQmk1UURUTDZwc0dPQUlVTFdzTGtuNE5maWs5UVJtTF9IRW5rQnVXMlpia3BDajVuZjN4UkNmTjdPUjY2WFhMbGk0UHpHNHc1X05EMzhyamdpMW9lTUxvQnQx?oc=5)
-
-2026-12-04 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [시사프리즘](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UGhtOGRTQmk1UURUTDZwc0dPQUlVTFdzTGtuNE5maWs5UVJtTF9IRW5rQnVXMlpia3BDajVuZjN4UkNmTjdPUjY2WFhMbGk0UHpHNHc1X05EMzhyamdpMW9lTUxvQnQx?oc=5)
-
----
-
-### [[오릭스] 육성 선수 모토 켄타가 100만 엔 삭감된 900만 엔에 계약 완료 "불안이 거의 없는 상태로 임하고 있다" 우측 쇄골 하정맥 혈전증으로부터의 완전한 부활을 향해 | 퍼시픽 리그.com | 프로야구](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">혈전증</span> <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
-
----
-
-### [불안은 심혈관 질환과 유사한 증상을 유발할 수 있습니다](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGpuWkFodm5EMFZqaFNSeTk5SFhndkNrZzFrbzJ5SGRqaEpCQVdBQ3lRMVRRZ0k3eXBseExDa3R6YjBTSW5BYUd4aTF4Z1FVTm5tbW81UTBPZlhoQXZIbk1PWjVTNjc3Z2NZMmN0Wm9OMmJsVlpPcFlmNTY2SUlEaFMxRVdHYmU5alJHR2txRHFPQVZt?oc=5)
-
-2026-12-03 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGpuWkFodm5EMFZqaFNSeTk5SFhndkNrZzFrbzJ5SGRqaEpCQVdBQ3lRMVRRZ0k3eXBseExDa3R6YjBTSW5BYUd4aTF4Z1FVTm5tbW81UTBPZlhoQXZIbk1PWjVTNjc3Z2NZMmN0Wm9OMmJsVlpPcFlmNTY2SUlEaFMxRVdHYmU5alJHR2txRHFPQVZt?oc=5)
-
----
-
-### [애브비 환각제 계열 우울증 신약, 연내 임상 3상 진입 추진](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ranFUbXcteHhLRnl0VmFKM2Y3MG1WWE1UMW8xRFBWUW5rSTdieUM4WlcxbENydXluOHRuZzVmaTlCWko1N2ZIX2tCd1YySWw3d19EWmZzSS1CTEVrTEhic2JENjBycUhHbDNTcg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ranFUbXcteHhLRnl0VmFKM2Y3MG1WWE1UMW8xRFBWUW5rSTdieUM4WlcxbENydXluOHRuZzVmaTlCWko1N2ZIX2tCd1YySWw3d19EWmZzSS1CTEVrTEhic2JENjBycUhHbDNTcg?oc=5)
-
----
-
-### [군대 갈 사람 없어지자 “우울증 있어도 현역 가능성↑”…국방부 새 병역 기준에 ‘시끌’](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NEVvQm1zVHNQX3piRDFsZDNHamh3VGZfbS1ibDUwMTVrV2RIYXBETzhvY1I2dXNGQ09EXzdCV2xnQncyUlNvYWhLbG16d3hSUGfSAVNBVV95cUxOY25vZ05pbVZRVlRRM21iTVFHMlIyRGdQZHp4enVJTTR6TEtlZGgxdjh6aEdTZnF4VThadGZqbjYyME9iV2cyZTJ3cFJJQkhWclpfTQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NEVvQm1zVHNQX3piRDFsZDNHamh3VGZfbS1ibDUwMTVrV2RIYXBETzhvY1I2dXNGQ09EXzdCV2xnQncyUlNvYWhLbG16d3hSUGfSAVNBVV95cUxOY25vZ05pbVZRVlRRM21iTVFHMlIyRGdQZHp4enVJTTR6TEtlZGgxdjh6aEdTZnF4VThadGZqbjYyME9iV2cyZTJ3cFJJQkhWclpfTQ?oc=5)
-
----
-
-### [공황장애·미주신경성실신, 불면증 동반 시 원인별 치료 중요](https://news.google.com/rss/articles/CBMibEFVX3lxTFBORmV1UkR1ajAyWVhnSkluZjh3RWhhcTdwWno4MDVpTGEyRWRJc2p1eTdub3lGQTlpWXZmZDYxdmZFcXVTd1VnNHpCX3FFUGtNTE80UjVZX2cxLWNJeUVWZnFDNmpZWGs5T1ZuQg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBORmV1UkR1ajAyWVhnSkluZjh3RWhhcTdwWno4MDVpTGEyRWRJc2p1eTdub3lGQTlpWXZmZDYxdmZFcXVTd1VnNHpCX3FFUGtNTE80UjVZX2cxLWNJeUVWZnFDNmpZWGs5T1ZuQg?oc=5)
 
 ---
 

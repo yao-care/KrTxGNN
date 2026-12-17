@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alfacalcidol 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/alfacalcidol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Alfacalcidol 관련 뉴스
@@ -59,7 +59,7 @@ last_modified_at: 2026-12-15
 
 ### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
 
-2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
 
 <span class="news-basis">연결 근거: “신장질환” → 기존 적응증</span>
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pegteograstim 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/pegteograstim/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Pegteograstim 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Pegteograstim 관련 뉴스는 무엇인가요?">
-<strong>Pegteograstim</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Pegteograstim</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/pegteograstim/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (46건)
+
+### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [디지털포커스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+---
+
+### [걸으라고 9년 권했는데⋯여성 심장병 안 줄었다](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9NTzBSOHFscDRxTk4wQlN2dVA4SVNLSWFwcDRJb09feWlmdVlMNS1BZDlGS2RFTGF5OG9kbXQwOWgwZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9NTzBSOHFscDRxTk4wQlN2dVA4SVNLSWFwcDRJb09feWlmdVlMNS1BZDlGS2RFTGF5OG9kbXQwOWgwZw?oc=5)
+
+---
 
 ### [뚝배기 달걀찜 바닥까지 긁어 먹었는데…의사가 꼽은 최악의 조리법](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
 

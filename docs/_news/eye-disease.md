@@ -3,9 +3,9 @@ layout: default
 title: "안질환 (eye disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "안질환 (eye disease) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 2개."
+description: "안질환 (eye disease) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 2개."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # 안질환 (eye disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="안질환 (eye disease) 관련 뉴스는 무엇인가요?">
-<strong>안질환 (eye disease)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 2개입니다.
+<strong>안질환 (eye disease)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (5건)
+
+### [셀트리온, '아이덴젤트' 브라질 출시…안질환 공략](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UejlBUzZYakp0SG9hN3hzbF9rTG15UDFPTHdzbWNRckFxdWpRcVk1dExMS1ozcGRjZkh6c3dka0tYVHpDNzlUWEF4U1VfeWt2cGlwckhDZW9WNGdncTRqZtIBeEFVX3lxTFBRRGZPeVhrdTZTNGI1U3E2bHBSNzFNZ3h2UC00MzlTTzIyTGFOZlZFYUVZYjREVWRhelFMcVhCeEcxMjN5YUhpRHhsZ2djb2ZzSG1FOTVHaXB4c1NZLW1wWHhlWi1XMUxYd1Q5NWY0LTNqMWFqM3QzdA?oc=5)
+
+2026-12-17
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UejlBUzZYakp0SG9hN3hzbF9rTG15UDFPTHdzbWNRckFxdWpRcVk1dExMS1ozcGRjZkh6c3dka0tYVHpDNzlUWEF4U1VfeWt2cGlwckhDZW9WNGdncTRqZtIBeEFVX3lxTFBRRGZPeVhrdTZTNGI1U3E2bHBSNzFNZ3h2UC00MzlTTzIyTGFOZlZFYUVZYjREVWRhelFMcVhCeEcxMjN5YUhpRHhsZ2djb2ZzSG1FOTVHaXB4c1NZLW1wWHhlWi1XMUxYd1Q5NWY0LTNqMWFqM3QzdA?oc=5)
+
+---
+
+### [셀트리온, 브라질서 안질환 치료제 ‘아이덴젤트’ 출시](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwQmp5dFZYMDktTTlJWGdRYzRydUh5cVFmNGRtTWg2R0NfdDJ1Qm1GMG11RElWVWNUNDlkR1B6Ui1ZN1F4VXZ1cjdpUlBlNFh5STQxY2NzeDVlUQ?oc=5)
+
+2026-12-17
+
+출처: [브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwQmp5dFZYMDktTTlJWGdRYzRydUh5cVFmNGRtTWg2R0NfdDJ1Qm1GMG11RElWVWNUNDlkR1B6Ui1ZN1F4VXZ1cjdpUlBlNFh5STQxY2NzeDVlUQ?oc=5)
+
+---
 
 ### [삼성바이오스-알테오젠 “항암제 이어 안질환제”](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMQnNhakJvYkVKczBDd09qM0RWVGl2SlczaWh6d2pBZkctcGVUR29rYXZHbXpDQngyd3lpNndRYTlURlI2RWU0NFlXUnZGV1diOFM1SURVcWlvay1Jamk1cW9IMA?oc=5)
 

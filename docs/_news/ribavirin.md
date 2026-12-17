@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ribavirin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ribavirin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # Ribavirin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Ribavirin 관련 뉴스는 무엇인가요?">
-<strong>Ribavirin</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ribavirin</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ribavirin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (6건)
+
+### ["간수치 정상도 치료" 달라지는 만성 B형간염 치료 패러다임](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hYXRBdGJFaUwzSUxrVFRQakZpcjd2TnhDYmpXX3pmVG8yMlZhX0xOQWg4NE1xamZuVVI2WlVGYzdBYXZobjd2ZDlfNXJ1Smpva0VDZ0V2bnh2cmpWNGhzVHo2ZV83MEk1UGNMQUFKYjB5QXBHcFE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">만성 B형간염</span>
+
+<span class="news-basis">연결 근거: “만성 B형간염” → 예측 적응증 ‘만성 B형 간염 (chronic hepatitis B virus infection)’ (L2)</span>
+
+출처: [메디칼트리뷴](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hYXRBdGJFaUwzSUxrVFRQakZpcjd2TnhDYmpXX3pmVG8yMlZhX0xOQWg4NE1xamZuVVI2WlVGYzdBYXZobjd2ZDlfNXJ1Smpva0VDZ0V2bnh2cmpWNGhzVHo2ZV83MEk1UGNMQUFKYjB5QXBHcFE?oc=5)
+
+---
+
+### [[메디컬·혈액대사학] 간수치 괜찮아도 ‘적혈구 크기’ 제각각이면 사망 45%↑… 지방간 환자 혈액검사 속 숨은 경고](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSVA5WnQwTEx6SHpBR051UjU1blR4X1RIT2hzQVZjMGJOQm9jWVdHSnVEb1ozc3hSRTJ3eVU2a0pYMHBJaW1yeWQ3cFl4bW8zbmxF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSVA5WnQwTEx6SHpBR051UjU1blR4X1RIT2hzQVZjMGJOQm9jWVdHSnVEb1ozc3hSRTJ3eVU2a0pYMHBJaW1yeWQ3cFl4bW8zbmxF?oc=5)
+
+---
 
 ### [음주 장수설, 스웨덴 8만 명 연구 제대로 읽기 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5adWw5a3V1SGkzSmExRVhjZWpfN25xUFQ3c1NyZjdBR2tMNjBJaGZQT0hrUXc2SUhuMG5MYUxRVW05TnN6OG1vR1ZDSEM1NXN4dVIxSVBzTDJkY3FMZW4wZzdlQU1OOTZwMXQ3OEZB?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Phenol 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/phenol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Phenol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Phenol 관련 뉴스는 무엇인가요?">
-<strong>Phenol</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Phenol</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (5건)
+
+### [안구건조증 신약 ‘자이드라’ 특허 무효심판대 올랐다 … 한국 떠난 약, 국산 제네릭으로 돌아오나](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZGVnZW5pVTNySHVWcUttVmR2NUVVRUlVYnEtR3hjYng4aXBpTnpBeHU2UFd5dm93RDdWWTl4TlhrU1FKYnExSHVseHBxM1M4T0k2SC1PLWhQLUIzNTFwVHA5Y080bjA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">안구건조증</span>
+
+<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZGVnZW5pVTNySHVWcUttVmR2NUVVRUlVYnEtR3hjYng4aXBpTnpBeHU2UFd5dm93RDdWWTl4TlhrU1FKYnExSHVseHBxM1M4T0k2SC1PLWhQLUIzNTFwVHA5Y080bjA?oc=5)
+
+---
+
+### [“인공눈물 넣어도 그때뿐”… 안구건조증에 좋은 식품 총정리](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wQWlVbWd2cDNfWm9Fc1QtOF9PbmdGcmFOUFg0Q2JyX1NKdWs5SDl1SWU1a0FvVXFSdkJaSnJEdU0zZnVJekRoNGVvQlI0QXJBV0cwa20tR2xtSjJVTkg4cUowQ0g0S0dhRmc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">안구건조증</span>
+
+<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wQWlVbWd2cDNfWm9Fc1QtOF9PbmdGcmFOUFg0Q2JyX1NKdWs5SDl1SWU1a0FvVXFSdkJaSnJEdU0zZnVJekRoNGVvQlI0QXJBV0cwa20tR2xtSjJVTkg4cUowQ0g0S0dhRmc?oc=5)
+
+---
+
+### [겨울 난방·스마트폰에 시달리는 눈… 안구건조증 줄이는 인공눈물·식습관·생활수칙은](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RTmJ4S2hfZExXOV9VcS1FdXJaYldURFJJMkczVlhQeGs3N2NXVmtwc04wVUI5Y1ZsTVlvaE1GcVBVMnc0UXZpYnJxNEU1OVU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">안구건조증</span>
+
+<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RTmJ4S2hfZExXOV9VcS1FdXJaYldURFJJMkczVlhQeGs3N2NXVmtwc04wVUI5Y1ZsTVlvaE1GcVBVMnc0UXZpYnJxNEU1OVU?oc=5)
+
+---
+
+### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">안구건조증</span>
+
+<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
+
+출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+---
 
 ### [한미약품 '아이커비스' 후발약 허가…안구건조증 시장 선점](https://news.google.com/rss/articles/CBMic0FVX3lxTE85bkVGNXlZZC1NME5LX3ZueV9YcDZHS21Ob09LdXpwMklmWlAzZjF6TTRWSUZ2Y0laamZiREJneGJ4WTZ3UlVnYjRRcGtBT2IzZHMteTJOcTQ0VFBTamY3M082a3lXX0ZnTzZYU1h4M1VGZ0k?oc=5)
 

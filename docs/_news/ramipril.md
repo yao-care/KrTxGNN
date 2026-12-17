@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Ramipril 관련 뉴스
@@ -41,6 +41,46 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
+
+---
+
+### [뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
+
+2026-12-17 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
+
+---
+
+### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [디지털포커스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+---
+
+### [심근경색 입원 중 독감백신 접종, 1년 사망 위험 47%↓](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ObXdzS0JtTldJcF9HakNzLUNid01sUmw3RXlYcjhpUDNwWU5GT0NwcUk4dHBta2lPNWRkdTB4OGEwckNPNXBpRmpKdVRtWDE4UFVoTTNWSjlkX1ZRZ1FKWWZvSmNDeERROWVNcVpBaDBzWlJJSGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [메디칼트리뷴](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ObXdzS0JtTldJcF9HakNzLUNid01sUmw3RXlYcjhpUDNwWU5GT0NwcUk4dHBta2lPNWRkdTB4OGEwckNPNXBpRmpKdVRtWDE4UFVoTTNWSjlkX1ZRZ1FKWWZvSmNDeERROWVNcVpBaDBzWlJJSGc?oc=5)
+
+---
 
 ### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SYWhzWDZ5MlVqelZ0MjNTV1lva1NtaHdSbndKdW1ZdGxFd1RzSy1IamVCbzUxUW9VcWltanpWVkIxeHdFWmszYkNBY25zUG9q?oc=5)
-
----
-
-### [매일 차 마시면 혈관질환 11%↓…단, 설탕·우유 넣으면 효과 뚝](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
-
-출처: [엔지오프레스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
-
----
-
-### [매일 차 마시면 혈관질환 11%↓…단, 설탕·우유 넣으면 효과 뚝](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14OS1yQmJvNUtZeEVfbndJc0pKN0wwS3gtdmtYSXVJYnlsNXdNYVpkTEJaZDBzUXlVY1ZzdXNtaTN0QXM1amhsUlAzaXB5cC0tRHB1OEhic3UxVXlYWGkyekRGZWVXU2Fq0gFsQVVfeXFMUFpDcWk2cHdGNmdmSUw4XzdkOWJGTXgyenVGWTNBM05TQk9qX0tPUWJTTDBCSGpEUG1raW9oY2tOcFUwTmptMUVwNE1UUmF4bzBQRVYtbGNaaGpoUjZCTnN0Zk81aFIwajZUaFFQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
-
-출처: [엔지오프레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14OS1yQmJvNUtZeEVfbndJc0pKN0wwS3gtdmtYSXVJYnlsNXdNYVpkTEJaZDBzUXlVY1ZzdXNtaTN0QXM1amhsUlAzaXB5cC0tRHB1OEhic3UxVXlYWGkyekRGZWVXU2Fq0gFsQVVfeXFMUFpDcWk2cHdGNmdmSUw4XzdkOWJGTXgyenVGWTNBM05TQk9qX0tPUWJTTDBCSGpEUG1raW9oY2tOcFUwTmptMUVwNE1UUmF4bzBQRVYtbGNaaGpoUjZCTnN0Zk81aFIwajZUaFFQ?oc=5)
-
----
-
-### [독감 뒤 일주일, 심근경색 위험 평소보다 6배 높아 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SbFJva2VoLUZxZlRWUnZsSTIwM3ZJMThkRWtwS1NkZXR2QWNOYV83V3JhQzd6WF8yVG91dWFMQmE3MXl4MDF6QmcwTnFzUHQybDk0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SbFJva2VoLUZxZlRWUnZsSTIwM3ZJMThkRWtwS1NkZXR2QWNOYV83V3JhQzd6WF8yVG91dWFMQmE3MXl4MDF6QmcwTnFzUHQybDk0?oc=5)
-
----
-
-### [독감 확진 후 일주일…심근경색 위험 6배 상승 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RRnBiaXhXR01YV0dORmpnUkRlNDE5M0FucHM4WUxmUkJsNF95X3RMZ0I2NHJONjJaSjN1SlpEdjZVS0stMU10U3FMRWJ3RWdaZHFv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RRnBiaXhXR01YV0dORmpnUkRlNDE5M0FucHM4WUxmUkJsNF95X3RMZ0I2NHJONjJaSjN1SlpEdjZVS0stMU10U3FMRWJ3RWdaZHFv?oc=5)
 
 ---
 

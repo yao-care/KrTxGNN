@@ -3,9 +3,9 @@ layout: default
 title: "혈압 (hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈압 (hypertension) 관련 건강 뉴스. 뉴스 28건, 관련 의약품 27개."
+description: "혈압 (hypertension) 관련 건강 뉴스. 뉴스 29건, 관련 의약품 27개."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 혈압 (hypertension) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="혈압 (hypertension) 관련 뉴스는 무엇인가요?">
-<strong>혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 관련 의약품은 27개입니다.
+<strong>혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 관련 의약품은 27개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -55,7 +55,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (29건)
+
+### [뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
+
+2026-12-17
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
+
+---
 
 ### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
 

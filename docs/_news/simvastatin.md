@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Simvastatin 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Simvastatin 관련 뉴스
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-16
 
 ## 관련 뉴스 (50건)
 
+### [췌장암 더 일찍 발견할 순 없을까… 나이 들어 췌장 건강 지키는 식습관은?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KM1VuYktuTnpNZmkwNmJhUlNsNmdIb2lmdmRoZHBjbElzc1ZsdGlpQzFuaFRDTHh3WnZNX2JFZ2RtUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KM1VuYktuTnpNZmkwNmJhUlNsNmdIb2lmdmRoZHBjbElzc1ZsdGlpQzFuaFRDTHh3WnZNX2JFZ2RtUQ?oc=5)
+
+---
+
 ### [위장약 먹어도 계속 메스껍다면…하루 24명 숨지는 췌장암의 경고](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
 
 2026-12-16 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
@@ -46,6 +56,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
+
+---
+
+### [내장지방 많은 사람, 당뇨병 위험 최대 10배 높아](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RVndzMmNkT1RmcFNTZkZETll2WmZzTjdNOS1jVGtYSXpRd2JhMXFEOVpCVzNVUFYycHNuRXNBcVplckdYTWFKcG9Ccw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RVndzMmNkT1RmcFNTZkZETll2WmZzTjdNOS1jVGtYSXpRd2JhMXFEOVpCVzNVUFYycHNuRXNBcVplckdYTWFKcG9Ccw?oc=5)
 
 ---
 
@@ -251,7 +271,7 @@ last_modified_at: 2026-12-16
 
 ### [케토제닉 식단, 당뇨병성 신장질환 개선에도 신장결석 위험 높일 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
 
-2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
+2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신장질환</span> <span class="news-indication-tag">신장결석</span>
 
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTE11Qk9reHhvc2xoSVdiOGFlRlZaU3A3V0xLWHZhcjFFRmJxXzRDeDVnbHEwMDFhLVUwdUhZb0RXSGhOZE55SzlXcHdZS3ZoR0NFUDVXREZB?oc=5)
-
----
-
-### [식사 30분 전 채소 착즙주스, 식후 혈당 상승 억제 효과 확인](https://news.google.com/rss/articles/CBMiREFVX3lxTE5qVEdIVWVFZm5yNFNHQ1hQZkNXTTl6SnIyYklGSGRnTDdEdXBnTWZqR0dDc0Q0Y0NpS2VhRlNNNzdYeEVm?oc=5)
-
-2026-12-07 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5qVEdIVWVFZm5yNFNHQ1hQZkNXTTl6SnIyYklGSGRnTDdEdXBnTWZqR0dDc0Q0Y0NpS2VhRlNNNzdYeEVm?oc=5)
-
----
-
-### [당뇨병 치료제 연구서 탄생한 세포랩, 소아당뇨 환아 지원 나서](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KY3NiSlU1UmhDRGlOUFg4TThMN3gzeXlqdGV3cVE1THZjNEFuMTZjaXpIMUZucm1FQjhmdk9CdzhSVkhybUhrRG1jUE14MFdiZ2lDRzNn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">소아당뇨</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KY3NiSlU1UmhDRGlOUFg4TThMN3gzeXlqdGV3cVE1THZjNEFuMTZjaXpIMUZucm1FQjhmdk9CdzhSVkhybUhrRG1jUE14MFdiZ2lDRzNn?oc=5)
 
 ---
 

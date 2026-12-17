@@ -3,9 +3,9 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 26건, 관련 의약품 4개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 28건, 관련 의약품 4개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 관련 의약품은 4개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (26건)
+## 관련 뉴스 (28건)
+
+### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
+
+2026-12-17
+
+출처: [파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
+
+---
+
+### [독감 검사 음성 후 열이 다시 나면 재검해야 하나요?](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
+
+2026-12-16
+
+출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
+
+---
 
 ### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
 

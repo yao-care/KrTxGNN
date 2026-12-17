@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Glecaprevir 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Glecaprevir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Glecaprevir 관련 뉴스는 무엇인가요?">
-<strong>Glecaprevir</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Glecaprevir</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
+
+### [[메디컬·혈액대사학] 간수치 괜찮아도 ‘적혈구 크기’ 제각각이면 사망 45%↑… 지방간 환자 혈액검사 속 숨은 경고](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSVA5WnQwTEx6SHpBR051UjU1blR4X1RIT2hzQVZjMGJOQm9jWVdHSnVEb1ozc3hSRTJ3eVU2a0pYMHBJaW1yeWQ3cFl4bW8zbmxF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSVA5WnQwTEx6SHpBR051UjU1blR4X1RIT2hzQVZjMGJOQm9jWVdHSnVEb1ozc3hSRTJ3eVU2a0pYMHBJaW1yeWQ3cFl4bW8zbmxF?oc=5)
+
+---
 
 ### [전국적으로 19만 2천 명 이상의 HIV 감염자가 항레트로바이러스 치료를 받고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
 

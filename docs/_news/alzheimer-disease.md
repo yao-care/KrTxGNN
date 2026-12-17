@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 치매 (alzheimer disease) 관련 뉴스
@@ -33,6 +33,38 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [폐경기 호르몬 치료, 치매 막을 수 있을까?](https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYk1SNS11V01ESFc4TlZKaWI0NW5LalJTNkxvZFVmSUVDR0dEZmVUT1Rmc2k0UFZzYzJCOXVseVl3azEtM0pDTFUybVNVaHFzOTFiQ0dzUjg5VXhxNG5leGV3cjY0WTNRS3c?oc=5)
+
+2026-12-17
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYk1SNS11V01ESFc4TlZKaWI0NW5LalJTNkxvZFVmSUVDR0dEZmVUT1Rmc2k0UFZzYzJCOXVseVl3azEtM0pDTFUybVNVaHFzOTFiQ0dzUjg5VXhxNG5leGV3cjY0WTNRS3c?oc=5)
+
+---
+
+### [뇌에 치매 단백질 쌓였는데 왜 괜찮지?...비결은 뇌 신경망 ‘분업’](https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXVSMGF5bGNZU0MzbTZ4SktuNlZ4VlRUYjNnMmpqRlBVcmtreXZLNmc0LV9FTlNBNWdUUW51VDR4dlJxeTJPbDc2VFNuTXdSZ1dnR0l1NFlBbU1FbVMybFdkVjhxa3hWUGV6b2JLZVFxZw?oc=5)
+
+2026-12-17
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXVSMGF5bGNZU0MzbTZ4SktuNlZ4VlRUYjNnMmpqRlBVcmtreXZLNmc0LV9FTlNBNWdUUW51VDR4dlJxeTJPbDc2VFNuTXdSZ1dnR0l1NFlBbU1FbVMybFdkVjhxa3hWUGV6b2JLZVFxZw?oc=5)
+
+---
+
+### [27만 명의 혈액 분석…치매 발병 위험 예측할 새로운 단서 발견](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
+
+2026-12-17
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
+
+---
+
+### [치매 환자의 망상… 가족이 절대 보여선 안 될 반응 있다](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WFNvWUhGWnNrem04UEg3c3p3YXM3OEFvSmgtMERUUFFjVjJMQWwwU0NuSGRRb2pvb3hhYk9mbmJaSVhnOUwxSXAtWnhyLW9mRExkRV9BQlNQQnQ1amNELThMMWlvSzBfS3k5cDFibTdrWUQ3ZkpRZkEtWFVKYkU?oc=5)
+
+2026-12-16
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WFNvWUhGWnNrem04UEg3c3p3YXM3OEFvSmgtMERUUFFjVjJMQWwwU0NuSGRRb2pvb3hhYk9mbmJaSVhnOUwxSXAtWnhyLW9mRExkRV9BQlNQQnQ1amNELThMMWlvSzBfS3k5cDFibTdrWUQ3ZkpRZkEtWFVKYkU?oc=5)
+
+---
 
 ### [침술·전침·뜸, 경도인지장애 환자 인지 기능 점수 높였다…33개 임상시험 메타분석 결과](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56ZGR1Vlo2UE82Ty1ncGowWlJoSHlZZ19BRW5VOWJwb2RSdFFWZ2taanhYcTdBWWIxdXFqaUJBcXFERmJrSlhneU12aVp0U1h5bEJr?oc=5)
 
@@ -87,14 +119,6 @@ last_modified_at: 2026-12-16
 2026-12-15
 
 출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IM2R1SmMwTTNFMDVRV3FGVXVoVXVvb3EySGlHLWc0YzhUc2MtXzdUQlo1VW1pWTRVSk0wN1h2YmJjUkxCWmhBYzVBUFhXZWoxZUR3QU54REJPMWtwaWxWTFJXdko?oc=5)
-
----
-
-### [﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
-
-2026-12-15
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ last_modified_at: 2026-12-16
 2026-12-05
 
 출처: [매일경제](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81RnpYa1NCa29seVJ6MjNMTHM1SjJrbTVmVzQtaHRZaXNVN0s1dnBGZE5WYmFvLWFhYmFBVndJdktuTUtUQm5KSlgwSTNhUQ?oc=5)
-
----
-
-### [[초점] 비만약의 치매 치료 도전…임상 실패에도 연구는 계속된다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1SLTBaeEJMQVV0WDNrbW9nSGxFWEdnQWNxZWVrME4yS0RMNm50ZGNrTmF1VlRBNXM1UmpTMFdqS1FMYzdhbURJNV9CNnk1UktzZ215UVN4dldsRHU3M2lQcTdqbHg5alRxUkpR?oc=5)
-
-2026-12-04
-
-출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1SLTBaeEJMQVV0WDNrbW9nSGxFWEdnQWNxZWVrME4yS0RMNm50ZGNrTmF1VlRBNXM1UmpTMFdqS1FMYzdhbURJNV9CNnk1UktzZ215UVN4dldsRHU3M2lQcTdqbHg5alRxUkpR?oc=5)
-
----
-
-### [알츠하이머병 뇌 모형서 손상받은 신경세포가 T세포 불러…손상 더 커져](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tc2lCakVGZUhsRmkxZ3RzRUJudWlNWHdiVEE2eTVfTXdQV1NPRXBHTVJhLTd3SDU1aVcyMHROajJnWFhOZVNSdUlLQmJUT2dCTlhrcFdxa2NabUJuNGM3anhXMGFueUprVERXTA?oc=5)
-
-2026-12-04
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tc2lCakVGZUhsRmkxZ3RzRUJudWlNWHdiVEE2eTVfTXdQV1NPRXBHTVJhLTd3SDU1aVcyMHROajJnWFhOZVNSdUlLQmJUT2dCTlhrcFdxa2NabUJuNGM3anhXMGFueUprVERXTA?oc=5)
-
----
-
-### [[HIF 2026] “피 검사로 알츠하이머병 조기 진단…치료 골든타임 확보”](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWldkQ25hS1hmZDNjWGh0RHdzZ2VodDJtRHFmbUJSdFpFYVBQRmNER25ncTBGeEtRZG03UWdUZW5IRTlVTTg2aFJlUW9uclhuRnhtNXlkOHVyMlN4WThCaXgxbC1iUzNsaU9EU0lPd2lRNC1mZVVqZlJVSjliOE9xTGh5OGU2Z1llWXBGSE4wZzcwUV80N3U40gGrAUFVX3lxTE92ZzJOenFNZjRyY1hocnBzdk9hQUhFMmllbEVBMkk2STEyQS1oTTBqSTd3YlNaTFAxcXByMjQ0TFpNZklxaWpNYmV2YU9PcjRzdXIwZC1HelBZeDNSZS1BRDFOZ1NvVTRQMFNEZnRNeG1feW5qODJ6aWM0TGdvODRVV0lSSmhtWjJKOC03WkR2aEwxSmFNbG9fZkpLY3Y4S1oxOGp3ZmxUSWl5cw?oc=5)
-
-2026-12-04
-
-출처: [Chosunbiz](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWldkQ25hS1hmZDNjWGh0RHdzZ2VodDJtRHFmbUJSdFpFYVBQRmNER25ncTBGeEtRZG03UWdUZW5IRTlVTTg2aFJlUW9uclhuRnhtNXlkOHVyMlN4WThCaXgxbC1iUzNsaU9EU0lPd2lRNC1mZVVqZlJVSjliOE9xTGh5OGU2Z1llWXBGSE4wZzcwUV80N3U40gGrAUFVX3lxTE92ZzJOenFNZjRyY1hocnBzdk9hQUhFMmllbEVBMkk2STEyQS1oTTBqSTd3YlNaTFAxcXByMjQ0TFpNZklxaWpNYmV2YU9PcjRzdXIwZC1HelBZeDNSZS1BRDFOZ1NvVTRQMFNEZnRNeG1feW5qODJ6aWM0TGdvODRVV0lSSmhtWjJKOC03WkR2aEwxSmFNbG9fZkpLY3Y4S1oxOGp3ZmxUSWl5cw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rivastigmine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Rivastigmine 관련 뉴스
@@ -34,6 +34,56 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [폐경기 호르몬 치료, 치매 막을 수 있을까?](https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYk1SNS11V01ESFc4TlZKaWI0NW5LalJTNkxvZFVmSUVDR0dEZmVUT1Rmc2k0UFZzYzJCOXVseVl3azEtM0pDTFUybVNVaHFzOTFiQ0dzUjg5VXhxNG5leGV3cjY0WTNRS3c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYk1SNS11V01ESFc4TlZKaWI0NW5LalJTNkxvZFVmSUVDR0dEZmVUT1Rmc2k0UFZzYzJCOXVseVl3azEtM0pDTFUybVNVaHFzOTFiQ0dzUjg5VXhxNG5leGV3cjY0WTNRS3c?oc=5)
+
+---
+
+### [뇌에 치매 단백질 쌓였는데 왜 괜찮지?...비결은 뇌 신경망 ‘분업’](https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXVSMGF5bGNZU0MzbTZ4SktuNlZ4VlRUYjNnMmpqRlBVcmtreXZLNmc0LV9FTlNBNWdUUW51VDR4dlJxeTJPbDc2VFNuTXdSZ1dnR0l1NFlBbU1FbVMybFdkVjhxa3hWUGV6b2JLZVFxZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXVSMGF5bGNZU0MzbTZ4SktuNlZ4VlRUYjNnMmpqRlBVcmtreXZLNmc0LV9FTlNBNWdUUW51VDR4dlJxeTJPbDc2VFNuTXdSZ1dnR0l1NFlBbU1FbVMybFdkVjhxa3hWUGV6b2JLZVFxZw?oc=5)
+
+---
+
+### [27만 명의 혈액 분석…치매 발병 위험 예측할 새로운 단서 발견](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
+
+---
+
+### [파킨슨병·우울증 '뇌 회로 조절'로 치료… 뇌심부자극술 영문 교과서 출간](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [뉴스프리존](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
+
+---
+
+### [치매 환자의 망상… 가족이 절대 보여선 안 될 반응 있다](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WFNvWUhGWnNrem04UEg3c3p3YXM3OEFvSmgtMERUUFFjVjJMQWwwU0NuSGRRb2pvb3hhYk9mbmJaSVhnOUwxSXAtWnhyLW9mRExkRV9BQlNQQnQ1amNELThMMWlvSzBfS3k5cDFibTdrWUQ3ZkpRZkEtWFVKYkU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WFNvWUhGWnNrem04UEg3c3p3YXM3OEFvSmgtMERUUFFjVjJMQWwwU0NuSGRRb2pvb3hhYk9mbmJaSVhnOUwxSXAtWnhyLW9mRExkRV9BQlNQQnQ1amNELThMMWlvSzBfS3k5cDFibTdrWUQ3ZkpRZkEtWFVKYkU?oc=5)
+
+---
 
 ### [침술·전침·뜸, 경도인지장애 환자 인지 기능 점수 높였다…33개 임상시험 메타분석 결과](https://news.google.com/rss/articles/CBMiU0FVX3lxTE56ZGR1Vlo2UE82Ty1ncGowWlJoSHlZZ19BRW5VOWJwb2RSdFFWZ2taanhYcTdBWWIxdXFqaUJBcXFERmJrSlhneU12aVp0U1h5bEJr?oc=5)
 
@@ -112,16 +162,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IM2R1SmMwTTNFMDVRV3FGVXVoVXVvb3EySGlHLWc0YzhUc2MtXzdUQlo1VW1pWTRVSk0wN1h2YmJjUkxCWmhBYzVBUFhXZWoxZUR3QU54REJPMWtwaWxWTFJXdko?oc=5)
-
----
-
-### [﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
 
 ---
 
@@ -492,46 +532,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE82U3V5TlA4Y3FNM1owRzJRbDNvamRKckc4Vl9nM25nd0cwOUFmQnpVOVFsX1R6ZlFSUEpraGl3Zkc5UQ?oc=5)
-
----
-
-### [[분당제생병원과 건강상식] 치매 조기 진단과 예방수칙 강조](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
-
-2026-12-07 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [경기신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
-
----
-
-### [입술 물집 일으키는 ‘이 바이러스’… 알츠하이머병 위험 높인다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE9DZTV0SVF6Z0hFUk8xQ091RmtoVkk1YUViTkxIZjZBNmhybFZGZGdJQ2FRMTJYZzdReGFLN1EwQndyNVd1WVU0U0RaMXR5dXBZN25ta0xLWHJ1UjE4a3hIa1NOTjRFRHlDdFE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9DZTV0SVF6Z0hFUk8xQ091RmtoVkk1YUViTkxIZjZBNmhybFZGZGdJQ2FRMTJYZzdReGFLN1EwQndyNVd1WVU0U0RaMXR5dXBZN25ta0xLWHJ1UjE4a3hIa1NOTjRFRHlDdFE?oc=5)
-
----
-
-### [“신경과 꼭 가고 싶다” 의대생·젊은의사들 사로잡은 ‘뇌 과학’의 매력](https://news.google.com/rss/articles/CBMicEFVX3lxTFA1RkcwM29nU2kzaFhkbDFTcmRDcHMyM2VqdnJmV1lZclZXN0kxUU1WeXBydzFLR2pVLVRlTHZpelpyUlA1RUhFaEZuY2Q2LWh5cUFsbHNnWDE3QW5YeVJoaGRBd3BPWXhUMXp2MUg1RWrSAXRBVV95cUxNMjl0OVZwVTRKNGFMcS1CTXpXUkQxaHhFSTBRVFBnS3hmQWdBR3F0aTY0MS1lS1hodXhNVWNyNjFrN3ZzM21YRFhlUXRQckl0ZDE1R2g0cGtsa1FKeGQwZktRRlMyWnBadW9GNnVKUWdzQ05wRA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [청년의사](https://news.google.com/rss/articles/CBMicEFVX3lxTFA1RkcwM29nU2kzaFhkbDFTcmRDcHMyM2VqdnJmV1lZclZXN0kxUU1WeXBydzFLR2pVLVRlTHZpelpyUlA1RUhFaEZuY2Q2LWh5cUFsbHNnWDE3QW5YeVJoaGRBd3BPWXhUMXp2MUg1RWrSAXRBVV95cUxNMjl0OVZwVTRKNGFMcS1CTXpXUkQxaHhFSTBRVFBnS3hmQWdBR3F0aTY0MS1lS1hodXhNVWNyNjFrN3ZzM21YRFhlUXRQckl0ZDE1R2g0cGtsa1FKeGQwZktRRlMyWnBadW9GNnVKUWdzQ05wRA?oc=5)
-
----
-
-### [일하며 움직이는 신체활동은 오히려 스트레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
-
-2026-12-07 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [문화투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
 
 ---
 

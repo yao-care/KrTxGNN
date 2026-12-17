@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "심장병 (heart disease) 관련 뉴스"
+title: "심장질환 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심장병 (heart disease) 관련 건강 뉴스. 뉴스 44건, 관련 의약품 4개."
+description: "심장질환 (heart disease) 관련 건강 뉴스. 뉴스 46건, 관련 의약품 4개."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# 심장병 (heart disease) 관련 뉴스
+# 심장질환 (heart disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="심장병 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심장병 (heart disease)</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 관련 의약품은 4개입니다.
+<p class="key-answer" data-question="심장질환 (heart disease) 관련 뉴스는 무엇인가요?">
+<strong>심장질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘심장병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘심장질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,23 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (46건)
+
+### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+2026-12-17
+
+출처: [디지털포커스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+---
+
+### [걸으라고 9년 권했는데⋯여성 심장병 안 줄었다](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9NTzBSOHFscDRxTk4wQlN2dVA4SVNLSWFwcDRJb09feWlmdVlMNS1BZDlGS2RFTGF5OG9kbXQwOWgwZw?oc=5)
+
+2026-12-17
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9NTzBSOHFscDRxTk4wQlN2dVA4SVNLSWFwcDRJb09feWlmdVlMNS1BZDlGS2RFTGF5OG9kbXQwOWgwZw?oc=5)
+
+---
 
 ### [뚝배기 달걀찜 바닥까지 긁어 먹었는데…의사가 꼽은 최악의 조리법](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
 

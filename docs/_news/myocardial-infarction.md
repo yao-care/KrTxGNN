@@ -3,9 +3,9 @@ layout: default
 title: "심근경색 (myocardial infarction) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 25건, 관련 의약품 11개."
+description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 27건, 관련 의약품 11개."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 심근경색 (myocardial infarction) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="심근경색 (myocardial infarction) 관련 뉴스는 무엇인가요?">
-<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 관련 의약품은 11개입니다.
+<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,23 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (27건)
+
+### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+2026-12-17
+
+출처: [디지털포커스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+---
+
+### [심근경색 입원 중 독감백신 접종, 1년 사망 위험 47%↓](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ObXdzS0JtTldJcF9HakNzLUNid01sUmw3RXlYcjhpUDNwWU5GT0NwcUk4dHBta2lPNWRkdTB4OGEwckNPNXBpRmpKdVRtWDE4UFVoTTNWSjlkX1ZRZ1FKWWZvSmNDeERROWVNcVpBaDBzWlJJSGc?oc=5)
+
+2026-12-17
+
+출처: [메디칼트리뷴](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ObXdzS0JtTldJcF9HakNzLUNid01sUmw3RXlYcjhpUDNwWU5GT0NwcUk4dHBta2lPNWRkdTB4OGEwckNPNXBpRmpKdVRtWDE4UFVoTTNWSjlkX1ZRZ1FKWWZvSmNDeERROWVNcVpBaDBzWlJJSGc?oc=5)
+
+---
 
 ### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
 

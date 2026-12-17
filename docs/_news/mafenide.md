@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Mafenide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/mafenide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Mafenide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Mafenide 관련 뉴스는 무엇인가요?">
-<strong>Mafenide</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Mafenide</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/mafenide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
+
+### [오프온 등드름바디워시2입 퍼퓸 쿨샴푸 올리브영 남자체취 살리실산 등여드름 샤워젤](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tYUxBN2UxS2JsNVB5Z1B1cjFubkdrYXhoODdjRldpRmQydFE2b0ZOM0dtRC1FMHVEbGdjcGNPS0F5cnJCTVU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tYUxBN2UxS2JsNVB5Z1B1cjFubkdrYXhoODdjRldpRmQydFE2b0ZOM0dtRC1FMHVEbGdjcGNPS0F5cnJCTVU0?oc=5)
+
+---
 
 ### [좁쌀여드름부터 붉은 여드름·흉터까지…동아제약,피부 고민별 솔루션 강화](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBla1NwcWNLT2Y4S3FaZGltaVJzVm5OUVlhU3ZrRjI1TjFHZVdFekZMX1lBSE1jbEtvMzlpM2xkVWZQNEp3cUxWaDJ6dl9wWkdQMEx4Mi1YeGVwR0JkUGdIZ0NNQ3FkZw?oc=5)
 

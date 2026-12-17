@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Dexrazoxane 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [사람 소변에서 드러난 대장균의 치명적 약점…요로감염 새 치료법 개발 실마리](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sd0gxeVpmN0Y3Mm9CX1JxTjdXV2o2aDliUnNXanJDVF9ZVlBUYVA5WURyLTZIMTIyQXBoOTlRMWtCSWtSOF9qa0t0TDdkTHd3SlBKbVF2bUg4TkFjajhnRkdyWEtCR00ybENSLQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sd0gxeVpmN0Y3Mm9CX1JxTjdXV2o2aDliUnNXanJDVF9ZVlBUYVA5WURyLTZIMTIyQXBoOTlRMWtCSWtSOF9qa0t0TDdkTHd3SlBKbVF2bUg4TkFjajhnRkdyWEtCR00ybENSLQ?oc=5)
+
+---
 
 ### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlubVBGZ09MZlVLN2tuVFJ1VzJvUHY3aVRNUmZJMi0ySVFZTXFFRmEtWktYSExXLTlwaldRbmR5WnJiRGhuMjZGcDdLYk05ZFJtX1hqNmhqVFFWWFFnd1BCemFfTjFrXy04SmJSblJMQ01za1k1X2xVVXNrbHhOZHBjSzhack1renFXYmVNRWZ5MTBjb211QkhR?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "천식 (asthma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "천식 (asthma) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 19개."
+description: "천식 (asthma) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 19개."
 permalink: /news/asthma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 천식 (asthma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="천식 (asthma) 관련 뉴스는 무엇인가요?">
-<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 19개입니다.
+<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 19개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -46,13 +46,29 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (16건)
+
+### [독감 검사 음성 후 열이 다시 나면 재검해야 하나요?](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
+
+2026-12-16
+
+출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
+
+---
 
 ### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
 
 2026-12-16
 
 출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
+
+---
+
+### [아기 코 점막 검사로 천식·알레르기 위험 조기에 발견 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vX1hseWM1cGVLcURVUXJlbGp0a1dvelIzS0tqaWZpQkozbHBDdDlzeFF6c0pjRFdpRGZLajlFQWJMSVloSmQ3S01RekozTkFtOEVwbWQ3WE1mRlBBX0cwV0RJRTU0dWRMSHpNWg?oc=5)
+
+2026-12-15
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vX1hseWM1cGVLcURVUXJlbGp0a1dvelIzS0tqaWZpQkozbHBDdDlzeFF6c0pjRFdpRGZLajlFQWJMSVloSmQ3S01RekozTkFtOEVwbWQ3WE1mRlBBX0cwV0RJRTU0dWRMSHpNWg?oc=5)
 
 ---
 

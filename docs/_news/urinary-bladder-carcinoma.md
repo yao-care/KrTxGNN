@@ -3,9 +3,9 @@ layout: default
 title: "방광암 (urinary bladder carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 2개."
+description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 2개."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # 방광암 (urinary bladder carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="방광암 (urinary bladder carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 2개입니다.
+<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (8건)
+
+### [[美특징주]모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과](https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDVsZFVTdjY1RjA1QVNtZU9FNkhCcVRHMWsxc08wZGJTTldXckJ4UFktay00SVNZeVViOXBRYnJjOHd4WUJraFZ4ODJPZzI2QTNOWEpNSklwcnVqY1h2TFVJWXBTR1VLSXZwZDdhNzNGenAyVWhmS3RJX0xGeHlQQg?oc=5)
+
+2026-12-17
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDVsZFVTdjY1RjA1QVNtZU9FNkhCcVRHMWsxc08wZGJTTldXckJ4UFktay00SVNZeVViOXBRYnJjOHd4WUJraFZ4ODJPZzI2QTNOWEpNSklwcnVqY1h2TFVJWXBTR1VLSXZwZDdhNzNGenAyVWhmS3RJX0xGeHlQQg?oc=5)
+
+---
+
+### [Merck·모더나, 방광암 임상에서 후속 개발 확대 기준 충족 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcmFwMXItekJvV2pmbWs3Q05leGIyQmNrc2o0YnR3cVpDVlF4RXJwUGhyOEdmaDcyNlVWQWd5YjE3MjFoRzBFRzkybmtlVEk4VUFVUnF0WGlscGRwNFFnMnBjWnUwdzloVU80LU5IWlA?oc=5)
+
+2026-12-17
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcmFwMXItekJvV2pmbWs3Q05leGIyQmNrc2o0YnR3cVpDVlF4RXJwUGhyOEdmaDcyNlVWQWd5YjE3MjFoRzBFRzkybmtlVEk4VUFVUnF0WGlscGRwNFFnMnBjWnUwdzloVU80LU5IWlA?oc=5)
+
+---
 
 ### [[AI 남동이] 증상 없는 반려견 방광암, 소변으로 '7.8개월' 먼저 포착](https://news.google.com/rss/articles/CBMic0FVX3lxTE02SlYtV2c3eU5KdXRMMUxzYmJuN1V3WFgtUVhtamRxVm9yY2JKencxZlFkd0lzNXJDQjRJLURQTDZ5bkpWVUdxaHlVZ0pNWTI4ZVlsVktMYmlHQXhzUDZ2N2xyZUM2VWtET3ZOVHkwUDloWlXSAXNBVV95cUxNNkpWLVdnN3lOSnV0TDFMc2JibjdVd1hYLVFYbWpkcVZvcmNiSnp3MWZRZHdJczVyQ0I0SS1EUEw2eW5KVlVHcWh5VWdKTVkyOGVZbFZLTGJpR0F4c1A2djdscmVDNlVrRE92TlR5MFA5aFpV?oc=5)
 

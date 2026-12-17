@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pregabalin 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Pregabalin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Pregabalin 관련 뉴스는 무엇인가요?">
-<strong>Pregabalin</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Pregabalin</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (21건)
+
+### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">경련</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “경련” → 기존 적응증</span>
+
+출처: [파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
+
+---
 
 ### [하모니, 뉴렐리스 최대 11.4억달러 인수…뇌전증 치료제 확보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxY2MtWUktTzdoel83N0R1V1RhMTJLMk1OeWJZbVBIS0pMZVI2MUdQRWdNajJ1TkxFbUJqUUVnU3c1NnUxLVdSbW43aDdzMno1bDhGYThn?oc=5)
 

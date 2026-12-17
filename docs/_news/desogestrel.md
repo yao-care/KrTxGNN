@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desogestrel 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Desogestrel 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Desogestrel 관련 뉴스는 무엇인가요?">
-<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,34 @@ last_modified_at: 2026-12-16
 <li>fat necrosis of breast</li>
 <li>lactation disease</li>
 <li>breast adenosis</li>
-<li>primary ovarian failure</li>
+<li class="indication-matched">primary ovarian failure<span class="indication-tag">📰 조기폐경</span></li>
 <li>취약 X 증후군 여성 보인자의 증상형 (symptomatic form of fragile X syndrome in female carrier)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (18건)
+
+### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “조기폐경” → 예측 적응증 ‘primary ovarian failure’ (L5)</span>
+
+출처: [디지털포커스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
+
+---
+
+### [오프온 등드름바디워시2입 퍼퓸 쿨샴푸 올리브영 남자체취 살리실산 등여드름 샤워젤](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tYUxBN2UxS2JsNVB5Z1B1cjFubkdrYXhoODdjRldpRmQydFE2b0ZOM0dtRC1FMHVEbGdjcGNPS0F5cnJCTVU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tYUxBN2UxS2JsNVB5Z1B1cjFubkdrYXhoODdjRldpRmQydFE2b0ZOM0dtRC1FMHVEbGdjcGNPS0F5cnJCTVU0?oc=5)
+
+---
 
 ### [좁쌀여드름부터 붉은 여드름·흉터까지…동아제약,피부 고민별 솔루션 강화](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBla1NwcWNLT2Y4S3FaZGltaVJzVm5OUVlhU3ZrRjI1TjFHZVdFekZMX1lBSE1jbEtvMzlpM2xkVWZQNEp3cUxWaDJ6dl9wWkdQMEx4Mi1YeGVwR0JkUGdIZ0NNQ3FkZw?oc=5)
 

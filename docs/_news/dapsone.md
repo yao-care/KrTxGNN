@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dapsone 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Dapsone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Dapsone 관련 뉴스는 무엇인가요?">
-<strong>Dapsone</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Dapsone</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/dapsone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
+
+### [얼굴 붉은 기와 뾰루지 반복된다면…주사피부염 의심 증상 살펴야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWUI5UUZSMnJabG1YbV83cXY3bzBTY0pIS0tleGw3ZmRvaHBrb3RWZFFlSHplUmRDaGMtVENTM2RXckpvUlRzNlFlWDBDYWI1SnpFWUllb2pMMTUwNVRjR0s4cXdpaFppTHdSeFlEOA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWUI5UUZSMnJabG1YbV83cXY3bzBTY0pIS0tleGw3ZmRvaHBrb3RWZFFlSHplUmRDaGMtVENTM2RXckpvUlRzNlFlWDBDYWI1SnpFWUllb2pMMTUwNVRjR0s4cXdpaFppTHdSeFlEOA?oc=5)
+
+---
 
 ### [땀 빼려다 안면부만 ‘화끈’… 운동•사우나 후 악화될 수 있는 얼굴 지루성피부염](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S0RSVmczVEhjVDhzVzJCaTZzQnQ5YVlyUlRPMk1CRjcwOTVVUFZhejVka3k4dnZvMXVKaFRQUUx5dThxVVpoaWFvdXlOcmhnRU5fQUdjalJTaldXOGFFZEVGSUdyb3EwY29WZjh2RdIBc0FVX3lxTE83SElYNVEyV0FwRW1DLTZRbkowX1I0X1RPazRkSm9ndkFjNlBNNHIzTXB3UW1LeGlZTmJKX3ExeUpfOWRUR0ZCNmQ2MHhoN0Jkbm9kNUNsY2pZOEVYTFltVkJEY1Q4X3c5QWoxQ0hrYmdFcUU?oc=5)
 

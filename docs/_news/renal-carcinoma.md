@@ -3,9 +3,9 @@ layout: default
 title: "신장암 (renal carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 1개."
+description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 1개."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # 신장암 (renal carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="신장암 (renal carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 1개입니다.
+<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [17세 소녀가 혈뇨 때문에 병원에 갔다가 희귀 신장암 진단을 받고 큰 충격을 받았다.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXBxN2E4X2NYVjlwamFnV3ZVUXY4LXF3R2lya0sxbEppWmVyVXcxakp4TV9ycDhDV0VKaS0xUThfOVJUZWoyd2Y3U0lvUmQya0pVSUhoeFhNVnFfak10NF9RcGFkUUtjWko1bEpCTTN3bXpJYmhDclVjVXRsaGhXLUduVTJWLWo2WURYeFZGc2ZoQ1FpRjZCRHdxb3EzbnFKWkktQjBwcFNQNHc?oc=5)
+
+2026-12-17
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXBxN2E4X2NYVjlwamFnV3ZVUXY4LXF3R2lya0sxbEppWmVyVXcxakp4TV9ycDhDV0VKaS0xUThfOVJUZWoyd2Y3U0lvUmQya0pVSUhoeFhNVnFfak10NF9RcGFkUUtjWko1bEpCTTN3bXpJYmhDclVjVXRsaGhXLUduVTJWLWo2WURYeFZGc2ZoQ1FpRjZCRHdxb3EzbnFKWkktQjBwcFNQNHc?oc=5)
+
+---
 
 ### [연구 결과: 새로운 AI 도구가 CT 스캔을 통해 신장암을 조기에 발견하는 데 도움을 줍니다.](https://news.google.com/rss/articles/CBMingFBVV95cUxQb21LZDlDUHZIXzFOWEpOX2pwWlpidWttZFV3LVJPano1Z3JEWVYzRC1PQzNFTWlOQ2lKWWF1dzdYZ0FrNUdhRUR1Ym1UckFWY3FXM2QwRHo0T3Jwclp6bzgzcFVZZ1dFSlM5WVVjcFFwREVrX0dydWhUSTlXNVVKSzJyaVdYTk1jUzhoNGJxNVdIMmg2ekRPeGZiYTZkZw?oc=5)
 

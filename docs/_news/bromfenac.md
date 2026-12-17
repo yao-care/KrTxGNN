@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bromfenac 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Bromfenac 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Bromfenac 관련 뉴스는 무엇인가요?">
-<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (9건)
+
+### [셀트리온, '아이덴젤트' 브라질 출시…안질환 공략](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UejlBUzZYakp0SG9hN3hzbF9rTG15UDFPTHdzbWNRckFxdWpRcVk1dExMS1ozcGRjZkh6c3dka0tYVHpDNzlUWEF4U1VfeWt2cGlwckhDZW9WNGdncTRqZtIBeEFVX3lxTFBRRGZPeVhrdTZTNGI1U3E2bHBSNzFNZ3h2UC00MzlTTzIyTGFOZlZFYUVZYjREVWRhelFMcVhCeEcxMjN5YUhpRHhsZ2djb2ZzSG1FOTVHaXB4c1NZLW1wWHhlWi1XMUxYd1Q5NWY0LTNqMWFqM3QzdA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L1)</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UejlBUzZYakp0SG9hN3hzbF9rTG15UDFPTHdzbWNRckFxdWpRcVk1dExMS1ozcGRjZkh6c3dka0tYVHpDNzlUWEF4U1VfeWt2cGlwckhDZW9WNGdncTRqZtIBeEFVX3lxTFBRRGZPeVhrdTZTNGI1U3E2bHBSNzFNZ3h2UC00MzlTTzIyTGFOZlZFYUVZYjREVWRhelFMcVhCeEcxMjN5YUhpRHhsZ2djb2ZzSG1FOTVHaXB4c1NZLW1wWHhlWi1XMUxYd1Q5NWY0LTNqMWFqM3QzdA?oc=5)
+
+---
+
+### [셀트리온, 브라질서 안질환 치료제 ‘아이덴젤트’ 출시](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwQmp5dFZYMDktTTlJWGdRYzRydUh5cVFmNGRtTWg2R0NfdDJ1Qm1GMG11RElWVWNUNDlkR1B6Ui1ZN1F4VXZ1cjdpUlBlNFh5STQxY2NzeDVlUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L1)</span>
+
+출처: [브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwQmp5dFZYMDktTTlJWGdRYzRydUh5cVFmNGRtTWg2R0NfdDJ1Qm1GMG11RElWVWNUNDlkR1B6Ui1ZN1F4VXZ1cjdpUlBlNFh5STQxY2NzeDVlUQ?oc=5)
+
+---
 
 ### [차승원, "검버섯 폈다" 박명수 민낯 저격... 필사적 얼굴 사수](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLLWxQLWljblhXampWdTVLSUJmSWt4anpQdjEyUWFYR3AtREZCQzRWX25lQ2JUNl9NRkpodnJ1bEJnYVMyaTZ1YVNNcmVDQQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "피부염 (dermatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 24개."
+description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 24개."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # 피부염 (dermatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="피부염 (dermatitis) 관련 뉴스는 무엇인가요?">
-<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 24개입니다.
+<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 24개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -58,7 +58,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
+
+### [얼굴 붉은 기와 뾰루지 반복된다면…주사피부염 의심 증상 살펴야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWUI5UUZSMnJabG1YbV83cXY3bzBTY0pIS0tleGw3ZmRvaHBrb3RWZFFlSHplUmRDaGMtVENTM2RXckpvUlRzNlFlWDBDYWI1SnpFWUllb2pMMTUwNVRjR0s4cXdpaFppTHdSeFlEOA?oc=5)
+
+2026-12-17
+
+출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWUI5UUZSMnJabG1YbV83cXY3bzBTY0pIS0tleGw3ZmRvaHBrb3RWZFFlSHplUmRDaGMtVENTM2RXckpvUlRzNlFlWDBDYWI1SnpFWUllb2pMMTUwNVRjR0s4cXdpaFppTHdSeFlEOA?oc=5)
+
+---
 
 ### [땀 빼려다 안면부만 ‘화끈’… 운동•사우나 후 악화될 수 있는 얼굴 지루성피부염](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S0RSVmczVEhjVDhzVzJCaTZzQnQ5YVlyUlRPMk1CRjcwOTVVUFZhejVka3k4dnZvMXVKaFRQUUx5dThxVVpoaWFvdXlOcmhnRU5fQUdjalJTaldXOGFFZEVGSUdyb3EwY29WZjh2RdIBc0FVX3lxTE83SElYNVEyV0FwRW1DLTZRbkowX1I0X1RPazRkSm9ndkFjNlBNNHIzTXB3UW1LeGlZTmJKX3ExeUpfOWRUR0ZCNmQ2MHhoN0Jkbm9kNUNsY2pZOEVYTFltVkJEY1Q4X3c5QWoxQ0hrYmdFcUU?oc=5)
 
