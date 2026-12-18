@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ramipril 관련 뉴스
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVEd4RGF6eF9SYXdjNHlUcExpdUtaU2t2REFzcm1zNW5uWGl4TGRPV290cVZTQ2czbUJIWGJjMnN1ZEpCNmttN3dNZGppQjBxbTI4d0JhMGJBQUJFY2Fud0NUUDJpT0tlTFE?oc=5)
+
+---
+
+### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 
 ---
 
@@ -259,6 +269,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
+
+---
+
+### [심장마비·뇌졸중 위험, 30년 전부터 예측 가능](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “혈관질환” → 기존 적응증; “심근경색” → 기존 적응증</span>
+
+출처: [위클리코리아](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
 
 출처: [더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9INVRjXzRiZXltVXF3QnpRdXV2T2lHY0ctaXVfaFpWbVB5UFVhaEhyZlJpZVNNQXduRUVFNjh3ZzJTVTVrSE40bGxWbw?oc=5)
-
----
-
-### [청도군보건소, 겨울철 뇌혈관질환 예방 > 뉴스 | 대구경북일보](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUszeFBRSlJNZm9UR2pwaERvdmVRcXg4d3dzUkZTNG9PdlEybzcxZVRMYVZaRXlId09RblRXb2FtSjNFMjMySmVLQnJFTFJpa0NiWkU1b0VPXzU0TndFT1JhVFlnSmRVS1M0Y21xTDktYnJNcFhyeWNWT3Yyc3NmUU1JeTJndw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
-
-출처: [대구경북일보](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUszeFBRSlJNZm9UR2pwaERvdmVRcXg4d3dzUkZTNG9PdlEybzcxZVRMYVZaRXlId09RblRXb2FtSjNFMjMySmVLQnJFTFJpa0NiWkU1b0VPXzU0TndFT1JhVFlnSmRVS1M0Y21xTDktYnJNcFhyeWNWT3Yyc3NmUU1JeTJndw?oc=5)
-
----
-
-### [독감 확진 후 1주일 심근경색 위험 6배…고위험군 접종률 34% 그쳐 - Dosya Haber](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IbGs1NXhBVTZ5OGtnNktHRGFSa2NHNUdNSXpuMzJ5cDN1SndfckJJMU1mR1NtODJOaXFyUWc0OFFFOHpKcG9SRjBHS1MwTWlWeDNTakQ3ZURfZnFQTTQ3UUx6b1k5RkVLbXc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [Dosya Haber](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IbGs1NXhBVTZ5OGtnNktHRGFSa2NHNUdNSXpuMzJ5cDN1SndfckJJMU1mR1NtODJOaXFyUWc0OFFFOHpKcG9SRjBHS1MwTWlWeDNTakQ3ZURfZnFQTTQ3UUx6b1k5RkVLbXc?oc=5)
 
 ---
 

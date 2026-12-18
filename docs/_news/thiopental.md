@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Thiopental 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Thiopental 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Thiopental 관련 뉴스는 무엇인가요?">
-<strong>Thiopental</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Thiopental</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
+
+### [응에안시는 학교 내 약물 남용을 막기 위한 "방어막"을 구축하고 있습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0EtRHEzb0diTFRHUURhc1FxVEIxQW5zS182VG1fRjRLeHZkeG0tZUwyYlVhRkJNTmlYQVh2dldpVkFON0VNSEg1YkNrMnduNzBuYl9QS1RFdFVGbGFNTE96V0cxRTBuOWpsMFNiMFl6LW1NUHF0SkRZUVpRakVhVVBxaXpSNk1pWFNPS0ZFYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">약물 남용</span>
+
+<span class="news-basis">연결 근거: “약물 남용” → 예측 적응증 ‘substance abuse/dependence’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0EtRHEzb0diTFRHUURhc1FxVEIxQW5zS182VG1fRjRLeHZkeG0tZUwyYlVhRkJNTmlYQVh2dldpVkFON0VNSEg1YkNrMnduNzBuYl9QS1RFdFVGbGFNTE96V0cxRTBuOWpsMFNiMFl6LW1NUHF0SkRZUVpRakVhVVBxaXpSNk1pWFNPS0ZFYw?oc=5)
+
+---
 
 ### [안장성, 학교 내 약물 남용 방지 '방어막' 구축.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXQ1bDgyblF2SlZzdjVUWU4wMXFrWU1KUkFqYzZrenRrcU05S2VBOFRhdmpmSi1aUzduYXRxRk43aXg1SEROSkw2VExGQW5CU2d4N2czT1R3d1FZUmV5THdlWmxQS3ZUTjhuSExqS0V3cGhtc2tkOTN3cHRYV2hHSVg0SXM5RllUS3ozYjE3ZGE?oc=5)
 

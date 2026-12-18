@@ -3,9 +3,9 @@ layout: default
 title: "안구건조증 (dry eye syndrome) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "안구건조증 (dry eye syndrome) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 3개."
+description: "안구건조증 (dry eye syndrome) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 3개."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 안구건조증 (dry eye syndrome) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="안구건조증 (dry eye syndrome) 관련 뉴스는 무엇인가요?">
-<strong>안구건조증 (dry eye syndrome)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 3개입니다.
+<strong>안구건조증 (dry eye syndrome)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [난방·스마트폰에 마르는 눈… 안구건조증 줄이는 인공눈물·생활 수칙](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CYTVSa2llRDlSb3MyNGJETlVvb1lBZDFnV0EwNkhWNjF1NFF1dm9pTUVjLTlsa2ZfaFBYcUI2Yjh0T1hMeUMtN201eXdfY0U?oc=5)
+
+2026-12-17
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CYTVSa2llRDlSb3MyNGJETlVvb1lBZDFnV0EwNkhWNjF1NFF1dm9pTUVjLTlsa2ZfaFBYcUI2Yjh0T1hMeUMtN201eXdfY0U?oc=5)
+
+---
 
 ### [눈 뻑뻑해 ‘오메가3’ 1년 먹었는데…가짜약과 큰 차이 없었다고?](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpOHVHXzJPek8zTEJlcHNOblpFY25Zc2lENVJyWDdYby1yR3RxY1RPY3BpaDlkbDk4dm9uejVJejJ3bWlPMlV3R043LWdyOTg2YnZwNnJiaVg?oc=5)
 

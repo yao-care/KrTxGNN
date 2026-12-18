@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "당뇨 (diabetes mellitus) 관련 뉴스"
+title: "당뇨병 (diabetes mellitus) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "당뇨 (diabetes mellitus) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 19개."
+description: "당뇨병 (diabetes mellitus) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 19개."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# 당뇨 (diabetes mellitus) 관련 뉴스
+# 당뇨병 (diabetes mellitus) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="당뇨 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
-<strong>당뇨 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 19개입니다.
+<p class="key-answer" data-question="당뇨병 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
+<strong>당뇨병 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 19개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘당뇨’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘당뇨병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -43,6 +43,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [치솟던 당뇨병 유병률 꺾은 세계 첫 국가 모리셔스… 20년 공중보건 정책이 만든 반전](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckowNjhLYldLdHZjSGR3WFNZTXUxOHVkbGtaY21DMUUwRnZLR0hIRHNUcU4wMDZBY2ZReHNBVXFyeGwtQXE2dV9laU12b1lCRkEtclF6QWgtWWx3OUVLdFNhZUdTcFVIWlM5em9UMWV0WnF2dHNxRVo2Q2loV0hPV0k1U0lOdEc0SVl4bXFhV0ZHOGRBdjRLX04wNm5VRVgwM1JxLXoxT2N6MUIzMGZxeUM4Tm5TODZ1TGdSdktpUVdmWWc?oc=5)
+
+2026-12-18
+
+출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckowNjhLYldLdHZjSGR3WFNZTXUxOHVkbGtaY21DMUUwRnZLR0hIRHNUcU4wMDZBY2ZReHNBVXFyeGwtQXE2dV9laU12b1lCRkEtclF6QWgtWWx3OUVLdFNhZUdTcFVIWlM5em9UMWV0WnF2dHNxRVo2Q2loV0hPV0k1U0lOdEc0SVl4bXFhV0ZHOGRBdjRLX04wNm5VRVgwM1JxLXoxT2N6MUIzMGZxeUM4Tm5TODZ1TGdSdktpUVdmWWc?oc=5)
+
+---
 
 ### [당뇨·비만 치료제 엠파글리플로진, 복용 2주 만에 심혈관 염증 유발 혈액 세포 응집체 감소 확인](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RS0t6THZucTh6TkZfZE45LWtDYm4yTXJIT2ZmQzVkNmpZY0lCb2pnSzh0bThEc2ZWU0FNdVFYSXZFYkNLLTJTaloxZ1BOU0E?oc=5)
 
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-17
 2026-12-05
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
-
----
-
-### [산전 진료기록으로 임신 12주에 합병증 예측…임신성 당뇨병 판별 성능 가장 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLUkwTG9WT1NuUHBtb0MzRlVLS2NOOVFxUjE0S1BDdVJxSWJpREdUQkhNSjZHaDFUOXotdjJ3Ulp0bnJMUlk5M0V4d0xUSkE4NUxmRGhta3VXVTFUOGNBWWw2MjlsZXQyOERPcA?oc=5)
-
-2026-12-05
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLUkwTG9WT1NuUHBtb0MzRlVLS2NOOVFxUjE0S1BDdVJxSWJpREdUQkhNSjZHaDFUOXotdjJ3Ulp0bnJMUlk5M0V4d0xUSkE4NUxmRGhta3VXVTFUOGNBWWw2MjlsZXQyOERPcA?oc=5)
 
 ---
 

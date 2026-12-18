@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "우울증 (depression) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -44,6 +44,30 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
+
+2026-12-18
+
+출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
+
+---
+
+### [국산 디지털치료기 개발 다시 불붙나…우울증 등 시장 활황](https://news.google.com/rss/articles/CBMickFVX3lxTFBDT0M3LWRRWl9LcFhOM3NkZTBjQzBSempMN3VmcXdJaF9zdWZxd0JaX1k4LXhQTVNZZmhOXzBtN1RyVnNoZVNaaVFkM01VajQxLUJRNWR3VTF5X0p1bndDcndXUmVBWnpLOElkaW5rN2padw?oc=5)
+
+2026-12-18
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTFBDT0M3LWRRWl9LcFhOM3NkZTBjQzBSempMN3VmcXdJaF9zdWZxd0JaX1k4LXhQTVNZZmhOXzBtN1RyVnNoZVNaaVFkM01VajQxLUJRNWR3VTF5X0p1bndDcndXUmVBWnpLOElkaW5rN2padw?oc=5)
+
+---
+
+### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+
+2026-12-17
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+
+---
 
 ### [H.C. Wainwright, Xenon Pharmaceuticals 우울증 3상 호조에 매수 의견 유지 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
 
@@ -418,30 +442,6 @@ last_modified_at: 2026-12-17
 2026-12-01
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ranFUbXcteHhLRnl0VmFKM2Y3MG1WWE1UMW8xRFBWUW5rSTdieUM4WlcxbENydXluOHRuZzVmaTlCWko1N2ZIX2tCd1YySWw3d19EWmZzSS1CTEVrTEhic2JENjBycUhHbDNTcg?oc=5)
-
----
-
-### [군대 갈 사람 없어지자 “우울증 있어도 현역 가능성↑”…국방부 새 병역 기준에 ‘시끌’](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NEVvQm1zVHNQX3piRDFsZDNHamh3VGZfbS1ibDUwMTVrV2RIYXBETzhvY1I2dXNGQ09EXzdCV2xnQncyUlNvYWhLbG16d3hSUGfSAVNBVV95cUxOY25vZ05pbVZRVlRRM21iTVFHMlIyRGdQZHp4enVJTTR6TEtlZGgxdjh6aEdTZnF4VThadGZqbjYyME9iV2cyZTJ3cFJJQkhWclpfTQ?oc=5)
-
-2026-11-30
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NEVvQm1zVHNQX3piRDFsZDNHamh3VGZfbS1ibDUwMTVrV2RIYXBETzhvY1I2dXNGQ09EXzdCV2xnQncyUlNvYWhLbG16d3hSUGfSAVNBVV95cUxOY25vZ05pbVZRVlRRM21iTVFHMlIyRGdQZHp4enVJTTR6TEtlZGgxdjh6aEdTZnF4VThadGZqbjYyME9iV2cyZTJ3cFJJQkhWclpfTQ?oc=5)
-
----
-
-### [“샤워하고 귀찮다고 ‘이것’ 안 발랐다간”…뇌 건강에도 적신호? [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVzJvcHB2UVdTTDIwZTAtR2dGWHdJOVV6enNtM3VMRWpCaWx2SHcwSENXb1RLcGFQSGNkdHJrUVFjdllrU3NPc0hYdGRWcXcxcGfSAVNBVV95cUxNWmRKX2RhZDg4UHF5c0ZIeGM1TXFfUXBNcnZjLTd2aFdCaEY0R25WWHJYMWNlRC1EbmJjSnAtY192X3pPSjRXWWI0VjZKSEgxVWc0WQ?oc=5)
-
-2026-11-28
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVzJvcHB2UVdTTDIwZTAtR2dGWHdJOVV6enNtM3VMRWpCaWx2SHcwSENXb1RLcGFQSGNkdHJrUVFjdllrU3NPc0hYdGRWcXcxcGfSAVNBVV95cUxNWmRKX2RhZDg4UHF5c0ZIeGM1TXFfUXBNcnZjLTd2aFdCaEY0R25WWHJYMWNlRC1EbmJjSnAtY192X3pPSjRXWWI0VjZKSEgxVWc0WQ?oc=5)
-
----
-
-### [기억력 멀쩡한 노인, 우울증 심해진다면…뇌 속 타우 쌓였을 수도](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xbXY0Z29SWjNIdVAtdnR0RHU5YmpGbUtzSWRjNGl6WVAtY1JIR25vN1ZvaTFFSkhQc1RYNF9lMjlaTUFKZ1pyRGV2TENVcW55R18xbWwwVk05SmY4Q1RlbUZR?oc=5)
-
-2026-11-27
-
-출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xbXY0Z29SWjNIdVAtdnR0RHU5YmpGbUtzSWRjNGl6WVAtY1JIR25vN1ZvaTFFSkhQc1RYNF9lMjlaTUFKZ1pyRGV2TENVcW55R18xbWwwVk05SmY4Q1RlbUZR?oc=5)
 
 ---
 

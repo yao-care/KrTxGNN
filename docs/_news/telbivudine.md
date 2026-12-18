@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Telbivudine 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/telbivudine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Telbivudine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Telbivudine 관련 뉴스는 무엇인가요?">
-<strong>Telbivudine</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Telbivudine</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/telbivudine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (16건)
+
+### [만성 B형간염 치료 패러다임 변화…동아ST ‘타프리아정’ 주목](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0MzUtN0tiR0w1UE9pTHpIcG90SlVnRC0tVlBIOTI5alk5d3d2dmlkM3pFNTVzQnlQdGpMeUlCc1M5a21FTW52N2ZUNUlzS1dmYWVrM1pYWlZtYnV5RmJ3Q042d21WWjg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">만성 B형간염</span>
+
+<span class="news-basis">연결 근거: “만성 B형간염” → 기존 적응증</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0MzUtN0tiR0w1UE9pTHpIcG90SlVnRC0tVlBIOTI5alk5d3d2dmlkM3pFNTVzQnlQdGpMeUlCc1M5a21FTW52N2ZUNUlzS1dmYWVrM1pYWlZtYnV5RmJ3Q042d21WWjg?oc=5)
+
+---
 
 ### ["간수치 정상도 치료" 달라지는 만성 B형간염 치료 패러다임](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hYXRBdGJFaUwzSUxrVFRQakZpcjd2TnhDYmpXX3pmVG8yMlZhX0xOQWg4NE1xamZuVVI2WlVGYzdBYXZobjd2ZDlfNXJ1Smpva0VDZ0V2bnh2cmpWNGhzVHo2ZV83MEk1UGNMQUFKYjB5QXBHcFE?oc=5)
 
@@ -60,6 +70,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSVA5WnQwTEx6SHpBR051UjU1blR4X1RIT2hzQVZjMGJOQm9jWVdHSnVEb1ozc3hSRTJ3eVU2a0pYMHBJaW1yeWQ3cFl4bW8zbmxF?oc=5)
+
+---
+
+### [로킷헬스케어, 지방간염 후보 'RKG-101' 한·미 특허 7건 출원](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTTNxZlM4MVZyUkJCUENQU3lMUWUtd0szelhObW9ndGdjWTZ0M0doWHBmSjltRHJkX2dLajJxeFBmc0Nsd29HOHhOalpFY1M3ZHRMRkxEcXpfd3VFVGptaHYtcEZibFlBVFRIdVh2c3lIcjZVRjVhd2FB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">간염</span>
+
+<span class="news-basis">연결 근거: “간염” → 기존 적응증</span>
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTTNxZlM4MVZyUkJCUENQU3lMUWUtd0szelhObW9ndGdjWTZ0M0doWHBmSjltRHJkX2dLajJxeFBmc0Nsd29HOHhOalpFY1M3ZHRMRkxEcXpfd3VFVGptaHYtcEZibFlBVFRIdVh2c3lIcjZVRjVhd2FB?oc=5)
 
 ---
 

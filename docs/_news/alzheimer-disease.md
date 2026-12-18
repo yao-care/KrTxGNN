@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "치매 (alzheimer disease) 관련 뉴스"
+title: "알츠하이머병 (alzheimer disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
+description: "알츠하이머병 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# 치매 (alzheimer disease) 관련 뉴스
+# 알츠하이머병 (alzheimer disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="치매 (alzheimer disease) 관련 뉴스는 무엇인가요?">
-<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 3개입니다.
+<p class="key-answer" data-question="알츠하이머병 (alzheimer disease) 관련 뉴스는 무엇인가요?">
+<strong>알츠하이머병 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘치매’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘알츠하이머병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [폐경기 호르몬요법, 치매·알츠하이머병 예방 근거 없어](https://news.google.com/rss/articles/CBMia0FVX3lxTFBOb1FEUXdLdEt3T0t4cVVqblVDcjFFM3l6T1NTZWN2N0FveUlQaDAwZTJVbWxyX1o0SG1zaUtsVkd4M0dqY0RwQUZIdEtJSGhvQnhqNnJDcXdSOFRVd0FUdmdKTmJQVklsVkhF?oc=5)
+
+2026-12-18
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBOb1FEUXdLdEt3T0t4cVVqblVDcjFFM3l6T1NTZWN2N0FveUlQaDAwZTJVbWxyX1o0SG1zaUtsVkd4M0dqY0RwQUZIdEtJSGhvQnhqNnJDcXdSOFRVd0FUdmdKTmJQVklsVkhF?oc=5)
+
+---
 
 ### [폐경기 호르몬 치료, 치매 막을 수 있을까?](https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYk1SNS11V01ESFc4TlZKaWI0NW5LalJTNkxvZFVmSUVDR0dEZmVUT1Rmc2k0UFZzYzJCOXVseVl3azEtM0pDTFUybVNVaHFzOTFiQ0dzUjg5VXhxNG5leGV3cjY0WTNRS3c?oc=5)
 
@@ -50,7 +58,7 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [27만 명의 혈액 분석…치매 발병 위험 예측할 새로운 단서 발견](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
+### [27만 명 혈액 분석…치매 발병 위험 예측 새로운 단서 발견](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
 
 2026-12-17
 
@@ -423,14 +431,6 @@ last_modified_at: 2026-12-17
 2026-12-06
 
 출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpZ2gyRDQ4TkY1cmpZaGRrTl93allhYmo3SHB1ZEJmeU1kV3hWMXRJZkpGMzZHVUFvNFJqZUJoc0dEdGJENGVIRmJ1ejBQSkpkSVJFRFBR?oc=5)
-
----
-
-### [[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
-
-2026-12-06
-
-출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5)
 
 ---
 

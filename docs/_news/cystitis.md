@@ -3,9 +3,9 @@ layout: default
 title: "방광염 (cystitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "방광염 (cystitis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 1개."
+description: "방광염 (cystitis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 1개."
 permalink: /news/cystitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # 방광염 (cystitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="방광염 (cystitis) 관련 뉴스는 무엇인가요?">
-<strong>방광염 (cystitis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 1개입니다.
+<strong>방광염 (cystitis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [“방광염에 크랜베리만 좋을까?”…요로 건강에 주목할 만한 영양 성분 5가지](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zS3hrWUlpdzBFc0ZhMlliRzdaRHplM0tIVGFiX1pqUzkyNEkyT1I3M0dOaGlmVWhwa1kxNzBWQ0JXM2tjSUZqUmNtcWhzbENtMy1oYzEtOVBsMnU5VWhpSjF5a2ljMDdlWXc?oc=5)
+
+2026-12-17
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zS3hrWUlpdzBFc0ZhMlliRzdaRHplM0tIVGFiX1pqUzkyNEkyT1I3M0dOaGlmVWhwa1kxNzBWQ0JXM2tjSUZqUmNtcWhzbENtMy1oYzEtOVBsMnU5VWhpSjF5a2ljMDdlWXc?oc=5)
+
+---
 
 ### [방광염인 줄만 알았는데 … 고열·통증, 급성신우신염?](https://news.google.com/rss/articles/CBMiTkFVX3lxTE56amVKbmQxWnU1NjhzSDl6VXYtYTREX2daVE9iM1UxZ2IwZlNQQUZQa1pDREhNR0tCZktEWDdSQ2RnWXBWM2J2T2JvM1VFUQ?oc=5)
 

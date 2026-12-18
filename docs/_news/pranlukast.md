@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pranlukast 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/pranlukast/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Pranlukast 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Pranlukast 관련 뉴스는 무엇인가요?">
-<strong>Pranlukast</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Pranlukast</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/pranlukast/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (26건)
 
 ### [독감 검사 음성 후 열이 다시 나면 재검해야 하나요?](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
 
@@ -72,6 +72,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L4)</span>
 
 출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
+
+---
+
+### [양주시 보건소, ‘2026년 아토피·천식 예방관리사업’ 기관 부문 경기도지사상 수상](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [미디어투데이](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
 
 ---
 

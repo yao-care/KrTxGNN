@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desogestrel 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Desogestrel 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Desogestrel 관련 뉴스는 무엇인가요?">
-<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (21건)
+
+### [현대약품 '윈레비' 출시…성인 여성 여드름 활용 모색](https://news.google.com/rss/articles/CBMickFVX3lxTE1kZlR0R21ZOGhJR2RjQlhxamxqTWFGYy1BZXZ6ckNma2NGY1FDeUNVZTJ6TC1xNFh4b1ZQQ29FNXNPSW15Ni04RWljMWp4N3lxTkFOTUZGTHVpX2lXb3BlWTNmUEtLb1Nia2pGcXhmNFI4Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTE1kZlR0R21ZOGhJR2RjQlhxamxqTWFGYy1BZXZ6ckNma2NGY1FDeUNVZTJ6TC1xNFh4b1ZQQ29FNXNPSW15Ni04RWljMWp4N3lxTkFOTUZGTHVpX2lXb3BlWTNmUEtLb1Nia2pGcXhmNFI4Zw?oc=5)
+
+---
+
+### [벌침액(봉독) 이용해 여드름 치료제 만든다](https://news.google.com/rss/articles/CBMigwFBVV95cUxONkp2M253ODI3MDIzckxyaGp2OW1HNVhwM2I4ckc1TnpVT3VneE9RVUpWU01nUzVJMnF3b3FWZjhiVUd0MFpGbmYwdlhxRDlXdnBXZi1IQmdBVk9TV2p6dUhmQXhTaDB0bWtsWjZiaVlxSjNVc0E1UWNZM1ZxMXVCZ0pxRQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMigwFBVV95cUxONkp2M253ODI3MDIzckxyaGp2OW1HNVhwM2I4ckc1TnpVT3VneE9RVUpWU01nUzVJMnF3b3FWZjhiVUd0MFpGbmYwdlhxRDlXdnBXZi1IQmdBVk9TV2p6dUhmQXhTaDB0bWtsWjZiaVlxSjNVc0E1UWNZM1ZxMXVCZ0pxRQ?oc=5)
+
+---
 
 ### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
 
@@ -61,6 +81,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
 
 출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tYUxBN2UxS2JsNVB5Z1B1cjFubkdrYXhoODdjRldpRmQydFE2b0ZOM0dtRC1FMHVEbGdjcGNPS0F5cnJCTVU0?oc=5)
+
+---
+
+### [커지는 여드름 치료제 시장... 동아제약, 애크·노스로 공략 강화](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MQVVPQkhfR21mOGd5TXFPa2hBejV1ZjlGMFZxZ0FpbkVLTmhocTFWSEtyMUJzWWY2NjdkTlU3Zkk2UDRBSjdrT1JVejg2dEpaQmxGTngtMFRQTk14ZUlSMF9FcTFYdWdT?oc=5)
+
+2026-12-15 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MQVVPQkhfR21mOGd5TXFPa2hBejV1ZjlGMFZxZ0FpbkVLTmhocTFWSEtyMUJzWWY2NjdkTlU3Zkk2UDRBSjdrT1JVejg2dEpaQmxGTngtMFRQTk14ZUlSMF9FcTFYdWdT?oc=5)
 
 ---
 

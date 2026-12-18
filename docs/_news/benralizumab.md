@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Benralizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Benralizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Benralizumab 관련 뉴스는 무엇인가요?">
-<strong>Benralizumab</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Benralizumab</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (30건)
+
+### [아트랄자 반응 아토피 피부염 환자, 투약 휴지 가능성 제시](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnUHQ5UzFJQXhObFQyMS1qXy1TNzdRRFdPNk5pNk8zTlJ4VU5UX1V4STZUMHp3MHR2NWVmZmF3empyODNwalE1cS1Kei1jZGo0VTJuYWIxdjhWQTYxTTJyODJnX0J4YWVu?oc=5)
+
+2026-12-17 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnUHQ5UzFJQXhObFQyMS1qXy1TNzdRRFdPNk5pNk8zTlJ4VU5UX1V4STZUMHp3MHR2NWVmZmF3empyODNwalE1cS1Kei1jZGo0VTJuYWIxdjhWQTYxTTJyODJnX0J4YWVu?oc=5)
+
+---
 
 ### [얼굴 붉은 기와 뾰루지 반복된다면…주사피부염 의심 증상 살펴야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWUI5UUZSMnJabG1YbV83cXY3bzBTY0pIS0tleGw3ZmRvaHBrb3RWZFFlSHplUmRDaGMtVENTM2RXckpvUlRzNlFlWDBDYWI1SnpFWUllb2pMMTUwNVRjR0s4cXdpaFppTHdSeFlEOA?oc=5)
 
@@ -76,6 +86,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vX1hseWM1cGVLcURVUXJlbGp0a1dvelIzS0tqaWZpQkozbHBDdDlzeFF6c0pjRFdpRGZLajlFQWJMSVloSmQ3S01RekozTkFtOEVwbWQ3WE1mRlBBX0cwV0RJRTU0dWRMSHpNWg?oc=5)
+
+---
+
+### [양주시 보건소, ‘2026년 아토피·천식 예방관리사업’ 기관 부문 경기도지사상 수상](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [미디어투데이](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
 
 ---
 

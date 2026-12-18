@@ -3,9 +3,9 @@ layout: default
 title: "약물 남용 (substance abuse/dependence) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "약물 남용 (substance abuse/dependence) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 1개."
+description: "약물 남용 (substance abuse/dependence) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 1개."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # 약물 남용 (substance abuse/dependence) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="약물 남용 (substance abuse/dependence) 관련 뉴스는 무엇인가요?">
-<strong>약물 남용 (substance abuse/dependence)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 1개입니다.
+<strong>약물 남용 (substance abuse/dependence)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [응에안시는 학교 내 약물 남용을 막기 위한 "방어막"을 구축하고 있습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0EtRHEzb0diTFRHUURhc1FxVEIxQW5zS182VG1fRjRLeHZkeG0tZUwyYlVhRkJNTmlYQVh2dldpVkFON0VNSEg1YkNrMnduNzBuYl9QS1RFdFVGbGFNTE96V0cxRTBuOWpsMFNiMFl6LW1NUHF0SkRZUVpRakVhVVBxaXpSNk1pWFNPS0ZFYw?oc=5)
+
+2026-12-18
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0EtRHEzb0diTFRHUURhc1FxVEIxQW5zS182VG1fRjRLeHZkeG0tZUwyYlVhRkJNTmlYQVh2dldpVkFON0VNSEg1YkNrMnduNzBuYl9QS1RFdFVGbGFNTE96V0cxRTBuOWpsMFNiMFl6LW1NUHF0SkRZUVpRakVhVVBxaXpSNk1pWFNPS0ZFYw?oc=5)
+
+---
 
 ### [안장성, 학교 내 약물 남용 방지 '방어막' 구축.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXQ1bDgyblF2SlZzdjVUWU4wMXFrWU1KUkFqYzZrenRrcU05S2VBOFRhdmpmSi1aUzduYXRxRk43aXg1SEROSkw2VExGQW5CU2d4N2czT1R3d1FZUmV5THdlWmxQS3ZUTjhuSExqS0V3cGhtc2tkOTN3cHRYV2hHSVg0SXM5RllUS3ozYjE3ZGE?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risperidone 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Risperidone 관련 뉴스
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-17
 
 ## 관련 뉴스 (50건)
 
+### [폐경기 호르몬요법, 치매·알츠하이머병 예방 근거 없어](https://news.google.com/rss/articles/CBMia0FVX3lxTFBOb1FEUXdLdEt3T0t4cVVqblVDcjFFM3l6T1NTZWN2N0FveUlQaDAwZTJVbWxyX1o0SG1zaUtsVkd4M0dqY0RwQUZIdEtJSGhvQnhqNnJDcXdSOFRVd0FUdmdKTmJQVklsVkhF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBOb1FEUXdLdEt3T0t4cVVqblVDcjFFM3l6T1NTZWN2N0FveUlQaDAwZTJVbWxyX1o0SG1zaUtsVkd4M0dqY0RwQUZIdEtJSGhvQnhqNnJDcXdSOFRVd0FUdmdKTmJQVklsVkhF?oc=5)
+
+---
+
 ### [폐경기 호르몬 치료, 치매 막을 수 있을까?](https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYk1SNS11V01ESFc4TlZKaWI0NW5LalJTNkxvZFVmSUVDR0dEZmVUT1Rmc2k0UFZzYzJCOXVseVl3azEtM0pDTFUybVNVaHFzOTFiQ0dzUjg5VXhxNG5leGV3cjY0WTNRS3c?oc=5)
 
 2026-12-17 <span class="news-indication-tag">치매</span>
@@ -50,15 +60,15 @@ last_modified_at: 2026-12-17
 
 ### [뇌에 치매 단백질 쌓였는데 왜 괜찮지?...비결은 뇌 신경망 ‘분업’](https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXVSMGF5bGNZU0MzbTZ4SktuNlZ4VlRUYjNnMmpqRlBVcmtreXZLNmc0LV9FTlNBNWdUUW51VDR4dlJxeTJPbDc2VFNuTXdSZ1dnR0l1NFlBbU1FbVMybFdkVjhxa3hWUGV6b2JLZVFxZw?oc=5)
 
-2026-12-17 <span class="news-indication-tag">치매</span>
+2026-12-17 <span class="news-indication-tag">알츠하이머</span>
 
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
 
 출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXVSMGF5bGNZU0MzbTZ4SktuNlZ4VlRUYjNnMmpqRlBVcmtreXZLNmc0LV9FTlNBNWdUUW51VDR4dlJxeTJPbDc2VFNuTXdSZ1dnR0l1NFlBbU1FbVMybFdkVjhxa3hWUGV6b2JLZVFxZw?oc=5)
 
 ---
 
-### [27만 명의 혈액 분석…치매 발병 위험 예측할 새로운 단서 발견](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
+### [27만 명 혈액 분석…치매 발병 위험 예측 새로운 단서 발견](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
 
 2026-12-17 <span class="news-indication-tag">치매</span>
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94bk42OFMySjVCZUJyTHY2eVJwVmh3X18td3l1NmZWUU1hVGZLaGUzOVRyQXNmX1F0dExSazRTNU05dzdEeDRwWGtnME1XUjg5N3ZqUXNOdVZ5VkhhT3VxUWpn?oc=5)
-
----
-
-### [3일 만에 기억력 돌아왔다…아산병원도 뛰어든 ‘치매 수술’](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpZ2gyRDQ4TkY1cmpZaGRrTl93allhYmo3SHB1ZEJmeU1kV3hWMXRJZkpGMzZHVUFvNFJqZUJoc0dEdGJENGVIRmJ1ejBQSkpkSVJFRFBR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpZ2gyRDQ4TkY1cmpZaGRrTl93allhYmo3SHB1ZEJmeU1kV3hWMXRJZkpGMzZHVUFvNFJqZUJoc0dEdGJENGVIRmJ1ejBQSkpkSVJFRFBR?oc=5)
 
 ---
 

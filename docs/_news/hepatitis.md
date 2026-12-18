@@ -3,9 +3,9 @@ layout: default
 title: "간질환 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "간질환 (hepatitis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 9개."
+description: "간질환 (hepatitis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 9개."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 간질환 (hepatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="간질환 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>간질환 (hepatitis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 9개입니다.
+<strong>간질환 (hepatitis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,21 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
 
 ### [[메디컬·혈액대사학] 간수치 괜찮아도 ‘적혈구 크기’ 제각각이면 사망 45%↑… 지방간 환자 혈액검사 속 숨은 경고](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSVA5WnQwTEx6SHpBR051UjU1blR4X1RIT2hzQVZjMGJOQm9jWVdHSnVEb1ozc3hSRTJ3eVU2a0pYMHBJaW1yeWQ3cFl4bW8zbmxF?oc=5)
 
 2026-12-17
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSVA5WnQwTEx6SHpBR051UjU1blR4X1RIT2hzQVZjMGJOQm9jWVdHSnVEb1ozc3hSRTJ3eVU2a0pYMHBJaW1yeWQ3cFl4bW8zbmxF?oc=5)
+
+---
+
+### [로킷헬스케어, 지방간염 후보 'RKG-101' 한·미 특허 7건 출원](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTTNxZlM4MVZyUkJCUENQU3lMUWUtd0szelhObW9ndGdjWTZ0M0doWHBmSjltRHJkX2dLajJxeFBmc0Nsd29HOHhOalpFY1M3ZHRMRkxEcXpfd3VFVGptaHYtcEZibFlBVFRIdVh2c3lIcjZVRjVhd2FB?oc=5)
+
+2026-12-17
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTTNxZlM4MVZyUkJCUENQU3lMUWUtd0szelhObW9ndGdjWTZ0M0doWHBmSjltRHJkX2dLajJxeFBmc0Nsd29HOHhOalpFY1M3ZHRMRkxEcXpfd3VFVGptaHYtcEZibFlBVFRIdVh2c3lIcjZVRjVhd2FB?oc=5)
 
 ---
 

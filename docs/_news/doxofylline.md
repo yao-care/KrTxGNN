@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Doxofylline 관련 뉴스
@@ -121,6 +121,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
 
 출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
+
+---
+
+### [양주시 보건소, ‘2026년 아토피·천식 예방관리사업’ 기관 부문 경기도지사상 수상](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [미디어투데이](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [노컷뉴스](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0YTNXaDJVY2FrcURoaFdtWlNGaVE0U29YeFFtSGw4SUNQc0JaWmI4V2dyX1pud2FkQzlCZ1J2UTMtOU80TWRMb3dqbnVqcDVFS0E?oc=5)
-
----
-
-### [가천대 길병원, 몽골 심장병 환아 4명 초청해 건강한 심장 선물](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kMzI2MzZ5WkpWRllqSV94RlY5dlBtWWdwazJrcmlhOVRzQ0ZQX3otUGVBdm5SQmxpSTlhR0JDQVhpajVpUVEtQlVlM1dqZ1d0NEpkY1BnYlpxajNJSnRhQVVSeW5IQjZyMlg3TFVwUEM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [팍스메디컬뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kMzI2MzZ5WkpWRllqSV94RlY5dlBtWWdwazJrcmlhOVRzQ0ZQX3otUGVBdm5SQmxpSTlhR0JDQVhpajVpUVEtQlVlM1dqZ1d0NEpkY1BnYlpxajNJSnRhQVVSeW5IQjZyMlg3TFVwUEM?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE50QmRuVnBuRmlMRzV6MWtiMnJXQnRIRFpSLTFuLUNUSUlmQk9mMmtzZ2VzVm5ibGtxRWQ4UGRpX2puV1pFNUwzRXlzdGZ0WHNLNmdEWUtjS2x3ZWVWallmM3BMUTBBTlVjREE?oc=5)
 
 ---
 

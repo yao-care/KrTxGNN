@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desvenlafaxine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Desvenlafaxine 관련 뉴스
@@ -41,6 +41,36 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
+
+---
+
+### [국산 디지털치료기 개발 다시 불붙나…우울증 등 시장 활황](https://news.google.com/rss/articles/CBMickFVX3lxTFBDT0M3LWRRWl9LcFhOM3NkZTBjQzBSempMN3VmcXdJaF9zdWZxd0JaX1k4LXhQTVNZZmhOXzBtN1RyVnNoZVNaaVFkM01VajQxLUJRNWR3VTF5X0p1bndDcndXUmVBWnpLOElkaW5rN2padw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTFBDT0M3LWRRWl9LcFhOM3NkZTBjQzBSempMN3VmcXdJaF9zdWZxd0JaX1k4LXhQTVNZZmhOXzBtN1RyVnNoZVNaaVFkM01VajQxLUJRNWR3VTF5X0p1bndDcndXUmVBWnpLOElkaW5rN2padw?oc=5)
+
+---
+
+### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+
+---
 
 ### [H.C. Wainwright, Xenon Pharmaceuticals 우울증 3상 호조에 매수 의견 유지 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [시사프리즘](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UGhtOGRTQmk1UURUTDZwc0dPQUlVTFdzTGtuNE5maWs5UVJtTF9IRW5rQnVXMlpia3BDajVuZjN4UkNmTjdPUjY2WFhMbGk0UHpHNHc1X05EMzhyamdpMW9lTUxvQnQx?oc=5)
-
----
-
-### [강박증앓는 이야기: 시도한것들](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aUU9xcTJPRS1uWHdHcGZrbWVMVFFfcWpHdG5fd3pqOF9ZbXJHWXNZRmQ3THV4TnZxdWg4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">강박증</span>
-
-<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L4)</span>
-
-출처: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aUU9xcTJPRS1uWHdHcGZrbWVMVFFfcWpHdG5fd3pqOF9ZbXJHWXNZRmQ3THV4TnZxdWg4?oc=5)
-
----
-
-### [애브비 환각제 계열 우울증 신약, 연내 임상 3상 진입 추진](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ranFUbXcteHhLRnl0VmFKM2Y3MG1WWE1UMW8xRFBWUW5rSTdieUM4WlcxbENydXluOHRuZzVmaTlCWko1N2ZIX2tCd1YySWw3d19EWmZzSS1CTEVrTEhic2JENjBycUhHbDNTcg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ranFUbXcteHhLRnl0VmFKM2Y3MG1WWE1UMW8xRFBWUW5rSTdieUM4WlcxbENydXluOHRuZzVmaTlCWko1N2ZIX2tCd1YySWw3d19EWmZzSS1CTEVrTEhic2JENjBycUhHbDNTcg?oc=5)
-
----
-
-### [TV CHOSUN [자랑할 개] 황석정, “반려견과 함께 강박증 치료하고 있다!” 속세를 벗어나 자연 속에서 사는 반 농업인의 삶!](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBaZE5lNElVd3YwUll0QnJQOTFxM3dQRkNYaUNiSzdxUHVrMVl4ZVF2cG80THlfaC1GSGVjTEtPQkhBblQ2cnFrVnBn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">강박증</span>
-
-<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L4)</span>
-
-출처: [경기평화신문](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBaZE5lNElVd3YwUll0QnJQOTFxM3dQRkNYaUNiSzdxUHVrMVl4ZVF2cG80THlfaC1GSGVjTEtPQkhBblQ2cnFrVnBn?oc=5)
 
 ---
 

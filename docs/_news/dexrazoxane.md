@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Dexrazoxane 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
+
+### [“방광염에 크랜베리만 좋을까?”…요로 건강에 주목할 만한 영양 성분 5가지](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zS3hrWUlpdzBFc0ZhMlliRzdaRHplM0tIVGFiX1pqUzkyNEkyT1I3M0dOaGlmVWhwa1kxNzBWQ0JXM2tjSUZqUmNtcWhzbENtMy1oYzEtOVBsMnU5VWhpSjF5a2ljMDdlWXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">방광염</span>
+
+<span class="news-basis">연결 근거: “방광염” → 예측 적응증 ‘cystitis’ (L5)</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zS3hrWUlpdzBFc0ZhMlliRzdaRHplM0tIVGFiX1pqUzkyNEkyT1I3M0dOaGlmVWhwa1kxNzBWQ0JXM2tjSUZqUmNtcWhzbENtMy1oYzEtOVBsMnU5VWhpSjF5a2ljMDdlWXc?oc=5)
+
+---
 
 ### [사람 소변에서 드러난 대장균의 치명적 약점…요로감염 새 치료법 개발 실마리](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sd0gxeVpmN0Y3Mm9CX1JxTjdXV2o2aDliUnNXanJDVF9ZVlBUYVA5WURyLTZIMTIyQXBoOTlRMWtCSWtSOF9qa0t0TDdkTHd3SlBKbVF2bUg4TkFjajhnRkdyWEtCR00ybENSLQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alprazolam 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Alprazolam 관련 뉴스
@@ -35,6 +35,36 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
+
+---
+
+### [국산 디지털치료기 개발 다시 불붙나…우울증 등 시장 활황](https://news.google.com/rss/articles/CBMickFVX3lxTFBDT0M3LWRRWl9LcFhOM3NkZTBjQzBSempMN3VmcXdJaF9zdWZxd0JaX1k4LXhQTVNZZmhOXzBtN1RyVnNoZVNaaVFkM01VajQxLUJRNWR3VTF5X0p1bndDcndXUmVBWnpLOElkaW5rN2padw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTFBDT0M3LWRRWl9LcFhOM3NkZTBjQzBSempMN3VmcXdJaF9zdWZxd0JaX1k4LXhQTVNZZmhOXzBtN1RyVnNoZVNaaVFkM01VajQxLUJRNWR3VTF5X0p1bndDcndXUmVBWnpLOElkaW5rN2padw?oc=5)
+
+---
+
+### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증; “불안” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+
+---
 
 ### [H.C. Wainwright, Xenon Pharmaceuticals 우울증 3상 호조에 매수 의견 유지 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
 
@@ -503,36 +533,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kc2xrdWFRWmdiN0k0WGFIdm4xNDNzMy1pVFdLdFNYX1NGZGhmNmNLSlJ2V0N0MFl0NWp2ZFkyN09QQ21sa2ZNUU0tREZxcVZoRmNWOFpuVExLUUtlQ2NhbENOYw?oc=5)
-
----
-
-### [60세 이상 근감소증 있으면 우울증 위험 2배 높아져](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hR3lMNWdkTzY3YTNlR0g2WjcyZVRLWFp0V0g3LVlrVzBfMXI4M0tCLXJOVkxWcXBDNVBYUUJNa0NzbDBqUWt2RWdDVGE5ZFV1ZXpvTUk1a3ZqU3hlbkttdmxrSHc1Smh4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [내외방송](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hR3lMNWdkTzY3YTNlR0g2WjcyZVRLWFp0V0g3LVlrVzBfMXI4M0tCLXJOVkxWcXBDNVBYUUJNa0NzbDBqUWt2RWdDVGE5ZFV1ZXpvTUk1a3ZqU3hlbkttdmxrSHc1Smh4?oc=5)
-
----
-
-### [한그루 "연기 공백에 우울증…다 버거워" [소셜in] - iMBC 연예](https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tSktOcVZ0VUxtTTdVa0pjbktlX1o1QnA2V3NQWWl3dHp6eGY1Q1pPdXRzZlFCRnFUSjVGZ1VKN3BxdjRNbjE2ZlJubjd4Unc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [iMBC 연예](https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tSktOcVZ0VUxtTTdVa0pjbktlX1o1QnA2V3NQWWl3dHp6eGY1Q1pPdXRzZlFCRnFUSjVGZ1VKN3BxdjRNbjE2ZlJubjd4Unc?oc=5)
-
----
-
-### [마그네슘 보충제, 수면·불안 개선 효과 근거 제한적](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
 
 ---
 

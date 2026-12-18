@@ -3,9 +3,9 @@ layout: default
 title: "아토피피부염 (dermatitis, atopic) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "아토피피부염 (dermatitis, atopic) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 6개."
+description: "아토피피부염 (dermatitis, atopic) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 6개."
 permalink: /news/dermatitis-atopic/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # 아토피피부염 (dermatitis, atopic) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="아토피피부염 (dermatitis, atopic) 관련 뉴스는 무엇인가요?">
-<strong>아토피피부염 (dermatitis, atopic)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 6개입니다.
+<strong>아토피피부염 (dermatitis, atopic)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (6건)
+
+### [[스타트업 모닝커피 1461회] 이노아울, 아토피피부염 진료를 위한 피부 전사체 분석](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrRDV6XzJKTGNUM3g0MXNyOW1PWE5BeUZ5dmlwd3JGT19DdG82LW1iZmpacDlSVTZ6RDZ5R2VLUmdmclZCVVR1cA?oc=5)
+
+2026-12-17
+
+출처: [플래텀(Platum)](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrRDV6XzJKTGNUM3g0MXNyOW1PWE5BeUZ5dmlwd3JGT19DdG82LW1iZmpacDlSVTZ6RDZ5R2VLUmdmclZCVVR1cA?oc=5)
+
+---
+
+### [애브비 린버크, 결절성 양진ㆍ아토피피부염 동시 개선](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TbXBnNjktbzFmRGhqOGUtblFCR1U5OE16SkFyclk1Y3pmaW1kZG5rOUlySERPRTdrVGZ3aFRsdWxRTW9ycnQxOXlDTFlTNWpoTkMzelRMWU9QZTJUaC14OWN1bW5VaGs?oc=5)
+
+2026-12-16
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TbXBnNjktbzFmRGhqOGUtblFCR1U5OE16SkFyclk1Y3pmaW1kZG5rOUlySERPRTdrVGZ3aFRsdWxRTW9ycnQxOXlDTFlTNWpoTkMzelRMWU9QZTJUaC14OWN1bW5VaGs?oc=5)
+
+---
 
 ### [최명수 의원, 중증 아토피피부염 환자 치료비 부담 완화 촉구…건의안 본회의 통과](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdTk0d0N5SWpKUEpPMVRfckU1dXAyQ2dpOGdrY2pmbFlkNUNKYXNlRG9QTUxfanZuMDZRa2cwVG1yR0k5by1ybUpXVFFmRkRsS1Zrcm5UdVVLeE13aFA1Sk9yQUstNmQ5czJhS9IBcEFVX3lxTE9rTFFsY2ZnOXpEQ3VUSm9qQ1JYamRXTGtNSUMyVHdqQ2xrZDhDVkNrUjdFZU9SS0JVTGc2QUo4TDhyVkVyYnh2WXhSR2d6TnR3M29VVm90MXVZQmlkbnE0NmJCWmNZNXlzZW5fbklMMnA?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ciclesonide 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ciclesonide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Ciclesonide 관련 뉴스는 무엇인가요?">
-<strong>Ciclesonide</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Ciclesonide</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (28건)
+
+### [[스타트업 모닝커피 1461회] 이노아울, 아토피피부염 진료를 위한 피부 전사체 분석](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrRDV6XzJKTGNUM3g0MXNyOW1PWE5BeUZ5dmlwd3JGT19DdG82LW1iZmpacDlSVTZ6RDZ5R2VLUmdmclZCVVR1cA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">아토피피부염</span>
+
+<span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
+
+출처: [플래텀(Platum)](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrRDV6XzJKTGNUM3g0MXNyOW1PWE5BeUZ5dmlwd3JGT19DdG82LW1iZmpacDlSVTZ6RDZ5R2VLUmdmclZCVVR1cA?oc=5)
+
+---
 
 ### [독감 검사 음성 후 열이 다시 나면 재검해야 하나요?](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
 
@@ -46,6 +56,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
+
+---
+
+### [애브비 린버크, 결절성 양진ㆍ아토피피부염 동시 개선](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TbXBnNjktbzFmRGhqOGUtblFCR1U5OE16SkFyclk1Y3pmaW1kZG5rOUlySERPRTdrVGZ3aFRsdWxRTW9ycnQxOXlDTFlTNWpoTkMzelRMWU9QZTJUaC14OWN1bW5VaGs?oc=5)
+
+2026-12-16 <span class="news-indication-tag">아토피피부염</span>
+
+<span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TbXBnNjktbzFmRGhqOGUtblFCR1U5OE16SkFyclk1Y3pmaW1kZG5rOUlySERPRTdrVGZ3aFRsdWxRTW9ycnQxOXlDTFlTNWpoTkMzelRMWU9QZTJUaC14OWN1bW5VaGs?oc=5)
 
 ---
 
@@ -76,6 +96,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L5)</span>
 
 출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
+
+---
+
+### [양주시 보건소, ‘2026년 아토피·천식 예방관리사업’ 기관 부문 경기도지사상 수상](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">천식</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [미디어투데이](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
 
 ---
 
