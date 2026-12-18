@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Streptomycin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Streptomycin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Streptomycin 관련 뉴스는 무엇인가요?">
-<strong>Streptomycin</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Streptomycin</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L4)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+---
 
 ### [서울대 동물병원 반려견 외이도염 점수 분포](https://news.google.com/rss/articles/CBMiekFVX3lxTE9LdHF4WmFtaERJcTUtVkdWRGNxa25DbGZ1RGh2ajlPVzd3eV9Lam1MMGRGSUFQRWhxNXZ2eHdxdFZvazhKQnN0M1QwNmJYXzl6cEpvZFFTbzRRMW9uYUJYWXJnMkRkLVgwUUE0aFJub09WbFZQSWVROHpR?oc=5)
 

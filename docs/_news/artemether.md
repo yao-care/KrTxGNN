@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Artemether 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/artemether/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Artemether 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Artemether 관련 뉴스는 무엇인가요?">
-<strong>Artemether</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Artemether</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+---
 
 ### [겸상적혈구빈혈 소아, 주 1회 예방약 복용군서 말라리아 관련 입원율 55% 낮아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWmRXMUdsT0lieGczeHdwcXJwR3d6S0RFNTdDWS1XU2R2U2VZb240MmxYMDFHUEoxVWNuaUxKUFQtZDJSM09zdXBQMk1HcFp0bXhvZ3pfLW1Ec3l6eHpZUzNfTk5EM2s4NHphVQ?oc=5)
 

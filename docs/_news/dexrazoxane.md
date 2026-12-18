@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (15건)
+
+### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+---
 
 ### [“방광염에 크랜베리만 좋을까?”…요로 건강에 주목할 만한 영양 성분 5가지](https://news.google.com/rss/articles/CBMiakFVX3lxTE4zS3hrWUlpdzBFc0ZhMlliRzdaRHplM0tIVGFiX1pqUzkyNEkyT1I3M0dOaGlmVWhwa1kxNzBWQ0JXM2tjSUZqUmNtcWhzbENtMy1oYzEtOVBsMnU5VWhpSjF5a2ljMDdlWXc?oc=5)
 
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sd0gxeVpmN0Y3Mm9CX1JxTjdXV2o2aDliUnNXanJDVF9ZVlBUYVA5WURyLTZIMTIyQXBoOTlRMWtCSWtSOF9qa0t0TDdkTHd3SlBKbVF2bUg4TkFjajhnRkdyWEtCR00ybENSLQ?oc=5)
+
+---
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wY2RvSDRYZzNLcjd1bXFfQnJRNXljSGs0bHY4THlSMnpoZmRZNU44WW1ydzdVc1k0WkNMRkJVdjRONllXanVObjJCUnN4WVZ0WVhRM1JQYWkybWtGUUdCMm1MWC1HRzNLdlZNV1ZGS3N5M2M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wY2RvSDRYZzNLcjd1bXFfQnJRNXljSGs0bHY4THlSMnpoZmRZNU44WW1ydzdVc1k0WkNMRkJVdjRONllXanVObjJCUnN4WVZ0WVhRM1JQYWkybWtGUUdCMm1MWC1HRzNLdlZNV1ZGS3N5M2M?oc=5)
 
 ---
 

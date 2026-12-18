@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Riluzole 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/riluzole/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Riluzole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Riluzole 관련 뉴스는 무엇인가요?">
-<strong>Riluzole</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Riluzole</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/riluzole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 기존 적응증</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
+
+---
 
 ### [혈액 속 RNA에 루게릭병 진행 속도 단서…환자 226명서 확인](https://news.google.com/rss/articles/CBMibEFVX3lxTE92YUk0ZlpYS09SZ3ZFcjJ2TnBkVFBqYkh0a2VxY3YtVzgxdFZmMnkyZnlnWWxmN2tKeDBMUG55VndHWU03bzljSTJ2QV9GZFhENDdWc0lBTzJJM1VCcDYzb3RELW9ZcHg2ZlcwVg?oc=5)
 

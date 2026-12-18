@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tenoxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Tenoxicam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Tenoxicam 관련 뉴스는 무엇인가요?">
-<strong>Tenoxicam</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Tenoxicam</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (49건)
+## 관련 뉴스 (50건)
+
+### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
+
+2026-12-18 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
+
+---
+
+### [건선 환자 발가락 전체 부종, 관절염도 살펴야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
+
+---
 
 ### [발 관절염 깔창 효과 크지 않다?… "오히려 새 통증 유발할 수도"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
 
@@ -519,16 +539,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [뉴스1](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
-
----
-
-### [[의료 연구 브리프] 복합 심장판막수술 최소침습 / 비후성 심근증 환자 유전자 / 관절염 치료제와 콜레스테롤](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">비후성 심근증</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
 
 ---
 

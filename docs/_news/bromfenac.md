@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bromfenac 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bromfenac 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Bromfenac 관련 뉴스는 무엇인가요?">
-<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+---
 
 ### [셀트리온, '아이덴젤트' 브라질 출시…안질환 공략](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UejlBUzZYakp0SG9hN3hzbF9rTG15UDFPTHdzbWNRckFxdWpRcVk1dExMS1ozcGRjZkh6c3dka0tYVHpDNzlUWEF4U1VfeWt2cGlwckhDZW9WNGdncTRqZtIBeEFVX3lxTFBRRGZPeVhrdTZTNGI1U3E2bHBSNzFNZ3h2UC00MzlTTzIyTGFOZlZFYUVZYjREVWRhelFMcVhCeEcxMjN5YUhpRHhsZ2djb2ZzSG1FOTVHaXB4c1NZLW1wWHhlWi1XMUxYd1Q5NWY0LTNqMWFqM3QzdA?oc=5)
 

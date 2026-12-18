@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Capreomycin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Capreomycin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Capreomycin 관련 뉴스는 무엇인가요?">
-<strong>Capreomycin</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Capreomycin</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (20건)
+
+### [수막구균성 질환 확산 위험에 대한 사전 예방 및 통제.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdTQtbXlCMmNFX1V4ckt6bktHREFrLVcwUDFoRmxXNzh1ZHg4ejU2MW1iNjVPU1VCazlMeUw2Qjl6d0dSd200YThNX2xxRFozNllSWnF6WmtPZHA1WkRQbmo0cUV0VUQ0aHZGc2Z3S0hBYzBfM3FtMkJielVJY1pHUk9Mb0Q1eDdkb1ZfTXlENEk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">수막구균 감염</span>
+
+<span class="news-basis">연결 근거: “수막구균 감염” → 예측 적응증 ‘수막구균 감염 (meningococcal infection)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdTQtbXlCMmNFX1V4ckt6bktHREFrLVcwUDFoRmxXNzh1ZHg4ejU2MW1iNjVPU1VCazlMeUw2Qjl6d0dSd200YThNX2xxRFozNllSWnF6WmtPZHA1WkRQbmo0cUV0VUQ0aHZGc2Z3S0hBYzBfM3FtMkJielVJY1pHUk9Mb0Q1eDdkb1ZfTXlENEk?oc=5)
+
+---
 
 ### [선제적 예방접종: 질병에 대한 "방어막"을 형성하고 수막구균 감염으로 인한 불행한 결과를 최소화합니다.](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjYyRW5ucmxTOVFVS1N1Qk1zekdPRHJWdUdzaGRQNFI3OVM4WlY4ZkVnRWt4Q3BqblhtMFVhUS1Db05fcjJoaFlqVnZfMm1INGVsczJiZFd4VGUtZXB1dUpna0VQeUtvODUxaktPVmFoMXlkLWlzbmhTb2pTWHNRMXU3NXBrV1BUZnkyZ2FwSDNUSkVCU0xyMXQ4VEVPOGpQVzRfOWlsU2ZfVjRBQzQ1aDFIWQ?oc=5)
 
@@ -50,6 +60,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “수막구균 감염” → 예측 적응증 ‘수막구균 감염 (meningococcal infection)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjYyRW5ucmxTOVFVS1N1Qk1zekdPRHJWdUdzaGRQNFI3OVM4WlY4ZkVnRWt4Q3BqblhtMFVhUS1Db05fcjJoaFlqVnZfMm1INGVsczJiZFd4VGUtZXB1dUpna0VQeUtvODUxaktPVmFoMXlkLWlzbmhTb2pTWHNRMXU3NXBrV1BUZnkyZ2FwSDNUSkVCU0xyMXQ4VEVPOGpQVzRfOWlsU2ZfVjRBQzQ1aDFIWQ?oc=5)
+
+---
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wY2RvSDRYZzNLcjd1bXFfQnJRNXljSGs0bHY4THlSMnpoZmRZNU44WW1ydzdVc1k0WkNMRkJVdjRONllXanVObjJCUnN4WVZ0WVhRM1JQYWkybWtGUUdCMm1MWC1HRzNLdlZNV1ZGS3N5M2M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wY2RvSDRYZzNLcjd1bXFfQnJRNXljSGs0bHY4THlSMnpoZmRZNU44WW1ydzdVc1k0WkNMRkJVdjRONllXanVObjJCUnN4WVZ0WVhRM1JQYWkybWtGUUdCMm1MWC1HRzNLdlZNV1ZGS3N5M2M?oc=5)
 
 ---
 

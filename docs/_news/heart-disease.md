@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "심장질환 (heart disease) 관련 뉴스"
+title: "심장병 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심장질환 (heart disease) 관련 건강 뉴스. 뉴스 47건, 관련 의약품 4개."
+description: "심장병 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 4개."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# 심장질환 (heart disease) 관련 뉴스
+# 심장병 (heart disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="심장질환 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심장질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 관련 의약품은 4개입니다.
+<p class="key-answer" data-question="심장병 (heart disease) 관련 뉴스는 무엇인가요?">
+<strong>심장병 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘심장질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘심장병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (47건)
+## 관련 뉴스 (50건)
+
+### [잠 잘 잤는데 하품 쏟아진다? 뇌졸중·심장병 경고하는 병적 하품?!!](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBlaXNrVUdyUWlWUG14a3BmcVlSUkREd2w4QXRleGRoNHM5b2EwWUJRaC1fc2s4RGxrblVXal93Z0haMms?oc=5)
+
+2026-12-18
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBlaXNrVUdyUWlWUG14a3BmcVlSUkREd2w4QXRleGRoNHM5b2EwWUJRaC1fc2s4RGxrblVXal93Z0haMms?oc=5)
+
+---
 
 ### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
 
@@ -67,11 +75,27 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히 조심해야](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TUhCOU5pTFI1SFBycm1oY1lJN0FxTGU1bDBOZEpMbGdiNkFLRkljbk9GZFhhcTBnZ1h2a3ZiX2JVd2xia2Y1MTFuLUFUUTY3LVHSAVNBVV95cUxNTTJwWUhwTHlsUFA3UWFieFByZ3hFRjRrU2pHTDJreXhOZkZOaV9uX3M2dWltQ2hwQ1hnWnM4ME44MXJoQ3hvbnRzYWFWWU5oWFE5dw?oc=5)
+
+2026-12-15
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TUhCOU5pTFI1SFBycm1oY1lJN0FxTGU1bDBOZEpMbGdiNkFLRkljbk9GZFhhcTBnZ1h2a3ZiX2JVd2xia2Y1MTFuLUFUUTY3LVHSAVNBVV95cUxNTTJwWUhwTHlsUFA3UWFieFByZ3hFRjRrU2pHTDJreXhOZkZOaV9uX3M2dWltQ2hwQ1hnWnM4ME44MXJoQ3hvbnRzYWFWWU5oWFE5dw?oc=5)
+
+---
+
 ### [“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
 
 2026-12-13
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
+
+---
+
+### [여성 심혈관질환, 더 이상 남성만의 병이 아니다… 폐경 이후 심근경색·뇌졸중 위험 높아지는 이유](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
+
+2026-12-13
+
+출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
 
 ---
 

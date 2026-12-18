@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Ebastine 관련 뉴스는 무엇인가요?">
-<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
+
+### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+---
 
 ### [아트랄자 반응 아토피 피부염 환자, 투약 휴지 가능성 제시](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnUHQ5UzFJQXhObFQyMS1qXy1TNzdRRFdPNk5pNk8zTlJ4VU5UX1V4STZUMHp3MHR2NWVmZmF3empyODNwalE1cS1Kei1jZGo0VTJuYWIxdjhWQTYxTTJyODJnX0J4YWVu?oc=5)
 

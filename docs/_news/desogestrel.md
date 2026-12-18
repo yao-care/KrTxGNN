@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Desogestrel 관련 뉴스는 무엇인가요?">
-<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (22건)
 
 ### [현대약품 '윈레비' 출시…성인 여성 여드름 활용 모색](https://news.google.com/rss/articles/CBMickFVX3lxTE1kZlR0R21ZOGhJR2RjQlhxamxqTWFGYy1BZXZ6ckNma2NGY1FDeUNVZTJ6TC1xNFh4b1ZQQ29FNXNPSW15Ni04RWljMWp4N3lxTkFOTUZGTHVpX2lXb3BlWTNmUEtLb1Nia2pGcXhmNFI4Zw?oc=5)
 
@@ -121,6 +121,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
 
 출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9fT3ZYYW1HTi01d19pOHpvVWRhZDNrT0NHa1pzN2dYU05BamlBS2ZELWVMeFZoSFl3ZHpsZDZRbXVObVRQd3cyQi1BeEk4VExRVk9QVmxBYnZHU0V6aGtIZG5wdEV6cUcwZmJZUklLd01RZ9IBdkFVX3lxTE1JakJOdFpuQVdwNlRPSXRZc3Q5dkdMNW9uUUVtNmtHTC12M1V6QXVUOVhLeVUzMEZjTHFUUDNXSWdLMDdTdy1VQnI3bkw5WC02M2ZrZFVsNi15YVdpUGhxVVNzN19fNWluVGVYbEhSMDc4ckR5YUE?oc=5)
+
+---
+
+### [여성 심혈관질환, 더 이상 남성만의 병이 아니다… 폐경 이후 심근경색·뇌졸중 위험 높아지는 이유](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “조기폐경” → 예측 적응증 ‘primary ovarian failure’ (L5)</span>
+
+출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
 
 ---
 

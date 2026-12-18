@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Moxifloxacin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Moxifloxacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Moxifloxacin 관련 뉴스는 무엇인가요?">
-<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (41건)
+## 관련 뉴스 (42건)
+
+### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+---
 
 ### [발달로 인한 관절통인 줄 알았는데, 검진 결과 혈액암 진단](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEctbmNLZDk5TkJlaGVEWjd2QWRDbnpxN3h6UVkzeWdWUHFOeXk3T01zRktBTGo0TEZ1VDlaZ05XdXBuREVMR3pDVXBvOEc3ZzkyUDNyY2E0dXBfNE1yNDBYY2xNcWNNRFRPQ25OaEx0TUVCU2NHd3hKTXVhYVY5c3VvZEc5bFhDOWJmOFhkd08yWVJzS1d0VXhaUDNTQlVPRUlNQVBfbDg3Yk11ZHBfMQ?oc=5)
 

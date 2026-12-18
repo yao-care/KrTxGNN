@@ -3,9 +3,9 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 28건, 관련 의약품 4개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 34건, 관련 의약품 4개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 관련 의약품은 4개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (34건)
+
+### [Multimedia de WHIB de Weverse - [ᴡʜɪʙ:ʟɪꜱᴛ] 이기찬 - 감기 | Cover by HASEUNG](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dmtOMlRaUHlCUm0zd0VvdHpwVnVXRDJiR2J1LXZZVFd5VmtnNlhSb3JEbVhRYlJ0LTRuMi1oZURaNm9lSWMyU1NweGc2NTR3T1ROSmhTQko3S28?oc=5)
+
+2026-12-18
+
+출처: [Weverse](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dmtOMlRaUHlCUm0zd0VvdHpwVnVXRDJiR2J1LXZZVFd5VmtnNlhSb3JEbVhRYlJ0LTRuMi1oZURaNm9lSWMyU1NweGc2NTR3T1ROSmhTQko3S28?oc=5)
+
+---
+
+### ['피감기관장과 식사' 한동수 제주도의원에 공개경고 징계](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EcmdBQVdWLV9hc0VJcWMtTHRka2FZX3Z0RjhabFlQWGRGWnRycVZRT0hzQnZ4VlJ1LU1abXcwM3QtWUNaZEhVbDRPZ080azNQazhCR2o4NEpBd03SAWBBVV95cUxNTjdQRk5zaFlwUWtiT2NpVjNSZFJ0MlZGVEVKRUJPZ2NWRkhtUk1yLXVjcm1zM1ZTRGRPNTZCVVd3cmJMaGg3OFFBdTl4UVB6MnB3bFdmZk1aX3ZITV9DVE0?oc=5)
+
+2026-12-18
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EcmdBQVdWLV9hc0VJcWMtTHRka2FZX3Z0RjhabFlQWGRGWnRycVZRT0hzQnZ4VlJ1LU1abXcwM3QtWUNaZEhVbDRPZ080azNQazhCR2o4NEpBd03SAWBBVV95cUxNTjdQRk5zaFlwUWtiT2NpVjNSZFJ0MlZGVEVKRUJPZ2NWRkhtUk1yLXVjcm1zM1ZTRGRPNTZCVVd3cmJMaGg3OFFBdTl4UVB6MnB3bFdmZk1aX3ZITV9DVE0?oc=5)
+
+---
+
+### [제주도의회, 피감기관장과 식사 한동수 의원에 ‘경고’](https://news.google.com/rss/articles/CBMibkFVX3lxTE9OTzVjNkR4MGlhenlGQVJKcXRobkt5SV9fcWRtNlN2UEw4SVFRTWhzNU1waGdpa045Qjc2eDdCN05neWxRM0xWREZrOXBLZU0zZDBEdmpUeWxrMW0xYWt0X0x5WGRGclljVkdDRmVR?oc=5)
+
+2026-12-18
+
+출처: [제주투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE9OTzVjNkR4MGlhenlGQVJKcXRobkt5SV9fcWRtNlN2UEw4SVFRTWhzNU1waGdpa045Qjc2eDdCN05neWxRM0xWREZrOXBLZU0zZDBEdmpUeWxrMW0xYWt0X0x5WGRGclljVkdDRmVR?oc=5)
+
+---
+
+### [행감 앞두고 피감기관장과 식사…한동수 제주도의원 '공개 경고' 징계](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TV0pNLXlDRV9OR0F5VG5NVy1GbnN5c2NJLS1aQ2hFcWU4LVpqcDJiMXphRmRCa2ZINE1jd2Q2bzZzTWdkdUhQSTVtdjVNUlhw?oc=5)
+
+2026-12-18
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TV0pNLXlDRV9OR0F5VG5NVy1GbnN5c2NJLS1aQ2hFcWU4LVpqcDJiMXphRmRCa2ZINE1jd2Q2bzZzTWdkdUhQSTVtdjVNUlhw?oc=5)
+
+---
+
+### [손담비, 쌍꺼풀 수술한 눈에 다래끼라니‥감기까지 건강 총체적 난국](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkcFRmTWEzUzQ5NURnOG1LZ1V3NVJGNXNXN3JvcGVKb0JWTjBXblQzYXhpdUFKenFQV3VabG5NYkpwVXBNcGlFYmo0Z3ljaHJoNTRydTFGNXYwM2pvb2xCaHFwcUxpRDZh?oc=5)
+
+2026-12-18
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkcFRmTWEzUzQ5NURnOG1LZ1V3NVJGNXNXN3JvcGVKb0JWTjBXblQzYXhpdUFKenFQV3VabG5NYkpwVXBNcGlFYmo0Z3ljaHJoNTRydTFGNXYwM2pvb2xCaHFwcUxpRDZh?oc=5)
+
+---
 
 ### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
 
@@ -77,6 +117,14 @@ last_modified_at: 2026-12-17
 2026-12-14
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVmtvQzlRa2MwY1ZETUVzS2tIbVVDYUJkTXBLcUtzS0l5TWRtcW5NclNhbGpxWVJlZ1p5SHUtSXVUVEVrNWQxWHpIX19JR1pZdmdfaUE1Zlc5VjhSM2tJd1oxQzRVT1BremV1eQ?oc=5)
+
+---
+
+### [홍역 초기증상과 잠복기, 고열·발진·감기 증상 차이와 전염력 90% 확인하세요 > 뉴스](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6ZTd0dFNJZ2Z0eExLNktUbTJvSkZBWll4bTZWS3BQVy1qWThWNng3azdMYkpzckJRUndNSWFRWExWUEM4eWlDVHhXYXkycW1UaDdmWF9heUVBcDZZc3Qxamw0S2t6a2s1anNvMG03ZkxUTlRXZ29LN2lpQnM?oc=5)
+
+2026-12-13
+
+출처: [진해신문](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6ZTd0dFNJZ2Z0eExLNktUbTJvSkZBWll4bTZWS3BQVy1qWThWNng3azdMYkpzckJRUndNSWFRWExWUEM4eWlDVHhXYXkycW1UaDdmWF9heUVBcDZZc3Qxamw0S2t6a2s1anNvMG03ZkxUTlRXZ29LN2lpQnM?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Avatrombopag 관련 뉴스는 무엇인가요?">
-<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (20건)
+
+### [[의료칼럼] 지방간, 정말 괜찮을까](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOEpUM0hOYjRRSWw3M2VSVElSM09MX09aVWoyRkExX0dnQTBtNFUzdEwzX056UXE2eU5PT1BfTUVRMlg3aUJBNjczSWR4YVVZNHFUcVdDM084VkNmUS05Sk4tcDRldWhEaUNRdUN5b9IBc0FVX3lxTE5ZZGxWdk9RU2JIbFFNbGVYOGdURTloYnFGZHVza3V2SmttcjJtTnVKbGlTSjh0RnJ3TndNb0pJbzZodW9yYnBwZmRhMXZGSERMbEItSllSby1CQW9SU1ZULVc2WXk2V0otaXpsRjR1OEZLUDQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [대전일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOEpUM0hOYjRRSWw3M2VSVElSM09MX09aVWoyRkExX0dnQTBtNFUzdEwzX056UXE2eU5PT1BfTUVRMlg3aUJBNjczSWR4YVVZNHFUcVdDM084VkNmUS05Sk4tcDRldWhEaUNRdUN5b9IBc0FVX3lxTE5ZZGxWdk9RU2JIbFFNbGVYOGdURTloYnFGZHVza3V2SmttcjJtTnVKbGlTSjh0RnJ3TndNb0pJbzZodW9yYnBwZmRhMXZGSERMbEItSllSby1CQW9SU1ZULVc2WXk2V0otaXpsRjR1OEZLUDQ?oc=5)
+
+---
+
+### [[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
+
+---
 
 ### [[메디컬·혈액대사학] 간수치 괜찮아도 ‘적혈구 크기’ 제각각이면 사망 45%↑… 지방간 환자 혈액검사 속 숨은 경고](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSVA5WnQwTEx6SHpBR051UjU1blR4X1RIT2hzQVZjMGJOQm9jWVdHSnVEb1ozc3hSRTJ3eVU2a0pYMHBJaW1yeWQ3cFl4bW8zbmxF?oc=5)
 

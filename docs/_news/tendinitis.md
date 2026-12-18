@@ -3,9 +3,9 @@ layout: default
 title: "건염 (tendinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 6개."
+description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 6개."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # 건염 (tendinitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="건염 (tendinitis) 관련 뉴스는 무엇인가요?">
-<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 6개입니다.
+<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [[칼럼] 겨울철 준비운동 없이 달리기 시작했다면... 아킬레스건염 주의해야](https://news.google.com/rss/articles/CBMicEFVX3lxTE8xcmh3UERINDZ1MmlWcFFONmZid0FVZV9hdTZ2Q0JHTUV6ek80MXpudXRoMVhORmUwbDM4dUYyTXd1dkRwaTNsMEFzbEFvbEtlMGhEbUgzaTFxRFFQclVHLURoc1FHVVAwTGstelRqbnY?oc=5)
+
+2026-12-14
+
+출처: [시장경제신문](https://news.google.com/rss/articles/CBMicEFVX3lxTE8xcmh3UERINDZ1MmlWcFFONmZid0FVZV9hdTZ2Q0JHTUV6ek80MXpudXRoMVhORmUwbDM4dUYyTXd1dkRwaTNsMEFzbEFvbEtlMGhEbUgzaTFxRFFQclVHLURoc1FHVVAwTGstelRqbnY?oc=5)
+
+---
 
 ### [겨울철 러닝, 아킬레스건염과 발목 염좌는 어떻게 다를까](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TOGlxcmhSNENieE5SYURtcVBROVRwdy0yaEhWRGhkclR2OGpSenpMNHBUbnBuX0tUWDdjX1YyU3JLRHFFaXhEcUlsdkNCOEk0cFlsbDJlallnVEdocWxXMlNVNDk4UQ?oc=5)
 

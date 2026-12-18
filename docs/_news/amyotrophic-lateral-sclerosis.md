@@ -3,9 +3,9 @@ layout: default
 title: "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "루게릭병 (amyotrophic lateral sclerosis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 6개."
+description: "루게릭병 (amyotrophic lateral sclerosis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 6개."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스는 무엇인가요?">
-<strong>루게릭병 (amyotrophic lateral sclerosis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 6개입니다.
+<strong>루게릭병 (amyotrophic lateral sclerosis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
+
+2026-12-17
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
+
+---
 
 ### [혈액 속 RNA에 루게릭병 진행 속도 단서…환자 226명서 확인](https://news.google.com/rss/articles/CBMibEFVX3lxTE92YUk0ZlpYS09SZ3ZFcjJ2TnBkVFBqYkh0a2VxY3YtVzgxdFZmMnkyZnlnWWxmN2tKeDBMUG55VndHWU03bzljSTJ2QV9GZFhENDdWc0lBTzJJM1VCcDYzb3RELW9ZcHg2ZlcwVg?oc=5)
 

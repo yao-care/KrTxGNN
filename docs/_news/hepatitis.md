@@ -3,7 +3,7 @@ layout: default
 title: "간질환 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "간질환 (hepatitis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 9개."
+description: "간질환 (hepatitis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 9개."
 permalink: /news/hepatitis/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="간질환 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>간질환 (hepatitis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 9개입니다.
+<strong>간질환 (hepatitis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [[의료칼럼] 지방간, 정말 괜찮을까](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOEpUM0hOYjRRSWw3M2VSVElSM09MX09aVWoyRkExX0dnQTBtNFUzdEwzX056UXE2eU5PT1BfTUVRMlg3aUJBNjczSWR4YVVZNHFUcVdDM084VkNmUS05Sk4tcDRldWhEaUNRdUN5b9IBc0FVX3lxTE5ZZGxWdk9RU2JIbFFNbGVYOGdURTloYnFGZHVza3V2SmttcjJtTnVKbGlTSjh0RnJ3TndNb0pJbzZodW9yYnBwZmRhMXZGSERMbEItSllSby1CQW9SU1ZULVc2WXk2V0otaXpsRjR1OEZLUDQ?oc=5)
+
+2026-12-17
+
+출처: [대전일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOEpUM0hOYjRRSWw3M2VSVElSM09MX09aVWoyRkExX0dnQTBtNFUzdEwzX056UXE2eU5PT1BfTUVRMlg3aUJBNjczSWR4YVVZNHFUcVdDM084VkNmUS05Sk4tcDRldWhEaUNRdUN5b9IBc0FVX3lxTE5ZZGxWdk9RU2JIbFFNbGVYOGdURTloYnFGZHVza3V2SmttcjJtTnVKbGlTSjh0RnJ3TndNb0pJbzZodW9yYnBwZmRhMXZGSERMbEItSllSby1CQW9SU1ZULVc2WXk2V0otaXpsRjR1OEZLUDQ?oc=5)
+
+---
 
 ### [[메디컬·혈액대사학] 간수치 괜찮아도 ‘적혈구 크기’ 제각각이면 사망 45%↑… 지방간 환자 혈액검사 속 숨은 경고](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSVA5WnQwTEx6SHpBR051UjU1blR4X1RIT2hzQVZjMGJOQm9jWVdHSnVEb1ozc3hSRTJ3eVU2a0pYMHBJaW1yeWQ3cFl4bW8zbmxF?oc=5)
 

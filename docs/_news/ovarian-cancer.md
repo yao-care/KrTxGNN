@@ -3,9 +3,9 @@ layout: default
 title: "난소암 (ovarian cancer) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 7개."
+description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 7개."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # 난소암 (ovarian cancer) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="난소암 (ovarian cancer) 관련 뉴스는 무엇인가요?">
-<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 7개입니다.
+<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [“오메가3, 항암 치료에도 도움 된다?”… 동물 실험서 생존 기간 늘려](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfa3IxLUtscmh4TC1QWXY4RkRXdHJkTVd3WUV5MjR2RjJoSEpFQ1p6RmxfZU5WMU9zUWJMVTVFenZFMnhjbW1CSWhzU0MycnlFZmZIdGQ0LVJMejM0WXpWRXRTWmd4Mnc0amc?oc=5)
+
+2026-12-18
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfa3IxLUtscmh4TC1QWXY4RkRXdHJkTVd3WUV5MjR2RjJoSEpFQ1p6RmxfZU5WMU9zUWJMVTVFenZFMnhjbW1CSWhzU0MycnlFZmZIdGQ0LVJMejM0WXpWRXRTWmd4Mnc0amc?oc=5)
+
+---
 
 ### [고등급 장액성 난소암 환자 295명 중 285명서 종양 유전체 분석 성공](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYUV4MjlWRXBDTU1BeWJKZi1SVUs1NUlJZ3FOdXlfdWVYdmkxWjJmLTNibnJMNHBXN0xpbEl6WGF3TXNuaUFuTFpkRTFBYzN2Mlp6SnU2R0Q3VVd1azZBQWpyVzc3RDA5Z05rTw?oc=5)
 

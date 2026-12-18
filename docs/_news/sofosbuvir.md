@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Sofosbuvir 관련 뉴스는 무엇인가요?">
-<strong>Sofosbuvir</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Sofosbuvir</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (17건)
 
 ### [만성 B형간염 치료 패러다임 변화…동아ST ‘타프리아정’ 주목](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0MzUtN0tiR0w1UE9pTHpIcG90SlVnRC0tVlBIOTI5alk5d3d2dmlkM3pFNTVzQnlQdGpMeUlCc1M5a21FTW52N2ZUNUlzS1dmYWVrM1pYWlZtYnV5RmJ3Q042d21WWjg?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “만성 B형간염” → 예측 적응증 ‘만성 B형 간염 (chronic hepatitis B virus infection)’ (L5)</span>
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0MzUtN0tiR0w1UE9pTHpIcG90SlVnRC0tVlBIOTI5alk5d3d2dmlkM3pFNTVzQnlQdGpMeUlCc1M5a21FTW52N2ZUNUlzS1dmYWVrM1pYWlZtYnV5RmJ3Q042d21WWjg?oc=5)
+
+---
+
+### [[의료칼럼] 지방간, 정말 괜찮을까](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOEpUM0hOYjRRSWw3M2VSVElSM09MX09aVWoyRkExX0dnQTBtNFUzdEwzX056UXE2eU5PT1BfTUVRMlg3aUJBNjczSWR4YVVZNHFUcVdDM084VkNmUS05Sk4tcDRldWhEaUNRdUN5b9IBc0FVX3lxTE5ZZGxWdk9RU2JIbFFNbGVYOGdURTloYnFGZHVza3V2SmttcjJtTnVKbGlTSjh0RnJ3TndNb0pJbzZodW9yYnBwZmRhMXZGSERMbEItSllSby1CQW9SU1ZULVc2WXk2V0otaXpsRjR1OEZLUDQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [대전일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOEpUM0hOYjRRSWw3M2VSVElSM09MX09aVWoyRkExX0dnQTBtNFUzdEwzX056UXE2eU5PT1BfTUVRMlg3aUJBNjczSWR4YVVZNHFUcVdDM084VkNmUS05Sk4tcDRldWhEaUNRdUN5b9IBc0FVX3lxTE5ZZGxWdk9RU2JIbFFNbGVYOGdURTloYnFGZHVza3V2SmttcjJtTnVKbGlTSjh0RnJ3TndNb0pJbzZodW9yYnBwZmRhMXZGSERMbEItSllSby1CQW9SU1ZULVc2WXk2V0otaXpsRjR1OEZLUDQ?oc=5)
 
 ---
 

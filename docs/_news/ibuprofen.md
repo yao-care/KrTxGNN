@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ibuprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Ibuprofen 관련 뉴스는 무엇인가요?">
-<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Ibuprofen</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,77 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (45건)
+## 관련 뉴스 (50건)
+
+### [Multimedia de WHIB de Weverse - [ᴡʜɪʙ:ʟɪꜱᴛ] 이기찬 - 감기 | Cover by HASEUNG](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dmtOMlRaUHlCUm0zd0VvdHpwVnVXRDJiR2J1LXZZVFd5VmtnNlhSb3JEbVhRYlJ0LTRuMi1oZURaNm9lSWMyU1NweGc2NTR3T1ROSmhTQko3S28?oc=5)
+
+2026-12-18 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [Weverse](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dmtOMlRaUHlCUm0zd0VvdHpwVnVXRDJiR2J1LXZZVFd5VmtnNlhSb3JEbVhRYlJ0LTRuMi1oZURaNm9lSWMyU1NweGc2NTR3T1ROSmhTQko3S28?oc=5)
+
+---
+
+### ['피감기관장과 식사' 한동수 제주도의원에 공개경고 징계](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EcmdBQVdWLV9hc0VJcWMtTHRka2FZX3Z0RjhabFlQWGRGWnRycVZRT0hzQnZ4VlJ1LU1abXcwM3QtWUNaZEhVbDRPZ080azNQazhCR2o4NEpBd03SAWBBVV95cUxNTjdQRk5zaFlwUWtiT2NpVjNSZFJ0MlZGVEVKRUJPZ2NWRkhtUk1yLXVjcm1zM1ZTRGRPNTZCVVd3cmJMaGg3OFFBdTl4UVB6MnB3bFdmZk1aX3ZITV9DVE0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EcmdBQVdWLV9hc0VJcWMtTHRka2FZX3Z0RjhabFlQWGRGWnRycVZRT0hzQnZ4VlJ1LU1abXcwM3QtWUNaZEhVbDRPZ080azNQazhCR2o4NEpBd03SAWBBVV95cUxNTjdQRk5zaFlwUWtiT2NpVjNSZFJ0MlZGVEVKRUJPZ2NWRkhtUk1yLXVjcm1zM1ZTRGRPNTZCVVd3cmJMaGg3OFFBdTl4UVB6MnB3bFdmZk1aX3ZITV9DVE0?oc=5)
+
+---
+
+### [제주도의회, 피감기관장과 식사 한동수 의원에 ‘경고’](https://news.google.com/rss/articles/CBMibkFVX3lxTE9OTzVjNkR4MGlhenlGQVJKcXRobkt5SV9fcWRtNlN2UEw4SVFRTWhzNU1waGdpa045Qjc2eDdCN05neWxRM0xWREZrOXBLZU0zZDBEdmpUeWxrMW0xYWt0X0x5WGRGclljVkdDRmVR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [제주투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE9OTzVjNkR4MGlhenlGQVJKcXRobkt5SV9fcWRtNlN2UEw4SVFRTWhzNU1waGdpa045Qjc2eDdCN05neWxRM0xWREZrOXBLZU0zZDBEdmpUeWxrMW0xYWt0X0x5WGRGclljVkdDRmVR?oc=5)
+
+---
+
+### [행감 앞두고 피감기관장과 식사…한동수 제주도의원 '공개 경고' 징계](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TV0pNLXlDRV9OR0F5VG5NVy1GbnN5c2NJLS1aQ2hFcWU4LVpqcDJiMXphRmRCa2ZINE1jd2Q2bzZzTWdkdUhQSTVtdjVNUlhw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TV0pNLXlDRV9OR0F5VG5NVy1GbnN5c2NJLS1aQ2hFcWU4LVpqcDJiMXphRmRCa2ZINE1jd2Q2bzZzTWdkdUhQSTVtdjVNUlhw?oc=5)
+
+---
+
+### [손담비, 쌍꺼풀 수술한 눈에 다래끼라니‥감기까지 건강 총체적 난국](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkcFRmTWEzUzQ5NURnOG1LZ1V3NVJGNXNXN3JvcGVKb0JWTjBXblQzYXhpdUFKenFQV3VabG5NYkpwVXBNcGlFYmo0Z3ljaHJoNTRydTFGNXYwM2pvb2xCaHFwcUxpRDZh?oc=5)
+
+2026-12-18 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkcFRmTWEzUzQ5NURnOG1LZ1V3NVJGNXNXN3JvcGVKb0JWTjBXblQzYXhpdUFKenFQV3VabG5NYkpwVXBNcGlFYmo0Z3ljaHJoNTRydTFGNXYwM2pvb2xCaHFwcUxpRDZh?oc=5)
+
+---
+
+### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
+
+2026-12-18 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
+
+---
+
+### [건선 환자 발가락 전체 부종, 관절염도 살펴야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
+
+---
 
 ### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
 
@@ -108,6 +178,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVmtvQzlRa2MwY1ZETUVzS2tIbVVDYUJkTXBLcUtzS0l5TWRtcW5NclNhbGpxWVJlZ1p5SHUtSXVUVEVrNWQxWHpIX19JR1pZdmdfaUE1Zlc5VjhSM2tJd1oxQzRVT1BremV1eQ?oc=5)
+
+---
+
+### [홍역 초기증상과 잠복기, 고열·발진·감기 증상 차이와 전염력 90% 확인하세요 > 뉴스](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6ZTd0dFNJZ2Z0eExLNktUbTJvSkZBWll4bTZWS3BQVy1qWThWNng3azdMYkpzckJRUndNSWFRWExWUEM4eWlDVHhXYXkycW1UaDdmWF9heUVBcDZZc3Qxamw0S2t6a2s1anNvMG03ZkxUTlRXZ29LN2lpQnM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [진해신문](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6ZTd0dFNJZ2Z0eExLNktUbTJvSkZBWll4bTZWS3BQVy1qWThWNng3azdMYkpzckJRUndNSWFRWExWUEM4eWlDVHhXYXkycW1UaDdmWF9heUVBcDZZc3Qxamw0S2t6a2s1anNvMG03ZkxUTlRXZ29LN2lpQnM?oc=5)
 
 ---
 
@@ -458,36 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHBTRjdQUGRYeVRfd3Mwa1pQdnVobWhiZHNwOTRubUMwRHQwRjZZZFBpNF9rTUI4Rkt2SzNDdWNMVHdmdDBiMU1lMTFSNWM1YmRQakVyYnJOaXRDUmwzb2hVLWNObllyUk9ZR0pQb3ZKdXl2U2h0TmlXMWZsNDlDcXF3?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE54cmFjR0h3aEtQOU00VUdsMU9hR3A3VW9SSDFlZEgwU2ZBalpiVi1peVZMMi1CY1c1M0JCX1hkUFY2SGlQVGszQ2Z0T1pqZFB6RUp6YXBMVVp0Z3ZELVExZmQyY05tblhRbzZWcg?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9VckpZMkZCZDgzVDloejVFR284VXpLeXh6aXZVeGsyR2NFVWt3OXFCWHotemp1eFFELThLZVV3QUwwRXhBSF9wb3oyS0pRUnlicEQxT2kwU3NHMEdINDVsN1FlQk1DVjgxTXR3?oc=5)
-
----
-
-### [고양이수의사회, 임상 심화 강의…관절염·내분비질환 치료법 공유](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [뉴스1](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
-
----
-
-### [이기찬 ‘감기 2026’ 감기 예방 나선 질병청…노래로 건강 캠페인](https://news.google.com/rss/articles/CBMiO0FVX3lxTE54bUtNdEtETDQxUTZZb2l3amM1NGh2cHk1NWIyT3ZqWW5pY041NVoyeFMzUTlxMGpIYy1Z?oc=5)
-
-2026-12-01 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [식약일보](https://news.google.com/rss/articles/CBMiO0FVX3lxTE54bUtNdEtETDQxUTZZb2l3amM1NGh2cHk1NWIyT3ZqWW5pY041NVoyeFMzUTlxMGpIYy1Z?oc=5)
-
----
-
-### [[의료 연구 브리프] 복합 심장판막수술 최소침습 / 비후성 심근증 환자 유전자 / 관절염 치료제와 콜레스테롤](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">비후성 심근증</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
 
 ---
 

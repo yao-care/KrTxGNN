@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Cycloserine 관련 뉴스는 무엇인가요?">
-<strong>Cycloserine</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Cycloserine</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (22건)
+
+### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+---
 
 ### [현대약품 '윈레비' 출시…성인 여성 여드름 활용 모색](https://news.google.com/rss/articles/CBMickFVX3lxTE1kZlR0R21ZOGhJR2RjQlhxamxqTWFGYy1BZXZ6ckNma2NGY1FDeUNVZTJ6TC1xNFh4b1ZQQ29FNXNPSW15Ni04RWljMWp4N3lxTkFOTUZGTHVpX2lXb3BlWTNmUEtLb1Nia2pGcXhmNFI4Zw?oc=5)
 
