@@ -54,6 +54,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [[위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+---
+
 ### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
 
 2026-12-17 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsQTFHLXZqb19hR1QtOU5ncGpMMllJVDZDV2xxWHFKcF92ZWI5aHA3bjBUckxpNEJOVUloYmduVERVN2JZcGkweVo5TTlaRGhVcUNmV3Z4RE8xeHF5Qk0tVmV3MzFGRXJkQnN3?oc=5)
-
----
-
-### [이유 없이 체중 늘고 발목 붓는다면…심장질환 의심해야](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pZmhFLXJpVXQ2TVN3S2pQZWg0OUVleUV4TVJtdV85UWRxR0U4Wk05dVU3enFESzFqOG1DbWY1b3lvQVplUFVOUmpSZjZMSkVXaGQ4OU8wMVh1WVFHSTBqTkNkMkVZZXQ4VXZVWE5n0gFzQVVfeXFMTThqWVdlUllFYWtfYmdDWEtUZWgtdTB6X0NFLWRoTkdmSmFRMzMxLUpZaEtMbl9DcVJ4NDd6N0lVLThKZkRzM3Q3TC1ldDJ0MzY3NUV1ck5YSUFJczBJR2Y1QkJmdm45cmNkRnZoVThTcW1iTQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">심장질환</span>
-
-<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pZmhFLXJpVXQ2TVN3S2pQZWg0OUVleUV4TVJtdV85UWRxR0U4Wk05dVU3enFESzFqOG1DbWY1b3lvQVplUFVOUmpSZjZMSkVXaGQ4OU8wMVh1WVFHSTBqTkNkMkVZZXQ4VXZVWE5n0gFzQVVfeXFMTThqWVdlUllFYWtfYmdDWEtUZWgtdTB6X0NFLWRoTkdmSmFRMzMxLUpZaEtMbl9DcVJ4NDd6N0lVLThKZkRzM3Q3TC1ldDJ0MzY3NUV1ck5YSUFJczBJR2Y1QkJmdm45cmNkRnZoVThTcW1iTQ?oc=5)
 
 ---
 

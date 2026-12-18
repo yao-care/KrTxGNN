@@ -54,6 +54,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [[위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+---
+
 ### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
 
 2026-12-17 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE9jMGI2QzRwMkhFYlEzNW5MbDYtVnl1TW1KV18zWGVOUm5INS0tcDE1LUVlV0tUcjBoTC1WcE9MV2U0VUNZYmJJY1hzOGJ4b0ZLVnQ4NUZubm9jLXJNclNqNFQtbFBJa1pRWUVwNnllcDN2UQ?oc=5)
-
----
-
-### [김수현, 심장병 앓았던 과거 고백 "부정맥도…"](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWDBXUEpXWnZKNEVZbUNEX2NIOGViRFRrQnpKaUJ4TEhwQkMyUzM2LU5wV25wOUUxNlE4OENEUFI1YU41UE5odmJQMmZaWGdZWTFRTg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWDBXUEpXWnZKNEVZbUNEX2NIOGViRFRrQnpKaUJ4TEhwQkMyUzM2LU5wV25wOUUxNlE4OENEUFI1YU41UE5odmJQMmZaWGdZWTFRTg?oc=5)
 
 ---
 

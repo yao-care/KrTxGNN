@@ -53,6 +53,26 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [[위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+---
+
+### [아스트라제네카, 고혈압 신약 박스펜디 국내 파트너 물색 - Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6QXVKTWFrQTBfa2xPcHdNY2xrT1NPdmphZkplWHRseEVqQS1UdWNmdzNRQlRxcGYxSkRXWGdxdlZ1VjFmQVdpTkRBZDk4Z3dta1l0RndTbW9kZU9MMWhBUGYtQkR4Tkc2WUFWQ3I4cGtBZHhrV0ZUdUxDUVRNMHJ1LWt2dHJEVjByN2JYUnZlWjk1b1MxTWRTN3NtYTYxWnNmYUlRQVNhdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6QXVKTWFrQTBfa2xPcHdNY2xrT1NPdmphZkplWHRseEVqQS1UdWNmdzNRQlRxcGYxSkRXWGdxdlZ1VjFmQVdpTkRBZDk4Z3dta1l0RndTbW9kZU9MMWhBUGYtQkR4Tkc2WUFWQ3I4cGtBZHhrV0ZUdUxDUVRNMHJ1LWt2dHJEVjByN2JYUnZlWjk1b1MxTWRTN3NtYTYxWnNmYUlRQVNhdw?oc=5)
+
+---
+
 ### [베타카로틴, 커큐민, 루테인의 배신?... 천연 색소도 고혈압 위험 높인다](https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVEd4RGF6eF9SYXdjNHlUcExpdUtaU2t2REFzcm1zNW5uWGl4TGRPV290cVZTQ2czbUJIWGJjMnN1ZEpCNmttN3dNZGppQjBxbTI4d0JhMGJBQUJFY2Fud0NUUDJpT0tlTFE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">고혈압</span>
@@ -60,6 +80,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVEd4RGF6eF9SYXdjNHlUcExpdUtaU2t2REFzcm1zNW5uWGl4TGRPV290cVZTQ2czbUJIWGJjMnN1ZEpCNmttN3dNZGppQjBxbTI4d0JhMGJBQUJFY2Fud0NUUDJpT0tlTFE?oc=5)
+
+---
+
+### [24세에 탈모가 시작됐습니다.](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
 
 출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zN0MwZ0VKMGFBZUhsR19KcElFTEdiMzFDMklGbkhvSWJQNXRCaHAyZW9lZnRlam9kX2dGd0xzSjhxY1BNbXdRcWlsOVBQTElIN0ZiLXZoUzRJcFZuZnkzenhwdVZoYkloYzRR0gFvQVVfeXFMUEJoOFNPRjQ0Z0pmTUFtV2VEcm1reVdsSlVQaWk5eURFU0RmV1hrQXAxVVl5Z2c1bVd5Ul8wSHdBWFBQTzdpaE5MWWFfOC1hTEFDOWRfVXQtcUJFVmdmYlY0NElXUmZzVk9pRXBLZHc4?oc=5)
-
----
-
-### [편두통 때문에 자퇴? ‘꾀병’ 오해받는 아이들의 ‘뇌 신호’ [건강한겨레]](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
-
-출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
-
----
-
-### [룬드벡, '바이엡티' 최대 매출 18억달러로 상향…편두통 2036년 23억달러 목표](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0tyOW1mU0E4RGV4VHVPN2FLby12ZkF1YzhOS0tCQ0dxWkM5YW1mNnF6Z1kwcy1adUVpeWNmWFZScm9naU1oMEJ2OWhJdW1OYXRadUFENnVtZjVFSWNOdDJkLWhiRnpjWFlfVkw2U2tKc3pjU09JV19vb3ZhUTFGUDZQa0MwR3k5WS11Z2dYNWxMT2ppS2JKYUVLVTZnYzRhZ0NzZnBhUU9SWUpzemhCRTBnUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
-
-출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0tyOW1mU0E4RGV4VHVPN2FLby12ZkF1YzhOS0tCQ0dxWkM5YW1mNnF6Z1kwcy1adUVpeWNmWFZScm9naU1oMEJ2OWhJdW1OYXRadUFENnVtZjVFSWNOdDJkLWhiRnpjWFlfVkw2U2tKc3pjU09JV19vb3ZhUTFGUDZQa0MwR3k5WS11Z2dYNWxMT2ppS2JKYUVLVTZnYzRhZ0NzZnBhUU9SWUpzemhCRTBnUQ?oc=5)
-
----
-
-### [두통에 복통·구토 호소하는 아이…‘소아 편두통’ 의심](https://news.google.com/rss/articles/CBMia0FVX3lxTE92eGo1QUl2WVY4a3BiTU0taHZ6TVltdjc4eXE1QTB4cllUM0sxbzJSeXZWdExFVFFTdDJQdFlzSVU0OFY0WVU0bG9OZGtXT2lwTU52RzQwYW9GRHZ2ZUFnNU1VMW1YM0M3S1B3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
-
-출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE92eGo1QUl2WVY4a3BiTU0taHZ6TVltdjc4eXE1QTB4cllUM0sxbzJSeXZWdExFVFFTdDJQdFlzSVU0OFY0WVU0bG9OZGtXT2lwTU52RzQwYW9GRHZ2ZUFnNU1VMW1YM0M3S1B3?oc=5)
 
 ---
 

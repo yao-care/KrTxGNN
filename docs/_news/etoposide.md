@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etoposide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/etoposide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Etoposide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Etoposide 관련 뉴스는 무엇인가요?">
-<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (17건)
+
+### [MSD·모더나, 맞춤형 mRNA 항암백신 ‘방광암’서도 청신호…고형암 확장 기대](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQSEZnSS1qNXRQYVVhWmhWZDJpUnhXN0JlSDVETVVvTGlrb3RDbXNjNkdQaHFGbEJ5WmtCTVVGcEd1QXFZR1dJd2paUFFUMWVMOFJTQ1FpNm1LUmhhQ05RcGhmTklEYTRLYjdPWdIBcEFVX3lxTE9EampLdTFTY0p3NHh6NkNvQ0JaRTBadzVIaVB6ODRDYzBESVdNLTNfMnBjRXZjanFESVNIeEhTUGVQQmpEVlBWbmZXUEY4aXRWdFl6eEhFNGZxOWxZUGZIUTN1M2I4cTZmOEx4ajQxTXQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQSEZnSS1qNXRQYVVhWmhWZDJpUnhXN0JlSDVETVVvTGlrb3RDbXNjNkdQaHFGbEJ5WmtCTVVGcEd1QXFZR1dJd2paUFFUMWVMOFJTQ1FpNm1LUmhhQ05RcGhmTklEYTRLYjdPWdIBcEFVX3lxTE9EampLdTFTY0p3NHh6NkNvQ0JaRTBadzVIaVB6ODRDYzBESVdNLTNfMnBjRXZjanFESVNIeEhTUGVQQmpEVlBWbmZXUEY4aXRWdFl6eEhFNGZxOWxZUGZIUTN1M2I4cTZmOEx4ajQxTXQ?oc=5)
+
+---
+
+### [모더나·MSD, mRNA 암백신 'mRNA-4157' 방광암 2상 중간분석 통과](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSU1NS2lEWTdXTW45TTFMYmJkZDhRSGNUcWhUckpsVzRfN29rWFNDUWtIbVRsdnBpRi0za3JLaG1BMGM2Qlhzc3JpTjhDeWJSVXIwSkZXNFB0eGx1YjlOa2xVSEgyRmNXZ0V0cXB6VFlTbkNQNTRjR3NtbEx3OUJpLTM5OWpyYnprcmZ3eFJUNHRxSHo0UmNGRXhzQ2JPX2ttaGp1eWpLQS11VS1wYThQVQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSU1NS2lEWTdXTW45TTFMYmJkZDhRSGNUcWhUckpsVzRfN29rWFNDUWtIbVRsdnBpRi0za3JLaG1BMGM2Qlhzc3JpTjhDeWJSVXIwSkZXNFB0eGx1YjlOa2xVSEgyRmNXZ0V0cXB6VFlTbkNQNTRjR3NtbEx3OUJpLTM5OWpyYnprcmZ3eFJUNHRxSHo0UmNGRXhzQ2JPX2ttaGp1eWpLQS11VS1wYThQVQ?oc=5)
+
+---
+
+### [머크·모더나, 방광암 mRNA 백신 2상 중간분석 통과](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0temkxRWRWenBBcUdQREZmOTUycW95QW1SdkJmRGpzTjQzS0lQSFdrbmpzTWxVWVVWcW5nbjlrUUxSeU5PRnNhUDRBTWJJbHEtQUU2MTl3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0temkxRWRWenBBcUdQREZmOTUycW95QW1SdkJmRGpzTjQzS0lQSFdrbmpzTWxVWVVWcW5nbjlrUUxSeU5PRnNhUDRBTWJJbHEtQUU2MTl3?oc=5)
+
+---
 
 ### [[美특징주]모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과](https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDVsZFVTdjY1RjA1QVNtZU9FNkhCcVRHMWsxc08wZGJTTldXckJ4UFktay00SVNZeVViOXBRYnJjOHd4WUJraFZ4ODJPZzI2QTNOWEpNSklwcnVqY1h2TFVJWXBTR1VLSXZwZDdhNzNGenAyVWhmS3RJX0xGeHlQQg?oc=5)
 

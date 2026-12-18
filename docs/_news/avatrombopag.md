@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Avatrombopag 관련 뉴스는 무엇인가요?">
-<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (21건)
+
+### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
+
+---
 
 ### [[의료칼럼] 지방간, 정말 괜찮을까](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOEpUM0hOYjRRSWw3M2VSVElSM09MX09aVWoyRkExX0dnQTBtNFUzdEwzX056UXE2eU5PT1BfTUVRMlg3aUJBNjczSWR4YVVZNHFUcVdDM084VkNmUS05Sk4tcDRldWhEaUNRdUN5b9IBc0FVX3lxTE5ZZGxWdk9RU2JIbFFNbGVYOGdURTloYnFGZHVza3V2SmttcjJtTnVKbGlTSjh0RnJ3TndNb0pJbzZodW9yYnBwZmRhMXZGSERMbEItSllSby1CQW9SU1ZULVc2WXk2V0otaXpsRjR1OEZLUDQ?oc=5)
 

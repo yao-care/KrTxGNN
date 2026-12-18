@@ -3,7 +3,7 @@ layout: default
 title: "혈압 (hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈압 (hypertension) 관련 건강 뉴스. 뉴스 34건, 관련 의약품 27개."
+description: "혈압 (hypertension) 관련 건강 뉴스. 뉴스 36건, 관련 의약품 27개."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="혈압 (hypertension) 관련 뉴스는 무엇인가요?">
-<strong>혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 관련 의약품은 27개입니다.
+<strong>혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 관련 의약품은 27개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -55,13 +55,29 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (34건)
+## 관련 뉴스 (36건)
 
 ### [혈당부터 수면·혈압·기분까지… 식후 걷기의 효과 9가지](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
 
 2026-12-18
 
 출처: [조세일보](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
+
+---
+
+### [[위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+2026-12-17
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+---
+
+### [아스트라제네카, 고혈압 신약 박스펜디 국내 파트너 물색 - Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6QXVKTWFrQTBfa2xPcHdNY2xrT1NPdmphZkplWHRseEVqQS1UdWNmdzNRQlRxcGYxSkRXWGdxdlZ1VjFmQVdpTkRBZDk4Z3dta1l0RndTbW9kZU9MMWhBUGYtQkR4Tkc2WUFWQ3I4cGtBZHhrV0ZUdUxDUVRNMHJ1LWt2dHJEVjByN2JYUnZlWjk1b1MxTWRTN3NtYTYxWnNmYUlRQVNhdw?oc=5)
+
+2026-12-17
+
+출처: [Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6QXVKTWFrQTBfa2xPcHdNY2xrT1NPdmphZkplWHRseEVqQS1UdWNmdzNRQlRxcGYxSkRXWGdxdlZ1VjFmQVdpTkRBZDk4Z3dta1l0RndTbW9kZU9MMWhBUGYtQkR4Tkc2WUFWQ3I4cGtBZHhrV0ZUdUxDUVRNMHJ1LWt2dHJEVjByN2JYUnZlWjk1b1MxTWRTN3NtYTYxWnNmYUlRQVNhdw?oc=5)
 
 ---
 

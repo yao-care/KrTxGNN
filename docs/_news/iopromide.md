@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Iopromide 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/iopromide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Iopromide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Iopromide 관련 뉴스는 무엇인가요?">
-<strong>Iopromide</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Iopromide</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/iopromide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (40건)
+## 관련 뉴스 (41건)
+
+### [24세에 탈모가 시작됐습니다.](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
+
+---
 
 ### [탈모 급여화 지시 1년…제도는 멈추고 기술은 '붙인다'](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWm9tbTVmMVA5cmw3dTltb0ZIcUpoRXFieUdiZDRJa0RyMjZSVzN2eklaZXFnZmJwWnE4X0xBWTBXOU5rY3lBSTR6RllXYldvTmhYWG41V3hEMkc0NW43VVkycVdGZlNlUXE0?oc=5)
 

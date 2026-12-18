@@ -45,11 +45,67 @@ last_modified_at: 2026-12-18
 
 ## 관련 뉴스 (50건)
 
+### [죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZnE5RWRkR2lHREFUaVNJVk8tYmxPNXZsNUVEbTJOWVdNaFNyMUVKSnVVTXRiWENwTHZ0MURlbEYzYmR0M2NUTU84Y2djZTBlNURwQW9SR0JGZWprN09tdkVpNUR6OHlMbU5n?oc=5)
+
+2026-12-18
+
+출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZnE5RWRkR2lHREFUaVNJVk8tYmxPNXZsNUVEbTJOWVdNaFNyMUVKSnVVTXRiWENwTHZ0MURlbEYzYmR0M2NUTU84Y2djZTBlNURwQW9SR0JGZWprN09tdkVpNUR6OHlMbU5n?oc=5)
+
+---
+
+### [200억 당첨돼 직장 그만둔 여성…저축한 돈까지 다 쓰고 우울증, 왜? > 시애틀 뉴스/핫이슈](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lT1piWTRvdXViVWQxXzNTTG5VX05HMnF0Nkt5RzdCSVRYNmRQMDBLVXh3S1pMYnRmYUM0UUVRNDRsd214RDdiMDZ3?oc=5)
+
+2026-12-18
+
+출처: [SeattleN](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lT1piWTRvdXViVWQxXzNTTG5VX05HMnF0Nkt5RzdCSVRYNmRQMDBLVXh3S1pMYnRmYUM0UUVRNDRsd214RDdiMDZ3?oc=5)
+
+---
+
+### [우울증 환자 뇌, 실제 나이보다 평균 2년 늙어… 55세 이상 격차 6.8년](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aQUo3QUZKNE9KdG5Yb3g3ZnBBU1h4U196T05QeWVrVkgxem16aTdJb2VtdHJ5d0ZqWGI4R1JuT1FOcHVZemtHaTN6RmltQTA?oc=5)
+
+2026-12-18
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aQUo3QUZKNE9KdG5Yb3g3ZnBBU1h4U196T05QeWVrVkgxem16aTdJb2VtdHJ5d0ZqWGI4R1JuT1FOcHVZemtHaTN6RmltQTA?oc=5)
+
+---
+
+### [생선 많이 먹는 사람, 우울증 위험 17% 낮았다](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UR0twR19KbEFuUjd0M0EtMWJnd2k5UW9HMVVmTDI0R0IxZjdQOS1ERU0yZE44SzN2NHBlaE04ZXdNNXBXMG4wYzJoSi1sWGZsanZxWkthV0lhak90ZkE?oc=5)
+
+2026-12-18
+
+출처: [KNEWSLA](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UR0twR19KbEFuUjd0M0EtMWJnd2k5UW9HMVVmTDI0R0IxZjdQOS1ERU0yZE44SzN2NHBlaE04ZXdNNXBXMG4wYzJoSi1sWGZsanZxWkthV0lhak90ZkE?oc=5)
+
+---
+
+### [건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
+
+2026-12-18
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
+
+---
+
+### [[메디컬·노인의학] 매일 온천하는 고령자 우울증 63% 급감… 심부 체온 조절 뒤에 숨은 ‘혈관·정신건강’의 경고](https://news.google.com/rss/articles/CBMiREFVX3lxTE1kRkpKYVkwM0RhRkRXRl85VDI2NUpYdzE5M2V5NGI0UXZ5OXk1WnlQWEJZVmJza2RReG5jaEFnblhJaFhT?oc=5)
+
+2026-12-18
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiREFVX3lxTE1kRkpKYVkwM0RhRkRXRl85VDI2NUpYdzE5M2V5NGI0UXZ5OXk1WnlQWEJZVmJza2RReG5jaEFnblhJaFhT?oc=5)
+
+---
+
 ### [고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
 
 2026-12-18
 
 출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
+
+---
+
+### [제논, 'Kv7 활성제' 3상 우울증상 개선..부작용이슈 "해소"](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBINVI2eDBDM2lOR25Td1ZFVEFCWEE3VE5lU3dyTVRGTTRGeFVKbmZodktub2daRjdxSG5fZjlqRW1SRW9NREowVGFYLUVZY0JUdlRJcmdTdw?oc=5)
+
+2026-12-18
+
+출처: [바이오스펙테이터](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBINVI2eDBDM2lOR25Td1ZFVEFCWEE3VE5lU3dyTVRGTTRGeFVKbmZodktub2daRjdxSG5fZjlqRW1SRW9NREowVGFYLUVZY0JUdlRJcmdTdw?oc=5)
 
 ---
 
@@ -66,6 +122,14 @@ last_modified_at: 2026-12-18
 2026-12-17
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+
+---
+
+### [“반년치 월급 잃으면 우울증 시작”…전문의가 조언한 최고 우량주[한탕에 빠진 나라]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xb193YVlQSXR6dnhOaFh4Z0pDV3c4UC1TeWJEOEJiSTl0ek5mSUo0YlAxWDQ4ZEtzd3JCVWQxdWxzeS14NDhSN1NUZHZIOEV3Xzl5cnV3?oc=5)
+
+2026-12-17
+
+출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xb193YVlQSXR6dnhOaFh4Z0pDV3c4UC1TeWJEOEJiSTl0ek5mSUo0YlAxWDQ4ZEtzd3JCVWQxdWxzeS14NDhSN1NUZHZIOEV3Xzl5cnV3?oc=5)
 
 ---
 
@@ -253,6 +317,14 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
+
+2026-12-15
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
+
+---
+
 ### [옴니씨앤에스, VR 우울장애 디지털 치료기기 과제로 한국전파진흥협회장상 수상](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
 
 2026-12-14
@@ -370,78 +442,6 @@ last_modified_at: 2026-12-18
 2026-12-08
 
 출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
-
----
-
-### [간미연♥황바울, 결혼 8년차에 안타까운 소식 “공황장애·우울증 약 먹어”[핫피플]](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GSXNYYVFmZVgxQl9DdThLbnhCakhweF9DcEF4MDQwYWlWNXJRNkE0Z0dqaXdCVjV2SEFsMkYyWU5uTklPaEUwWVpUQlVDbWVqSHZJ?oc=5)
-
-2026-12-08
-
-출처: [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GSXNYYVFmZVgxQl9DdThLbnhCakhweF9DcEF4MDQwYWlWNXJRNkE0Z0dqaXdCVjV2SEFsMkYyWU5uTklPaEUwWVpUQlVDbWVqSHZJ?oc=5)
-
----
-
-### [한그루, 이혼 후 잠깐 쉬는줄 알았는데..알고보니 공백기 우울증 "본업 벗어나"](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUW9VVjhQVlRyQVVFQlZWTUNyR0tRU3RPeVdCQVlocTQ2NXNrWGREYlJXSTNzemcxbjVCckVmOGdoZjdOQW1FelhIeFdOQ0l0YkVNNU1ZcDg4LWh2dDE2cFJQVUY5VHNoY3FvUlFtQnFUVEVrbTJBQUNQd3hRN3FWcW5rei0?oc=5)
-
-2026-12-08
-
-출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUW9VVjhQVlRyQVVFQlZWTUNyR0tRU3RPeVdCQVlocTQ2NXNrWGREYlJXSTNzemcxbjVCckVmOGdoZjdOQW1FelhIeFdOQ0l0YkVNNU1ZcDg4LWh2dDE2cFJQVUY5VHNoY3FvUlFtQnFUVEVrbTJBQUNQd3hRN3FWcW5rei0?oc=5)
-
----
-
-### [싱글맘 한그루 우울증 고백 "갑자기 모든 게 버거워"](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWdIBeEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWQ?oc=5)
-
-2026-12-08
-
-출처: [뉴시스](https://news.google.com/rss/articles/CBMieEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWdIBeEFVX3lxTE1zQXdVRklKc1hzNTNQT2FEZkVvUFRzNVFuZjdHOEdIV2xEMWI5UWdzbjk2ZGN5eDROY0ZOT0tEUXhucmwxVHo3SEVSTUhvSEljNHIwbnVwQlduaU1EWW10YWhaSFRRdzh5WlBUdTd0dTJ0MktqQl8wWQ?oc=5)
-
----
-
-### [12화 우울증](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56QkpHX20xaUhsZ0NpTXcwY1VwUUVwMk1ybUJFMWgzc2REc1hEdk9qcVV3WWptM3diZlg1M0VJdEF3T1lZVTZta2NrWQ?oc=5)
-
-2026-12-08
-
-출처: [브런치](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56QkpHX20xaUhsZ0NpTXcwY1VwUUVwMk1ybUJFMWgzc2REc1hEdk9qcVV3WWptM3diZlg1M0VJdEF3T1lZVTZta2NrWQ?oc=5)
-
----
-
-### [BrainsWay, PTSD 증상 동반 우울증 치료에 Deep TMS FDA 허가 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMk4tc1EzQzlSZ1Y5ZnBqU2w1MEJyNGxtWWl4bjZpR3N0X09pcm9laHBJbXIwdS11aEFvd19COUo0S0VlMWtqSmZCazJHMUUxa0N5VU1TdW5TemNDaVJ5Q2xuNmNBTFBIZDNucW9QN1Q?oc=5)
-
-2026-12-07
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMk4tc1EzQzlSZ1Y5ZnBqU2w1MEJyNGxtWWl4bjZpR3N0X09pcm9laHBJbXIwdS11aEFvd19COUo0S0VlMWtqSmZCazJHMUUxa0N5VU1TdW5TemNDaVJ5Q2xuNmNBTFBIZDNucW9QN1Q?oc=5)
-
----
-
-### [겨울만 되면 무기력·과수면…혹시 계절성 우울증?](https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZk1JLUQyTU1ZYUJoQjZaZndHcHA1d21JR0hhMHRoOU9lVkhPQnJkZmdqU2U4MFRRNzVSLUcyYkNYb29LN0lFYlJTYjVlaWZ3aDhlMjYtMEhHTTJlZGc3czJoSFNVYmRMTkI3eg?oc=5)
-
-2026-12-06
-
-출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZk1JLUQyTU1ZYUJoQjZaZndHcHA1d21JR0hhMHRoOU9lVkhPQnJkZmdqU2U4MFRRNzVSLUcyYkNYb29LN0lFYlJTYjVlaWZ3aDhlMjYtMEhHTTJlZGc3czJoSFNVYmRMTkI3eg?oc=5)
-
----
-
-### [[건강 돋보기] 식사 특히 아침 자주 거르면 우울증 위험 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
-2026-12-04
-
-출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
----
-
-### [우울증의 원인은 뇌혈관에도 있을까…혈관주위세포에서 찾은 새로운 치료 가능성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UGhtOGRTQmk1UURUTDZwc0dPQUlVTFdzTGtuNE5maWs5UVJtTF9IRW5rQnVXMlpia3BDajVuZjN4UkNmTjdPUjY2WFhMbGk0UHpHNHc1X05EMzhyamdpMW9lTUxvQnQx?oc=5)
-
-2026-12-04
-
-출처: [시사프리즘](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UGhtOGRTQmk1UURUTDZwc0dPQUlVTFdzTGtuNE5maWs5UVJtTF9IRW5rQnVXMlpia3BDajVuZjN4UkNmTjdPUjY2WFhMbGk0UHpHNHc1X05EMzhyamdpMW9lTUxvQnQx?oc=5)
-
----
-
-### [애브비 환각제 계열 우울증 신약, 연내 임상 3상 진입 추진](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ranFUbXcteHhLRnl0VmFKM2Y3MG1WWE1UMW8xRFBWUW5rSTdieUM4WlcxbENydXluOHRuZzVmaTlCWko1N2ZIX2tCd1YySWw3d19EWmZzSS1CTEVrTEhic2JENjBycUhHbDNTcg?oc=5)
-
-2026-12-01
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ranFUbXcteHhLRnl0VmFKM2Y3MG1WWE1UMW8xRFBWUW5rSTdieUM4WlcxbENydXluOHRuZzVmaTlCWko1N2ZIX2tCd1YySWw3d19EWmZzSS1CTEVrTEhic2JENjBycUhHbDNTcg?oc=5)
 
 ---
 

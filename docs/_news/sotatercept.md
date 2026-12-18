@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Sotatercept 관련 뉴스는 무엇인가요?">
-<strong>Sotatercept</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Sotatercept</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (41건)
+## 관련 뉴스 (45건)
 
 ### [혈당부터 수면·혈압·기분까지… 식후 걷기의 효과 9가지](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
 
@@ -51,6 +51,46 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [조세일보](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
+
+---
+
+### [[보도참고] 식약처, 요로상피암 환자에게 새로운 치료 기회 제공](https://news.google.com/rss/articles/CBMie0FVX3lxTE93NzVjVTRzQzdSTnlENURsaXlCakMtNXNQbXNJeTNJQTJPY0FjU2dPN0FMaE9EVGo4ekE3bDNCTlltWjREQjM4YWFVOEZuYkJ2SzBZM0RpaXEzTWFKZFl6b0ZmT1FZU0F3UHpnLVJGdlEtanpQbXQwSzZFcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">요로상피암</span>
+
+<span class="news-basis">연결 근거: “요로상피암” → 예측 적응증 ‘transitional cell carcinoma’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTE93NzVjVTRzQzdSTnlENURsaXlCakMtNXNQbXNJeTNJQTJPY0FjU2dPN0FMaE9EVGo4ekE3bDNCTlltWjREQjM4YWFVOEZuYkJ2SzBZM0RpaXEzTWFKZFl6b0ZmT1FZU0F3UHpnLVJGdlEtanpQbXQwSzZFcw?oc=5)
+
+---
+
+### [인티스메란 오토진+‘키트루다’ 요로상피암 개선](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1WTFUb0xYZTFSTFZIUzZDQkx6aFhIWTFvd24wLVBpdUJ4RVBaYnlwMmp2Q3p0TFJOX1FOQ004cmxFS3YtUkZoRXc0Y1ZJVFptdmoxV1ViLVRnVHd4VHR3N25ySWlVR3FWdm1kRTFiOVdnSWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">요로상피암</span>
+
+<span class="news-basis">연결 근거: “요로상피암” → 예측 적응증 ‘transitional cell carcinoma’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1WTFUb0xYZTFSTFZIUzZDQkx6aFhIWTFvd24wLVBpdUJ4RVBaYnlwMmp2Q3p0TFJOX1FOQ004cmxFS3YtUkZoRXc0Y1ZJVFptdmoxV1ViLVRnVHd4VHR3N25ySWlVR3FWdm1kRTFiOVdnSWc?oc=5)
+
+---
+
+### [[위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+---
+
+### [아스트라제네카, 고혈압 신약 박스펜디 국내 파트너 물색 - Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6QXVKTWFrQTBfa2xPcHdNY2xrT1NPdmphZkplWHRseEVqQS1UdWNmdzNRQlRxcGYxSkRXWGdxdlZ1VjFmQVdpTkRBZDk4Z3dta1l0RndTbW9kZU9MMWhBUGYtQkR4Tkc2WUFWQ3I4cGtBZHhrV0ZUdUxDUVRNMHJ1LWt2dHJEVjByN2JYUnZlWjk1b1MxTWRTN3NtYTYxWnNmYUlRQVNhdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6QXVKTWFrQTBfa2xPcHdNY2xrT1NPdmphZkplWHRseEVqQS1UdWNmdzNRQlRxcGYxSkRXWGdxdlZ1VjFmQVdpTkRBZDk4Z3dta1l0RndTbW9kZU9MMWhBUGYtQkR4Tkc2WUFWQ3I4cGtBZHhrV0ZUdUxDUVRNMHJ1LWt2dHJEVjByN2JYUnZlWjk1b1MxTWRTN3NtYTYxWnNmYUlRQVNhdw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "간질환 (hepatitis) 관련 뉴스"
+title: "B형간염 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "간질환 (hepatitis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 9개."
+description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 9개."
 permalink: /news/hepatitis/
 last_modified_at: 2026-12-18
 ---
 
-# 간질환 (hepatitis) 관련 뉴스
+# B형간염 (hepatitis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="간질환 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>간질환 (hepatitis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 9개입니다.
+<p class="key-answer" data-question="B형간염 (hepatitis) 관련 뉴스는 무엇인가요?">
+<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘간질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘B형간염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
+
+2026-12-18
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
+
+---
 
 ### [[의료칼럼] 지방간, 정말 괜찮을까](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOEpUM0hOYjRRSWw3M2VSVElSM09MX09aVWoyRkExX0dnQTBtNFUzdEwzX056UXE2eU5PT1BfTUVRMlg3aUJBNjczSWR4YVVZNHFUcVdDM084VkNmUS05Sk4tcDRldWhEaUNRdUN5b9IBc0FVX3lxTE5ZZGxWdk9RU2JIbFFNbGVYOGdURTloYnFGZHVza3V2SmttcjJtTnVKbGlTSjh0RnJ3TndNb0pJbzZodW9yYnBwZmRhMXZGSERMbEItSllSby1CQW9SU1ZULVc2WXk2V0otaXpsRjR1OEZLUDQ?oc=5)
 

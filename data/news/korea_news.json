@@ -1,10 +1,106 @@
 {
   "source": "korea_news",
-  "fetched_at": "2026-12-18T13:13:01.546494+00:00",
-  "total_fetched": 132,
-  "unique_count": 131,
-  "health_related_count": 72,
+  "fetched_at": "2026-12-18T22:19:19.245238+00:00",
+  "total_fetched": 130,
+  "unique_count": 129,
+  "health_related_count": 71,
   "news": [
+    {
+      "id": "1e1f2024bd25",
+      "title": "B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목 - 데일리메디",
+      "published": "2026-12-18T21:16:00+00:00",
+      "summary": "B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목&nbsp;&nbsp;데일리메디만성 B형간염, 치료 전 HBcrAg로 간세포암 위험 예측하나&nbsp;&nbsp;메디칼업저버간수치 정상이어도 치료 권고…달라지는 만성 B형간염 치료 패러다임&nbsp;&nbsp;메디코파마B형간염 보균자라면 6개월마다… 침묵의 간암 조기 발견 정기검진 수칙&nbsp;&nbsp;이뉴스코리아만성 B형간염 치료 패러다임 변화…동아ST ‘타프리아정’ 주목&nbsp;&nbsp;메드월드뉴스",
+      "sources": [
+        {
+          "name": "데일리메디",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ba2f295888cf",
+      "title": "시엠레아프 보건청장 \"자금만큼 절실한 건 의료기술·인력\" - 연합뉴스",
+      "published": "2026-12-18T21:00:02+00:00",
+      "summary": "시엠레아프 보건청장 \"자금만큼 절실한 건 의료기술·인력\"&nbsp;&nbsp;연합뉴스12월 17일 건강 뉴스 업데이트: 질병 예방에 투자하고 의료 시스템의 회복력을 강화합니다.&nbsp;&nbsp;Vietnam.vn베트남에서 뎅기열이 오랫동안 고질적인 문제로 남아 있는 이유는 무엇일까요?&nbsp;&nbsp;Vietnam.vn베트남은 질병 예방 및 통제에 있어 적극적인 역할을 다하고 있음을 재확인합니다.&nbsp;&nbsp;Vietnam.vn남부 지역에서 뎅기열로 인한 사망자의 거의 60%가 성인입니다.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xSG9RYmpyMEp6TmhGcXYzR1hzTmVGN1h2QjgzS2VOUjdRT1YtNnVXckdBYWowUHltczBYTzRGbzU2UEl4aU9CeHVaZ2t5eHdENzg0dkdyME1NSXfSAWBBVV95cUxNS0ZUV1NMazIyYzZYWUN5Z2w2VHlRX3NZa3RIWFNMbS1qM09FdFA0OVU0ZEs2cjZGTUFhY2QtY3cyNmY0Ullpb1d3aF9SRHNITXBWZ2xCQndDNUdhdVc0X24?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e3cb44a14a31",
+      "title": "몸에 좋다고 아침마다 달걀·두부 먹었는데…누가 조심해야 할까? - 세계일보",
+      "published": "2026-12-18T20:00:00+00:00",
+      "summary": "몸에 좋다고 아침마다 달걀·두부 먹었는데…누가 조심해야 할까?&nbsp;&nbsp;세계일보매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히 조심해야&nbsp;&nbsp;서울경제매일 계란을 먹던 67세 남성의 검사 결과가 놀라웠습니다.&nbsp;&nbsp;Vietnam.vn“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리&nbsp;&nbsp;헬스조선달걀찜 바닥까지 긁어 먹었다면?...영양소 지키는 달걀 조리법&nbsp;&nbsp;https://www.ppss.kr/",
+      "sources": [
+        {
+          "name": "세계일보",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EUW4xTGRQS0Z4YnpfR0dNOGpxMUJSRkN4NV9KV1ppaGl0cGl6VWtWUEFTRlBhQjJKUEhaaVZKMy1MaW5GSS10aWZsVjlDZVc3LXZsZnRJcGU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "503d02efc7f1",
+      "title": "OC 일부 지역 발진티푸스 감염 위험 증가…주의 당부 - 라디오코리아",
+      "published": "2026-12-18T19:29:51+00:00",
+      "summary": "OC 일부 지역 발진티푸스 감염 위험 증가…주의 당부&nbsp;&nbsp;라디오코리아",
+      "sources": [
+        {
+          "name": "라디오코리아",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wMEYwVFJZMEd5blNpdnk2SWNKaGlaWF9Wcm55Vkp5U3RVaHNsSTNFRDF1XzlaaG9pazVWUjdFamhQTk1EVGRvYU1SLUxUT0F3cE1kZk04cmNfdGVBNG1v?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2908605b3b57",
+      "title": "\"이번 달도 생리 안 하네\"…무심코 넘겼다간 난임 위험 [김효경의 데일리 헬스] - 데일리안",
+      "published": "2026-12-18T19:00:00+00:00",
+      "summary": "\"이번 달도 생리 안 하네\"…무심코 넘겼다간 난임 위험 [김효경의 데일리 헬스]&nbsp;&nbsp;데일리안",
+      "sources": [
+        {
+          "name": "데일리안",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVG9TdmFNY2IxSGdqUFlaMGFrMFRYb2dacllDZU9yYVR4ZGpPMWF1WnZ4N1JURjZjNTJJa1UzX3VZbDMyS0VRN3poV3NJMmVwYkhGUmNobXM2UzJvajZZakdDcEloVDk3ekJpY0FhcTlKdGtKeGJhWlk4V3FIWDl5eWtybXdEZ0NVQmNxTUZ1UmkyeFhaRzJfS1dKU3dzYnpDQzdfNmRqbmFTRDF6bHl4UzhwTE5ucVE3Y1FxRERYRTVrYnlaNFd6UmFwRDdGcU5aMjlWaE8zaTNyS0w0dkdzSmtraFYzRnBCVGNnelFTTnd4N1lweUdaSW5Kd0ctY2FkZHFGNEhBTjRuZ3ZPVUpkaFJ4SUl4RlM1?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dff7df5c01e9",
+      "title": "고용량 비타민 B3로 치명적 소아 희귀 유전질환 'NAXD 결핍증' 생존율 높인다 - 유스연합",
+      "published": "2026-12-18T16:53:58+00:00",
+      "summary": "고용량 비타민 B3로 치명적 소아 희귀 유전질환 'NAXD 결핍증' 생존율 높인다&nbsp;&nbsp;유스연합",
+      "sources": [
+        {
+          "name": "유스연합",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1VVJJQ1RtTUVzR0VxX1gwNFpncWZKVTdJN2FtWnZsV1llcmlxbWRyYm5mRU04dnRCUXJLWVV2SkJsVWJ5R0lGY0lHNHNHeThkMElj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "57c51766be1a",
+      "title": "“나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민 반찬’ - 헬스조선",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "“나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민 반찬’&nbsp;&nbsp;헬스조선술보다 더 위험하다고?…췌장 망치는 습관 1위는 '담배'&nbsp;&nbsp;파이낸셜뉴스방울토마토보다 높은 점수 받았다…의사가 혈당 관리에 추천한 '최고의 간식'&nbsp;&nbsp;위키트리[계층] 한국인들 제일 좋아하는 반찬인데…“혈당 200까지 치솟는다” 의사들 경고 나왔다 [헬시타임]&nbsp;&nbsp;인벤“의외로 혈당 폭등합니다”… 의사가 ‘멀리하라’는 음식&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5faEZoc1drQWFRYzQ1Rl9XbUxXSVFZTTkxMUJuTUFuYldKeXhzcmNNTVRzay1JQjYxWVNHYmhPQWlRVHdyeWtsd3VrX2pDZWVpWFVRVVBKNEdJcnJaNzhNbjR1S3c3Qkw2bnhUSUw5cFI1akhRcmhUS3dQU3lwNDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "be1d15c92b91",
+      "title": "“췌장암 빨리 발견해 다행”… 60대 여성이 남편과 여행 중 겪은 ‘증상’ - 헬스조선",
+      "published": "2026-12-18T15:01:00+00:00",
+      "summary": "“췌장암 빨리 발견해 다행”… 60대 여성이 남편과 여행 중 겪은 ‘증상’&nbsp;&nbsp;헬스조선췌장암 더 일찍 발견할 순 없을까… 나이 들어 췌장 건강 지키는 식습관은?&nbsp;&nbsp;코메디닷컴C펩타이드 검사로 몸속 인슐린 분비량을 가늠하는 이유&nbsp;&nbsp;비건뉴스“갑자기 당뇨가 생겼다면”… 췌장암이 보내는 의외의 신호 3가지&nbsp;&nbsp;이뉴스코리아위장약 먹어도 계속 메스껍다면…하루 24명 숨지는 췌장암의 경고&nbsp;&nbsp;세계일보",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yOFJGRDU5VlJnNXY2NTJWZTZYV3A2b2FjT1l5azdzLXRrSm43WVhpMURWUllBYkFoeGVJWVJXVGFlVkg1dlNEdlBzZVZhNDJYS1lWVkhWejc3VFZLdFplNkhWcE85U1NLQ0Ezb0pJbmI4ZWwyN2k1dkstLUpwM3c?oc=5"
+        }
+      ]
+    },
     {
       "id": "e2e1552b70f5",
       "title": "수족구병, 가벼운 병이라는 방심이 가장 위험하다 - 고령자주택신문",
@@ -33,7 +129,7 @@
       "id": "d9352b64f7d9",
       "title": "“또 깜빡했네” 부정적 생각 되뇌는 습관...치매 위험 신호일까 - 디멘시아뉴스",
       "published": "2026-12-18T11:05:12+00:00",
-      "summary": "“또 깜빡했네” 부정적 생각 되뇌는 습관...치매 위험 신호일까&nbsp;&nbsp;디멘시아뉴스치매 환자의 망상… 가족이 절대 보여선 안 될 반응 있다&nbsp;&nbsp;헬스조선“위기가 올 때마다 바라본 건 환자”…정재준 회장의 16년 치매 신약 도전[인터뷰]&nbsp;&nbsp;한경매거진침술·전침·뜸, 경도인지장애 환자 인지 기능 점수 높였다…33개 임상시험 메타분석 결과&nbsp;&nbsp;유스연합[가운고] 기억을 잃게하는 치매 치료제가 등정했다&nbsp;&nbsp;우리학교신문",
+      "summary": "“또 깜빡했네” 부정적 생각 되뇌는 습관...치매 위험 신호일까&nbsp;&nbsp;디멘시아뉴스치매 환자의 망상… 가족이 절대 보여선 안 될 반응 있다&nbsp;&nbsp;헬스조선“위기가 올 때마다 바라본 건 환자”…정재준 회장의 16년 치매 신약 도전[인터뷰]&nbsp;&nbsp;한경매거진[가운고] 기억을 잃게하는 치매 치료제가 등정했다&nbsp;&nbsp;우리학교신문[김공필 칼럼] 치매 100만명 돌파··· 경도인지장애부터 막으라&nbsp;&nbsp;여성경제신문",
       "sources": [
         {
           "name": "디멘시아뉴스",
@@ -102,18 +198,6 @@
       ]
     },
     {
-      "id": "01fb79ffc3c9",
-      "title": "“오메가3, 항암 치료에도 도움 된다?”… 동물 실험서 생존 기간 늘려 - 하이닥",
-      "published": "2026-12-18T09:00:00+00:00",
-      "summary": "“오메가3, 항암 치료에도 도움 된다?”… 동물 실험서 생존 기간 늘려&nbsp;&nbsp;하이닥혈관 건강에 좋은 오메가3, 항암치료에도 도움 될까?⋯동물실험서 생존기간 59% 길어&nbsp;&nbsp;코메디닷컴오메가3 풍부한 식단, 생쥐 폐암·난소암 모델서 면역치료 반응 높여&nbsp;&nbsp;메디컬투데이",
-      "sources": [
-        {
-          "name": "하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfa3IxLUtscmh4TC1QWXY4RkRXdHJkTVd3WUV5MjR2RjJoSEpFQ1p6RmxfZU5WMU9zUWJMVTVFenZFMnhjbW1CSWhzU0MycnlFZmZIdGQ0LVJMejM0WXpWRXRTWmd4Mnc0amc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d39a0cb11e54",
       "title": "염증 억제하던 면역세포, 비만 생쥐 내장지방서 염증 촉진 세포로 바뀌어 - 메디컬투데이",
       "published": "2026-12-18T08:53:35+00:00",
@@ -153,7 +237,7 @@
       "id": "eecdac497a63",
       "title": "[의학칼럼] 눈앞 뿌옇고 번져 보일 때, ‘백내장 검사’ 받아라 - 헬스조선",
       "published": "2026-12-18T04:48:25+00:00",
-      "summary": "[의학칼럼] 눈앞 뿌옇고 번져 보일 때, ‘백내장 검사’ 받아라&nbsp;&nbsp;헬스조선백내장 수술 후 다시 찾아온 뿌연 시야, 후발성 백내장일 수 있다&nbsp;&nbsp;E동아노안에 가까운 글씨 흐려지는 이유는 수정체 탄력 저하&nbsp;&nbsp;비건뉴스40대부터 나타나는 노안 증상, 생활 습관 관리와 정기검진 필요&nbsp;&nbsp;K스피릿박세광 안과의사 “노안·백내장증상 비슷해도 치료법 전혀 달라” 정확한 원인 파악 우선&nbsp;&nbsp;fn아이포커스",
+      "summary": "[의학칼럼] 눈앞 뿌옇고 번져 보일 때, ‘백내장 검사’ 받아라&nbsp;&nbsp;헬스조선[메디컬 인사이트 167회] 피할 수 없는 노화의 신호 '노안'&nbsp;&nbsp;YTN백내장 수술 후 다시 찾아온 뿌연 시야, 후발성 백내장일 수 있다&nbsp;&nbsp;E동아노안에 가까운 글씨 흐려지는 이유는 수정체 탄력 저하&nbsp;&nbsp;비건뉴스40대부터 나타나는 노안 증상, 생활 습관 관리와 정기검진 필요&nbsp;&nbsp;K스피릿",
       "sources": [
         {
           "name": "헬스조선",
@@ -186,6 +270,18 @@
       ]
     },
     {
+      "id": "080f0febbe81",
+      "title": "악력으로 확인하는 부모님 건강…악력 저하는 근감소증·노쇠의 신호 - 한국공공정책신문",
+      "published": "2026-12-18T04:00:59+00:00",
+      "summary": "악력으로 확인하는 부모님 건강…악력 저하는 근감소증·노쇠의 신호&nbsp;&nbsp;한국공공정책신문",
+      "sources": [
+        {
+          "name": "한국공공정책신문",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9GZmdlMFI0LU5FRlo2eWNYQ2lHTlE2SzRabmIzUFZsc2dXSExCS1ZPYWgzd1lBSnVrTlF5em5EMXZqQ2c?oc=5"
+        }
+      ]
+    },
+    {
       "id": "cb9f7a0124ce",
       "title": "폐경기 호르몬요법, 치매·알츠하이머병 예방 근거 없어 - 메디칼업저버",
       "published": "2026-12-18T03:01:56+00:00",
@@ -198,18 +294,6 @@
       ]
     },
     {
-      "id": "e65297d6aea5",
-      "title": "50년 동안 '같은 암'인 줄 알았는데 사실은... - 위키트리",
-      "published": "2026-12-18T02:49:00+00:00",
-      "summary": "50년 동안 '같은 암'인 줄 알았는데 사실은...&nbsp;&nbsp;위키트리",
-      "sources": [
-        {
-          "name": "위키트리",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04aFNHTE5HTlhKT1JCTXhMdk81U1dfS3VwRGN6WU00RFFNUkZYeldxSHBUc0dCb1hHYm44WkpWYm1GNjNwa0VpRkN3S2dzeFVCMkM4cmVB?oc=5"
-        }
-      ]
-    },
-    {
       "id": "4f0928d49226",
       "title": "타원곡선암호 위험?... 中 연구자, 최신 GPT-6.3 아스트라 이용해 새 공격 방법 제시 - 보안뉴스",
       "published": "2026-12-18T02:26:50+00:00",
@@ -218,6 +302,18 @@
         {
           "name": "보안뉴스",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYjlEN3NiS3JTdW5XSHdXVUFNbGVZb21CS2lxUVJ2OFFVYzU1TWpzUENHQkNBT1R0VkZlYklOcHVObWhiVVdtZkROXzAyMGRYX2hOZ2hIcC1vdGxWQWdTZFBBTXVJSVB5U1g0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "52c6d03f0e4b",
+      "title": "크리스마스 앞두고 독감 급증…남가주 양성률 22.5%, 백신 효과는 2주 뒤부터 - 라디오코리아",
+      "published": "2026-12-18T02:16:52+00:00",
+      "summary": "크리스마스 앞두고 독감 급증…남가주 양성률 22.5%, 백신 효과는 2주 뒤부터&nbsp;&nbsp;라디오코리아시애틀지역 독감 기승…UW “입원 환자 코로나19의 최소 3배” > 시애틀 뉴스/핫이슈&nbsp;&nbsp;SeattleN애틀랜타서 독감 유사 증상 환자 늘어&nbsp;&nbsp;애틀랜타 중앙일보워싱턴주 연말 ‘4대 감염병’ 비상…독감·코로나·RSV에 홍역까지 > 시애틀 뉴스/핫이슈&nbsp;&nbsp;SeattleN",
+      "sources": [
+        {
+          "name": "라디오코리아",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FZWNsLWpzbGp5alhMV3hPX3JDeWpjVGpjOGEyYmFnOWVDa0VOTmlaRS1FUFFicGNlLU81WnMzOVdGSzctRGEzbldLZ25wY2gyNHdMZFFrSkxZZ0J2Y1lHZ3dSblA?oc=5"
         }
       ]
     },
@@ -258,14 +354,14 @@
       ]
     },
     {
-      "id": "71ca0991f603",
-      "title": "만성 B형간염 치료 패러다임 변화…동아ST ‘타프리아정’ 주목 - 메드월드뉴스",
-      "published": "2026-12-18T00:01:53+00:00",
-      "summary": "만성 B형간염 치료 패러다임 변화…동아ST ‘타프리아정’ 주목&nbsp;&nbsp;메드월드뉴스Google 뉴스에서 헤드라인 및 의견 더보기",
+      "id": "85d3781735e6",
+      "title": "항암바이러스 번갈아 투여했더니…항체 장벽 넘어 암 치료 효과 높여 - 메디컬투데이",
+      "published": "2026-12-18T00:04:43+00:00",
+      "summary": "항암바이러스 번갈아 투여했더니…항체 장벽 넘어 암 치료 효과 높여&nbsp;&nbsp;메디컬투데이",
       "sources": [
         {
-          "name": "메드월드뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0MzUtN0tiR0w1UE9pTHpIcG90SlVnRC0tVlBIOTI5alk5d3d2dmlkM3pFNTVzQnlQdGpMeUlCc1M5a21FTW52N2ZUNUlzS1dmYWVrM1pYWlZtYnV5RmJ3Q042d21WWjg?oc=5"
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50eUVIVFZmaXZpNXhjMDBFMGRNY1JCMmYtSXJzMWYzMnd5QWdMRFdic2hWOHI0czU2LWRmYXI2a0tJMTYwV3dlYTB6NjB5M1FEdURrOFNFZ25PRHlXd1pSTXdmTGVwb2RPWHFLSw?oc=5"
         }
       ]
     },
@@ -278,6 +374,18 @@
         {
           "name": "메디칼트리뷴",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SdjJFVURIa2tWVmZhUW5aUVRhVEktQ0JINjhMbi1nSHB4Rl80bl96U0FoeUlhbWltRWtWV3BsNGUyWlJBTUVRci03NVpVVnoyUEplcVk1cVVEb0xIenRVcW81RGNjM25sNi10TU9iWnhVQ3hQVWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0fdb1fa596cb",
+      "title": "[위클리 건강] \"심장에 좋은 술은 없다\"…美 심장학계의 새로운 경고 - 연합뉴스",
+      "published": "2026-12-17T22:12:38+00:00",
+      "summary": "[위클리 건강] \"심장에 좋은 술은 없다\"…美 심장학계의 새로운 경고&nbsp;&nbsp;연합뉴스여성 심혈관질환, 더 이상 남성만의 병이 아니다… 폐경 이후 심근경색·뇌졸중 위험 높아지는 이유&nbsp;&nbsp;진주인터넷뉴스발기부전-조기폐경 ‘이 질환’의 초기 신호일수도 [노화설계]&nbsp;&nbsp;동아일보미국 심혈관 예방 지침 개정, 어린이 혈압은 언제부터?&nbsp;&nbsp;팸타임스 FAM Times",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5"
         }
       ]
     },
@@ -318,18 +426,6 @@
       ]
     },
     {
-      "id": "9c3e9f6db487",
-      "title": "[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다 - 아이알팜",
-      "published": "2026-12-17T21:00:00+00:00",
-      "summary": "[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다&nbsp;&nbsp;아이알팜혈액 속 RNA에 루게릭병 진행 속도 단서…환자 226명서 확인&nbsp;&nbsp;메디컬투데이루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목&nbsp;&nbsp;헬스코리아뉴스",
-      "sources": [
-        {
-          "name": "아이알팜",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "010e7c078c10",
       "title": "임신 중 '우울증' 방치했더니 아이에게 나타난 변화 - 약사공론",
       "published": "2026-12-17T20:50:00+00:00",
@@ -354,18 +450,6 @@
       ]
     },
     {
-      "id": "9d33132e9465",
-      "title": "당뇨·비만 치료제 엠파글리플로진, 복용 2주 만에 심혈관 염증 유발 혈액 세포 응집체 감소 확인 - 뉴스N연합",
-      "published": "2026-12-17T19:49:26+00:00",
-      "summary": "당뇨·비만 치료제 엠파글리플로진, 복용 2주 만에 심혈관 염증 유발 혈액 세포 응집체 감소 확인&nbsp;&nbsp;뉴스N연합",
-      "sources": [
-        {
-          "name": "뉴스N연합",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RS0t6THZucTh6TkZfZE45LWtDYm4yTXJIT2ZmQzVkNmpZY0lCb2pnSzh0bThEc2ZWU0FNdVFYSXZFYkNLLTJTaloxZ1BOU0E?oc=5"
-        }
-      ]
-    },
-    {
       "id": "c22a2be2569e",
       "title": "[밴쿠버 조선일보]식이섬유 넉넉히 먹으니, 깊은 잠 늘었다··· 장내미생물 변화한 덕분 | 밴쿠버 뉴스 - 밴쿠버 조선일보",
       "published": "2026-12-17T18:37:00+00:00",
@@ -378,22 +462,10 @@
       ]
     },
     {
-      "id": "2cf43c41e875",
-      "title": "“의외로 혈당 폭등합니다”… 의사가 ‘멀리하라’는 음식 - 헬스조선",
-      "published": "2026-12-17T18:00:00+00:00",
-      "summary": "“의외로 혈당 폭등합니다”… 의사가 ‘멀리하라’는 음식&nbsp;&nbsp;헬스조선“혈당 관리에 도움”… 내분비내과 의사가 매주 먹는 음식 4가지&nbsp;&nbsp;헬스조선술보다 더 위험하다고?…췌장 망치는 습관 1위는 '담배’&nbsp;&nbsp;뉴시스[계층] 한국인들 제일 좋아하는 반찬인데…“혈당 200까지 치솟는다” 의사들 경고 나왔다 [헬시타임]&nbsp;&nbsp;인벤“췌장 망가뜨리고 살찌운다”… 내과 의사가 ‘먹지 말라’는 음식&nbsp;&nbsp;헬스조선",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rRXZMRS1YbHY3SmNKT3lZZXkxeGVpcmpOU1E4THpYYnhjUmZjblBQZExsUWdjY09Ha2I1R3ZJc2tXUHNRMUQ2QUlWam83MTFIMTVHZkZQWWlHZ1FyZjNOa2ctREptRjJQYS1jZGZweXctQm8xRkZlZ2hDRmRmOG8?oc=5"
-        }
-      ]
-    },
-    {
       "id": "f675feb4c857",
       "title": "뇌에 치매 단백질 쌓였는데 왜 괜찮지?...비결은 뇌 신경망 ‘분업’ - 디멘시아뉴스",
       "published": "2026-12-17T11:52:12+00:00",
-      "summary": "뇌에 치매 단백질 쌓였는데 왜 괜찮지?...비결은 뇌 신경망 ‘분업’&nbsp;&nbsp;디멘시아뉴스치매에 강한 사람들의 뇌는 무엇이 다를까&nbsp;&nbsp;헬스코리아뉴스아밀로이드 쌓여도 인지기능 유지한 사람들, 뇌 연결망 구분 더 뚜렷&nbsp;&nbsp;메디컬투데이뇌 변화 있어도 기억력 지키는 사람들…UW, 750만 달러로 알츠하이머 '회복탄력성' 연구&nbsp;&nbsp;시애틀코리안데일리",
+      "summary": "뇌에 치매 단백질 쌓였는데 왜 괜찮지?...비결은 뇌 신경망 ‘분업’&nbsp;&nbsp;디멘시아뉴스치매에 강한 사람들의 뇌는 무엇이 다를까&nbsp;&nbsp;헬스코리아뉴스아밀로이드 쌓여도 인지기능 유지한 사람들, 뇌 연결망 구분 더 뚜렷&nbsp;&nbsp;메디컬투데이",
       "sources": [
         {
           "name": "디멘시아뉴스",
@@ -414,13 +486,13 @@
       ]
     },
     {
-      "id": "49de1f7f3c30",
-      "title": "화이자 ‘탈제나’+‘엑스탄디’ 전립선암 EU 허가 - 약업닷컴",
+      "id": "88c242def89c",
+      "title": "화이자 ‘탈제나’+‘엑스탄디’ 전립선암 EU 허가 - 약업신문",
       "published": "2026-12-17T09:51:00+00:00",
-      "summary": "화이자 ‘탈제나’+‘엑스탄디’ 전립선암 EU 허가&nbsp;&nbsp;약업닷컴",
+      "summary": "화이자 ‘탈제나’+‘엑스탄디’ 전립선암 EU 허가&nbsp;&nbsp;약업신문",
       "sources": [
         {
-          "name": "약업닷컴",
+          "name": "약업신문",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUMDFtMjJhOU1yMXJDc0RsWnZqbm5TRzFjQ1A1dF83NFVqZlA3NXd2cGlocExTbW5ob3hFZng1VEZaR1JuVk02aXRCTkFRTzBXbnNaNzJtd1ppNlltT2tsRlpzTUxENnM4ODk2Q0cyUQ?oc=5"
         }
       ]
@@ -462,18 +534,6 @@
       ]
     },
     {
-      "id": "9406a3454cb9",
-      "title": "‘대한민국 의사과학자상’에 카이스트 이정호 교수…난치성 뇌질환 연구 - 동아일보",
-      "published": "2026-12-17T08:27:00+00:00",
-      "summary": "‘대한민국 의사과학자상’에 카이스트 이정호 교수…난치성 뇌질환 연구&nbsp;&nbsp;동아일보",
-      "sources": [
-        {
-          "name": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3T0twX0NQVHlOZkdhdDBqQ0p0NGkxZEtXdk0wMnJyaUF6MHhyX0U2RVRZNVk3X0JOUmxoRi1tNDVsQ3k4NHpFTHpQNjBid3RHOXVfdllpOUpfR3ZlX2ZfS1hSQkk3em94UFVmT1hpUUZhXzNvVnfSAWZBVV95cUxOUjlHMkk5d1RvaEJ1SDBHRkt6OGlOQVN6OXFkWnFVNE9LS0xnUlFTWnVqek5HM0FkODVFbURMSGxxWjBaT2lKVzhwMUwyU1Azb3FhU0dUWGVnQllvcmoxRi1GNmk0cHc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "9b848105bc70",
       "title": "매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단 - 코메디닷컴",
       "published": "2026-12-17T07:00:00+00:00",
@@ -482,30 +542,6 @@
         {
           "name": "코메디닷컴",
           "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlblFETXkzUmVYZDFjWjJxYkJRQWdNc0RFcHBoU1FCTHdFTjdscF9kQ2hYbzNFZkV2Q2Nta3Z1eUFEQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ad463d891317",
-      "title": "“석류가 심장 근육 풀어준다?”… 심부전 치료의 새로운 가능성 - 하이닥",
-      "published": "2026-12-17T06:00:00+00:00",
-      "summary": "“석류가 심장 근육 풀어준다?”… 심부전 치료의 새로운 가능성&nbsp;&nbsp;하이닥",
-      "sources": [
-        {
-          "name": "하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91U2ozZ0FHdUZEWnE3cUs4bVB1T0ZrY2ZmRndjcEJmNFVqZ2RpNGthenJrUW1iYWVrYnNKWUVVUUJDZVUxaEl3VkJOMElhZ1FONVBVZFBnNUVYR091dDNlRGh4X3NCSVkxMUE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4862ebbfe79f",
-      "title": "20대 초반인데, 알약 삼키다 ‘이 증상’으로 식도암 3기 발견… 어떻게 된 일? - 코메디닷컴",
-      "published": "2026-12-17T05:01:00+00:00",
-      "summary": "20대 초반인데, 알약 삼키다 ‘이 증상’으로 식도암 3기 발견… 어떻게 된 일?&nbsp;&nbsp;코메디닷컴",
-      "sources": [
-        {
-          "name": "코메디닷컴",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBYejI4MWdXSEZ6X3BIcHNNREZnMlVwQWhzMkZGRGhFUFBBMTdyaFUzY28zSUVHckQ0YjlxWEM5Q2dIdw?oc=5"
         }
       ]
     },
@@ -522,18 +558,6 @@
       ]
     },
     {
-      "id": "8fb448094b27",
-      "title": "12월 17일 건강 뉴스 업데이트: 질병 예방에 투자하고 의료 시스템의 회복력을 강화합니다. - Vietnam.vn",
-      "published": "2026-12-17T04:48:56+00:00",
-      "summary": "12월 17일 건강 뉴스 업데이트: 질병 예방에 투자하고 의료 시스템의 회복력을 강화합니다.&nbsp;&nbsp;Vietnam.vn\"캄보디아 뎅기열 3형 17년 만에 대유행…어린이들 덮쳤다\"&nbsp;&nbsp;연합뉴스남부 지역에서 뎅기열로 인한 사망자의 거의 60%가 성인입니다.&nbsp;&nbsp;Vietnam.vn뎅기열 바이러스 3형이 7년 만에 남부 지역에서 다시 나타났습니다.&nbsp;&nbsp;Vietnam.vn연말과 설날을 앞두고 남부 지역에서 질병 발생 위험이 높아질 것으로 예상됩니다.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3dpUzI2c0ktZkxFTHJDS0pmcWhZaTRCYXJ3aDJlVm5MYmc0V1RtMmR3YnBWNUpMdXg4QUk2djdOcmFMd0plbmZySTFROUNFWGpyRW96VHNtMUZ0eG1yVDVfUHNaX0FrRGItZnNHY1dtZUY2am4yZV9TRWhJYThqSXZnMlQyOXFmRWsxQ2szTVNXdDR4bGZuOGFYT0UwdXVBT1lYNVJiOTVsX2tjdkpEcjVaR3ZCb2d6cHc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "31d105e0c249",
       "title": "심장처럼 맥박 뛰는 빙하…위성에 포착된 놀라운 장면 [우주서 본 지구] - 지디넷코리아",
       "published": "2026-12-17T04:44:20+00:00",
@@ -546,38 +570,14 @@
       ]
     },
     {
-      "id": "7c875780bba9",
-      "title": "[건강 칼럼] \"원장님, 저는 뭐 먹어야 좋아요?\" - 시정일보",
-      "published": "2026-12-17T04:10:00+00:00",
-      "summary": "[건강 칼럼] \"원장님, 저는 뭐 먹어야 좋아요?\"&nbsp;&nbsp;시정일보",
+      "id": "53fd99915fc1",
+      "title": "[건강프라임_칼럼] 계속되는 비듬과 피부 붉어짐, 지루성피부염 증상일 수 있어 - 시선뉴스",
+      "published": "2026-12-16T23:58:00+00:00",
+      "summary": "[건강프라임_칼럼] 계속되는 비듬과 피부 붉어짐, 지루성피부염 증상일 수 있어&nbsp;&nbsp;시선뉴스",
       "sources": [
         {
-          "name": "시정일보",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53aDZIQ3RKOWFYSUhFOFJtX2pleGZmMGFOYXc3LTdCTkt2Q3NxMXBuZkxETXRuNGtlQW5ZaTkyYlhKMkdmSEYyQW9FcW5HSkd2ekd0Q2l1MEhxcVhkb2R6OTMyRHlqbHdqV0NV?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a9f214ba4fbe",
-      "title": "“귤 먹고 심정지 올 뻔” 신장 안 좋은 사람, 조심해야 할 과일 - 헬스조선",
-      "published": "2026-12-17T02:12:30+00:00",
-      "summary": "“귤 먹고 심정지 올 뻔” 신장 안 좋은 사람, 조심해야 할 과일&nbsp;&nbsp;헬스조선겨울철 귤 먹다가 '응급실' 갈 수도…이럴 때 조심해야 합니다&nbsp;&nbsp;위키트리귤 하루 5~6개씩 먹다 응급실행…겨울철 특히 조심해야 할 사람&nbsp;&nbsp;세계일보",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4UWtsV1Z5b2VTTTNxeHhnOG5ZSXg1RkxLUG5BLXRieEFIcllvTzZZZXpyMDRzaFh6N2JLb1l1bzFQcmdyV3hBWmgxTEliVGxQWkZIS2h4aUpUVmh4OWxkMHlPXzVXZl9IdmhRZF9KVW9ZR05DdG56eGV4bHNkcGc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1ff21577a148",
-      "title": "손에 힘 없으면 건강 적신호… 쉽게 하는 악력 운동 7가지 - 하이닥",
-      "published": "2026-12-17T02:00:00+00:00",
-      "summary": "손에 힘 없으면 건강 적신호… 쉽게 하는 악력 운동 7가지&nbsp;&nbsp;하이닥",
-      "sources": [
-        {
-          "name": "하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NX2FwLVRXdGhNTTZINkJwc09fOUdVRVNjUVc5ZzhZdm8teGtyOVl0NE1QQzZOd1hYYk90aEphVllHdjAwX0RNS0o5TEg5OXd6TmRQWkE3ZW1lVUFndnVIWGNVXzNxMFNHcUE?oc=5"
+          "name": "시선뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GRWI2ZzRsV0xOanR2SGNHREFyVVBBLVVzb2tSVmY5VzhWOEx6Mk05bERwdW1tSURfUVJDT2ZJRVFsSGJ1RzMtRVJ5T0dHQ0o0eUloSjRSSThqa1lJSWFYa256azRrQnN3MU9OUnBB0gFyQVVfeXFMTlduNGE2QWdwaTk1OHotVXBEVm92ajdFWjVPWmNJam9pWTE3cnVDdjFKLU5mQ2djSEhNR1NlYkE1X05oUi1lS1JjUkVjQnNlOXlwcWEwYVdTNDRaUDhnTDFxU3BiQUNGS0cyVXNLYlMzYm9R?oc=5"
         }
       ]
     },
@@ -618,18 +618,6 @@
       ]
     },
     {
-      "id": "c99bcb890af6",
-      "title": "[허프 US] 노년층 잦은 낮잠, 치매 위험 '신호'일 수 있다 : 의사 권장 '적정 낮잠 시간'은 45분 - 허프포스트코리아",
-      "published": "2026-12-16T01:40:15+00:00",
-      "summary": "[허프 US] 노년층 잦은 낮잠, 치매 위험 '신호'일 수 있다 : 의사 권장 '적정 낮잠 시간'은 45분&nbsp;&nbsp;허프포스트코리아",
-      "sources": [
-        {
-          "name": "허프포스트코리아",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "e5fc4bad7697",
       "title": "[전문가 칼럼] 발이 땅에 붙은 듯 멈춘다, 파킨슨병 보행 동결 극복법 - 조세금융신문",
       "published": "2026-12-15T22:58:28+00:00",
@@ -654,18 +642,6 @@
       ]
     },
     {
-      "id": "c38ab0d64df4",
-      "title": "매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히 조심해야 - 서울경제",
-      "published": "2026-12-15T11:25:44+00:00",
-      "summary": "매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히 조심해야&nbsp;&nbsp;서울경제매일 계란을 먹던 67세 남성의 검사 결과가 놀라웠습니다.&nbsp;&nbsp;Vietnam.vn달걀찜 바닥까지 긁어 먹었다면?...영양소 지키는 달걀 조리법&nbsp;&nbsp;https://www.ppss.kr/“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리&nbsp;&nbsp;헬스조선건강해지려 매일 먹은 달걀이 '독' 된다?...치매·심장병 부르는 최악의 달걀 요리 [건강잇슈]&nbsp;&nbsp;부산파이낸셜뉴스",
-      "sources": [
-        {
-          "name": "서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TUhCOU5pTFI1SFBycm1oY1lJN0FxTGU1bDBOZEpMbGdiNkFLRkljbk9GZFhhcTBnZ1h2a3ZiX2JVd2xia2Y1MTFuLUFUUTY3LVHSAVNBVV95cUxNTTJwWUhwTHlsUFA3UWFieFByZ3hFRjRrU2pHTDJreXhOZkZOaV9uX3M2dWltQ2hwQ1hnWnM4ME44MXJoQ3hvbnRzYWFWWU5oWFE5dw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "e65fe6a2709e",
       "title": "인간 배아 연구 ‘14일 규칙’ 흔들리나 [오철우의 과학풍경] - 한겨레",
       "published": "2026-12-15T10:32:00+00:00",
@@ -681,7 +657,7 @@
       "id": "1e97058f15eb",
       "title": "﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발 - 데일리메디",
       "published": "2026-12-15T08:08:00+00:00",
-      "summary": "﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발&nbsp;&nbsp;데일리메디Google 뉴스에서 헤드라인 및 의견 더보기",
+      "summary": "﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발&nbsp;&nbsp;데일리메디우울증 환자 뇌, 실제 나이보다 평균 2년 늙어… 55세 이상 격차 6.8년&nbsp;&nbsp;이뉴스코리아아주대병원 정신건강의학과 손상준 교수팀, 3분 만에 ‘뇌 나이’ 예측하는 AI 개발&nbsp;&nbsp;한국의약통신치매 진행 속도 예측할 새 단서⋯AI로 추정한 ‘뇌 나이’&nbsp;&nbsp;코메디닷컴주요우울장애 환자, MRI로 추정한 ‘뇌 나이 격차’ 대조군보다 평균 2년 커&nbsp;&nbsp;메디컬투데이",
       "sources": [
         {
           "name": "데일리메디",
@@ -690,14 +666,50 @@
       ]
     },
     {
-      "id": "a32763c23694",
-      "title": "한국노바티스, 말기 전립선암 인식 개선 캠페인 '아버지의 하루' 진행 - 팜뉴스",
-      "published": "2026-12-15T00:54:05+00:00",
-      "summary": "한국노바티스, 말기 전립선암 인식 개선 캠페인 '아버지의 하루' 진행&nbsp;&nbsp;팜뉴스한국노바티스, 전립선암 인식 개선 캠페인 ‘아버지의 하루’ 전개&nbsp;&nbsp;MEDI:GATE NEWS한국노바티스, 말기 전립선암 환자와 가족의 일상 조명…인식 개선 캠페인 전개&nbsp;&nbsp;이코노미사이언스노바티스, 말기 전립선암 인식 개선 캠페인 전개…웹드라마 공개&nbsp;&nbsp;인사이트코리아한국노바티스, 전립선암 인식개선 캠페인 '아버지의 하루' 전개&nbsp;&nbsp;메디소비자뉴스",
+      "id": "5dc86b6dba3f",
+      "title": "한국노바티스, 전립선암 인식 개선 캠페인 ‘아버지의 하루’ 전개 - MEDI:GATE NEWS",
+      "published": "2026-12-15T06:26:00+00:00",
+      "summary": "한국노바티스, 전립선암 인식 개선 캠페인 ‘아버지의 하루’ 전개&nbsp;&nbsp;MEDI:GATE NEWS한국노바티스, 말기 전립선암 환자와 가족의 일상 조명…인식 개선 캠페인 전개&nbsp;&nbsp;이코노미사이언스한국노바티스, 말기 전립선암 인식 개선 캠페인 '아버지의 하루' 진행&nbsp;&nbsp;팜뉴스노바티스, 말기 전립선암 인식 개선 캠페인 전개…웹드라마 공개&nbsp;&nbsp;인사이트코리아한국노바티스, 전립선암 인식개선 캠페인 '아버지의 하루' 전개&nbsp;&nbsp;메디소비자뉴스",
       "sources": [
         {
-          "name": "팜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BNFhWRWlod3hneFp1d3FBNXA4S3JFbDh5NDV6VUE5QWNCX00zd0xfTlpqVW9qanpCc1N5UEwzSm5XWmJtbExYWngyRVY2Vlozc0lYTXhycktjcDFnQ2NPRkRxLS1PR3gzbGhaaw?oc=5"
+          "name": "MEDI:GATE NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OSDFRSTd3ODZfc0x6aDVYRGFzTmRTOVprZ3ZPbHM2N0tMSmt1WEs2d0hzRDZ5OXl4endlZVhxYzBQMTk1bW03VEVNd2pOVGhiVTBIQ1dTTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8335a431886a",
+      "title": "햇빛만으로 전기차 하루 20㎞ 더 달린다…태양광 충전 기술 개발 - 지디넷코리아",
+      "published": "2026-12-15T05:00:58+00:00",
+      "summary": "햇빛만으로 전기차 하루 20㎞ 더 달린다…태양광 충전 기술 개발&nbsp;&nbsp;지디넷코리아",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EZ3lDdk5ONk16UDFwNnp6QXJBSV83Vkp5STdaNEdvY0psUnpkalVib0d3cmpXMkNFY3NwWVA5UzZIUVdCWnlITXdFc3Jac1ZlQURxN3Fn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "68214686c4ae",
+      "title": "과학적 연구에 따르면 남성이 아내의 장바구니를 들어주는 것을 도와주면 인지 기능 저하를 덜 겪을 수 있다고 합니다. - Vietnam.vn",
+      "published": "2026-12-15T03:32:16+00:00",
+      "summary": "과학적 연구에 따르면 남성이 아내의 장바구니를 들어주는 것을 도와주면 인지 기능 저하를 덜 겪을 수 있다고 합니다.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTFEZWY5SC1Fc0JKQkpXaWNGWWVMZGdnMGJDQ2FfU3p4SFBaNnpFYUlFM190QnhiUWtwTXV2MzFkRTNkeVBUcWczb3lDWWdwOEZDWnkzTzV5REtpS3ZKZi1sbTJyRXEyaTFMWklFaEhVbGFBS1FMVEhtc0tDckZsSDlXaTNwZmFGdGlYWnRpbGRoajlTbC1tbFZvaXB2UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "173a0e40f452",
+      "title": "아르테미스 2호 성공부터 외계행성에서 새로운 발견까지! - 어린이동아",
+      "published": "2026-12-14T23:00:00+00:00",
+      "summary": "아르테미스 2호 성공부터 외계행성에서 새로운 발견까지!&nbsp;&nbsp;어린이동아",
+      "sources": [
+        {
+          "name": "어린이동아",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rT2o2dTRFeWN4T2ludi1wUlZrbE9sSGk0NGFZYmdUUHc1T1JxN2FYN0NYTU9NQlJ1ektTam4yOFpaaGQtWmt2dVJwV3dhMWxBcjdhVGMxT1RsV3BUeGRGQ1RieGVrOGpl?oc=5"
         }
       ]
     },
@@ -710,6 +722,18 @@
         {
           "name": "DongA Science",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvb3oyellKV241bnFqVGJkTUt5RDdUUEpmcF83QWpFSjNOOVhiclVaR2JKaUNhN0JHRC1BMWVLcVFQM2d5Szc1Q05MNXZpNGxWUWJjZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9d0721dd4013",
+      "title": "\"사람보다 3배 안전\"…테슬라, 유럽 FSD 승인 앞두고 승부수 - 지디넷코리아",
+      "published": "2026-12-14T07:12:22+00:00",
+      "summary": "\"사람보다 3배 안전\"…테슬라, 유럽 FSD 승인 앞두고 승부수&nbsp;&nbsp;지디넷코리아",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44clBCN3BCTjVobEpLT1U0UlljNTAzTDBHcWhQVHQ4RG1tdXlDQ2NCNlJPMDBYWFJSTFVJWExQc3BMNEhCX2IyM25aNkN0ZmtibGMxNkVB?oc=5"
         }
       ]
     },
@@ -738,14 +762,14 @@
       ]
     },
     {
-      "id": "ddc69bca3b05",
-      "title": "NASA·美에너지부 등 80여곳 무더기 AI해킹…“MS 취약점 악용” - 미주한국일보",
-      "published": "2026-12-14T02:47:31+00:00",
-      "summary": "NASA·美에너지부 등 80여곳 무더기 AI해킹…“MS 취약점 악용”&nbsp;&nbsp;미주한국일보",
+      "id": "432deda73a36",
+      "title": "1초에 34경번 연산 '슈퍼컴 한강' 오늘 정식 가동…K-과학 연구판 바꾼다 - 뉴시스",
+      "published": "2026-12-14T02:21:36+00:00",
+      "summary": "1초에 34경번 연산 '슈퍼컴 한강' 오늘 정식 가동…K-과학 연구판 바꾼다&nbsp;&nbsp;뉴시스",
       "sources": [
         {
-          "name": "미주한국일보",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mYk14TXk2Rjk5OFhWbHRXTXZoNEptc1lvNXQtdlpYOUJ5VWNEdTBITDZhbUhmT3lOVFJ4ZUJBVU5lQVRrZnJhNko0TVlpNFZVWkt3M2VB?oc=5"
+          "name": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NV2Nzbm93ZU1aVWpUYlRuNE83MU1pNEVQZDJoeVN3d3JEZmkwZzdQWnNqcXBWeF9nYVpzMF9Lel85YWk5WVczZUluOHphdmU0NmFWWmNENGJpUzFHTmJMX21Hd2jSAXhBVV95cUxOMGRCQWZ5VnlyTEwtWVZySXVyNTR6VmdiWjlwYXZKUGluakZQMEZyQ1dBdllRUUI5dkFkRV93OEM4RDg3U0dzeXlZYVpITm9Jb29URkZBQk5MMldLdWpLSzhrdWdyc3E0Wms4b0lIeVhneGtfYXZlekY?oc=5"
         }
       ]
     },
@@ -810,14 +834,14 @@
       ]
     },
     {
-      "id": "5457daa25daa",
-      "title": "여성 심혈관질환, 더 이상 남성만의 병이 아니다… 폐경 이후 심근경색·뇌졸중 위험 높아지는 이유 - 진주인터넷뉴스",
-      "published": "2026-12-13T07:00:05+00:00",
-      "summary": "여성 심혈관질환, 더 이상 남성만의 병이 아니다… 폐경 이후 심근경색·뇌졸중 위험 높아지는 이유&nbsp;&nbsp;진주인터넷뉴스발기부전-조기폐경 ‘이 질환’의 초기 신호일수도 [노화설계]&nbsp;&nbsp;동아일보소량 음주도 혈압을 올린다—ACC·AHA 신규 가이드라인이 공식 폐기한 '심장 보호 음주' 통념&nbsp;&nbsp;유스연합AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정&nbsp;&nbsp;디지털포커스",
+      "id": "d105b884a970",
+      "title": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [건강+] - 세계일보",
+      "published": "2026-12-13T12:00:00+00:00",
+      "summary": "하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [건강+]&nbsp;&nbsp;세계일보Google 뉴스에서 헤드라인 및 의견 더보기",
       "sources": [
         {
-          "name": "진주인터넷뉴스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5"
+          "name": "세계일보",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVXdVcWhKeWo3YTZ6Tl91enByNzFfYlBoV21LSXJsaHBuVUJsakwzSXJlamxyY3NMeXNnQUFvNkV1ZG1vd2RONFR6NnZkTG1PNGtaeEJjTk_SAVRBVV95cUxQdFp2Qkw2QUlOTzV3aWF1eDU1TkZkby1RVU9XNzBEZ0NnYmJOcHhibjYxMnU0LXJWblV0WTdSTmhES2JMNzdjNzZyeTdnOUQ4WlI1UHQ?oc=5"
         }
       ]
     },
@@ -830,42 +854,6 @@
         {
           "name": "전자신문",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSmJMUERwU3lWVDlocVNNREI0V0lOVGxVOUMzQ1J1ZFhNRUtGcmg2MmVFckRpSFk1ZzUzb2lLTkJSZDdhYjB6Z3p0bWRrVVJURzFJNXlEbEdNOWFONEpwTUdZNTJpSld6VmZnTGxCcXV5NmI0SGV0c3g4X19pMXBoTlZjZFR4VTNzbVFMUUNqR3AtQnRIOVpJNlc1TElKaktqdTB0QnNwQ3NoYkVJZzBIZkFOeHBUdzR0XzJZTnpiMDRjQWVLaXlyQ3R5aVRrMG5rWlhTWDNZaw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "106f1c09bfc2",
-      "title": "운동 안해도 된다? 하루 2분만 `이것`하면 치매 위험 28% `뚝` [매일비타민] - 매일신문",
-      "published": "2026-12-12T09:30:00+00:00",
-      "summary": "운동 안해도 된다? 하루 2분만 `이것`하면 치매 위험 28% `뚝` [매일비타민]&nbsp;&nbsp;매일신문Google 뉴스에서 헤드라인 및 의견 더보기",
-      "sources": [
-        {
-          "name": "매일신문",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SanNPZmcwVm1CYjZ1eW9tYTVQNnFqYVhfMzZwY1lYNThLb0JPNVJfYTNLUmtEdmx1TUhmYnR4Vnh4RjNpR0N6ZjZuTUhadkk4ZG5iZ3k5THp4RGZhMk5LRkRB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a89bf573eeba",
-      "title": "AI 연구도 ‘척척’…차세대 ‘슈퍼컴’ 뜬다 - KBS 뉴스",
-      "published": "2026-12-11T23:29:00+00:00",
-      "summary": "AI 연구도 ‘척척’…차세대 ‘슈퍼컴’ 뜬다&nbsp;&nbsp;KBS 뉴스",
-      "sources": [
-        {
-          "name": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Xc2RKb3NnclZXZ0tXdjhHVFE0R1dUOUdGQndlSktnOE9NY3FaM3FrN0JZU2E0akItSXk2RzR5MWpfSmhMX25SNjhjY0NRcmlhVkwySGNnaTNJdnc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "28d434ec6f71",
-      "title": "[건강꿀팁] '숨 멈춤' 목격하면 병원에 가세요, 수면다원검사로 확진합니다 - 위키트리",
-      "published": "2026-12-11T15:32:00+00:00",
-      "summary": "[건강꿀팁] '숨 멈춤' 목격하면 병원에 가세요, 수면다원검사로 확진합니다&nbsp;&nbsp;위키트리코골이 땐 옆으로, 속쓰림 땐 왼쪽으로…내 몸에 맞는 수면 자세는&nbsp;&nbsp;메디컬투데이밤새 코 골다 숨이 ‘뚝’…충분히 자도 피곤하다면 수면무호흡증 의심해야&nbsp;&nbsp;유교신문수면 무호흡, 체중만이 아니다&nbsp;&nbsp;유스연합[이비인후과 제대로 알기]겨울철 심해지는 코골이·수면 중 무호흡, 정밀 검사로 원인 파악 필요&nbsp;&nbsp;medicalworldnews.co.kr",
-      "sources": [
-        {
-          "name": "위키트리",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkU1dRRGNnUmN3UW0xQ250N19ZRS1MdmZLd2NyZEFZNWZPN29pVWpjNnVEQUV3bW5QWEJ6aFZlMHNnTmgzZWRtWTBnT0ZNUzg2azdDWGJR?oc=5"
         }
       ]
     }

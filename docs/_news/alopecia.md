@@ -3,9 +3,9 @@ layout: default
 title: "탈모 (alopecia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 32건, 관련 의약품 18개."
+description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 33건, 관련 의약품 18개."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # 탈모 (alopecia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="탈모 (alopecia) 관련 뉴스는 무엇인가요?">
-<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 관련 의약품은 18개입니다.
+<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 관련 의약품은 18개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (32건)
+## 관련 뉴스 (33건)
+
+### [24세에 탈모가 시작됐습니다.](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
+
+2026-12-17
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
+
+---
 
 ### [탈모 급여화 지시 1년…제도는 멈추고 기술은 '붙인다'](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWm9tbTVmMVA5cmw3dTltb0ZIcUpoRXFieUdiZDRJa0RyMjZSVzN2eklaZXFnZmJwWnE4X0xBWTBXOU5rY3lBSTR6RllXYldvTmhYWG41V3hEMkc0NW43VVkycVdGZlNlUXE0?oc=5)
 

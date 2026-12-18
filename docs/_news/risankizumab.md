@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Risankizumab 관련 뉴스는 무엇인가요?">
-<strong>Risankizumab</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Risankizumab</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (40건)
+## 관련 뉴스 (41건)
 
 ### [“빔젤릭스가 건선 해결사…초기부터 ‘완전 피부 개선’ 목표”](https://news.google.com/rss/articles/CBMickFVX3lxTE5FSy1LdmUwZS1pSjNILWZIbjRrU0xkOFVERHFOZVZ1M0FyM3g3c1Z5aU85YzRtYzlLNUdMWjBpUjJYaFduTlY4LVU0d0tJbk5wOTZ0SmJTcUZDYTE4dWtORmgyYUFBRUNRQWpKVkhpVm1Td9IBdkFVX3lxTE1Zb2lKRHNQYW1OSEhMOUdwbFBEcmRldFpvRkdvbkEzYlZMVG5nNmRqeWxBaG81SUE5YVUwdHVqZUMySENhRS13TmV2ZlE1dHJid3Z6V3hEdnJhWTV2RjFsOERwbk41aTZuZXMxQW9vSmR0UGNBN0E?oc=5)
 
@@ -101,6 +101,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L2)</span>
 
 출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWUI5UUZSMnJabG1YbV83cXY3bzBTY0pIS0tleGw3ZmRvaHBrb3RWZFFlSHplUmRDaGMtVENTM2RXckpvUlRzNlFlWDBDYWI1SnpFWUllb2pMMTUwNVRjR0s4cXdpaFppTHdSeFlEOA?oc=5)
+
+---
+
+### [[건강프라임_칼럼] 계속되는 비듬과 피부 붉어짐, 지루성피부염 증상일 수 있어](https://news.google.com/rss/articles/CBMibkFVX3lxTE9GRWI2ZzRsV0xOanR2SGNHREFyVVBBLVVzb2tSVmY5VzhWOEx6Mk05bERwdW1tSURfUVJDT2ZJRVFsSGJ1RzMtRVJ5T0dHQ0o0eUloSjRSSThqa1lJSWFYa256azRrQnN3MU9OUnBB0gFyQVVfeXFMTlduNGE2QWdwaTk1OHotVXBEVm92ajdFWjVPWmNJam9pWTE3cnVDdjFKLU5mQ2djSEhNR1NlYkE1X05oUi1lS1JjUkVjQnNlOXlwcWEwYVdTNDRaUDhnTDFxU3BiQUNGS0cyVXNLYlMzYm9R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L2)</span>
+
+출처: [시선뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9GRWI2ZzRsV0xOanR2SGNHREFyVVBBLVVzb2tSVmY5VzhWOEx6Mk05bERwdW1tSURfUVJDT2ZJRVFsSGJ1RzMtRVJ5T0dHQ0o0eUloSjRSSThqa1lJSWFYa256azRrQnN3MU9OUnBB0gFyQVVfeXFMTlduNGE2QWdwaTk1OHotVXBEVm92ajdFWjVPWmNJam9pWTE3cnVDdjFKLU5mQ2djSEhNR1NlYkE1X05oUi1lS1JjUkVjQnNlOXlwcWEwYVdTNDRaUDhnTDFxU3BiQUNGS0cyVXNLYlMzYm9R?oc=5)
 
 ---
 

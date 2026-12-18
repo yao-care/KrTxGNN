@@ -3,7 +3,7 @@ layout: default
 title: "피부염 (dermatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 24개."
+description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 24개."
 permalink: /news/dermatitis/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="피부염 (dermatitis) 관련 뉴스는 무엇인가요?">
-<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 24개입니다.
+<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 24개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -58,7 +58,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
 
 ### [아트랄자 반응 아토피 피부염 환자, 투약 휴지 가능성 제시](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnUHQ5UzFJQXhObFQyMS1qXy1TNzdRRFdPNk5pNk8zTlJ4VU5UX1V4STZUMHp3MHR2NWVmZmF3empyODNwalE1cS1Kei1jZGo0VTJuYWIxdjhWQTYxTTJyODJnX0J4YWVu?oc=5)
 
@@ -73,6 +73,14 @@ last_modified_at: 2026-12-18
 2026-12-17
 
 출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWUI5UUZSMnJabG1YbV83cXY3bzBTY0pIS0tleGw3ZmRvaHBrb3RWZFFlSHplUmRDaGMtVENTM2RXckpvUlRzNlFlWDBDYWI1SnpFWUllb2pMMTUwNVRjR0s4cXdpaFppTHdSeFlEOA?oc=5)
+
+---
+
+### [[건강프라임_칼럼] 계속되는 비듬과 피부 붉어짐, 지루성피부염 증상일 수 있어](https://news.google.com/rss/articles/CBMibkFVX3lxTE9GRWI2ZzRsV0xOanR2SGNHREFyVVBBLVVzb2tSVmY5VzhWOEx6Mk05bERwdW1tSURfUVJDT2ZJRVFsSGJ1RzMtRVJ5T0dHQ0o0eUloSjRSSThqa1lJSWFYa256azRrQnN3MU9OUnBB0gFyQVVfeXFMTlduNGE2QWdwaTk1OHotVXBEVm92ajdFWjVPWmNJam9pWTE3cnVDdjFKLU5mQ2djSEhNR1NlYkE1X05oUi1lS1JjUkVjQnNlOXlwcWEwYVdTNDRaUDhnTDFxU3BiQUNGS0cyVXNLYlMzYm9R?oc=5)
+
+2026-12-16
+
+출처: [시선뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9GRWI2ZzRsV0xOanR2SGNHREFyVVBBLVVzb2tSVmY5VzhWOEx6Mk05bERwdW1tSURfUVJDT2ZJRVFsSGJ1RzMtRVJ5T0dHQ0o0eUloSjRSSThqa1lJSWFYa256azRrQnN3MU9OUnBB0gFyQVVfeXFMTlduNGE2QWdwaTk1OHotVXBEVm92ajdFWjVPWmNJam9pWTE3cnVDdjFKLU5mQ2djSEhNR1NlYkE1X05oUi1lS1JjUkVjQnNlOXlwcWEwYVdTNDRaUDhnTDFxU3BiQUNGS0cyVXNLYlMzYm9R?oc=5)
 
 ---
 

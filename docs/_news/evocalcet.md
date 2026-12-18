@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Evocalcet 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/evocalcet/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Evocalcet 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Evocalcet 관련 뉴스는 무엇인가요?">
-<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-17
 <li>familial hyperphosphatemic tumoral calcinosis/hyperphosphatemic hyperostosis syndrome</li>
 <li>췌장염 (pancreatitis)</li>
 <li>hereditary hypercarotenemia and vitamin A deficiency</li>
-<li>primary hyperoxaluria</li>
+<li class="indication-matched">primary hyperoxaluria<span class="indication-tag">📰 원발성 고옥살산뇨증</span></li>
 <li>familial apolipoprotein C-II deficiency</li>
 <li>C1 억제제 결핍증 (C1 inhibitor deficiency)</li>
 </ul></li>
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
+
+### [[보도참고] 식약처, 제1형 원발성 고옥살산뇨증 치료 희귀의약품 국내 최초 허가](https://news.google.com/rss/articles/CBMie0FVX3lxTE83ZUZOd051YzJZb2ppTnBGM0EzOHh1Wk5OUC1ZbmRsYjBFUTFsTVRGNTZOa1k1VlFHVWtqdEF6Um5XVEdrdDFudHBPbFl3QVZwc2l6cV90MHFLZ1hid2ltbUNYdnpveHF6WkNpWVNfQW43dUQ0NGtVaEZUcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">원발성 고옥살산뇨증</span>
+
+<span class="news-basis">연결 근거: “원발성 고옥살산뇨증” → 예측 적응증 ‘primary hyperoxaluria’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTE83ZUZOd051YzJZb2ppTnBGM0EzOHh1Wk5OUC1ZbmRsYjBFUTFsTVRGNTZOa1k1VlFHVWtqdEF6Um5XVEdrdDFudHBPbFl3QVZwc2l6cV90MHFLZ1hid2ltbUNYdnpveHF6WkNpWVNfQW43dUQ0NGtVaEZUcw?oc=5)
+
+---
 
 ### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
 
