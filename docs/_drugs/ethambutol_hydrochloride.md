@@ -1,0 +1,117 @@
+---
+layout: default
+title: Ethambutol Hydrochloride
+parent: 모델 예측만 (L5)
+nav_order: 385
+evidence_level: L5
+indication_count: 5
+drugbank_id: DB00330
+monitor_inn: "Ethambutol"
+predicted_indications: ["epiglottitis", "laryngitis", "meningococcal infection", "peritonitis", "infectious otitis media"]
+last_modified_at: 2026-12-19
+description: "Ethambutol Hydrochloride: 예측 신규 적응증 후두개염 (epiglottitis) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Ethambutol Hydrochloride
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **5** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Ethambutol Hydrochloride: 후두개염 (epiglottitis)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Ethambutol Hydrochloride는 결핵균의 세포벽 합성을 억제하는 항결핵제로, 현재 한국에서 단일 성분 제제와 복합제로 시판되고 있습니다.
+TxGNN 모델은 **후두개염(epiglottitis)**에 효과가 있을 수 있다고 예측하지만, 이를 직접 검증한 임상시험은 없고 후두 결핵 증례 연구 **1편**만 관련되어 있습니다.
+이 문헌에서도 ethambutol은 표준 다제 항결핵 요법의 일부였을 뿐, 단독으로 평가되지 않았습니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197400038/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/196700060/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200400101/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197400039/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201206793/EE) |
+| 예측 신규 적응증 | 후두개염 (epiglottitis) |
+| TxGNN 예측 점수 | 0.9990 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 7건 |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+현재 상세한 작용 기전 데이터는 compiled data에 기록되어 있지 않습니다. 일반적으로 알려진 바에 따르면 ethambutol은 결핵균의 아라비노실 전이효소(embA/B/C)를 억제하여 세포벽의 아라비노갈락탄 합성을 방해합니다.
+
+이 기전은 후두개염이 결핵균 감염에 의해 생긴 경우에만 의미가 있습니다. 후두 결핵 증례에서는 후두개가 침범 부위 중 하나로 보고되었습니다. 그러나 일반적인 세균성 후두개염의 원인균(Haemophilus influenzae, Streptococcus 속 등)에는 ethambutol이 활성을 보일 것으로 기대되지 않습니다.
+
+따라서 0.9990이라는 높은 점수는 결핵과 연결된 모델 내 연관성을 반영했을 가능성이 높으며, 새로운 재창출 신호로 보기는 어렵습니다.
+
+## 임상시험 근거
+
+현재 관련 임상시험 등록이 없습니다.
+
+## 문헌 근거
+
+| PMID | 연도 | 유형 | 저널 | 주요 발견 |
+|------|-----|------|------|---------|
+| [2806495](https://pubmed.ncbi.nlm.nih.gov/2806495/) | 1989 | 증례 시리즈 | The European Respiratory Journal | 1975~1985년 후두 결핵 41례 분석. 침범 부위는 진성 성대, 후두개 순으로 많았음. 환자들은 isoniazid, rifampicin, ethambutol 등으로 치료받음 |
+
+이 문헌은 결핵성 후두 침범에 관한 것으로, 일반 후두개염에서 ethambutol의 효과를 평가한 연구가 아닙니다.
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 196700060 | 마이암부톨제피정400밀리그램(에탐부톨염산염) | 황색의 원형필름코팅정제 | (주)유한양행 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/196700060/EE) | 유효 |
+| 197400038 | 에산부톨정250밀리그램(수출용) | 제 1법:이 약은 황색의 제피된 정제이다. 제 2법:백색 또는 미황색의… | (주)종근당 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197400038/EE) | 유효 |
+| 197400039 | 탐부톨정400밀리그램(에탐부톨염산염)(수출용) | 연한 노란색의 제피된 정제 | (주)종근당 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197400039/EE) | 유효 |
+| 200400101 | 에산부톨정125밀리그램(에탐부톨염산염)(수출용) | 백색 또는 미황색의 원형 필름코팅정 | (주)종근당 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200400101/EE) | 유효 |
+| 201206793 | 튜비스정 | 타원형의 양쪽이 볼록한 오렌지색의 필름코팅정 | (주)비씨월드제약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201206793/EE) | 유효 |
+
+위 표는 허가 7건 중 5건입니다.
+
+<!-- licenses:end -->
+
+전체 7건 중 유효 허가는 5건(단일 성분 4건, 복합제 1건)이며, 2건은 취소되었습니다.
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+후두개염을 직접 연구한 임상시험이나 문헌이 없어 근거 수준은 L5입니다. 유일한 관련 문헌은 결핵성 후두 침범 증례 연구이며, 일반적인 세균성 후두개염에는 기전상 근거가 없습니다.
+
+**진행하려면 필요한 것:**
+- 후두개염 자체를 대상으로 한 임상 또는 전임상 연구
+- 결핵성 후두개염에 한정할 경우, ethambutol 단독 기여도를 평가한 자료
+- 허가사항(경고, 금기, 적응증) 원문 확보 및 상세 작용 기전 데이터 보완
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

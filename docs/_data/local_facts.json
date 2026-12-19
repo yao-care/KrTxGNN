@@ -1,37 +1,37 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 695,
+ "drugs_total": 888,
  "level_counts": {
-  "L1": 7,
-  "L2": 26,
-  "L3": 23,
-  "L4": 40,
-  "L5": 572
+  "L1": 11,
+  "L2": 27,
+  "L3": 29,
+  "L4": 44,
+  "L5": 739
  },
- "level_na": 27,
- "public_pages": 695,
+ "level_na": 38,
+ "public_pages": 888,
  "licence_snapshot": "kr_licenses.json.gz",
  "licence": {
   "drugs_with_data": 495,
   "drugs_with_current": 492,
   "drugs_none_current": 3,
-  "drugs_without_data": 200,
+  "drugs_without_data": 393,
   "drugs_partial": 0,
   "items_total": 2357,
   "items_current": 2101
  },
  "reviews": {
-  "records": 1009,
-  "pages": 622,
-  "public_pages_with_records": 582,
+  "records": 1128,
+  "pages": 727,
+  "public_pages_with_records": 687,
   "by_action": {
    "correct": 549,
-   "mechanism": 460
+   "mechanism": 579
   }
  },
  "fhir": {
-  "medication_knowledge": 692,
-  "clinical_use_definition": 4002
+  "medication_knowledge": 885,
+  "clinical_use_definition": 4905
  },
  "top_licensed": [
   {
@@ -399,33 +399,33 @@
   }
  ],
  "files": {
-  "search_index": 695,
-  "drugs_json": 695
+  "search_index": 888,
+  "drugs_json": 888
  },
  "by_level": {
   "L1": {
-   "n": 7,
+   "n": 11,
    "current": 7
   },
   "L2": {
-   "n": 26,
+   "n": 27,
    "current": 26
   },
   "L3": {
-   "n": 23,
+   "n": 29,
    "current": 23
   },
   "L4": {
-   "n": 40,
+   "n": 44,
    "current": 40
   },
   "L5": {
-   "n": 572,
+   "n": 739,
    "current": 569
   }
  },
  "cross": {
-  "unique_pairs": 109,
+  "unique_pairs": 243,
   "unique_examples": [
    {
     "t": "Propacetamol",
@@ -453,9 +453,34 @@
     "i": "과투명 폐"
    },
    {
+    "t": "Camostat Mesylate",
+    "u": "/drugs/camostat-mesylate/",
+    "i": "무산증"
+   },
+   {
     "t": "Cefamandole Nafate",
     "u": "/drugs/cefamandole-nafate/",
     "i": "혈색소병증"
+   },
+   {
+    "t": "Cefmetazole Sodium",
+    "u": "/drugs/cefmetazole-sodium/",
+    "i": "다클론성 과점도 증후군"
+   },
+   {
+    "t": "Cefotiam Hydrochloride",
+    "u": "/drugs/cefotiam-hydrochloride/",
+    "i": "류마티스 관절염"
+   },
+   {
+    "t": "Ceftizoxime Sodium",
+    "u": "/drugs/ceftizoxime-sodium/",
+    "i": "우레아플라스마 요도염"
+   },
+   {
+    "t": "Cimetropium Bromide",
+    "u": "/drugs/cimetropium-bromide/",
+    "i": "enterocolitis (disease)"
    },
    {
     "t": "Clevudine",
@@ -463,49 +488,24 @@
     "i": "만성 C형 간염 바이러스 감염"
    },
    {
+    "t": "Clidinium Bromide",
+    "u": "/drugs/clidinium-bromide/",
+    "i": "마미총 증후군"
+   },
+   {
     "t": "Cyclofenil",
     "u": "/drugs/cyclofenil/",
     "i": "프린츠메탈 협심증"
    },
    {
-    "t": "Ethyl Loflazepate",
-    "u": "/drugs/ethyl-loflazepate/",
-    "i": "insomnia (disease)"
+    "t": "Difemerine Hydrochloride",
+    "u": "/drugs/difemerine-hydrochloride/",
+    "i": "불면증"
    },
    {
-    "t": "Ginseng",
-    "u": "/drugs/ginseng/",
-    "i": "tetanic cataract"
-   },
-   {
-    "t": "Hydrocortisone Probutate",
-    "u": "/drugs/hydrocortisone-probutate/",
-    "i": "iris disease"
-   },
-   {
-    "t": "Magnesium Lactate",
-    "u": "/drugs/magnesium-lactate/",
-    "i": "무통성 전신 비만세포증"
-   },
-   {
-    "t": "Oxiracetam",
-    "u": "/drugs/oxiracetam/",
-    "i": "insomnia (disease)"
-   },
-   {
-    "t": "Pegteograstim",
-    "u": "/drugs/pegteograstim/",
-    "i": "interventricular septum aneurysm"
-   },
-   {
-    "t": "Polmacoxib",
-    "u": "/drugs/polmacoxib/",
-    "i": "acromesomelic dysplasia, Hunter-Thompson type"
-   },
-   {
-    "t": "Proxyphylline",
-    "u": "/drugs/proxyphylline/",
-    "i": "심장 질환"
+    "t": "Dl-Methylephedrine Hydrochloride",
+    "u": "/drugs/dl-methylephedrine-hydrochloride/",
+    "i": "편두통"
    }
   ]
  }

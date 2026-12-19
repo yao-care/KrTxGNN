@@ -2447,6 +2447,331 @@
    ],
    "resolved_on": "2026-11-24",
    "resolution": "單方／複方張數或全稱無法查證（證據包成分欄只記比對到的成分）；以 correct 紀錄拿掉單方／複方說法、張數改指向빠른 개요與程式表（2026-11-24 第四輪用戶決定）"
+  },
+  {
+   "file": "milnacipran_hydrochloride.md",
+   "drug": "milnacipran_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "openFDA fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); ChEMBL fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)"
+  },
+  {
+   "file": "verapamil_hydrochloride.md",
+   "drug": "verapamil_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "openFDA fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); ChEMBL fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)"
+  },
+  {
+   "file": "benzydamine_hydrochloride.md",
+   "drug": "benzydamine_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "openFDA fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); ChEMBL fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)"
+  },
+  {
+   "file": "bictegravir_sodium.md",
+   "drug": "bictegravir_sodium",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "openFDA fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); ChEMBL fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)"
+  },
+  {
+   "file": "bisoprolol_fumarate.md",
+   "drug": "bisoprolol_fumarate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "openFDA fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); ChEMBL fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)"
+  },
+  {
+   "file": "camostat_mesylate.md",
+   "drug": "camostat_mesylate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'camostat' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'camostat'"
+  },
+  {
+   "file": "cimetropium_bromide.md",
+   "drug": "cimetropium_bromide",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cimetropium' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'cimetropium'"
+  },
+  {
+   "file": "clenbuterol_hydrochloride.md",
+   "drug": "clenbuterol_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'clenbuterol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'clenbuterol'"
+  },
+  {
+   "file": "dapoxetine_hydrochloride.md",
+   "drug": "dapoxetine_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'dapoxetine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'dapoxetine'"
+  },
+  {
+   "file": "dl-methylephedrine_hydrochloride.md",
+   "drug": "dl-methylephedrine_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'dl methylephedrine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'dl methylephedrine'"
+  },
+  {
+   "file": "efonidipine_hydrochloride.md",
+   "drug": "efonidipine_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'efonidipine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'efonidipine'"
+  },
+  {
+   "file": "gabexate_mesylate.md",
+   "drug": "gabexate_mesylate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'gabexate' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'gabexate'"
+  },
+  {
+   "file": "l-lysine_acetate.md",
+   "drug": "l-lysine_acetate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'l' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'l'"
+  },
+  {
+   "file": "l-lysine_hydrochloride.md",
+   "drug": "l-lysine_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'l' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'l'"
+  },
+  {
+   "file": "lobeglitazone_sulfate.md",
+   "drug": "lobeglitazone_sulfate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'lobeglitazone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'lobeglitazone'"
+  },
+  {
+   "file": "mosapride_citrate.md",
+   "drug": "mosapride_citrate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'mosapride' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'mosapride'"
+  },
+  {
+   "file": "neltenexine_monohydrate.md",
+   "drug": "neltenexine_monohydrate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'neltenexine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'neltenexine'"
+  },
+  {
+   "file": "pentoxyverine_citrate.md",
+   "drug": "pentoxyverine_citrate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pentoxyverine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'pentoxyverine'"
+  },
+  {
+   "file": "pinaverium_bromide.md",
+   "drug": "pinaverium_bromide",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pinaverium' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1909324 has no mechanism entry"
+  },
+  {
+   "file": "pridinol_mesylate.md",
+   "drug": "pridinol_mesylate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pridinol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'pridinol'"
+  },
+  {
+   "file": "ribostamycin_sulfate.md",
+   "drug": "ribostamycin_sulfate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'ribostamycin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'ribostamycin'"
+  },
+  {
+   "file": "sarpogrelate_hydrochloride.md",
+   "drug": "sarpogrelate_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'sarpogrelate' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'sarpogrelate'"
+  },
+  {
+   "file": "thiamine_hydrochloride.md",
+   "drug": "thiamine_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiamine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1588 has no mechanism entry"
+  },
+  {
+   "file": "thiamine_nitrate.md",
+   "drug": "thiamine_nitrate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiamine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1588 has no mechanism entry"
+  },
+  {
+   "file": "tiletamine_hydrochloride.md",
+   "drug": "tiletamine_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tiletamine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tiletamine'"
   }
  ]
 }

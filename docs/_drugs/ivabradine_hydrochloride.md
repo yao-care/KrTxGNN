@@ -1,0 +1,113 @@
+---
+layout: default
+title: Ivabradine Hydrochloride
+parent: 모델 예측만 (L5)
+nav_order: 534
+evidence_level: L5
+indication_count: 6
+drugbank_id: DB09083
+monitor_inn: "Ivabradine"
+predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
+last_modified_at: 2026-12-19
+description: "Ivabradine Hydrochloride: 예측 신규 적응증 다모증 (hypertrichosis (disease)) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Ivabradine Hydrochloride
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **6** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Ivabradine Hydrochloride: 다모증 (hypertrichosis (disease))
+{: .text-alpha }
+
+## 한 문장 요약
+
+Ivabradine Hydrochloride는 심장 동방결절의 HCN 채널(If 전류)을 억제하는 약물입니다.
+TxGNN 모델은 **다모증(hypertrichosis (disease))**에 효과가 있을 수 있다고 예측하지만, 현재 이를 직접 뒷받침하는 **임상시험은 0건**, **문헌도 0편**입니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200906066/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200906065/EE) |
+| 예측 신규 적응증 | 다모증 (hypertrichosis (disease)) |
+| TxGNN 예측 점수 | 0.9979 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 2건 (단일제 2건, 모두 유효) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+미국 FDA가 승인한 Ivabradine Hydrochloride 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “Corlanor는 심박수를 조절하는 심장 박동조율 I f 전류를 담당하는 과분극 활성화 고리형 뉴클레오티드 개폐(HCN) 채널을 차단한다. 임상 전기생리학 연구에서 심장 효과는 동방(SA) 결절에서 가장 두드러졌으나, PR 간격 연장과 마찬가지로 AH 간격 연장도 발생하였다.” 영어 원문: "Corlanor blocks the hyperpolarization-activated cyclic nucleotide-gated (HCN) channel responsible for the cardiac pacemaker I f current, which regulates heart rate. In clinical electrophysiology studies, the cardiac effects were most pronounced in the sinoatrial (SA) node, but prolongation of the AH interval has occurred as has PR interval prolongation." ([DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d), 버전 2026-11-09; 확인일 2026-12-19). 알려진 정보에 따르면 Ivabradine은 동방결절의 HCN4 채널을 주로 억제하여 심박수를 낮추는 약물입니다. HCN 채널은 모낭 등 다른 조직에도 발현되지만, HCN 억제와 모발 성장 조절 사이에 확립된 연관성은 없습니다.
+
+따라서 기전상 타당성은 약하며 검증되지 않았습니다. 높은 예측 점수(0.9979)는 모델 내부의 예측값일 뿐 생물학적 근거를 의미하지 않습니다. 같은 목록의 Ambras형 다모증은 TRPS1 발현에 영향을 주는 유전체 재배열과 관련되어 있으며, 이는 Ivabradine의 알려진 표적이 아닙니다.
+
+## 임상시험 근거
+
+현재 관련 임상시험 등록이 없습니다.
+
+## 문헌 근거
+
+현재 관련 문헌이 없습니다.
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 200906065 | 프로코라란정7.5밀리그램(이바브라딘염산염) | 한 면에 모양, 다른 면에 “7.5” 가 새겨진 흐린 노란주황색의 삼각형… | 한국세르비에(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200906065/EE) | 유효 |
+| 200906066 | 프로코라란정5밀리그램(이바브라딘염산염) | 한 면에 모양, 다른 면에 “5” 가 새겨진 흐린 노란주황색의 장방형 필… | 한국세르비에(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200906066/EE) | 유효 |
+
+<!-- licenses:end -->
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+다모증에 대한 임상시험과 문헌이 전혀 없고, 기전적 연관성도 확인되지 않아 근거 수준은 L5(모델 예측만 존재)입니다. 현재로서는 진행할 근거가 부족합니다.
+
+**진행하려면 필요한 것:**
+- 허가사항(경고, 금기, 상호작용) 확보 및 안전성 검토
+- 작용 기전(MOA) 데이터 확보
+- HCN 채널과 모낭 생물학의 연관성을 보여주는 전임상 또는 기전 연구
+- 다모증 환자를 대상으로 한 근거 확인
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

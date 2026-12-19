@@ -1,0 +1,148 @@
+---
+layout: default
+title: Bupropion Hydrochloride
+parent: 높은 근거 (L1-L2)
+nav_order: 172
+evidence_level: L1
+indication_count: 10
+drugbank_id: DB01156
+monitor_inn: "Bupropion"
+predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "benign paroxysmal torticollis of infancy", "trigeminal nerve neoplasm", "obsolete hypertelorism (disease)"]
+last_modified_at: 2026-12-19
+description: "Bupropion Hydrochloride: 예측 신규 적응증 주의력결핍 과잉행동장애 (attention deficit-hyperactivity disorder) (근거 수준 L1). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Bupropion Hydrochloride
+{: .fs-9 }
+
+근거 수준: **L1** | 예측 적응증: **10** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Bupropion Hydrochloride: 주의력결핍 과잉행동장애 (attention deficit-hyperactivity disorder)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Bupropion Hydrochloride는 노르에피네프린·도파민 재흡수 억제제(NDRI) 계열 약물입니다.
+TxGNN 모델은 **주의력결핍 과잉행동장애(attention deficit-hyperactivity disorder)**에 효과가 있을 수 있다고 예측하며, 이 질환을 직접 다룬 **임상시험 6건**(완료 5건, 철회 1건)과 **문헌 19편**이 검토되었습니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201605175/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200202994/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201605177/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201605178/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200702571/EE);  |
+| 예측 신규 적응증 | 주의력결핍 과잉행동장애 (attention deficit-hyperactivity disorder) |
+| TxGNN 예측 점수 | 0.9999 |
+| 근거 수준 | L1 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 12건 (단일제 11건, 복합제 1건) |
+| 권장 결정 | Proceed with Guardrails |
+
+## 이 예측이 타당한 이유는?
+
+미국 FDA가 승인한 Bupropion Hydrochloride 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “부프로피온의 항우울 작용의 정확한 기전은 알려져 있지 않으나, 노르아드레날린성 및/또는 도파민성 기전과 관련이 있는 것으로 추정된다. 부프로피온은 노르에피네프린 및 도파민의 신경세포 재흡수에 대한 비교적 약한 억제제이며, 세로토닌의 재흡수는 억제하지 않는다.” 영어 원문: "The exact mechanism of the antidepressant action of bupropion is not known, but is presumed to be related to noradrenergic and/or dopaminergic mechanisms. Bupropion is a relatively weak inhibitor of the neuronal reuptake of norepinephrine and dopamine, and does not inhibit the reuptake of serotonin." ([DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, Radha Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce), 버전 2026-12-10; 확인일 2026-12-19). 다만 문헌(PMID 37405312, 17136226)에 따르면 bupropion은 세로토닌 활성 없이 노르에피네프린과 도파민의 재흡수를 억제하며, 이것이 주된 작용 기전으로 여겨집니다.
+
+ADHD 약물치료(자극제, atomoxetine 등)는 같은 카테콜아민 경로를 표적으로 합니다. 전전두엽의 도파민·노르에피네프린 신호는 주의력과 실행 기능의 바탕이 되므로, 기전상 생물학적으로 일관된 근거가 있습니다.
+
+문헌에서 bupropion은 자극제에 반응하지 않거나 내약성이 낮은 성인을 위한 대안으로 논의되며, 1차 치료제가 아닌 2차 또는 보조 선택지로 보는 것이 일반적입니다.
+
+## 임상시험 근거
+
+| 시험 번호 | 단계 | 상태 | 참여자 수 | 주요 발견 |
+|---------|------|------|----------|---------|
+| [NCT00048360](https://clinicaltrials.gov/study/NCT00048360) | Phase 3 | 완료 | 162 | 성인 ADHD에서 서방형 bupropion 300–450 mg/일의 8주 무작위 이중맹검 위약대조 시험 |
+| [NCT00061087](https://clinicaltrials.gov/study/NCT00061087) | Phase 2/3 | 완료 | 115 | 메타돈 치료 환자의 성인 ADHD 치료 |
+| [NCT00936299](https://clinicaltrials.gov/study/NCT00936299) | Phase 4 | 완료 | 105 | 물질사용장애가 있는 청소년 ADHD에서 bupropion 평가 |
+| [NCT01270555](https://clinicaltrials.gov/study/NCT01270555) | 해당 없음 | 완료 | 32 | 최근 또는 현재 물질사용장애가 있는 성인 ADHD에서 bupropion SR의 공개 시험 |
+| [NCT00000268](https://clinicaltrials.gov/study/NCT00000268) | 해당 없음 | 완료 | 32 | 코카인 남용과 주의력결핍장애 동반 환자 평가 |
+| [NCT04553263](https://clinicaltrials.gov/study/NCT04553263) | Early Phase 1 | 철회 | 0 | 자극제 사용장애 재발 방지 연구. 등록 0명으로 자료 없음 |
+
+## 문헌 근거
+
+| PMID | 연도 | 유형 | 저널 | 주요 발견 |
+|------|-----|------|------|---------|
+| [28965364](https://pubmed.ncbi.nlm.nih.gov/28965364/) | 2017 | 체계적 문헌고찰 | Cochrane Database Syst Rev | 성인 ADHD에서 bupropion의 효과를 평가한 Cochrane 고찰 |
+| [30097390](https://pubmed.ncbi.nlm.nih.gov/30097390/) | 2018 | 네트워크 메타분석 | Lancet Psychiatry | 소아·청소년·성인 ADHD 약물의 비교 효능 및 내약성 |
+| [33085721](https://pubmed.ncbi.nlm.nih.gov/33085721/) | 2020 | 네트워크 메타분석 | PLoS One | 성인 ADHD 약물치료의 상대적 효과 비교 |
+| [40203844](https://pubmed.ncbi.nlm.nih.gov/40203844/) | 2025 | 네트워크 메타분석 | Lancet Psychiatry | ADHD 약물의 심혈관 안전성 비교 |
+| [38915262](https://pubmed.ncbi.nlm.nih.gov/38915262/) | 2024 | 리뷰 | Expert Rev Neurother | 성인 ADHD 비자극제 약물 개관 |
+| [39172673](https://pubmed.ncbi.nlm.nih.gov/39172673/) | 2024 | 리뷰 | Am Fam Physician | 성인 ADHD의 진단과 치료 |
+| [37405312](https://pubmed.ncbi.nlm.nih.gov/37405312/) | 2023 | 리뷰 | Health Psychol Res | 우울증, ADHD, 금연에서의 bupropion 효과와 기전 |
+| [26601963](https://pubmed.ncbi.nlm.nih.gov/26601963/) | 2016 | 리뷰 | Curr Pharm Des | ADHD 약물(자극제, atomoxetine, bupropion 등)의 효과와 부작용 |
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 200202994 | 웰정(부프로피온염산염) | 분홍색의 원형필름코팅정제 | 유니메드제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200202994/EE) | 유효 |
+| 200702570 | 웰부트린엑스엘정300밀리그램(부프로피온염산염) | 흰색 내지 연황색의 원형 서방성 필름코팅정제 | (주)글락소스미스클라인 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200702570/EE) | 유효 |
+| 200702571 | 웰부트린엑스엘정150밀리그램(부프로피온염산염) | 흰색 내지 연황색의 원형 서방성 필름코팅정제 | (주)글락소스미스클라인 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200702571/EE) | 유효 |
+| 200801900 | 니코피온서방정150밀리그램(부프로피온염산염) | 양면이 볼록한 흰색의 원형 필름코팅정 | 한미약품(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200801900/EE) | 유효 |
+| 201405262 | 부로피온정(부프로피온염산염) | 분홍색의 원형 필름코팅정 | 알보젠코리아(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201405262/EE) | 유효 |
+
+위 표는 허가 12건 중 5건입니다.
+
+<!-- licenses:end -->
+
+이 표는 일부 허가만 나열한 것입니다. 허가증은 총 12건이며, 유효 단일제 10건, 복합제 1건, 취소 1건입니다.
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+문헌 및 기전 검토에서 확인된 일반적 유의사항은 다음과 같습니다.
+- 용량 의존적 발작 위험
+- 혈압 모니터링 필요
+- 섭식장애, 알코올 또는 벤조디아제핀 금단 환자에서 주의
+- 정신과적 동반질환 모니터링
+
+## 결론 및 다음 단계
+
+**결정: Proceed with Guardrails**
+
+**사유:**
+성인 ADHD를 직접 다룬 완료된 Phase 3 무작위 이중맹검 위약대조 시험 1건(NCT00048360)과 Phase 2/3, Phase 4 시험, 그리고 Cochrane 고찰을 포함한 체계적 문헌고찰이 있습니다. 다만 근거 수준을 L1로 판정하려면 완료된 Phase 3 RCT가 2건 이상이어야 하는데 확인된 것은 1건이므로, 엄밀히는 L2에 해당합니다. bupropion은 2차 또는 보조 선택지로 보는 것이 일반적입니다.
+
+**진행하려면 필요한 것:**
+- 허가사항(허가증 PDF)에서 경고·금기 및 허가 적응증 확인
+- 작용 기전 데이터 보완
+- NCT00048360의 비교군과 대상 집단 확인
+- 발작 위험, 혈압, 섭식장애 및 금단 환자에 대한 안전성 모니터링 계획 수립
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, Radha Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

@@ -1,16 +1,27 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 33,
+  "count": 38,
   "by_level": {
-   "L1": 7,
-   "L2": 26
+   "L1": 11,
+   "L2": 27
   },
   "with_current": 33,
   "none_current": 0,
-  "without_data": 12,
-  "with_reviews": 28,
+  "without_data": 17,
+  "with_reviews": 31,
   "rows": [
+   {
+    "t": "Bendamustine Hydrochloride",
+    "u": "/drugs/bendamustine-hydrochloride/",
+    "l": "L1",
+    "i": "외투세포림프종",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
    {
     "t": "Bromfenac",
     "u": "/drugs/bromfenac/",
@@ -20,6 +31,17 @@
     "lv": 18,
     "r": 1,
     "rs": "단일·복합 표기: “국내에는 총 17건의 허가가 있으며, 모두 단일제이고 유효 상태입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표)",
+    "x": 0
+   },
+   {
+    "t": "Bupropion Hydrochloride",
+    "u": "/drugs/bupropion-hydrochloride/",
+    "l": "L1",
+    "i": "주의력결핍 과잉행동장애",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
    },
    {
@@ -78,6 +100,17 @@
     "x": 0
    },
    {
+    "t": "Ketamine Hydrochloride",
+    "u": "/drugs/ketamine-hydrochloride/",
+    "l": "L1",
+    "i": "두통 질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
     "t": "Ketorolac",
     "u": "/drugs/ketorolac/",
     "l": "L1",
@@ -86,6 +119,17 @@
     "lv": 19,
     "r": 2,
     "rs": "삭제: “한국에는 총 20건의 허가증이 있으며 모두 단일제이고 유효합니다”",
+    "x": 0
+   },
+   {
+    "t": "Nortriptyline Hydrochloride",
+    "u": "/drugs/nortriptyline-hydrochloride/",
+    "l": "L1",
+    "i": "주의력결핍 과잉행동장애",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
    },
    {
@@ -342,6 +386,17 @@
     "x": 0
    },
    {
+    "t": "Trazodone Hydrochloride",
+    "u": "/drugs/trazodone-hydrochloride/",
+    "l": "L2",
+    "i": "강박장애",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Trimebutine",
     "u": "/drugs/trimebutine/",
     "l": "L2",
@@ -386,15 +441,15 @@
   }
  },
  "medium": {
-  "count": 63,
+  "count": 73,
   "by_level": {
-   "L3": 23,
-   "L4": 40
+   "L3": 29,
+   "L4": 44
   },
   "with_current": 63,
   "none_current": 0,
-  "without_data": 19,
-  "with_reviews": 48,
+  "without_data": 29,
+  "with_reviews": 53,
   "rows": [
    {
     "t": "Abatacept",
@@ -496,6 +551,17 @@
     "x": 0
    },
    {
+    "t": "Imipramine Hydrochloride",
+    "u": "/drugs/imipramine-hydrochloride/",
+    "l": "L3",
+    "i": "주의력결핍 과잉행동장애",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Lenvatinib",
     "u": "/drugs/lenvatinib/",
     "l": "L3",
@@ -548,6 +614,50 @@
     "lv": 20,
     "r": 1,
     "rs": "단일·복합 표기: “한국에서 단일 성분 주사제 허가증 20건이 유효하며, 이 중 일부 기록만…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표)",
+    "x": 0
+   },
+   {
+    "t": "Micafungin Sodium",
+    "u": "/drugs/micafungin-sodium/",
+    "l": "L3",
+    "i": "요로감염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Milnacipran Hydrochloride",
+    "u": "/drugs/milnacipran-hydrochloride/",
+    "l": "L3",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Montelukast Sodium",
+    "u": "/drugs/montelukast-sodium/",
+    "l": "L3",
+    "i": "기관지염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Pazopanib Hydrochloride",
+    "u": "/drugs/pazopanib-hydrochloride/",
+    "l": "L3",
+    "i": "지방육종",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
    },
    {
@@ -614,6 +724,17 @@
     "lv": 2,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Tizanidine Hydrochloride",
+    "u": "/drugs/tizanidine-hydrochloride/",
+    "l": "L3",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
    },
    {
@@ -793,6 +914,17 @@
     "x": 0
    },
    {
+    "t": "Cyclobenzaprine Hydrochloride",
+    "u": "/drugs/cyclobenzaprine-hydrochloride/",
+    "l": "L4",
+    "i": "근막통증증후군",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
     "t": "Cyclosporine",
     "u": "/drugs/cyclosporine/",
     "l": "L4",
@@ -843,6 +975,17 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 3,
     "lv": 2,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Dronedarone Hydrochloride",
+    "u": "/drugs/dronedarone-hydrochloride/",
+    "l": "L4",
+    "i": "뇌졸중",
+    "lt": null,
+    "lv": null,
     "r": 1,
     "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
@@ -922,6 +1065,17 @@
     "lv": 19,
     "r": 3,
     "rs": "허가 건수: “이 외에도 수출용 정제·크림·액제 등 다수의 허가가 있으며, 총 20건이 유효합니…” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표)",
+    "x": 0
+   },
+   {
+    "t": "Losartan Potassium",
+    "u": "/drugs/losartan-potassium/",
+    "l": "L4",
+    "i": "악성 고혈압성 신장질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -1046,6 +1200,17 @@
     "x": 0
    },
    {
+    "t": "Raltegravir Potassium",
+    "u": "/drugs/raltegravir-potassium/",
+    "l": "L4",
+    "i": "원숭이 면역결핍 바이러스 감염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Streptomycin",
     "u": "/drugs/streptomycin/",
     "l": "L4",
@@ -1101,14 +1266,14 @@
   }
  },
  "low": {
-  "count": 572,
+  "count": 739,
   "by_level": {
-   "L5": 572
+   "L5": 739
   },
   "with_current": 569,
   "none_current": 3,
-  "without_data": 165,
-  "with_reviews": 506,
+  "without_data": 332,
+  "with_reviews": 603,
   "rows": [
    {
     "t": "Acetylsalicylic Acid",
@@ -7370,6 +7535,171 @@
     "x": 0
    },
    {
+    "t": "Benzydamine Hydrochloride",
+    "u": "/drugs/benzydamine-hydrochloride/",
+    "l": "L5",
+    "i": "benign prostatic hyperplasia (disease)",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Bictegravir Sodium",
+    "u": "/drugs/bictegravir-sodium/",
+    "l": "L5",
+    "i": "원숭이 면역결핍 바이러스 감염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Bisoprolol Fumarate",
+    "u": "/drugs/bisoprolol-fumarate/",
+    "l": "L5",
+    "i": "악성 고혈압성 신질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Bleomycin Sulfate",
+    "u": "/drugs/bleomycin-sulfate/",
+    "l": "L5",
+    "i": "마미신경 종양",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Butenafine Hydrochloride",
+    "u": "/drugs/butenafine-hydrochloride/",
+    "l": "L5",
+    "i": "모낭내 포자 감염증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Camostat Mesylate",
+    "u": "/drugs/camostat-mesylate/",
+    "l": "L5",
+    "i": "무산증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 10
+   },
+   {
+    "t": "Caspofungin Acetate",
+    "u": "/drugs/caspofungin-acetate/",
+    "l": "L5",
+    "i": "가스트린 분비 이상",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Cefalotin Sodium",
+    "u": "/drugs/cefalotin-sodium/",
+    "l": "L5",
+    "i": "임질성 요도염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Cefazolin Sodium",
+    "u": "/drugs/cefazolin-sodium/",
+    "l": "L5",
+    "i": "감염성 중이염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Cefmetazole Sodium",
+    "u": "/drugs/cefmetazole-sodium/",
+    "l": "L5",
+    "i": "다클론성 과점도 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 9
+   },
+   {
+    "t": "Cefotiam Hydrochloride",
+    "u": "/drugs/cefotiam-hydrochloride/",
+    "l": "L5",
+    "i": "류마티스 관절염",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 4
+   },
+   {
+    "t": "Cefoxitin Sodium",
+    "u": "/drugs/cefoxitin-sodium/",
+    "l": "L5",
+    "i": "감염성 중이염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Ceftizoxime Sodium",
+    "u": "/drugs/ceftizoxime-sodium/",
+    "l": "L5",
+    "i": "우레아플라스마 요도염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 5
+   },
+   {
+    "t": "Ceftolozane Sulfate",
+    "u": "/drugs/ceftolozane-sulfate/",
+    "l": "L5",
+    "i": "임질성 요도염",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Ceftriaxone Sodium",
+    "u": "/drugs/ceftriaxone-sodium/",
+    "l": "L5",
+    "i": "고아밀라제혈증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
     "t": "Cemiplimab",
     "u": "/drugs/cemiplimab/",
     "l": "L5",
@@ -7378,6 +7708,765 @@
     "lv": 0,
     "r": 3,
     "rs": "„국내 허가가 취소 상태“ → 전제 삭제, 빠른 개요 안내",
+    "x": 0
+   },
+   {
+    "t": "Cetirizine Hydrochloride",
+    "u": "/drugs/cetirizine-hydrochloride/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Cetrorelix Acetate",
+    "u": "/drugs/cetrorelix-acetate/",
+    "l": "L5",
+    "i": "다모증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Chlordiazepoxide Hydrochloride",
+    "u": "/drugs/chlordiazepoxide-hydrochloride/",
+    "l": "L5",
+    "i": "불면증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Chloroquine Phosphate",
+    "u": "/drugs/chloroquine-phosphate/",
+    "l": "L5",
+    "i": "류마티스 인자 양성 다관절 소아 특발성 관절염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Chlorpheniramine Maleate",
+    "u": "/drugs/chlorpheniramine-maleate/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Chlorpromazine Hydrochloride",
+    "u": "/drugs/chlorpromazine-hydrochloride/",
+    "l": "L5",
+    "i": "망막 이영양증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Cimetropium Bromide",
+    "u": "/drugs/cimetropium-bromide/",
+    "l": "L5",
+    "i": "enterocolitis (disease)",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 1
+   },
+   {
+    "t": "Clemastine Fumarate",
+    "u": "/drugs/clemastine-fumarate/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Clenbuterol Hydrochloride",
+    "u": "/drugs/clenbuterol-hydrochloride/",
+    "l": "L5",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Clidinium Bromide",
+    "u": "/drugs/clidinium-bromide/",
+    "l": "L5",
+    "i": "마미총 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 9
+   },
+   {
+    "t": "Clindamycin Hydrochloride",
+    "u": "/drugs/clindamycin-hydrochloride/",
+    "l": "L5",
+    "i": "점상 상피성 각결막염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Clindamycin Phosphate",
+    "u": "/drugs/clindamycin-phosphate/",
+    "l": "L5",
+    "i": "점상 상피성 각결막염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Clomipramine Hydrochloride",
+    "u": "/drugs/clomipramine-hydrochloride/",
+    "l": "L5",
+    "i": "불안장애",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Clopidogrel Besylate",
+    "u": "/drugs/clopidogrel-besylate/",
+    "l": "L5",
+    "i": "뇌간 조짐 편두통",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Cyclopentolate Hydrochloride",
+    "u": "/drugs/cyclopentolate-hydrochloride/",
+    "l": "L5",
+    "i": "마미증후군",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Dalteparin Sodium",
+    "u": "/drugs/dalteparin-sodium/",
+    "l": "L5",
+    "i": "상염색체 열성",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Dapoxetine Hydrochloride",
+    "u": "/drugs/dapoxetine-hydrochloride/",
+    "l": "L5",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Desmopressin Acetate",
+    "u": "/drugs/desmopressin-acetate/",
+    "l": "L5",
+    "i": "선천성 프로트롬빈 결핍증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Dexmedetomidine Hydrochloride",
+    "u": "/drugs/dexmedetomidine-hydrochloride/",
+    "l": "L5",
+    "i": "신장성 항이뇨 부적절 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Dicyclomine Hydrochloride",
+    "u": "/drugs/dicyclomine-hydrochloride/",
+    "l": "L5",
+    "i": "마미증후군",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Diethylpropion Hydrochloride",
+    "u": "/drugs/diethylpropion-hydrochloride/",
+    "l": "L5",
+    "i": "비타민 과다증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Difemerine Hydrochloride",
+    "u": "/drugs/difemerine-hydrochloride/",
+    "l": "L5",
+    "i": "불면증",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 1
+   },
+   {
+    "t": "Dihydrocodeine Tartrate",
+    "u": "/drugs/dihydrocodeine-tartrate/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Dl-Methylephedrine Hydrochloride",
+    "u": "/drugs/dl-methylephedrine-hydrochloride/",
+    "l": "L5",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 5
+   },
+   {
+    "t": "Dobutamine Hydrochloride",
+    "u": "/drugs/dobutamine-hydrochloride/",
+    "l": "L5",
+    "i": "탈모증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Docusate Sodium",
+    "u": "/drugs/docusate-sodium/",
+    "l": "L5",
+    "i": "플러머-빈슨 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Dorzolamide Hydrochloride",
+    "u": "/drugs/dorzolamide-hydrochloride/",
+    "l": "L5",
+    "i": "두피 단순 저모발증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Doxazosin Mesylate",
+    "u": "/drugs/doxazosin-mesylate/",
+    "l": "L5",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Doxylamine Succinate",
+    "u": "/drugs/doxylamine-succinate/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Duloxetine Hydrochloride",
+    "u": "/drugs/duloxetine-hydrochloride/",
+    "l": "L5",
+    "i": "소아 양성 발작성 사경",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Econazole Nitrate",
+    "u": "/drugs/econazole-nitrate/",
+    "l": "L5",
+    "i": "외모근 감염성 질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Efonidipine Hydrochloride",
+    "u": "/drugs/efonidipine-hydrochloride/",
+    "l": "L5",
+    "i": "저산소증에 의한 폐고혈압",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 3
+   },
+   {
+    "t": "Enoxaparin Sodium",
+    "u": "/drugs/enoxaparin-sodium/",
+    "l": "L5",
+    "i": "상염색체 열성 단백질 C 결핍에 의한 혈전성향증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Ephedrine Hydrochloride",
+    "u": "/drugs/ephedrine-hydrochloride/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Epinastine Hydrochloride",
+    "u": "/drugs/epinastine-hydrochloride/",
+    "l": "L5",
+    "i": "주사비 결막염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Epirubicin Hydrochloride",
+    "u": "/drugs/epirubicin-hydrochloride/",
+    "l": "L5",
+    "i": "원발성 폐 림프종",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Eribulin Mesylate",
+    "u": "/drugs/eribulin-mesylate/",
+    "l": "L5",
+    "i": "상염색체 열성 가족성 지중해열",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Ertapenem Sodium",
+    "u": "/drugs/ertapenem-sodium/",
+    "l": "L5",
+    "i": "세균성 관절염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Esketamine Hydrochloride",
+    "u": "/drugs/esketamine-hydrochloride/",
+    "l": "L5",
+    "i": "광장공포증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Ethambutol Hydrochloride",
+    "u": "/drugs/ethambutol-hydrochloride/",
+    "l": "L5",
+    "i": "후두개염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Evogliptin Tartrate",
+    "u": "/drugs/evogliptin-tartrate/",
+    "l": "L5",
+    "i": "오프시모이형성이상증",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 5
+   },
+   {
+    "t": "Fenfluramine Hydrochloride",
+    "u": "/drugs/fenfluramine-hydrochloride/",
+    "l": "L5",
+    "i": "proximal 16p11.2 microdeletion syndrome",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Fenoterol Hydrobromide",
+    "u": "/drugs/fenoterol-hydrobromide/",
+    "l": "L5",
+    "i": "다계통 위축증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 8
+   },
+   {
+    "t": "Fexofenadine Hydrochloride",
+    "u": "/drugs/fexofenadine-hydrochloride/",
+    "l": "L5",
+    "i": "주사비 결막염",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Flavoxate Hydrochloride",
+    "u": "/drugs/flavoxate-hydrochloride/",
+    "l": "L5",
+    "i": "주의력결핍형",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Flecainide Acetate",
+    "u": "/drugs/flecainide-acetate/",
+    "l": "L5",
+    "i": "뇌졸중",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Formoterol Fumarate",
+    "u": "/drugs/formoterol-fumarate/",
+    "l": "L5",
+    "i": "호흡기 기형",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Fosfomycin Sodium",
+    "u": "/drugs/fosfomycin-sodium/",
+    "l": "L5",
+    "i": "자궁 염증성 질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Fosphenytoin Sodium",
+    "u": "/drugs/fosphenytoin-sodium/",
+    "l": "L5",
+    "i": "결막염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Gabexate Mesylate",
+    "u": "/drugs/gabexate-mesylate/",
+    "l": "L5",
+    "i": "글란츠만 혈소판무력증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 3
+   },
+   {
+    "t": "Galantamine Hydrobromide",
+    "u": "/drugs/galantamine-hydrobromide/",
+    "l": "L5",
+    "i": "심인성 운동장애",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Ganirelix Acetate",
+    "u": "/drugs/ganirelix-acetate/",
+    "l": "L5",
+    "i": "다모증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Gemifloxacin Mesylate",
+    "u": "/drugs/gemifloxacin-mesylate/",
+    "l": "L5",
+    "i": "고아밀라제혈증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 10
+   },
+   {
+    "t": "Goserelin Acetate",
+    "u": "/drugs/goserelin-acetate/",
+    "l": "L5",
+    "i": "무월경",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Heparin Sodium",
+    "u": "/drugs/heparin-sodium/",
+    "l": "L5",
+    "i": "상염색체 열성",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Homatropine Hydrobromide",
+    "u": "/drugs/homatropine-hydrobromide/",
+    "l": "L5",
+    "i": "마미총 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 4
+   },
+   {
+    "t": "Hydromorphone Hydrochloride",
+    "u": "/drugs/hydromorphone-hydrochloride/",
+    "l": "L5",
+    "i": "인두염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Hydroxyzine Hydrochloride",
+    "u": "/drugs/hydroxyzine-hydrochloride/",
+    "l": "L5",
+    "i": "주사비 결막염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Icatibant Acetate",
+    "u": "/drugs/icatibant-acetate/",
+    "l": "L5",
+    "i": "독성 세르핀 중합을 동반한 세르핀병증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Ifenprodil Tartrate",
+    "u": "/drugs/ifenprodil-tartrate/",
+    "l": "L5",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 6
+   },
+   {
+    "t": "Indacaterol Acetate",
+    "u": "/drugs/indacaterol-acetate/",
+    "l": "L5",
+    "i": "신성 항이뇨호르몬 부적절 분비 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Indacaterol Maleate",
+    "u": "/drugs/indacaterol-maleate/",
+    "l": "L5",
+    "i": "신성 항이뇨호르몬 부적절 분비 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Irinotecan Hydrochloride",
+    "u": "/drugs/irinotecan-hydrochloride/",
+    "l": "L5",
+    "i": "여성 유방암",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Ivabradine Hydrochloride",
+    "u": "/drugs/ivabradine-hydrochloride/",
+    "l": "L5",
+    "i": "다모증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "L-Lysine Acetate",
+    "u": "/drugs/l-lysine-acetate/",
+    "l": "L5",
+    "i": "위마비",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 3
+   },
+   {
+    "t": "L-Lysine Hydrochloride",
+    "u": "/drugs/l-lysine-hydrochloride/",
+    "l": "L5",
+    "i": "위마비",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 3
+   },
+   {
+    "t": "Labetalol Hydrochloride",
+    "u": "/drugs/labetalol-hydrochloride/",
+    "l": "L5",
+    "i": "악성 고혈압성 신질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Levocetirizine Hydrochloride",
+    "u": "/drugs/levocetirizine-hydrochloride/",
+    "l": "L5",
+    "i": "류마티스 관절염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Lincomycin Hydrochloride",
+    "u": "/drugs/lincomycin-hydrochloride/",
+    "l": "L5",
+    "i": "고아밀라제혈증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
    },
    {
@@ -7392,6 +8481,611 @@
     "x": 0
    },
    {
+    "t": "Lobeglitazone Sulfate",
+    "u": "/drugs/lobeglitazone-sulfate/",
+    "l": "L5",
+    "i": "고전적 강직인간증후군",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Lomefloxacin Hydrochloride",
+    "u": "/drugs/lomefloxacin-hydrochloride/",
+    "l": "L5",
+    "i": "후두기관염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 10
+   },
+   {
+    "t": "Loperamide Hydrochloride",
+    "u": "/drugs/loperamide-hydrochloride/",
+    "l": "L5",
+    "i": "급성 전염성 결막염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Loxoprofen Sodium",
+    "u": "/drugs/loxoprofen-sodium/",
+    "l": "L5",
+    "i": "콜로보마성 소안구증-근위지단 이형성 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 2
+   },
+   {
+    "t": "Lurasidone Hydrochloride",
+    "u": "/drugs/lurasidone-hydrochloride/",
+    "l": "L5",
+    "i": "망막 이영양증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Manidipine Hydrochloride",
+    "u": "/drugs/manidipine-hydrochloride/",
+    "l": "L5",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Memantine Hydrochloride",
+    "u": "/drugs/memantine-hydrochloride/",
+    "l": "L5",
+    "i": "폐고혈압",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Mepivacaine Hydrochloride",
+    "u": "/drugs/mepivacaine-hydrochloride/",
+    "l": "L5",
+    "i": "위십이지장염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Metformin Hydrochloride",
+    "u": "/drugs/metformin-hydrochloride/",
+    "l": "L5",
+    "i": "국소 강직 사지 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Methylergometrine Maleate",
+    "u": "/drugs/methylergometrine-maleate/",
+    "l": "L5",
+    "i": "다모증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Methylphenidate Hydrochloride",
+    "u": "/drugs/methylphenidate-hydrochloride/",
+    "l": "L5",
+    "i": "안면지간생식기 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Metoprolol Succinate",
+    "u": "/drugs/metoprolol-succinate/",
+    "l": "L5",
+    "i": "악성 고혈압성 신질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Metoprolol Tartrate",
+    "u": "/drugs/metoprolol-tartrate/",
+    "l": "L5",
+    "i": "악성 고혈압성 신질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Mexiletine Hydrochloride",
+    "u": "/drugs/mexiletine-hydrochloride/",
+    "l": "L5",
+    "i": "다모증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Miconazole Nitrate",
+    "u": "/drugs/miconazole-nitrate/",
+    "l": "L5",
+    "i": "여드름",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Midodrine Hydrochloride",
+    "u": "/drugs/midodrine-hydrochloride/",
+    "l": "L5",
+    "i": "변이형 프로테아제 민감성 프리오노패시",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Minocycline Hydrochloride",
+    "u": "/drugs/minocycline-hydrochloride/",
+    "l": "L5",
+    "i": "점상 상피성 각결막염",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Mitoxantrone Hydrochloride",
+    "u": "/drugs/mitoxantrone-hydrochloride/",
+    "l": "L5",
+    "i": "상기도소화관 종양",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Mosapride Citrate",
+    "u": "/drugs/mosapride-citrate/",
+    "l": "L5",
+    "i": "불면증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Naftifine Hydrochloride",
+    "u": "/drugs/naftifine-hydrochloride/",
+    "l": "L5",
+    "i": "외부 털줄기 감염증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Naphazoline Hydrochloride",
+    "u": "/drugs/naphazoline-hydrochloride/",
+    "l": "L5",
+    "i": "단순 두피 모발감소증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Naratriptan Hydrochloride",
+    "u": "/drugs/naratriptan-hydrochloride/",
+    "l": "L5",
+    "i": "위축성 벌레 모양 피부",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Nebivolol Hydrochloride",
+    "u": "/drugs/nebivolol-hydrochloride/",
+    "l": "L5",
+    "i": "악성 고혈압성 신질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Neltenexine Monohydrate",
+    "u": "/drugs/neltenexine-monohydrate/",
+    "l": "L5",
+    "i": "폐쇄성 폐질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 10
+   },
+   {
+    "t": "Nicardipine Hydrochloride",
+    "u": "/drugs/nicardipine-hydrochloride/",
+    "l": "L5",
+    "i": "불분명한 다인성 기전의 폐고혈압",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Octreotide Acetate",
+    "u": "/drugs/octreotide-acetate/",
+    "l": "L5",
+    "i": "외음부 역전 모낭각화증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Olopatadine Hydrochloride",
+    "u": "/drugs/olopatadine-hydrochloride/",
+    "l": "L5",
+    "i": "주사비 결막염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Orphenadrine Citrate",
+    "u": "/drugs/orphenadrine-citrate/",
+    "l": "L5",
+    "i": "망막 이영양증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Orphenadrine Hydrochloride",
+    "u": "/drugs/orphenadrine-hydrochloride/",
+    "l": "L5",
+    "i": "망막 이영양증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Oxymetazoline Hydrochloride",
+    "u": "/drugs/oxymetazoline-hydrochloride/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Palonosetron Hydrochloride",
+    "u": "/drugs/palonosetron-hydrochloride/",
+    "l": "L5",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Pentosan Polysulfate Sodium",
+    "u": "/drugs/pentosan-polysulfate-sodium/",
+    "l": "L5",
+    "i": "혈소판 분비 장애",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 3
+   },
+   {
+    "t": "Pentoxyverine Citrate",
+    "u": "/drugs/pentoxyverine-citrate/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Phendimetrazine Tartrate",
+    "u": "/drugs/phendimetrazine-tartrate/",
+    "l": "L5",
+    "i": "proximal 16p11.2 microdeletion syndrome",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 4
+   },
+   {
+    "t": "Pheniramine Maleate",
+    "u": "/drugs/pheniramine-maleate/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Phentermine Hydrochloride",
+    "u": "/drugs/phentermine-hydrochloride/",
+    "l": "L5",
+    "i": "비타민 과다증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Phenylephrine Hydrochloride",
+    "u": "/drugs/phenylephrine-hydrochloride/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Pinaverium Bromide",
+    "u": "/drugs/pinaverium-bromide/",
+    "l": "L5",
+    "i": "benign prostatic hyperplasia (disease)",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Pioglitazone Hydrochloride",
+    "u": "/drugs/pioglitazone-hydrochloride/",
+    "l": "L5",
+    "i": "옵시스모이형성증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Piperacillin Sodium",
+    "u": "/drugs/piperacillin-sodium/",
+    "l": "L5",
+    "i": "류마티스 관절염",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Polymyxin B Sulfate",
+    "u": "/drugs/polymyxin-b-sulfate/",
+    "l": "L5",
+    "i": "기관지염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Ponatinib Hydrochloride",
+    "u": "/drugs/ponatinib-hydrochloride/",
+    "l": "L5",
+    "i": "섬유종증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Pravastatin Sodium",
+    "u": "/drugs/pravastatin-sodium/",
+    "l": "L5",
+    "i": "HIV 감염증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Pridinol Mesylate",
+    "u": "/drugs/pridinol-mesylate/",
+    "l": "L5",
+    "i": "불면증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Primaquine Phosphate",
+    "u": "/drugs/primaquine-phosphate/",
+    "l": "L5",
+    "i": "파리유충증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Procaine Hydrochloride",
+    "u": "/drugs/procaine-hydrochloride/",
+    "l": "L5",
+    "i": "메트헤모글로빈혈증",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Propafenone Hydrochloride",
+    "u": "/drugs/propafenone-hydrochloride/",
+    "l": "L5",
+    "i": "조증 양극성 정동장애",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Propranolol Hydrochloride",
+    "u": "/drugs/propranolol-hydrochloride/",
+    "l": "L5",
+    "i": "타테야마형",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Pseudoephedrine Hydrochloride",
+    "u": "/drugs/pseudoephedrine-hydrochloride/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Pyridostigmine Bromide",
+    "u": "/drugs/pyridostigmine-bromide/",
+    "l": "L5",
+    "i": "말초신경계 자가면역질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Quetiapine Fumarate",
+    "u": "/drugs/quetiapine-fumarate/",
+    "l": "L5",
+    "i": "망막 이영양증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Raloxifene Hydrochloride",
+    "u": "/drugs/raloxifene-hydrochloride/",
+    "l": "L5",
+    "i": "duodenal ulcer (disease)",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Raloxifene Hydrochloride Monohydrate",
+    "u": "/drugs/raloxifene-hydrochloride-monohydrate/",
+    "l": "L5",
+    "i": "duodenal ulcer (disease)",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Ramosetron Hydrochloride",
+    "u": "/drugs/ramosetron-hydrochloride/",
+    "l": "L5",
+    "i": "불면증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Ranitidine Hydrochloride",
+    "u": "/drugs/ranitidine-hydrochloride/",
+    "l": "L5",
+    "i": "소화성 궤양 천공",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Ranolazine",
     "u": "/drugs/ranolazine/",
     "l": "L5",
@@ -7400,6 +9094,314 @@
     "lv": 0,
     "r": 3,
     "rs": "삭제: “3건 모두 한국메나리니(주)의 유효한 단일 성분 허가입니다”",
+    "x": 0
+   },
+   {
+    "t": "Rasagiline Mesylate",
+    "u": "/drugs/rasagiline-mesylate/",
+    "l": "L5",
+    "i": "PLA2G6-associated neurodegeneration",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Remimazolam Besylate",
+    "u": "/drugs/remimazolam-besylate/",
+    "l": "L5",
+    "i": "불면증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Ribociclib Succinate",
+    "u": "/drugs/ribociclib-succinate/",
+    "l": "L5",
+    "i": "골수성 백혈병",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Ribostamycin Sulfate",
+    "u": "/drugs/ribostamycin-sulfate/",
+    "l": "L5",
+    "i": "기관지염",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 1
+   },
+   {
+    "t": "Rilpivirine Hydrochloride",
+    "u": "/drugs/rilpivirine-hydrochloride/",
+    "l": "L5",
+    "i": "고양이 후천성 면역결핍 증후군",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Sarpogrelate Hydrochloride",
+    "u": "/drugs/sarpogrelate-hydrochloride/",
+    "l": "L5",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 3
+   },
+   {
+    "t": "Selegiline Hydrochloride",
+    "u": "/drugs/selegiline-hydrochloride/",
+    "l": "L5",
+    "i": "소뇌 저형성 및 관절구축을 동반한 실비안 주위 다소뇌회증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Sertaconazole Nitrate",
+    "u": "/drugs/sertaconazole-nitrate/",
+    "l": "L5",
+    "i": "외모근성 감염병",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 2
+   },
+   {
+    "t": "Sertraline Hydrochloride",
+    "u": "/drugs/sertraline-hydrochloride/",
+    "l": "L5",
+    "i": "분열성 인격장애",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Sotalol Hydrochloride",
+    "u": "/drugs/sotalol-hydrochloride/",
+    "l": "L5",
+    "i": "sick sinus syndrome 2, autosomal dominant",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Sulbactam Sodium",
+    "u": "/drugs/sulbactam-sodium/",
+    "l": "L5",
+    "i": "세균성 관절염",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 1
+   },
+   {
+    "t": "Tamsulosin Hydrochloride",
+    "u": "/drugs/tamsulosin-hydrochloride/",
+    "l": "L5",
+    "i": "앰브라스형 범발성 선천성 다모증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Tapentadol Hydrochloride",
+    "u": "/drugs/tapentadol-hydrochloride/",
+    "l": "L5",
+    "i": "편두통",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Terazosin Hydrochloride",
+    "u": "/drugs/terazosin-hydrochloride/",
+    "l": "L5",
+    "i": "두피 단순 모발감소증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Tetracycline Hydrochloride",
+    "u": "/drugs/tetracycline-hydrochloride/",
+    "l": "L5",
+    "i": "점상 상피성 각결막염",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Thiamine Hydrochloride",
+    "u": "/drugs/thiamine-hydrochloride/",
+    "l": "L5",
+    "i": "갑상선 호르몬 수용체 베타 돌연변이에 의한 갑상선 호르몬 저항성",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Thiamine Nitrate",
+    "u": "/drugs/thiamine-nitrate/",
+    "l": "L5",
+    "i": "갑상선호르몬 수용체 베타 변이로 인한 갑상선호르몬 저항성",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Tiletamine Hydrochloride",
+    "u": "/drugs/tiletamine-hydrochloride/",
+    "l": "L5",
+    "i": "불면증",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 1
+   },
+   {
+    "t": "Triprolidine Hydrochloride",
+    "u": "/drugs/triprolidine-hydrochloride/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Vancomycin Hydrochloride",
+    "u": "/drugs/vancomycin-hydrochloride/",
+    "l": "L5",
+    "i": "미만성 피부경화증",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Verapamil Hydrochloride",
+    "u": "/drugs/verapamil-hydrochloride/",
+    "l": "L5",
+    "i": "obsolete bundle branch block",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Vinblastine Sulfate",
+    "u": "/drugs/vinblastine-sulfate/",
+    "l": "L5",
+    "i": "rhabdomyosarcoma (disease)",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Vincristine Sulfate",
+    "u": "/drugs/vincristine-sulfate/",
+    "l": "L5",
+    "i": "척추 이상 및 가변적 내분비·T세포 기능 이상",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Vonoprazan Fumarate",
+    "u": "/drugs/vonoprazan-fumarate/",
+    "l": "L5",
+    "i": "소화성 궤양 천공",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 8
+   },
+   {
+    "t": "Vortioxetine Hydrobromide",
+    "u": "/drugs/vortioxetine-hydrobromide/",
+    "l": "L5",
+    "i": "신경증성 장애",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Warfarin Sodium",
+    "u": "/drugs/warfarin-sodium/",
+    "l": "L5",
+    "i": "heparin cofactor 2 deficiency",
+    "lt": null,
+    "lv": null,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Xylometazoline Hydrochloride",
+    "u": "/drugs/xylometazoline-hydrochloride/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
+    "x": 0
+   },
+   {
+    "t": "Zolpidem Tartrate",
+    "u": "/drugs/zolpidem-tartrate/",
+    "l": "L5",
+    "i": "영아 양성 발작성 사경",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
    }
   ],
@@ -7419,7 +9421,7 @@
   ],
   "cross": {
    "median_share": 79.5,
-   "unique_drugs": 17
+   "unique_drugs": 45
   },
   "meta": {
    "template": "이 사이트(대한민국)의 근거 수준 L5 의약품 {n}개(예: {ex}). 의약품별 주요 예측 적응증, 의약품 허가 품목 수, 검토 기록을 보여 줍니다.",

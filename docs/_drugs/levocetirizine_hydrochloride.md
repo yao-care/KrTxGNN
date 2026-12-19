@@ -1,0 +1,124 @@
+---
+layout: default
+title: Levocetirizine Hydrochloride
+parent: 모델 예측만 (L5)
+nav_order: 566
+evidence_level: L5
+indication_count: 3
+drugbank_id: DB06282
+monitor_inn: "Levocetirizine"
+predicted_indications: ["rheumatoid arthritis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
+last_modified_at: 2026-12-19
+description: "Levocetirizine Hydrochloride: 예측 신규 적응증 류마티스 관절염 (rheumatoid arthritis) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Levocetirizine Hydrochloride
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **3** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Levocetirizine Hydrochloride: 류마티스 관절염 (rheumatoid arthritis)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Levocetirizine은 선택적 히스타민 H1 수용체 길항제(역작용제)로 분류되는 약물입니다.
+TxGNN 모델은 **류마티스 관절염(rheumatoid arthritis)**에 효과가 있을 수 있다고 예측하지만, 현재 이를 직접 뒷받침하는 **임상시험은 0건**, **문헌도 0편**입니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200805290/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200804288/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202302726/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201800071/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200805288/EE);  |
+| 예측 신규 적응증 | 류마티스 관절염 (rheumatoid arthritis) |
+| TxGNN 예측 점수 | 0.9973 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | ✓ 시판 중 |
+| 허가증 수 | 20건 이상 (목록이 일부만 제시되었을 수 있음) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+Levocetirizine은 히스타민 H1 수용체를 선택적으로 차단하는 약물입니다. 류마티스 관절염의 활막에는 히스타민이 존재하며, 혈관 투과성 증가와 염증 신호 전달에 관여할 가능성이 있어 기전상 개연성은 있으나 그 연결은 약합니다.
+
+다만 H1 수용체 차단이 류마티스 관절염의 질병 활성을 바꾼다는 대조 연구 근거는 없습니다. 미국 FDA가 승인한 Levocetirizine Hydrochloride 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “레보세티리진은 세티리진의 활성 거울상이성질체로서 항히스타민제이며, 그 주된 효과는 H 1 수용체의 선택적 억제를 통해 매개된다. 레보세티리진의 항히스타민 활성은 다양한 동물 및 인간 모델에서 입증되었다.” 영어 원문: "Levocetirizine, the active enantiomer of cetirizine, is an antihistamine; its principal effects are mediated via selective inhibition of H 1 receptors. The antihistaminic activity of levocetirizine has been documented in a variety of animal and human models." ([DailyMed: Xyzal (levocetirizine dihydrochloride) prescribing information, Chattem, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1673f7ff-0c7c-4403-86cf-c05eb1475222), 버전 2025-07-22; 확인일 2026-12-19). 높은 TxGNN 점수(0.9973)는 계산 모델의 예측일 뿐이며, 임상시험이나 문헌으로 확인된 것이 아닙니다.
+
+## 임상시험 근거
+
+현재 관련 임상시험 등록이 없습니다.
+
+## 문헌 근거
+
+현재 관련 문헌이 없습니다.
+
+## 한국 시판 정보
+
+아래는 이 보고서용으로 정리된 허가 목록 중 주요 5건이며, 전체 목록은 일부만 제시된 것일 수 있습니다. 허가 적응증 텍스트는 허가사항 문서 링크로만 제공되어 있어 본문을 요약하지 않았습니다.
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 200607549 | 씨잘액(레보세티리진염산염) | 갈색 유리병에 든 무색 투명한 용액 | 한국유씨비제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200607549/EE) | 유효 |
+| 200713032 | 자알린정5밀리그램(레보세티리진염산염) | 흰색 또는 연한황색의 타원형 필름코팅정제 | 에이치케이이노엔(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200713032/EE) | 유효 |
+| 200803201 | 알러잘정(레보세티리진염산염) | 흰색 또는 미황색의 타원형 필름코팅정제 | (주)서울제약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200803201/EE) | 유효 |
+| 200804288 | 레티리진정(레보세티리진염산염) | 흰색 또는 미황색의 타원형 필름코팅정 | 동화약품(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200804288/EE) | 유효 |
+| 200805063 | 세노바엘정(레보세티리진염산염) | 백색 또는 미황색의 타원형 필름코팅정 | 일동제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200805063/EE) | 유효 |
+
+위 표는 허가 최소 20건 중 5건입니다.
+
+<!-- licenses:end -->
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+류마티스 관절염에 대한 예측은 모델 점수에만 의존하며, 이를 직접 연구한 임상시험이나 문헌이 없어 근거 수준이 L5입니다. 기전상 연결도 약하여 현 단계에서 진행을 권장하기 어렵습니다.
+
+**진행하려면 필요한 것:**
+- 류마티스 관절염에서 H1 수용체 차단의 효과를 직접 평가한 전임상 또는 임상 연구
+- 상세한 약물 작용 기전(MOA) 데이터 확보
+- 허가사항(경고, 금기, 약물 상호작용) 확인 및 안전성 검토
+- 기존 허가 적응증과 신규 적응증 간의 연관성 및 투여 경로 적합성 평가
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Xyzal (levocetirizine dihydrochloride) prescribing information, Chattem, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1673f7ff-0c7c-4403-86cf-c05eb1475222) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

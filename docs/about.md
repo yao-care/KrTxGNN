@@ -36,7 +36,7 @@ AI로 약물재창출 근거 검증을 가속화합니다 — 예측부터 근�
 
 {% if site.data.local_facts.recent_reviews.size > 0 %}검토 기록의 최근 정정: {% for r in site.data.local_facts.recent_reviews limit: 8 %}[{{ r.t }}]({{ r.u | relative_url }}) ({{ r.d }}): {{ r.s }}{% unless forloop.last %}; {% endunless %}{% endfor %}{% endif %}
 
-같은 의약품에 대해 다른 TxGNN 사이트에 없는 예측의 예: [Propacetamol]({{ '/drugs/propacetamol/' | relative_url }}) → migraine disorder, [Pranlukast]({{ '/drugs/pranlukast/' | relative_url }}) → bronchitis, [Alpha-Tocopherol]({{ '/drugs/alpha-tocopherol/' | relative_url }}) → 약물 유발 골다공증, [Anagliptin]({{ '/drugs/anagliptin/' | relative_url }}) → opsismodysplasia, [Arformoterol Tartrate]({{ '/drugs/arformoterol-tartrate/' | relative_url }}) → 과투명 폐, [Cefamandole Nafate]({{ '/drugs/cefamandole-nafate/' | relative_url }}) → 혈색소병증, [Clevudine]({{ '/drugs/clevudine/' | relative_url }}) → 만성 C형 간염 바이러스 감염, [Cyclofenil]({{ '/drugs/cyclofenil/' | relative_url }}) → 프린츠메탈 협심증.
+같은 의약품에 대해 다른 TxGNN 사이트에 없는 예측의 예: [Propacetamol]({{ '/drugs/propacetamol/' | relative_url }}) → migraine disorder, [Pranlukast]({{ '/drugs/pranlukast/' | relative_url }}) → bronchitis, [Alpha-Tocopherol]({{ '/drugs/alpha-tocopherol/' | relative_url }}) → 약물 유발 골다공증, [Anagliptin]({{ '/drugs/anagliptin/' | relative_url }}) → opsismodysplasia, [Arformoterol Tartrate]({{ '/drugs/arformoterol-tartrate/' | relative_url }}) → 과투명 폐, [Camostat Mesylate]({{ '/drugs/camostat-mesylate/' | relative_url }}) → 무산증, [Cefamandole Nafate]({{ '/drugs/cefamandole-nafate/' | relative_url }}) → 혈색소병증, [Cefmetazole Sodium]({{ '/drugs/cefmetazole-sodium/' | relative_url }}) → 다클론성 과점도 증후군.
 
 <!-- local-facts:end -->
 

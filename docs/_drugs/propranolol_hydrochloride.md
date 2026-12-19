@@ -1,0 +1,111 @@
+---
+layout: default
+title: Propranolol Hydrochloride
+parent: 모델 예측만 (L5)
+nav_order: 786
+evidence_level: L5
+indication_count: 4
+drugbank_id: DB00571
+monitor_inn: "Propranolol"
+predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
+last_modified_at: 2026-12-19
+description: "Propranolol Hydrochloride: 예측 신규 적응증 먼 쪽 근병증, 타테야마형 (distal myopathy, Tateyama type) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Propranolol Hydrochloride
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **4** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Propranolol Hydrochloride: 먼 쪽 근병증, 타테야마형 (distal myopathy, Tateyama type)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Propranolol hydrochloride는 비선택적 베타 아드레날린 차단제 계열의 약물입니다.
+TxGNN 모델은 **먼 쪽 근병증, 타테야마형(distal myopathy, Tateyama type)**에 효과가 있을 수 있다고 예측하지만, 현재 이를 직접 뒷받침하는 **임상시험은 0건, 문헌도 0편**입니다. 따라서 이 예측은 모델 계산 결과에 그칩니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197400040/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197600046/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/198100091/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201506664/EE) |
+| 예측 신규 적응증 | 먼 쪽 근병증, 타테야마형 (distal myopathy, Tateyama type) |
+| TxGNN 예측 점수 | 0.9940 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 4건 (모두 단일 성분 제제, 유효) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+미국 FDA가 승인한 Propranolol Hydrochloride 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “프로프라놀롤의 항고혈압 효과의 기전은 확립되지 않았다. 항고혈압 작용에 기여하는 것으로 관여할 수 있는 요인으로는 심박출량 감소, 신장에 의한 레닌 분비 억제, 뇌의 혈관운동중추로부터의 긴장성 교감신경 유출 감소가 있다.” 영어 원문: "The mechanism of the antihypertensive effect of propranolol has not been established. Among the factors that may be involved in contributing to the antihypertensive action include: decreased cardiac output, inhibition of renin release by the kidneys, and diminution of tonic sympathetic nerve outflow from vasomotor centers in the brain." ([DailyMed: Propranolol Hydrochloride Er (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5415904b-90da-48e8-9f9e-f86749aa129c), 버전 2026-08-27; 확인일 2026-12-19). 알려진 정보에 따르면 propranolol은 비선택적 베타 아드레날린 차단제로 분류됩니다. 그러나 이 약의 작용이 타테야마형 먼 쪽 근병증의 병태생리와 어떻게 연결되는지는 제공된 데이터로 확인되지 않습니다.
+
+TxGNN 점수는 0.9940으로 높지만 이는 계산상의 예측일 뿐입니다. 이 희귀 근병증에 대해 베타 차단이 근육 병리를 교정할 수 있다는 합리적 근거는 아직 제시되지 않았습니다. 기전 수준의 추론도 근거로 삼을 만한 데이터가 없어 현 단계에서는 가설로도 뒷받침하기 어렵습니다.
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 197400040 | 인데놀정10mg(프로프라놀롤염산염) | 백색의 정제 | 동광제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197400040/EE) | 유효 |
+| 197600046 | 인데놀정40mg(프로프라놀롤염산염) | 백색의 정제 | 동광제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197600046/EE) | 유효 |
+| 198100091 | 테프라정40밀리그램(프로프라놀롤염산염) | 흰색의 원형 정제 | 한올바이오파마(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/198100091/EE) | 유효 |
+| 201506664 | 헤만지올액(프로프라놀롤염산염) | 갈색병에 든 무색 내지 미황색의 과일향이 나는 투명한 액제 | 한미약품(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201506664/EE) | 유효 |
+
+<!-- licenses:end -->
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+예측 점수는 높지만 관련 임상시험과 문헌이 없고, 기전적 연결 고리도 확인되지 않아 근거 수준이 L5에 머뭅니다. 현재로서는 개발을 진행할 근거가 부족합니다.
+
+**진행하려면 필요한 것:**
+- 허가사항(경고, 금기)에 대한 확인: 허가 문서를 내려받아 분석
+- 작용 기전(MOA) 데이터 확보 (DrugBank 조회 등)
+- 타테야마형 먼 쪽 근병증과 베타 아드레날린 신호 사이의 기전적 연관성에 대한 전임상 근거
+- 이 질환을 직접 다룬 임상시험 또는 문헌 검색 및 확인
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Propranolol Hydrochloride Er (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5415904b-90da-48e8-9f9e-f86749aa129c) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

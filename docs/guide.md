@@ -26,7 +26,7 @@ description: "KrTxGNN 사용 안내: 의약품 검색 방법, 근거 등급 읽�
 
 {% if site.data.local_facts.recent_reviews.size > 0 %}검토 기록의 최근 정정: {% for r in site.data.local_facts.recent_reviews limit: 8 offset: 8 %}[{{ r.t }}]({{ r.u | relative_url }}) ({{ r.d }}): {{ r.s }}{% unless forloop.last %}; {% endunless %}{% endfor %}{% endif %}
 
-같은 의약품에 대해 다른 TxGNN 사이트에 없는 예측의 예: [Ethyl Loflazepate]({{ '/drugs/ethyl-loflazepate/' | relative_url }}) → insomnia (disease), [Ginseng]({{ '/drugs/ginseng/' | relative_url }}) → tetanic cataract, [Hydrocortisone Probutate]({{ '/drugs/hydrocortisone-probutate/' | relative_url }}) → iris disease, [Magnesium Lactate]({{ '/drugs/magnesium-lactate/' | relative_url }}) → 무통성 전신 비만세포증, [Oxiracetam]({{ '/drugs/oxiracetam/' | relative_url }}) → insomnia (disease), [Pegteograstim]({{ '/drugs/pegteograstim/' | relative_url }}) → interventricular septum aneurysm.
+같은 의약품에 대해 다른 TxGNN 사이트에 없는 예측의 예: [Cefotiam Hydrochloride]({{ '/drugs/cefotiam-hydrochloride/' | relative_url }}) → 류마티스 관절염, [Ceftizoxime Sodium]({{ '/drugs/ceftizoxime-sodium/' | relative_url }}) → 우레아플라스마 요도염, [Cimetropium Bromide]({{ '/drugs/cimetropium-bromide/' | relative_url }}) → enterocolitis (disease), [Clevudine]({{ '/drugs/clevudine/' | relative_url }}) → 만성 C형 간염 바이러스 감염, [Clidinium Bromide]({{ '/drugs/clidinium-bromide/' | relative_url }}) → 마미총 증후군, [Cyclofenil]({{ '/drugs/cyclofenil/' | relative_url }}) → 프린츠메탈 협심증.
 
 <!-- local-facts:end -->
 

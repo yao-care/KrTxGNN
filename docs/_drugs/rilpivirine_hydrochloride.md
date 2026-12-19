@@ -1,0 +1,121 @@
+---
+layout: default
+title: Rilpivirine Hydrochloride
+parent: 모델 예측만 (L5)
+nav_order: 821
+evidence_level: L5
+indication_count: 3
+drugbank_id: DB08864
+monitor_inn: "Rilpivirine"
+predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
+last_modified_at: 2026-12-19
+description: "Rilpivirine Hydrochloride: 예측 신규 적응증 고양이 후천성 면역결핍 증후군 (feline acquired immunodeficiency syndrome) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Rilpivirine Hydrochloride
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **3** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Rilpivirine Hydrochloride: 고양이 후천성 면역결핍 증후군 (feline acquired immunodeficiency syndrome)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Rilpivirine Hydrochloride는 HIV-1 역전사효소를 억제하는 비핵산 역전사효소 억제제(NNRTI) 계열 항바이러스제입니다.
+TxGNN 모델은 **고양이 후천성 면역결핍 증후군(feline acquired immunodeficiency syndrome)**에 효과가 있을 수 있다고 예측하지만, 현재 임상시험은 **0건**이며 직접 관련된 문헌은 **1편**(시험관 내 생화학·구조 비교 연구)뿐입니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201200677/EE) |
+| 예측 신규 적응증 | 고양이 후천성 면역결핍 증후군 (feline acquired immunodeficiency syndrome) |
+| TxGNN 예측 점수 | 0.9997 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 1건 (단일제) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+미국 FDA가 승인한 Rilpivirine Hydrochloride 처방 정보(Prescribing Information)의 “Mechanism of Action” 및 “Microbiology” 항목에 따르면(비공식 번역): “릴피비린은 항바이러스제이다. […] 릴피비린은 제1형 인간 면역결핍 바이러스(HIV-1)의 디아릴피리미딘계 비뉴클레오시드 역전사효소 억제제(NNRTI)로서, HIV-1 역전사효소(RT)를 비경쟁적으로 저해함으로써 HIV-1 복제를 억제한다. 릴피비린은 인간 세포의 DNA 중합효소 α, β 및 γ를 억제하지 않는다.” 영어 원문: "Rilpivirine is an antiviral drug. […] Rilpivirine is a diarylpyrimidine non-nucleoside reverse transcriptase inhibitor (NNRTI) of human immunodeficiency virus type 1 (HIV-1) and inhibits HIV-1 replication by non-competitive inhibition of HIV-1 reverse transcriptase (RT). Rilpivirine does not inhibit the human cellular DNA polymerases α, β and γ." ([DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6), 버전 2025-08-28; 확인일 2026-12-19). 알려진 정보에 따르면 Rilpivirine은 HIV-1 역전사효소에 비경쟁적(allosteric)으로 결합해 효소 활성을 억제하는 NNRTI입니다. 고양이 면역결핍 바이러스(FIV)도 증식에 역전사효소를 사용하므로, 기전상 같은 표적 계열이라는 점에서 예측의 근거를 찾을 수 있습니다.
+
+다만 FIV 역전사효소는 HIV-1 역전사효소와 구조가 달라, NNRTI 계열이 일반적으로 FIV에는 효과가 약하거나 거의 없는 것으로 알려져 있습니다. 확인된 문헌 1편(2023년)은 HIV와 FIV의 역전사효소에 대한 NNRTI의 결합을 생화학적·구조적으로 비교한 연구로, 감염된 고양이에서의 효능을 입증한 것이 아닙니다. 따라서 이 근거는 간접적인 기전 근거에 해당합니다.
+
+또한 TxGNN 점수(0.9997)는 모델 내 HIV 관련 항목과의 근접성을 반영한 예측값일 뿐입니다. 이 적응증은 수의학 영역이어서 사람 대상 약물 재창출의 범위에서도 벗어납니다.
+
+## 임상시험 근거
+
+현재 관련 임상시험 등록이 없습니다.
+
+## 문헌 근거
+
+| PMID | 연도 | 유형 | 저널 | 주요 발견 |
+|------|-----|------|------|---------|
+| [38031646](https://pubmed.ncbi.nlm.nih.gov/38031646/) | 2023 | 생화학·구조 시험관 내 연구 | Journal of Veterinary Science | Nevirapine, efavirenz, rilpivirine을 대상으로 FIV와 HIV 역전사효소에 대한 NNRTI의 효과를 비교하여 FIV 감염 치료 가능성을 탐색 |
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 201200677 | 에듀란트정25밀리그램(릴피비린염산염) | 백색 내지 미백색의 볼록한 원형정제 | (주)한국얀센 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201200677/EE) | 유효 |
+
+<!-- licenses:end -->
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+고양이 후천성 면역결핍 증후군에 대한 근거는 시험관 내 생화학·구조 비교 연구 1편뿐이며, 실제 감염 고양이에서의 효능을 보여주는 자료가 없습니다. 이 연구가 FIV 자체를 다루고 있어 근거 수준은 L4이지만, FIV 역전사효소에 대한 NNRTI의 활성이 일반적으로 약하다는 점과 수의학 영역이라는 점 때문에 보류를 권장합니다.
+
+**진행하려면 필요한 것:**
+- FIV 역전사효소에 대한 rilpivirine의 억제 활성을 확인하는 추가 시험관 내 결과 및 논문 전문 검토
+- 감염 고양이를 대상으로 한 전임상 효능·안전성 자료
+- 상세한 약물 작용 기전(MOA) 데이터
+- 허가사항(경고, 금기)을 포함한 안전성 정보 확보
+- 수의학 적용 여부에 대한 범위 결정
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

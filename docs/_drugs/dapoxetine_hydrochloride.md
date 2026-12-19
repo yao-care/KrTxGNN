@@ -1,0 +1,115 @@
+---
+layout: default
+title: Dapoxetine Hydrochloride
+parent: 모델 예측만 (L5)
+nav_order: 287
+evidence_level: L5
+indication_count: 3
+drugbank_id: DB04884
+monitor_inn: "Dapoxetine"
+predicted_indications: ["migraine disorder", "dysthymic disorder", "migraine with brainstem aura"]
+last_modified_at: 2026-12-19
+description: "Dapoxetine Hydrochloride: 예측 신규 적응증 편두통 (migraine disorder) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Dapoxetine Hydrochloride
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **3** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Dapoxetine Hydrochloride: 편두통 (migraine disorder)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Dapoxetine은 단시간 작용형 선택적 세로토닌 재흡수 억제제(SSRI)로, 한국에서 단일 성분 제제로 시판되고 있습니다.
+TxGNN 모델은 **편두통(migraine disorder)**에 효과가 있을 수 있다고 예측하며, 점수는 0.9934입니다.
+다만 이 질환을 직접 다룬 임상시험은 없고, 관련 문헌 2편도 SSRI 계열의 일반적 off-label 사용 또는 조기사정 치료를 다룬 것으로, 근거는 모델 예측 수준에 머뭅니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201600339/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200905962/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201507710/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201600340/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200905961/EE);  |
+| 예측 신규 적응증 | 편두통 (migraine disorder) |
+| TxGNN 예측 점수 | 0.9934 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 6건 (모두 단일 성분, 유효) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+Dapoxetine은 단시간 작용형 SSRI입니다. 편두통의 병태생리에는 세로토닌 조절 이상이 관여하는 것으로 알려져 있고, 일부 SSRI 및 기타 세로토닌계·항우울제가 편두통 예방 목적으로 off-label 사용된 적이 있습니다. 따라서 계열 수준의 기전적 근거는 어느 정도 있습니다.
+
+그러나 dapoxetine 자체의 편두통 효능을 보여주는 자료는 없습니다. 이번에 정리된 데이터에는 상세한 작용 기전 정보도 포함되어 있지 않습니다. 또한 dapoxetine은 빠른 흡수와 짧은 반감기를 갖도록 설계되어 필요 시 복용하는 약물입니다. 예방 치료에 필요한 지속적 노출과는 성격이 달라 외삽의 설득력이 약해집니다.
+
+TxGNN 점수 0.9934는 계산 모델의 예측일 뿐 임상적 근거가 아닙니다.
+
+## 임상시험 근거
+
+현재 관련 임상시험 등록이 없습니다.
+
+## 문헌 근거
+
+| PMID | 연도 | 유형 | 저널 | 주요 발견 |
+|------|-----|------|------|---------|
+| [33998993](https://pubmed.ncbi.nlm.nih.gov/33998993/) | 2022 | Review | Current Neuropharmacology | SSRI 계열의 off-label 사용 현황을 정리한 종설로, 편두통 등 다양한 적용을 다룸. dapoxetine 특이적 자료는 아님 |
+| [23504864](https://pubmed.ncbi.nlm.nih.gov/23504864/) | 2013 | 코호트/관찰연구 | Urologia | 조기사정 환자에서 dapoxetine 치료 순응도를 다룸. 편두통과는 무관 |
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 200905961 | 프릴리지정60밀리그램(다폭세틴염산염) | 회색의 원형 필름코팅정 | 한국메나리니(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200905961/EE) | 유효 |
+| 200905962 | 프릴리지정30밀리그램(다폭세틴염산염) | 회색의 원형 필름코팅정 | 한국메나리니(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200905962/EE) | 유효 |
+| 201507709 | 프레야지정30밀리그램(다폭세틴염산염) | 회색의 원형 필름코팅정 | 알리코제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201507709/EE) | 유효 |
+| 201507710 | 프레야지정60밀리그램(다폭세틴염산염) | 회색의 원형 필름코팅정 | 알리코제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201507710/EE) | 유효 |
+| 201600339 | 타폭센정60밀리그램(다폭세틴염산염) | 회색의 원형 필름코팅정 | 주식회사제뉴원사이언스 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201600339/EE) | 유효 |
+
+위 표는 허가 6건 중 5건입니다.
+
+<!-- licenses:end -->
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+편두통을 직접 연구한 임상시험이나 문헌이 없어 근거 수준은 L5이며, 계열 수준의 기전적 가능성 외에는 뒷받침이 없습니다. 짧은 반감기와 필요 시 복용 설계도 예방 치료와 맞지 않습니다.
+
+**진행하려면 필요한 것:**
+- dapoxetine의 편두통 대상 전임상 또는 임상 연구 자료
+- 상세한 작용 기전(MOA) 데이터
+- 허가사항(첨부문서)의 경고·금기 정보 확보
+- 예방 치료에 적합한 용량 및 노출 프로파일 검토
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

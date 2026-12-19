@@ -1,0 +1,119 @@
+---
+layout: default
+title: Loxoprofen Sodium
+parent: 모델 예측만 (L5)
+nav_order: 587
+evidence_level: L5
+indication_count: 2
+drugbank_id: DB09212
+monitor_inn: "Loxoprofen"
+predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
+last_modified_at: 2026-12-19
+description: "Loxoprofen Sodium: 예측 신규 적응증 콜로보마성 소안구증-근위지단 이형성 증후군 (colobomatous microphthalmia-rhizomelic dysplasia syndrome) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Loxoprofen Sodium
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **2** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Loxoprofen Sodium: 콜로보마성 소안구증-근위지단 이형성 증후군 (colobomatous microphthalmia-rhizomelic dysplasia syndrome)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Loxoprofen Sodium은 한국에서 단일 성분 제제로 다수 시판 중인 약물입니다.
+TxGNN 모델은 **콜로보마성 소안구증-근위지단 이형성 증후군(colobomatous microphthalmia-rhizomelic dysplasia syndrome)**에 효과가 있을 수 있다고 예측하지만, 이를 뒷받침하는 임상시험과 문헌은 **0건**입니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201906349/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200300064/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199801240/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201302680/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202000394/EE);  |
+| 예측 신규 적응증 | 콜로보마성 소안구증-근위지단 이형성 증후군 (colobomatous microphthalmia-rhizomelic dysplasia syndrome) |
+| TxGNN 예측 점수 | 0.9980 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 최소 20건 (목록은 일부일 수 있음) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+ChEMBL(EMBL-EBI)에 등록된 Loxoprofen Sodium의 작용 기전(비공식 번역): “사이클로옥시게나제 억제제”. 영어 원문: "Cyclooxygenase inhibitor" ([ChEMBL CHEMBL19299 (loxoprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL19299), CC BY-SA 3.0; 확인일 2026-12-19). 일반적으로 loxoprofen은 사이클로옥시게나제(COX)를 억제하는 비스테로이드 소염진통제로 알려져 있으나, 이번 데이터에서는 확인되지 않았습니다.
+
+예측된 질환은 안구 결손(콜로보마)을 동반한 소안구증과 근위지단 이형성을 특징으로 하는 희귀 선천성 발달 기형 증후군입니다. COX 억제가 이러한 발달 병리를 바꿀 수 있다는 기전적 근거는 확인되지 않습니다.
+
+TxGNN 점수가 높지만 이는 모델의 계산 결과일 뿐이며, 임상시험이나 문헌의 뒷받침이 없습니다. 따라서 기전상 타당성을 주장할 수 없습니다.
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 199300848 | 동화록소닌정(록소프로펜나트륨수화물) | 담홍색의 원형정제이다. | 동화약품(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199300848/EE) | 유효 |
+| 199700059 | 록스펜정(록소프로펜나트륨) | 흰색의 원형정제 | 신풍제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199700059/EE) | 유효 |
+| 199700557 | 레녹스정(록소프로펜나트륨수화물) | 담홍색의 원형정제 | 일동제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199700557/EE) | 유효 |
+| 199701414 | 록펜정(록소프로펜나트륨수화물) | 흰색의 원형 정제 | (주)메디카코리아 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199701414/EE) | 유효 |
+| 199702297 | 로부펜정(록소프로펜나트륨수화물) | 흰색의 원형정제 | 삼아제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199702297/EE) | 유효 |
+
+위 표는 허가 최소 20건 중 5건입니다.
+
+<!-- licenses:end -->
+
+허가증은 최소 20건이며 목록은 일부일 수 있습니다. 모두 단일 성분 제제이고 현재 유효합니다.
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+예측 점수는 매우 높지만 이를 뒷받침하는 임상시험과 문헌이 전혀 없고 기전적 연결고리도 확인되지 않았습니다. 근거 수준은 L5(모델 예측만 존재)입니다.
+
+**진행하려면 필요한 것:**
+- 허가사항(경고, 금기)에 대한 안전성 정보 확보
+- 약물의 작용 기전 데이터 확보
+- 해당 질환의 병리와 약물 기전을 연결하는 전임상 또는 기전 연구
+- 해당 질환을 직접 다룬 임상시험 또는 문헌 근거
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL19299 (loxoprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL19299) |
+| 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL19299 (loxoprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL19299) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

@@ -30,7 +30,7 @@ description: "KrTxGNN 공개 데이터 다운로드: FHIR 리소스, 예측 결�
 
 {% if site.data.local_facts.recent_reviews.size > 0 %}검토 기록의 최근 정정: {% for r in site.data.local_facts.recent_reviews limit: 8 offset: 16 %}[{{ r.t }}]({{ r.u | relative_url }}) ({{ r.d }}): {{ r.s }}{% unless forloop.last %}; {% endunless %}{% endfor %}{% endif %}
 
-같은 의약품에 대해 다른 TxGNN 사이트에 없는 예측의 예: [Polmacoxib]({{ '/drugs/polmacoxib/' | relative_url }}) → acromesomelic dysplasia, Hunter-Thompson type, [Proxyphylline]({{ '/drugs/proxyphylline/' | relative_url }}) → 심장 질환.
+같은 의약품에 대해 다른 TxGNN 사이트에 없는 예측의 예: [Difemerine Hydrochloride]({{ '/drugs/difemerine-hydrochloride/' | relative_url }}) → 불면증, [Dl-Methylephedrine Hydrochloride]({{ '/drugs/dl-methylephedrine-hydrochloride/' | relative_url }}) → 편두통.
 
 <!-- local-facts:end -->
 

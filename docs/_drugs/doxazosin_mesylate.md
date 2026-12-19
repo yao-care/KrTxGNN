@@ -1,0 +1,122 @@
+---
+layout: default
+title: Doxazosin Mesylate
+parent: 모델 예측만 (L5)
+nav_order: 340
+evidence_level: L5
+indication_count: 2
+drugbank_id: DB00590
+monitor_inn: "Doxazosin"
+predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
+last_modified_at: 2026-12-19
+description: "Doxazosin Mesylate: 예측 신규 적응증 편두통 (migraine disorder) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Doxazosin Mesylate
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **2** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Doxazosin Mesylate: 편두통 (migraine disorder)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Doxazosin Mesylate는 선택적 알파-1 아드레날린 수용체 길항제 계열의 약물입니다.
+TxGNN 모델은 **편두통(migraine disorder)**에 효과가 있을 수 있다고 예측하지만, 현재 이를 직접 지지하는 근거는 **임상시험 0건**과 **1997년 문헌 1편**(소규모 환자 10명의 경험을 다룬 글)뿐입니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200612573/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200402698/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200501979/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200402566/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200404719/EE);  |
+| 예측 신규 적응증 | 편두통 (migraine disorder) |
+| TxGNN 예측 점수 | 0.9920 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 11건 (유효 10건, 취소 1건) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+미국 FDA가 승인한 Doxazosin Mesylate 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “양성 전립선 비대증(BPH) 빈뇨, 야간뇨, 약뇨, 배뇨지연 및 불완전 배뇨와 같은 양성 전립선 비대증(BPH)과 관련된 증상은 해부학적(정적) 요소와 기능적(동적) 요소의 두 가지 요소와 관련이 있다. 정적 요소는 부분적으로 전립선 기질 내 평활근 세포의 증식에 의해 유발되는 전립선 크기의 증가와 관련이 있다. […] 정상 인간 피험자를 대상으로 한 연구에서 독사조신은 페닐레프린(알파 1 작용제)의 승압 효과 및 노르에피네프린의 수축기 승압 효과에 경쟁적으로 길항하는 것으로 나타났다.” 영어 원문: "Benign Prostatic Hyperplasia (BPH) The symptoms associated with benign prostatic hyperplasia (BPH), such as urinary frequency, nocturia, weak stream, hesitancy, and incomplete emptying are related to two components, anatomical (static) and functional (dynamic). The static component is related to an increase in prostate size caused, in part, by a proliferation of smooth muscle cells in the prostatic stroma. […] Studies in normal human subjects have shown that doxazosin competitively antagonized the pressor effects of phenylephrine (an alpha 1 agonist) and the systolic pressor effect of norepinephrine." ([DailyMed: Cardura (doxazosin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e1f5e49-2da1-43ab-9795-228a8bcc5a82), 버전 2023-10-15; 확인일 2026-12-19). 일반적인 약물 계열 지식에 따르면 Doxazosin은 선택적 알파-1 아드레날린 수용체 길항제입니다. 알파-1 차단은 뇌혈관 긴장도와 교감신경 신호를 조절할 수 있으며, 두 요소 모두 편두통 병태생리에 관여하는 것으로 가정됩니다.
+
+다만 이 기전적 연결은 큐레이션된 데이터가 아니라 계열 약리학에 근거한 추정입니다. 높은 예측 점수는 계산 모델의 결과이며 임상적 근거가 아닙니다.
+
+## 문헌 근거
+
+| PMID | 연도 | 유형 | 저널 | 주요 발견 |
+|------|-----|------|------|---------|
+| [9074296](https://pubmed.ncbi.nlm.nih.gov/9074296/) | 1997 | Review | Headache | 일반 신경과 환자 10명에게 terazosin 또는 doxazosin을 투여한 결과, 1명을 제외하고 편두통 빈도 또는 중증도가 감소함. 다만 5명은 부작용으로 중단했고 심각한 이상반응은 보고되지 않음 |
+
+이 문헌은 통제된 시험이 아니라 개인 경험을 바탕으로 한 소규모 보고이므로 근거 강도가 낮습니다. 편두통과 관련된 등록 임상시험은 현재 없습니다.
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 200000932 | 카딜정2밀리그램(독사조신메실산염) | 백색의 장방형 정제. | (주)바이넥스 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200000932/EE) | 유효 |
+| 200402566 | 카조라정2mg(독사조신메실산염) | 백색의 장방형 정제 | 미래바이오제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200402566/EE) | 유효 |
+| 200402698 | 독시카민정(독사조신메실산염) | 백색의 장방형 정제 | (주)한국파비스제약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200402698/EE) | 유효 |
+| 200402842 | 위더스독사조신메실산염정2밀리그램 | 내수용 : 백색의 장방형 정제 수출용 : 흰색의 장방형 정제 | 위더스제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200402842/EE) | 유효 |
+| 200404719 | 제뉴원독사조신메실산염정2밀리그램 | 흰색의 장방형 정제 | 주식회사제뉴원사이언스 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200404719/EE) | 유효 |
+
+위 표는 허가 11건 중 5건입니다.
+
+<!-- licenses:end -->
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+편두통에 대한 직접적인 임상시험이 없고, 유일한 문헌도 소규모 경험 보고 수준이어서 근거 수준은 L5로 판단됩니다. 높은 모델 점수만으로는 진행 근거가 부족합니다.
+
+**진행하려면 필요한 것:**
+- 편두통 예방 효과를 평가하는 대조 임상시험 또는 체계적 문헌고찰
+- 상세한 약물 작용 기전(MOA) 데이터 확보
+- 허가사항의 경고, 금기, 약물 상호작용 정보 확인 (편두통 환자에서의 저혈압·기립성 어지러움 등 부작용 부담 평가 포함)
+- 한국 허가 적응증 원문(식약처 허가 문서) 확인
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Cardura (doxazosin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e1f5e49-2da1-43ab-9795-228a8bcc5a82) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+
