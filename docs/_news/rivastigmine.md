@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rivastigmine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Rivastigmine 관련 뉴스
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [하루 4분 30초 격렬히 움직였더니… 치매·심혈관 위험 낮추는 고강도 일상 활동](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EM1M3bWtPLVhBdzMwQkJ3T0NJRGdQV1FBMU5DRUNCb2MwSEp2SURqWGRVV0ljcy1ld1FuUF9kdkl1WW9wYU9VSTB2TVVyc2s?oc=5)
+
+2026-12-19 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EM1M3bWtPLVhBdzMwQkJ3T0NJRGdQV1FBMU5DRUNCb2MwSEp2SURqWGRVV0ljcy1ld1FuUF9kdkl1WW9wYU9VSTB2TVVyc2s?oc=5)
+
+---
 
 ### [몸에 좋다고 아침마다 달걀·두부 먹었는데…누가 조심해야 할까?](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EUW4xTGRQS0Z4YnpfR0dNOGpxMUJSRkN4NV9KV1ppaGl0cGl6VWtWUEFTRlBhQjJKUEhaaVZKMy1MaW5GSS10aWZsVjlDZVc3LXZsZnRJcGU?oc=5)
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVkozdGpXZVptcWwzWmZmWk8yUlBRcnpKVERLeFNNOE94bWRBZEtrZWN5UnZoYUNRaUI5dHBySzBlTnNEblB5V2dmbl81RE5JS05CTlQ5ZmNwYkQzSGNISU9kNGYyZmc?oc=5)
-
----
-
-### [[건강백세]손 떨림과 느린 걸음, 파킨슨병 의심 신호](https://news.google.com/rss/articles/CBMickFVX3lxTE5wZFNobUxmT2VvVGVOYWFTQ3Fxa21IMmxaTEFQZWlYN3ppVk5aN2pCWmR3N29oMmd5TXdFRUE2U1FOeEFWckJjTHBGNGdPdDVsSUswdnJzLU0wenRobHlzbThUZ2FHenhmR0R6VkVBWGlPUdIBdkFVX3lxTE5VMUtLSmlHd25CZjIwc1c5U2k0QkRtTmF4NDdxV1hEWThGdDdpa2dxWkFFUzZGOXhLNzR2QUdxSk9RX3Rld0dZelNQb3g1Smg1Q1RtMUR1Q2lqN29LMkFIbnE1YnZtWnFHQWRnSGpwQ2c3bXpoRXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
-
-출처: [LG헬로비전](https://news.google.com/rss/articles/CBMickFVX3lxTE5wZFNobUxmT2VvVGVOYWFTQ3Fxa21IMmxaTEFQZWlYN3ppVk5aN2pCWmR3N29oMmd5TXdFRUE2U1FOeEFWckJjTHBGNGdPdDVsSUswdnJzLU0wenRobHlzbThUZ2FHenhmR0R6VkVBWGlPUdIBdkFVX3lxTE5VMUtLSmlHd25CZjIwc1c5U2k0QkRtTmF4NDdxV1hEWThGdDdpa2dxWkFFUzZGOXhLNzR2QUdxSk9RX3Rld0dZelNQb3g1Smg1Q1RtMUR1Q2lqN29LMkFIbnE1YnZtWnFHQWRnSGpwQ2c3bXpoRXc?oc=5)
 
 ---
 

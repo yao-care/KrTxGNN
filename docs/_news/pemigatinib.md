@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pemigatinib 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/pemigatinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Pemigatinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Pemigatinib 관련 뉴스는 무엇인가요?">
-<strong>Pemigatinib</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pemigatinib</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-18
 <li>다발성 내분비 종양 (multiple endocrine neoplasia)</li>
 <li>무월경 (amenorrhea (disease))</li>
 <li>HER2 양성 유방암 (HER2 positive breast carcinoma)</li>
-<li>cytomegalovirus infection</li>
+<li class="indication-matched">cytomegalovirus infection<span class="indication-tag">📰 거대세포바이러스 감염</span></li>
 <li>infectious bovine rhinotracheitis</li>
 <li>malignant catarrh</li>
 <li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 루게릭병</span></li>
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/pemigatinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [[보도참고] 식약처, 거대세포바이러스 감염 환자의 치료 기회 확대](https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZ3U0cUJBQzAwc1VPeVJCV3ltSnRIZ2JLUDZLUmpMelFhc2pHRHBQN2xYT01JalhHcktSeDVqQjJ0RS1uQjRCUkhCbUpOUWZwYmpQZDh3UG5LYi1wS19sbVJyQVZGRXZrb0NNNThHR1NsVTFCYWlFU1AyRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">거대세포바이러스 감염</span>
+
+<span class="news-basis">연결 근거: “거대세포바이러스 감염” → 예측 적응증 ‘cytomegalovirus infection’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZ3U0cUJBQzAwc1VPeVJCV3ltSnRIZ2JLUDZLUmpMelFhc2pHRHBQN2xYT01JalhHcktSeDVqQjJ0RS1uQjRCUkhCbUpOUWZwYmpQZDh3UG5LYi1wS19sbVJyQVZGRXZrb0NNNThHR1NsVTFCYWlFU1AyRQ?oc=5)
+
+---
 
 ### [[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
 

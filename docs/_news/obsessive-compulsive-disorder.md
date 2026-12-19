@@ -3,9 +3,9 @@ layout: default
 title: "강박증 (obsessive-compulsive disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "강박증 (obsessive-compulsive disorder) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 3개."
+description: "강박증 (obsessive-compulsive disorder) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 3개."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 강박증 (obsessive-compulsive disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="강박증 (obsessive-compulsive disorder) 관련 뉴스는 무엇인가요?">
-<strong>강박증 (obsessive-compulsive disorder)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 3개입니다.
+<strong>강박증 (obsessive-compulsive disorder)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (7건)
+
+### [강박증 앓는 공익요원, 도서관서 갑자기 ‘소화기 난사’](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mcFRWandXTVcxUGdjcXJKQXpNYUswVlZ0ZzItU3ZJSFRVMlM5anJScFNBYUlqNVJzcFFOSXpaVTU4WFMxcGNxeHVqWjNmdVlpSGxyUg?oc=5)
+
+2026-12-18
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mcFRWandXTVcxUGdjcXJKQXpNYUswVlZ0ZzItU3ZJSFRVMlM5anJScFNBYUlqNVJzcFFOSXpaVTU4WFMxcGNxeHVqWjNmdVlpSGxyUg?oc=5)
+
+---
+
+### [이세영, '강박증' 고백 "옭아매는 것들 많아..고치려 노력"(PDC)](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGxxdzJMR1p1WGQ5VmpmaHJROG5PQ1hyekJrZXAzWEl6UTBKY1pyTXM4bVFFN2dDUGRreGwyVjhsd2NtVGZCcjcyUnl5d0pieWhRNlpFWEpWeTB3NTNFV25qZURyeXNHNHRHU1VISWNBZWltdmt6cWE1dWsycEdCUHFjVjJOaUkyQXNWWGFsWmRPRGPSAacBQVVfeXFMUGdNZDhYRHVXMzlTbUFvTC0yRHlrOGpZU3I3WFF0QjktYkh0ZGRjMlZsMy1hZjRZY0NrME52bXpUQjZUQnI4OERwLVJjWmlFaklULS04QUhOTVQ2VnZjQ3FPa1Q2X2d3MGdrNW9FVFR5Mk51QkotRzhiamh6WmdqQjBfYVRwcGlxRzUxNXZnel95Z3l2WGNxWm5QNktDd2kxRGlrTWFDdW8?oc=5)
+
+2026-12-17
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGxxdzJMR1p1WGQ5VmpmaHJROG5PQ1hyekJrZXAzWEl6UTBKY1pyTXM4bVFFN2dDUGRreGwyVjhsd2NtVGZCcjcyUnl5d0pieWhRNlpFWEpWeTB3NTNFV25qZURyeXNHNHRHU1VISWNBZWltdmt6cWE1dWsycEdCUHFjVjJOaUkyQXNWWGFsWmRPRGPSAacBQVVfeXFMUGdNZDhYRHVXMzlTbUFvTC0yRHlrOGpZU3I3WFF0QjktYkh0ZGRjMlZsMy1hZjRZY0NrME52bXpUQjZUQnI4OERwLVJjWmlFaklULS04QUhOTVQ2VnZjQ3FPa1Q2X2d3MGdrNW9FVFR5Mk51QkotRzhiamh6WmdqQjBfYVRwcGlxRzUxNXZnel95Z3l2WGNxWm5QNktDd2kxRGlrTWFDdW8?oc=5)
+
+---
 
 ### [이세영, '강박증' 고백 "옭아매는 것들 많아..고치려 노력"(PDC)](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mUFZadnpYZXQzeFhlZWR5czRrUjRTM0NodXJDQnpQUkZqaHYtaUY4S1k3b0FaVHpoV2ZRc2QwVE1iVDhnMDJxN1JYZGlMWEgwYWpXQg?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "안구건조증 (dry eye syndrome) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 3개."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 안구건조증 (dry eye syndrome) 관련 뉴스
@@ -57,6 +57,14 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+2026-12-15
+
+출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+---
+
 ### [“인공눈물 넣어도 그때뿐”… 안구건조증에 좋은 식품 총정리](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wQWlVbWd2cDNfWm9Fc1QtOF9PbmdGcmFOUFg0Q2JyX1NKdWs5SDl1SWU1a0FvVXFSdkJaSnJEdU0zZnVJekRoNGVvQlI0QXJBV0cwa20tR2xtSjJVTkg4cUowQ0g0S0dhRmc?oc=5)
 
 2026-12-14
@@ -70,14 +78,6 @@ last_modified_at: 2026-12-18
 2026-12-13
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RTmJ4S2hfZExXOV9VcS1FdXJaYldURFJJMkczVlhQeGs3N2NXVmtwc04wVUI5Y1ZsTVlvaE1GcVBVMnc0UXZpYnJxNEU1OVU?oc=5)
-
----
-
-### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
-
-2026-12-11
-
-출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Captopril 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/captopril/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Captopril 관련 뉴스
@@ -37,23 +37,33 @@ last_modified_at: 2026-12-18
 
 ## 관련 뉴스 (50건)
 
+### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+---
+
+### [우리가 먹는 고혈압약 한알에도 10년이상의 드라마가있다](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iZ3Z3TW45eTNqZFFHa3dCUmM2ajQ0bHQ5WmQyQm5oaG1maEVOQWpaOVR2NWhmdXZDLTZtMTYwZlZwMVQ0M2JwdUl3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iZ3Z3TW45eTNqZFFHa3dCUmM2ajQ0bHQ5WmQyQm5oaG1maEVOQWpaOVR2NWhmdXZDLTZtMTYwZlZwMVQ0M2JwdUl3?oc=5)
+
+---
+
 ### [“나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민 반찬’](https://news.google.com/rss/articles/CBMif0FVX3lxTE5faEZoc1drQWFRYzQ1Rl9XbUxXSVFZTTkxMUJuTUFuYldKeXhzcmNNTVRzay1JQjYxWVNHYmhPQWlRVHdyeWtsd3VrX2pDZWVpWFVRVVBKNEdJcnJaNzhNbjR1S3c3Qkw2bnhUSUw5cFI1akhRcmhUS3dQU3lwNDQ?oc=5)
 
-2026-12-18 <span class="news-indication-tag">혈당</span>
+2026-12-18 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">췌장염</span>
 
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5faEZoc1drQWFRYzQ1Rl9XbUxXSVFZTTkxMUJuTUFuYldKeXhzcmNNTVRzay1JQjYxWVNHYmhPQWlRVHdyeWtsd3VrX2pDZWVpWFVRVVBKNEdJcnJaNzhNbjR1S3c3Qkw2bnhUSUw5cFI1akhRcmhUS3dQU3lwNDQ?oc=5)
-
----
-
-### [“췌장암 빨리 발견해 다행”… 60대 여성이 남편과 여행 중 겪은 ‘증상’](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yOFJGRDU5VlJnNXY2NTJWZTZYV3A2b2FjT1l5azdzLXRrSm43WVhpMURWUllBYkFoeGVJWVJXVGFlVkg1dlNEdlBzZVZhNDJYS1lWVkhWejc3VFZLdFplNkhWcE85U1NLQ0Ezb0pJbmI4ZWwyN2k1dkstLUpwM3c?oc=5)
-
-2026-12-18 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yOFJGRDU5VlJnNXY2NTJWZTZYV3A2b2FjT1l5azdzLXRrSm43WVhpMURWUllBYkFoeGVJWVJXVGFlVkg1dlNEdlBzZVZhNDJYS1lWVkhWejc3VFZLdFplNkhWcE85U1NLQ0Ezb0pJbmI4ZWwyN2k1dkstLUpwM3c?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaEpFM2pLeVBNcXJNYl91cUUwNEhNbElGM285SHE1el9rOVRLanVuNE92bzlaYWY5US0xekNWNjFuSzF1TW9sZTFqamlnaGpDemFTcVg4MmNIQk85SlNWejlzLUlSeVdFaFNv?oc=5)
-
----
-
-### [‘제24회 고혈압 주간 기념식 및 시민강좌’ 개최](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ1JnOWZiNGx2NXBoVkhEQkVEVWVYZDRlZmJqVVRlSzNTbFlWZS13eFFkcEFKOU5vY2ljQ1NXcmJ2cm1tUU8zOXZ5LUk3MTdpdnFLZ050a3pUT1BubWotbWhDSXIyVnc3V1E?oc=5)
-
-2026-12-08 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ1JnOWZiNGx2NXBoVkhEQkVEVWVYZDRlZmJqVVRlSzNTbFlWZS13eFFkcEFKOU5vY2ljQ1NXcmJ2cm1tUU8zOXZ5LUk3MTdpdnFLZ050a3pUT1BubWotbWhDSXIyVnc3V1E?oc=5)
 
 ---
 

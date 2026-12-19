@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nitroprusside 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/nitroprusside/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nitroprusside 관련 뉴스
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+---
+
+### [우리가 먹는 고혈압약 한알에도 10년이상의 드라마가있다](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iZ3Z3TW45eTNqZFFHa3dCUmM2ajQ0bHQ5WmQyQm5oaG1maEVOQWpaOVR2NWhmdXZDLTZtMTYwZlZwMVQ0M2JwdUl3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iZ3Z3TW45eTNqZFFHa3dCUmM2ajQ0bHQ5WmQyQm5oaG1maEVOQWpaOVR2NWhmdXZDLTZtMTYwZlZwMVQ0M2JwdUl3?oc=5)
+
+---
 
 ### [혈당부터 수면·혈압·기분까지… 식후 걷기의 효과 9가지](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
 
 출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE16NmNfeHU0SHNCSTFhUUZQZFB1bFRBV0NVRHlVeXB2UGt2Z09CS19fV1M5eVlHSDdDeGhQQ0ptbGFXMlJFM18xYTFSUjdxUS1jMm5fbTU1S2w2VnIydndZRVprb0hJNGExT3Bmc2dkLTg0dw?oc=5)
-
----
-
-### [편두통 앓는 간호사는 정말 두 배 더 자주 병가를 낼까](https://news.google.com/rss/articles/CBMia0FVX3lxTE41M09nNlF3UGozbUZFUGwyWFNuMVBsRTZ4SHhVaThlZFBhbnR3ajNhT050Q3cxTDYwTzdxcTZxYlhRMHpkdGk2ZUlaNWFhSDVCZWZyMzFRZ0tDVEt0Zk1MU25QRzJDV2U5bTBV0gFvQVVfeXFMUG41ZVdwMnN2Z0xMLU9pTVZ2ZjN1M2JqNkl1OHFkdDNZMXF1RU5tT2FUbF9zY3JCTS13UHpHZjFsLUx6d2hONTZHRFpXNkdvRjM4QlI1dHplMlRydXROS19FbTNKSUNrSndQaXBZSm5V?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
-
-출처: [사례뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE41M09nNlF3UGozbUZFUGwyWFNuMVBsRTZ4SHhVaThlZFBhbnR3ajNhT050Q3cxTDYwTzdxcTZxYlhRMHpkdGk2ZUlaNWFhSDVCZWZyMzFRZ0tDVEt0Zk1MU25QRzJDV2U5bTBV0gFvQVVfeXFMUG41ZVdwMnN2Z0xMLU9pTVZ2ZjN1M2JqNkl1OHFkdDNZMXF1RU5tT2FUbF9zY3JCTS13UHpHZjFsLUx6d2hONTZHRFpXNkdvRjM4QlI1dHplMlRydXROS19FbTNKSUNrSndQaXBZSm5V?oc=5)
-
----
-
-### [성인과 다른 '소아 편두통', 조기 진단·관리 중요… '이마·관자놀이 양쪽 통증 흔하고 지속 시간 짧아' 경희대병원 소아청소년과 이은혜 교수](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zN0MwZ0VKMGFBZUhsR19KcElFTEdiMzFDMklGbkhvSWJQNXRCaHAyZW9lZnRlam9kX2dGd0xzSjhxY1BNbXdRcWlsOVBQTElIN0ZiLXZoUzRJcFZuZnkzenhwdVZoYkloYzRR0gFvQVVfeXFMUEJoOFNPRjQ0Z0pmTUFtV2VEcm1reVdsSlVQaWk5eURFU0RmV1hrQXAxVVl5Z2c1bVd5Ul8wSHdBWFBQTzdpaE5MWWFfOC1hTEFDOWRfVXQtcUJFVmdmYlY0NElXUmZzVk9pRXBLZHc4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
-
-출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zN0MwZ0VKMGFBZUhsR19KcElFTEdiMzFDMklGbkhvSWJQNXRCaHAyZW9lZnRlam9kX2dGd0xzSjhxY1BNbXdRcWlsOVBQTElIN0ZiLXZoUzRJcFZuZnkzenhwdVZoYkloYzRR0gFvQVVfeXFMUEJoOFNPRjQ0Z0pmTUFtV2VEcm1reVdsSlVQaWk5eURFU0RmV1hrQXAxVVl5Z2c1bVd5Ul8wSHdBWFBQTzdpaE5MWWFfOC1hTEFDOWRfVXQtcUJFVmdmYlY0NElXUmZzVk9pRXBLZHc4?oc=5)
 
 ---
 

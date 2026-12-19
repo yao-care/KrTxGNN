@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Norepinephrine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Norepinephrine 관련 뉴스
@@ -36,6 +36,26 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+---
+
+### [우리가 먹는 고혈압약 한알에도 10년이상의 드라마가있다](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iZ3Z3TW45eTNqZFFHa3dCUmM2ajQ0bHQ5WmQyQm5oaG1maEVOQWpaOVR2NWhmdXZDLTZtMTYwZlZwMVQ0M2JwdUl3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iZ3Z3TW45eTNqZFFHa3dCUmM2ajQ0bHQ5WmQyQm5oaG1maEVOQWpaOVR2NWhmdXZDLTZtMTYwZlZwMVQ0M2JwdUl3?oc=5)
+
+---
 
 ### [혈당부터 수면·혈압·기분까지… 식후 걷기의 효과 9가지](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
 
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxV9IBYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxVw?oc=5)
-
----
-
-### [[건강 돋보기] 식사 특히 아침 자주 거르면 우울증 위험 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
----
-
-### [“하루 양치 3번? 횟수에 집중하지 마세요”…치주과 전문의 박정철 원장이 알려주는 치아 관리법 [의사소통]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RWUpoOHlsUHhzbnAxMERBUExlVlV0cnR0REphcWk4TVFWQzFhbnhNeHl1S1FLTGRkR0ZVWnZHbURndkZwR2U4M05UcWtCVk9jc1RPLW9n0gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RWUpoOHlsUHhzbnAxMERBUExlVlV0cnR0REphcWk4TVFWQzFhbnhNeHl1S1FLTGRkR0ZVWnZHbURndkZwR2U4M05UcWtCVk9jc1RPLW9n0gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
 
 ---
 

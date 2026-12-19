@@ -3,9 +3,9 @@ layout: default
 title: "혈압 (hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈압 (hypertension) 관련 건강 뉴스. 뉴스 36건, 관련 의약품 27개."
+description: "혈압 (hypertension) 관련 건강 뉴스. 뉴스 38건, 관련 의약품 27개."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 혈압 (hypertension) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="혈압 (hypertension) 관련 뉴스는 무엇인가요?">
-<strong>혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 관련 의약품은 27개입니다.
+<strong>혈압 (hypertension)</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 관련 의약품은 27개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -55,7 +55,23 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (36건)
+## 관련 뉴스 (38건)
+
+### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+2026-12-19
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+---
+
+### [우리가 먹는 고혈압약 한알에도 10년이상의 드라마가있다](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iZ3Z3TW45eTNqZFFHa3dCUmM2ajQ0bHQ5WmQyQm5oaG1maEVOQWpaOVR2NWhmdXZDLTZtMTYwZlZwMVQ0M2JwdUl3?oc=5)
+
+2026-12-19
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iZ3Z3TW45eTNqZFFHa3dCUmM2ajQ0bHQ5WmQyQm5oaG1maEVOQWpaOVR2NWhmdXZDLTZtMTYwZlZwMVQ0M2JwdUl3?oc=5)
+
+---
 
 ### [혈당부터 수면·혈압·기분까지… 식후 걷기의 효과 9가지](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
 

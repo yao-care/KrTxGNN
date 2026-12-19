@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pentamidine 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/pentamidine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Pentamidine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Pentamidine 관련 뉴스는 무엇인가요?">
-<strong>Pentamidine</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Pentamidine</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/pentamidine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (11건)
+
+### [타이닌: 2026년 세계기금 HIV/AIDS 예방 및 통제 기술 지원 프로젝트 활동 요약](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSjJseENxZU5sT3QwTEJfdjVZMGxHYXdlM24xeFY0aXdBX2lLMkN4T1cwOTdUUkRpc1dSSFg3YW5UeW9kSmJZR3BhakhLVXJwOWx2dlhxX3E5NzNaVVprZDVsYmlQZDlJX1VWWnJuM00wdEYyVi1zY2w1ci1qLUF1OEo1dWROd2VBX2hyZ3BfUXNGcUxycTQ1cUYzUWdQWmJEU1BqaWdhWEhLRjVKcm0yZVpxcmVIZzNMb3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">연결 근거: “aids” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSjJseENxZU5sT3QwTEJfdjVZMGxHYXdlM24xeFY0aXdBX2lLMkN4T1cwOTdUUkRpc1dSSFg3YW5UeW9kSmJZR3BhakhLVXJwOWx2dlhxX3E5NzNaVVprZDVsYmlQZDlJX1VWWnJuM00wdEYyVi1zY2w1ci1qLUF1OEo1dWROd2VBX2hyZ3BfUXNGcUxycTQ1cUYzUWdQWmJEU1BqaWdhWEhLRjVKcm0yZVpxcmVIZzNMb3c?oc=5)
+
+---
+
+### ["시대 흐름 못 따라간다...'AIDS 예방법' 전부 개정안 발의"](https://news.google.com/rss/articles/CBMibEFVX3lxTE1fbFJVN0xIODZTWXVXV1JWekw3eWlvUU0yQ3ZOUDRqOHphSW9GUF83NXhOTWlZTkh4c0VZdDctM0Y5X25xQU45dkhQeTlaUWlNLWZYeTB0aW5ENXJadW05d25kSjNpVVlzbVB0Rw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">연결 근거: “aids” → 기존 적응증</span>
+
+출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1fbFJVN0xIODZTWXVXV1JWekw3eWlvUU0yQ3ZOUDRqOHphSW9GUF83NXhOTWlZTkh4c0VZdDctM0Y5X25xQU45dkhQeTlaUWlNLWZYeTB0aW5ENXJadW05d25kSjNpVVlzbVB0Rw?oc=5)
+
+---
 
 ### [구리시, 구리전통시장에서 겨울철 감염병·에이즈 예방 홍보 > 뉴스](https://news.google.com/rss/articles/CBMiREFVX3lxTE9SbklRdi1NdkRnSEQ4MHRURWViaWgySjl1X0ZwQ0hiREMxYUtDUndocE1OSUttMzJQei12S19oODlOTjR4?oc=5)
 

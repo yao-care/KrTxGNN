@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Doxofylline 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+---
 
 ### [잠 잘 잤는데 하품 쏟아진다? 뇌졸중·심장병 경고하는 병적 하품?!!](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBlaXNrVUdyUWlWUG14a3BmcVlSUkREd2w4QXRleGRoNHM5b2EwWUJRaC1fc2s4RGxrblVXal93Z0haMms?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLOEdheVpkQjZncEtMODlvZ1NoZ1dDc2JoOXF6b01qTll4VnN3UWNfdUpSQ3lVeDZ6b3N2VHVLQklXR1lXUDQzWFE0UHZfT21LOFRUaUxQcDFObS1qUUw3dE9OdFRQZy1EbkZKcA?oc=5)
-
----
-
-### [GSK 싱그릭스, 대상포진 넘어 심혈관질환 예방 도전](https://news.google.com/rss/articles/CBMickFVX3lxTE9jMGI2QzRwMkhFYlEzNW5MbDYtVnl1TW1KV18zWGVOUm5INS0tcDE1LUVlV0tUcjBoTC1WcE9MV2U0VUNZYmJJY1hzOGJ4b0ZLVnQ4NUZubm9jLXJNclNqNFQtbFBJa1pRWUVwNnllcDN2UQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE9jMGI2QzRwMkhFYlEzNW5MbDYtVnl1TW1KV18zWGVOUm5INS0tcDE1LUVlV0tUcjBoTC1WcE9MV2U0VUNZYmJJY1hzOGJ4b0ZLVnQ4NUZubm9jLXJNclNqNFQtbFBJa1pRWUVwNnllcDN2UQ?oc=5)
 
 ---
 

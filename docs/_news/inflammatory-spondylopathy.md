@@ -3,9 +3,9 @@ layout: default
 title: "척추관절염 (inflammatory spondylopathy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "척추관절염 (inflammatory spondylopathy) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 4개."
+description: "척추관절염 (inflammatory spondylopathy) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 4개."
 permalink: /news/inflammatory-spondylopathy/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 척추관절염 (inflammatory spondylopathy) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="척추관절염 (inflammatory spondylopathy) 관련 뉴스는 무엇인가요?">
-<strong>척추관절염 (inflammatory spondylopathy)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 4개입니다.
+<strong>척추관절염 (inflammatory spondylopathy)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
 
 ### [축성 척추관절염 치료 지형 변화…'빔젤릭스' 입지 강화](https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWkVhWkFqQy1COEdqV0J2QjMzYVRXeFpVMkQ4MV91YVUyOUwwaEJBX2lpRUJkYVVvejFSclA5SGZIbVhBdDRHQ1doUVlhb2lFU2x4eFQ1ODl4cVJKYzFVekJWMnM2X1dEeDdv?oc=5)
 
@@ -87,6 +87,14 @@ last_modified_at: 2026-12-18
 2026-12-15
 
 출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQXNHSUV0eDI3SlJNUUQ1QWtyMHdobFJDQnh0eTU4NXRNLWJYOTJaT1RGZTlxMHMxdS1RLTY1WmppVERXOUtwbmlzNVhXdFQ1SDJHNHdlNEdsMlZlWlI5WkN6SVk0cW5XUjl4Zg?oc=5)
+
+---
+
+### [축성척추관절염 새 치료 기준 제시…건선 동반 시 인터루킨-17억제제를](https://news.google.com/rss/articles/CBMickFVX3lxTE1SWmFKTUlIV2NNdUx5cmNaWG04dElmbVV2ZVhVb0x6b3ZYLXZKU0NtZW1IUmkxQ0dTTFgyUVRrZXBMT0dOaV9pVXQycjJqTjczYURpOTNSVUYwaFNiMzBFZGU3Yi1ieERLbF9VdWxhM09pQdIBdkFVX3lxTE45OXlFQkpaUGlyelo1cU12TU4wYk5XZzc4RG5QQ2VYQU9JM0laYXhTeVpja3c2VWU0Y3gwNjZWa1h6UWlQOG55am1XLTk3OTdZS0Nwa2d1T2pMRW56eXgwYlQxSmhtblZyOHlTbm9oSmhaZ1VObWc?oc=5)
+
+2026-12-15
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1SWmFKTUlIV2NNdUx5cmNaWG04dElmbVV2ZVhVb0x6b3ZYLXZKU0NtZW1IUmkxQ0dTTFgyUVRrZXBMT0dOaV9pVXQycjJqTjczYURpOTNSVUYwaFNiMzBFZGU3Yi1ieERLbF9VdWxhM09pQdIBdkFVX3lxTE45OXlFQkpaUGlyelo1cU12TU4wYk5XZzc4RG5QQ2VYQU9JM0laYXhTeVpja3c2VWU0Y3gwNjZWa1h6UWlQOG55am1XLTk3OTdZS0Nwa2d1T2pMRW56eXgwYlQxSmhtblZyOHlTbm9oSmhaZ1VObWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alprazolam 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Alprazolam 관련 뉴스
@@ -128,9 +128,9 @@ last_modified_at: 2026-12-18
 
 ### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 
-2026-12-17 <span class="news-indication-tag">우울증</span>
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
 
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증; “불안” → 기존 적응증</span>
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 

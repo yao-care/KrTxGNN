@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ustekinumab 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ustekinumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Ustekinumab 관련 뉴스는 무엇인가요?">
-<strong>Ustekinumab</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Ustekinumab</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,17 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (41건)
-
-### [“빔젤릭스가 건선 해결사…초기부터 ‘완전 피부 개선’ 목표”](https://news.google.com/rss/articles/CBMickFVX3lxTE5FSy1LdmUwZS1pSjNILWZIbjRrU0xkOFVERHFOZVZ1M0FyM3g3c1Z5aU85YzRtYzlLNUdMWjBpUjJYaFduTlY4LVU0d0tJbk5wOTZ0SmJTcUZDYTE4dWtORmgyYUFBRUNRQWpKVkhpVm1Td9IBdkFVX3lxTE1Zb2lKRHNQYW1OSEhMOUdwbFBEcmRldFpvRkdvbkEzYlZMVG5nNmRqeWxBaG81SUE5YVUwdHVqZUMySENhRS13TmV2ZlE1dHJid3Z6V3hEdnJhWTV2RjFsOERwbk41aTZuZXMxQW9vSmR0UGNBN0E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">건선</span>
-
-<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
-
-출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5FSy1LdmUwZS1pSjNILWZIbjRrU0xkOFVERHFOZVZ1M0FyM3g3c1Z5aU85YzRtYzlLNUdMWjBpUjJYaFduTlY4LVU0d0tJbk5wOTZ0SmJTcUZDYTE4dWtORmgyYUFBRUNRQWpKVkhpVm1Td9IBdkFVX3lxTE1Zb2lKRHNQYW1OSEhMOUdwbFBEcmRldFpvRkdvbkEzYlZMVG5nNmRqeWxBaG81SUE5YVUwdHVqZUMySENhRS13TmV2ZlE1dHJid3Z6V3hEdnJhWTV2RjFsOERwbk41aTZuZXMxQW9vSmR0UGNBN0E?oc=5)
-
----
+## 관련 뉴스 (43건)
 
 ### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 
@@ -114,13 +104,13 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [라메디텍, 피부질환 치료기 ‘케어빔’ 인도네시아 의료기기 허가 획득](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yM3dxVm10ZDc3YkNPVTI5Z3dpeXpmS3pPYzlSeGFRLU4wM0Z6QlZjUE5UenIzUGVCbTBuaEZRaklPRXBxYWIxWndnbkZHellxUi1KMUo1Z20wWEwzVWRIZmR3S0xERFY1c2I0?oc=5)
+### [“빔젤릭스가 건선 해결사…초기부터 ‘완전 피부 개선’ 목표”](https://news.google.com/rss/articles/CBMickFVX3lxTE5FSy1LdmUwZS1pSjNILWZIbjRrU0xkOFVERHFOZVZ1M0FyM3g3c1Z5aU85YzRtYzlLNUdMWjBpUjJYaFduTlY4LVU0d0tJbk5wOTZ0SmJTcUZDYTE4dWtORmgyYUFBRUNRQWpKVkhpVm1Td9IBdkFVX3lxTE1Zb2lKRHNQYW1OSEhMOUdwbFBEcmRldFpvRkdvbkEzYlZMVG5nNmRqeWxBaG81SUE5YVUwdHVqZUMySENhRS13TmV2ZlE1dHJid3Z6V3hEdnJhWTV2RjFsOERwbk41aTZuZXMxQW9vSmR0UGNBN0E?oc=5)
 
-2026-12-16 <span class="news-indication-tag">피부질환</span>
+2026-12-16 <span class="news-indication-tag">건선</span>
 
-<span class="news-basis">연결 근거: “피부질환” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
-출처: [BBS불교방송](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yM3dxVm10ZDc3YkNPVTI5Z3dpeXpmS3pPYzlSeGFRLU4wM0Z6QlZjUE5UenIzUGVCbTBuaEZRaklPRXBxYWIxWndnbkZHellxUi1KMUo1Z20wWEwzVWRIZmR3S0xERFY1c2I0?oc=5) · [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE5PQWdXeVNIaHJiQ3NmN1VFM3Rzb05tYnB2dWcyNW1GU1F2RllUWmhfWHBISWxINTltQk92WGxBQ28zRkl4M3BHOERqOXROT1dqeG5HOGNuQkx6SU11bnBBb2g5WHNhVzRBQjVtedIBcEFVX3lxTE5YNUFidmZPdFpBdEdSdWlTeXJEYzZzaTdhNWE3R2E1MXZyTlJRY2FGS0JzY2ZWblZHVkhzYXpSZ0NVQTNSeDA4aXhkX2hvV0xYNzN3MnEtZFV0QlBIbGxhVVBkV2lLTUxGMTJzOFhfdmY?oc=5)
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5FSy1LdmUwZS1pSjNILWZIbjRrU0xkOFVERHFOZVZ1M0FyM3g3c1Z5aU85YzRtYzlLNUdMWjBpUjJYaFduTlY4LVU0d0tJbk5wOTZ0SmJTcUZDYTE4dWtORmgyYUFBRUNRQWpKVkhpVm1Td9IBdkFVX3lxTE1Zb2lKRHNQYW1OSEhMOUdwbFBEcmRldFpvRkdvbkEzYlZMVG5nNmRqeWxBaG81SUE5YVUwdHVqZUMySENhRS13TmV2ZlE1dHJid3Z6V3hEdnJhWTV2RjFsOERwbk41aTZuZXMxQW9vSmR0UGNBN0E?oc=5)
 
 ---
 
@@ -134,6 +124,26 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [라메디텍, 건선 환자 98만명 인니 공략…케어빔 의료기기 허가 획득](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VTFdxZGdXOWZtcDRwbnBLaUQzZHc2WTJYNXVkc2lLVFk5a2VWWTBZRnZnTmdneWF2QlJLbzZIUEoyUkZpcWVLUVVPdDdxTWNnSFE0NUZ0WXdYOXVY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">건선</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VTFdxZGdXOWZtcDRwbnBLaUQzZHc2WTJYNXVkc2lLVFk5a2VWWTBZRnZnTmdneWF2QlJLbzZIUEoyUkZpcWVLUVVPdDdxTWNnSFE0NUZ0WXdYOXVY?oc=5)
+
+---
+
+### [라메디텍, 피부질환 치료용 엑시머 광조사기 ‘케어빔’ 인도네시아 허가 획득](https://news.google.com/rss/articles/CBMibEFVX3lxTE5PQWdXeVNIaHJiQ3NmN1VFM3Rzb05tYnB2dWcyNW1GU1F2RllUWmhfWHBISWxINTltQk92WGxBQ28zRkl4M3BHOERqOXROT1dqeG5HOGNuQkx6SU11bnBBb2g5WHNhVzRBQjVtedIBcEFVX3lxTE5YNUFidmZPdFpBdEdSdWlTeXJEYzZzaTdhNWE3R2E1MXZyTlJRY2FGS0JzY2ZWblZHVkhzYXpSZ0NVQTNSeDA4aXhkX2hvV0xYNzN3MnEtZFV0QlBIbGxhVVBkV2lLTUxGMTJzOFhfdmY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">피부질환</span>
+
+<span class="news-basis">연결 근거: “피부질환” → 기존 적응증</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE5PQWdXeVNIaHJiQ3NmN1VFM3Rzb05tYnB2dWcyNW1GU1F2RllUWmhfWHBISWxINTltQk92WGxBQ28zRkl4M3BHOERqOXROT1dqeG5HOGNuQkx6SU11bnBBb2g5WHNhVzRBQjVtedIBcEFVX3lxTE5YNUFidmZPdFpBdEdSdWlTeXJEYzZzaTdhNWE3R2E1MXZyTlJRY2FGS0JzY2ZWblZHVkhzYXpSZ0NVQTNSeDA4aXhkX2hvV0xYNzN3MnEtZFV0QlBIbGxhVVBkV2lLTUxGMTJzOFhfdmY?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE1fSW9wVjBsdXJJNGdrWHVnSHJnMlY2Sm9uOUNFM3ZyNThXODVZWmdGMnBta0tISlcyTHJMdVNnZGEyWXJSajhQSTB2aGZNT0YxVXNkeF9vY2FENUpWWmZzSDFhV2NVM2dWWWNqTQ?oc=5)
+
+---
+
 ### [건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
 
 2026-12-15 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
@@ -141,6 +151,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+---
+
+### [축성척추관절염 새 치료 기준 제시…건선 동반 시 인터루킨-17억제제를](https://news.google.com/rss/articles/CBMickFVX3lxTE1SWmFKTUlIV2NNdUx5cmNaWG04dElmbVV2ZVhVb0x6b3ZYLXZKU0NtZW1IUmkxQ0dTTFgyUVRrZXBMT0dOaV9pVXQycjJqTjczYURpOTNSVUYwaFNiMzBFZGU3Yi1ieERLbF9VdWxhM09pQdIBdkFVX3lxTE45OXlFQkpaUGlyelo1cU12TU4wYk5XZzc4RG5QQ2VYQU9JM0laYXhTeVpja3c2VWU0Y3gwNjZWa1h6UWlQOG55am1XLTk3OTdZS0Nwa2d1T2pMRW56eXgwYlQxSmhtblZyOHlTbm9oSmhaZ1VObWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1SWmFKTUlIV2NNdUx5cmNaWG04dElmbVV2ZVhVb0x6b3ZYLXZKU0NtZW1IUmkxQ0dTTFgyUVRrZXBMT0dOaV9pVXQycjJqTjczYURpOTNSVUYwaFNiMzBFZGU3Yi1ieERLbF9VdWxhM09pQdIBdkFVX3lxTE45OXlFQkpaUGlyelo1cU12TU4wYk5XZzc4RG5QQ2VYQU9JM0laYXhTeVpja3c2VWU0Y3gwNjZWa1h6UWlQOG55am1XLTk3OTdZS0Nwa2d1T2pMRW56eXgwYlQxSmhtblZyOHlTbm9oSmhaZ1VObWc?oc=5)
 
 ---
 

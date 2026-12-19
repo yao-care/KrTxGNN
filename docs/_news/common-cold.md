@@ -3,9 +3,9 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 34건, 관련 의약품 4개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 42건, 관련 의약품 4개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 관련 의약품은 4개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,71 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (34건)
+## 관련 뉴스 (42건)
+
+### [리센느 원이, 12월 19일 팬사인회 불참…감기·발열 증세로 휴식 권고](https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMmhwWjJhTnlSY3FGQnVLQ0RoVVg2c0F3X2dtOEYwWVdnUWZSai1KbUIyWlJMN0RIdXFxeFJ2cVprSDkzT0MxWnNyUU1GSnFkNFZITVVpLWsyNEhlYXpJcjJTelFoRTlmUGxfOEYyLTZRX2Fm?oc=5)
+
+2026-12-19
+
+출처: [스타데일리뉴스](https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMmhwWjJhTnlSY3FGQnVLQ0RoVVg2c0F3X2dtOEYwWVdnUWZSai1KbUIyWlJMN0RIdXFxeFJ2cVprSDkzT0MxWnNyUU1GSnFkNFZITVVpLWsyNEhlYXpJcjJTelFoRTlmUGxfOEYyLTZRX2Fm?oc=5)
+
+---
+
+### [“감기 및 발열 증세” 리센느 원이, 건강 적신호…오늘(19일) 팬사인회 불참](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kSDd4N2JSY0JLbFlfdmpxRU54bDJLdWl3VTZLZDBRQnFhdUVPQ2MxWnNET2llYjVvLVNoVXB2emowS2F6a05Ma3U1bWJqYnM4dWV6Ri1qaTNRdDV4VXJ5SURtMkdSM0Jweld2TWFLRzRudzliTDByWFE4WQ?oc=5)
+
+2026-12-19
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kSDd4N2JSY0JLbFlfdmpxRU54bDJLdWl3VTZLZDBRQnFhdUVPQ2MxWnNET2llYjVvLVNoVXB2emowS2F6a05Ma3U1bWJqYnM4dWV6Ri1qaTNRdDV4VXJ5SURtMkdSM0Jweld2TWFLRzRudzliTDByWFE4WQ?oc=5)
+
+---
+
+### ['역주행 아이돌' 리센느 원이, 감기·발열 증세로 팬사인회 불참](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1FxdEFTOXpxc3RtOHcxLUpQZmxlOEpBR2prdUJSd2YyeU93Y1FIMjdnZG8yTDgzTnVsVGYtdWlzWGVUakVFaXJwNGxxdV9HVUhKLW5MZ0NzUlBLczlqZjNxdnJ6MzlCOVF2eG5tbDg5NUE5SUt0V0xNZUR5UzdJRw?oc=5)
+
+2026-12-19
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1FxdEFTOXpxc3RtOHcxLUpQZmxlOEpBR2prdUJSd2YyeU93Y1FIMjdnZG8yTDgzTnVsVGYtdWlzWGVUakVFaXJwNGxxdV9HVUhKLW5MZ0NzUlBLczlqZjNxdnJ6MzlCOVF2eG5tbDg5NUE5SUt0V0xNZUR5UzdJRw?oc=5)
+
+---
+
+### [[공식] 리센느 원이, 건강 이상으로 스케줄 불참 "감기·발열 증세"](https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUHItOUFaSXg2N3QyVVJ1MFg2T2NqVlVKVzJDRTczN096Njg3WHBEZjRfV1RXMVVkenlDMm9UMmxkYmE3V1FIVVRVbWsxY25pT0FvejNvWktDWWRaaVA0ZWdIRGcycFBrVVhSczlvQjlfZ0U?oc=5)
+
+2026-12-19
+
+출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUHItOUFaSXg2N3QyVVJ1MFg2T2NqVlVKVzJDRTczN096Njg3WHBEZjRfV1RXMVVkenlDMm9UMmxkYmE3V1FIVVRVbWsxY25pT0FvejNvWktDWWRaaVA0ZWdIRGcycFBrVVhSczlvQjlfZ0U?oc=5)
+
+---
+
+### [리센느 원이, 활동 무리했나…"감기·발열 증세, 팬사인회 불참"](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVGpDeFBXUFR2YnJySGdoRGlZYUxwQXZfSXIwY19zWmo0QnlfYmJycUhEdWd6UTVjc25wNTZvS0Q4eUZmRkRNY2R2YjlpUFAta0Fsa2xLOWV0R05ub1RXUHpR?oc=5)
+
+2026-12-19
+
+출처: [스포츠월드](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVGpDeFBXUFR2YnJySGdoRGlZYUxwQXZfSXIwY19zWmo0QnlfYmJycUhEdWd6UTVjc25wNTZvS0Q4eUZmRkRNY2R2YjlpUFAta0Fsa2xLOWV0R05ub1RXUHpR?oc=5)
+
+---
+
+### [리센느 원이, 건강 이상으로 오늘(19일) 스케줄 불참 "감기·발열 증세" [공식]](https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0VzQTl6MmpIWU03MXRYeG14OG9Ja004QmJ2Y2h2RU9kc1N3bTZacEhWX01idlBCeXJHd2dUTlQwSDEzdXlWaVAxRVV2UzlYeks5TFlLbWMzWDNHT2lCNnVqQkpkem1JQzl0VnQwSHlGaXZGMXBlZy1jMXdMZW5mMnNNUDA?oc=5)
+
+2026-12-19
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0VzQTl6MmpIWU03MXRYeG14OG9Ja004QmJ2Y2h2RU9kc1N3bTZacEhWX01idlBCeXJHd2dUTlQwSDEzdXlWaVAxRVV2UzlYeks5TFlLbWMzWDNHT2lCNnVqQkpkem1JQzl0VnQwSHlGaXZGMXBlZy1jMXdMZW5mMnNNUDA?oc=5)
+
+---
+
+### [리센느 원이, 감기·발열 증로 팬사인회 불참..“충분한 휴식 필요”](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Kd1FaaFotb08zWDBxNDVFRG5yU0J4SFdYYVRvajljOFdHV2UxM2cyRGFPU0ZZM1FwZnFSSGF6SmQwdw?oc=5)
+
+2026-12-19
+
+출처: [브레이크뉴스](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Kd1FaaFotb08zWDBxNDVFRG5yU0J4SFdYYVRvajljOFdHV2UxM2cyRGFPU0ZZM1FwZnFSSGF6SmQwdw?oc=5) · [데일리안](https://news.google.com/rss/articles/CBMimAJBVV95cUxPUVhaRGRaZGxyZER5TkNEd2xUb3hLUlRsS1hib3BjRHRQdnhyc1hQTjlldHZmRU8yaml1R25oaHZJNHF1UGtWYklMbmJ4blVjbnp1RXpKX1VWekxraEJJXzl2SWVHcklWczlnc2steG43Y24zNHBhOENfaUFoZTJYSkpDNDNPeDd4NkVRaEd1UGlNbUthdk8wck91a3JvbEVoTXlRM3cyRnZyVGU3Qms0Q3FobEJQNUZyLTNtRXJyU3NJcEhJZHVuZ1JUMmRQSkxaaTE5QVNQMVpIY1o5S1hGVlZaazRncjM2bm1VUFAyLTlpMzZiLUhNY1FEcWlNcG5FTm5rRE4xMXFiQ01RczdrV2M5VElYQ012?oc=5) · [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jckRhMzJqVVJCeXdZSThWUWliS2NsSkNoellibnRCLWgweVNqMzdHamlMVzducnZ4bVYzTFVlQ0s5cDkyNExabjF6SlpGZWlfZnBnZVloV2N1QkhVRFRkSTBDQQ?oc=5)
+
+---
+
+### [아이 감기 뒤 남은 기침, 횟수와 동반 증상 살펴야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Zcldxdlc2RHE4bUd1LUFDR1VsWWpyd1ktVnJGc2JYM0h1ZDZsbi1id0VWTEVQbS0wbFRSVFhpbGJVVHFpMGl1dGZJUENNZWp0eXBPTVJWUHQ0QUtPV2dRR3pwLXo?oc=5)
+
+2026-12-19
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Zcldxdlc2RHE4bUd1LUFDR1VsWWpyd1ktVnJGc2JYM0h1ZDZsbi1id0VWTEVQbS0wbFRSVFhpbGJVVHFpMGl1dGZJUENNZWp0eXBPTVJWUHQ0QUtPV2dRR3pwLXo?oc=5)
+
+---
 
 ### [Multimedia de WHIB de Weverse - [ᴡʜɪʙ:ʟɪꜱᴛ] 이기찬 - 감기 | Cover by HASEUNG](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dmtOMlRaUHlCUm0zd0VvdHpwVnVXRDJiR2J1LXZZVFd5VmtnNlhSb3JEbVhRYlJ0LTRuMi1oZURaNm9lSWMyU1NweGc2NTR3T1ROSmhTQko3S28?oc=5)
 

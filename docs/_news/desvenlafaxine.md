@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desvenlafaxine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Desvenlafaxine 관련 뉴스
@@ -72,6 +72,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [강박증 앓는 공익요원, 도서관서 갑자기 ‘소화기 난사’](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mcFRWandXTVcxUGdjcXJKQXpNYUswVlZ0ZzItU3ZJSFRVMlM5anJScFNBYUlqNVJzcFFOSXpaVTU4WFMxcGNxeHVqWjNmdVlpSGxyUg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">강박증</span>
+
+<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L4)</span>
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mcFRWandXTVcxUGdjcXJKQXpNYUswVlZ0ZzItU3ZJSFRVMlM5anJScFNBYUlqNVJzcFFOSXpaVTU4WFMxcGNxeHVqWjNmdVlpSGxyUg?oc=5)
+
+---
+
 ### [생선 많이 먹는 사람, 우울증 위험 17% 낮았다](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UR0twR19KbEFuUjd0M0EtMWJnd2k5UW9HMVVmTDI0R0IxZjdQOS1ERU0yZE44SzN2NHBlaE04ZXdNNXBXMG4wYzJoSi1sWGZsanZxWkthV0lhak90ZkE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">우울증</span>
@@ -134,7 +144,7 @@ last_modified_at: 2026-12-18
 
 ### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 
-2026-12-17 <span class="news-indication-tag">우울증</span>
+2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
 
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
@@ -149,6 +159,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xb193YVlQSXR6dnhOaFh4Z0pDV3c4UC1TeWJEOEJiSTl0ek5mSUo0YlAxWDQ4ZEtzd3JCVWQxdWxzeS14NDhSN1NUZHZIOEV3Xzl5cnV3?oc=5)
+
+---
+
+### [이세영, '강박증' 고백 "옭아매는 것들 많아..고치려 노력"(PDC)](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGxxdzJMR1p1WGQ5VmpmaHJROG5PQ1hyekJrZXAzWEl6UTBKY1pyTXM4bVFFN2dDUGRreGwyVjhsd2NtVGZCcjcyUnl5d0pieWhRNlpFWEpWeTB3NTNFV25qZURyeXNHNHRHU1VISWNBZWltdmt6cWE1dWsycEdCUHFjVjJOaUkyQXNWWGFsWmRPRGPSAacBQVVfeXFMUGdNZDhYRHVXMzlTbUFvTC0yRHlrOGpZU3I3WFF0QjktYkh0ZGRjMlZsMy1hZjRZY0NrME52bXpUQjZUQnI4OERwLVJjWmlFaklULS04QUhOTVQ2VnZjQ3FPa1Q2X2d3MGdrNW9FVFR5Mk51QkotRzhiamh6WmdqQjBfYVRwcGlxRzUxNXZnel95Z3l2WGNxWm5QNktDd2kxRGlrTWFDdW8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">강박증</span>
+
+<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L4)</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGxxdzJMR1p1WGQ5VmpmaHJROG5PQ1hyekJrZXAzWEl6UTBKY1pyTXM4bVFFN2dDUGRreGwyVjhsd2NtVGZCcjcyUnl5d0pieWhRNlpFWEpWeTB3NTNFV25qZURyeXNHNHRHU1VISWNBZWltdmt6cWE1dWsycEdCUHFjVjJOaUkyQXNWWGFsWmRPRGPSAacBQVVfeXFMUGdNZDhYRHVXMzlTbUFvTC0yRHlrOGpZU3I3WFF0QjktYkh0ZGRjMlZsMy1hZjRZY0NrME52bXpUQjZUQnI4OERwLVJjWmlFaklULS04QUhOTVQ2VnZjQ3FPa1Q2X2d3MGdrNW9FVFR5Mk51QkotRzhiamh6WmdqQjBfYVRwcGlxRzUxNXZnel95Z3l2WGNxWm5QNktDd2kxRGlrTWFDdW8?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [포쓰저널](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pM0pwX2g5NjVia2lQX0JaNnkwQlpjU1Btb3pRMG1DLW1KRUx4VTZNalVRZjJIYVhjVjlEdm1FRkdzQ2dmNThCQnIydTcwWHluZjFRUExYVTFrSWJpYkdSR3poVQ?oc=5)
-
----
-
-### [이특 "일주일에 6일 촬영→행복하지 않아"…과거 우울증 고백 [MHN:픽]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kc2xrdWFRWmdiN0k0WGFIdm4xNDNzMy1pVFdLdFNYX1NGZGhmNmNLSlJ2V0N0MFl0NWp2ZFkyN09QQ21sa2ZNUU0tREZxcVZoRmNWOFpuVExLUUtlQ2NhbENOYw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kc2xrdWFRWmdiN0k0WGFIdm4xNDNzMy1pVFdLdFNYX1NGZGhmNmNLSlJ2V0N0MFl0NWp2ZFkyN09QQ21sa2ZNUU0tREZxcVZoRmNWOFpuVExLUUtlQ2NhbENOYw?oc=5)
-
----
-
-### [60세 이상 근감소증 있으면 우울증 위험 2배 높아져](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hR3lMNWdkTzY3YTNlR0g2WjcyZVRLWFp0V0g3LVlrVzBfMXI4M0tCLXJOVkxWcXBDNVBYUUJNa0NzbDBqUWt2RWdDVGE5ZFV1ZXpvTUk1a3ZqU3hlbkttdmxrSHc1Smh4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [내외방송](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hR3lMNWdkTzY3YTNlR0g2WjcyZVRLWFp0V0g3LVlrVzBfMXI4M0tCLXJOVkxWcXBDNVBYUUJNa0NzbDBqUWt2RWdDVGE5ZFV1ZXpvTUk1a3ZqU3hlbkttdmxrSHc1Smh4?oc=5)
 
 ---
 

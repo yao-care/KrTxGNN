@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tocilizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Tocilizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Tocilizumab 관련 뉴스는 무엇인가요?">
-<strong>Tocilizumab</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Tocilizumab</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (30건)
+## 관련 뉴스 (31건)
 
 ### [축성 척추관절염 치료 지형 변화…'빔젤릭스' 입지 강화](https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWkVhWkFqQy1COEdqV0J2QjMzYVRXeFpVMkQ4MV91YVUyOUwwaEJBX2lpRUJkYVVvejFSclA5SGZIbVhBdDRHQ1doUVlhb2lFU2x4eFQ1ODl4cVJKYzFVekJWMnM2X1dEeDdv?oc=5)
 
@@ -146,6 +146,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
 
 출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQXNHSUV0eDI3SlJNUUQ1QWtyMHdobFJDQnh0eTU4NXRNLWJYOTJaT1RGZTlxMHMxdS1RLTY1WmppVERXOUtwbmlzNVhXdFQ1SDJHNHdlNEdsMlZlWlI5WkN6SVk0cW5XUjl4Zg?oc=5)
+
+---
+
+### [축성척추관절염 새 치료 기준 제시…건선 동반 시 인터루킨-17억제제를](https://news.google.com/rss/articles/CBMickFVX3lxTE1SWmFKTUlIV2NNdUx5cmNaWG04dElmbVV2ZVhVb0x6b3ZYLXZKU0NtZW1IUmkxQ0dTTFgyUVRrZXBMT0dOaV9pVXQycjJqTjczYURpOTNSVUYwaFNiMzBFZGU3Yi1ieERLbF9VdWxhM09pQdIBdkFVX3lxTE45OXlFQkpaUGlyelo1cU12TU4wYk5XZzc4RG5QQ2VYQU9JM0laYXhTeVpja3c2VWU0Y3gwNjZWa1h6UWlQOG55am1XLTk3OTdZS0Nwa2d1T2pMRW56eXgwYlQxSmhtblZyOHlTbm9oSmhaZ1VObWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1SWmFKTUlIV2NNdUx5cmNaWG04dElmbVV2ZVhVb0x6b3ZYLXZKU0NtZW1IUmkxQ0dTTFgyUVRrZXBMT0dOaV9pVXQycjJqTjczYURpOTNSVUYwaFNiMzBFZGU3Yi1ieERLbF9VdWxhM09pQdIBdkFVX3lxTE45OXlFQkpaUGlyelo1cU12TU4wYk5XZzc4RG5QQ2VYQU9JM0laYXhTeVpja3c2VWU0Y3gwNjZWa1h6UWlQOG55am1XLTk3OTdZS0Nwa2d1T2pMRW56eXgwYlQxSmhtblZyOHlTbm9oSmhaZ1VObWc?oc=5)
 
 ---
 

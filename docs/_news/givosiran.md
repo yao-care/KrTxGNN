@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Givosiran 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/givosiran/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Givosiran 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Givosiran 관련 뉴스는 무엇인가요?">
-<strong>Givosiran</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Givosiran</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/givosiran/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [[건강 100세를 위하여] 만성 B형간염 완치 가능한가?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeWtKYmxFRF9WVUQxM0VjTVYtaFF4OGd6WGJta0FLd3NwMXNtSUhpMHhRaGhldEs2Nk1XQmREVlprTjNhd3YwUUZXcjU0a3pRTWUyOXFTdXJNdHFISS1VWHg0RE85UEVFb0E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">만성 B형간염</span>
+
+<span class="news-basis">연결 근거: “만성 B형간염” → 예측 적응증 ‘만성 B형 간염 (chronic hepatitis B virus infection)’ (L5)</span>
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeWtKYmxFRF9WVUQxM0VjTVYtaFF4OGd6WGJta0FLd3NwMXNtSUhpMHhRaGhldEs2Nk1XQmREVlprTjNhd3YwUUZXcjU0a3pRTWUyOXFTdXJNdHFISS1VWHg0RE85UEVFb0E?oc=5)
+
+---
 
 ### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 

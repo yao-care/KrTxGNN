@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sofosbuvir 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Sofosbuvir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Sofosbuvir 관련 뉴스는 무엇인가요?">
-<strong>Sofosbuvir</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Sofosbuvir</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (23건)
+
+### [[건강 100세를 위하여] 만성 B형간염 완치 가능한가?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeWtKYmxFRF9WVUQxM0VjTVYtaFF4OGd6WGJta0FLd3NwMXNtSUhpMHhRaGhldEs2Nk1XQmREVlprTjNhd3YwUUZXcjU0a3pRTWUyOXFTdXJNdHFISS1VWHg0RE85UEVFb0E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">만성 B형간염</span>
+
+<span class="news-basis">연결 근거: “만성 B형간염” → 예측 적응증 ‘만성 B형 간염 (chronic hepatitis B virus infection)’ (L5)</span>
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeWtKYmxFRF9WVUQxM0VjTVYtaFF4OGd6WGJta0FLd3NwMXNtSUhpMHhRaGhldEs2Nk1XQmREVlprTjNhd3YwUUZXcjU0a3pRTWUyOXFTdXJNdHFISS1VWHg0RE85UEVFb0E?oc=5)
+
+---
 
 ### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
@@ -102,6 +112,36 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [B형간염 보균자라면 6개월마다… 침묵의 간암 조기 발견 정기검진 수칙](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VbFg4bHpuS28zdmxkUlVQa1ZuajQ2VzlnZ1lkd2VPb1FiX1dGOHRpT0QtQTltYzJYZ256dWNDOEJTWFlqQ0xKN1A5X0d5ZjQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VbFg4bHpuS28zdmxkUlVQa1ZuajQ2VzlnZ1lkd2VPb1FiX1dGOHRpT0QtQTltYzJYZ256dWNDOEJTWFlqQ0xKN1A5X0d5ZjQ?oc=5)
+
+---
+
+### [질병청ㆍ길리어드, HIVㆍC형간염 예](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sUzgxUUE1cE9fM0h5STNuSDRHQkNxMWdUVXBHUDUzNEN1ZHpZRjQzY05sWTBwRnpoOWpFM3FFOXRndzdoX3R3d2R1aExvVWRXRjV1RjZ6bWhqeGJiWUJsQUdFV2ZQQllF?oc=5)
+
+2026-12-16 <span class="news-indication-tag">C형간염</span>
+
+<span class="news-basis">연결 근거: “C형간염” → 기존 적응증</span>
+
+출처: [이투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sUzgxUUE1cE9fM0h5STNuSDRHQkNxMWdUVXBHUDUzNEN1ZHpZRjQzY05sWTBwRnpoOWpFM3FFOXRndzdoX3R3d2R1aExvVWRXRjV1RjZ6bWhqeGJiWUJsQUdFV2ZQQllF?oc=5)
+
+---
+
+### [[헬스&라이프] 연말 건강검진 미뤘다면…C형간염 검사도 챙겨야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QWZHTFRteWluTFczaG5OOWVrUFZQemNjQnBuRHZMQW5TSXZXckdFQ0FZVEd3ZUhvbE12WXZCbUVUTUJWZVh3MmxGU2I4dWVxSlZwOEZGaDIwUndyTWZNWllnT0s?oc=5)
+
+2026-12-16 <span class="news-indication-tag">C형간염</span>
+
+<span class="news-basis">연결 근거: “C형간염” → 기존 적응증</span>
+
+출처: [디지털데일리](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QWZHTFRteWluTFczaG5OOWVrUFZQemNjQnBuRHZMQW5TSXZXckdFQ0FZVEd3ZUhvbE12WXZCbUVUTUJWZVh3MmxGU2I4dWVxSlZwOEZGaDIwUndyTWZNWllnT0s?oc=5)
+
+---
+
 ### [전국적으로 19만 2천 명 이상의 HIV 감염자가 항레트로바이러스 치료를 받고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
 
 2026-12-14 <span class="news-indication-tag">HIV 감염</span>
@@ -109,6 +149,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
+
+---
+
+### [홍콩 정부, 동구 쥐 E형간염 인체 감염 사례에 긴급 합동 점검·방제 착수](https://news.google.com/rss/articles/CBMia0FVX3lxTE90Mkw3SGlVUkx0Y1ptMERDdlNSbDh1QlNZdUVQbXI4WEVWbG9uOUlDem82dmVORkduMTdVcU1wVnRfTlVGVFBMcGRyOC03bE90Y1dMOEdyQjNnbmVQUTM4NTdKenBYZ1ktNS1J?oc=5)
+
+2026-12-13 <span class="news-indication-tag">E형간염</span>
+
+<span class="news-basis">연결 근거: “E형간염” → 예측 적응증 ‘hepatitis E virus infection’ (L5)</span>
+
+출처: [홍콩수요저널](https://news.google.com/rss/articles/CBMia0FVX3lxTE90Mkw3SGlVUkx0Y1ptMERDdlNSbDh1QlNZdUVQbXI4WEVWbG9uOUlDem82dmVORkduMTdVcU1wVnRfTlVGVFBMcGRyOC03bE90Y1dMOEdyQjNnbmVQUTM4NTdKenBYZ1ktNS1J?oc=5)
 
 ---
 

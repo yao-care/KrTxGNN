@@ -3,9 +3,9 @@ layout: default
 title: "췌장염 (pancreatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 3개."
+description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 3개."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # 췌장염 (pancreatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="췌장염 (pancreatitis) 관련 뉴스는 무엇인가요?">
-<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 3개입니다.
+<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [“나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민 반찬’](https://news.google.com/rss/articles/CBMif0FVX3lxTE5faEZoc1drQWFRYzQ1Rl9XbUxXSVFZTTkxMUJuTUFuYldKeXhzcmNNTVRzay1JQjYxWVNHYmhPQWlRVHdyeWtsd3VrX2pDZWVpWFVRVVBKNEdJcnJaNzhNbjR1S3c3Qkw2bnhUSUw5cFI1akhRcmhUS3dQU3lwNDQ?oc=5)
+
+2026-12-18
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5faEZoc1drQWFRYzQ1Rl9XbUxXSVFZTTkxMUJuTUFuYldKeXhzcmNNTVRzay1JQjYxWVNHYmhPQWlRVHdyeWtsd3VrX2pDZWVpWFVRVVBKNEdJcnJaNzhNbjR1S3c3Qkw2bnhUSUw5cFI1akhRcmhUS3dQU3lwNDQ?oc=5)
+
+---
 
 ### [구토·설사부터 췌장염까지… 비만치료제 잘못 쓰면 독 된다 [건강+]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUtIBVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUg?oc=5)
 

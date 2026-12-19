@@ -3,9 +3,9 @@ layout: default
 title: "B형간염 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 9개."
+description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 9개."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # B형간염 (hepatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="B형간염 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 9개입니다.
+<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (11건)
 
 ### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
@@ -67,6 +67,30 @@ last_modified_at: 2026-12-18
 2026-12-17
 
 출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTTNxZlM4MVZyUkJCUENQU3lMUWUtd0szelhObW9ndGdjWTZ0M0doWHBmSjltRHJkX2dLajJxeFBmc0Nsd29HOHhOalpFY1M3ZHRMRkxEcXpfd3VFVGptaHYtcEZibFlBVFRIdVh2c3lIcjZVRjVhd2FB?oc=5)
+
+---
+
+### [B형간염 보균자라면 6개월마다… 침묵의 간암 조기 발견 정기검진 수칙](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VbFg4bHpuS28zdmxkUlVQa1ZuajQ2VzlnZ1lkd2VPb1FiX1dGOHRpT0QtQTltYzJYZ256dWNDOEJTWFlqQ0xKN1A5X0d5ZjQ?oc=5)
+
+2026-12-16
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VbFg4bHpuS28zdmxkUlVQa1ZuajQ2VzlnZ1lkd2VPb1FiX1dGOHRpT0QtQTltYzJYZ256dWNDOEJTWFlqQ0xKN1A5X0d5ZjQ?oc=5)
+
+---
+
+### [질병청ㆍ길리어드, HIVㆍC형간염 예](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sUzgxUUE1cE9fM0h5STNuSDRHQkNxMWdUVXBHUDUzNEN1ZHpZRjQzY05sWTBwRnpoOWpFM3FFOXRndzdoX3R3d2R1aExvVWRXRjV1RjZ6bWhqeGJiWUJsQUdFV2ZQQllF?oc=5)
+
+2026-12-16
+
+출처: [이투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sUzgxUUE1cE9fM0h5STNuSDRHQkNxMWdUVXBHUDUzNEN1ZHpZRjQzY05sWTBwRnpoOWpFM3FFOXRndzdoX3R3d2R1aExvVWRXRjV1RjZ6bWhqeGJiWUJsQUdFV2ZQQllF?oc=5)
+
+---
+
+### [[헬스&라이프] 연말 건강검진 미뤘다면…C형간염 검사도 챙겨야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QWZHTFRteWluTFczaG5OOWVrUFZQemNjQnBuRHZMQW5TSXZXckdFQ0FZVEd3ZUhvbE12WXZCbUVUTUJWZVh3MmxGU2I4dWVxSlZwOEZGaDIwUndyTWZNWllnT0s?oc=5)
+
+2026-12-16
+
+출처: [디지털데일리](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QWZHTFRteWluTFczaG5OOWVrUFZQemNjQnBuRHZMQW5TSXZXckdFQ0FZVEd3ZUhvbE12WXZCbUVUTUJWZVh3MmxGU2I4dWVxSlZwOEZGaDIwUndyTWZNWllnT0s?oc=5)
 
 ---
 
