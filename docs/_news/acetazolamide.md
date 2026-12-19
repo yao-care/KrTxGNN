@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetazolamide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Acetazolamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Acetazolamide 관련 뉴스는 무엇인가요?">
-<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (33건)
+
+### [주산기 심근병증으로 쇼크 겪은 환자 17명, 두 약제 병용 후 급성기 생존](https://news.google.com/rss/articles/CBMibEFVX3lxTFBsS3hXNGNiVnBUSldQUlAzUUZpcXI0VXZrenlTSExualhFZjZzOFZWUDZHUFdaVjR5X0NXMGd0YlA2Y2huYnNKU1VhR0R0clJWT0JhejJOOEtsR3hRS1hwUmVyYUlndUxJR09GWQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">심근병증</span>
+
+<span class="news-basis">연결 근거: “심근병증” → 예측 적응증 ‘cardiomyopathy’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBsS3hXNGNiVnBUSldQUlAzUUZpcXI0VXZrenlTSExualhFZjZzOFZWUDZHUFdaVjR5X0NXMGd0YlA2Y2huYnNKU1VhR0R0clJWT0JhejJOOEtsR3hRS1hwUmVyYUlndUxJR09GWQ?oc=5)
+
+---
 
 ### [서제현 전문의, 한국녹내장학회 ‘연암학술상’ 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWXBWM3A0ZXVtTW5xOGN2Y3QtNWRNekFUZlh1blhtd2pBRTVGc1JRM3Z6bmRHMGlvOGZySDR1Vm9idERVTjZFMEVCRXRnYjJTZURBbk9YU20wekE3YnVjUFctZTRYZ0N2Mnc?oc=5)
 
@@ -61,6 +71,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “경련” → 기존 적응증</span>
 
 출처: [파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
+
+---
+
+### [비후성 심근병증의 최신 진단과 치료 전략: JAMA 리뷰 분석 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKOWxKUEg0SzUxR293Y2hTVFFSMmtVbko0VlpvbTNXV0tfU3VrVWhoS1NUZ2hwSkhFbG9zN2N0Z3lELXJhUHFNLWRlMkd4cjNjeE5UNg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">비후성 심근병증</span>
+
+<span class="news-basis">연결 근거: “비후성 심근병증” → 예측 적응증 ‘hypertrophic cardiomyopathy’ (L5)</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKOWxKUEg0SzUxR293Y2hTVFFSMmtVbko0VlpvbTNXV0tfU3VrVWhoS1NUZ2hwSkhFbG9zN2N0Z3lELXJhUHFNLWRlMkd4cjNjeE5UNg?oc=5)
+
+---
+
+### [같은 심근병증인데 왜 누구는 심장이 커지고 누구는 심장벽이 두꺼워질까](https://news.google.com/rss/articles/CBMibEFVX3lxTFAzbEkySF9naDBWSm50UHFiWjdHMURQdzE1UXlQbFdRMURzcW9LandmTHQtNFB3NVB2THVIUU1XVFBkeS1xQm1SMkd0X1g5bFVWSEF0VW9YRXZPWFdYQnJ6U3VQQmtPVnFvOWNxNQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">심근병증</span>
+
+<span class="news-basis">연결 근거: “심근병증” → 예측 적응증 ‘cardiomyopathy’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFAzbEkySF9naDBWSm50UHFiWjdHMURQdzE1UXlQbFdRMURzcW9LandmTHQtNFB3NVB2THVIUU1XVFBkeS1xQm1SMkd0X1g5bFVWSEF0VW9YRXZPWFdYQnJ6U3VQQmtPVnFvOWNxNQ?oc=5)
 
 ---
 
@@ -101,6 +131,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
 
 출처: [톱클래스](https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOTJLQWdhVERQeWJkLWxkUkI0WkVzQ2NhU1VqTGl2SmxvS0JwRy1uSFd0ZVF6czctTTlwdFhqdGhRcnpHTUQ0SWhYQnEwNVRrQUNsbnhvb1pvQ0tmSUNzajYxUjdOMEo1a3I4N9IBcEFVX3lxTE9sdUYyaTNpODRqWG90MTE0YTR3Y09oYk1WNUZRclo2WC02RU5aTDlTd3JDeU1pbDVta0pNa01Ba1JmdnVWUGJ6bDdmWDdZbGRaT2JNZjh0dXd4RGpwSV9SbnFUdVFaSW8yeFZoUFFrZGU?oc=5)
+
+---
+
+### [폐쇄성 비대성 심근병증 신약 등장에도 베타차단제 1차 자리 굳건](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMTFlEMHF4X19Ic0s4dXQtVm9SdXdIQ2tmaWFrMy1tRWF5eU1GUXdUNmVxcUZoVmVIUzZ6c0otZ1U3cVJURnZrTVRjZEhsY2lKWkZWOUNNajR4bU5WdE1JeTNrX1FEbHJnMW1n?oc=5)
+
+2026-12-13 <span class="news-indication-tag">심근병증</span>
+
+<span class="news-basis">연결 근거: “심근병증” → 예측 적응증 ‘cardiomyopathy’ (L5)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMTFlEMHF4X19Ic0s4dXQtVm9SdXdIQ2tmaWFrMy1tRWF5eU1GUXdUNmVxcUZoVmVIUzZ6c0otZ1U3cVJURnZrTVRjZEhsY2lKWkZWOUNNajR4bU5WdE1JeTNrX1FEbHJnMW1n?oc=5)
 
 ---
 

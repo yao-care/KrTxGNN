@@ -42,6 +42,16 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (50건)
 
+### [평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
+
+2026-12-19 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
+
+---
+
 ### [죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZnE5RWRkR2lHREFUaVNJVk8tYmxPNXZsNUVEbTJOWVdNaFNyMUVKSnVVTXRiWENwTHZ0MURlbEYzYmR0M2NUTU84Y2djZTBlNURwQW9SR0JGZWprN09tdkVpNUR6OHlMbU5n?oc=5)
 
 2026-12-18 <span class="news-indication-tag">우울증</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYjlyNmx4dHBFSTdKX1h6QXV0blFqRGtMZ3pIWE9YVlczLUpCTVBHdlRoS1pWMWRtV2NGQ21MYkM2UUhtZHk2eWpWeFF2cERINHRGNW0tR0Z6YzI0OFdIQTdDV0wxSlNj?oc=5)
-
----
-
-### [설문만으론 놓치는 우울증 환자⋯뇌파·맥파 5분 검사 더했더니](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
 
 ---
 

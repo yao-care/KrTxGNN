@@ -3,9 +3,9 @@ layout: default
 title: "신장암 (renal carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 1개."
+description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 1개."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # 신장암 (renal carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="신장암 (renal carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 1개입니다.
+<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (11건)
+
+### [[GAM] 모더나 52주 신고가 ② 월가 '환호 반, 경계 반'...진짜 시험대는 신장암](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rdVo2UWRxSThHMTRVWUVKS0FiNzVScWhMMGdTeUFBcS1nU1JIek03bUxDcDdGZlhybi1zM3VGS0xDQ2F4bk1zaHRrSXBDUy1TcEZ5WXJUdV96UnVy?oc=5)
+
+2026-12-18
+
+출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rdVo2UWRxSThHMTRVWUVKS0FiNzVScWhMMGdTeUFBcS1nU1JIek03bUxDcDdGZlhybi1zM3VGS0xDQ2F4bk1zaHRrSXBDUy1TcEZ5WXJUdV96UnVy?oc=5) · [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMie0FVX3lxTE83emxiWGpNRFlXcGxaOHpIU1pSaVB5QlRoejQ3UUVXaUxPRlJRcDBHWXN6cU1jdU5ack1qMFFuVzNUQkFMbjlYMG5uUlk1S1VOWFF2Wk5FUzFOT1AyaWlpNmQyVnJ6MV9fWDkweUNfejdFR2NpRERma0htRQ?oc=5)
+
+---
+
+### [신장암 진단 시장 규모, 점유율 및 성장 [2034] - Fortune Business Insights](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlN5RWxncnRyb0hVd0dFb1ZiYlBValRGTzhzSDBLczhTaWJMLXNKOHR0LTVVRVNTc1pVNW9nSEh5OW1IUDM5ZFYyVWdOZ2xZVjlCQ2Rfcl9NLUxUUDRrcFhxWWJ1TG92MHZRTU96ZC0tVXR4dUV3aGlWX1ZmdEgwd1BuMDVLLVBsZWc?oc=5)
+
+2026-12-18
+
+출처: [Fortune Business Insights](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlN5RWxncnRyb0hVd0dFb1ZiYlBValRGTzhzSDBLczhTaWJMLXNKOHR0LTVVRVNTc1pVNW9nSEh5OW1IUDM5ZFYyVWdOZ2xZVjlCQ2Rfcl9NLUxUUDRrcFhxWWJ1TG92MHZRTU96ZC0tVXR4dUV3aGlWX1ZmdEgwd1BuMDVLLVBsZWc?oc=5)
+
+---
+
+### [AI, 조영제 없이 신장암 13건 모두 찾아냈다…검진 비용 44% 절감 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE5NM1doT3ZQQ0lveHFZZVhtbDFCREJoc3FTVHpYendWQU1iazhEbDRvZVIxVTBYbkhkMmZFbnJ4MFY3MDRybHJKZEl5WmlpS2lUSVh5SnJCbEh4a1k5MFlQYWpJSUt4NmpKSFRRbQ?oc=5)
+
+2026-12-17
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5NM1doT3ZQQ0lveHFZZVhtbDFCREJoc3FTVHpYendWQU1iazhEbDRvZVIxVTBYbkhkMmZFbnJ4MFY3MDRybHJKZEl5WmlpS2lUSVh5SnJCbEh4a1k5MFlQYWpJSUt4NmpKSFRRbQ?oc=5)
+
+---
 
 ### [17세 소녀가 혈뇨 때문에 병원에 갔다가 희귀 신장암 진단을 받고 큰 충격을 받았다.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXBxN2E4X2NYVjlwamFnV3ZVUXY4LXF3R2lya0sxbEppWmVyVXcxakp4TV9ycDhDV0VKaS0xUThfOVJUZWoyd2Y3U0lvUmQya0pVSUhoeFhNVnFfak10NF9RcGFkUUtjWko1bEpCTTN3bXpJYmhDclVjVXRsaGhXLUduVTJWLWo2WURYeFZGc2ZoQ1FpRjZCRHdxb3EzbnFKWkktQjBwcFNQNHc?oc=5)
 

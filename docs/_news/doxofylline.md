@@ -44,6 +44,16 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (50건)
 
+### [술 마실 때 심장 핑계 그만..."전자담배도 금연 권고"](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
+
+---
+
 ### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
@@ -51,6 +61,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+
+---
+
+### [가슴 조이고 답답?…겨울철 급증하는 심혈관질환 대처법](https://news.google.com/rss/articles/CBMieEFVX3lxTFB5Vnh6cS1fSng4VW8xczNJQ3YxRTFIUFRzNDNEUlJMc2J4NE01VmhiTzlJSWNNbFRNRWtJUnJzU2tKYTlKbmZaVXlqVkdHRHRyeHhSVENxck1Na0pnYmxwVklZZS1JRU5MeUc1NWJUM2UyOEo0U2RYWg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTFB5Vnh6cS1fSng4VW8xczNJQ3YxRTFIUFRzNDNEUlJMc2J4NE01VmhiTzlJSWNNbFRNRWtJUnJzU2tKYTlKbmZaVXlqVkdHRHRyeHhSVENxck1Na0pnYmxwVklZZS1JRU5MeUc1NWJUM2UyOEo0U2RYWg?oc=5)
+
+---
+
+### [몸에 좋다고 아침마다 달걀·두부 먹었는데…누가 조심해야 할까?](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EUW4xTGRQS0Z4YnpfR0dNOGpxMUJSRkN4NV9KV1ppaGl0cGl6VWtWUEFTRlBhQjJKUEhaaVZKMy1MaW5GSS10aWZsVjlDZVc3LXZsZnRJcGU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EUW4xTGRQS0Z4YnpfR0dNOGpxMUJSRkN4NV9KV1ppaGl0cGl6VWtWUEFTRlBhQjJKUEhaaVZKMy1MaW5GSS10aWZsVjlDZVc3LXZsZnRJcGU?oc=5)
 
 ---
 
@@ -231,6 +261,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
+
+---
+
+### [아스피린, 고령자 '만병통치약' 아니다…심혈관질환 예방 가이드라인 개정 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE90TnAwZjVHcEY5OFB1VUpBbE5fWlpNSXF6NnlBWW14RE1LSEdKTDJLYUl0aDdOb2FhSGxRVmhhdzdON3pCMXFvX3RMSXo0V202bVdHUg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE90TnAwZjVHcEY5OFB1VUpBbE5fWlpNSXF6NnlBWW14RE1LSEdKTDJLYUl0aDdOb2FhSGxRVmhhdzdON3pCMXFvX3RMSXo0V202bVdHUg?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
-
----
-
-### [“잠을 오래 자도 문제”… 심장병 환자, 수면 9시간 넘으면 사망 위험 51% 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTE14bHVIcU5JVWRSdlRPTDV6dGUwZFRlQndSWDkwbFhYU1RucTIyNUVfTjVJY05GWE55ZlJWSzVxT3ZhWUNvV1ZwVTk3MjUwQ1B1WXB5ZGhpRXpTaW9TZUZsdlBrc2FHeFJ0Nmc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE14bHVIcU5JVWRSdlRPTDV6dGUwZFRlQndSWDkwbFhYU1RucTIyNUVfTjVJY05GWE55ZlJWSzVxT3ZhWUNvV1ZwVTk3MjUwQ1B1WXB5ZGhpRXpTaW9TZUZsdlBrc2FHeFJ0Nmc?oc=5)
-
----
-
-### [덴마크 연구진, 혈액 단백질 13종으로 당뇨 등 만성질환 예측](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
-
----
-
-### [[이엠디] 고혈압 위험과도 연관된 잇몸병 예방하려면 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
-
----
-
-### [척추측만증 있는 성인, 부정맥·심부전 등 심장질환 진단 더 많아](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLOEdheVpkQjZncEtMODlvZ1NoZ1dDc2JoOXF6b01qTll4VnN3UWNfdUpSQ3lVeDZ6b3N2VHVLQklXR1lXUDQzWFE0UHZfT21LOFRUaUxQcDFObS1qUUw3dE9OdFRQZy1EbkZKcA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">심장질환</span>
-
-<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLOEdheVpkQjZncEtMODlvZ1NoZ1dDc2JoOXF6b01qTll4VnN3UWNfdUpSQ3lVeDZ6b3N2VHVLQklXR1lXUDQzWFE0UHZfT21LOFRUaUxQcDFObS1qUUw3dE9OdFRQZy1EbkZKcA?oc=5)
 
 ---
 

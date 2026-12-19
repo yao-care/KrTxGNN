@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "우울증 (depression) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
+
+2026-12-19
+
+출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
+
+---
 
 ### [죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZnE5RWRkR2lHREFUaVNJVk8tYmxPNXZsNUVEbTJOWVdNaFNyMUVKSnVVTXRiWENwTHZ0MURlbEYzYmR0M2NUTU84Y2djZTBlNURwQW9SR0JGZWprN09tdkVpNUR6OHlMbU5n?oc=5)
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-18
 2026-12-09
 
 출처: [조이뉴스24](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxUktMcFZXVUVOYUt5dXp1ZllCV2JIQ25acEJfeFhhSERCNXUwV1lhSFNRcVV2QVMwOURzZ1A3enFHODh5N1RaRmNzOVJ4MGc?oc=5)
-
----
-
-### [‘투투’ 출신 김지훈 사망…"우울증 인한 자살 추정"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
-
-2026-12-08
-
-출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
 
 ---
 

@@ -35,6 +35,16 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (50건)
 
+### [주 1회 이상 직접 요리했더니… 인지 기능·치매 예방에 도움이 되는 이유](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VeFBMNFJqR3JKZnZ2cnNlcFowdTNweEp5OVFwYm9feHhZLVZ2TkRNY0w3TGluVDQwYk50Rlc2UkFFdm8xRHNhZTFQTU5mNEk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VeFBMNFJqR3JKZnZ2cnNlcFowdTNweEp5OVFwYm9feHhZLVZ2TkRNY0w3TGluVDQwYk50Rlc2UkFFdm8xRHNhZTFQTU5mNEk?oc=5)
+
+---
+
 ### [하루 4분 30초 격렬히 움직였더니… 치매·심혈관 위험 낮추는 고강도 일상 활동](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EM1M3bWtPLVhBdzMwQkJ3T0NJRGdQV1FBMU5DRUNCb2MwSEp2SURqWGRVV0ljcy1ld1FuUF9kdkl1WW9wYU9VSTB2TVVyc2s?oc=5)
 
 2026-12-19 <span class="news-indication-tag">치매</span>
@@ -45,9 +55,19 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [뇌영양제 처방 세계 1등?…‘기억력 좋아지는 약은 없다’ [닥터한방] - KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02cHpseVRoMXFkbzkzVnVkcUtOU21aejdDUFBCR3h1TnZRX0s1a1RManRfZ0EtUWh6TFpab09mMEZUSENVOFhVc2JpcHV0S21ramRPcDdGWGNteUU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02cHpseVRoMXFkbzkzVnVkcUtOU21aejdDUFBCR3h1TnZRX0s1a1RManRfZ0EtUWh6TFpab09mMEZUSENVOFhVc2JpcHV0S21ramRPcDdGWGNteUU?oc=5)
+
+---
+
 ### [몸에 좋다고 아침마다 달걀·두부 먹었는데…누가 조심해야 할까?](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EUW4xTGRQS0Z4YnpfR0dNOGpxMUJSRkN4NV9KV1ppaGl0cGl6VWtWUEFTRlBhQjJKUEhaaVZKMy1MaW5GSS10aWZsVjlDZVc3LXZsZnRJcGU?oc=5)
 
-2026-12-18 <span class="news-indication-tag">치매</span>
+2026-12-18 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
 
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
@@ -335,6 +355,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
+
+2026-12-13 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
+
+---
+
 ### [“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
 
 2026-12-13 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
@@ -502,36 +532,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
 
 출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HRXRuN0ZJUmNuMU5VYTQ1RmNYMHVOUko5Z1lsdmYxMDZCcm9sTF9zYmE1azAybkZ0dU9lZHVKSWM3eGpsNE1DdUpVc283ZmpzRjdUbjFZc0dTTU8yQUxr?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
-
----
-
-### [치매와 암 발병률, 연관 있을까?… 의외의 연구 결과 살펴보니](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzUGpFVnl5Y0tmZ3I4OFQ0aGY5Z0k4OF84ZnJhX2x6WWVfYVpobVhMajhaM1daZWJycU45RU9qMW5OcUV1VnFyVG54cjFOdGsxMmc4RHlvZ1N4UDNrQTlkd0dvLTFSWXR2c1E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">암</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBzUGpFVnl5Y0tmZ3I4OFQ0aGY5Z0k4OF84ZnJhX2x6WWVfYVpobVhMajhaM1daZWJycU45RU9qMW5OcUV1VnFyVG54cjFOdGsxMmc4RHlvZ1N4UDNrQTlkd0dvLTFSWXR2c1E?oc=5)
-
----
-
-### [“초콜릿 한 조각으론 부족했다”…치매 예방·지연과 맞물린 14개 위험 요인](https://news.google.com/rss/articles/CBMieEFVX3lxTE9PN1RERFNkODdSbUFMdWZUMWNBUExScUdVTWNBczdGbWtRWENacWpkVW9Ieldfd3pTNlIwTVJGZEEwbDJrUzJ0QmFGd3Q1OVBHM0NycHJOeXZGcVBZOHFHdGI0UFVfUjlPekhFc2Z4M05JT0tnRHM3bw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [뉴스와](https://news.google.com/rss/articles/CBMieEFVX3lxTE9PN1RERFNkODdSbUFMdWZUMWNBUExScUdVTWNBczdGbWtRWENacWpkVW9Ieldfd3pTNlIwTVJGZEEwbDJrUzJ0QmFGd3Q1OVBHM0NycHJOeXZGcVBZOHFHdGI0UFVfUjlPekhFc2Z4M05JT0tnRHM3bw?oc=5)
-
----
-
-### ["하루 2분 짧고 강한 신체활동, 치매 위험 낮춘다"](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVkozdGpXZVptcWwzWmZmWk8yUlBRcnpKVERLeFNNOE94bWRBZEtrZWN5UnZoYUNRaUI5dHBySzBlTnNEblB5V2dmbl81RE5JS05CTlQ5ZmNwYkQzSGNISU9kNGYyZmc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVkozdGpXZVptcWwzWmZmWk8yUlBRcnpKVERLeFNNOE94bWRBZEtrZWN5UnZoYUNRaUI5dHBySzBlTnNEblB5V2dmbl81RE5JS05CTlQ5ZmNwYkQzSGNISU9kNGYyZmc?oc=5)
 
 ---
 

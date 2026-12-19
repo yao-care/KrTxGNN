@@ -3,9 +3,9 @@ layout: default
 title: "방광암 (urinary bladder carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 2개."
+description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 2개."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 방광암 (urinary bladder carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="방광암 (urinary bladder carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 2개입니다.
+<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (18건)
+
+### [머크·모더나, mRNA 암 백신 방광암 임상 2상 확장 기준 충족… 흑색종 넘어 고형암 치료 가능성 입증](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMbFcycHY1TmR6cEJHa3AtNUFicW9DM2hOME96aVRxRUlPQUxpbkU2NG54TGFUU05lc2s1dUUyWHBvaWQ3RVJHWU5WREZjNkd0NlJ3?oc=5)
+
+2026-12-18
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMbFcycHY1TmR6cEJHa3AtNUFicW9DM2hOME96aVRxRUlPQUxpbkU2NG54TGFUU05lc2s1dUUyWHBvaWQ3RVJHWU5WREZjNkd0NlJ3?oc=5)
+
+---
+
+### [흑색종 이어 방광암도 긍정 결과...모더나·머크 mRNA 암 백신 임상 확대](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwSWQ0cTlzc0psMGhPbXUxdkxmNmpSRWJFM3ZTY25xbzg5dU1pSTBtTktlaHVPNDdrZGJ4MnV0bTd0OEdXSm1hR1VlcE13SDQzbjVQMG1fRExrNVE1U0E?oc=5)
+
+2026-12-18
+
+출처: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwSWQ0cTlzc0psMGhPbXUxdkxmNmpSRWJFM3ZTY25xbzg5dU1pSTBtTktlaHVPNDdrZGJ4MnV0bTd0OEdXSm1hR1VlcE13SDQzbjVQMG1fRExrNVE1U0E?oc=5)
+
+---
+
+### [모더나·머크 mRNA 항암백신 방광암에도 '청신호'](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLS3hucm1aNjMwc3lxWUFLd2IycnAzRzE1cnA3LUVLdnRsRVVYLVlTVTZtT3RMUFZZb1E1bndHZF9FT3dHeHAzTTBMcFc5WTF1VXpMdGo0RFQyQQ?oc=5)
+
+2026-12-18
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLS3hucm1aNjMwc3lxWUFLd2IycnAzRzE1cnA3LUVLdnRsRVVYLVlTVTZtT3RMUFZZb1E1bndHZF9FT3dHeHAzTTBMcFc5WTF1VXpMdGo0RFQyQQ?oc=5) · [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rRmQ3dEVGWmE2Y2w3TjM2T0N3Ynk5UU9NLWNsMmFReS1tY2NIcjZRYkR3ZkxCUWFMZ2Nvckl0S0VUWXBkUzBuNko1MUlfbGZVdTUxM3NsMVhMY1nSAWBBVV95cUxOZ1VoY25rc0F3ZEh3Z0dtTjBBWW0wdF8zSmp2VldFeGxEeEpNWlU5bzJXQnFxX2x5UEFBS01IYWpkTThuR281MXp5S3RUVE1Qc2d3RHJCNTRBVnp1NHowNlk?oc=5)
+
+---
 
 ### [MSD·모더나, 맞춤형 mRNA 항암백신 ‘방광암’서도 청신호…고형암 확장 기대](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQSEZnSS1qNXRQYVVhWmhWZDJpUnhXN0JlSDVETVVvTGlrb3RDbXNjNkdQaHFGbEJ5WmtCTVVGcEd1QXFZR1dJd2paUFFUMWVMOFJTQ1FpNm1LUmhhQ05RcGhmTklEYTRLYjdPWdIBcEFVX3lxTE9EampLdTFTY0p3NHh6NkNvQ0JaRTBadzVIaVB6ODRDYzBESVdNLTNfMnBjRXZjanFESVNIeEhTUGVQQmpEVlBWbmZXUEY4aXRWdFl6eEhFNGZxOWxZUGZIUTN1M2I4cTZmOEx4ajQxTXQ?oc=5)
 
@@ -53,6 +77,14 @@ last_modified_at: 2026-12-18
 2026-12-17
 
 출처: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSU1NS2lEWTdXTW45TTFMYmJkZDhRSGNUcWhUckpsVzRfN29rWFNDUWtIbVRsdnBpRi0za3JLaG1BMGM2Qlhzc3JpTjhDeWJSVXIwSkZXNFB0eGx1YjlOa2xVSEgyRmNXZ0V0cXB6VFlTbkNQNTRjR3NtbEx3OUJpLTM5OWpyYnprcmZ3eFJUNHRxSHo0UmNGRXhzQ2JPX2ttaGp1eWpLQS11VS1wYThQVQ?oc=5)
+
+---
+
+### [머크·모더나 "mRNA 백신 방광암 확대 고무적 진전"](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82blQ2WmgtMXZpaGd4aDBIVTJpdjltMndEVFRwelpIeHFyY0Jra000OGVtajBxb0cyckNEODV2ZGdheGlPaXFiNVV6aWZ6T043VFNWRzN3?oc=5)
+
+2026-12-17
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82blQ2WmgtMXZpaGd4aDBIVTJpdjltMndEVFRwelpIeHFyY0Jra000OGVtajBxb0cyckNEODV2ZGdheGlPaXFiNVV6aWZ6T043VFNWRzN3?oc=5)
 
 ---
 
@@ -72,11 +104,27 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [모더나·머크, 맞춤형 암백신 방광암서도 재발 억제 가능성…주가 40% 급등 - OBC 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUHd5UVB6czVPSWFqX25FeVREMndWS2ZKT3VCcnhtZ18tdkRHRFpLX0wxdS1qMkJ4M3RzNFhhdkJ3M0xDZkhYanlkRUpEeFdoT0JCSmJOeDhNbWZzMDFZLU5naHN0cDVFT3c?oc=5)
+
+2026-12-17
+
+출처: [OBC 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUHd5UVB6czVPSWFqX25FeVREMndWS2ZKT3VCcnhtZ18tdkRHRFpLX0wxdS1qMkJ4M3RzNFhhdkJ3M0xDZkhYanlkRUpEeFdoT0JCSmJOeDhNbWZzMDFZLU5naHN0cDVFT3c?oc=5)
+
+---
+
 ### [Merck·모더나, 방광암 임상에서 후속 개발 확대 기준 충족 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcmFwMXItekJvV2pmbWs3Q05leGIyQmNrc2o0YnR3cVpDVlF4RXJwUGhyOEdmaDcyNlVWQWd5YjE3MjFoRzBFRzkybmtlVEk4VUFVUnF0WGlscGRwNFFnMnBjWnUwdzloVU80LU5IWlA?oc=5)
 
 2026-12-17
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcmFwMXItekJvV2pmbWs3Q05leGIyQmNrc2o0YnR3cVpDVlF4RXJwUGhyOEdmaDcyNlVWQWd5YjE3MjFoRzBFRzkybmtlVEk4VUFVUnF0WGlscGRwNFFnMnBjWnUwdzloVU80LU5IWlA?oc=5)
+
+---
+
+### [모더나, 방광암 백신 임상 2상 긍정적 진전에 주가 27% 급등](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbU9UMzhxM0RSTTFPUXoyeVNwNWFxZHRmMjFNTktxSHRoSENyUVpRX3RGUERndTJjN3NSclhjeDBld3YwRGQyYm5BOU5ac1VWT2NoUWtSMmdJdXJ3NlpKY1VMSGdDcGZQNWNNQ2hQUTBqVHMzVURFX08tb2FRbUxHNG5IMEVhd0dwTHdISGFZSExDTmxwRFA1aUpvMkgxX3dKU0s0YWcxTDNrYVZYZ0ZDTnF3MEUzem5HWGxPc3pR?oc=5)
+
+2026-12-16
+
+출처: [TradingKey](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbU9UMzhxM0RSTTFPUXoyeVNwNWFxZHRmMjFNTktxSHRoSENyUVpRX3RGUERndTJjN3NSclhjeDBld3YwRGQyYm5BOU5ac1VWT2NoUWtSMmdJdXJ3NlpKY1VMSGdDcGZQNWNNQ2hQUTBqVHMzVURFX08tb2FRbUxHNG5IMEVhd0dwTHdISGFZSExDTmxwRFA1aUpvMkgxX3dKU0s0YWcxTDNrYVZYZ0ZDTnF3MEUzem5HWGxPc3pR?oc=5)
 
 ---
 

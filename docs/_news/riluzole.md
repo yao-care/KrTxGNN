@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Riluzole 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/riluzole/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Riluzole 관련 뉴스
@@ -84,7 +84,7 @@ last_modified_at: 2026-12-18
 
 ### [루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
 
-2026-12-13 <span class="news-indication-tag">루게릭병</span>
+2026-12-13 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
 
 <span class="news-basis">연결 근거: “루게릭병” → 기존 적응증</span>
 

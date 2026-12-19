@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Streptokinase 관련 뉴스는 무엇인가요?">
-<strong>Streptokinase</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Streptokinase</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/streptokinase/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (37건)
+## 관련 뉴스 (50건)
+
+### [술 마실 때 심장 핑계 그만..."전자담배도 금연 권고"](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
+
+---
 
 ### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
 
@@ -49,6 +59,126 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [사망률↓환자↑…창립 ‘심근경색학회’, 한국형 지침·연구 플랫폼 시동](https://news.google.com/rss/articles/CBMickFVX3lxTE5uRng1OEpfWkJIOGpoYWE0T0Nzb1ZpYXRPU1BSelN1bHItLTNfRnAyamdWeVd1Xzc0STlEUE9rM1NFY29Ibml3b2xVOFNpN1dtcUxBbThhR0hLcGp5bXdUMk9tT2N1bV9GVDhpdF9hbUE3Z9IBdkFVX3lxTE4yYzlENVdQMS0zR29JZ1VJY2VLTC1XTjNrel94Q3BIbWNuZ0pMWU9yY250UHdoTzg2RndXVlU0c1NOTGIwOE9scnlIMGE3Z1JGelRsVTNISENsT2lEX1pQSkdOTVVlZDJ5SmFlc1FRYktYTTRqWlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5uRng1OEpfWkJIOGpoYWE0T0Nzb1ZpYXRPU1BSelN1bHItLTNfRnAyamdWeVd1Xzc0STlEUE9rM1NFY29Ibml3b2xVOFNpN1dtcUxBbThhR0hLcGp5bXdUMk9tT2N1bV9GVDhpdF9hbUE3Z9IBdkFVX3lxTE4yYzlENVdQMS0zR29JZ1VJY2VLTC1XTjNrel94Q3BIbWNuZ0pMWU9yY250UHdoTzg2RndXVlU0c1NOTGIwOE9scnlIMGE3Z1JGelRsVTNISENsT2lEX1pQSkdOTVVlZDJ5SmFlc1FRYktYTTRqWlE?oc=5)
+
+---
+
+### [사망률은 세계 최저지만 환자는 늘었다…심근경색 통계의 역설](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1eWM3Y1RfUzl2R3R5eEphbTVzTzFCd3lGNzcwcG12Y0tCTkZNYU9jcmJaSnF5cVZlWmZmVFBZNTB3cXVmYk9EQmpad1M1Zm5xYm5KX3ZKR2V4emgzMnptOUUzSkFVczhGWk45eGs4Tm_SAXRBVV95cUxOSWJMNFRQNzBwSUFWbkVCcEZZdE5tVkgxVEdKWjY0MGc5R3ZoZllqbW44UDdTaW4zZ3R6ekpNYTRCdEdBRUpwVWtNSXdnb1R6V043dmRaYTFCY2pkNFU0SWlvYXdBMlFZbEVLblA4M0pLM0NnUg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [청년의사](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1eWM3Y1RfUzl2R3R5eEphbTVzTzFCd3lGNzcwcG12Y0tCTkZNYU9jcmJaSnF5cVZlWmZmVFBZNTB3cXVmYk9EQmpad1M1Zm5xYm5KX3ZKR2V4emgzMnptOUUzSkFVczhGWk45eGs4Tm_SAXRBVV95cUxOSWJMNFRQNzBwSUFWbkVCcEZZdE5tVkgxVEdKWjY0MGc5R3ZoZllqbW44UDdTaW4zZ3R6ekpNYTRCdEdBRUpwVWtNSXdnb1R6V043dmRaYTFCY2pkNFU0SWlvYXdBMlFZbEVLblA4M0pLM0NnUg?oc=5)
+
+---
+
+### [환자 9만명 쌓은 KAMIR의 진화…대한심근경색학회 닻 올렸다](https://news.google.com/rss/articles/CBMicEFVX3lxTE5mck1Za25HRE9aRGE4V3ZhQ0syck9JLV9XcFlMVlAzMmRZM29YS2dmaGt5b0pkZzhBLWlzTmk4d19FRjViWEdiNXY5anBiU0h2TWJjaDBnUFBHVWJZd0ZCR25WaEo0Nk5VSnQ0Y3djOXPSAXRBVV95cUxPdkdtU25fWFFLdkdoc1RyVGI0bFZmZTR0NUs5WWxhbFl6am5SWUJuMlUwT213S3NGWFo5MVNjb2xENFYwNDBDVHA4aGdtLVNlaGF6RTdOTkRqQTVVQlhDZ3N5LVdjUnNpM3NDTG51UjZFZ29LOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [청년의사](https://news.google.com/rss/articles/CBMicEFVX3lxTE5mck1Za25HRE9aRGE4V3ZhQ0syck9JLV9XcFlMVlAzMmRZM29YS2dmaGt5b0pkZzhBLWlzTmk4d19FRjViWEdiNXY5anBiU0h2TWJjaDBnUFBHVWJZd0ZCR25WaEo0Nk5VSnQ0Y3djOXPSAXRBVV95cUxPdkdtU25fWFFLdkdoc1RyVGI0bFZmZTR0NUs5WWxhbFl6am5SWUJuMlUwT213S3NGWFo5MVNjb2xENFYwNDBDVHA4aGdtLVNlaGF6RTdOTkRqQTVVQlhDZ3N5LVdjUnNpM3NDTG51UjZFZ29LOA?oc=5)
+
+---
+
+### [9만명 환자 데이터로 한국형 심근경색 약물치료법 만든다](https://news.google.com/rss/articles/CBMia0FVX3lxTFBrZzBCWGVRQkctZTFDaXlENDBWR25xLXZYNmp4QlcyWk16czlPckpfQmtfYU53MTI3czRoUzlHZ3Jkb1NNbnhfQWdzT2E3SGZpRDZTNDlUVVBKXzE5SC1td3BraTRiWXI2ZnFJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFBrZzBCWGVRQkctZTFDaXlENDBWR25xLXZYNmp4QlcyWk16czlPckpfQmtfYU53MTI3czRoUzlHZ3Jkb1NNbnhfQWdzT2E3SGZpRDZTNDlUVVBKXzE5SC1td3BraTRiWXI2ZnFJ?oc=5)
+
+---
+
+### [급성기 치료 너머…고령화가 바꾼 심근경색 관리 과제](https://news.google.com/rss/articles/CBMia0FVX3lxTE9uM0VvY2JSZy12eFdpODFFcmd2QTRnM1hsTFhXTkNhcUhnWjRob0ZiZVNwd1FnWUFoN1pPei1HaU5aRkowSFN1VXp4U2ppNFZGNXItVlRxLTlWWnp5RzdIZGUzM3M3eDhmRXlr?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE9uM0VvY2JSZy12eFdpODFFcmd2QTRnM1hsTFhXTkNhcUhnWjRob0ZiZVNwd1FnWUFoN1pPei1HaU5aRkowSFN1VXp4U2ppNFZGNXItVlRxLTlWWnp5RzdIZGUzM3M3eDhmRXlr?oc=5)
+
+---
+
+### [9만명 데이터 쌓았지만…심근경색 연구 이어갈 지원 공백](https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdnFHeUE2QUgzS0tqLTVlWFdDUnZEYWkxeHF3bGROd1ZBdElXSTd0NmZwTS1adlVpLUVPVFRZVF82eU9wQnh1X0w4QmFjVUxlVHFURGpqVmZnN2t2NktUUVpWNjdoWjNxakkw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdnFHeUE2QUgzS0tqLTVlWFdDUnZEYWkxeHF3bGROd1ZBdElXSTd0NmZwTS1adlVpLUVPVFRZVF82eU9wQnh1X0w4QmFjVUxlVHFURGpqVmZnN2t2NktUUVpWNjdoWjNxakkw?oc=5)
+
+---
+
+### [한국인 데이터로 검증…학회, 심근경색 '한국형 지침' 구상](https://news.google.com/rss/articles/CBMia0FVX3lxTE01TXhWbVJZM0lfZ2s0TUJqai1NcGFPRndlNnhKZ1NKMUlieC1ia21hT1pHaDZPS05jemJYaWZJUThrVDFIY2NKMWNLYmVycFMxNzJaX2VEUVpfV0xiYXJ5Tzh1cU1NOGQ2al9R?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE01TXhWbVJZM0lfZ2s0TUJqai1NcGFPRndlNnhKZ1NKMUlieC1ia21hT1pHaDZPS05jemJYaWZJUThrVDFIY2NKMWNLYmVycFMxNzJaX2VEUVpfV0xiYXJ5Tzh1cU1NOGQ2al9R?oc=5)
+
+---
+
+### [대한심근경색학회 창립 … ‘통합연구·정책 플랫폼’ 도약](https://news.google.com/rss/articles/CBMia0FVX3lxTE1rTzVJRmlpdk5KdDg5SlY5WDhWVE9ZTmFXNDZkbWNWZzJMbmsyV0tpcFV6OHlfN043bkxJRlZxcVNxWDg4MVY2OG5TTmtMQlI1V1VPR2tKWTZXQVVGVTUyRHd1d01BZ2NVY2Y4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [재활뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1rTzVJRmlpdk5KdDg5SlY5WDhWVE9ZTmFXNDZkbWNWZzJMbmsyV0tpcFV6OHlfN043bkxJRlZxcVNxWDg4MVY2OG5TTmtMQlI1V1VPR2tKWTZXQVVGVTUyRHd1d01BZ2NVY2Y4?oc=5)
+
+---
+
+### [“13년 연구회 벗어나 독립 학회로” 심근경색학회 출범](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbVp2QkFOUVM0TVJmdFYtYVFKa2duZ0dwd1JlNTdSRDhoWFRveHoxcHVGendwaFJwQzVBUWRYbGNtSmhUaU83ekM2ckRyOV8wOHhBUzAyWG1PSXVXVFd0ZTJvdUFOU1hZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbVp2QkFOUVM0TVJmdFYtYVFKa2duZ0dwd1JlNTdSRDhoWFRveHoxcHVGendwaFJwQzVBUWRYbGNtSmhUaU83ekM2ckRyOV8wOHhBUzAyWG1PSXVXVFd0ZTJvdUFOU1hZ?oc=5)
+
+---
+
+### [안산 상록구 심근경색 증상 아는 성인 33%…경기 최저](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1p3Zml3UkVPMXJyR1ZTOHVsM1UtTTdTX0NJREFuM0l6VEFrOGVld0FSMVNZY0k1VjZzdjhZbVVTa3ZnQ1lmaEI0cmNDX0t1TV9vNWo4aWtBcERTSmgxcDRENVNGZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [경기연합신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1p3Zml3UkVPMXJyR1ZTOHVsM1UtTTdTX0NJREFuM0l6VEFrOGVld0FSMVNZY0k1VjZzdjhZbVVTa3ZnQ1lmaEI0cmNDX0t1TV9vNWo4aWtBcERTSmgxcDRENVNGZw?oc=5)
+
+---
+
+### [심근경색 환자 14년 새 51% 늘었다… 고령화에, 재발도 2.2배](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ob1JBS0RIanoxWGZ0cE5jWllrTEIzZFBpQUk5QzNDYnVueldjcXY0YThURjg2eXVfSUlIMVhaOE5jSE5zUjViaXhNMHBSeng3X0VUOF9CVUZmVnl2RFRFbTAtdk1CVzIzSktQc3FuTFFKUllGb3ZFcXFmYnNWSzg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ob1JBS0RIanoxWGZ0cE5jWllrTEIzZFBpQUk5QzNDYnVueldjcXY0YThURjg2eXVfSUlIMVhaOE5jSE5zUjViaXhNMHBSeng3X0VUOF9CVUZmVnl2RFRFbTAtdk1CVzIzSktQc3FuTFFKUllGb3ZFcXFmYnNWSzg?oc=5)
+
+---
+
+### [대한심근경색학회 출범…한국인 데이터로 진료지침 만든다](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHlKb3o0RDIxVmlpLWtoNWx4QXNyeUR5SUdUU3gyQTNPWDJsWlV4M2pfWVhzOTd3MFFOLVdQWUNLc2JRVnpaSVNjRm1KMzYzVE5HUVI3U25EOWh3Sk8xMnRFVXM3VFBNbHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHlKb3o0RDIxVmlpLWtoNWx4QXNyeUR5SUdUU3gyQTNPWDJsWlV4M2pfWVhzOTd3MFFOLVdQWUNLc2JRVnpaSVNjRm1KMzYzVE5HUVI3U25EOWh3Sk8xMnRFVXM3VFBNbHc?oc=5)
+
+---
+
 ### [[위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
 
 2026-12-17 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
@@ -56,6 +186,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
+
+---
+
+### [복통과 전신 부종을 동반한 한 어린 소녀가 루푸스로 인한 신정맥 혈전증 진단을 받았습니다.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0w0SGNMUnMtSGE1R0doWHEycmxib0hNR1g3WFFRazZyY01YZnpPMi1LTmN4R3MzQVVmZGE2WVk5aTBSS2ZzZk9yLTdJb2tzWWo0dHNiMXliUk52bmZXVkpialN2cDFDM1dUUGFtNE13Zmx0Tm9XOTVUUF9hSElwS3pRam9Md1VSNnlBZ3lmcl9vQ2JRUGRsOV83ejFhVU9LZXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">혈전증</span>
+
+<span class="news-basis">연결 근거: “혈전증” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0w0SGNMUnMtSGE1R0doWHEycmxib0hNR1g3WFFRazZyY01YZnpPMi1LTmN4R3MzQVVmZGE2WVk5aTBSS2ZzZk9yLTdJb2tzWWo0dHNiMXliUk52bmZXVkpialN2cDFDM1dUUGFtNE13Zmx0Tm9XOTVUUF9hSElwS3pRam9Md1VSNnlBZ3lmcl9vQ2JRUGRsOV83ejFhVU9LZXc?oc=5)
 
 ---
 
@@ -79,6 +219,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [[칼럼] 겨울철 가슴 조이고 답답? 협심증·심근경색 주의](https://news.google.com/rss/articles/CBMibkFVX3lxTFB5ZXB6VGYyX3dYbmFKV2RhTU5QamZKbC1kS0RNcFV1ZDZNQnl1WWF5ME5BVWl0cEh2Q1dFTGJ6cEk5NmhBVDZLTzdZalAxb3BfdmxCWndkU3NGZ3dNa3M3SGNJSVd2VFNnV1E5V193?oc=5)
+
+2026-12-16 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFB5ZXB6VGYyX3dYbmFKV2RhTU5QamZKbC1kS0RNcFV1ZDZNQnl1WWF5ME5BVWl0cEh2Q1dFTGJ6cEk5NmhBVDZLTzdZalAxb3BfdmxCWndkU3NGZ3dNa3M3SGNJSVd2VFNnV1E5V193?oc=5)
+
+---
+
 ### [복잡한 관상동맥질환, 우회술 장기 이점은 심근경색·재시술 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVm44NGdpeC1CVzVEeDlvcXFhckxOWTEwblhGazliQlNndDJjeHBxaXBFVzlya2xMRlZuZTNMY0QzeFRQdE91NDJFTldNTTdBNHM4ZlNkQTVHcWlxVWpQMEJFLUpIZk5GRWw2NQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">관상동맥질환</span>
@@ -86,6 +236,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVm44NGdpeC1CVzVEeDlvcXFhckxOWTEwblhGazliQlNndDJjeHBxaXBFVzlya2xMRlZuZTNMY0QzeFRQdE91NDJFTldNTTdBNHM4ZlNkQTVHcWlxVWpQMEJFLUpIZk5GRWw2NQ?oc=5)
+
+---
+
+### [가슴 조이고 숨까지 차다면... 협심증과 심근경색 구별법](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CdG41VEsxZUFnUlNsZGdTVUdSSE81dC1seldiS1J6YkpNclhEQnFReTZFNDRCb3NVUkRnMll2QXh1X21Ca1hieURleEd4bGozN2FmSHZ1RWE1VGRmUGE0RjFWdWVXTi1z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CdG41VEsxZUFnUlNsZGdTVUdSSE81dC1seldiS1J6YkpNclhEQnFReTZFNDRCb3NVUkRnMll2QXh1X21Ca1hieURleEd4bGozN2FmSHZ1RWE1VGRmUGE0RjFWdWVXTi1z?oc=5)
 
 ---
 
@@ -146,6 +306,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmxLbjc0bVdNZUtWN3JmblNrTDVxTUQ4OTREOElLZnFMYS1uZVJGVHRNN1lxNEdmakJDU0lFbVM4a0NMSFFoc0J2Q0xiaWpJcnFBWE82WEZMMG1IcG16azZwelV2MnI4T1cxWmotSDdqZGw1bFZHY2xoR21Yb1Jhc1lZVjJQZkUtWkpOTHVsMGNHWEZoblpLNHUxSzFiY2UwZXViXzVR?oc=5)
+
+---
+
+### [옛 전남·광주 심근경색증 발생률 전국 1·2위…전국 평균 웃돌아](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2T3FKVENyNy1tQW5vdW44WGpLb0V6OE5VcXZMRkRoOWZjNlVBT0VhamctbGJSTm5YeGJMcGhNc3ZJWWM2djFET3I2dm1obE5uTDZyNU56NW5VWWZ3SFpWTW9sUHdvSXNodS1rbUhlZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “심근경색증” → 기존 적응증</span>
+
+출처: [전남일보|진일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2T3FKVENyNy1tQW5vdW44WGpLb0V6OE5VcXZMRkRoOWZjNlVBT0VhamctbGJSTm5YeGJMcGhNc3ZJWWM2djFET3I2dm1obE5uTDZyNU56NW5VWWZ3SFpWTW9sUHdvSXNodS1rbUhlZw?oc=5)
+
+---
+
+### [심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은 오히려 높아졌다](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmRVBkVFV6Z3pKd2RGWjJWdlR6ZDljeEd2bnFfT29naU80a3VwMTdsSDRJWnVWVzRLYmlkd0RwZVFadGIzMkdjS25qYW1FTVR2Mkhz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmRVBkVFV6Z3pKd2RGWjJWdlR6ZDljeEd2bnFfT29naU80a3VwMTdsSDRJWnVWVzRLYmlkd0RwZVFadGIzMkdjS25qYW1FTVR2Mkhz?oc=5)
 
 ---
 
@@ -356,56 +536,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DOWRaV05JVGRkV3BvX21wdHVuWHBSMURVOVkwN0puZTNfOUkxVDJEWjh2YXBSbXQ1QVFLQzd0dnpjMXU1VnJ4ZVhqTDVYMW1qLWlTdjdkVk1iUjktRVhhaFFFWGRtc2ZXTnNiXw?oc=5)
-
----
-
-### [심근경색·뇌졸중, 30년 전부터 징후 있었다…연구](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdkNucXlnYy04dmxtb1VTbFd6MndCV2MwNTJ2ZXNhTzRuRnV1VFM2SjY5ZmhfU1hFekdCUEdHQkpHQlBXR28yc201WjhteWI5RXJkeXhnZkpTb2NGMVEwbWVwS1U3WUJMeVp5LVVNVE9uck0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [디지털투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdkNucXlnYy04dmxtb1VTbFd6MndCV2MwNTJ2ZXNhTzRuRnV1VFM2SjY5ZmhfU1hFekdCUEdHQkpHQlBXR28yc201WjhteWI5RXJkeXhnZkpTb2NGMVEwbWVwS1U3WUJMeVp5LVVNVE9uck0?oc=5)
-
----
-
-### [“심근경색부터 부정맥까지”… 서울 동부권 심장질환 치료 인프라 강화](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
----
-
-### [심근경색 후 베타차단제, 환자 위험도 따라 효과 차이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aEFBNkJvSUZVclktSDV0V0JoR3N5MkViUEp5SFVtQXFUMnBXTk9LTkVna2gtc3ZybVZObWZIM0p6UWdHZWhTZks1SFRfdWhjYjFGSTg2OHpwN3dXM1hjTjZiLWFXVUlSOXZpR9IBb0FVX3lxTE5zM2VrQTFfeXlzRGp4N2hSZ2Z1WUd2d1RKZkdhTnk0X3ZDZlI3cmtVMS02LWNCR1RQNy1DdlhkYzVUazVlS1FiaGhZeUZnSDJMelZOckdNenAtc2Vqc3ZPUUVqSGdQRWF6Z214MDFZcw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [e-의료정보](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aEFBNkJvSUZVclktSDV0V0JoR3N5MkViUEp5SFVtQXFUMnBXTk9LTkVna2gtc3ZybVZObWZIM0p6UWdHZWhTZks1SFRfdWhjYjFGSTg2OHpwN3dXM1hjTjZiLWFXVUlSOXZpR9IBb0FVX3lxTE5zM2VrQTFfeXlzRGp4N2hSZ2Z1WUd2d1RKZkdhTnk0X3ZDZlI3cmtVMS02LWNCR1RQNy1DdlhkYzVUazVlS1FiaGhZeUZnSDJMelZOckdNenAtc2Vqc3ZPUUVqSGdQRWF6Z214MDFZcw?oc=5)
-
----
-
-### [세 명이 연이어 급성 심근경색을 겪었습니다. 의사들은 심근경색의 징후를 설명하며 신속한 응급 치료의 중요성을 강조했습니다.](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcUp3elZxZ1htZHktN1FhYmlEaUhINEdnSkdKM2U3V0o2SVE4cDI4Qm5MYWJjb3VzR041NlIxYnRnSGhtYTM3UWd2dS1tTTFDUGEzWG1HNE1SeXh0bVVNc3VRRjZvUWR5OHJmUi16RWhPV29YUDNqRlJ1RGZzcXlLZ2o0UDFVTTZkRjM3Z3JxRUY1WE1heXZQdlZXUkFjR3J1YjRrM2V2Y01WN0VsLUZOZnFoX0pMWVZ3ZHhSYk90YWFpbHZlc1lRY0VKMDREbGNM?oc=5)
-
-2026-11-29 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcUp3elZxZ1htZHktN1FhYmlEaUhINEdnSkdKM2U3V0o2SVE4cDI4Qm5MYWJjb3VzR041NlIxYnRnSGhtYTM3UWd2dS1tTTFDUGEzWG1HNE1SeXh0bVVNc3VRRjZvUWR5OHJmUi16RWhPV29YUDNqRlJ1RGZzcXlLZ2o0UDFVTTZkRjM3Z3JxRUY1WE1heXZQdlZXUkFjR3J1YjRrM2V2Y01WN0VsLUZOZnFoX0pMWVZ3ZHhSYk90YWFpbHZlc1lRY0VKMDREbGNM?oc=5)
-
----
-
-### [“뇌졸중 위험 오른다”… 내과 의사가 경고한 ‘정제 탄수화물’ 식품](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE41YW5wRjJaMjY3cVdwOGE1cTV6cTVpZ2tVQWFEcGZhTEp6U0llUU1WVkR3T3BpUjRsUk15ZkNXUk15aWNBTFJTVWl3UjZzU05tNU1iZnFUcHUzWmFQRktXa1lWMDNFOXFyNDR2N1JsQTFqUE51eXJxS29TamRtMFE?oc=5)
 
 ---
 

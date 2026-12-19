@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Calcifediol 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/calcifediol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Calcifediol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Calcifediol 관련 뉴스는 무엇인가요?">
-<strong>Calcifediol</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Calcifediol</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/calcifediol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
 
 ### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
 
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWW4yNDYtcVlZLU5lWTNtVkd1c1BjN2gtVW9LblhVV3JndzBXTDdrVDdlLVQ0M0xRcnZuNzB4dVgyWUw3bkhPdWxKOU9QT3l1N1lKWUlHUnB2TVlhNVlzT1FEMk10aGpjc0hLT2ZxUEJsYmI3T05EbG9iQ2FiNURsTkZNbEo4UVpNTFJhaw?oc=5)
+
+---
+
+### [9세 소년이 말기 신부전으로 투병 중입니다. 의사들은 많은 어린이들이 흔히 가지고 있는 습관에 대해 경고합니다.](https://news.google.com/rss/articles/CBMitgFBVV95cUxNcE5PVENqc3RiTUxqVjhXR0dDamMzSnhpTG55c0MwZmFtclRxazVRYTZoOEFyNFllZjBpOVNsS3huR1laTU5VSDBfdEYtc2lwcXU3bWNoaFlZeE50YmNuMmw4TVFOM3NlX0REb1VYNDhxMmhsZzBhSkJiekg3REQzWmplZ3V0bHNSdEM0Z3JjWFdiVHI4Q0lYcVFHNEUtNDlmWGlMaWw3aENYSTI0My1kVmc5U2hIUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxNcE5PVENqc3RiTUxqVjhXR0dDamMzSnhpTG55c0MwZmFtclRxazVRYTZoOEFyNFllZjBpOVNsS3huR1laTU5VSDBfdEYtc2lwcXU3bWNoaFlZeE50YmNuMmw4TVFOM3NlX0REb1VYNDhxMmhsZzBhSkJiekg3REQzWmplZ3V0bHNSdEM0Z3JjWFdiVHI4Q0lYcVFHNEUtNDlmWGlMaWw3aENYSTI0My1kVmc5U2hIUQ?oc=5)
 
 ---
 
