@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Salsalate 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/salsalate/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Salsalate 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Salsalate 관련 뉴스는 무엇인가요?">
-<strong>Salsalate</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Salsalate</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/salsalate/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (22건)
 
 ### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 
@@ -58,6 +58,36 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
+
+---
+
+### [세브란스병원 류마티스내과, APLAR 우수센터 3회 선정](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+---
+
+### [류마티스 임상비 고형암으로…페니트리움바이오, 美 법인에 100억 출자](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+---
+
+### ['키트루다' 만료 앞둔 머크…신약 '툴리소키바트' 대장염 뚫고 류마티스 막혔다](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
 
 ---
 

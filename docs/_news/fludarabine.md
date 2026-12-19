@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fludarabine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Fludarabine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Fludarabine 관련 뉴스는 무엇인가요?">
-<strong>Fludarabine</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Fludarabine</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ last_modified_at: 2026-12-17
 <li>골수이형성증후군 (myelodysplastic syndrome)</li>
 <li>미분류 골수이형성증후군 (unclassified myelodysplastic syndrome)</li>
 <li>partial deletion of the long arm of chromosome 5</li>
-<li>diabetic nephropathy</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 당뇨병성 신증</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (26건)
+## 관련 뉴스 (27건)
 
 ### [Tempest, 다발성 골수종 CAR-T 임상서 평가 가능 환자 전원 반응 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heno5NDA1ZjIxck1jTTNadnF6MDRNakJyTWo2aW40WFRrWDZwbEl1YlJOZ21tV1AzSWhWWGx5R1ZPQk9tRzdJTHdEMTNyUjlFalA2anMwaEJJQkhrclZTZW81Tl94MnlUNDI0cTQ2bDY?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “다발골수종” → 예측 적응증 ‘형질세포 골수종 (plasma cell myeloma)’ (L5)</span>
 
 출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTFBoRFpieUllbS1uMDBHVWdtajFZX0NiT0pDWlBrSW02V0NSTU53R01ScEJKRXF5Vmd1NUQ3T3VURHprSDh5NGdhVV9hSEczRGR1M3Vpak1jUWdwS3NuVjRGLU9hamRLS2F6T1VQOFh1WUg?oc=5)
+
+---
+
+### [압타바이오, 급성신손상·당뇨병성 신증 치료제 패키지 기술이전 검토](https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MVklQclNvek53dHdBcGNGWXpqYlpIdUZXektGWTJfaGFXSlRLcHhseDlKNi04dHhrUUdFMHFxZ0JvMXBvUjJjYV9BXzRVeGVCSmFEQjFkS3ZJUEthNHVmUlBTR1gxc3R1QTZwZE00QlliWjBwTndrMVotSE5KMQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">당뇨병성 신증</span>
+
+<span class="news-basis">연결 근거: “당뇨병성 신증” → 예측 적응증 ‘diabetic nephropathy’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MVklQclNvek53dHdBcGNGWXpqYlpIdUZXektGWTJfaGFXSlRLcHhseDlKNi04dHhrUUdFMHFxZ0JvMXBvUjJjYV9BXzRVeGVCSmFEQjFkS3ZJUEthNHVmUlBTR1gxc3R1QTZwZE00QlliWjBwTndrMVotSE5KMQ?oc=5)
 
 ---
 

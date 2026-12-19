@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pregabalin 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Pregabalin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Pregabalin 관련 뉴스는 무엇인가요?">
-<strong>Pregabalin</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Pregabalin</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
+
+### [한독테바, 소아·청소년 편두통 인포그래픽 공개…학교생활 영향 안내](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNzdYVlBySE51am5xTHg5aEVEUXI0N1FyUFd4YzZUNjF5eThMMXlfOWR0eFA1MWhKWTdpSGtzZkV3NlNseWxPWG5DSkl3V3JaTFl4R2tFbTRnajdRaDJidEl5c2tXcHc2cmfSAW5BVV95cUxNbjRjWl9Sdzk3RXNWRDJWUW5VN2RLQkF4WklFS2M1R2kxaXp3M1Q4aHNqb2U0ZTNHV1I1U3pmOG56RzM3dmF1c1U5Q1NweEpiaFdRdGE1UnJQeUVzcTh3NEZKMDNMMFBZV001WUhOdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [더임팩트](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNzdYVlBySE51am5xTHg5aEVEUXI0N1FyUFd4YzZUNjF5eThMMXlfOWR0eFA1MWhKWTdpSGtzZkV3NlNseWxPWG5DSkl3V3JaTFl4R2tFbTRnajdRaDJidEl5c2tXcHc2cmfSAW5BVV95cUxNbjRjWl9Sdzk3RXNWRDJWUW5VN2RLQkF4WklFS2M1R2kxaXp3M1Q4aHNqb2U0ZTNHV1I1U3pmOG56RzM3dmF1c1U5Q1NweEpiaFdRdGE1UnJQeUVzcTh3NEZKMDNMMFBZV001WUhOdw?oc=5)
+
+---
 
 ### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
 

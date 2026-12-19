@@ -37,6 +37,16 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (50건)
 
+### [“혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나타난 놀라운 변화 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증; “혈압” → 기존 적응증</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
+
+---
+
 ### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
@@ -59,7 +69,7 @@ last_modified_at: 2026-12-19
 
 ### [“나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민 반찬’](https://news.google.com/rss/articles/CBMif0FVX3lxTE5faEZoc1drQWFRYzQ1Rl9XbUxXSVFZTTkxMUJuTUFuYldKeXhzcmNNTVRzay1JQjYxWVNHYmhPQWlRVHdyeWtsd3VrX2pDZWVpWFVRVVBKNEdJcnJaNzhNbjR1S3c3Qkw2bnhUSUw5cFI1akhRcmhUS3dQU3lwNDQ?oc=5)
 
-2026-12-18 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">췌장염</span>
+2026-12-18 <span class="news-indication-tag">혈당</span>
 
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
@@ -227,19 +237,9 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [[전문가 칼럼] 발이 땅에 붙은 듯 멈춘다, 파킨슨병 보행 동결 극복법](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4R2QtbXZqYTljY3hCSzNYb0V3Ujk1VGxoNWp3bzVZdGpNNVRmeEIyUGtORlVUX0tkbWROcTFCUUVYYzhBNmFRR2lhTnA0VUhYRVNqRXBJMi1PNll6THpoLUxVNA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [조세금융신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4R2QtbXZqYTljY3hCSzNYb0V3Ujk1VGxoNWp3bzVZdGpNNVRmeEIyUGtORlVUX0tkbWROcTFCUUVYYzhBNmFRR2lhTnA0VUhYRVNqRXBJMi1PNll6THpoLUxVNA?oc=5)
-
----
-
 ### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
 
-2026-12-15 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+2026-12-15 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
@@ -309,7 +309,7 @@ last_modified_at: 2026-12-19
 
 ### [2030 청년층 위협하는 암·만성질환, 건강검진으로 조기 진단에 힘써야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
 
-2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
@@ -329,11 +329,21 @@ last_modified_at: 2026-12-19
 
 ### [30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’ 관리](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
 
-2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+---
+
+### [혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZUphcUlXbDJrd0Zvc3VXdjBKekpUem1zb0YyT2JUS1pxUmR6Ym9lTzBCYzRMMGE2TVdKcjdXOWtwSmJ4dEFPVmdQZk05X1dvdHY1c0V0Ukw5R1hPcGFTN2szNTVGekpCSGdqVHZTM0E1cWhHVUs5SGNn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [www.twig24.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZUphcUlXbDJrd0Zvc3VXdjBKekpUem1zb0YyT2JUS1pxUmR6Ym9lTzBCYzRMMGE2TVdKcjdXOWtwSmJ4dEFPVmdQZk05X1dvdHY1c0V0Ukw5R1hPcGFTN2szNTVGekpCSGdqVHZTM0E1cWhHVUs5SGNn?oc=5)
 
 ---
 
@@ -344,6 +354,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [데일리메디팜](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pMHdSVlZMVXBTdUU4R283SGxyRUlRcmlTMXJZdlAxcW56T0JqbjhpMUJVZ3dzZm95dXp0YzM5aU1hcWN1UGJ3bzlzRVY2cTN5bE5wMUNhM09IeW5ERUYtb0xZeXhnNFROY2pTRTV3?oc=5)
+
+---
+
+### [[건강톡톡] 갈증·다뇨 느끼면 늦다… 2030 덮친 ‘침묵의 당뇨’](https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSjBjZmdJcHdoWVpCdVJ5SXhWazU5aVBIWFNuc0FUdkdmMTg5LVNaM1NIM25qb1F4ODA1ZGlTZHVzdUZpTmg3cUpCeDlVbUZBU3dmazN5b1M4Tk5DMWVpM0xON0VhZ00xd1pzVTF3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSjBjZmdJcHdoWVpCdVJ5SXhWazU5aVBIWFNuc0FUdkdmMTg5LVNaM1NIM25qb1F4ODA1ZGlTZHVzdUZpTmg3cUpCeDlVbUZBU3dmazN5b1M4Tk5DMWVpM0xON0VhZ00xd1pzVTF3?oc=5)
 
 ---
 
@@ -429,7 +449,7 @@ last_modified_at: 2026-12-19
 
 ### [심장마비·뇌졸중 위험, 30년 전부터 예측 가능](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
 
-2026-12-11 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+2026-12-11 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE1CSHZENWxldGFWdWdBYndsYl9NSFd0Y2I0ZFFPTDZfbEhTMkxFMVZnUEpSc3p1b2ptdzNrOHBQN3Q3c0xNRU9hekFFWHZvTkN4My1Yb25zV01EWm94ZW00MHgzSEVLM3pFN3fSAW9BVV95cUxNN3l0S0pZOTBGMWNkZFhGNUZPUEZFZi04MzhHenZjdjVNMWt1dkU5MHY2eUgzOE1NeFFNMVlyZ2V5OVhFSV9CZUhGb3BseHFkWVJlX1lGc3ptWmZMNTFUZ2dhZWFMNW9FNUc1dGRKcXM?oc=5)
-
----
-
-### [당뇨·고혈압·심부전 아우른다…LG화학, 치료제 성장판 확대](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증; “고혈압” → 기존 적응증</span>
-
-출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
-
----
-
-### [비만치료제, 오십견 치료 옵션 가능성 확인돼](https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaEpFM2pLeVBNcXJNYl91cUUwNEhNbElGM285SHE1el9rOVRLanVuNE92bzlaYWY5US0xekNWNjFuSzF1TW9sZTFqamlnaGpDemFTcVg4MmNIQk85SlNWejlzLUlSeVdFaFNv?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaEpFM2pLeVBNcXJNYl91cUUwNEhNbElGM285SHE1el9rOVRLanVuNE92bzlaYWY5US0xekNWNjFuSzF1TW9sZTFqamlnaGpDemFTcVg4MmNIQk85SlNWejlzLUlSeVdFaFNv?oc=5)
 
 ---
 

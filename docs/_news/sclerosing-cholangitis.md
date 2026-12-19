@@ -3,9 +3,9 @@ layout: default
 title: "원발성 경화성 담관염 (sclerosing cholangitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "원발성 경화성 담관염 (sclerosing cholangitis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 12개."
+description: "원발성 경화성 담관염 (sclerosing cholangitis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 14개."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 원발성 경화성 담관염 (sclerosing cholangitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="원발성 경화성 담관염 (sclerosing cholangitis) 관련 뉴스는 무엇인가요?">
-<strong>원발성 경화성 담관염 (sclerosing cholangitis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 12개입니다.
+<strong>원발성 경화성 담관염 (sclerosing cholangitis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 14개입니다.
 </p>
 
 <div class="key-takeaway">

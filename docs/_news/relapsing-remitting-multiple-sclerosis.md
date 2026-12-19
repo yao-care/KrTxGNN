@@ -3,9 +3,9 @@ layout: default
 title: "재발완화형 다발성경화증 (relapsing-remitting multiple sclerosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "재발완화형 다발성경화증 (relapsing-remitting multiple sclerosis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 2개."
+description: "재발완화형 다발성경화증 (relapsing-remitting multiple sclerosis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 3개."
 permalink: /news/relapsing-remitting-multiple-sclerosis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-19
 ---
 
 # 재발완화형 다발성경화증 (relapsing-remitting multiple sclerosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="재발완화형 다발성경화증 (relapsing-remitting multiple sclerosis) 관련 뉴스는 무엇인가요?">
-<strong>재발완화형 다발성경화증 (relapsing-remitting multiple sclerosis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 2개입니다.
+<strong>재발완화형 다발성경화증 (relapsing-remitting multiple sclerosis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">

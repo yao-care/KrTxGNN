@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tenoxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Tenoxicam 관련 뉴스
@@ -69,6 +69,36 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
+
+---
+
+### [세브란스병원 류마티스내과, APLAR 우수센터 3회 선정](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+---
+
+### [류마티스 임상비 고형암으로…페니트리움바이오, 美 법인에 100억 출자](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+---
+
+### ['키트루다' 만료 앞둔 머크…신약 '툴리소키바트' 대장염 뚫고 류마티스 막혔다](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [의협신문](https://news.google.com/rss/articles/CBMickFVX3lxTE1lc3JsYUFHTWJGM1J0N183SjdLNXlDWXpwQW1qMkozdzNIYWFQVHo4RS1sS1lvbGxTY2IzYmVUN19QbXV6VDM5eEtVd0pULWU2OUFxZDJOUlNEaTlhV0dQRGQyY3FZTHJCTlRpdzNFVjNRQQ?oc=5) · [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5pcWZvMHFPSkpDY09jMEtyV01yMnVHam1uN3h2MU9WbmVvNTYyRDdOMExiS0Z6MEl6RmhtaHg4MGZpTE5h?oc=5)
-
----
-
-### [한국유씨비제약 ‘빔젤릭스’, 건선성 관절염·강직성 척추염 급여 확대](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHBTRjdQUGRYeVRfd3Mwa1pQdnVobWhiZHNwOTRubUMwRHQwRjZZZFBpNF9rTUI4Rkt2SzNDdWNMVHdmdDBiMU1lMTFSNWM1YmRQakVyYnJOaXRDUmwzb2hVLWNObllyUk9ZR0pQb3ZKdXl2U2h0TmlXMWZsNDlDcXF3?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE54cmFjR0h3aEtQOU00VUdsMU9hR3A3VW9SSDFlZEgwU2ZBalpiVi1peVZMMi1CY1c1M0JCX1hkUFY2SGlQVGszQ2Z0T1pqZFB6RUp6YXBMVVp0Z3ZELVExZmQyY05tblhRbzZWcg?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9VckpZMkZCZDgzVDloejVFR284VXpLeXh6aXZVeGsyR2NFVWt3OXFCWHotemp1eFFELThLZVV3QUwwRXhBSF9wb3oyS0pRUnlicEQxT2kwU3NHMEdINDVsN1FlQk1DVjgxTXR3?oc=5)
-
----
-
-### [전기빗으로 탈모 치료? 생쥐 실험선 거의 100% 효과](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
-
----
-
-### [“다들 잘못 알고 있다”…의사가 말하는 탈모 예방하는 데 가장 중요한 습관](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
 
 ---
 

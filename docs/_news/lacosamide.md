@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Lacosamide 관련 뉴스는 무엇인가요?">
-<strong>Lacosamide</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Lacosamide</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (25건)
 
 ### [강박증 앓는 공익요원, 도서관서 갑자기 ‘소화기 난사’](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mcFRWandXTVcxUGdjcXJKQXpNYUswVlZ0ZzItU3ZJSFRVMlM5anJScFNBYUlqNVJzcFFOSXpaVTU4WFMxcGNxeHVqWjNmdVlpSGxyUg?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “강박장애” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L5)</span>
 
 출처: [위키트리](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5MVJhVnlyVkhHbXRLazZMd2QzQk44QnUxdTZVaklPeFlYQnFUOFlCZ3lzbm9Gb3JjOF9GRkVOUnM4c2VNN2hOZDg4UWpwRUQ3MWlLV2ln?oc=5)
+
+---
+
+### [한독테바, 소아·청소년 편두통 인포그래픽 공개…학교생활 영향 안내](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNzdYVlBySE51am5xTHg5aEVEUXI0N1FyUFd4YzZUNjF5eThMMXlfOWR0eFA1MWhKWTdpSGtzZkV3NlNseWxPWG5DSkl3V3JaTFl4R2tFbTRnajdRaDJidEl5c2tXcHc2cmfSAW5BVV95cUxNbjRjWl9Sdzk3RXNWRDJWUW5VN2RLQkF4WklFS2M1R2kxaXp3M1Q4aHNqb2U0ZTNHV1I1U3pmOG56RzM3dmF1c1U5Q1NweEpiaFdRdGE1UnJQeUVzcTh3NEZKMDNMMFBZV001WUhOdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [더임팩트](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNzdYVlBySE51am5xTHg5aEVEUXI0N1FyUFd4YzZUNjF5eThMMXlfOWR0eFA1MWhKWTdpSGtzZkV3NlNseWxPWG5DSkl3V3JaTFl4R2tFbTRnajdRaDJidEl5c2tXcHc2cmfSAW5BVV95cUxNbjRjWl9Sdzk3RXNWRDJWUW5VN2RLQkF4WklFS2M1R2kxaXp3M1Q4aHNqb2U0ZTNHV1I1U3pmOG56RzM3dmF1c1U5Q1NweEpiaFdRdGE1UnJQeUVzcTh3NEZKMDNMMFBZV001WUhOdw?oc=5)
 
 ---
 

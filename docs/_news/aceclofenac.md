@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Aceclofenac 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/aceclofenac/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Aceclofenac 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Aceclofenac 관련 뉴스는 무엇인가요?">
-<strong>Aceclofenac</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Aceclofenac</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/aceclofenac/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (29건)
+
+### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+---
 
 ### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 
@@ -48,6 +58,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
+
+---
+
+### [진단 까다로운 류마티스관절염…˝산정특례 신뢰성 제고˝:동아경제신문 & daenews.co.kr](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [동아경제](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
 
 ---
 
@@ -61,6 +81,36 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [세브란스병원 류마티스내과, APLAR 우수센터 3회 선정](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+---
+
+### [류마티스 임상비 고형암으로…페니트리움바이오, 美 법인에 100억 출자](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+---
+
+### ['키트루다' 만료 앞둔 머크…신약 '툴리소키바트' 대장염 뚫고 류마티스 막혔다](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
+
+---
+
 ### [발 관절염 깔창 효과 크지 않다?… "오히려 새 통증 유발할 수도"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
 
 2026-12-16 <span class="news-indication-tag">관절염</span>
@@ -68,6 +118,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
+
+---
+
+### [MSD 툴리소키바트, 궤양성 대장염 3상서 관해율 높여…류마티스관절염 2상은 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
 
 ---
 

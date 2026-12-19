@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nitrofurantoin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nitrofurantoin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Nitrofurantoin 관련 뉴스는 무엇인가요?">
-<strong>Nitrofurantoin</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Nitrofurantoin</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-18
 <li>류마티스 관절염 (rheumatoid arthritis)</li>
 <li>상염색체 우성 가족성 혈뇨-망막 세동맥 사행-구축 증후군 (autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome)</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
-<li>diabetic nephropathy</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 당뇨병성 신증</span></li>
 <li>단지증-합지증 증후군 (brachydactyly-syndactyly syndrome)</li>
 <li>콜로보마성 소안구증-근위지단 이형성 증후군 (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
 <li>경화성 담관염 (sclerosing cholangitis)</li>
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (18건)
+
+### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+---
+
+### [진단 까다로운 류마티스관절염…˝산정특례 신뢰성 제고˝:동아경제신문 & daenews.co.kr](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [동아경제](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
+
+---
 
 ### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wY2RvSDRYZzNLcjd1bXFfQnJRNXljSGs0bHY4THlSMnpoZmRZNU44WW1ydzdVc1k0WkNMRkJVdjRONllXanVObjJCUnN4WVZ0WVhRM1JQYWkybWtGUUdCMm1MWC1HRzNLdlZNV1ZGS3N5M2M?oc=5)
 
@@ -61,6 +81,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
 
 출처: [약업닷컴](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlubVBGZ09MZlVLN2tuVFJ1VzJvUHY3aVRNUmZJMi0ySVFZTXFFRmEtWktYSExXLTlwaldRbmR5WnJiRGhuMjZGcDdLYk05ZFJtX1hqNmhqVFFWWFFnd1BCemFfTjFrXy04SmJSblJMQ01za1k1X2xVVXNrbHhOZHBjSzhack1renFXYmVNRWZ5MTBjb211QkhR?oc=5)
+
+---
+
+### [MSD 툴리소키바트, 궤양성 대장염 3상서 관해율 높여…류마티스관절염 2상은 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
+
+---
+
+### [압타바이오, 급성신손상·당뇨병성 신증 치료제 패키지 기술이전 검토](https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MVklQclNvek53dHdBcGNGWXpqYlpIdUZXektGWTJfaGFXSlRLcHhseDlKNi04dHhrUUdFMHFxZ0JvMXBvUjJjYV9BXzRVeGVCSmFEQjFkS3ZJUEthNHVmUlBTR1gxc3R1QTZwZE00QlliWjBwTndrMVotSE5KMQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">당뇨병성 신증</span>
+
+<span class="news-basis">연결 근거: “당뇨병성 신증” → 예측 적응증 ‘diabetic nephropathy’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MVklQclNvek53dHdBcGNGWXpqYlpIdUZXektGWTJfaGFXSlRLcHhseDlKNi04dHhrUUdFMHFxZ0JvMXBvUjJjYV9BXzRVeGVCSmFEQjFkS3ZJUEthNHVmUlBTR1gxc3R1QTZwZE00QlliWjBwTndrMVotSE5KMQ?oc=5)
 
 ---
 

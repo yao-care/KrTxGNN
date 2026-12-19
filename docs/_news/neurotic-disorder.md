@@ -3,9 +3,9 @@ layout: default
 title: "노이로제 (neurotic disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "노이로제 (neurotic disorder) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 6개."
+description: "노이로제 (neurotic disorder) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 7개."
 permalink: /news/neurotic-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # 노이로제 (neurotic disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="노이로제 (neurotic disorder) 관련 뉴스는 무엇인가요?">
-<strong>노이로제 (neurotic disorder)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 6개입니다.
+<strong>노이로제 (neurotic disorder)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">

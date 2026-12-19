@@ -3,7 +3,7 @@ layout: default
 title: "강박증 (obsessive-compulsive disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "강박증 (obsessive-compulsive disorder) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 3개."
+description: "강박증 (obsessive-compulsive disorder) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 6개."
 permalink: /news/obsessive-compulsive-disorder/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="강박증 (obsessive-compulsive disorder) 관련 뉴스는 무엇인가요?">
-<strong>강박증 (obsessive-compulsive disorder)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 3개입니다.
+<strong>강박증 (obsessive-compulsive disorder)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">

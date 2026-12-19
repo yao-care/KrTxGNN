@@ -3,9 +3,9 @@ layout: default
 title: "폐고혈압 (pulmonary hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "폐고혈압 (pulmonary hypertension) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 16개."
+description: "폐고혈압 (pulmonary hypertension) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 21개."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # 폐고혈압 (pulmonary hypertension) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="폐고혈압 (pulmonary hypertension) 관련 뉴스는 무엇인가요?">
-<strong>폐고혈압 (pulmonary hypertension)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 16개입니다.
+<strong>폐고혈압 (pulmonary hypertension)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 21개입니다.
 </p>
 
 <div class="key-takeaway">

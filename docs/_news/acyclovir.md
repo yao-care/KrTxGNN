@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acyclovir 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Acyclovir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Acyclovir 관련 뉴스는 무엇인가요?">
-<strong>Acyclovir</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Acyclovir</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드 원인 실마리](https://news.google.com/rss/articles/CBMibEFVX3lxTE12YUJnS1cwOTY4TGh3bkoyNHlZNy01SXpOM2tIeWhqdkUyM1lZaHllOVYxaTJ4WmdZa2MxNHFsajFvWjZzdEpJaFp5WTI2SkhrYUd2ZGUyZFZPNlFzNkxfZTllNTdrTEJ0TlZCYg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">롱코비드</span>
+
+<span class="news-basis">연결 근거: “롱코비드” → 예측 적응증 ‘sequela of COVID-19’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE12YUJnS1cwOTY4TGh3bkoyNHlZNy01SXpOM2tIeWhqdkUyM1lZaHllOVYxaTJ4WmdZa2MxNHFsajFvWjZzdEpJaFp5WTI2SkhrYUd2ZGUyZFZPNlFzNkxfZTllNTdrTEJ0TlZCYg?oc=5)
+
+---
 
 ### [노보의 비만·당뇨약 위고비·오젬픽 성분, 코로나19 후유증 치료 길 열까](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
 

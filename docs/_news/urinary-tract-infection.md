@@ -3,9 +3,9 @@ layout: default
 title: "요로감염 (urinary tract infection) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "요로감염 (urinary tract infection) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 4개."
+description: "요로감염 (urinary tract infection) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 5개."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # 요로감염 (urinary tract infection) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="요로감염 (urinary tract infection) 관련 뉴스는 무엇인가요?">
-<strong>요로감염 (urinary tract infection)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 4개입니다.
+<strong>요로감염 (urinary tract infection)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
