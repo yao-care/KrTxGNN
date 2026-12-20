@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetylcysteine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Acetylcysteine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Acetylcysteine 관련 뉴스는 무엇인가요?">
-<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (36건)
 
 ### [난방·스마트폰에 마르는 눈… 안구건조증 줄이는 인공눈물·생활 수칙](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CYTVSa2llRDlSb3MyNGJETlVvb1lBZDFnV0EwNkhWNjF1NFF1dm9pTUVjLTlsa2ZfaFBYcUI2Yjh0T1hMeUMtN201eXdfY0U?oc=5)
 
@@ -91,6 +91,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
+
+---
+
+### [‘축농증’ 가볍게 여겼는데...만성 부비동염 환자, 치매 위험 1.7배](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">만성 부비동염</span> <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
 
 ---
 

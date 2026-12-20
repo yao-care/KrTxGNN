@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ramipril 관련 뉴스
@@ -219,6 +219,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHlKb3o0RDIxVmlpLWtoNWx4QXNyeUR5SUdUU3gyQTNPWDJsWlV4M2pfWVhzOTd3MFFOLVdQWUNLc2JRVnpaSVNjRm1KMzYzVE5HUVI3U25EOWh3Sk8xMnRFVXM3VFBNbHc?oc=5)
+
+---
+
+### [만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
 
 ---
 
@@ -452,6 +462,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [잠을 너무 많이 자는 것이 건강 문제의 징후일까요?](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심장 질환</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
+
+---
+
 ### [불안은 ‘뇌’ 아닌 ‘심장’에서 비롯된다](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
 
 2026-12-13 <span class="news-indication-tag">불안</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
 
 출처: [위클리코리아](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
-
----
-
-### [반려견과 깊은 유대감, 우울·불안 관련 혈액 지표 낮았다 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
-
----
-
-### [고혈압·이상지질혈증 복합제 '네비로스타' 허가 손본다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNnRQRUdVYWZNS3ZYbHctSWlkbnVNN3JkM0Z0N2I3eGotcUFxT3htSzJDT1Jsel9WaTg2eDRadE1CQ3RlQXlLX3pZU1hoR2JCTU9IUnl3clBFTEpmYWVmZGRLQk9WeVd3b3p3Xw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNnRQRUdVYWZNS3ZYbHctSWlkbnVNN3JkM0Z0N2I3eGotcUFxT3htSzJDT1Jsel9WaTg2eDRadE1CQ3RlQXlLX3pZU1hoR2JCTU9IUnl3clBFTEpmYWVmZGRLQk9WeVd3b3p3Xw?oc=5)
 
 ---
 

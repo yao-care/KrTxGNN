@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sotatercept 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Sotatercept 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Sotatercept 관련 뉴스는 무엇인가요?">
-<strong>Sotatercept</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Sotatercept</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (48건)
+## 관련 뉴스 (50건)
 
 ### [“혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나타난 놀라운 변화 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
 
@@ -101,6 +101,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “요로상피암” → 예측 적응증 ‘transitional cell carcinoma’ (L5)</span>
 
 출처: [약업닷컴](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1WTFUb0xYZTFSTFZIUzZDQkx6aFhIWTFvd24wLVBpdUJ4RVBaYnlwMmp2Q3p0TFJOX1FOQ004cmxFS3YtUkZoRXc0Y1ZJVFptdmoxV1ViLVRnVHd4VHR3N25ySWlVR3FWdm1kRTFiOVdnSWc?oc=5)
+
+---
+
+### [만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
 
 ---
 
@@ -181,6 +191,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
+
+---
+
+### [잠을 너무 많이 자는 것이 건강 문제의 징후일까요?](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심장 질환</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
 
 ---
 

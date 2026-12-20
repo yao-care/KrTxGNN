@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Digoxin 관련 뉴스
@@ -215,6 +215,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHlKb3o0RDIxVmlpLWtoNWx4QXNyeUR5SUdUU3gyQTNPWDJsWlV4M2pfWVhzOTd3MFFOLVdQWUNLc2JRVnpaSVNjRm1KMzYzVE5HUVI3U25EOWh3Sk8xMnRFVXM3VFBNbHc?oc=5)
+
+---
+
+### [만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
 
 ---
 
@@ -478,6 +488,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [잠을 너무 많이 자는 것이 건강 문제의 징후일까요?](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심장 질환</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
+
+---
+
 ### [여성 심혈관질환, 더 이상 남성만의 병이 아니다… 폐경 이후 심근경색·뇌졸중 위험 높아지는 이유](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
 
 2026-12-13 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
-
----
-
-### [심장마비·뇌졸중 위험, 30년 전부터 예측 가능](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
-
-출처: [위클리코리아](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
-
----
-
-### [[경기도 소식] 아토피·천식 안심학교 982개교로 확대 건강 안전망 강화 등](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QYk5FZWxoWk4waXJhRGItZmxpRFpmMU4tYzFQYWUxd2pwNXV6Y0dOUWYxWFVmQlZUMGdCbkVRR1c5dEhmM2ZIWlp4OGQ1TTRjcFJWNkJqUGRGN1JRV0JoVWRiWHAwT2lC0gFrQVVfeXFMTTJLb255c2p2Y3VDbVhTdms1azJLN1hFRFptV0xBWXJ2X1hMUnF3SENXY0R0UWdHVndma1o3SG1FTW95cjM0c0Z6NnBva25NQUp3Y3cyOURMcXhjdDVrQmVJWkppQ0lDX1doeVU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [민주신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QYk5FZWxoWk4waXJhRGItZmxpRFpmMU4tYzFQYWUxd2pwNXV6Y0dOUWYxWFVmQlZUMGdCbkVRR1c5dEhmM2ZIWlp4OGQ1TTRjcFJWNkJqUGRGN1JRV0JoVWRiWHAwT2lC0gFrQVVfeXFMTTJLb255c2p2Y3VDbVhTdms1azJLN1hFRFptV0xBWXJ2X1hMUnF3SENXY0R0UWdHVndma1o3SG1FTW95cjM0c0Z6NnBva25NQUp3Y3cyOURMcXhjdDVrQmVJWkppQ0lDX1doeVU?oc=5)
 
 ---
 

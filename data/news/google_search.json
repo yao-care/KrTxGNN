@@ -1,14 +1,11 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T21:36:29.715215+00:00",
-  "count": 71,
+  "fetched_at": "2026-12-20T05:30:30.813189+00:00",
+  "count": 72,
   "queries": [
-    "당뇨병 신증",
-    "당뇨병성 리포이드 괴사증",
-    "당뇨병성 망막병증",
-    "당뇨병성 백내장",
     "당뇨병성 신장병증",
     "당뇨병성 신증",
+    "당화 결함을 동반한 선천성 당화 장애",
     "대동맥 기형",
     "대장 지방종",
     "대장질환",
@@ -62,58 +59,22 @@
     "만성 B형 간염",
     "만성 B형간염",
     "만성 C형 간염",
-    "만성 C형간염"
+    "만성 C형 간염 바이러스 감염",
+    "만성 C형간염",
+    "만성 부비동염",
+    "만성 비부비동염"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "3eee471b013d",
-      "title": "FDA, 노보 노디스크 차세대 비만치료제 ‘글렘웨이’ 美 시판 허가 - 헬스코리아뉴스",
-      "published": "2026-12-17T22:49:35+00:00",
-      "summary": "FDA, 노보 노디스크 차세대 비만치료제 ‘글렘웨이’ 美 시판 허가&nbsp;&nbsp;헬스코리아뉴스",
-      "sources": [
-        {
-          "name": "헬스코리아뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HRDJNaGNfQVV6NkNMSUlTTW5RUlZvWU1ING1sZFEzQTFXUFdYVU9zalhCMmdFbEVzNXlkNDZzMTRyTjhMbE5tX25oV0d5aWc1djZHQVVKZTZtVjhZMHdXaml6VkZRZnc?oc=5"
-        }
-      ],
-      "query": "당뇨병성 망막병증"
-    },
-    {
-      "id": "fea8939c0eaf",
-      "title": "삼성바이오에피스 '바이우비즈' 美 적응증 3→5개 확대 - 메디코파마",
-      "published": "2026-12-17T22:00:00+00:00",
-      "summary": "삼성바이오에피스 '바이우비즈' 美 적응증 3→5개 확대&nbsp;&nbsp;메디코파마",
-      "sources": [
-        {
-          "name": "메디코파마",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12Z0FNYXJuTjFGREpnQW5fUE9jZmtRRlkwSElNZWJieUw4dFVSZzM2bTdHV0FmQnhIRlE2eDZWLWlZUlRMd01IajB5VGJjUE9YMlVxSzNnbkFPMFhXQ2RrdWxuTlB2OVFCUUNpTUhaaVAyZw?oc=5"
-        }
-      ],
-      "query": "당뇨병성 망막병증"
-    },
-    {
-      "id": "72f8c239edc6",
-      "title": "[건강톡톡] 갈증·다뇨 느끼면 늦다… 2030 덮친 ‘침묵의 당뇨’ - 간호사신문",
-      "published": "2026-12-14T01:19:01+00:00",
-      "summary": "[건강톡톡] 갈증·다뇨 느끼면 늦다… 2030 덮친 ‘침묵의 당뇨’&nbsp;&nbsp;간호사신문",
-      "sources": [
-        {
-          "name": "간호사신문",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSjBjZmdJcHdoWVpCdVJ5SXhWazU5aVBIWFNuc0FUdkdmMTg5LVNaM1NIM25qb1F4ODA1ZGlTZHVzdUZpTmg3cUpCeDlVbUZBU3dmazN5b1M4Tk5DMWVpM0xON0VhZ00xd1pzVTF3?oc=5"
-        }
-      ],
-      "query": "당뇨병성 망막병증"
-    },
-    {
-      "id": "55ebcac23eab",
-      "title": "혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다 - www.twig24.com",
+      "id": "567ef715c9ef",
+      "title": "혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다 - 서울신문",
       "published": "2026-12-14T04:23:41+00:00",
-      "summary": "혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다&nbsp;&nbsp;www.twig24.com",
+      "summary": "혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다&nbsp;&nbsp;서울신문",
       "sources": [
         {
-          "name": "www.twig24.com",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZUphcUlXbDJrd0Zvc3VXdjBKekpUem1zb0YyT2JUS1pxUmR6Ym9lTzBCYzRMMGE2TVdKcjdXOWtwSmJ4dEFPVmdQZk05X1dvdHY1c0V0Ukw5R1hPcGFTN2szNTVGekpCSGdqVHZTM0E1cWhHVUs5SGNn?oc=5"
+          "name": "서울신문",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeUZGeE1jQTliU3FMRGh3WUZaQ01OT0diR3VnTFFzb3NmUVhFZVhLQV96LXJ6Yk9wcUE5SzlxalVNTnhreDJHUnJnYUw1YWdUUEZUcFducw?oc=5"
         }
       ],
       "query": "당뇨병성 신장병증"
@@ -223,6 +184,19 @@
       "query": "대장질환"
     },
     {
+      "id": "0783cff7a000",
+      "title": "베링거, 차세대 면역항암제 ‘BI 770371’ 개발 중단…‘CD47·SIRPα’ 표적 난항 - 더바이오",
+      "published": "2026-12-20T00:00:00+00:00",
+      "summary": "베링거, 차세대 면역항암제 ‘BI 770371’ 개발 중단…‘CD47·SIRPα’ 표적 난항&nbsp;&nbsp;더바이오",
+      "sources": [
+        {
+          "name": "더바이오",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQklScFc1eEZuTjc0RTBSWWF0V1hBQnQ2V0dFc0RNNVREMDZ2RS1zeTJUUlJJOTJjYXRnaGYxQ1k1cEVLMEhzTVJGU1FGMHB1OHE4WGpMajNUeEZRT0dBckhwOThBaXQtQlVUR9IBcEFVX3lxTFBUQXJZMGI0cERFYmRKWjl6RnljYm9ZZW5RUjNxRXVPRm9WZWp6QnFueEppdWJ3Q3d1U2RaZGNSbXcxWTRqUUpzczdDemx4ZXRWbFVVeVdDOTJUY2FTRTNCWjZ5NXBsQmZOU3FObWtzbEc?oc=5"
+        }
+      ],
+      "query": "두경부암"
+    },
+    {
       "id": "787527a4728b",
       "title": "단 몇 달 만에 18kg을 감량하면 암 치료에 어려움을 줄 수 있습니다. - Vietnam.vn",
       "published": "2026-12-19T05:21:45+00:00",
@@ -262,6 +236,19 @@
       "query": "두경부암"
     },
     {
+      "id": "981da1dffc31",
+      "title": "티움바이오, 'JP모건 헬스케어 컨퍼런스' 공식 초청…핵심 신약 글로벌 파트너링 본격화 - 팜뉴스",
+      "published": "2026-12-17T07:34:37+00:00",
+      "summary": "티움바이오, 'JP모건 헬스케어 컨퍼런스' 공식 초청…핵심 신약 글로벌 파트너링 본격화&nbsp;&nbsp;팜뉴스",
+      "sources": [
+        {
+          "name": "팜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ISXNfY0ZKbi12ZzJLdE9qaGVqZkt1R2JlcHA3a2ZzX0lzWmlnUjZKaXNybFduTnVqWnNfNG1udDJ3X3RKRG5nT2FxdjhucnBWOGEtb19jd3lMRHVaRHlIUzRwaFV1ZlBHSW0zdw?oc=5"
+        }
+      ],
+      "query": "두경부암"
+    },
+    {
       "id": "84bc58b0e410",
       "title": "티움바이오, JPM 2027 공식 초청…신약 글로벌 파트너링 가속 - 더밸류뉴스",
       "published": "2026-12-17T04:46:33+00:00",
@@ -270,19 +257,6 @@
         {
           "name": "더밸류뉴스",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9peHFxcFNVeURQbjRwT2xTU1p2eEx1VEVTNTdxbUxFT1dnZDVJdTMxVXNHc0xYNVBrVWMxVjNHdEFLU2MweFhXdWYwNGJqbzBieFpFTQ?oc=5"
-        }
-      ],
-      "query": "두경부암"
-    },
-    {
-      "id": "2217a46053d5",
-      "title": "티움바이오, JP모건 헬스케어 컨퍼런스 초청받아 파트너링 추진 - 데일리바이트",
-      "published": "2026-12-17T03:13:30+00:00",
-      "summary": "티움바이오, JP모건 헬스케어 컨퍼런스 초청받아 파트너링 추진&nbsp;&nbsp;데일리바이트",
-      "sources": [
-        {
-          "name": "데일리바이트",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb2diWkZzMWpzaVR4dFg0NkFHTHVJWHF5ckYxdXBPdlVOclpWTWlTZFVjT3pZME8tMEdfaXFldFB2WlhlS1BaYXdRTW9QRTBQQ0JhVHJ6QmJiNkwyVlZQdHl2eTJrcG5WTlJEdDhOT2pwa2xiVGtsUDdqYkJTMFZyakZwek1YQQ?oc=5"
         }
       ],
       "query": "두경부암"
@@ -301,14 +275,14 @@
       "query": "두경부암"
     },
     {
-      "id": "aa7bb0ed93f1",
-      "title": "셀리드, PBMC 백신 기술 日 특허 등록 결정 - 메디팜뉴스",
-      "published": "2026-12-17T01:10:13+00:00",
-      "summary": "셀리드, PBMC 백신 기술 日 특허 등록 결정&nbsp;&nbsp;메디팜뉴스",
+      "id": "13d432a96b7b",
+      "title": "티움바이오, ‘JP모건 헬스케어 콘퍼런스’ 공식 초청…“파트너링 가속” - 더바이오",
+      "published": "2026-12-16T23:32:11+00:00",
+      "summary": "티움바이오, ‘JP모건 헬스케어 콘퍼런스’ 공식 초청…“파트너링 가속”&nbsp;&nbsp;더바이오",
       "sources": [
         {
-          "name": "메디팜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuSi13b3doNkFOQU41eG9NSDVYMUlKUkNHWXJTcENUSlg5QVlQajRoMnZfOGZZQ0ZCZWlMSDZNaHZBZFBWLTVfUmtiZXg1YVhjV3dJcU10MGdzTkxCRmVJeWlRTFUwQmhpaGRLMUhPSThLUdIBdkFVX3lxTE0zMkZLbzc2cFNfUFZvNGNFc0xadVpLanIzNnNiZU5MaHlaeVBKWVpER0hDR2Y4VUYxTzdmRGRKX3R1XzZ4YTJDcnpPU05qdUxFNV9vM2I2WFdKTnMyRFJYbFdFOU93MVhpbXdkVXFreXBGRVNFT3c?oc=5"
+          "name": "더바이오",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jYU9ETU1Ma3lnQlN2R1RpdFNPV3dKdnRveGZtYW5wSWt4MFJPMXp5STA5V2FSc0NOdjVfRTEtOWVyUG5RZjdkUzFBNy10a01TV2hjVGdNQzRTamxlM202OXExVmo2RTJxNWQ3U9IBcEFVX3lxTE1sU1ZyUUR0TDRzVzVrUXdCOHRkMER3bl9iei1NZE12Zy1xRlhkMFFlcm9SVWx1aVpiZ2gtamR4RmZfeEEyaWhYQXBLa0FFRzR6TlpwWEdna0dISXQ4YzlDUHQ0WGZNOUVyYzhtd3JGRVU?oc=5"
         }
       ],
       "query": "두경부암"
@@ -496,6 +470,19 @@
       "query": "롱코비드"
     },
     {
+      "id": "442e1d781d77",
+      "title": "English National Opera의 ENO Breathe, 5,000번째 참가자 맞이 - BroadwayWorld",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "English National Opera의 ENO Breathe, 5,000번째 참가자 맞이&nbsp;&nbsp;BroadwayWorld",
+      "sources": [
+        {
+          "name": "BroadwayWorld",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSy10SFdPNElqa25qVFJFUmdNNlJlNlM5Q3ZHenFYcnJYdS1HQXRIVVV1UEpmR2VpTTFoOWFUeXFOcVdfVi1rNHdobVN3Y0lDcHJLcXNmM1RnOWlEM19pS0h3VEV2U3NfUDYzVFJFSW1CUXZTS0JXOXVqSnhEMmJfZEdRZU1uVEhrRUJ4LWxtcnZsNms5TWdzQUxwYWlLUERVZS1qZWYtU0tvQkJYRmM5eWVadDRVOG05?oc=5"
+        }
+      ],
+      "query": "롱코비드"
+    },
+    {
       "id": "d829a32705d9",
       "title": "피알지에스앤텍, ‘유니콘브릿지 글로벌IR’ 참여기업 선정 - 더스탁(The Stock)",
       "published": "2026-12-18T08:32:48+00:00",
@@ -561,6 +548,19 @@
       "query": "루게릭병"
     },
     {
+      "id": "64bb03f81e42",
+      "title": "포항하누리봉사단, 두호동에 이웃돕기 성금 50만원 기탁 - 영남신문",
+      "published": "2026-12-15T12:15:39+00:00",
+      "summary": "포항하누리봉사단, 두호동에 이웃돕기 성금 50만원 기탁&nbsp;&nbsp;영남신문",
+      "sources": [
+        {
+          "name": "영남신문",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZVm9fNFJxVmV4NkFFMzBxLWJXTkNQWmxYUmw0UUV5Sl93TUtBMUZuMS1Ndzh3X0ZTNWhGZTRaUVBqRTlQWFBpV1o0eXAzS2gwYlYzZGRsUklSRHNQbkhkYjFPN0dPb29tVnpqaUl3?oc=5"
+        }
+      ],
+      "query": "루게릭병"
+    },
+    {
       "id": "46c086fb7fdb",
       "title": "포항하누리봉사단, 두호동에 이웃돕기 성금 기탁 - 경북신문",
       "published": "2026-12-15T05:32:00+00:00",
@@ -569,19 +569,6 @@
         {
           "name": "경북신문",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QVdMd2o4akVzeU4zbm1MRTdiZkx1SnhxYzRKdU00WUNna3JDOWZXd3hsTEtxTXByRGpvcDRyMVllYjNpM1dEMDlJem0zNERDVWgwNWxKNGM?oc=5"
-        }
-      ],
-      "query": "루게릭병"
-    },
-    {
-      "id": "69b3155b48c7",
-      "title": "근력 약화 초래되는 '루게릭병' 극복 위해 열심히 근력운동?…오히려 '독' - 코리아헬스로그",
-      "published": "2026-12-15T00:04:59+00:00",
-      "summary": "근력 약화 초래되는 '루게릭병' 극복 위해 열심히 근력운동?…오히려 '독'&nbsp;&nbsp;코리아헬스로그",
-      "sources": [
-        {
-          "name": "코리아헬스로그",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRVXRUSTdTbV8zUDNEbWRsWldLVWJHQWxSNDdnek0xa0ZiMVZqY3hqZWRjQ2dERmxkb2hGdVFuQ0RfT1hUWjA2Q2MxRVNTQ1QzQVItX1Y1cXhrck8xRGFQVklzdEtXaU52NGVlZW11eWNIQdIBdkFVX3lxTE1DY0FLb1FHU3h5SFRfRklLcEdEelZTdUhqVDFReXV6N21JUFQ2akJ5dG44ZEpjOE1HQnRPcVpSd1JvUlNEaTU0TGpTU1U0cFRMNHN0NkhEMFIzY2tnbzBfZ0RFZjVnRmdoclZpT2ZFT2wyX1VXNlE?oc=5"
         }
       ],
       "query": "루게릭병"
@@ -691,17 +678,17 @@
       "query": "루이소체 치매"
     },
     {
-      "id": "97cc7cddfb00",
-      "title": "레켐비, 루이소체 동반 병리에도 효과…복합 치료 가능성 - 히트뉴스",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "레켐비, 루이소체 동반 병리에도 효과…복합 치료 가능성&nbsp;&nbsp;히트뉴스",
+      "id": "048eaf4340ba",
+      "title": "대한류마티스학회, 1월 17일 연수강좌…8일까지 사전등록 - 메디포뉴스",
+      "published": "2026-12-19T22:06:56+00:00",
+      "summary": "대한류마티스학회, 1월 17일 연수강좌…8일까지 사전등록&nbsp;&nbsp;메디포뉴스",
       "sources": [
         {
-          "name": "히트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5McDVGWmsySnlwR2x3aGplelFxOFgycWo1OFZKYnlXVnMySXVibmdXQ1Q5S2RuT254cUtIZDdwTHBwdkMtdFlLY1hIdlVWbmFHeXlGcFVDY05EU1JUYmtyNmN1djZqMnNhTVZz?oc=5"
+          "name": "메디포뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV2cxdkYwOGU4N2RHVkVQdXRLMXZOTnRYSk04OFphX3d0dXJFLWt1SUpmZDFIUTdVQlkxRENGZnN5cGFCLS1kQjBZR3NLdnktWVEtazZkbVRNOXRIaUFQT29pR2k?oc=5"
         }
       ],
-      "query": "루이소체 치매"
+      "query": "류마티스 관절염"
     },
     {
       "id": "a5c2cf13fb1f",
@@ -717,19 +704,6 @@
       "query": "류마티스 관절염"
     },
     {
-      "id": "dde051e4557a",
-      "title": "축성 척추관절염 치료 지형 변화…'빔젤릭스' 입지 강화 - 메디파나뉴스",
-      "published": "2026-12-18T02:50:00+00:00",
-      "summary": "축성 척추관절염 치료 지형 변화…'빔젤릭스' 입지 강화&nbsp;&nbsp;메디파나뉴스",
-      "sources": [
-        {
-          "name": "메디파나뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWkVhWkFqQy1COEdqV0J2QjMzYVRXeFpVMkQ4MV91YVUyOUwwaEJBX2lpRUJkYVVvejFSclA5SGZIbVhBdDRHQ1doUVlhb2lFU2x4eFQ1ODl4cVJKYzFVekJWMnM2X1dEeDdv?oc=5"
-        }
-      ],
-      "query": "류마티스 관절염"
-    },
-    {
       "id": "f2a5708b5102",
       "title": "진단 까다로운 류마티스관절염…˝산정특례 신뢰성 제고˝:동아경제신문 & daenews.co.kr - 동아경제",
       "published": "2026-12-17T09:18:00+00:00",
@@ -738,19 +712,6 @@
         {
           "name": "동아경제",
           "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5"
-        }
-      ],
-      "query": "류마티스 관절염"
-    },
-    {
-      "id": "736f7b594098",
-      "title": "세브란스병원 류마티스내과, APLAR 우수센터 3회 선정 - 서울경제TV",
-      "published": "2026-12-17T02:15:43+00:00",
-      "summary": "세브란스병원 류마티스내과, APLAR 우수센터 3회 선정&nbsp;&nbsp;서울경제TV",
-      "sources": [
-        {
-          "name": "서울경제TV",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5"
         }
       ],
       "query": "류마티스 관절염"
@@ -808,32 +769,6 @@
       "query": "류마티스 관절염"
     },
     {
-      "id": "b2faf74e4472",
-      "title": "메디포TV - 메디포뉴스",
-      "published": "2026-12-18T07:46:32+00:00",
-      "summary": "메디포TV&nbsp;&nbsp;메디포뉴스",
-      "sources": [
-        {
-          "name": "메디포뉴스",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTWhreXdmel9ydGlPbVl3cDZTUmZBMzJXcFRVOVhiVHhJU1Fwb251TGgzWExpWXAyYnN6cDVKem5GbE14OXNWVmRGMWxRZk9FNnNfVnBzb1lrcGZYSDZUcU1Dc2tDM09sUUZmN2RJb2NuQWtZU201SklsRXNXUFR1ZmgxTFNKSS1OU3RnUzd3cGdSZw?oc=5"
-        }
-      ],
-      "query": "류마티스관절염"
-    },
-    {
-      "id": "f73d96812559",
-      "title": "\"밤마다 손 저리고 아침엔 뻣뻣?\"…아픈 부위 따라 의심 질환 달라 - 매경헬스",
-      "published": "2026-12-17T04:00:00+00:00",
-      "summary": "\"밤마다 손 저리고 아침엔 뻣뻣?\"…아픈 부위 따라 의심 질환 달라&nbsp;&nbsp;매경헬스",
-      "sources": [
-        {
-          "name": "매경헬스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SZmVKMGNaTm1DQXdFdTlXYXBqVjJkNzhZUXlCbmZwTTloN00xS0JpXzZONGdJN1dVbG9ucFlmM05CNGRuVWdHS0g4S3ZvdktRbXRpQWNQZW5SV2x3QkVvYi1OWVU5RkJGMFoxTA?oc=5"
-        }
-      ],
-      "query": "류마티스관절염"
-    },
-    {
       "id": "0175a437c05a",
       "title": "페니트리움바이오, 美 법인에 100억원 출자…항암제 임상 확대 - 한국경제",
       "published": "2026-12-16T23:54:38+00:00",
@@ -842,19 +777,6 @@
         {
           "name": "한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtXzY0bERjd2ZzcERsR05xT2laelBGWlFpbGhBT2gxRDdJRVlOaTMwdnFsUm1pTUxRRjJxelZOV3NSMS0xSlRXcDVTem83RDZHZE5iaWc2VGViUQ?oc=5"
-        }
-      ],
-      "query": "류머티즘 관절염"
-    },
-    {
-      "id": "81ec9ac9a5fc",
-      "title": "소방 로봇, 반도체 칩, 그리고 다양한 첨단 기술 제품들을 'VNUHCM에서 제작'한 제품들을 만나보세요. - Vietnam.vn",
-      "published": "2026-12-16T13:49:39+00:00",
-      "summary": "소방 로봇, 반도체 칩, 그리고 다양한 첨단 기술 제품들을 'VNUHCM에서 제작'한 제품들을 만나보세요.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUE8zZUdXeE5CeVFsa0VUTDMxSUY1eFBKMFZydU9OWS00b3dhQ1AzakhIWi05c3hPcVd3Z1BWZ1NXNXVrdHZJN3BBemQxaGFVLTZnMGpBbXlzWTFGc2lPRGRxQVQ3WFducDdGYThvaHZtWS1vUWo3M0s4cXBKOWpxakVZZ3E3ZW85aEVOQjhBR3J4LXhJdGpRT19yNXN0SlpPNno3RGpn?oc=5"
         }
       ],
       "query": "류머티즘 관절염"
@@ -886,14 +808,14 @@
       "query": "만성 B형 간염"
     },
     {
-      "id": "1667f1d208bd",
+      "id": "1e1f2024bd25",
       "title": "B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목 - 데일리메디",
       "published": "2026-12-18T21:16:00+00:00",
       "summary": "B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목&nbsp;&nbsp;데일리메디",
       "sources": [
         {
           "name": "데일리메디",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5"
         }
       ],
       "query": "만성 B형 간염"
@@ -988,6 +910,97 @@
         }
       ],
       "query": "만성 C형 간염"
+    },
+    {
+      "id": "8e97c7648dcb",
+      "title": "투명한 약가 책정으로 환자 혜택 증대. - Vietnam.vn",
+      "published": "2026-12-13T22:42:33+00:00",
+      "summary": "투명한 약가 책정으로 환자 혜택 증대.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jTmxMVDlibG54X0dFUU9JZ21EbTMydkhJNEUzOGJwZGt5RWlIX2loemlZMmdpNlAwbnFrUVlTMFp4bllCTGloOFJUanJHMWtxYTVweGZ0cHowN0RTWjE0X3FabVg3TWl3ZURsVW5fOHR3SXB5UDRQYU4yNA?oc=5"
+        }
+      ],
+      "query": "만성 C형간염"
+    },
+    {
+      "id": "1337c13887f9",
+      "title": "만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실 - 코리아헬스로그",
+      "published": "2026-12-18T00:03:03+00:00",
+      "summary": "만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실&nbsp;&nbsp;코리아헬스로그",
+      "sources": [
+        {
+          "name": "코리아헬스로그",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5"
+        }
+      ],
+      "query": "만성 부비동염"
+    },
+    {
+      "id": "353cd4321571",
+      "title": "‘축농증’ 가볍게 여겼는데...만성 부비동염 환자, 치매 위험 1.7배 - 디멘시아뉴스",
+      "published": "2026-12-16T10:56:36+00:00",
+      "summary": "‘축농증’ 가볍게 여겼는데...만성 부비동염 환자, 치매 위험 1.7배&nbsp;&nbsp;디멘시아뉴스",
+      "sources": [
+        {
+          "name": "디멘시아뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5"
+        }
+      ],
+      "query": "만성 부비동염"
+    },
+    {
+      "id": "54061ec43d7a",
+      "title": "“자주 깜빡하는데 검사는 정상” 뇌파 측정했더니...‘냄새 반응’ 0.03초 늦어 - 디멘시아뉴스",
+      "published": "2026-12-15T11:03:06+00:00",
+      "summary": "“자주 깜빡하는데 검사는 정상” 뇌파 측정했더니...‘냄새 반응’ 0.03초 늦어&nbsp;&nbsp;디멘시아뉴스",
+      "sources": [
+        {
+          "name": "디멘시아뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fbXllY1JucXVYVDZrNFpxYmRaMHA5T0s5RFdKbWs2QWFveEtCVzZMdHdtSi16Q0E5SFBKQ2VQMmhxMllNaGhwTjFsUGU4aXNONmNhbGQxdjZuSS1qVnEyZldPUWQ4azkwYUlIc3htbWFTQQ?oc=5"
+        }
+      ],
+      "query": "만성 부비동염"
+    },
+    {
+      "id": "f39c5837da9a",
+      "title": "감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다 - 경향신문",
+      "published": "2026-12-19T00:00:00+00:00",
+      "summary": "감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다&nbsp;&nbsp;경향신문",
+      "sources": [
+        {
+          "name": "경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5"
+        }
+      ],
+      "query": "만성 비부비동염"
+    },
+    {
+      "id": "7678de081d3f",
+      "title": "Upstream Bio, 비강 폴립 동반 만성 비부비동염 2상 결과 The Lancet에 발표 - Investing.com 한국어",
+      "published": "2026-12-17T12:09:00+00:00",
+      "summary": "Upstream Bio, 비강 폴립 동반 만성 비부비동염 2상 결과 The Lancet에 발표&nbsp;&nbsp;Investing.com 한국어",
+      "sources": [
+        {
+          "name": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByNFczTEEwT1hDcjVVUmhMMkxMWFJCMHc2Wk5ZLUFka3FSQ1hlNzZWRWo2TXpmemZDSlRXX2ZlRnZ1azJEdFo1TndVb2NTOV84TG42dGViTmU2eGRKdzdITWZBTC1oNXF4WExMVjQ1RW0?oc=5"
+        }
+      ],
+      "query": "만성 비부비동염"
+    },
+    {
+      "id": "ad39ee5a4b8c",
+      "title": "'듀피젠트' 특허만료 앞둔 사노피 \"면역학·희귀질환·백신 집중 투자\" - 히트뉴스",
+      "published": "2026-12-13T21:03:00+00:00",
+      "summary": "'듀피젠트' 특허만료 앞둔 사노피 \"면역학·희귀질환·백신 집중 투자\"&nbsp;&nbsp;히트뉴스",
+      "sources": [
+        {
+          "name": "히트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81MjF2LUNqeklOWlF0RXVvM1JHMmlSVHhJRzZyNjlNTF81S1BYSzM5ZXVVclhjUnM0RnF2NG9yYTdKOXNzV1BzRkRlUUpxd2pVT1ZKWHFxdjZiM24zdWtkbWJoTHA2RzFMczdj?oc=5"
+        }
+      ],
+      "query": "만성 비부비동염"
     }
   ]
 }

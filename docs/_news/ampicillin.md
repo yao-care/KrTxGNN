@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ampicillin 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Ampicillin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Ampicillin 관련 뉴스는 무엇인가요?">
-<strong>Ampicillin</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Ampicillin</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (3건)
 
 ### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
 
@@ -48,6 +48,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L5)</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+---
+
+### [Upstream Bio, 비강 폴립 동반 만성 비부비동염 2상 결과 The Lancet에 발표 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFByNFczTEEwT1hDcjVVUmhMMkxMWFJCMHc2Wk5ZLUFka3FSQ1hlNzZWRWo2TXpmemZDSlRXX2ZlRnZ1azJEdFo1TndVb2NTOV84TG42dGViTmU2eGRKdzdITWZBTC1oNXF4WExMVjQ1RW0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">만성 비부비동염</span>
+
+<span class="news-basis">연결 근거: “만성 비부비동염” → 예측 적응증 ‘만성 비부비동염 (chronic rhinosinusitis)’ (L4)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFByNFczTEEwT1hDcjVVUmhMMkxMWFJCMHc2Wk5ZLUFka3FSQ1hlNzZWRWo2TXpmemZDSlRXX2ZlRnZ1azJEdFo1TndVb2NTOV84TG42dGViTmU2eGRKdzdITWZBTC1oNXF4WExMVjQ1RW0?oc=5)
+
+---
+
+### [‘축농증’ 가볍게 여겼는데...만성 부비동염 환자, 치매 위험 1.7배](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">만성 부비동염</span> <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “만성 부비동염” → 예측 적응증 ‘만성 비부비동염 (chronic rhinosinusitis)’ (L4)</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
 
 ---
 

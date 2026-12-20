@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Imipenem 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # Imipenem 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Imipenem 관련 뉴스는 무엇인가요?">
-<strong>Imipenem</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Imipenem</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (6건)
+
+### [Upstream Bio, 비강 폴립 동반 만성 비부비동염 2상 결과 The Lancet에 발표 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFByNFczTEEwT1hDcjVVUmhMMkxMWFJCMHc2Wk5ZLUFka3FSQ1hlNzZWRWo2TXpmemZDSlRXX2ZlRnZ1azJEdFo1TndVb2NTOV84TG42dGViTmU2eGRKdzdITWZBTC1oNXF4WExMVjQ1RW0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">만성 비부비동염</span>
+
+<span class="news-basis">연결 근거: “만성 비부비동염” → 예측 적응증 ‘만성 비부비동염 (chronic rhinosinusitis)’ (L5)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFByNFczTEEwT1hDcjVVUmhMMkxMWFJCMHc2Wk5ZLUFka3FSQ1hlNzZWRWo2TXpmemZDSlRXX2ZlRnZ1azJEdFo1TndVb2NTOV84TG42dGViTmU2eGRKdzdITWZBTC1oNXF4WExMVjQ1RW0?oc=5)
+
+---
+
+### [‘축농증’ 가볍게 여겼는데...만성 부비동염 환자, 치매 위험 1.7배](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">만성 부비동염</span> <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “만성 부비동염” → 예측 적응증 ‘만성 비부비동염 (chronic rhinosinusitis)’ (L5); “축농증” → 예측 적응증 ‘sinusitis’ (L5)</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
+
+---
 
 ### [코를 풀고 버텨도 도지는 축농증, 왜 자꾸 반복될까?](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGbm41eFZYYWh1YkFyN3lTdW5tOVBXLVJ1WDZvaThDeDVXZ0FDd1cyYTZzcWNOMlFQeVh3OWRsUFhCTmhBSjRsQlE1TmZ4c1l3aG1qMXRrVHBHR2h0WEtscWVQVl9RTE5UN1o1TNIBcEFVX3lxTE45T3FsT1NZUm9ETnFnT01mODg3aml4bE81NnhGUFdFQzJMbFFfNTF0cnBkNjdRRTYxNWFDSzNhcTNhZUM0amxkQlZfN0VwSnVKNVJuRXBlRE1adUEyb3VzdjBaOXhLbzFnaUdmMEJxdlU?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Glecaprevir 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Glecaprevir 관련 뉴스
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (22건)
 
+### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
+
+---
+
 ### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
 
 2026-12-18 <span class="news-indication-tag">B형간염</span>
@@ -51,16 +61,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
-
----
-
-### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span> <span class="news-indication-tag">B형 간염</span>
-
-<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "하지불안증후군 (restless legs syndrome) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "하지불안증후군 (restless legs syndrome) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 7개."
+description: "하지불안증후군 (restless legs syndrome) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 9개."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-20
 ---
 
 # 하지불안증후군 (restless legs syndrome) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="하지불안증후군 (restless legs syndrome) 관련 뉴스는 무엇인가요?">
-<strong>하지불안증후군 (restless legs syndrome)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 7개입니다.
+<strong>하지불안증후군 (restless legs syndrome)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ last_modified_at: 2026-12-05
 <ul>
 <li><a href="{{ '/drugs/clobazam/' | relative_url }}">Clobazam</a></li>
 <li><a href="{{ '/drugs/clonazepam/' | relative_url }}">Clonazepam</a></li>
+<li><a href="{{ '/drugs/l-tryptophan/' | relative_url }}">L-Tryptophan</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
 <li><a href="{{ '/drugs/oxcarbazepine/' | relative_url }}">Oxcarbazepine</a></li>
 <li><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Oxybutynin</a></li>

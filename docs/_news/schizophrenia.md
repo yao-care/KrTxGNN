@@ -3,9 +3,9 @@ layout: default
 title: "조현병 (schizophrenia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "조현병 (schizophrenia) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 15개."
+description: "조현병 (schizophrenia) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 16개."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 조현병 (schizophrenia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="조현병 (schizophrenia) 관련 뉴스는 무엇인가요?">
-<strong>조현병 (schizophrenia)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 15개입니다.
+<strong>조현병 (schizophrenia)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
