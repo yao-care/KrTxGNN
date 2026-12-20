@@ -3,9 +3,9 @@ layout: default
 title: "조용한 ADHD (attention deficit hyperactivity disorder, inattentive type) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "조용한 ADHD (attention deficit hyperactivity disorder, inattentive type) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 5개."
+description: "조용한 ADHD (attention deficit hyperactivity disorder, inattentive type) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 11개."
 permalink: /news/attention-deficit-hyperactivity-disorder-inattentive-type/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-19
 ---
 
 # 조용한 ADHD (attention deficit hyperactivity disorder, inattentive type) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="조용한 ADHD (attention deficit hyperactivity disorder, inattentive type) 관련 뉴스는 무엇인가요?">
-<strong>조용한 ADHD (attention deficit hyperactivity disorder, inattentive type)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 5개입니다.
+<strong>조용한 ADHD (attention deficit hyperactivity disorder, inattentive type)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">

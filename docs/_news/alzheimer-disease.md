@@ -34,6 +34,22 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (50건)
 
+### [블루베리 매일 한 컵 3개월, 노인 뇌 혈류 7% 늘었다…인지 개선은 아직](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pUkhRX1kxUk9WYWhLb3M0RXpINHY5blZMdnlwWnE2VDBoR2xVZDZGZk9xZnZyNk4zMkdNcl8yRzVVQ2hOYnFtV1VWTEpRTEhXUnJqSWlVeEQ0SEpFa2VTN1NGaU5BU2s?oc=5)
+
+2026-12-19
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pUkhRX1kxUk9WYWhLb3M0RXpINHY5blZMdnlwWnE2VDBoR2xVZDZGZk9xZnZyNk4zMkdNcl8yRzVVQ2hOYnFtV1VWTEpRTEhXUnJqSWlVeEQ0SEpFa2VTN1NGaU5BU2s?oc=5)
+
+---
+
+### [인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬스픽]](https://news.google.com/rss/articles/CBMif0FVX3lxTFBVV2RpbHVRMUoyZ3E3ZkZNUkR3TFlOeXlVM2VBbnFEWG5PRncyTFdBRmNvYzFpZXFpMnFzVXFBQzJONmo4aWp4eE5sdjE0a3hwbW1BS2VPUVMxaXROeVVLbFRJdHY5a19Fb2g3MEhtbVZPRHVVQi11RzgxVnBMNkk?oc=5)
+
+2026-12-19
+
+출처: [www.twig24.com](https://news.google.com/rss/articles/CBMif0FVX3lxTFBVV2RpbHVRMUoyZ3E3ZkZNUkR3TFlOeXlVM2VBbnFEWG5PRncyTFdBRmNvYzFpZXFpMnFzVXFBQzJONmo4aWp4eE5sdjE0a3hwbW1BS2VPUVMxaXROeVVLbFRJdHY5a19Fb2g3MEhtbVZPRHVVQi11RzgxVnBMNkk?oc=5)
+
+---
+
 ### [주 1회 이상 직접 요리했더니… 인지 기능·치매 예방에 도움이 되는 이유](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VeFBMNFJqR3JKZnZ2cnNlcFowdTNweEp5OVFwYm9feHhZLVZ2TkRNY0w3TGluVDQwYk50Rlc2UkFFdm8xRHNhZTFQTU5mNEk?oc=5)
 
 2026-12-19
@@ -55,6 +71,14 @@ last_modified_at: 2026-12-19
 2026-12-19
 
 출처: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02cHpseVRoMXFkbzkzVnVkcUtOU21aejdDUFBCR3h1TnZRX0s1a1RManRfZ0EtUWh6TFpab09mMEZUSENVOFhVc2JpcHV0S21ramRPcDdGWGNteUU?oc=5)
+
+---
+
+### [[김연수의 식탁이야기(111)] 잠 설친 뇌, '치매 단백질' 청소도 덜 된다?](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VGVPcDlmTHU0N2UwbHVYZnZkempqcXFxTE0wYm9kektUZzM2NFZKNS12UUtyNW5NY20zVk04LTRQYUdwLWVFdDRVSDFfZjVPMzdfcjg5ZzBTQ0xGZ0E?oc=5)
+
+2026-12-18
+
+출처: [뉴스투데이](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VGVPcDlmTHU0N2UwbHVYZnZkempqcXFxTE0wYm9kektUZzM2NFZKNS12UUtyNW5NY20zVk04LTRQYUdwLWVFdDRVSDFfZjVPMzdfcjg5ZzBTQ0xGZ0E?oc=5)
 
 ---
 
@@ -114,6 +138,14 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [[유명인의 치매] ⑱ 알츠하이머병 진단 후 151회 무대에 선 가수, 글렌 캠벨이 남긴 유산](https://news.google.com/rss/articles/CBMickFVX3lxTE5YMHZ1QWY4em1yNVV6NmZsd242U0ZMWGI0elJvSXA4bTZDZEViT3VyQ0NxalRfcjBpbWtWMkNxdDkzZ2tWZ1JXR0NqYXdhbVNzSHlleFVlTGpUSjZqMzlqTmJ0Mkx3dW9uZGh3czZTZUdxdw?oc=5)
+
+2026-12-17
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5YMHZ1QWY4em1yNVV6NmZsd242U0ZMWGI0elJvSXA4bTZDZEViT3VyQ0NxalRfcjBpbWtWMkNxdDkzZ2tWZ1JXR0NqYXdhbVNzSHlleFVlTGpUSjZqMzlqTmJ0Mkx3dW9uZGh3czZTZUdxdw?oc=5)
+
+---
+
 ### [매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlblFETXkzUmVYZDFjWjJxYkJRQWdNc0RFcHBoU1FCTHdFTjdscF9kQ2hYbzNFZkV2Q2Nta3Z1eUFEQQ?oc=5)
 
 2026-12-17
@@ -127,6 +159,14 @@ last_modified_at: 2026-12-19
 2026-12-16
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WFNvWUhGWnNrem04UEg3c3p3YXM3OEFvSmgtMERUUFFjVjJMQWwwU0NuSGRRb2pvb3hhYk9mbmJaSVhnOUwxSXAtWnhyLW9mRExkRV9BQlNQQnQ1amNELThMMWlvSzBfS3k5cDFibTdrWUQ3ZkpRZkEtWFVKYkU?oc=5)
+
+---
+
+### [AI는 내가 잊기 십수 년 전에 안다…치매 정복, 기술은 도착했는데 문은 아직 안 열렸다](https://news.google.com/rss/articles/CBMisAJBVV95cUxQTFJrS0ZmX1NZNE8wWS1EUlMxSzZGMkNnSllNTFBoYkJReWlpVUY2NkV1VnBuRXNmV3ZKQUtoZWpyME9QQTNSZTlqMkw2UmxiTl9RMHEzTFpnRmF6X1JDblNwTWlzRTR6WEktUnZWaUNUYWhJUXBzdVQ5dTN1bWN4RFZhOC1Ib3NQazllOVNtVWo0QmVNd1dIUHRfb1NhcUFLck9CY3hhQUN4YkdUdG9fcGtYVzFPQ1lYS1dCUm1BVmFZd01nRXIwODJXdWRJSTdHMWdKYkdhMU9FT01rMTdvc0pIY3pKcm8zUk1JeERLOG1iWm9xazBMOC1fczR3WFE4MXNkbVJlOVIzVG1ESnQxNUxITkFEcDRua0t1SkFQLU5iUFZOMExYcXdybDdrNFhq?oc=5)
+
+2026-12-16
+
+출처: [테크42](https://news.google.com/rss/articles/CBMisAJBVV95cUxQTFJrS0ZmX1NZNE8wWS1EUlMxSzZGMkNnSllNTFBoYkJReWlpVUY2NkV1VnBuRXNmV3ZKQUtoZWpyME9QQTNSZTlqMkw2UmxiTl9RMHEzTFpnRmF6X1JDblNwTWlzRTR6WEktUnZWaUNUYWhJUXBzdVQ5dTN1bWN4RFZhOC1Ib3NQazllOVNtVWo0QmVNd1dIUHRfb1NhcUFLck9CY3hhQUN4YkdUdG9fcGtYVzFPQ1lYS1dCUm1BVmFZd01nRXIwODJXdWRJSTdHMWdKYkdhMU9FT01rMTdvc0pIY3pKcm8zUk1JeERLOG1iWm9xazBMOC1fczR3WFE4MXNkbVJlOVIzVG1ESnQxNUxITkFEcDRua0t1SkFQLU5iUFZOMExYcXdybDdrNFhq?oc=5)
 
 ---
 
@@ -391,46 +431,6 @@ last_modified_at: 2026-12-19
 2026-12-08
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBONC1PeGNiWXNjYkZQQ3VTeWJJZURsX0RDLTRmM1N4X0RwNkczcTZXZmdWYmRlbEEzQXhVbHZGRkQ0YVdhMFU4bklZMVpncTVXNndqTGRjemNrMEU4V21JaUs4VkZsVE9qNmZV?oc=5)
-
----
-
-### [알츠하이머병 막을 mRNA 치료제… 코에 한 방울 넣었더니 기억력 '회춘'](https://news.google.com/rss/articles/CBMia0FVX3lxTFBmN0JESmtjQU1iOHJtcUxpS3VmckxqaENlQ3p0QWNBSjhoanF6RTVkZl9McThFVmpObVNOcUJKaW56RDZIbzRFS0pNVUlMRWx5eEZPWjJGZHY1bF9HcWVEbVRmcGpRek9nTXdR?oc=5)
-
-2026-12-08
-
-출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTFBmN0JESmtjQU1iOHJtcUxpS3VmckxqaENlQ3p0QWNBSjhoanF6RTVkZl9McThFVmpObVNOcUJKaW56RDZIbzRFS0pNVUlMRWx5eEZPWjJGZHY1bF9HcWVEbVRmcGpRek9nTXdR?oc=5)
-
----
-
-### [[밴쿠버 조선일보]치매 예방의 새로운 변수 ‘숙면’··· 꼭 지킬 네 가지 있다 | 밴쿠버 뉴스 - 밴쿠버 조선일보](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMWxvdzNmTE16OV9UU3VUZ2g3Ym5wNnJFc2hGQnhmUnVVOEZUbGNsaDNlWldGbHVsMThYeE9jRmREZHctc2l5emJqc1hBQjB5d1NYaWhIcmhuOFhlLWZtRzN6VVpCYVo5Vkp3NzZpWmZ6U1hQeURRSGp1NWxmQ0E?oc=5)
-
-2026-12-08
-
-출처: [밴쿠버 조선일보](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMWxvdzNmTE16OV9UU3VUZ2g3Ym5wNnJFc2hGQnhmUnVVOEZUbGNsaDNlWldGbHVsMThYeE9jRmREZHctc2l5emJqc1hBQjB5d1NYaWhIcmhuOFhlLWZtRzN6VVpCYVo5Vkp3NzZpWmZ6U1hQeURRSGp1NWxmQ0E?oc=5)
-
----
-
-### [“치매도 대물림될까?”… 가족 중 치매 환자 있으면 발병률 1.8배 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4b0tqQ1pEUXdKRDluT2NaWFA2VF9xbnEzNlZFUUgyS3BYZzVtQ0M4cURPd2tCaUpZNWoxeVF6WW1IbTJrUEZOV0h5aGJhZzVYUXMyaVVrVDlPV08za1U2MEtIbmRMdjNEVkE?oc=5)
-
-2026-12-08
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4b0tqQ1pEUXdKRDluT2NaWFA2VF9xbnEzNlZFUUgyS3BYZzVtQ0M4cURPd2tCaUpZNWoxeVF6WW1IbTJrUEZOV0h5aGJhZzVYUXMyaVVrVDlPV08za1U2MEtIbmRMdjNEVkE?oc=5)
-
----
-
-### [5분 전 얘기도 잊던 81세⋯치매 전 단계부터 치료했더니](https://news.google.com/rss/articles/CBMiQkFVX3lxTE82U3V5TlA4Y3FNM1owRzJRbDNvamRKckc4Vl9nM25nd0cwOUFmQnpVOVFsX1R6ZlFSUEpraGl3Zkc5UQ?oc=5)
-
-2026-12-07
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE82U3V5TlA4Y3FNM1owRzJRbDNvamRKckc4Vl9nM25nd0cwOUFmQnpVOVFsX1R6ZlFSUEpraGl3Zkc5UQ?oc=5)
-
----
-
-### [[분당제생병원과 건강상식] 치매 조기 진단과 예방수칙 강조](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
-
-2026-12-07
-
-출처: [경기신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERFg1a0RrcW5ibi0wMGRaS0kxSWlsRUtWZGN1Zlc2Y0Fud1ZUM08yYzlrV1RCUEpxQ1NFNGlRd0hHTWlrVDdaeTBsRlZ4dUFXUmdCRE1kNmV4R2M5aG9SQk1R?oc=5)
 
 ---
 

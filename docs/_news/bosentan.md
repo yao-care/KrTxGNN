@@ -42,6 +42,16 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (50건)
 
+### [“혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나타난 놀라운 변화 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
+
+---
+
 ### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
@@ -69,6 +79,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [조세일보](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
+
+---
+
+### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
 
 ---
 
@@ -102,6 +122,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [진단 까다로운 류마티스관절염…˝산정특례 신뢰성 제고˝:동아경제신문 & daenews.co.kr](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
+
+출처: [동아경제](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
+
+---
+
 ### [뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
 
 2026-12-17 <span class="news-indication-tag">혈압</span>
@@ -122,9 +152,19 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [MSD 툴리소키바트, 궤양성 대장염 3상서 관해율 높여…류마티스관절염 2상은 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
+
+---
+
 ### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
 
-2026-12-15 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+2026-12-15 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
@@ -134,7 +174,7 @@ last_modified_at: 2026-12-19
 
 ### [2030 청년층 위협하는 암·만성질환, 건강검진으로 조기 진단에 힘써야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
 
-2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
@@ -144,7 +184,7 @@ last_modified_at: 2026-12-19
 
 ### [30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’ 관리](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
 
-2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
@@ -194,7 +234,7 @@ last_modified_at: 2026-12-19
 
 ### [심장마비·뇌졸중 위험, 30년 전부터 예측 가능](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
 
-2026-12-11 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈관질환</span> <span class="news-indication-tag">심근경색</span>
+2026-12-11 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
-
----
-
-### [지아이이노베이션, 폐동맥고혈압 신약 기술이전 물밑 협상](https://news.google.com/rss/articles/CBMickFVX3lxTE9aSXM4Qk1jRXBfWU9rRFh2R2dmTXRUXzVkekJiTll0UVBULUEwcTY3YnA2MU9Hb2lnNklJSl9hcGxnOEYzSUtObExtRmpINHJEN1NZX3VSUFNyR1o4clVJMTlQQ2hoR052czd5eUtWOHBLQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">폐동맥고혈압</span>
-
-<span class="news-basis">연결 근거: “폐동맥고혈압” → 기존 적응증</span>
-
-출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE9aSXM4Qk1jRXBfWU9rRFh2R2dmTXRUXzVkekJiTll0UVBULUEwcTY3YnA2MU9Hb2lnNklJSl9hcGxnOEYzSUtObExtRmpINHJEN1NZX3VSUFNyR1o4clVJMTlQQ2hoR052czd5eUtWOHBLQQ?oc=5)
-
----
-
-### [임신 중 고혈압, 출산 후 심혈관 질환 위험 높인다…인종별 장기 추적 결과 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nYVlVX1FCdXVLclhlR1RuRFp0TjVoTE41VzdGdVBiZkxyRDFjeF9ybVpMOW9wdm9OcXdrWVNfSUwySmlTbzdhMC1RSENWZ2Q4alllcw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nYVlVX1FCdXVLclhlR1RuRFp0TjVoTE41VzdGdVBiZkxyRDFjeF9ybVpMOW9wdm9OcXdrWVNfSUwySmlTbzdhMC1RSENWZ2Q4alllcw?oc=5)
-
----
-
-### [임신 중 고혈압 위험한 이유…"이후 주요 심혈관 사건 위험 2배"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZzViVThCUURtbDFTV0tac21xY28xcjBPRWl2OTQzNDNPVnVrNVdKbDlxYml6SzlTWGM4dVlwUFRFemhyOU15Njg3ODd4YmtxekZGQkh0R0VSUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZzViVThCUURtbDFTV0tac21xY28xcjBPRWl2OTQzNDNPVnVrNVdKbDlxYml6SzlTWGM4dVlwUFRFemhyOU15Njg3ODd4YmtxekZGQkh0R0VSUQ?oc=5)
-
----
-
-### [20년 공들인 통풍·안질환 선회 아토피…JW중외제약의 신약 집념](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
-
-2026-12-02 <span class="news-indication-tag">통풍</span> <span class="news-indication-tag">안질환</span>
-
-<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘통풍 (gout)’ (L5)</span>
-
-출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
 
 ---
 

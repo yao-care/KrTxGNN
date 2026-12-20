@@ -3,9 +3,9 @@ layout: default
 title: "공포증 (phobic disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 1개."
+description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 2개."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # 공포증 (phobic disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="공포증 (phobic disorder) 관련 뉴스는 무엇인가요?">
-<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 1개입니다.
+<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "관절염 (arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 29개."
+description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 29개."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 관절염 (arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="관절염 (arthritis) 관련 뉴스는 무엇인가요?">
-<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 29개입니다.
+<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 29개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -56,7 +56,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (18건)
 
 ### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 
@@ -71,6 +71,30 @@ last_modified_at: 2026-12-18
 2026-12-17
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
+
+---
+
+### [세브란스병원 류마티스내과, APLAR 우수센터 3회 선정](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+2026-12-17
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+---
+
+### [류마티스 임상비 고형암으로…페니트리움바이오, 美 법인에 100억 출자](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+2026-12-17
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+---
+
+### ['키트루다' 만료 앞둔 머크…신약 '툴리소키바트' 대장염 뚫고 류마티스 막혔다](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
+
+2026-12-16
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
 
 ---
 

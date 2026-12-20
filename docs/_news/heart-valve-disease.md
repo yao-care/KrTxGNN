@@ -3,7 +3,7 @@ layout: default
 title: "심장판막질환 (heart valve disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심장판막질환 (heart valve disease) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
+description: "심장판막질환 (heart valve disease) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 3개."
 permalink: /news/heart-valve-disease/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="심장판막질환 (heart valve disease) 관련 뉴스는 무엇인가요?">
-<strong>심장판막질환 (heart valve disease)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
+<strong>심장판막질환 (heart valve disease)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">

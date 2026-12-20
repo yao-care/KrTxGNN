@@ -50,6 +50,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [단 몇 달 만에 18kg을 감량하면 암 치료에 어려움을 줄 수 있습니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYW45OTU3UVdKS2tsQ0FsUHNDemFGQjVlZVREYTZLYWQxZDA2NUF1NFJaVHpRdXNHTkU0d3QwNVZwSEtrSUpFclh4Xy1vUEcwYWNDcEptLS1YbXlVZzdyRDRvUE53YzNGOXhCa0RNRk5TWnlDZVNZang4RVE0QnA5cWZqbEF2dWZBenFRWi1WeDc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYW45OTU3UVdKS2tsQ0FsUHNDemFGQjVlZVREYTZLYWQxZDA2NUF1NFJaVHpRdXNHTkU0d3QwNVZwSEtrSUpFclh4Xy1vUEcwYWNDcEptLS1YbXlVZzdyRDRvUE53YzNGOXhCa0RNRk5TWnlDZVNZang4RVE0QnA5cWZqbEF2dWZBenFRWi1WeDc?oc=5)
+
+---
+
 ### [방사선치료에 면역 활성제 더하자 생쥐서 종양 성장 억제 효과 커져](https://news.google.com/rss/articles/CBMibEFVX3lxTE51LW95TEo2aHFoLTNrbFZQb2VLNFJCWGtvMXViampPZHZaVGNZU0k2d2NDTTVHWThKcHlsZjc2RmtaMGMyNVUyRy1ndWt3TFZaNTg0X0lXS3FXUDkxWEZOUGNKbXhNZzJhUVVXUg?oc=5)
 
 2026-12-19 <span class="news-indication-tag">종양</span>
@@ -57,6 +67,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE51LW95TEo2aHFoLTNrbFZQb2VLNFJCWGtvMXViampPZHZaVGNZU0k2d2NDTTVHWThKcHlsZjc2RmtaMGMyNVUyRy1ndWt3TFZaNTg0X0lXS3FXUDkxWEZOUGNKbXhNZzJhUVVXUg?oc=5)
+
+---
+
+### [유쾌한 암생존자](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBleW9ySTlfcDdQVm8wUExsTUlYaFZyTU5KLUhrSXNXU19BRmxLTG1sb3Q3Nmc1aTRfbzh3akR6aTdRNUJ0a0FKVzJFcDJORE41?oc=5)
+
+2026-12-19 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBleW9ySTlfcDdQVm8wUExsTUlYaFZyTU5KLUhrSXNXU19BRmxLTG1sb3Q3Nmc1aTRfbzh3akR6aTdRNUJ0a0FKVzJFcDJORE41?oc=5)
 
 ---
 
@@ -150,6 +170,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [“만성 피로·허리 통증이 ‘이 암’ 때문?”…30대女, 진단 2개월 만에 사망 [헬스픽]](https://news.google.com/rss/articles/CBMia0FVX3lxTE9JbWZpN3RNVUk5N0VZamI5UGxQS0FkX253ZHdFeVd4R0lrNWpNcFpYeTdCQlI2c3duM09OdVR3djNFVmhhaDFmbEdpVnV3LTZ1NXFSd2dFVGxjT1pucUN5aFQtLUktSjBmWkc0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE9JbWZpN3RNVUk5N0VZamI5UGxQS0FkX253ZHdFeVd4R0lrNWpNcFpYeTdCQlI2c3duM09OdVR3djNFVmhhaDFmbEdpVnV3LTZ1NXFSd2dFVGxjT1pucUN5aFQtLUktSjBmWkc0?oc=5)
+
+---
+
 ### [이수진 의원, 맞춤형 치료 시대 전이성 유방암 치료 환경 개선 모색](https://news.google.com/rss/articles/CBMia0FVX3lxTE5oM19wNFpPVkxHeWFDM2hpQmlhS3czY2NhN2dUbko1WWlfOHd3dXNKbENoOGZuRmNoRUNvbWFNOUJvX0JEUmhtdUp0bVdHYzNad1hXcXBEbkdQTnhnQUJWSno4V3lKektGeFg0?oc=5)
 
 2026-12-18 <span class="news-indication-tag">암</span>
@@ -162,9 +192,9 @@ last_modified_at: 2026-12-19
 
 ### [“오메가3, 항암 치료에도 도움 된다?”… 동물 실험서 생존 기간 늘려](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfa3IxLUtscmh4TC1QWXY4RkRXdHJkTVd3WUV5MjR2RjJoSEpFQ1p6RmxfZU5WMU9zUWJMVTVFenZFMnhjbW1CSWhzU0MycnlFZmZIdGQ0LVJMejM0WXpWRXRTWmd4Mnc0amc?oc=5)
 
-2026-12-18 <span class="news-indication-tag">암</span> <span class="news-indication-tag">난소암</span>
+2026-12-18 <span class="news-indication-tag">항암</span>
 
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfa3IxLUtscmh4TC1QWXY4RkRXdHJkTVd3WUV5MjR2RjJoSEpFQ1p6RmxfZU5WMU9zUWJMVTVFenZFMnhjbW1CSWhzU0MycnlFZmZIdGQ0LVJMejM0WXpWRXRTWmd4Mnc0amc?oc=5)
 
@@ -177,6 +207,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWXBWM3A0ZXVtTW5xOGN2Y3QtNWRNekFUZlh1blhtd2pBRTVGc1JRM3Z6bmRHMGlvOGZySDR1Vm9idERVTjZFMEVCRXRnYjJTZURBbk9YU20wekE3YnVjUFctZTRYZ0N2Mnc?oc=5)
+
+---
+
+### [만성 B형간염, 치료 전 HBcrAg로 간세포암 위험 예측하나](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZQzlUMWhPTnR5TmxNTmxuRjZvamxJRTZPaGxlOUFReEgyMnVWSVpkako2ZC16SkE5cjV3dFpoVDhkV1J0Tkp6aGVZaHJ6QTlNd2laY0FZZUd2TnNyVExkREt1enpxR1JwMzVj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">암</span> <span class="news-indication-tag">만성 B형간염</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZQzlUMWhPTnR5TmxNTmxuRjZvamxJRTZPaGxlOUFReEgyMnVWSVpkako2ZC16SkE5cjV3dFpoVDhkV1J0Tkp6aGVZaHJ6QTlNd2laY0FZZUd2TnNyVExkREt1enpxR1JwMzVj?oc=5)
 
 ---
 
@@ -220,6 +260,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [암 치료 마친 뒤 건강관리…고용량 비타민C 정맥주사 고려 시 확인할 사항은?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">암</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5)
+
+---
+
 ### [암 진단비 못 준다는 보험사 판단 뒤집은 법원…근거는 ‘주치의 회신’ - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuVjJrUHlUSTJtdmh5dEMwcEpXVENxM3gzd0FXUjA4dWpOU0pjOXRJWDNjVkZ1Z2lEdHZxSEs3TUhjWHc0Y3FSMTZ0VkQxX3UzVXhrVXlR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">암</span>
@@ -240,6 +290,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [고양축협, ‘암 예방과 조기검진’ 건강 특강 개최](https://news.google.com/rss/articles/CBMiWkFVX3lxTE01TXdfcUxrQ3FKcGJzTEhQZC1NXzE5d0tjS1VCLVZFQ18tX21yVTV5TUIwNDhoLXJjNzB6M0VKeG9hbE9DNkdqWFM4Z0g2dUZ6SElnUVM4OWVkZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [농민신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE01TXdfcUxrQ3FKcGJzTEhQZC1NXzE5d0tjS1VCLVZFQ18tX21yVTV5TUIwNDhoLXJjNzB6M0VKeG9hbE9DNkdqWFM4Z0g2dUZ6SElnUVM4OWVkZw?oc=5)
+
+---
+
 ### [MSD·모더나 암백신 병용 임상 진전…알테오젠 ‘키트루다SC’ 수혜 기대](https://news.google.com/rss/articles/CBMigAFBVV95cUxObGxMZndYaXRUVm1mdEJoOGU5YnlDYVR4VUpfRTU1NVRkeVdOclFHSW1Wa1NMSksxRGNaSjhxaGhsVnowNEV0eGNFUndYaW95NFFZWGVsLTFtT1I5VGFrMnJCckVZTnZnUldWSDEwVGdSWmdDMnJNbngxV0dGMDlCaA?oc=5)
 
 2026-12-18 <span class="news-indication-tag">암</span>
@@ -247,16 +307,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxObGxMZndYaXRUVm1mdEJoOGU5YnlDYVR4VUpfRTU1NVRkeVdOclFHSW1Wa1NMSksxRGNaSjhxaGhsVnowNEV0eGNFUndYaW95NFFZWGVsLTFtT1I5VGFrMnJCckVZTnZnUldWSDEwVGdSWmdDMnJNbngxV0dGMDlCaA?oc=5)
-
----
-
-### [입속 세균의 두 얼굴…암 유발 바이러스 감염 촉진하거나 억제](https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOUtIWDhWUEEzQ0kxdFJuM010WTRiOV9rM3h2WkpCY3JLYUtVUGJueTYxeDZVSmJacjBBWU1uYWUwejhDX2l6NzNqQ3hwTy1nV1RGdkRjdzF6NmhnY3c1RUZMbXFvaEVQeXF0a3NqcVFNTjRR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [헬스케어N](https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOUtIWDhWUEEzQ0kxdFJuM010WTRiOV9rM3h2WkpCY3JLYUtVUGJueTYxeDZVSmJacjBBWU1uYWUwejhDX2l6NzNqQ3hwTy1nV1RGdkRjdzF6NmhnY3c1RUZMbXFvaEVQeXF0a3NqcVFNTjRR?oc=5)
 
 ---
 
@@ -270,13 +320,13 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [입속 세균의 두 얼굴…암 유발 바이러스 감염 촉진하거나 억제](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5)
+### [입속 세균의 두 얼굴…암 유발 바이러스 감염 촉진하거나 억제](https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOUtIWDhWUEEzQ0kxdFJuM010WTRiOV9rM3h2WkpCY3JLYUtVUGJueTYxeDZVSmJacjBBWU1uYWUwejhDX2l6NzNqQ3hwTy1nV1RGdkRjdzF6NmhnY3c1RUZMbXFvaEVQeXF0a3NqcVFNTjRR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">암</span>
 
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
-출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5)
+출처: [헬스케어N](https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOUtIWDhWUEEzQ0kxdFJuM010WTRiOV9rM3h2WkpCY3JLYUtVUGJueTYxeDZVSmJacjBBWU1uYWUwejhDX2l6NzNqQ3hwTy1nV1RGdkRjdzF6NmhnY3c1RUZMbXFvaEVQeXF0a3NqcVFNTjRR?oc=5) · [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5)
 
 ---
 
@@ -430,6 +480,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [류마티스 임상비 고형암으로…페니트리움바이오, 美 법인에 100억 출자](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+---
+
 ### [고대안암병원 장진우 교수, 美 메이오 클리닉과 신경외과 교과서 공동 집필](https://news.google.com/rss/articles/CBMickFVX3lxTE5qZC1SekYxMlhiSnhRQnVGSEM4cURYeUpfdVdtTF83MEVfUzJ3bTBTOTRfUHIxMWdNTXhYLWJ5ekhxc0RfclhhcUd2ekFIUkdEZlJWcDRSbzVjSy1hUmN3NHp4a2RDb1FuLTNzd1h1QTEzdw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">암</span>
@@ -460,6 +520,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [페니트리움바이오, 美 법인에 100억원 출자…항암제 임상 확대](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtXzY0bERjd2ZzcERsR05xT2laelBGWlFpbGhBT2gxRDdJRVlOaTMwdnFsUm1pTUxRRjJxelZOV3NSMS0xSlRXcDVTem83RDZHZE5iaWc2VGViUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">항암</span>
+
+<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
+
+출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtXzY0bERjd2ZzcERsR05xT2laelBGWlFpbGhBT2gxRDdJRVlOaTMwdnFsUm1pTUxRRjJxelZOV3NSMS0xSlRXcDVTem83RDZHZE5iaWc2VGViUQ?oc=5)
+
+---
+
 ### [B형간염 보균자라면 6개월마다… 침묵의 간암 조기 발견 정기검진 수칙](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VbFg4bHpuS28zdmxkUlVQa1ZuajQ2VzlnZ1lkd2VPb1FiX1dGOHRpT0QtQTltYzJYZ256dWNDOEJTWFlqQ0xKN1A5X0d5ZjQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
@@ -467,76 +537,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VbFg4bHpuS28zdmxkUlVQa1ZuajQ2VzlnZ1lkd2VPb1FiX1dGOHRpT0QtQTltYzJYZ256dWNDOEJTWFlqQ0xKN1A5X0d5ZjQ?oc=5)
-
----
-
-### [ADC 치료 이후를 노린다…K-바이오, 유방암 신약 개발 속도](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLSS1pMnRYNkZOdjJOZ2ZuYnpjbGIwR0tlV3V1ejlNYmRKUjFnX2wtaE9uUE0zejJfX1dycm4xcHBBU04wTmd6S1F2LTBXdUk4UnhoNGNPS05idGRJRm1aSVRhQlRuWURwX3BGYmdJY9IBc0FVX3lxTFBSd2pGb0xrZUNQOEJ3VWdPdGhnM2c5V3VpQmdjSXBxTWRTdUhpNmlEaUZ3NnNkY2tZbnI1RlptU2l6WmRlME1naDFxX3QzSjhBclBtbi0wamVFbG9zcUNENjNfMjhCNlpMdTZPX2NTYWM3MVU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [데일리한국](https://news.google.com/rss/articles/CBMib0FVX3lxTFBLSS1pMnRYNkZOdjJOZ2ZuYnpjbGIwR0tlV3V1ejlNYmRKUjFnX2wtaE9uUE0zejJfX1dycm4xcHBBU04wTmd6S1F2LTBXdUk4UnhoNGNPS05idGRJRm1aSVRhQlRuWURwX3BGYmdJY9IBc0FVX3lxTFBSd2pGb0xrZUNQOEJ3VWdPdGhnM2c5V3VpQmdjSXBxTWRTdUhpNmlEaUZ3NnNkY2tZbnI1RlptU2l6WmRlME1naDFxX3QzSjhBclBtbi0wamVFbG9zcUNENjNfMjhCNlpMdTZPX2NTYWM3MVU?oc=5)
-
----
-
-### [월 1회 비만약ㆍ유전자편집ㆍ맞춤 항암제…내년 임상 ‘핫 이슈’](https://news.google.com/rss/articles/CBMickFVX3lxTFBiR1NQV0hYQ0hvQ19zdU4tUl9nX0dkOVZVZVdCOGJUa3pJWTlzWEs2TjExd0pUZzBPOEhLWWctZVlVUFY3dXlOZVg1SVU1a2Jid2N0MTZLeUtZRXdQbWQ3MjRhekc0SUNSVE5nUnVuVDZGUdIBdkFVX3lxTE1aN0FJMTRoYjRCdl9IeWNLZGlTTHdEMXRONW9WWHBrNXh4WE5sdXB6S1ZQbmRkWFFkWlBsMnE0R0dxSm5yTjNOU0V5d1F4MXNHdkdXbGs5Z0dXMkZxMENFa1JDZFl3dmU1VUVkUXJsal9UbHFyb3c?oc=5)
-
-2026-12-16 <span class="news-indication-tag">항암</span>
-
-<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBiR1NQV0hYQ0hvQ19zdU4tUl9nX0dkOVZVZVdCOGJUa3pJWTlzWEs2TjExd0pUZzBPOEhLWWctZVlVUFY3dXlOZVg1SVU1a2Jid2N0MTZLeUtZRXdQbWQ3MjRhekc0SUNSVE5nUnVuVDZGUdIBdkFVX3lxTE1aN0FJMTRoYjRCdl9IeWNLZGlTTHdEMXRONW9WWHBrNXh4WE5sdXB6S1ZQbmRkWFFkWlBsMnE0R0dxSm5yTjNOU0V5d1F4MXNHdkdXbGs5Z0dXMkZxMENFa1JDZFl3dmU1VUVkUXJsal9UbHFyb3c?oc=5)
-
----
-
-### [오래 사는 젊은 암 생존자, 치료 후 '체중 관리'가 예후 결정](https://news.google.com/rss/articles/CBMia0FVX3lxTE1lczNXUG84SjRSZFhFYlN6WHVRVXBmRlhCSk1EQmt6ejNKNkRiUWlHS2tlSzZLOVowb0xqcDFhWEoyeTRiT0tiNEtjT010R3R0QU5LVE9XQkhOWF9RM181akFhd29sUmJWUG5J?oc=5)
-
-2026-12-16 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE1lczNXUG84SjRSZFhFYlN6WHVRVXBmRlhCSk1EQmt6ejNKNkRiUWlHS2tlSzZLOVowb0xqcDFhWEoyeTRiT0tiNEtjT010R3R0QU5LVE9XQkhOWF9RM181akFhd29sUmJWUG5J?oc=5)
-
----
-
-### [췌장암부터 고형암 CAR-T까지…항암 치료 질서 바뀐다](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ia3o1Tjd0blhFUlpiTG0teXo2RUNQbW5BTEt2Ql9yR0pRYUo3dWQ0R25MSEFsRGNUdXQtYUhMenQzS3BPeUdRakhIdmhscmNrRHc3MlpIVWpudzlodEsxc1FuT3pGRkRwcWdna25qTmw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ia3o1Tjd0blhFUlpiTG0teXo2RUNQbW5BTEt2Ql9yR0pRYUo3dWQ0R25MSEFsRGNUdXQtYUhMenQzS3BPeUdRakhIdmhscmNrRHc3MlpIVWpudzlodEsxc1FuT3pGRkRwcWdna25qTmw?oc=5)
-
----
-
-### [위장약 먹어도 계속 메스껍다면…하루 24명 숨지는 췌장암의 경고](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
-
----
-
-### [영상 검사에서 이상이 없는데도 종양 DNA가 남아 있을 때](https://news.google.com/rss/articles/CBMieEFVX3lxTE5scFViNFlNZkVGQ0VxdEoxcnF0cFJwZFd2LVFCdFFzTUUwLVRSYUI3X3liNXdZdVNKaGYwVGNsR2tRS0o0Rk5QeERHN2pRM3hqYV9vT1dkX3EtS2w1bmNMNDZNUE1lQlg4UnpaN3UzdlRfTnZPR0F4Rg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">종양</span>
-
-<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE5scFViNFlNZkVGQ0VxdEoxcnF0cFJwZFd2LVFCdFFzTUUwLVRSYUI3X3liNXdZdVNKaGYwVGNsR2tRS0o0Rk5QeERHN2pRM3hqYV9vT1dkX3EtS2w1bmNMNDZNUE1lQlg4UnpaN3UzdlRfTnZPR0F4Rg?oc=5)
-
----
-
-### [소아 뇌종양까지 RNA 치료제 어떻게 보낼까…나노입자 전달 가능성 조명](https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdjFiSmp3ZHIxT1VwbUJPa0F0ZW9TZjRZRXpHTW5WcVZ0WFJ3aGxfSlozSUx4dWNMWEh6dGhFZDhHLVh1aUwzZTFHX0I0Z1djVERpUWNjc2xUdHVsaFo3WXV3bnI5WTE4V1NjOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">종양</span>
-
-<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L4), 예측 적응증 ‘여포성 림프종 (follicular lymphoma)’ (L2)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdjFiSmp3ZHIxT1VwbUJPa0F0ZW9TZjRZRXpHTW5WcVZ0WFJ3aGxfSlozSUx4dWNMWEh6dGhFZDhHLVh1aUwzZTFHX0I0Z1djVERpUWNjc2xUdHVsaFo3WXV3bnI5WTE4V1NjOA?oc=5)
 
 ---
 

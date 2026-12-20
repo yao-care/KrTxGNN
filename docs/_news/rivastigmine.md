@@ -35,6 +35,26 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (50건)
 
+### [블루베리 매일 한 컵 3개월, 노인 뇌 혈류 7% 늘었다…인지 개선은 아직](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pUkhRX1kxUk9WYWhLb3M0RXpINHY5blZMdnlwWnE2VDBoR2xVZDZGZk9xZnZyNk4zMkdNcl8yRzVVQ2hOYnFtV1VWTEpRTEhXUnJqSWlVeEQ0SEpFa2VTN1NGaU5BU2s?oc=5)
+
+2026-12-19 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pUkhRX1kxUk9WYWhLb3M0RXpINHY5blZMdnlwWnE2VDBoR2xVZDZGZk9xZnZyNk4zMkdNcl8yRzVVQ2hOYnFtV1VWTEpRTEhXUnJqSWlVeEQ0SEpFa2VTN1NGaU5BU2s?oc=5)
+
+---
+
+### [인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬스픽]](https://news.google.com/rss/articles/CBMif0FVX3lxTFBVV2RpbHVRMUoyZ3E3ZkZNUkR3TFlOeXlVM2VBbnFEWG5PRncyTFdBRmNvYzFpZXFpMnFzVXFBQzJONmo4aWp4eE5sdjE0a3hwbW1BS2VPUVMxaXROeVVLbFRJdHY5a19Fb2g3MEhtbVZPRHVVQi11RzgxVnBMNkk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [www.twig24.com](https://news.google.com/rss/articles/CBMif0FVX3lxTFBVV2RpbHVRMUoyZ3E3ZkZNUkR3TFlOeXlVM2VBbnFEWG5PRncyTFdBRmNvYzFpZXFpMnFzVXFBQzJONmo4aWp4eE5sdjE0a3hwbW1BS2VPUVMxaXROeVVLbFRJdHY5a19Fb2g3MEhtbVZPRHVVQi11RzgxVnBMNkk?oc=5)
+
+---
+
 ### [주 1회 이상 직접 요리했더니… 인지 기능·치매 예방에 도움이 되는 이유](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VeFBMNFJqR3JKZnZ2cnNlcFowdTNweEp5OVFwYm9feHhZLVZ2TkRNY0w3TGluVDQwYk50Rlc2UkFFdm8xRHNhZTFQTU5mNEk?oc=5)
 
 2026-12-19 <span class="news-indication-tag">치매</span>
@@ -62,6 +82,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02cHpseVRoMXFkbzkzVnVkcUtOU21aejdDUFBCR3h1TnZRX0s1a1RManRfZ0EtUWh6TFpab09mMEZUSENVOFhVc2JpcHV0S21ramRPcDdGWGNteUU?oc=5)
+
+---
+
+### [[김연수의 식탁이야기(111)] 잠 설친 뇌, '치매 단백질' 청소도 덜 된다?](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VGVPcDlmTHU0N2UwbHVYZnZkempqcXFxTE0wYm9kektUZzM2NFZKNS12UUtyNW5NY20zVk04LTRQYUdwLWVFdDRVSDFfZjVPMzdfcjg5ZzBTQ0xGZ0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [뉴스투데이](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VGVPcDlmTHU0N2UwbHVYZnZkempqcXFxTE0wYm9kektUZzM2NFZKNS12UUtyNW5NY20zVk04LTRQYUdwLWVFdDRVSDFfZjVPMzdfcjg5ZzBTQ0xGZ0E?oc=5)
 
 ---
 
@@ -145,6 +175,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [[유명인의 치매] ⑱ 알츠하이머병 진단 후 151회 무대에 선 가수, 글렌 캠벨이 남긴 유산](https://news.google.com/rss/articles/CBMickFVX3lxTE5YMHZ1QWY4em1yNVV6NmZsd242U0ZMWGI0elJvSXA4bTZDZEViT3VyQ0NxalRfcjBpbWtWMkNxdDkzZ2tWZ1JXR0NqYXdhbVNzSHlleFVlTGpUSjZqMzlqTmJ0Mkx3dW9uZGh3czZTZUdxdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5YMHZ1QWY4em1yNVV6NmZsd242U0ZMWGI0elJvSXA4bTZDZEViT3VyQ0NxalRfcjBpbWtWMkNxdDkzZ2tWZ1JXR0NqYXdhbVNzSHlleFVlTGpUSjZqMzlqTmJ0Mkx3dW9uZGh3czZTZUdxdw?oc=5)
+
+---
+
 ### [매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlblFETXkzUmVYZDFjWjJxYkJRQWdNc0RFcHBoU1FCTHdFTjdscF9kQ2hYbzNFZkV2Q2Nta3Z1eUFEQQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">치매</span>
@@ -172,6 +212,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WFNvWUhGWnNrem04UEg3c3p3YXM3OEFvSmgtMERUUFFjVjJMQWwwU0NuSGRRb2pvb3hhYk9mbmJaSVhnOUwxSXAtWnhyLW9mRExkRV9BQlNQQnQ1amNELThMMWlvSzBfS3k5cDFibTdrWUQ3ZkpRZkEtWFVKYkU?oc=5)
+
+---
+
+### [AI는 내가 잊기 십수 년 전에 안다…치매 정복, 기술은 도착했는데 문은 아직 안 열렸다](https://news.google.com/rss/articles/CBMisAJBVV95cUxQTFJrS0ZmX1NZNE8wWS1EUlMxSzZGMkNnSllNTFBoYkJReWlpVUY2NkV1VnBuRXNmV3ZKQUtoZWpyME9QQTNSZTlqMkw2UmxiTl9RMHEzTFpnRmF6X1JDblNwTWlzRTR6WEktUnZWaUNUYWhJUXBzdVQ5dTN1bWN4RFZhOC1Ib3NQazllOVNtVWo0QmVNd1dIUHRfb1NhcUFLck9CY3hhQUN4YkdUdG9fcGtYVzFPQ1lYS1dCUm1BVmFZd01nRXIwODJXdWRJSTdHMWdKYkdhMU9FT01rMTdvc0pIY3pKcm8zUk1JeERLOG1iWm9xazBMOC1fczR3WFE4MXNkbVJlOVIzVG1ESnQxNUxITkFEcDRua0t1SkFQLU5iUFZOMExYcXdybDdrNFhq?oc=5)
+
+2026-12-16 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [테크42](https://news.google.com/rss/articles/CBMisAJBVV95cUxQTFJrS0ZmX1NZNE8wWS1EUlMxSzZGMkNnSllNTFBoYkJReWlpVUY2NkV1VnBuRXNmV3ZKQUtoZWpyME9QQTNSZTlqMkw2UmxiTl9RMHEzTFpnRmF6X1JDblNwTWlzRTR6WEktUnZWaUNUYWhJUXBzdVQ5dTN1bWN4RFZhOC1Ib3NQazllOVNtVWo0QmVNd1dIUHRfb1NhcUFLck9CY3hhQUN4YkdUdG9fcGtYVzFPQ1lYS1dCUm1BVmFZd01nRXIwODJXdWRJSTdHMWdKYkdhMU9FT01rMTdvc0pIY3pKcm8zUk1JeERLOG1iWm9xazBMOC1fczR3WFE4MXNkbVJlOVIzVG1ESnQxNUxITkFEcDRua0t1SkFQLU5iUFZOMExYcXdybDdrNFhq?oc=5)
 
 ---
 
@@ -227,7 +277,7 @@ last_modified_at: 2026-12-19
 
 ### [[전문가 칼럼] 발이 땅에 붙은 듯 멈춘다, 파킨슨병 보행 동결 극복법](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4R2QtbXZqYTljY3hCSzNYb0V3Ujk1VGxoNWp3bzVZdGpNNVRmeEIyUGtORlVUX0tkbWROcTFCUUVYYzhBNmFRR2lhTnA0VUhYRVNqRXBJMi1PNll6THpoLUxVNA?oc=5)
 
-2026-12-15 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">파킨슨병</span>
+2026-12-15 <span class="news-indication-tag">파킨슨병</span>
 
 <span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
 
@@ -482,56 +532,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [GeekNews](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVY1lYNGNPd0JVQjVJRW1KMFdaX25FUmxwcUZDQXhaZUxKUDVFOWdOcFdLZTdOQ1NMTUNsLXc2TDZDREY4M1FsVTYxYw?oc=5)
-
----
-
-### [“나이 들면 당연한 변화인 줄”… 치매 위험 높이는 ‘뜻밖의 증상’](https://news.google.com/rss/articles/CBMif0FVX3lxTFBxZHNOSm00bU15SGhNOVlGVHhKMU5uQ0tSUXpNQkE0am85U21Qd3BUOUZvcE5mUEtyMGE1X3hCa2hQVi1ESGUwSEtGTVh2SktNR0VmbENaSjVvX0h5UVY4aTJQTUc5dkdEaW5MMFNldGZDOUNhUUQzNllPNDBndU0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBxZHNOSm00bU15SGhNOVlGVHhKMU5uQ0tSUXpNQkE0am85U21Qd3BUOUZvcE5mUEtyMGE1X3hCa2hQVi1ESGUwSEtGTVh2SktNR0VmbENaSjVvX0h5UVY4aTJQTUc5dkdEaW5MMFNldGZDOUNhUUQzNllPNDBndU0?oc=5)
-
----
-
-### [하루 2분, 짧고 강하게… 치매 위험 낮춘 ‘계단 오르기’](https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSS1kWmhzdE1MNlJfWmk5ck53ZDRwZE51OEszVFVjb3czQmdoUW9SWHY3ZHJnYjhyeUpERU9GQnIyb2RSWTBhYUZoMzBNbkdxc2pNR1NZTmlaWVB1Zk5NbDlOUTlyRmh5RFFQOERjMlg3VlM5YjB6UWxkR3lDZmc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSS1kWmhzdE1MNlJfWmk5ck53ZDRwZE51OEszVFVjb3czQmdoUW9SWHY3ZHJnYjhyeUpERU9GQnIyb2RSWTBhYUZoMzBNbkdxc2pNR1NZTmlaWVB1Zk5NbDlOUTlyRmh5RFFQOERjMlg3VlM5YjB6UWxkR3lDZmc?oc=5)
-
----
-
-### [“안경 도수 바꿔도 잘 안 보인다”… 치매 신호라고?](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTmRkcy1vWnJndTJWd1hpcWxyNWpPOGNNY09KbklNYW5CRHBmaV92bnVTa1pmaXNZRDBuM0pSTTJZUk1IQ3hkM3ZTU2NveG1OVDkzWkZCMnlxX3l1a1BVN0tCSkRjLS1SM2ZfZ0lfa3lQN0xiSzdZT3lBUU84RHM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTmRkcy1vWnJndTJWd1hpcWxyNWpPOGNNY09KbklNYW5CRHBmaV92bnVTa1pmaXNZRDBuM0pSTTJZUk1IQ3hkM3ZTU2NveG1OVDkzWkZCMnlxX3l1a1BVN0tCSkRjLS1SM2ZfZ0lfa3lQN0xiSzdZT3lBUU84RHM?oc=5)
-
----
-
-### [치매 환자 뇌 속 ‘독성 단백질’, 많을수록 일상생활 더 어려울까](https://news.google.com/rss/articles/CBMickFVX3lxTFB5b241ZUdzZDRDR3NNWFU0OG0yTWZTdlZ5RmRIcXZzbUtxWlVabTE1M3FXenlQTkVHZDBJRzZaVG9xVGptUFZ5Z29XOVNFSmlQd25qZy1GX3N0UFE3WDNNYTl4TWxMbTl4anhBQzJvaXN4QQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFB5b241ZUdzZDRDR3NNWFU0OG0yTWZTdlZ5RmRIcXZzbUtxWlVabTE1M3FXenlQTkVHZDBJRzZaVG9xVGptUFZ5Z29XOVNFSmlQd25qZy1GX3N0UFE3WDNNYTl4TWxMbTl4anhBQzJvaXN4QQ?oc=5)
-
----
-
-### [“어두운 곳에서 스마트폰보다 최악입니다” 실명 부르는 백내장·녹내장 유발 최악의 습관](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HRXRuN0ZJUmNuMU5VYTQ1RmNYMHVOUko5Z1lsdmYxMDZCcm9sTF9zYmE1azAybkZ0dU9lZHVKSWM3eGpsNE1DdUpVc283ZmpzRjdUbjFZc0dTTU8yQUxr?oc=5)
-
-2026-12-10 <span class="news-indication-tag">녹내장</span>
-
-<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
-
-출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HRXRuN0ZJUmNuMU5VYTQ1RmNYMHVOUko5Z1lsdmYxMDZCcm9sTF9zYmE1azAybkZ0dU9lZHVKSWM3eGpsNE1DdUpVc283ZmpzRjdUbjFZc0dTTU8yQUxr?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
 
 ---
 

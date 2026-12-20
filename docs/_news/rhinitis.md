@@ -3,9 +3,9 @@ layout: default
 title: "비염 (rhinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비염 (rhinitis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 8개."
+description: "비염 (rhinitis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 14개."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # 비염 (rhinitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="비염 (rhinitis) 관련 뉴스는 무엇인가요?">
-<strong>비염 (rhinitis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 8개입니다.
+<strong>비염 (rhinitis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 14개입니다.
 </p>
 
 <div class="key-takeaway">

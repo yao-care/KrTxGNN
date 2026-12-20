@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Avatrombopag 관련 뉴스는 무엇인가요?">
-<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (27건)
+
+### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
+
+2026-12-18 <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
+
+---
 
 ### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
@@ -50,6 +60,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
+
+---
+
+### [딱딱해진 간 조직 되살리는 신약 상용화 성공…中, 세계 최초 B형간염 간섬유화 치료제 승인](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWnZ1cG16V01tQWNvQ2dhSUZ3WUFCLVJoUS1rdS1UVmVHeEdwT3lJbzFuMVVFUXdWdDlWVE5scnhCNGlMcW5wOTZhV2RyVzktUTRyVi05RmZpYk5JMzE0a1ZvZGk0cWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWnZ1cG16V01tQWNvQ2dhSUZ3WUFCLVJoUS1rdS1UVmVHeEdwT3lJbzFuMVVFUXdWdDlWVE5scnhCNGlMcW5wOTZhV2RyVzktUTRyVi05RmZpYk5JMzE0a1ZvZGk0cWM?oc=5)
 
 ---
 
@@ -160,6 +180,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
 출처: [밴쿠버 중앙일보](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcXYySm1NQ1JRamNPdmQzMXNpMlJ4dXFKbEhsdUJvQ3YzdG5YNS14ZE9rRkZtQjhWWEdUYXA1czVuY1c3ZkpULTlJWV9hdTVYUV9TMnlMRUswZ2FtaWhLNGxQZFhXdzBkLXNzbFpVNkxSdURpZ3ozaVg5ZkpxQllpVTRlRDI?oc=5)
+
+---
+
+### [근력 약화 초래되는 '루게릭병' 극복 위해 열심히 근력운동?…오히려 '독'](https://news.google.com/rss/articles/CBMickFVX3lxTFBRVXRUSTdTbV8zUDNEbWRsWldLVWJHQWxSNDdnek0xa0ZiMVZqY3hqZWRjQ2dERmxkb2hGdVFuQ0RfT1hUWjA2Q2MxRVNTQ1QzQVItX1Y1cXhrck8xRGFQVklzdEtXaU52NGVlZW11eWNIQdIBdkFVX3lxTE1DY0FLb1FHU3h5SFRfRklLcEdEelZTdUhqVDFReXV6N21JUFQ2akJ5dG44ZEpjOE1HQnRPcVpSd1JvUlNEaTU0TGpTU1U0cFRMNHN0NkhEMFIzY2tnbzBfZ0RFZjVnRmdoclZpT2ZFT2wyX1VXNlE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTFBRVXRUSTdTbV8zUDNEbWRsWldLVWJHQWxSNDdnek0xa0ZiMVZqY3hqZWRjQ2dERmxkb2hGdVFuQ0RfT1hUWjA2Q2MxRVNTQ1QzQVItX1Y1cXhrck8xRGFQVklzdEtXaU52NGVlZW11eWNIQdIBdkFVX3lxTE1DY0FLb1FHU3h5SFRfRklLcEdEelZTdUhqVDFReXV6N21JUFQ2akJ5dG44ZEpjOE1HQnRPcVpSd1JvUlNEaTU0TGpTU1U0cFRMNHN0NkhEMFIzY2tnbzBfZ0RFZjVnRmdoclZpT2ZFT2wyX1VXNlE?oc=5)
 
 ---
 

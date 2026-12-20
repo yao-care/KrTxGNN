@@ -64,6 +64,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [[위클리 건강] “심장에 좋은 술은 없다”…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVnNYVElidUowTjVOUE5aUEUyWkI3WDBPUE9zVlcxRXNIbEE0NFFkWHMxMm9qWjl0eFdISHJhX3pWSWdDNnpaRTdNY3dZWktnSkNMWWZB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [미주한국일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVnNYVElidUowTjVOUE5aUEUyWkI3WDBPUE9zVlcxRXNIbEE0NFFkWHMxMm9qWjl0eFdISHJhX3pWSWdDNnpaRTdNY3dZWktnSkNMWWZB?oc=5)
+
+---
+
 ### [가슴 조이고 답답?…겨울철 급증하는 심혈관질환 대처법](https://news.google.com/rss/articles/CBMieEFVX3lxTFB5Vnh6cS1fSng4VW8xczNJQ3YxRTFIUFRzNDNEUlJMc2J4NE01VmhiTzlJSWNNbFRNRWtJUnJzU2tKYTlKbmZaVXlqVkdHRHRyeHhSVENxck1Na0pnYmxwVklZZS1JRU5MeUc1NWJUM2UyOEo0U2RYWg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">심혈관질환</span>
@@ -276,7 +286,7 @@ last_modified_at: 2026-12-19
 
 ### [정량 흡입기 장치 시장 2035년 전망: 천식·만성 폐쇄성 폐질환 부담이 성장 뒷받침 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
 
-2026-12-11 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">폐쇄성 폐질환</span>
+2026-12-11 <span class="news-indication-tag">천식</span>
 
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
-
----
-
-### [고혈압·이상지질혈증·비만 통합관리의 시대 CKM 치료의 새로운 방향 제시 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
 
 ---
 

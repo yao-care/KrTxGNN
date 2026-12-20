@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-19T03:42:52.167897",
+  "last_check": "2026-12-19T16:33:20.808465",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -6428,6 +6428,12 @@
     ],
     "Fluocinonide": [
       "NCT04207931"
+    ],
+    "Bendamustine Hydrochloride": [
+      "NCT06191887",
+      "NCT01479842",
+      "NCT07225985",
+      "NCT06091254"
     ]
   }
 }

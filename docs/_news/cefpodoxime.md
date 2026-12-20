@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cefpodoxime 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/cefpodoxime/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Cefpodoxime 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Cefpodoxime 관련 뉴스는 무엇인가요?">
-<strong>Cefpodoxime</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Cefpodoxime</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/cefpodoxime/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (11건)
+
+### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+---
+
+### [진단 까다로운 류마티스관절염…˝산정특례 신뢰성 제고˝:동아경제신문 & daenews.co.kr](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [동아경제](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
+
+---
+
+### [MSD 툴리소키바트, 궤양성 대장염 3상서 관해율 높여…류마티스관절염 2상은 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
+
+---
 
 ### [무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
 

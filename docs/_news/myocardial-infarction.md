@@ -53,6 +53,14 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [[위클리 건강] “심장에 좋은 술은 없다”…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVnNYVElidUowTjVOUE5aUEUyWkI3WDBPUE9zVlcxRXNIbEE0NFFkWHMxMm9qWjl0eFdISHJhX3pWSWdDNnpaRTdNY3dZWktnSkNMWWZB?oc=5)
+
+2026-12-19
+
+출처: [미주한국일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVnNYVElidUowTjVOUE5aUEUyWkI3WDBPUE9zVlcxRXNIbEE0NFFkWHMxMm9qWjl0eFdISHJhX3pWSWdDNnpaRTdNY3dZWktnSkNMWWZB?oc=5)
+
+---
+
 ### [사망률↓환자↑…창립 ‘심근경색학회’, 한국형 지침·연구 플랫폼 시동](https://news.google.com/rss/articles/CBMickFVX3lxTE5uRng1OEpfWkJIOGpoYWE0T0Nzb1ZpYXRPU1BSelN1bHItLTNfRnAyamdWeVd1Xzc0STlEUE9rM1NFY29Ibml3b2xVOFNpN1dtcUxBbThhR0hLcGp5bXdUMk9tT2N1bV9GVDhpdF9hbUE3Z9IBdkFVX3lxTE4yYzlENVdQMS0zR29JZ1VJY2VLTC1XTjNrel94Q3BIbWNuZ0pMWU9yY250UHdoTzg2RndXVlU0c1NOTGIwOE9scnlIMGE3Z1JGelRsVTNISENsT2lEX1pQSkdOTVVlZDJ5SmFlc1FRYktYTTRqWlE?oc=5)
 
 2026-12-18
@@ -426,14 +434,6 @@ last_modified_at: 2026-12-19
 2026-12-02
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
----
-
-### [심근경색 후 베타차단제, 환자 위험도 따라 효과 차이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aEFBNkJvSUZVclktSDV0V0JoR3N5MkViUEp5SFVtQXFUMnBXTk9LTkVna2gtc3ZybVZObWZIM0p6UWdHZWhTZks1SFRfdWhjYjFGSTg2OHpwN3dXM1hjTjZiLWFXVUlSOXZpR9IBb0FVX3lxTE5zM2VrQTFfeXlzRGp4N2hSZ2Z1WUd2d1RKZkdhTnk0X3ZDZlI3cmtVMS02LWNCR1RQNy1DdlhkYzVUazVlS1FiaGhZeUZnSDJMelZOckdNenAtc2Vqc3ZPUUVqSGdQRWF6Z214MDFZcw?oc=5)
-
-2026-12-02
-
-출처: [e-의료정보](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aEFBNkJvSUZVclktSDV0V0JoR3N5MkViUEp5SFVtQXFUMnBXTk9LTkVna2gtc3ZybVZObWZIM0p6UWdHZWhTZks1SFRfdWhjYjFGSTg2OHpwN3dXM1hjTjZiLWFXVUlSOXZpR9IBb0FVX3lxTE5zM2VrQTFfeXlzRGp4N2hSZ2Z1WUd2d1RKZkdhTnk0X3ZDZlI3cmtVMS02LWNCR1RQNy1DdlhkYzVUazVlS1FiaGhZeUZnSDJMelZOckdNenAtc2Vqc3ZPUUVqSGdQRWF6Z214MDFZcw?oc=5)
 
 ---
 

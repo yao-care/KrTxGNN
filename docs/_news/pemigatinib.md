@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Pemigatinib 관련 뉴스는 무엇인가요?">
-<strong>Pemigatinib</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pemigatinib</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/pemigatinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
 
 ### [[보도참고] 식약처, 거대세포바이러스 감염 환자의 치료 기회 확대](https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZ3U0cUJBQzAwc1VPeVJCV3ltSnRIZ2JLUDZLUmpMelFhc2pHRHBQN2xYT01JalhHcktSeDVqQjJ0RS1uQjRCUkhCbUpOUWZwYmpQZDh3UG5LYi1wS19sbVJyQVZGRXZrb0NNNThHR1NsVTFCYWlFU1AyRQ?oc=5)
 
@@ -80,6 +80,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
 출처: [밴쿠버 중앙일보](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcXYySm1NQ1JRamNPdmQzMXNpMlJ4dXFKbEhsdUJvQ3YzdG5YNS14ZE9rRkZtQjhWWEdUYXA1czVuY1c3ZkpULTlJWV9hdTVYUV9TMnlMRUswZ2FtaWhLNGxQZFhXdzBkLXNzbFpVNkxSdURpZ3ozaVg5ZkpxQllpVTRlRDI?oc=5)
+
+---
+
+### [근력 약화 초래되는 '루게릭병' 극복 위해 열심히 근력운동?…오히려 '독'](https://news.google.com/rss/articles/CBMickFVX3lxTFBRVXRUSTdTbV8zUDNEbWRsWldLVWJHQWxSNDdnek0xa0ZiMVZqY3hqZWRjQ2dERmxkb2hGdVFuQ0RfT1hUWjA2Q2MxRVNTQ1QzQVItX1Y1cXhrck8xRGFQVklzdEtXaU52NGVlZW11eWNIQdIBdkFVX3lxTE1DY0FLb1FHU3h5SFRfRklLcEdEelZTdUhqVDFReXV6N21JUFQ2akJ5dG44ZEpjOE1HQnRPcVpSd1JvUlNEaTU0TGpTU1U0cFRMNHN0NkhEMFIzY2tnbzBfZ0RFZjVnRmdoclZpT2ZFT2wyX1VXNlE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTFBRVXRUSTdTbV8zUDNEbWRsWldLVWJHQWxSNDdnek0xa0ZiMVZqY3hqZWRjQ2dERmxkb2hGdVFuQ0RfT1hUWjA2Q2MxRVNTQ1QzQVItX1Y1cXhrck8xRGFQVklzdEtXaU52NGVlZW11eWNIQdIBdkFVX3lxTE1DY0FLb1FHU3h5SFRfRklLcEdEelZTdUhqVDFReXV6N21JUFQ2akJ5dG44ZEpjOE1HQnRPcVpSd1JvUlNEaTU0TGpTU1U0cFRMNHN0NkhEMFIzY2tnbzBfZ0RFZjVnRmdoclZpT2ZFT2wyX1VXNlE?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 42건, 관련 의약품 4개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 43건, 관련 의약품 12개."
 permalink: /news/common-cold/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 관련 의약품은 4개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 관련 의약품은 12개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (42건)
+## 관련 뉴스 (43건)
 
 ### [리센느 원이, 12월 19일 팬사인회 불참…감기·발열 증세로 휴식 권고](https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMmhwWjJhTnlSY3FGQnVLQ0RoVVg2c0F3X2dtOEYwWVdnUWZSai1KbUIyWlJMN0RIdXFxeFJ2cVprSDkzT0MxWnNyUU1GSnFkNFZITVVpLWsyNEhlYXpJcjJTelFoRTlmUGxfOEYyLTZRX2Fm?oc=5)
 
@@ -141,6 +141,14 @@ last_modified_at: 2026-12-19
 2026-12-18
 
 출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkcFRmTWEzUzQ5NURnOG1LZ1V3NVJGNXNXN3JvcGVKb0JWTjBXblQzYXhpdUFKenFQV3VabG5NYkpwVXBNcGlFYmo0Z3ljaHJoNTRydTFGNXYwM2pvb2xCaHFwcUxpRDZh?oc=5)
+
+---
+
+### [암 치료 마친 뒤 건강관리…고용량 비타민C 정맥주사 고려 시 확인할 사항은?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5)
+
+2026-12-18
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5)
 
 ---
 

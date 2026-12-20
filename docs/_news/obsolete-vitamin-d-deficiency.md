@@ -3,9 +3,9 @@ layout: default
 title: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 2개."
+description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 4개."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # 비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
-<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 2개입니다.
+<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">

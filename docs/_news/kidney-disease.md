@@ -3,7 +3,7 @@ layout: default
 title: "신장질환 (kidney disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장질환 (kidney disease) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 8개."
+description: "신장질환 (kidney disease) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 8개."
 permalink: /news/kidney-disease/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="신장질환 (kidney disease) 관련 뉴스는 무엇인가요?">
-<strong>신장질환 (kidney disease)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 8개입니다.
+<strong>신장질환 (kidney disease)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [압타바이오, JPM서 신장질환 치료제 패키지 딜 공략…빅파마 후속 협상](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vbTJkUllVVEI3YUNnTHZRejdNTmhMSkpPRWVFLXgwaVV1WWVwLVZ5MjM3UjBSSmtNRWRXejI1ZURlQ0ZNbnVXUXpsOW01NWpfNzlWMEduam9Nbmlpb01uUUFVTFFkYkxraEtOTGxn?oc=5)
+
+2026-12-16
+
+출처: [팜이데일리](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vbTJkUllVVEI3YUNnTHZRejdNTmhMSkpPRWVFLXgwaVV1WWVwLVZ5MjM3UjBSSmtNRWRXejI1ZURlQ0ZNbnVXUXpsOW01NWpfNzlWMEduam9Nbmlpb01uUUFVTFFkYkxraEtOTGxn?oc=5)
+
+---
 
 ### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "골수성백혈병 (myeloid leukemia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골수성백혈병 (myeloid leukemia) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 13개."
+description: "골수성백혈병 (myeloid leukemia) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 15개."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # 골수성백혈병 (myeloid leukemia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="골수성백혈병 (myeloid leukemia) 관련 뉴스는 무엇인가요?">
-<strong>골수성백혈병 (myeloid leukemia)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 13개입니다.
+<strong>골수성백혈병 (myeloid leukemia)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 15개입니다.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "결막염 (conjunctivitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "결막염 (conjunctivitis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 22개."
+description: "결막염 (conjunctivitis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 25개."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 결막염 (conjunctivitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="결막염 (conjunctivitis) 관련 뉴스는 무엇인가요?">
-<strong>결막염 (conjunctivitis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 22개입니다.
+<strong>결막염 (conjunctivitis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 25개입니다.
 </p>
 
 <div class="key-takeaway">

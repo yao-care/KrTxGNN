@@ -3,7 +3,7 @@ layout: default
 title: "B형간염 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 9개."
+description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 9개."
 permalink: /news/hepatitis/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="B형간염 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 9개입니다.
+<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,29 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (13건)
+
+### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
+
+2026-12-18
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
+
+---
 
 ### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
 2026-12-18
 
 출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
+
+---
+
+### [딱딱해진 간 조직 되살리는 신약 상용화 성공…中, 세계 최초 B형간염 간섬유화 치료제 승인](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWnZ1cG16V01tQWNvQ2dhSUZ3WUFCLVJoUS1rdS1UVmVHeEdwT3lJbzFuMVVFUXdWdDlWVE5scnhCNGlMcW5wOTZhV2RyVzktUTRyVi05RmZpYk5JMzE0a1ZvZGk0cWM?oc=5)
+
+2026-12-18
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWnZ1cG16V01tQWNvQ2dhSUZ3WUFCLVJoUS1rdS1UVmVHeEdwT3lJbzFuMVVFUXdWdDlWVE5scnhCNGlMcW5wOTZhV2RyVzktUTRyVi05RmZpYk5JMzE0a1ZvZGk0cWM?oc=5)
 
 ---
 

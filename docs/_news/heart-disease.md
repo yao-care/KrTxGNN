@@ -51,6 +51,14 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [[위클리 건강] “심장에 좋은 술은 없다”…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVnNYVElidUowTjVOUE5aUEUyWkI3WDBPUE9zVlcxRXNIbEE0NFFkWHMxMm9qWjl0eFdISHJhX3pWSWdDNnpaRTdNY3dZWktnSkNMWWZB?oc=5)
+
+2026-12-19
+
+출처: [미주한국일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVnNYVElidUowTjVOUE5aUEUyWkI3WDBPUE9zVlcxRXNIbEE0NFFkWHMxMm9qWjl0eFdISHJhX3pWSWdDNnpaRTdNY3dZWktnSkNMWWZB?oc=5)
+
+---
+
 ### [가슴 조이고 답답?…겨울철 급증하는 심혈관질환 대처법](https://news.google.com/rss/articles/CBMieEFVX3lxTFB5Vnh6cS1fSng4VW8xczNJQ3YxRTFIUFRzNDNEUlJMc2J4NE01VmhiTzlJSWNNbFRNRWtJUnJzU2tKYTlKbmZaVXlqVkdHRHRyeHhSVENxck1Na0pnYmxwVklZZS1JRU5MeUc1NWJUM2UyOEo0U2RYWg?oc=5)
 
 2026-12-18
@@ -424,14 +432,6 @@ last_modified_at: 2026-12-19
 2026-12-01
 
 출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
-
----
-
-### [한미약품, ‘로수젯·피도글’ 통한 심혈관질환 장기 위험관리 전략 제시](https://news.google.com/rss/articles/CBMiakFVX3lxTE10UWcxQ3M5REp6cVd5U0pqYUxNYkR5aHA3Tjl4YWxxamMwNmtpZGFmQkNPWTdfZmttWDRiSDJTRy0xTFVJaHhSMEMyTDZOZ05hNDB2a1pOTlI2S2FEanRpYndXTmZwc1hMb3c?oc=5)
-
-2026-12-01
-
-출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE10UWcxQ3M5REp6cVd5U0pqYUxNYkR5aHA3Tjl4YWxxamMwNmtpZGFmQkNPWTdfZmttWDRiSDJTRy0xTFVJaHhSMEMyTDZOZ05hNDB2a1pOTlI2S2FEanRpYndXTmZwc1hMb3c?oc=5)
 
 ---
 

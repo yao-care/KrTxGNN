@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "코로나19 후유증 (sequela of covid-19) 관련 뉴스"
+title: "롱코비드 (sequela of covid-19) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "코로나19 후유증 (sequela of covid-19) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 2개."
+description: "롱코비드 (sequela of covid-19) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 2개."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
-# 코로나19 후유증 (sequela of covid-19) 관련 뉴스
+# 롱코비드 (sequela of covid-19) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="코로나19 후유증 (sequela of covid-19) 관련 뉴스는 무엇인가요?">
-<strong>코로나19 후유증 (sequela of covid-19)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 2개입니다.
+<p class="key-answer" data-question="롱코비드 (sequela of covid-19) 관련 뉴스는 무엇인가요?">
+<strong>롱코비드 (sequela of covid-19)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘코로나19 후유증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘롱코비드’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드 원인 실마리](https://news.google.com/rss/articles/CBMibEFVX3lxTE12YUJnS1cwOTY4TGh3bkoyNHlZNy01SXpOM2tIeWhqdkUyM1lZaHllOVYxaTJ4WmdZa2MxNHFsajFvWjZzdEpJaFp5WTI2SkhrYUd2ZGUyZFZPNlFzNkxfZTllNTdrTEJ0TlZCYg?oc=5)
+
+2026-12-18
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE12YUJnS1cwOTY4TGh3bkoyNHlZNy01SXpOM2tIeWhqdkUyM1lZaHllOVYxaTJ4WmdZa2MxNHFsajFvWjZzdEpJaFp5WTI2SkhrYUd2ZGUyZFZPNlFzNkxfZTllNTdrTEJ0TlZCYg?oc=5)
+
+---
 
 ### [노보의 비만·당뇨약 위고비·오젬픽 성분, 코로나19 후유증 치료 길 열까](https://news.google.com/rss/articles/CBMidEFVX3lxTE41UDNKQjlZMnJwd1dtNmladEhZa19fblUzWG4yV3lXTGtlX0Ytd1B4ZjNBZ0Rmb1p3ZUdvVU9lVHR1ckhlWElKX3NPN3BnTGh5TENueGxOcjItOWUwbTNySkx3NlJXaHp1MDA4ODEwaDJGU3RO?oc=5)
 

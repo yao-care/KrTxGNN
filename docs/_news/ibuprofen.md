@@ -171,6 +171,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [암 치료 마친 뒤 건강관리…고용량 비타민C 정맥주사 고려 시 확인할 사항은?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">암</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5)
+
+---
+
 ### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 
 2026-12-18 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
@@ -201,6 +211,26 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [세브란스병원 류마티스내과, APLAR 우수센터 3회 선정](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
+
+---
+
+### [류마티스 임상비 고형암으로…페니트리움바이오, 美 법인에 100억 출자](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+---
+
 ### [독감 검사 음성 후 열이 다시 나면 재검해야 하나요?](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
 
 2026-12-16 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">감기</span>
@@ -208,6 +238,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
+
+---
+
+### ['키트루다' 만료 앞둔 머크…신약 '툴리소키바트' 대장염 뚫고 류마티스 막혔다](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">류마티스</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [Weverse](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aRXdKX2R0cktidUpVTWVJSmJ3ZjhtTGw5Z3pwZ3lSa3dTbzFzVVBpQnBVYVVKaWF3M25jVklfbmJodzRXTG1HVUcxRmRXejNHbGQxQk1fcVBIbm4tbnVPTWdR?oc=5)
-
----
-
-### [착착 감기는 연계기… 엔씨 ‘아스오라’ PC 버전 직접 해보니](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tYzR0elZwWEJaV3l4YXJJRVhFVnZQdVFxWFE1cVdWNXRRTkw4QjAwUUtNT0NiREl1c2VKanI4SDdUN0c4M25ydlBVelk5RURrSmFPYmV1cmc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [국민일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tYzR0elZwWEJaV3l4YXJJRVhFVnZQdVFxWFE1cVdWNXRRTkw4QjAwUUtNT0NiREl1c2VKanI4SDdUN0c4M25ydlBVelk5RURrSmFPYmV1cmc?oc=5)
-
----
-
-### [경남장애인체육회, 교육감기 장애학생체육대회 평가…더 나은 체육환경 조성](https://news.google.com/rss/articles/CBMic0FVX3lxTE50ZVViQUJkNWpNYlJEX0dTOFZaVzBTY3JVOFJscXR4eDNzT19tZXFvb3lLeHFPRjJoVUVuOTVFcXBOUmVhYlF1cGViaEJfT2ZILW5WaFA5MWt4eEhjanRsamdpemxaZFAtMXR4ZEVEM18wUFk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE50ZVViQUJkNWpNYlJEX0dTOFZaVzBTY3JVOFJscXR4eDNzT19tZXFvb3lLeHFPRjJoVUVuOTVFcXBOUmVhYlF1cGViaEJfT2ZILW5WaFA5MWt4eEhjanRsamdpemxaZFAtMXR4ZEVEM18wUFk?oc=5)
-
----
-
-### ['비서진' 화사 "짝사랑 앞 수줍은 성격, 최대 플러팅=머리 감기"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE51SUctSTRTdXdJenk1SkdmUnFsdU1MZFM3dkxOdEZPWFhjT0xpbW1qVGY3dnpTQlkxUlZLTVVpS0xvSDFubHFCRW1WQUEyaE0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [조이뉴스24](https://news.google.com/rss/articles/CBMiT0FVX3lxTE51SUctSTRTdXdJenk1SkdmUnFsdU1MZFM3dkxOdEZPWFhjT0xpbW1qVGY3dnpTQlkxUlZLTVVpS0xvSDFubHFCRW1WQUEyaE0?oc=5)
-
----
-
-### [경남장애인체육회, 교육감기 장애학생체육대회 평가회의 개최](https://news.google.com/rss/articles/CBMic0FVX3lxTE51VzRnU1BYSXFBanl3UXBrUkVsMHZJN3lDZktpZy1fN1VpbkVLLXNoQWVDX0ZLUms2UUNIOGI5RHZHRGhGLXVrVlpSaXFLd3pYM2pIbzlocTJGT1ZfV3dvd2FJWW0yZXF0YUlZX2lNa0gyd3M?oc=5)
-
-2026-12-04 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [배리어프리뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE51VzRnU1BYSXFBanl3UXBrUkVsMHZJN3lDZktpZy1fN1VpbkVLLXNoQWVDX0ZLUms2UUNIOGI5RHZHRGhGLXVrVlpSaXFLd3pYM2pIbzlocTJGT1ZfV3dvd2FJWW0yZXF0YUlZX2lNa0gyd3M?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "축농증 (sinusitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "축농증 (sinusitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 5개."
+description: "축농증 (sinusitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 8개."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # 축농증 (sinusitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="축농증 (sinusitis) 관련 뉴스는 무엇인가요?">
-<strong>축농증 (sinusitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 5개입니다.
+<strong>축농증 (sinusitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">

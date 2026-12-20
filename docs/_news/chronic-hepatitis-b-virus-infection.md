@@ -3,7 +3,7 @@ layout: default
 title: "만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "만성 B형간염 (chronic hepatitis b virus infection) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 5개."
+description: "만성 B형간염 (chronic hepatitis b virus infection) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 5개."
 permalink: /news/chronic-hepatitis-b-virus-infection/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스는 무엇인가요?">
-<strong>만성 B형간염 (chronic hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 5개입니다.
+<strong>만성 B형간염 (chronic hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (6건)
 
 ### [[건강 100세를 위하여] 만성 B형간염 완치 가능한가?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeWtKYmxFRF9WVUQxM0VjTVYtaFF4OGd6WGJta0FLd3NwMXNtSUhpMHhRaGhldEs2Nk1XQmREVlprTjNhd3YwUUZXcjU0a3pRTWUyOXFTdXJNdHFISS1VWHg0RE85UEVFb0E?oc=5)
 
@@ -58,6 +58,22 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [만성 B형간염, 치료 전 HBcrAg로 간세포암 위험 예측하나](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZQzlUMWhPTnR5TmxNTmxuRjZvamxJRTZPaGxlOUFReEgyMnVWSVpkako2ZC16SkE5cjV3dFpoVDhkV1J0Tkp6aGVZaHJ6QTlNd2laY0FZZUd2TnNyVExkREt1enpxR1JwMzVj?oc=5)
+
+2026-12-18
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZQzlUMWhPTnR5TmxNTmxuRjZvamxJRTZPaGxlOUFReEgyMnVWSVpkako2ZC16SkE5cjV3dFpoVDhkV1J0Tkp6aGVZaHJ6QTlNd2laY0FZZUd2TnNyVExkREt1enpxR1JwMzVj?oc=5)
+
+---
+
+### [만성 B형간염 치료 패러다임 변화…동아ST ‘타프리아정’ 주목](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PaXlDR3p5a1RHWk9mNlpqd0t5dHN0MXRiLTljRlhTSEJEQktnOUx4dHY3U1BHWXZ0V2p5R1J6OGlaS09STUJZd3Z3eHFmX1kwYjJOcGRVdGtYTzlnQlNjODBJS2R0UmpPeEhvYklB?oc=5)
+
+2026-12-18
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PaXlDR3p5a1RHWk9mNlpqd0t5dHN0MXRiLTljRlhTSEJEQktnOUx4dHY3U1BHWXZ0V2p5R1J6OGlaS09STUJZd3Z3eHFmX1kwYjJOcGRVdGtYTzlnQlNjODBJS2R0UmpPeEhvYklB?oc=5)
+
+---
+
 ### [만성 B형간염 치료 패러다임 변화…동아ST ‘타프리아정’ 주목](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0MzUtN0tiR0w1UE9pTHpIcG90SlVnRC0tVlBIOTI5alk5d3d2dmlkM3pFNTVzQnlQdGpMeUlCc1M5a21FTW52N2ZUNUlzS1dmYWVrM1pYWlZtYnV5RmJ3Q042d21WWjg?oc=5)
 
 2026-12-18
@@ -66,11 +82,11 @@ last_modified_at: 2026-12-19
 
 ---
 
-### ["간수치 정상도 치료" 달라지는 만성 B형간염 치료 패러다임](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hYXRBdGJFaUwzSUxrVFRQakZpcjd2TnhDYmpXX3pmVG8yMlZhX0xOQWg4NE1xamZuVVI2WlVGYzdBYXZobjd2ZDlfNXJ1Smpva0VDZ0V2bnh2cmpWNGhzVHo2ZV83MEk1UGNMQUFKYjB5QXBHcFE?oc=5)
+### [간수치 정상이어도 치료 권고…달라지는 만성 B형간염 치료 패러다임](https://news.google.com/rss/articles/CBMickFVX3lxTFA3Z2luS3BCd1YtZDRYRFF6TUgxWmVSTExqVnp4SGtBSjRDXzNlTUVhRjlnUDVJWjBJNm9yNjNWanp6V2prbURBUW81bDBPMmNlSGJFbkE3MDZwVXY0RnpHMUctVUxjV1dwLW02TXBEQkFEQQ?oc=5)
 
 2026-12-17
 
-출처: [메디칼트리뷴](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hYXRBdGJFaUwzSUxrVFRQakZpcjd2TnhDYmpXX3pmVG8yMlZhX0xOQWg4NE1xamZuVVI2WlVGYzdBYXZobjd2ZDlfNXJ1Smpva0VDZ0V2bnh2cmpWNGhzVHo2ZV83MEk1UGNMQUFKYjB5QXBHcFE?oc=5)
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTFA3Z2luS3BCd1YtZDRYRFF6TUgxWmVSTExqVnp4SGtBSjRDXzNlTUVhRjlnUDVJWjBJNm9yNjNWanp6V2prbURBUW81bDBPMmNlSGJFbkE3MDZwVXY0RnpHMUctVUxjV1dwLW02TXBEQkFEQQ?oc=5) · [메디칼트리뷴](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hYXRBdGJFaUwzSUxrVFRQakZpcjd2TnhDYmpXX3pmVG8yMlZhX0xOQWg4NE1xamZuVVI2WlVGYzdBYXZobjd2ZDlfNXJ1Smpva0VDZ0V2bnh2cmpWNGhzVHo2ZV83MEk1UGNMQUFKYjB5QXBHcFE?oc=5)
 
 ---
 
