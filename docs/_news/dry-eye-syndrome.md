@@ -3,9 +3,9 @@ layout: default
 title: "안구건조증 (dry eye syndrome) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "안구건조증 (dry eye syndrome) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 3개."
+description: "안구건조증 (dry eye syndrome) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 4개."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 안구건조증 (dry eye syndrome) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="안구건조증 (dry eye syndrome) 관련 뉴스는 무엇인가요?">
-<strong>안구건조증 (dry eye syndrome)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 3개입니다.
+<strong>안구건조증 (dry eye syndrome)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ last_modified_at: 2026-12-19
 <p>다음 의약품의 AI 예측 적응증에 이 질환이 포함됩니다. 예측은 임상적으로 검증되지 않았습니다:</p>
 <ul>
 <li><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Acetylcysteine</a></li>
+<li><a href="{{ '/drugs/l-cysteine/' | relative_url }}">L-Cysteine</a></li>
 <li><a href="{{ '/drugs/phenol/' | relative_url }}">Phenol</a></li>
 </ul>
 </div>

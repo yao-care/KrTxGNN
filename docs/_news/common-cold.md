@@ -3,9 +3,9 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 43건, 관련 의약품 12개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 45건, 관련 의약품 14개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 관련 의약품은 12개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 관련 의약품은 14개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (43건)
+## 관련 뉴스 (45건)
 
 ### [리센느 원이, 12월 19일 팬사인회 불참…감기·발열 증세로 휴식 권고](https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMmhwWjJhTnlSY3FGQnVLQ0RoVVg2c0F3X2dtOEYwWVdnUWZSai1KbUIyWlJMN0RIdXFxeFJ2cVprSDkzT0MxWnNyUU1GSnFkNFZITVVpLWsyNEhlYXpJcjJTelFoRTlmUGxfOEYyLTZRX2Fm?oc=5)
 
@@ -101,6 +101,14 @@ last_modified_at: 2026-12-19
 2026-12-19
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Zcldxdlc2RHE4bUd1LUFDR1VsWWpyd1ktVnJGc2JYM0h1ZDZsbi1id0VWTEVQbS0wbFRSVFhpbGJVVHFpMGl1dGZJUENNZWp0eXBPTVJWUHQ0QUtPV2dRR3pwLXo?oc=5)
+
+---
+
+### [감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5)
+
+2026-12-19
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5)
 
 ---
 
@@ -189,6 +197,14 @@ last_modified_at: 2026-12-19
 2026-12-14
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVmtvQzlRa2MwY1ZETUVzS2tIbVVDYUJkTXBLcUtzS0l5TWRtcW5NclNhbGpxWVJlZ1p5SHUtSXVUVEVrNWQxWHpIX19JR1pZdmdfaUE1Zlc5VjhSM2tJd1oxQzRVT1BremV1eQ?oc=5)
+
+---
+
+### [[분당제생병원과 건강상식] 독감, 단순한 감기가 아니다](https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5)
+
+2026-12-14
+
+출처: [경기신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5)
 
 ---
 

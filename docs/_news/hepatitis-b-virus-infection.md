@@ -3,9 +3,9 @@ layout: default
 title: "B형 간염 (hepatitis b virus infection) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "B형 간염 (hepatitis b virus infection) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 5개."
+description: "B형 간염 (hepatitis b virus infection) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 5개."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # B형 간염 (hepatitis b virus infection) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="B형 간염 (hepatitis b virus infection) 관련 뉴스는 무엇인가요?">
-<strong>B형 간염 (hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 5개입니다.
+<strong>B형 간염 (hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,21 +40,13 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (1건)
 
 ### [많은 사람들이 B형 간염의 위험성을 과소평가하여 간 이식이 필요한 경우가 많습니다.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWRiejR4Mms2dGxKMHlCeTJzTjh2eUhjc05vM2tVVGRzMmJya1BDXzhra0VLS2xkcWtnMHVKMlBTSWU3d3ZCSzBJeXl3TGQ1alZiUWNYemtuY1ZTdVJCUUp3ZzRhX1dnejBUb2VKalBOQjUwS3JUaWUzSE53aWFRcU0wc00?oc=5)
 
 2026-12-19
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWRiejR4Mms2dGxKMHlCeTJzTjh2eUhjc05vM2tVVGRzMmJya1BDXzhra0VLS2xkcWtnMHVKMlBTSWU3d3ZCSzBJeXl3TGQ1alZiUWNYemtuY1ZTdVJCUUp3ZzRhX1dnejBUb2VKalBOQjUwS3JUaWUzSE53aWFRcU0wc00?oc=5)
-
----
-
-### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
-
-2026-12-18
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
 ---
 

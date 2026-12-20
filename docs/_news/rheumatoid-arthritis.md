@@ -3,9 +3,9 @@ layout: default
 title: "류마티스관절염 (rheumatoid arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "류마티스관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 47개."
+description: "류마티스관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 53개."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 류마티스관절염 (rheumatoid arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="류마티스관절염 (rheumatoid arthritis) 관련 뉴스는 무엇인가요?">
-<strong>류마티스관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 47개입니다.
+<strong>류마티스관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 53개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,6 +42,7 @@ last_modified_at: 2026-12-19
 <li><a href="{{ '/drugs/iodixanol/' | relative_url }}">Iodixanol</a></li>
 <li><a href="{{ '/drugs/iopromide/' | relative_url }}">Iopromide</a></li>
 <li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
+<li><a href="{{ '/drugs/l-carnitine/' | relative_url }}">L-Carnitine</a></li>
 <li><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">Lurbinectedin</a></li>
 <li><a href="{{ '/drugs/mesalazine/' | relative_url }}">Mesalazine</a></li>
 <li><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Nitrofurantoin</a></li>

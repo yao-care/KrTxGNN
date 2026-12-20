@@ -3,9 +3,9 @@ layout: default
 title: "여드름 (acne) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "여드름 (acne) 관련 건강 뉴스. 뉴스 20건, 관련 의약품 23개."
+description: "여드름 (acne) 관련 건강 뉴스. 뉴스 20건, 관련 의약품 26개."
 permalink: /news/acne/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 여드름 (acne) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="여드름 (acne) 관련 뉴스는 무엇인가요?">
-<strong>여드름 (acne)</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 관련 의약품은 23개입니다.
+<strong>여드름 (acne)</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 관련 의약품은 26개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,10 +31,12 @@ last_modified_at: 2026-12-19
 <li><a href="{{ '/drugs/clotrimazole/' | relative_url }}">Clotrimazole</a></li>
 <li><a href="{{ '/drugs/cycloserine/' | relative_url }}">Cycloserine</a></li>
 <li><a href="{{ '/drugs/desogestrel/' | relative_url }}">Desogestrel</a></li>
+<li><a href="{{ '/drugs/dl-methionine/' | relative_url }}">Dl-Methionine</a></li>
 <li><a href="{{ '/drugs/famotidine/' | relative_url }}">Famotidine</a></li>
 <li><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Fulvestrant</a></li>
 <li><a href="{{ '/drugs/ginseng/' | relative_url }}">Ginseng</a></li>
 <li><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ketoconazole</a></li>
+<li><a href="{{ '/drugs/l-methionine/' | relative_url }}">L-Methionine</a></li>
 <li><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Levonorgestrel</a></li>
 <li><a href="{{ '/drugs/mafenide/' | relative_url }}">Mafenide</a></li>
 <li><a href="{{ '/drugs/methionine/' | relative_url }}">Methionine</a></li>
@@ -49,6 +51,7 @@ last_modified_at: 2026-12-19
 <ul>
 <li><a href="{{ '/drugs/adapalene/' | relative_url }}">Adapalene</a></li>
 <li><a href="{{ '/drugs/isotretinoin/' | relative_url }}">Isotretinoin</a></li>
+<li><a href="{{ '/drugs/l-cysteine/' | relative_url }}">L-Cysteine</a></li>
 <li><a href="{{ '/drugs/tretinoin/' | relative_url }}">Tretinoin</a></li>
 <li><a href="{{ '/drugs/trifarotene/' | relative_url }}">Trifarotene</a></li>
 </ul>

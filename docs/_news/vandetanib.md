@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Vandetanib 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Vandetanib 관련 뉴스
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [베링거, 차세대 면역항암제 ‘BI 770371’ 개발 중단…‘CD47·SIRPα’ 표적 난항](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQklScFc1eEZuTjc0RTBSWWF0V1hBQnQ2V0dFc0RNNVREMDZ2RS1zeTJUUlJJOTJjYXRnaGYxQ1k1cEVLMEhzTVJGU1FGMHB1OHE4WGpMajNUeEZRT0dBckhwOThBaXQtQlVUR9IBcEFVX3lxTFBUQXJZMGI0cERFYmRKWjl6RnljYm9ZZW5RUjNxRXVPRm9WZWp6QnFueEppdWJ3Q3d1U2RaZGNSbXcxWTRqUUpzczdDemx4ZXRWbFVVeVdDOTJUY2FTRTNCWjZ5NXBsQmZOU3FObWtzbEc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">항암</span>
+
+<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQklScFc1eEZuTjc0RTBSWWF0V1hBQnQ2V0dFc0RNNVREMDZ2RS1zeTJUUlJJOTJjYXRnaGYxQ1k1cEVLMEhzTVJGU1FGMHB1OHE4WGpMajNUeEZRT0dBckhwOThBaXQtQlVUR9IBcEFVX3lxTFBUQXJZMGI0cERFYmRKWjl6RnljYm9ZZW5RUjNxRXVPRm9WZWp6QnFueEppdWJ3Q3d1U2RaZGNSbXcxWTRqUUpzczdDemx4ZXRWbFVVeVdDOTJUY2FTRTNCWjZ5NXBsQmZOU3FObWtzbEc?oc=5)
+
+---
+
+### [[십자화과 채소] 브로콜리 등 5종 대장암 위험↓···식이섬유·칼슘 함량 '최고'는?](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GeGVDWkI1ejZXc3RKTHotMnNWMVRMa250VzdBWm41dHg5MGlJN1ZkQTRQWEpHMTdNakctNlc2eTBHZ3NSMjJGdi1YeXhaazJHUjRlSjRmOUZKbEZ6T1hXbm9xTlczVFJNaW1TYWRIZ9IBc0FVX3lxTFBnN09Kb2k4NjVvb1NWYWxVQUtkM3dKUWp2bDdyWGd6U21YY0RuV1lvUkp4bGhuYU9heDNxYmRIVlZiNF9mMEtRVU50Zm5aSUJtaHdNSzZ3T0MzdjNEVFFhMFNiWFFuWXZRTHEyaEtCUHlXN2c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
+
+출처: [소셜타임스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GeGVDWkI1ejZXc3RKTHotMnNWMVRMa250VzdBWm41dHg5MGlJN1ZkQTRQWEpHMTdNakctNlc2eTBHZ3NSMjJGdi1YeXhaazJHUjRlSjRmOUZKbEZ6T1hXbm9xTlczVFJNaW1TYWRIZ9IBc0FVX3lxTFBnN09Kb2k4NjVvb1NWYWxVQUtkM3dKUWp2bDdyWGd6U21YY0RuV1lvUkp4bGhuYU9heDNxYmRIVlZiNF9mMEtRVU50Zm5aSUJtaHdNSzZ3T0MzdjNEVFFhMFNiWFFuWXZRTHEyaEtCUHlXN2c?oc=5)
+
+---
 
 ### [“밤에 스마트폰만 끄면 될 줄 알았는데?”… 500일 기록이 밝힌 ‘깊은 잠’의 조건](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DR3UwWWg5UGpKTF91elV4aE1wV0p6MEN3dFpiREJHNHdVbkFsd1k3NDBONkl3VjQxei1xckNxcW1oZWJmckdOdWgyVXFfeUU?oc=5)
 
@@ -124,16 +144,6 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span> <span class="news-indication-tag">B형 간염</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
-
----
-
 ### [옵디보 급여 확대... 간암·식도암 치료 선택지 넓어진다](https://news.google.com/rss/articles/CBMia0FVX3lxTE5KYmQtSHRfZ3NZUEZjUUVEWW1sX3BKMnRHbkVsUkROU041ZnctTzM0ZFQ0RzF3VHIyNWNMNWh5cE1jMXRQMURpUFRmajliV2xSUmVMaXBhZGNvT21qZXN4OEs5ZUlEaVZsUlpR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">암</span>
@@ -151,6 +161,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMbFcycHY1TmR6cEJHa3AtNUFicW9DM2hOME96aVRxRUlPQUxpbkU2NG54TGFUU05lc2s1dUUyWHBvaWQ3RVJHWU5WREZjNkd0NlJ3?oc=5)
+
+---
+
+### [오메가-3, 암 면역치료 효과 높인다…수지상세포 보호 메커니즘 전임상 규명](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeUNiSS1CQnhoc3hTV0s5QTNLWVBSTlphVEV2a3NkeElvVlYxT19felRvRDNhMFBKdkc0ZFU3SDlMLXliYWJtSE9YTWhUWnNNU09v?oc=5)
+
+2026-12-18 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeUNiSS1CQnhoc3hTV0s5QTNLWVBSTlphVEV2a3NkeElvVlYxT19felRvRDNhMFBKdkc0ZFU3SDlMLXliYWJtSE9YTWhUWnNNU09v?oc=5)
 
 ---
 
@@ -344,13 +364,13 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [입속 세균의 두 얼굴…암 유발 바이러스 감염 촉진하거나 억제](https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOUtIWDhWUEEzQ0kxdFJuM010WTRiOV9rM3h2WkpCY3JLYUtVUGJueTYxeDZVSmJacjBBWU1uYWUwejhDX2l6NzNqQ3hwTy1nV1RGdkRjdzF6NmhnY3c1RUZMbXFvaEVQeXF0a3NqcVFNTjRR?oc=5)
+### [입속 세균의 두 얼굴…암 유발 바이러스 감염 촉진하거나 억제](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5)
 
 2026-12-17 <span class="news-indication-tag">암</span>
 
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
 
-출처: [헬스케어N](https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOUtIWDhWUEEzQ0kxdFJuM010WTRiOV9rM3h2WkpCY3JLYUtVUGJueTYxeDZVSmJacjBBWU1uYWUwejhDX2l6NzNqQ3hwTy1nV1RGdkRjdzF6NmhnY3c1RUZMbXFvaEVQeXF0a3NqcVFNTjRR?oc=5) · [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5)
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
 
 출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TeDI5LU1fZEwtakNZT1BMOEtpam1KcUxPUVVVajU2VlppZ0FGWjExX3Y0N1ZtSlRjbmNra3RhR2FacVJ6bG8tTWpweDRQUQ?oc=5)
-
----
-
-### [류마티스 임상비 고형암으로…페니트리움바이오, 美 법인에 100억 출자](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">류마티스</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
-
----
-
-### [고대안암병원 장진우 교수, 美 메이오 클리닉과 신경외과 교과서 공동 집필](https://news.google.com/rss/articles/CBMickFVX3lxTE5qZC1SekYxMlhiSnhRQnVGSEM4cURYeUpfdVdtTF83MEVfUzJ3bTBTOTRfUHIxMWdNTXhYLWJ5ekhxc0RfclhhcUd2ekFIUkdEZlJWcDRSbzVjSy1hUmN3NHp4a2RDb1FuLTNzd1h1QTEzdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
-
-출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE5qZC1SekYxMlhiSnhRQnVGSEM4cURYeUpfdVdtTF83MEVfUzJ3bTBTOTRfUHIxMWdNTXhYLWJ5ekhxc0RfclhhcUd2ekFIUkdEZlJWcDRSbzVjSy1hUmN3NHp4a2RDb1FuLTNzd1h1QTEzdw?oc=5)
 
 ---
 

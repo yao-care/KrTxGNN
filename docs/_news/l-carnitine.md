@@ -1,0 +1,271 @@
+---
+layout: default
+title: "L-Carnitine 관련 뉴스"
+parent: 건강 뉴스
+nav_exclude: true
+description: "L-Carnitine 관련 건강 뉴스. 예측 적응증 10개."
+permalink: /news/l-carnitine/
+last_modified_at: 2026-12-20
+---
+
+# L-Carnitine 관련 뉴스
+
+[← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="L-Carnitine 관련 뉴스는 무엇인가요?">
+<strong>L-Carnitine</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
+</p>
+
+<div class="key-takeaway">
+이 페이지는 L-Carnitine의 AI 예측 적응증과 최신 건강 뉴스를 함께 보여줍니다. 주황색으로 표시된 적응증은 최근 뉴스에 보도된 것입니다.
+</div>
+
+<div class="drug-info-card">
+<strong>의약품 정보</strong>
+<ul>
+<li><strong>근거 수준</strong>: L5</li>
+<li><strong>예측 적응증 (10개)</strong>:<ul>
+<li>상염색체 우성 가족성 혈뇨-망막 세동맥 곡절-구축 증후군 (autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome)</li>
+<li>brain small vessel disease 1 with or without ocular anomalies</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 당뇨병성 신증</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 류마티스 관절염</span></li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 원발성 경화성 담관염</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 통풍</span></li>
+<li>brachydactyly-syndactyly syndrome</li>
+<li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
+<li>congestive heart failure</li>
+<li>hypoalphalipoproteinemia</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/l-carnitine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
+</div>
+
+## 관련 뉴스 (18건)
+
+### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘rheumatoid arthritis’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+---
+
+### [진단 까다로운 류마티스관절염…˝산정특례 신뢰성 제고˝:동아경제신문 & daenews.co.kr](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘rheumatoid arthritis’ (L5)</span>
+
+출처: [동아경제](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RM0JlRDg5S0F0azVDcFFUWVJfcFFVOGh1WXVpOGdhclFsWjVrS1pSdnZROGpiNzhKMEpCLUhzN0NkWGxiMmfSAWJBVV95cUxOSFE4WV9TZGtDbm5EYlR2dUtwOEx0cDY2SEgwVklibEQ4Snc2WHhaVlJWN1NuZ2V1UVFfM0ZOVll0eERyMkxFLWRwUndmdUdOUWlYS21HY1BYT1RlNlhzLXlzZw?oc=5)
+
+---
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wY2RvSDRYZzNLcjd1bXFfQnJRNXljSGs0bHY4THlSMnpoZmRZNU44WW1ydzdVc1k0WkNMRkJVdjRONllXanVObjJCUnN4WVZ0WVhRM1JQYWkybWtGUUdCMm1MWC1HRzNLdlZNV1ZGS3N5M2M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘sclerosing cholangitis’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wY2RvSDRYZzNLcjd1bXFfQnJRNXljSGs0bHY4THlSMnpoZmRZNU44WW1ydzdVc1k0WkNMRkJVdjRONllXanVObjJCUnN4WVZ0WVhRM1JQYWkybWtGUUdCMm1MWC1HRzNLdlZNV1ZGS3N5M2M?oc=5)
+
+---
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlubVBGZ09MZlVLN2tuVFJ1VzJvUHY3aVRNUmZJMi0ySVFZTXFFRmEtWktYSExXLTlwaldRbmR5WnJiRGhuMjZGcDdLYk05ZFJtX1hqNmhqVFFWWFFnd1BCemFfTjFrXy04SmJSblJMQ01za1k1X2xVVXNrbHhOZHBjSzhack1renFXYmVNRWZ5MTBjb211QkhR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘sclerosing cholangitis’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlubVBGZ09MZlVLN2tuVFJ1VzJvUHY3aVRNUmZJMi0ySVFZTXFFRmEtWktYSExXLTlwaldRbmR5WnJiRGhuMjZGcDdLYk05ZFJtX1hqNmhqVFFWWFFnd1BCemFfTjFrXy04SmJSblJMQ01za1k1X2xVVXNrbHhOZHBjSzhack1renFXYmVNRWZ5MTBjb211QkhR?oc=5)
+
+---
+
+### [MSD 툴리소키바트, 궤양성 대장염 3상서 관해율 높여…류마티스관절염 2상은 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘rheumatoid arthritis’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
+
+---
+
+### [압타바이오, 급성신손상·당뇨병성 신증 치료제 패키지 기술이전 검토](https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MVklQclNvek53dHdBcGNGWXpqYlpIdUZXektGWTJfaGFXSlRLcHhseDlKNi04dHhrUUdFMHFxZ0JvMXBvUjJjYV9BXzRVeGVCSmFEQjFkS3ZJUEthNHVmUlBTR1gxc3R1QTZwZE00QlliWjBwTndrMVotSE5KMQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">당뇨병성 신증</span>
+
+<span class="news-basis">연결 근거: “당뇨병성 신증” → 예측 적응증 ‘diabetic nephropathy’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MVklQclNvek53dHdBcGNGWXpqYlpIdUZXektGWTJfaGFXSlRLcHhseDlKNi04dHhrUUdFMHFxZ0JvMXBvUjJjYV9BXzRVeGVCSmFEQjFkS3ZJUEthNHVmUlBTR1gxc3R1QTZwZE00QlliWjBwTndrMVotSE5KMQ?oc=5)
+
+---
+
+### [2035년 요산 측정용 진단 시약 키트 시장: 통풍 부담과 바이오공정 품질관리가 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUFphMkpZMXFVTmh5c1VSVFBSSk55THQ0OFd3NWNxdm5WRFYyUjNlYjM5YXFaVmhXNGNKR1dsaktUY0FYNlVMblZWZm1BN1lrX0pWZGxwNjZheTVpMDNkVmRrVm1rZGFXZjFjdk1hMzRvak1VM3JMNTlXeTBwNEJNR2FHTU44WkNtV3duRUlQRmlwVGtNNzMzT2dEdkRYbTA4NDNCR3BKOWx0ZFE3UURzUUVwOVdYN3JNZkliOEEwYzM2elNBSS1xd2hxaDlVRW9XYXZ6OQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [IndexBox](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUFphMkpZMXFVTmh5c1VSVFBSSk55THQ0OFd3NWNxdm5WRFYyUjNlYjM5YXFaVmhXNGNKR1dsaktUY0FYNlVMblZWZm1BN1lrX0pWZGxwNjZheTVpMDNkVmRrVm1rZGFXZjFjdk1hMzRvak1VM3JMNTlXeTBwNEJNR2FHTU44WkNtV3duRUlQRmlwVGtNNzMzT2dEdkRYbTA4NDNCR3BKOWx0ZFE3UURzUUVwOVdYN3JNZkliOEEwYzM2elNBSS1xd2hxaDlVRW9XYXZ6OQ?oc=5)
+
+---
+
+### [통풍 환자들은 자가 치료로 인해 관절 변형과 부신 기능 부전을 겪게 됩니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFlXNmwxZGdrYkNqSW9vRjdCQnhBS3VJdmhWZERZQThKZHJPTnBoZmNLM1dXbTRQbXREZ1lZdEF3MS1Sb1FsdXpyN3lGYlpGeTBtOGNwaDlhTHNXaDhMSWRQVE5wZmI2dUJQbHo5TEtuaGE1bnZpM2FxbENGYnhGY040NFV0aktpcFhodVdhMGFwVmVhZjVOYTFYOA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFlXNmwxZGdrYkNqSW9vRjdCQnhBS3VJdmhWZERZQThKZHJPTnBoZmNLM1dXbTRQbXREZ1lZdEF3MS1Sb1FsdXpyN3lGYlpGeTBtOGNwaDlhTHNXaDhMSWRQVE5wZmI2dUJQbHo5TEtuaGE1bnZpM2FxbENGYnhGY040NFV0aktpcFhodVdhMGFwVmVhZjVOYTFYOA?oc=5)
+
+---
+
+### [“뒷좌석은 넓어졌는데 통풍은 앞에서 끝”…7천만원대 렉서스 ES 350h](https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWx3UWJ2WXdtV1dGVDVjcU1PeVFORzQtYWt2eVVTYkpLblZEanZSUnMwQkxvbDQ2cG1jZzZIT3gyd0hXNDhQSmg3MU9hYVFIYkdzMU9uSmZfV0N4ZGJYSlNxMF9tU1lteDVXTmZjZHJPcjR3aEdmdnItVllaN1JLNUtZdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [뉴스와](https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWx3UWJ2WXdtV1dGVDVjcU1PeVFORzQtYWt2eVVTYkpLblZEanZSUnMwQkxvbDQ2cG1jZzZIT3gyd0hXNDhQSmg3MU9hYVFIYkdzMU9uSmZfV0N4ZGJYSlNxMF9tU1lteDVXTmZjZHJPcjR3aEdmdnItVllaN1JLNUtZdw?oc=5)
+
+---
+
+### [연말 술자리 잦고 과식 늘고…비만·통풍 위험, 30·40대도 예외 없다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVlJ4ekIyeEJfRWx0T2J5UGpUaVZzR21uR2VBdm5SS1NNU0xoXzZQR1BXWnhMRlRnRDJHUmRFVnhwNFdMVVlVWDRFNG8weHc3dkw5Rnd2NlZCaUh2V2NZZjJQN3ZPTGZwU20ybQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVlJ4ekIyeEJfRWx0T2J5UGpUaVZzR21uR2VBdm5SS1NNU0xoXzZQR1BXWnhMRlRnRDJHUmRFVnhwNFdMVVlVWDRFNG8weHc3dkw5Rnd2NlZCaUh2V2NZZjJQN3ZPTGZwU20ybQ?oc=5)
+
+---
+
+### ["통풍으로 부은 발, 찜질팩부터 데우지 마세요" 통풍 관절에는 오히려 해가 될 수 있습니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSjJ2cm03Ny02cm83QnpTd3JOZnVVMkp1NTB1RGZoSzZvZENTbFoza0dHUTIzMzVjRXlhMUtQNTZXR1p6QmFJN2pMWTJSYmlQVXUxUDBVcTA1RkpIWDBfRDRULVJTTkxq0gFsQVVfeXFMTkhHVm1Yb2RtalFDTUF3eWhWUlZiQWlXSkpKYldpcnZOQWVPRkNQSlg1S0ZiTWpiQnVDcXZreHktRk1sU1MwX1ltYThJZUEtb0ZYeTlSOUZqNkNJTHR4LWR1UUdrd1BoSTVoRHZS?oc=5)
+
+2026-12-11 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSjJ2cm03Ny02cm83QnpTd3JOZnVVMkp1NTB1RGZoSzZvZENTbFoza0dHUTIzMzVjRXlhMUtQNTZXR1p6QmFJN2pMWTJSYmlQVXUxUDBVcTA1RkpIWDBfRDRULVJTTkxq0gFsQVVfeXFMTkhHVm1Yb2RtalFDTUF3eWhWUlZiQWlXSkpKYldpcnZOQWVPRkNQSlg1S0ZiTWpiQnVDcXZreHktRk1sU1MwX1ltYThJZUEtb0ZYeTlSOUZqNkNJTHR4LWR1UUdrd1BoSTVoRHZS?oc=5)
+
+---
+
+### [감자 저장 상자에 빛 차단과 통풍이 필요한 이유](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Uy1IOWlpZkFLcWlaNk9DdUtrZllSU2hVV2lSTm44VGdwdTVUNEs2bTBqWWtKc2hHRngzZnJpbnkzWEs5YkliamVJWDlSUDVvejRZNERlQjVWaDg0S1hIbmh3eW1ndw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Uy1IOWlpZkFLcWlaNk9DdUtrZllSU2hVV2lSTm44VGdwdTVUNEs2bTBqWWtKc2hHRngzZnJpbnkzWEs5YkliamVJWDlSUDVvejRZNERlQjVWaDg0S1hIbmh3eW1ndw?oc=5)
+
+---
+
+### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘rheumatoid arthritis’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
+
+---
+
+### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">류마티스 관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘rheumatoid arthritis’ (L5)</span>
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
+
+---
+
+### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
+
+2026-12-04 <span class="news-indication-tag">류마티스 관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘rheumatoid arthritis’ (L5)</span>
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
+
+---
+
+### [20년 공들인 통풍·안질환 선회 아토피…JW중외제약의 신약 집념](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
+
+2026-12-02 <span class="news-indication-tag">통풍</span> <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
+
+---
+
+### [[건강] 통풍 식단, 맥주·고기·해산물은 어떻게 먹어야 할까](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQ203UF9IU3c0XzZXZGVkR3JuUVVtVHdlbFJ6UkE5dE5rMm54WlBHRHc0UlRIRjF3V2ZGZUF2REtPZktuMGItbWNHRW9BRDNmTkVxS3p0UU1YQTdvd0VIMWNLTGQ5bjlwalN5OHQ0SQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [강릉뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQ203UF9IU3c0XzZXZGVkR3JuUVVtVHdlbFJ6UkE5dE5rMm54WlBHRHc0UlRIRjF3V2ZGZUF2REtPZktuMGItbWNHRW9BRDNmTkVxS3p0UU1YQTdvd0VIMWNLTGQ5bjlwalN5OHQ0SQ?oc=5)
+
+---
+
+### [[베리타스알파] 한양대-경희대 공동연구팀, 류마티스 관절염 유전 영역 29곳 발견](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycFZPTHF0SzZHU1FZSjVfdmF5SDRYNUtFMXJOdEljbzZWQ3owaGtNRVJwcGM5eFNPZGtRbFp0eFhjN3ExVjdHMjQwS3FTelk0OXlvWDZLRldROFZJVUtuN012SHJKVWRJV3c?oc=5)
+
+2026-12-01 <span class="news-indication-tag">류마티스 관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘rheumatoid arthritis’ (L5)</span>
+
+출처: [뉴스H](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycFZPTHF0SzZHU1FZSjVfdmF5SDRYNUtFMXJOdEljbzZWQ3owaGtNRVJwcGM5eFNPZGtRbFp0eFhjN3ExVjdHMjQwS3FTelk0OXlvWDZLRldROFZJVUtuN012SHJKVWRJV3c?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>면책 조항</strong>: 이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

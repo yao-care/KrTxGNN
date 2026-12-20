@@ -1,7 +1,202 @@
 {
-  "generated": "2026-12-19T21:40:36.909665+00:00",
-  "count": 1224,
+  "generated": "2026-12-20T05:34:57.664836+00:00",
+  "count": 1239,
   "news": [
+    {
+      "id": "9a5f759f38ec",
+      "title": "속 편하자고 먹은 음식이…혈당지수가 라면의 2배?",
+      "published": "2026-12-20T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LUmlQdEM0UFQ4T0s3c3dURFhUSEVaSnh6Q1JsQU8zTkRPNFd5cTd4eDBtelZOcHluSFliaGlBQi1GbGpCRHFmVzViNjF2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "혈당",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9cd43a9a8639",
+      "title": "“목소리만 들어도 뇌 나이가 보인다?”… 2,928명 분석한 ‘말투 시계’의 반전",
+      "published": "2026-12-20T01:48:00+00:00",
+      "sources": [
+        {
+          "name": "이뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FZnZ2a0U1b0p5TExGZVVFN3ItaUt4dWpVeTk3dGdSWlhwRmtkNzgtVElJM3lLWmxlemlaTlZyTXRYZ0FwMmZzT2diR2dMR0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "07a07185ab95",
+      "title": "“요리 서툴러도 주 1회 직접?”… 1만 명 6년 추적이 밝힌 치매 위험 67%의 반전",
+      "published": "2026-12-20T00:56:18+00:00",
+      "sources": [
+        {
+          "name": "이뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56cmZ6anpybEZKT0ZBMmg4R3N2UG1MQVdSMkxPVFhGNzFnOWlXYUNMT2R1Tm5INl81ZEc4Yl9Pa3lHTVRaMjhnRE1iT1pMOGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ba95c9a98ba7",
+      "title": "“뒤로 걷기·왼손 양치로 치매 막는다?”… 1만 1,563명 추적이 밝힌 ‘진짜 뇌 운동’",
+      "published": "2026-12-20T00:12:00+00:00",
+      "sources": [
+        {
+          "name": "이뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93bkhVOVFJMG5PbGw3TFd3UExfNUowdTA2ekpScE02YUhIRDl5RmNLNlpSc0dYMi1GRk5PdmwzNXpwamI1NVozb3RuSW41VU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0783cff7a000",
+      "title": "베링거, 차세대 면역항암제 ‘BI 770371’ 개발 중단…‘CD47·SIRPα’ 표적 난항",
+      "published": "2026-12-20T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "더바이오",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQklScFc1eEZuTjc0RTBSWWF0V1hBQnQ2V0dFc0RNNVREMDZ2RS1zeTJUUlJJOTJjYXRnaGYxQ1k1cEVLMEhzTVJGU1FGMHB1OHE4WGpMajNUeEZRT0dBckhwOThBaXQtQlVUR9IBcEFVX3lxTFBUQXJZMGI0cERFYmRKWjl6RnljYm9ZZW5RUjNxRXVPRm9WZWp6QnFueEppdWJ3Q3d1U2RaZGNSbXcxWTRqUUpzczdDemx4ZXRWbFVVeVdDOTJUY2FTRTNCWjZ5NXBsQmZOU3FObWtzbEc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "항암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "048eaf4340ba",
+      "title": "대한류마티스학회, 1월 17일 연수강좌…8일까지 사전등록",
+      "published": "2026-12-19T22:06:56+00:00",
+      "sources": [
+        {
+          "name": "메디포뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV2cxdkYwOGU4N2RHVkVQdXRLMXZOTnRYSk04OFphX3d0dXJFLWt1SUpmZDFIUTdVQlkxRENGZnN5cGFCLS1kQjBZR3NLdnktWVEtazZkbVRNOXRIaUFQT29pR2k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "류마티스",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "80c233bc8750",
       "title": "블루베리 매일 한 컵 3개월, 노인 뇌 혈류 7% 늘었다…인지 개선은 아직",
@@ -18,6 +213,106 @@
           "name": "alzheimer disease",
           "keyword": "치매",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4b194c4f13d5",
+      "title": "[십자화과 채소] 브로콜리 등 5종 대장암 위험↓···식이섬유·칼슘 함량 '최고'는?",
+      "published": "2026-12-19T18:38:00+00:00",
+      "sources": [
+        {
+          "name": "소셜타임스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GeGVDWkI1ejZXc3RKTHotMnNWMVRMa250VzdBWm41dHg5MGlJN1ZkQTRQWEpHMTdNakctNlc2eTBHZ3NSMjJGdi1YeXhaazJHUjRlSjRmOUZKbEZ6T1hXbm9xTlczVFJNaW1TYWRIZ9IBc0FVX3lxTFBnN09Kb2k4NjVvb1NWYWxVQUtkM3dKUWp2bDdyWGd6U21YY0RuV1lvUkp4bGhuYU9heDNxYmRIVlZiNF9mMEtRVU50Zm5aSUJtaHdNSzZ3T0MzdjNEVFFhMFNiWFFuWXZRTHEyaEtCUHlXN2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
         }
       ]
     },
@@ -54,25 +349,6 @@
         {
           "name": "www.twig24.com",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVV2RpbHVRMUoyZ3E3ZkZNUkR3TFlOeXlVM2VBbnFEWG5PRncyTFdBRmNvYzFpZXFpMnFzVXFBQzJONmo4aWp4eE5sdjE0a3hwbW1BS2VPUVMxaXROeVVLbFRJdHY5a19Fb2g3MEhtbVZPRHVVQi11RzgxVnBMNkk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "치매",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "d1089eef14fe",
-      "title": "주 1회 이상 직접 요리했더니… 인지 기능·치매 예방에 도움이 되는 이유",
-      "published": "2026-12-19T10:39:00+00:00",
-      "sources": [
-        {
-          "name": "이뉴스코리아",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VeFBMNFJqR3JKZnZ2cnNlcFowdTNweEp5OVFwYm9feHhZLVZ2TkRNY0w3TGluVDQwYk50Rlc2UkFFdm8xRHNhZTFQTU5mNEk?oc=5"
         }
       ],
       "keywords": [
@@ -954,6 +1230,25 @@
       ]
     },
     {
+      "id": "f39c5837da9a",
+      "title": "감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다",
+      "published": "2026-12-19T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "감기",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
       "id": "b13b0df89777",
       "title": "[김연수의 식탁이야기(111)] 잠 설친 뇌, '치매 단백질' 청소도 덜 된다?",
       "published": "2026-12-18T22:04:05+00:00",
@@ -973,13 +1268,13 @@
       ]
     },
     {
-      "id": "1667f1d208bd",
+      "id": "1e1f2024bd25",
       "title": "B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목",
       "published": "2026-12-18T21:16:00+00:00",
       "sources": [
         {
           "name": "데일리메디",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5"
         }
       ],
       "keywords": [
@@ -988,6 +1283,28 @@
           "name": "hepatitis",
           "keyword": "B형간염",
           "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic hepatitis b virus infection",
+          "keyword": "만성 B형간염",
+          "related_drugs": [
+            {
+              "slug": "givosiran",
+              "name": "Givosiran",
+              "url": "/drugs/givosiran/"
+            },
+            {
+              "slug": "ribavirin",
+              "name": "Ribavirin",
+              "url": "/drugs/ribavirin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
         }
       ]
     },
@@ -1038,32 +1355,13 @@
       ]
     },
     {
-      "id": "57c51766be1a",
-      "title": "“나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민 반찬’",
-      "published": "2026-12-18T16:00:00+00:00",
+      "id": "77fa54040351",
+      "title": "오메가-3, 암 면역치료 효과 높인다…수지상세포 보호 메커니즘 전임상 규명",
+      "published": "2026-12-18T16:42:55+00:00",
       "sources": [
         {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5faEZoc1drQWFRYzQ1Rl9XbUxXSVFZTTkxMUJuTUFuYldKeXhzcmNNTVRzay1JQjYxWVNHYmhPQWlRVHdyeWtsd3VrX2pDZWVpWFVRVVBKNEdJcnJaNzhNbjR1S3c3Qkw2bnhUSUw5cFI1akhRcmhUS3dQU3lwNDQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "혈당",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "be94187eb56c",
-      "title": "“만성 피로·허리 통증이 ‘이 암’ 때문?”…30대女, 진단 2개월 만에 사망 [헬스픽]",
-      "published": "2026-12-18T11:20:00+00:00",
-      "sources": [
-        {
-          "name": "서울신문",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JbWZpN3RNVUk5N0VZamI5UGxQS0FkX253ZHdFeVd4R0lrNWpNcFpYeTdCQlI2c3duM09OdVR3djNFVmhhaDFmbEdpVnV3LTZ1NXFSd2dFVGxjT1pucUN5aFQtLUktSjBmWkc0?oc=5"
+          "name": "유스연합",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeUNiSS1CQnhoc3hTV0s5QTNLWVBSTlphVEV2a3NkeElvVlYxT19felRvRDNhMFBKdkc0ZFU3SDlMLXliYWJtSE9YTWhUWnNNU09v?oc=5"
         }
       ],
       "keywords": [
@@ -1157,20 +1455,20 @@
       ]
     },
     {
-      "id": "01fb79ffc3c9",
-      "title": "“오메가3, 항암 치료에도 도움 된다?”… 동물 실험서 생존 기간 늘려",
-      "published": "2026-12-18T09:00:00+00:00",
+      "id": "be94187eb56c",
+      "title": "“만성 피로·허리 통증이 ‘이 암’ 때문?”…30대女, 진단 2개월 만에 사망 [헬스픽]",
+      "published": "2026-12-18T11:20:00+00:00",
       "sources": [
         {
-          "name": "하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfa3IxLUtscmh4TC1QWXY4RkRXdHJkTVd3WUV5MjR2RjJoSEpFQ1p6RmxfZU5WMU9zUWJMVTVFenZFMnhjbW1CSWhzU0MycnlFZmZIdGQ0LVJMejM0WXpWRXRTWmd4Mnc0amc?oc=5"
+          "name": "서울신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JbWZpN3RNVUk5N0VZamI5UGxQS0FkX253ZHdFeVd4R0lrNWpNcFpYeTdCQlI2c3duM09OdVR3djNFVmhhaDFmbEdpVnV3LTZ1NXFSd2dFVGxjT1pucUN5aFQtLUktSjBmWkc0?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
           "name": "cancer",
-          "keyword": "항암",
+          "keyword": "암",
           "related_drugs": [
             {
               "slug": "axitinib",
@@ -1353,6 +1651,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "lurbinectedin",
               "name": "Lurbinectedin",
               "url": "/drugs/lurbinectedin/"
@@ -1428,25 +1731,6 @@
               "url": "/drugs/famciclovir/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "a248ea1f2bc9",
-      "title": "치솟던 당뇨병 유병률 꺾은 세계 첫 국가 모리셔스… 20년 공중보건 정책이 만든 반전",
-      "published": "2026-12-18T04:41:15+00:00",
-      "sources": [
-        {
-          "name": "사이언스타임즈",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1FVSTRwTHV5aXdXWEp6b3J3MkFaTFpyT0FhSVV1SWVjUktEbjFMejlLZXJIdXYzRF93MU96TndrZE1Na0dWOHFSeDU2S3VxcUhwWUJDZXc2Z0xjdmdpa0JhZ1RGTk1QVlhQd2RqVHBjb1hzMDFQRGlRbl9YaV9BcWp6WHNrSXliR1BtVkd1Sjdsb25qdU9wWkFlUlFtT3RtV3BWQ0ZiV2VZMm1wQ29RY2l4ejBkZDktX1RDdUx5X0ZSbjA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "당뇨병",
-          "related_drugs": []
         }
       ]
     },
@@ -1567,41 +1851,6 @@
               "slug": "sofosbuvir",
               "name": "Sofosbuvir",
               "url": "/drugs/sofosbuvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dde051e4557a",
-      "title": "축성 척추관절염 치료 지형 변화…'빔젤릭스' 입지 강화",
-      "published": "2026-12-18T02:50:00+00:00",
-      "sources": [
-        {
-          "name": "메디파나뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWkVhWkFqQy1COEdqV0J2QjMzYVRXeFpVMkQ4MV91YVUyOUwwaEJBX2lpRUJkYVVvejFSclA5SGZIbVhBdDRHQ1doUVlhb2lFU2x4eFQ1ODl4cVJKYzFVekJWMnM2X1dEeDdv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "inflammatory spondylopathy",
-          "keyword": "척추관절염",
-          "related_drugs": [
-            {
-              "slug": "abatacept",
-              "name": "Abatacept",
-              "url": "/drugs/abatacept/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
             }
           ]
         }
@@ -1827,112 +2076,6 @@
       ]
     },
     {
-      "id": "e08cd8f7f0ce",
-      "title": "암 치료 마친 뒤 건강관리…고용량 비타민C 정맥주사 고려 시 확인할 사항은?",
-      "published": "2026-12-18T01:36:09+00:00",
-      "sources": [
-        {
-          "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "감기",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "c727efb786b1",
       "title": "간수치 정상이어도 치료 권고…달라지는 만성 B형간염 치료 패러다임",
       "published": "2026-12-17T09:28:37+00:00",
@@ -2072,14 +2215,83 @@
       ]
     },
     {
-      "id": "d687e432dfd5",
+      "id": "a550ca6a85c4",
+      "title": "치솟던 당뇨병 유병률 꺾은 세계 첫 국가 모리셔스… 20년 공중보건 정책이 만든 반전",
+      "published": "2026-12-18T00:04:22+00:00",
+      "sources": [
+        {
+          "name": "사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEJwcGNjSFRyWi1zMTFBczJfano5RExTbkVpT0luTDFsWV9KQWNhT2lGeWNsSHBMcURNWWR5RTd3LUlBTFlkOGplSDZ5T2tsbkVGS3l0MzhBd0cxSXZhZzNuZHlTRkgyVHAyMkFvMGF4ZHJWLXZreEtsdC1jLVliME83akxRaUVXN2VtUm03RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "당뇨병",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1337c13887f9",
+      "title": "만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실",
+      "published": "2026-12-18T00:03:03+00:00",
+      "sources": [
+        {
+          "name": "코리아헬스로그",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "혈압",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "552c49bd59da",
+      "title": "만성 B형간염 치료 패러다임 변화…동아ST ‘타프리아정’ 주목",
+      "published": "2026-12-18T00:01:53+00:00",
+      "sources": [
+        {
+          "name": "메드월드뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PaXlDR3p5a1RHWk9mNlpqd0t5dHN0MXRiLTljRlhTSEJEQktnOUx4dHY3U1BHWXZ0V2p5R1J6OGlaS09STUJZd3Z3eHFmX1kwYjJOcGRVdGtYTzlnQlNjODBJS2R0UmpPeEhvYklB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic hepatitis b virus infection",
+          "keyword": "만성 B형간염",
+          "related_drugs": [
+            {
+              "slug": "givosiran",
+              "name": "Givosiran",
+              "url": "/drugs/givosiran/"
+            },
+            {
+              "slug": "ribavirin",
+              "name": "Ribavirin",
+              "url": "/drugs/ribavirin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b9e951487f5",
       "title": "입속 세균의 두 얼굴…암 유발 바이러스 감염 촉진하거나 억제",
       "published": "2026-12-17T23:38:34+00:00",
       "sources": [
-        {
-          "name": "헬스케어N",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOUtIWDhWUEEzQ0kxdFJuM010WTRiOV9rM3h2WkpCY3JLYUtVUGJueTYxeDZVSmJacjBBWU1uYWUwejhDX2l6NzNqQ3hwTy1nV1RGdkRjdzF6NmhnY3c1RUZMbXFvaEVQeXF0a3NqcVFNTjRR?oc=5"
-        },
         {
           "name": "헬스코리아뉴스",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5"
@@ -2176,41 +2388,6 @@
       ]
     },
     {
-      "id": "552c49bd59da",
-      "title": "만성 B형간염 치료 패러다임 변화…동아ST ‘타프리아정’ 주목",
-      "published": "2026-12-18T00:01:53+00:00",
-      "sources": [
-        {
-          "name": "메드월드뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PaXlDR3p5a1RHWk9mNlpqd0t5dHN0MXRiLTljRlhTSEJEQktnOUx4dHY3U1BHWXZ0V2p5R1J6OGlaS09STUJZd3Z3eHFmX1kwYjJOcGRVdGtYTzlnQlNjODBJS2R0UmpPeEhvYklB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic hepatitis b virus infection",
-          "keyword": "만성 B형간염",
-          "related_drugs": [
-            {
-              "slug": "givosiran",
-              "name": "Givosiran",
-              "url": "/drugs/givosiran/"
-            },
-            {
-              "slug": "ribavirin",
-              "name": "Ribavirin",
-              "url": "/drugs/ribavirin/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9c3e9f6db487",
       "title": "[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다",
       "published": "2026-12-17T21:00:00+00:00",
@@ -2262,82 +2439,42 @@
       ]
     },
     {
-      "id": "010e7c078c10",
-      "title": "임신 중 '우울증' 방치했더니 아이에게 나타난 변화",
-      "published": "2026-12-17T20:50:00+00:00",
+      "id": "7678de081d3f",
+      "title": "Upstream Bio, 비강 폴립 동반 만성 비부비동염 2상 결과 The Lancet에 발표 - Investing.com 한국어",
+      "published": "2026-12-17T12:09:00+00:00",
       "sources": [
         {
-          "name": "약사공론",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5"
+          "name": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByNFczTEEwT1hDcjVVUmhMMkxMWFJCMHc2Wk5ZLUFka3FSQ1hlNzZWRWo2TXpmemZDSlRXX2ZlRnZ1azJEdFo1TndVb2NTOV84TG42dGViTmU2eGRKdzdITWZBTC1oNXF4WExMVjQ1RW0?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "depression",
-          "keyword": "우울증",
+          "name": "chronic rhinosinusitis",
+          "keyword": "만성 비부비동염",
           "related_drugs": [
             {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "불안",
-          "related_drugs": [
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
             },
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f675feb4c857",
-      "title": "뇌에 치매 단백질 쌓였는데 왜 괜찮지?...비결은 뇌 신경망 ‘분업’",
-      "published": "2026-12-17T11:52:12+00:00",
-      "sources": [
-        {
-          "name": "디멘시아뉴스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXVSMGF5bGNZU0MzbTZ4SktuNlZ4VlRUYjNnMmpqRlBVcmtreXZLNmc0LV9FTlNBNWdUUW51VDR4dlJxeTJPbDc2VFNuTXdSZ1dnR0l1NFlBbU1FbVMybFdkVjhxa3hWUGV6b2JLZVFxZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "치매",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "9e1c9ba1fc5a",
-      "title": "27만 명 혈액 분석…치매 발병 위험 예측 새로운 단서 발견",
-      "published": "2026-12-17T10:50:09+00:00",
-      "sources": [
-        {
-          "name": "헬스코리아뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "치매",
-          "related_drugs": []
         }
       ]
     },
@@ -2538,6 +2675,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "lurbinectedin",
               "name": "Lurbinectedin",
               "url": "/drugs/lurbinectedin/"
@@ -2660,6 +2802,11 @@
               "slug": "dexketoprofen",
               "name": "Dexketoprofen",
               "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
             },
             {
               "slug": "ethanol",
@@ -2787,25 +2934,6 @@
               "url": "/drugs/zaltoprofen/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "736f7b594098",
-      "title": "세브란스병원 류마티스내과, APLAR 우수센터 3회 선정",
-      "published": "2026-12-17T02:15:43+00:00",
-      "sources": [
-        {
-          "name": "서울경제TV",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "류마티스",
-          "related_drugs": []
         }
       ]
     },
@@ -3092,6 +3220,74 @@
       ]
     },
     {
+      "id": "353cd4321571",
+      "title": "‘축농증’ 가볍게 여겼는데...만성 부비동염 환자, 치매 위험 1.7배",
+      "published": "2026-12-16T10:56:36+00:00",
+      "sources": [
+        {
+          "name": "디멘시아뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic rhinosinusitis",
+          "keyword": "만성 부비동염",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "축농증",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "b03f261ee4e7",
       "title": "압타바이오, JPM서 신장질환 치료제 패키지 딜 공략…빅파마 후속 협상",
       "published": "2026-12-16T01:39:17+00:00",
@@ -3207,6 +3403,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "lurbinectedin",
               "name": "Lurbinectedin",
               "url": "/drugs/lurbinectedin/"
@@ -3270,37 +3471,6 @@
           "type": "indication",
           "name": "parkinson disease",
           "keyword": "파킨슨병",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1e97058f15eb",
-      "title": "﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발",
-      "published": "2026-12-15T08:08:00+00:00",
-      "sources": [
-        {
-          "name": "데일리메디",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "우울증",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "치매",
           "related_drugs": []
         }
       ]
@@ -3406,51 +3576,6 @@
       ]
     },
     {
-      "id": "69b3155b48c7",
-      "title": "근력 약화 초래되는 '루게릭병' 극복 위해 열심히 근력운동?…오히려 '독'",
-      "published": "2026-12-15T00:04:59+00:00",
-      "sources": [
-        {
-          "name": "코리아헬스로그",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRVXRUSTdTbV8zUDNEbWRsWldLVWJHQWxSNDdnek0xa0ZiMVZqY3hqZWRjQ2dERmxkb2hGdVFuQ0RfT1hUWjA2Q2MxRVNTQ1QzQVItX1Y1cXhrck8xRGFQVklzdEtXaU52NGVlZW11eWNIQdIBdkFVX3lxTE1DY0FLb1FHU3h5SFRfRklLcEdEelZTdUhqVDFReXV6N21JUFQ2akJ5dG44ZEpjOE1HQnRPcVpSd1JvUlNEaTU0TGpTU1U0cFRMNHN0NkhEMFIzY2tnbzBfZ0RFZjVnRmdoclZpT2ZFT2wyX1VXNlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "amyotrophic lateral sclerosis",
-          "keyword": "루게릭병",
-          "related_drugs": [
-            {
-              "slug": "avatrombopag",
-              "name": "Avatrombopag",
-              "url": "/drugs/avatrombopag/"
-            },
-            {
-              "slug": "cabozantinib",
-              "name": "Cabozantinib",
-              "url": "/drugs/cabozantinib/"
-            },
-            {
-              "slug": "erdafitinib",
-              "name": "Erdafitinib",
-              "url": "/drugs/erdafitinib/"
-            },
-            {
-              "slug": "lurbinectedin",
-              "name": "Lurbinectedin",
-              "url": "/drugs/lurbinectedin/"
-            },
-            {
-              "slug": "pemigatinib",
-              "name": "Pemigatinib",
-              "url": "/drugs/pemigatinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "84db29362f6c",
       "title": "코야 테라퓨틱스 루게릭병(ALS) 신약 ‘COYA 302’, 2/3상 ALSTARS 첫 환자군 48주 투약 완료 및 공개 연장(OLE) 개시",
       "published": "2026-12-14T20:07:10+00:00",
@@ -3515,13 +3640,43 @@
       ]
     },
     {
-      "id": "55ebcac23eab",
+      "id": "63c049b43127",
+      "title": "40대 이후 백내장, 녹내장 발생하는 이유",
+      "published": "2026-12-14T05:04:25+00:00",
+      "sources": [
+        {
+          "name": "톱클래스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOTJLQWdhVERQeWJkLWxkUkI0WkVzQ2NhU1VqTGl2SmxvS0JwRy1uSFd0ZVF6czctTTlwdFhqdGhRcnpHTUQ0SWhYQnEwNVRrQUNsbnhvb1pvQ0tmSUNzajYxUjdOMEo1a3I4N9IBcEFVX3lxTE9sdUYyaTNpODRqWG90MTE0YTR3Y09oYk1WNUZRclo2WC02RU5aTDlTd3JDeU1pbDVta0pNa01Ba1JmdnVWUGJ6bDdmWDdZbGRaT2JNZjh0dXd4RGpwSV9SbnFUdVFaSW8yeFZoUFFrZGU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "녹내장",
+          "related_drugs": [
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "567ef715c9ef",
       "title": "혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다",
       "published": "2026-12-14T04:23:41+00:00",
       "sources": [
         {
-          "name": "www.twig24.com",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZUphcUlXbDJrd0Zvc3VXdjBKekpUem1zb0YyT2JUS1pxUmR6Ym9lTzBCYzRMMGE2TVdKcjdXOWtwSmJ4dEFPVmdQZk05X1dvdHY1c0V0Ukw5R1hPcGFTN2szNTVGekpCSGdqVHZTM0E1cWhHVUs5SGNn?oc=5"
+          "name": "서울신문",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeUZGeE1jQTliU3FMRGh3WUZaQ01OT0diR3VnTFFzb3NmUVhFZVhLQV96LXJ6Yk9wcUE5SzlxalVNTnhreDJHUnJnYUw1YWdUUEZUcFducw?oc=5"
         }
       ],
       "keywords": [
@@ -3529,6 +3684,25 @@
           "type": "indication",
           "name": "diabetes mellitus",
           "keyword": "당뇨병",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c478c7692690",
+      "title": "[분당제생병원과 건강상식] 독감, 단순한 감기가 아니다",
+      "published": "2026-12-14T04:13:03+00:00",
+      "sources": [
+        {
+          "name": "경기신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "감기",
           "related_drugs": []
         }
       ]
@@ -3555,6 +3729,11 @@
               "url": "/drugs/fludarabine/"
             },
             {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -3564,70 +3743,46 @@
       ]
     },
     {
-      "id": "72f8c239edc6",
-      "title": "[건강톡톡] 갈증·다뇨 느끼면 늦다… 2030 덮친 ‘침묵의 당뇨’",
-      "published": "2026-12-14T01:19:01+00:00",
+      "id": "8ffd6c296786",
+      "title": "잠을 너무 많이 자는 것이 건강 문제의 징후일까요?",
+      "published": "2026-12-13T15:40:03+00:00",
       "sources": [
         {
-          "name": "간호사신문",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSjBjZmdJcHdoWVpCdVJ5SXhWazU5aVBIWFNuc0FUdkdmMTg5LVNaM1NIM25qb1F4ODA1ZGlTZHVzdUZpTmg3cUpCeDlVbUZBU3dmazN5b1M4Tk5DMWVpM0xON0VhZ00xd1pzVTF3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "당뇨",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b0ccdb235a6f",
-      "title": "루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목",
-      "published": "2026-12-13T22:30:50+00:00",
-      "sources": [
-        {
-          "name": "헬스코리아뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "치매",
+          "name": "hypertension",
+          "keyword": "고혈압",
           "related_drugs": []
         },
         {
           "type": "indication",
-          "name": "amyotrophic lateral sclerosis",
-          "keyword": "루게릭병",
+          "name": "heart disease",
+          "keyword": "심장 질환",
           "related_drugs": [
             {
-              "slug": "avatrombopag",
-              "name": "Avatrombopag",
-              "url": "/drugs/avatrombopag/"
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
             },
             {
-              "slug": "cabozantinib",
-              "name": "Cabozantinib",
-              "url": "/drugs/cabozantinib/"
+              "slug": "pegteograstim",
+              "name": "Pegteograstim",
+              "url": "/drugs/pegteograstim/"
             },
             {
-              "slug": "erdafitinib",
-              "name": "Erdafitinib",
-              "url": "/drugs/erdafitinib/"
+              "slug": "proxyphylline",
+              "name": "Proxyphylline",
+              "url": "/drugs/proxyphylline/"
             },
             {
-              "slug": "lurbinectedin",
-              "name": "Lurbinectedin",
-              "url": "/drugs/lurbinectedin/"
-            },
-            {
-              "slug": "pemigatinib",
-              "name": "Pemigatinib",
-              "url": "/drugs/pemigatinib/"
+              "slug": "tolperisone",
+              "name": "Tolperisone",
+              "url": "/drugs/tolperisone/"
             }
           ]
         }
@@ -3728,6 +3883,587 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1089eef14fe",
+      "title": "주 1회 이상 직접 요리했더니… 인지 기능·치매 예방에 도움이 되는 이유",
+      "published": "2026-12-19T10:39:00+00:00",
+      "sources": [
+        {
+          "name": "이뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VeFBMNFJqR3JKZnZ2cnNlcFowdTNweEp5OVFwYm9feHhZLVZ2TkRNY0w3TGluVDQwYk50Rlc2UkFFdm8xRHNhZTFQTU5mNEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1667f1d208bd",
+      "title": "B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목",
+      "published": "2026-12-18T21:16:00+00:00",
+      "sources": [
+        {
+          "name": "데일리메디",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "B형간염",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "57c51766be1a",
+      "title": "“나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민 반찬’",
+      "published": "2026-12-18T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5faEZoc1drQWFRYzQ1Rl9XbUxXSVFZTTkxMUJuTUFuYldKeXhzcmNNTVRzay1JQjYxWVNHYmhPQWlRVHdyeWtsd3VrX2pDZWVpWFVRVVBKNEdJcnJaNzhNbjR1S3c3Qkw2bnhUSUw5cFI1akhRcmhUS3dQU3lwNDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "혈당",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "01fb79ffc3c9",
+      "title": "“오메가3, 항암 치료에도 도움 된다?”… 동물 실험서 생존 기간 늘려",
+      "published": "2026-12-18T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "하이닥",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfa3IxLUtscmh4TC1QWXY4RkRXdHJkTVd3WUV5MjR2RjJoSEpFQ1p6RmxfZU5WMU9zUWJMVTVFenZFMnhjbW1CSWhzU0MycnlFZmZIdGQ0LVJMejM0WXpWRXRTWmd4Mnc0amc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "항암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a248ea1f2bc9",
+      "title": "치솟던 당뇨병 유병률 꺾은 세계 첫 국가 모리셔스… 20년 공중보건 정책이 만든 반전",
+      "published": "2026-12-18T04:41:15+00:00",
+      "sources": [
+        {
+          "name": "사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1FVSTRwTHV5aXdXWEp6b3J3MkFaTFpyT0FhSVV1SWVjUktEbjFMejlLZXJIdXYzRF93MU96TndrZE1Na0dWOHFSeDU2S3VxcUhwWUJDZXc2Z0xjdmdpa0JhZ1RGTk1QVlhQd2RqVHBjb1hzMDFQRGlRbl9YaV9BcWp6WHNrSXliR1BtVkd1Sjdsb25qdU9wWkFlUlFtT3RtV3BWQ0ZiV2VZMm1wQ29RY2l4ejBkZDktX1RDdUx5X0ZSbjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "당뇨병",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "dde051e4557a",
+      "title": "축성 척추관절염 치료 지형 변화…'빔젤릭스' 입지 강화",
+      "published": "2026-12-18T02:50:00+00:00",
+      "sources": [
+        {
+          "name": "메디파나뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWkVhWkFqQy1COEdqV0J2QjMzYVRXeFpVMkQ4MV91YVUyOUwwaEJBX2lpRUJkYVVvejFSclA5SGZIbVhBdDRHQ1doUVlhb2lFU2x4eFQ1ODl4cVJKYzFVekJWMnM2X1dEeDdv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "inflammatory spondylopathy",
+          "keyword": "척추관절염",
+          "related_drugs": [
+            {
+              "slug": "abatacept",
+              "name": "Abatacept",
+              "url": "/drugs/abatacept/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "tocilizumab",
+              "name": "Tocilizumab",
+              "url": "/drugs/tocilizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e08cd8f7f0ce",
+      "title": "암 치료 마친 뒤 건강관리…고용량 비타민C 정맥주사 고려 시 확인할 사항은?",
+      "published": "2026-12-18T01:36:09+00:00",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "암",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "larotrectinib",
+              "name": "Larotrectinib",
+              "url": "/drugs/larotrectinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "감기",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "010e7c078c10",
+      "title": "임신 중 '우울증' 방치했더니 아이에게 나타난 변화",
+      "published": "2026-12-17T20:50:00+00:00",
+      "sources": [
+        {
+          "name": "약사공론",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "우울증",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "불안",
+          "related_drugs": [
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f675feb4c857",
+      "title": "뇌에 치매 단백질 쌓였는데 왜 괜찮지?...비결은 뇌 신경망 ‘분업’",
+      "published": "2026-12-17T11:52:12+00:00",
+      "sources": [
+        {
+          "name": "디멘시아뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXVSMGF5bGNZU0MzbTZ4SktuNlZ4VlRUYjNnMmpqRlBVcmtreXZLNmc0LV9FTlNBNWdUUW51VDR4dlJxeTJPbDc2VFNuTXdSZ1dnR0l1NFlBbU1FbVMybFdkVjhxa3hWUGV6b2JLZVFxZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9e1c9ba1fc5a",
+      "title": "27만 명 혈액 분석…치매 발병 위험 예측 새로운 단서 발견",
+      "published": "2026-12-17T10:50:09+00:00",
+      "sources": [
+        {
+          "name": "헬스코리아뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "736f7b594098",
+      "title": "세브란스병원 류마티스내과, APLAR 우수센터 3회 선정",
+      "published": "2026-12-17T02:15:43+00:00",
+      "sources": [
+        {
+          "name": "서울경제TV",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "류마티스",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1e97058f15eb",
+      "title": "﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발",
+      "published": "2026-12-15T08:08:00+00:00",
+      "sources": [
+        {
+          "name": "데일리메디",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "우울증",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "69b3155b48c7",
+      "title": "근력 약화 초래되는 '루게릭병' 극복 위해 열심히 근력운동?…오히려 '독'",
+      "published": "2026-12-15T00:04:59+00:00",
+      "sources": [
+        {
+          "name": "코리아헬스로그",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRVXRUSTdTbV8zUDNEbWRsWldLVWJHQWxSNDdnek0xa0ZiMVZqY3hqZWRjQ2dERmxkb2hGdVFuQ0RfT1hUWjA2Q2MxRVNTQ1QzQVItX1Y1cXhrck8xRGFQVklzdEtXaU52NGVlZW11eWNIQdIBdkFVX3lxTE1DY0FLb1FHU3h5SFRfRklLcEdEelZTdUhqVDFReXV6N21JUFQ2akJ5dG44ZEpjOE1HQnRPcVpSd1JvUlNEaTU0TGpTU1U0cFRMNHN0NkhEMFIzY2tnbzBfZ0RFZjVnRmdoclZpT2ZFT2wyX1VXNlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "amyotrophic lateral sclerosis",
+          "keyword": "루게릭병",
+          "related_drugs": [
+            {
+              "slug": "avatrombopag",
+              "name": "Avatrombopag",
+              "url": "/drugs/avatrombopag/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "lurbinectedin",
+              "name": "Lurbinectedin",
+              "url": "/drugs/lurbinectedin/"
+            },
+            {
+              "slug": "pemigatinib",
+              "name": "Pemigatinib",
+              "url": "/drugs/pemigatinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55ebcac23eab",
+      "title": "혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다",
+      "published": "2026-12-14T04:23:41+00:00",
+      "sources": [
+        {
+          "name": "www.twig24.com",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZUphcUlXbDJrd0Zvc3VXdjBKekpUem1zb0YyT2JUS1pxUmR6Ym9lTzBCYzRMMGE2TVdKcjdXOWtwSmJ4dEFPVmdQZk05X1dvdHY1c0V0Ukw5R1hPcGFTN2szNTVGekpCSGdqVHZTM0E1cWhHVUs5SGNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "당뇨병",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "72f8c239edc6",
+      "title": "[건강톡톡] 갈증·다뇨 느끼면 늦다… 2030 덮친 ‘침묵의 당뇨’",
+      "published": "2026-12-14T01:19:01+00:00",
+      "sources": [
+        {
+          "name": "간호사신문",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSjBjZmdJcHdoWVpCdVJ5SXhWazU5aVBIWFNuc0FUdkdmMTg5LVNaM1NIM25qb1F4ODA1ZGlTZHVzdUZpTmg3cUpCeDlVbUZBU3dmazN5b1M4Tk5DMWVpM0xON0VhZ00xd1pzVTF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "당뇨",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b0ccdb235a6f",
+      "title": "루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목",
+      "published": "2026-12-13T22:30:50+00:00",
+      "sources": [
+        {
+          "name": "헬스코리아뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "치매",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "amyotrophic lateral sclerosis",
+          "keyword": "루게릭병",
+          "related_drugs": [
+            {
+              "slug": "avatrombopag",
+              "name": "Avatrombopag",
+              "url": "/drugs/avatrombopag/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "lurbinectedin",
+              "name": "Lurbinectedin",
+              "url": "/drugs/lurbinectedin/"
+            },
+            {
+              "slug": "pemigatinib",
+              "name": "Pemigatinib",
+              "url": "/drugs/pemigatinib/"
             }
           ]
         }
@@ -3915,146 +4651,6 @@
           "name": "myocardial infarction",
           "keyword": "심근경색",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1e1f2024bd25",
-      "title": "B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목",
-      "published": "2026-12-18T21:16:00+00:00",
-      "sources": [
-        {
-          "name": "데일리메디",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "암",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "larotrectinib",
-              "name": "Larotrectinib",
-              "url": "/drugs/larotrectinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hepatitis",
-          "keyword": "B형간염",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "chronic hepatitis b virus infection",
-          "keyword": "만성 B형간염",
-          "related_drugs": [
-            {
-              "slug": "givosiran",
-              "name": "Givosiran",
-              "url": "/drugs/givosiran/"
-            },
-            {
-              "slug": "ribavirin",
-              "name": "Ribavirin",
-              "url": "/drugs/ribavirin/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "B형 간염",
-          "related_drugs": [
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            }
-          ]
         }
       ]
     },
@@ -7543,6 +8139,11 @@
               "url": "/drugs/acetylcysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -9363,6 +9964,16 @@
               "url": "/drugs/gemfibrozil/"
             },
             {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
+              "slug": "l-histidine",
+              "name": "L-Histidine",
+              "url": "/drugs/l-histidine/"
+            },
+            {
               "slug": "mecobalamin",
               "name": "Mecobalamin",
               "url": "/drugs/mecobalamin/"
@@ -10968,6 +11579,11 @@
               "url": "/drugs/acetylcysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -11068,6 +11684,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -11086,6 +11707,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -11158,6 +11784,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -11176,6 +11807,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -11800,6 +12436,11 @@
               "url": "/drugs/acetylcysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -11875,6 +12516,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -11893,6 +12539,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -12565,6 +13216,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -12583,6 +13239,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -13012,6 +13673,11 @@
               "slug": "acetylcysteine",
               "name": "Acetylcysteine",
               "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "phenol",
@@ -16462,6 +17128,11 @@
               "url": "/drugs/acetylcysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -16515,6 +17186,11 @@
               "slug": "acetylcysteine",
               "name": "Acetylcysteine",
               "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "phenol",
@@ -17686,6 +18362,16 @@
               "url": "/drugs/gemfibrozil/"
             },
             {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
+              "slug": "l-histidine",
+              "name": "L-Histidine",
+              "url": "/drugs/l-histidine/"
+            },
+            {
               "slug": "mecobalamin",
               "name": "Mecobalamin",
               "url": "/drugs/mecobalamin/"
@@ -17866,6 +18552,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -17884,6 +18575,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -18075,6 +18771,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -18093,6 +18794,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -18165,6 +18871,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -18183,6 +18894,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -21399,36 +22115,6 @@
       ]
     },
     {
-      "id": "63c049b43127",
-      "title": "40대 이후 백내장, 녹내장 발생하는 이유",
-      "published": "2026-12-14T05:04:25+00:00",
-      "sources": [
-        {
-          "name": "톱클래스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOTJLQWdhVERQeWJkLWxkUkI0WkVzQ2NhU1VqTGl2SmxvS0JwRy1uSFd0ZVF6czctTTlwdFhqdGhRcnpHTUQ0SWhYQnEwNVRrQUNsbnhvb1pvQ0tmSUNzajYxUjdOMEo1a3I4N9IBcEFVX3lxTE9sdUYyaTNpODRqWG90MTE0YTR3Y09oYk1WNUZRclo2WC02RU5aTDlTd3JDeU1pbDVta0pNa01Ba1JmdnVWUGJ6bDdmWDdZbGRaT2JNZjh0dXd4RGpwSV9SbnFUdVFaSW8yeFZoUFFrZGU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "녹내장",
-          "related_drugs": [
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "508f2a71b313",
       "title": "“이렇게 사느니”…배연정, 췌장암 말기 투병 고통 고백",
       "published": "2026-12-14T04:58:01+00:00",
@@ -23330,25 +24016,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8ffd6c296786",
-      "title": "잠을 너무 많이 자는 것이 건강 문제의 징후일까요?",
-      "published": "2026-12-13T15:40:03+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "치매",
-          "related_drugs": []
         }
       ]
     },
@@ -26147,6 +26814,11 @@
               "url": "/drugs/acetylcysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -26464,6 +27136,16 @@
               "slug": "daptomycin",
               "name": "Daptomycin",
               "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "l-carbocisteine",
+              "name": "L-Carbocisteine",
+              "url": "/drugs/l-carbocisteine/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
             },
             {
               "slug": "nitrofurantoin",
@@ -27072,6 +27754,16 @@
               "url": "/drugs/daptomycin/"
             },
             {
+              "slug": "l-carbocisteine",
+              "name": "L-Carbocisteine",
+              "url": "/drugs/l-carbocisteine/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -27159,6 +27851,11 @@
               "slug": "dexketoprofen",
               "name": "Dexketoprofen",
               "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
             },
             {
               "slug": "ethanol",
@@ -27412,6 +28109,16 @@
               "url": "/drugs/daptomycin/"
             },
             {
+              "slug": "l-carbocisteine",
+              "name": "L-Carbocisteine",
+              "url": "/drugs/l-carbocisteine/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -27472,6 +28179,16 @@
               "url": "/drugs/daptomycin/"
             },
             {
+              "slug": "l-carbocisteine",
+              "name": "L-Carbocisteine",
+              "url": "/drugs/l-carbocisteine/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -27530,6 +28247,16 @@
               "slug": "daptomycin",
               "name": "Daptomycin",
               "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "l-carbocisteine",
+              "name": "L-Carbocisteine",
+              "url": "/drugs/l-carbocisteine/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
             },
             {
               "slug": "nitrofurantoin",
@@ -27732,6 +28459,11 @@
               "url": "/drugs/dexketoprofen/"
             },
             {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
+            },
+            {
               "slug": "ethanol",
               "name": "Ethanol",
               "url": "/drugs/ethanol/"
@@ -27890,6 +28622,11 @@
               "slug": "clozapine",
               "name": "Clozapine",
               "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
             },
             {
               "slug": "fentanyl",
@@ -28065,6 +28802,11 @@
               "slug": "dexketoprofen",
               "name": "Dexketoprofen",
               "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
             },
             {
               "slug": "ethanol",
@@ -28252,6 +28994,11 @@
               "url": "/drugs/dexketoprofen/"
             },
             {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
+            },
+            {
               "slug": "ethanol",
               "name": "Ethanol",
               "url": "/drugs/ethanol/"
@@ -28435,6 +29182,11 @@
               "slug": "dexketoprofen",
               "name": "Dexketoprofen",
               "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
             },
             {
               "slug": "ethanol",
@@ -28622,6 +29374,11 @@
               "url": "/drugs/dexketoprofen/"
             },
             {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
+            },
+            {
               "slug": "ethanol",
               "name": "Ethanol",
               "url": "/drugs/ethanol/"
@@ -28807,6 +29564,11 @@
               "url": "/drugs/dexketoprofen/"
             },
             {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
+            },
+            {
               "slug": "ethanol",
               "name": "Ethanol",
               "url": "/drugs/ethanol/"
@@ -28990,6 +29752,11 @@
               "slug": "dexketoprofen",
               "name": "Dexketoprofen",
               "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
             },
             {
               "slug": "ethanol",
@@ -31093,6 +31860,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -31111,6 +31883,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -31963,6 +32740,16 @@
               "url": "/drugs/daptomycin/"
             },
             {
+              "slug": "l-carbocisteine",
+              "name": "L-Carbocisteine",
+              "url": "/drugs/l-carbocisteine/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -32138,6 +32925,11 @@
               "slug": "dexketoprofen",
               "name": "Dexketoprofen",
               "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
             },
             {
               "slug": "ethanol",
@@ -32338,6 +33130,11 @@
               "slug": "chlorzoxazone",
               "name": "Chlorzoxazone",
               "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
             },
             {
               "slug": "erdafitinib",
@@ -35692,6 +36489,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -35710,6 +36512,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -36076,6 +36883,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -36094,6 +36906,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -36585,6 +37402,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -36603,6 +37425,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -38193,6 +39020,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -38211,6 +39043,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -39684,6 +40521,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "lurbinectedin",
               "name": "Lurbinectedin",
               "url": "/drugs/lurbinectedin/"
@@ -40158,6 +41000,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -40176,6 +41023,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -40286,6 +41138,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -40304,6 +41161,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -40376,6 +41238,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -40394,6 +41261,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -41254,6 +42126,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -41272,6 +42149,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -42535,6 +43417,16 @@
               "url": "/drugs/daptomycin/"
             },
             {
+              "slug": "l-carbocisteine",
+              "name": "L-Carbocisteine",
+              "url": "/drugs/l-carbocisteine/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -43313,6 +44205,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -43331,6 +44228,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -43622,6 +44524,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -43640,6 +44547,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -43712,6 +44624,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -43730,6 +44647,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -43871,6 +44793,11 @@
               "url": "/drugs/desogestrel/"
             },
             {
+              "slug": "dl-methionine",
+              "name": "Dl-Methionine",
+              "url": "/drugs/dl-methionine/"
+            },
+            {
               "slug": "famotidine",
               "name": "Famotidine",
               "url": "/drugs/famotidine/"
@@ -43889,6 +44816,11 @@
               "slug": "ketoconazole",
               "name": "Ketoconazole",
               "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "l-methionine",
+              "name": "L-Methionine",
+              "url": "/drugs/l-methionine/"
             },
             {
               "slug": "levonorgestrel",
@@ -44014,6 +44946,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
             },
             {
               "slug": "lurbinectedin",
@@ -45561,6 +46498,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "d-biotin",
+              "name": "D-Biotin",
+              "url": "/drugs/d-biotin/"
             }
           ]
         }
@@ -48581,6 +49523,16 @@
               "url": "/drugs/acetazolamide/"
             },
             {
+              "slug": "dl-serine",
+              "name": "Dl-Serine",
+              "url": "/drugs/dl-serine/"
+            },
+            {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
+            {
               "slug": "serine",
               "name": "Serine",
               "url": "/drugs/serine/"
@@ -49080,6 +50032,16 @@
               "slug": "acetazolamide",
               "name": "Acetazolamide",
               "url": "/drugs/acetazolamide/"
+            },
+            {
+              "slug": "dl-serine",
+              "name": "Dl-Serine",
+              "url": "/drugs/dl-serine/"
+            },
+            {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
             },
             {
               "slug": "serine",
@@ -53782,6 +54744,11 @@
               "url": "/drugs/chlorzoxazone/"
             },
             {
+              "slug": "dl-camphor",
+              "name": "Dl-Camphor",
+              "url": "/drugs/dl-camphor/"
+            },
+            {
               "slug": "erdafitinib",
               "name": "Erdafitinib",
               "url": "/drugs/erdafitinib/"
@@ -55796,6 +56763,11 @@
               "slug": "clonazepam",
               "name": "Clonazepam",
               "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
             },
             {
               "slug": "morphine",
@@ -59836,6 +60808,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
+            },
+            {
               "slug": "lurbinectedin",
               "name": "Lurbinectedin",
               "url": "/drugs/lurbinectedin/"
@@ -60004,6 +60981,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "d-biotin",
+              "name": "D-Biotin",
+              "url": "/drugs/d-biotin/"
             }
           ]
         }
@@ -60586,6 +61568,16 @@
               "slug": "daptomycin",
               "name": "Daptomycin",
               "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "l-carbocisteine",
+              "name": "L-Carbocisteine",
+              "url": "/drugs/l-carbocisteine/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
             },
             {
               "slug": "nitrofurantoin",
@@ -64581,6 +65573,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "l-carnitine",
+              "name": "L-Carnitine",
+              "url": "/drugs/l-carnitine/"
             },
             {
               "slug": "lurbinectedin",

@@ -3,9 +3,9 @@ layout: default
 title: "B형간염 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 9개."
+description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 10개."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # B형간염 (hepatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="B형간염 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 9개입니다.
+<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -29,6 +29,7 @@ last_modified_at: 2026-12-19
 <li><a href="{{ '/drugs/arginine/' | relative_url }}">Arginine</a></li>
 <li><a href="{{ '/drugs/avatrombopag/' | relative_url }}">Avatrombopag</a></li>
 <li><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Glecaprevir</a></li>
+<li><a href="{{ '/drugs/l-arginine/' | relative_url }}">L-Arginine</a></li>
 <li><a href="{{ '/drugs/lamivudine/' | relative_url }}">Lamivudine</a></li>
 <li><a href="{{ '/drugs/ribavirin/' | relative_url }}">Ribavirin</a></li>
 <li><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Sofosbuvir</a></li>
@@ -38,19 +39,19 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (13건)
 
-### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
-
-2026-12-18
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
-
----
-
 ### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
 2026-12-18
 
 출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
+
+---
+
+### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
+
+2026-12-18
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWUJqMVh4S3FoNHZZUzdKRnJreTJ2TEtaR3VOZ2pqMXlYQWFYVmVjbm8xeG1lWmsyTUJBUnNUeVhrVmRMaEVxZ21BWVV4bVdfck8zekh3TDIxU0pXQ0h6WnhfLTVsb09OM0tJZFBXYUNSS0NO?oc=5)
 
 ---
 

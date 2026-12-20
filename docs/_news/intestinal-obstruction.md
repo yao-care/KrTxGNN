@@ -3,9 +3,9 @@ layout: default
 title: "장폐색 (intestinal obstruction) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "장폐색 (intestinal obstruction) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
+description: "장폐색 (intestinal obstruction) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 4개."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-20
 ---
 
 # 장폐색 (intestinal obstruction) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="장폐색 (intestinal obstruction) 관련 뉴스는 무엇인가요?">
-<strong>장폐색 (intestinal obstruction)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
+<strong>장폐색 (intestinal obstruction)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,8 @@ last_modified_at: 2026-12-06
 <p>다음 의약품의 AI 예측 적응증에 이 질환이 포함됩니다. 예측은 임상적으로 검증되지 않았습니다:</p>
 <ul>
 <li><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Acetazolamide</a></li>
+<li><a href="{{ '/drugs/dl-serine/' | relative_url }}">Dl-Serine</a></li>
+<li><a href="{{ '/drugs/l-serine/' | relative_url }}">L-Serine</a></li>
 <li><a href="{{ '/drugs/serine/' | relative_url }}">Serine</a></li>
 </ul>
 </div>

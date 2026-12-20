@@ -3,9 +3,9 @@ layout: default
 title: "축농증 (sinusitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "축농증 (sinusitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 8개."
+description: "축농증 (sinusitis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 9개."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 축농증 (sinusitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="축농증 (sinusitis) 관련 뉴스는 무엇인가요?">
-<strong>축농증 (sinusitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 8개입니다.
+<strong>축농증 (sinusitis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [‘축농증’ 가볍게 여겼는데...만성 부비동염 환자, 치매 위험 1.7배](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
+
+2026-12-16
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
+
+---
 
 ### [코를 풀고 버텨도 도지는 축농증, 왜 자꾸 반복될까?](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGbm41eFZYYWh1YkFyN3lTdW5tOVBXLVJ1WDZvaThDeDVXZ0FDd1cyYTZzcWNOMlFQeVh3OWRsUFhCTmhBSjRsQlE1TmZ4c1l3aG1qMXRrVHBHR2h0WEtscWVQVl9RTE5UN1o1TNIBcEFVX3lxTE45T3FsT1NZUm9ETnFnT01mODg3aml4bE81NnhGUFdFQzJMbFFfNTF0cnBkNjdRRTYxNWFDSzNhcTNhZUM0amxkQlZfN0VwSnVKNVJuRXBlRE1adUEyb3VzdjBaOXhLbzFnaUdmMEJxdlU?oc=5)
 

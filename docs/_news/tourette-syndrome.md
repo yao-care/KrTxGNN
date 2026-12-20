@@ -3,9 +3,9 @@ layout: default
 title: "투렛 증후군 (tourette syndrome) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "투렛 증후군 (tourette syndrome) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 15개."
+description: "투렛 증후군 (tourette syndrome) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 20개."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 투렛 증후군 (tourette syndrome) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="투렛 증후군 (tourette syndrome) 관련 뉴스는 무엇인가요?">
-<strong>투렛 증후군 (tourette syndrome)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 15개입니다.
+<strong>투렛 증후군 (tourette syndrome)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 20개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -29,6 +29,7 @@ last_modified_at: 2026-12-19
 <li><a href="{{ '/drugs/camphor/' | relative_url }}">Camphor</a></li>
 <li><a href="{{ '/drugs/clonidine/' | relative_url }}">Clonidine</a></li>
 <li><a href="{{ '/drugs/clozapine/' | relative_url }}">Clozapine</a></li>
+<li><a href="{{ '/drugs/dl-camphor/' | relative_url }}">Dl-Camphor</a></li>
 <li><a href="{{ '/drugs/fentanyl/' | relative_url }}">Fentanyl</a></li>
 <li><a href="{{ '/drugs/granisetron/' | relative_url }}">Granisetron</a></li>
 <li><a href="{{ '/drugs/isoflurane/' | relative_url }}">Isoflurane</a></li>

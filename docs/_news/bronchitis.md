@@ -3,9 +3,9 @@ layout: default
 title: "기관지염 (bronchitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "기관지염 (bronchitis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 25개."
+description: "기관지염 (bronchitis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 27개."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 기관지염 (bronchitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="기관지염 (bronchitis) 관련 뉴스는 무엇인가요?">
-<strong>기관지염 (bronchitis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 25개입니다.
+<strong>기관지염 (bronchitis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 27개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -48,6 +48,7 @@ last_modified_at: 2026-12-19
 <li><a href="{{ '/drugs/carbocisteine/' | relative_url }}">Carbocisteine</a></li>
 <li><a href="{{ '/drugs/codeine/' | relative_url }}">Codeine</a></li>
 <li><a href="{{ '/drugs/doxofylline/' | relative_url }}">Doxofylline</a></li>
+<li><a href="{{ '/drugs/l-carbocisteine/' | relative_url }}">L-Carbocisteine</a></li>
 </ul>
 </div>
 

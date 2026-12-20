@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "암 (cancer) 관련 뉴스"
+title: "항암 (cancer) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "암 (cancer) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 20개."
+description: "항암 (cancer) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 25개."
 permalink: /news/cancer/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# 암 (cancer) 관련 뉴스
+# 항암 (cancer) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="암 (cancer) 관련 뉴스는 무엇인가요?">
-<strong>암 (cancer)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 20개입니다.
+<p class="key-answer" data-question="항암 (cancer) 관련 뉴스는 무엇인가요?">
+<strong>항암 (cancer)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 25개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘암’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘항암’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -46,6 +46,22 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [베링거, 차세대 면역항암제 ‘BI 770371’ 개발 중단…‘CD47·SIRPα’ 표적 난항](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQklScFc1eEZuTjc0RTBSWWF0V1hBQnQ2V0dFc0RNNVREMDZ2RS1zeTJUUlJJOTJjYXRnaGYxQ1k1cEVLMEhzTVJGU1FGMHB1OHE4WGpMajNUeEZRT0dBckhwOThBaXQtQlVUR9IBcEFVX3lxTFBUQXJZMGI0cERFYmRKWjl6RnljYm9ZZW5RUjNxRXVPRm9WZWp6QnFueEppdWJ3Q3d1U2RaZGNSbXcxWTRqUUpzczdDemx4ZXRWbFVVeVdDOTJUY2FTRTNCWjZ5NXBsQmZOU3FObWtzbEc?oc=5)
+
+2026-12-20
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQklScFc1eEZuTjc0RTBSWWF0V1hBQnQ2V0dFc0RNNVREMDZ2RS1zeTJUUlJJOTJjYXRnaGYxQ1k1cEVLMEhzTVJGU1FGMHB1OHE4WGpMajNUeEZRT0dBckhwOThBaXQtQlVUR9IBcEFVX3lxTFBUQXJZMGI0cERFYmRKWjl6RnljYm9ZZW5RUjNxRXVPRm9WZWp6QnFueEppdWJ3Q3d1U2RaZGNSbXcxWTRqUUpzczdDemx4ZXRWbFVVeVdDOTJUY2FTRTNCWjZ5NXBsQmZOU3FObWtzbEc?oc=5)
+
+---
+
+### [[십자화과 채소] 브로콜리 등 5종 대장암 위험↓···식이섬유·칼슘 함량 '최고'는?](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GeGVDWkI1ejZXc3RKTHotMnNWMVRMa250VzdBWm41dHg5MGlJN1ZkQTRQWEpHMTdNakctNlc2eTBHZ3NSMjJGdi1YeXhaazJHUjRlSjRmOUZKbEZ6T1hXbm9xTlczVFJNaW1TYWRIZ9IBc0FVX3lxTFBnN09Kb2k4NjVvb1NWYWxVQUtkM3dKUWp2bDdyWGd6U21YY0RuV1lvUkp4bGhuYU9heDNxYmRIVlZiNF9mMEtRVU50Zm5aSUJtaHdNSzZ3T0MzdjNEVFFhMFNiWFFuWXZRTHEyaEtCUHlXN2c?oc=5)
+
+2026-12-19
+
+출처: [소셜타임스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GeGVDWkI1ejZXc3RKTHotMnNWMVRMa250VzdBWm41dHg5MGlJN1ZkQTRQWEpHMTdNakctNlc2eTBHZ3NSMjJGdi1YeXhaazJHUjRlSjRmOUZKbEZ6T1hXbm9xTlczVFJNaW1TYWRIZ9IBc0FVX3lxTFBnN09Kb2k4NjVvb1NWYWxVQUtkM3dKUWp2bDdyWGd6U21YY0RuV1lvUkp4bGhuYU9heDNxYmRIVlZiNF9mMEtRVU50Zm5aSUJtaHdNSzZ3T0MzdjNEVFFhMFNiWFFuWXZRTHEyaEtCUHlXN2c?oc=5)
+
+---
 
 ### [“밤에 스마트폰만 끄면 될 줄 알았는데?”… 500일 기록이 밝힌 ‘깊은 잠’의 조건](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DR3UwWWg5UGpKTF91elV4aE1wV0p6MEN3dFpiREJHNHdVbkFsd1k3NDBONkl3VjQxei1xckNxcW1oZWJmckdOdWgyVXFfeUU?oc=5)
 
@@ -111,14 +127,6 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
-
-2026-12-18
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
-
----
-
 ### [옵디보 급여 확대... 간암·식도암 치료 선택지 넓어진다](https://news.google.com/rss/articles/CBMia0FVX3lxTE5KYmQtSHRfZ3NZUEZjUUVEWW1sX3BKMnRHbkVsUkROU041ZnctTzM0ZFQ0RzF3VHIyNWNMNWh5cE1jMXRQMURpUFRmajliV2xSUmVMaXBhZGNvT21qZXN4OEs5ZUlEaVZsUlpR?oc=5)
 
 2026-12-18
@@ -132,6 +140,14 @@ last_modified_at: 2026-12-19
 2026-12-18
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMbFcycHY1TmR6cEJHa3AtNUFicW9DM2hOME96aVRxRUlPQUxpbkU2NG54TGFUU05lc2s1dUUyWHBvaWQ3RVJHWU5WREZjNkd0NlJ3?oc=5)
+
+---
+
+### [오메가-3, 암 면역치료 효과 높인다…수지상세포 보호 메커니즘 전임상 규명](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeUNiSS1CQnhoc3hTV0s5QTNLWVBSTlphVEV2a3NkeElvVlYxT19felRvRDNhMFBKdkc0ZFU3SDlMLXliYWJtSE9YTWhUWnNNU09v?oc=5)
+
+2026-12-18
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeUNiSS1CQnhoc3hTV0s5QTNLWVBSTlphVEV2a3NkeElvVlYxT19felRvRDNhMFBKdkc0ZFU3SDlMLXliYWJtSE9YTWhUWnNNU09v?oc=5)
 
 ---
 
@@ -271,11 +287,11 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [입속 세균의 두 얼굴…암 유발 바이러스 감염 촉진하거나 억제](https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOUtIWDhWUEEzQ0kxdFJuM010WTRiOV9rM3h2WkpCY3JLYUtVUGJueTYxeDZVSmJacjBBWU1uYWUwejhDX2l6NzNqQ3hwTy1nV1RGdkRjdzF6NmhnY3c1RUZMbXFvaEVQeXF0a3NqcVFNTjRR?oc=5)
+### [입속 세균의 두 얼굴…암 유발 바이러스 감염 촉진하거나 억제](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5)
 
 2026-12-17
 
-출처: [헬스케어N](https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOUtIWDhWUEEzQ0kxdFJuM010WTRiOV9rM3h2WkpCY3JLYUtVUGJueTYxeDZVSmJacjBBWU1uYWUwejhDX2l6NzNqQ3hwTy1nV1RGdkRjdzF6NmhnY3c1RUZMbXFvaEVQeXF0a3NqcVFNTjRR?oc=5) · [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5)
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hdzlXaDJrTjlYSkZoWXFiLURCd2hFVGVuTHlReFNoRktzd01FZjVDcjZTcFY2cW1NRWVrcmpyUzhhRy14a2pwWGl0amJ4OWFZZDdsLWdHZ0RiSW5Jd1NJeXVEUlBXMDg?oc=5)
 
 ---
 
@@ -428,22 +444,6 @@ last_modified_at: 2026-12-19
 2026-12-17
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE83MEV3Vkc2M09aYTNaN1MtNnJPcmU4bWxqanVtaFB2TG1qVHZVTVJISVQxbm5VUk1XblJPXzhwVDV5NXVia0VmTUxqT2tjQnRWTDZ3eXFoRWE4S21Vem41QllmU0VqWWZPamRPSFZ5aGRPUdIBdkFVX3lxTE4zYVdVR181NVFHdWZQXzdaRl9YbkJEby1BT3JwWmhpdl9HUTdhWEliRi1IYlFFQW5RNEJnMHlWR2hITW5hb0JpU0tlZUJEWmJSUm9wRHdOdEdQbUlmc0dVNFFFWDVYOVhEV0hUMlVReHNqeFNrREE?oc=5)
-
----
-
-### [페니트리움바이오, 美 법인에 100억원 출자…항암제 임상 확대](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtXzY0bERjd2ZzcERsR05xT2laelBGWlFpbGhBT2gxRDdJRVlOaTMwdnFsUm1pTUxRRjJxelZOV3NSMS0xSlRXcDVTem83RDZHZE5iaWc2VGViUQ?oc=5)
-
-2026-12-16
-
-출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtXzY0bERjd2ZzcERsR05xT2laelBGWlFpbGhBT2gxRDdJRVlOaTMwdnFsUm1pTUxRRjJxelZOV3NSMS0xSlRXcDVTem83RDZHZE5iaWc2VGViUQ?oc=5)
-
----
-
-### [B형간염 보균자라면 6개월마다… 침묵의 간암 조기 발견 정기검진 수칙](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VbFg4bHpuS28zdmxkUlVQa1ZuajQ2VzlnZ1lkd2VPb1FiX1dGOHRpT0QtQTltYzJYZ256dWNDOEJTWFlqQ0xKN1A5X0d5ZjQ?oc=5)
-
-2026-12-16
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VbFg4bHpuS28zdmxkUlVQa1ZuajQ2VzlnZ1lkd2VPb1FiX1dGOHRpT0QtQTltYzJYZ256dWNDOEJTWFlqQ0xKN1A5X0d5ZjQ?oc=5)
 
 ---
 

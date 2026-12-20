@@ -3,9 +3,9 @@ layout: default
 title: "다발성 골수종 (plasma cell myeloma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "다발성 골수종 (plasma cell myeloma) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 7개."
+description: "다발성 골수종 (plasma cell myeloma) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 8개."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # 다발성 골수종 (plasma cell myeloma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="다발성 골수종 (plasma cell myeloma) 관련 뉴스는 무엇인가요?">
-<strong>다발성 골수종 (plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 7개입니다.
+<strong>다발성 골수종 (plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
