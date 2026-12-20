@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-02T19:56:57.986297",
-  "drug_count": 1014,
+  "drug_count": 1016,
   "drugs": [
     {
       "slug": "abacavir-sulfate",
@@ -5657,6 +5657,17 @@
       "url": "/drugs/isoniazid/"
     },
     {
+      "slug": "isoproterenol-hydrochloride",
+      "name": "Isoproterenol Hydrochloride",
+      "keywords": {
+        "en": [
+          "isoproterenol hydrochloride"
+        ],
+        "ko": []
+      },
+      "url": "/drugs/isoproterenol-hydrochloride/"
+    },
+    {
       "slug": "isosorbide-dinitrate",
       "name": "Isosorbide Dinitrate",
       "keywords": {
@@ -11001,6 +11012,17 @@
         "ko": []
       },
       "url": "/drugs/vinorelbine/"
+    },
+    {
+      "slug": "vinorelbine-tartrate",
+      "name": "Vinorelbine Tartrate",
+      "keywords": {
+        "en": [
+          "vinorelbine tartrate"
+        ],
+        "ko": []
+      },
+      "url": "/drugs/vinorelbine-tartrate/"
     },
     {
       "slug": "vitamin-a",
@@ -16530,6 +16552,7 @@
         "guaifenesin",
         "hydromorphone-hydrochloride",
         "ipratropium",
+        "isoproterenol-hydrochloride",
         "l-cysteine",
         "magnesium-sulfate-hydrate",
         "oxymetazoline-hydrochloride",
@@ -16666,6 +16689,12 @@
           }
         ],
         "ipratropium": [
+          {
+            "name": "비강 질환 (nasal cavity disease)",
+            "level": "L5"
+          }
+        ],
+        "isoproterenol-hydrochloride": [
           {
             "name": "비강 질환 (nasal cavity disease)",
             "level": "L5"
@@ -16822,6 +16851,7 @@
         "cycloserine",
         "hydromorphone-hydrochloride",
         "ipratropium",
+        "isoproterenol-hydrochloride",
         "l-cysteine",
         "magnesium-sulfate-hydrate",
         "salbutamol",
@@ -16857,6 +16887,12 @@
         "ipratropium": [
           {
             "name": "인두염 (pharyngitis)",
+            "level": "L5"
+          }
+        ],
+        "isoproterenol-hydrochloride": [
+          {
+            "name": "pharyngitis",
             "level": "L5"
           }
         ],
@@ -16924,6 +16960,7 @@
         "citric-acid",
         "hydromorphone-hydrochloride",
         "ipratropium",
+        "isoproterenol-hydrochloride",
         "l-cysteine",
         "magnesium-sulfate-hydrate",
         "salbutamol",
@@ -16953,6 +16990,12 @@
         "ipratropium": [
           {
             "name": "급성 후두인두염 (acute laryngopharyngitis)",
+            "level": "L5"
+          }
+        ],
+        "isoproterenol-hydrochloride": [
+          {
+            "name": "acute laryngopharyngitis",
             "level": "L5"
           }
         ],
@@ -17805,6 +17848,7 @@
         "hydromorphone-hydrochloride",
         "indacaterol-acetate",
         "indacaterol-maleate",
+        "isoproterenol-hydrochloride",
         "ketorolac",
         "magnesium-sulfate-hydrate",
         "mefenamic-acid",
@@ -17889,6 +17933,12 @@
           }
         ],
         "indacaterol-maleate": [
+          {
+            "name": "trigeminal autonomic cephalalgia",
+            "level": "L5"
+          }
+        ],
+        "isoproterenol-hydrochloride": [
           {
             "name": "trigeminal autonomic cephalalgia",
             "level": "L5"
@@ -21788,6 +21838,7 @@
         "granisetron",
         "granisetron-hydrochloride",
         "hydromorphone-hydrochloride",
+        "isoproterenol-hydrochloride",
         "pseudoephedrine-hydrochloride",
         "triptorelin",
         "triptorelin-acetate"
@@ -21854,6 +21905,12 @@
           }
         ],
         "hydromorphone-hydrochloride": [
+          {
+            "name": "allergic urticaria",
+            "level": "L5"
+          }
+        ],
+        "isoproterenol-hydrochloride": [
           {
             "name": "allergic urticaria",
             "level": "L5"
@@ -34469,6 +34526,7 @@
         "etoposide",
         "venetoclax",
         "vinorelbine",
+        "vinorelbine-tartrate",
         "zanubrutinib"
       ],
       "related_basis": {
@@ -34524,6 +34582,12 @@
           {
             "name": "유잉육종 (Ewing sarcoma)",
             "level": "L2"
+          }
+        ],
+        "vinorelbine-tartrate": [
+          {
+            "name": "유잉 육종 (Ewing sarcoma)",
+            "level": "L5"
           }
         ],
         "zanubrutinib": [
@@ -43415,7 +43479,8 @@
         "mercaptopurine",
         "methotrexate",
         "mitoxantrone-hydrochloride",
-        "vinorelbine"
+        "vinorelbine",
+        "vinorelbine-tartrate"
       ],
       "related_basis": {
         "bleomycin-sulfate": [
@@ -43505,6 +43570,12 @@
         "vinorelbine": [
           {
             "name": "폐모세포종 (pulmonary blastoma)",
+            "level": "L5"
+          }
+        ],
+        "vinorelbine-tartrate": [
+          {
+            "name": "pulmonary blastoma",
             "level": "L5"
           }
         ]
@@ -44837,7 +44908,8 @@
         "lorlatinib",
         "pembrolizumab",
         "ponatinib-hydrochloride",
-        "vinorelbine"
+        "vinorelbine",
+        "vinorelbine-tartrate"
       ],
       "related_basis": {
         "brigatinib": [
@@ -44893,6 +44965,12 @@
             "name": "치은 섬유종증 (fibromatosis, gingival)",
             "level": "L5"
           }
+        ],
+        "vinorelbine-tartrate": [
+          {
+            "name": "fibromatosis, gingival",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -44912,7 +44990,8 @@
         "gefitinib",
         "lorlatinib",
         "pembrolizumab",
-        "vinorelbine"
+        "vinorelbine",
+        "vinorelbine-tartrate"
       ],
       "related_basis": {
         "brigatinib": [
@@ -44956,6 +45035,12 @@
             "name": "fibroma of lung",
             "level": "L5"
           }
+        ],
+        "vinorelbine-tartrate": [
+          {
+            "name": "fibroma of lung",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -44981,7 +45066,8 @@
         "gefitinib",
         "lorlatinib",
         "pembrolizumab",
-        "vinorelbine"
+        "vinorelbine",
+        "vinorelbine-tartrate"
       ],
       "related_basis": {
         "brigatinib": [
@@ -45031,6 +45117,12 @@
             "name": "hamartoma of lung",
             "level": "L5"
           }
+        ],
+        "vinorelbine-tartrate": [
+          {
+            "name": "hamartoma of lung",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -45057,7 +45149,8 @@
         "gefitinib",
         "lorlatinib",
         "pembrolizumab",
-        "vinorelbine"
+        "vinorelbine",
+        "vinorelbine-tartrate"
       ],
       "related_basis": {
         "brigatinib": [
@@ -45099,6 +45192,12 @@
         "vinorelbine": [
           {
             "name": "폐 양성 신생물 (lung benign neoplasm)",
+            "level": "L5"
+          }
+        ],
+        "vinorelbine-tartrate": [
+          {
+            "name": "lung benign neoplasm",
             "level": "L5"
           }
         ]
@@ -45188,7 +45287,8 @@
         "gefitinib",
         "lorlatinib",
         "pembrolizumab",
-        "vinorelbine"
+        "vinorelbine",
+        "vinorelbine-tartrate"
       ],
       "related_basis": {
         "brigatinib": [
@@ -45230,6 +45330,12 @@
         "vinorelbine": [
           {
             "name": "폐 배세포종양 (lung germ cell tumor)",
+            "level": "L5"
+          }
+        ],
+        "vinorelbine-tartrate": [
+          {
+            "name": "lung germ cell tumor",
             "level": "L5"
           }
         ]
@@ -45256,7 +45362,8 @@
         "gefitinib",
         "lorlatinib",
         "pembrolizumab",
-        "vinorelbine"
+        "vinorelbine",
+        "vinorelbine-tartrate"
       ],
       "related_basis": {
         "brigatinib": [
@@ -45296,6 +45403,12 @@
           }
         ],
         "vinorelbine": [
+          {
+            "name": "pulmonary sulcus neoplasm",
+            "level": "L5"
+          }
+        ],
+        "vinorelbine-tartrate": [
           {
             "name": "pulmonary sulcus neoplasm",
             "level": "L5"
@@ -57599,6 +57712,7 @@
         "hydromorphone-hydrochloride",
         "indacaterol-acetate",
         "indacaterol-maleate",
+        "isoproterenol-hydrochloride",
         "ketamine-hydrochloride",
         "ketorolac",
         "magnesium-sulfate-hydrate",
@@ -57662,6 +57776,12 @@
           }
         ],
         "indacaterol-maleate": [
+          {
+            "name": "headache disorder",
+            "level": "L5"
+          }
+        ],
+        "isoproterenol-hydrochloride": [
           {
             "name": "headache disorder",
             "level": "L5"
@@ -63714,7 +63834,8 @@
       },
       "related_drugs": [
         "indacaterol-acetate",
-        "indacaterol-maleate"
+        "indacaterol-maleate",
+        "isoproterenol-hydrochloride"
       ],
       "related_basis": {
         "indacaterol-acetate": [
@@ -63724,6 +63845,12 @@
           }
         ],
         "indacaterol-maleate": [
+          {
+            "name": "bronchial disease",
+            "level": "L5"
+          }
+        ],
+        "isoproterenol-hydrochloride": [
           {
             "name": "bronchial disease",
             "level": "L5"
@@ -64092,6 +64219,90 @@
         "pyrazinamide",
         "tobramycin"
       ]
+    },
+    {
+      "name": "endobronchial leiomyoma",
+      "keywords": {
+        "en": [
+          "endobronchial leiomyoma"
+        ],
+        "ko": [
+          "기관지내 평활근종",
+          "기관지 평활근종"
+        ]
+      },
+      "auto_terms": [
+        "기관지내 평활근종",
+        "기관지 평활근종"
+      ],
+      "related_drugs": [
+        "isoproterenol-hydrochloride"
+      ],
+      "related_basis": {
+        "isoproterenol-hydrochloride": [
+          {
+            "name": "endobronchial leiomyoma",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "endobronchial lipoma",
+      "keywords": {
+        "en": [
+          "endobronchial lipoma"
+        ],
+        "ko": [
+          "기관지내 지방종",
+          "기관지 지방종"
+        ]
+      },
+      "auto_terms": [
+        "기관지내 지방종",
+        "기관지 지방종"
+      ],
+      "related_drugs": [
+        "isoproterenol-hydrochloride"
+      ],
+      "related_basis": {
+        "isoproterenol-hydrochloride": [
+          {
+            "name": "endobronchial lipoma",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "bronchus adenoma",
+      "keywords": {
+        "en": [
+          "bronchus adenoma"
+        ],
+        "ko": [
+          "기관지 선종",
+          "기관지선종"
+        ]
+      },
+      "auto_terms": [
+        "기관지 선종",
+        "기관지선종"
+      ],
+      "related_drugs": [
+        "isoproterenol-hydrochloride"
+      ],
+      "related_basis": {
+        "isoproterenol-hydrochloride": [
+          {
+            "name": "bronchus adenoma",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
     },
     {
       "name": "pulmonary arterial hypertension",
@@ -72159,6 +72370,6 @@
     }
   },
   "category_max_level": 4,
-  "indication_count": 1155,
+  "indication_count": 1158,
   "links_note": "related_drugs＝預測適應症對上（related_basis 記是哪個預測）；original_drugs＝原適應症含此詞，不是預測。由 scripts/news_links.py 依 search-index.json 重算。"
 }

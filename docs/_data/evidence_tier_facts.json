@@ -1365,14 +1365,14 @@
   }
  },
  "low": {
-  "count": 854,
+  "count": 856,
   "by_level": {
-   "L5": 854
+   "L5": 856
   },
   "with_current": 569,
   "none_current": 3,
-  "without_data": 447,
-  "with_reviews": 673,
+  "without_data": 449,
+  "with_reviews": 675,
   "rows": [
    {
     "t": "Acetylsalicylic Acid",
@@ -9130,6 +9130,17 @@
     "x": 0
    },
    {
+    "t": "Isoproterenol Hydrochloride",
+    "u": "/drugs/isoproterenol-hydrochloride/",
+    "l": "L5",
+    "i": "비강 질환",
+    "lt": null,
+    "lv": null,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": null
+   },
+   {
     "t": "Itopride Hydrochloride",
     "u": "/drugs/itopride-hydrochloride/",
     "l": "L5",
@@ -10712,6 +10723,17 @@
     "r": 1,
     "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
+   },
+   {
+    "t": "Vinorelbine Tartrate",
+    "u": "/drugs/vinorelbine-tartrate/",
+    "l": "L5",
+    "i": "유잉 육종",
+    "lt": null,
+    "lv": null,
+    "r": 2,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": null
    },
    {
     "t": "Vonoprazan Fumarate",

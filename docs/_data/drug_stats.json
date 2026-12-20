@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-20",
-  "total_drugs": 1014,
+  "total_drugs": 1016,
   "level_counts": {
     "L1": 12,
     "L2": 31,
     "L3": 32,
     "L4": 45,
-    "L5": 854
+    "L5": 856
   },
   "all_drugs": [
     {
@@ -3094,6 +3094,12 @@
       "indication_count": 1
     },
     {
+      "name": "Isoproterenol Hydrochloride",
+      "slug": "isoproterenol_hydrochloride",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Isosorbide Dinitrate",
       "slug": "isosorbide_dinitrate",
       "level": "L5",
@@ -6007,6 +6013,12 @@
       "name": "Vinorelbine",
       "slug": "vinorelbine",
       "level": "L2",
+      "indication_count": 8
+    },
+    {
+      "name": "Vinorelbine Tartrate",
+      "slug": "vinorelbine_tartrate",
+      "level": "L5",
       "indication_count": 8
     },
     {

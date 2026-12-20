@@ -1,6 +1,6 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db00134-mature-cataract",
+  "id": "isoproterenol-hydrochloride-pharyngitis",
   "meta": {
     "profile": [
       "https://krtxgnn.yao.care/fhir/StructureDefinition/KrTxGNNClinicalUseDefinition"
@@ -9,13 +9,13 @@
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/db00134"
+      "reference": "MedicationKnowledge/isoproterenol-hydrochloride"
     }
   ],
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "mature cataract"
+        "text": "pharyngitis"
       }
     }
   },
@@ -23,10 +23,6 @@
     {
       "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"
-    },
-    {
-      "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/txgnn-score",
-      "valueDecimal": 1.0
     },
     {
       "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/prediction-source",

@@ -1,6 +1,6 @@
 {
   "resourceType": "MedicationKnowledge",
-  "id": "db00361",
+  "id": "isoproterenol-hydrochloride",
   "meta": {
     "profile": [
       "https://krtxgnn.yao.care/fhir/StructureDefinition/KrTxGNNMedicationKnowledge"
@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "DB00361",
-        "display": "DB00361"
+        "code": "isoproterenol-hydrochloride",
+        "display": "Isoproterenol Hydrochloride"
       }
     ]
   },
@@ -30,7 +30,7 @@
   "extension": [
     {
       "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-      "valueCode": "L2"
+      "valueCode": "L5"
     }
   ]
 }

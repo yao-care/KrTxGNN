@@ -1,6 +1,6 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db00361-ewing-sarcoma",
+  "id": "vinorelbine-tartrate-lung-benign-neoplasm",
   "meta": {
     "profile": [
       "https://krtxgnn.yao.care/fhir/StructureDefinition/KrTxGNNClinicalUseDefinition"
@@ -9,24 +9,20 @@
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/db00361"
+      "reference": "MedicationKnowledge/vinorelbine-tartrate"
     }
   ],
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "Ewing sarcoma"
+        "text": "lung benign neoplasm"
       }
     }
   },
   "extension": [
     {
       "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
-      "valueCode": "L2"
-    },
-    {
-      "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/txgnn-score",
-      "valueDecimal": 1.0
+      "valueCode": "L5"
     },
     {
       "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/prediction-source",

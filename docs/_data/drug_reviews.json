@@ -36663,6 +36663,87 @@
    ],
    "checked": "2026-12-20",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261220-vinorelbine_tartrate-1",
+   "drug": "vinorelbine_tartrate",
+   "file": "vinorelbine_tartrate.md",
+   "action": "mechanism",
+   "claim": "이 약의 작용 기전에 관한 상세 데이터는 이번에 수집된 자료에 포함되어 있지 않으며, 위 설명은 예측 근거 분석에 기재된 내용입니다.",
+   "replacement": "미국 FDA가 승인한 Vinorelbine Tartrate 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “Vinorelbine은 미세소관 조립을 방해하는 빈카 알칼로이드이다. Vinorelbine의 항종양 활성은 주로 튜불린과의 상호작용을 통해 중기(metaphase)에서 유사분열을 억제하는 데 기인하는 것으로 생각된다. Vinorelbine은 또한 다음을 방해할 수 있다: 1) 아미노산, cyclic AMP 및 글루타티온 대사, 2) 칼모듈린 의존성 Ca++-수송 ATPase 활성, 3) 세포 호흡, 4) 핵산 및 지질 생합성.” 영어 원문: \"Vinorelbine is a vinca alkaloid that interferes with microtubule assembly. The antitumor activity of vinorelbine is thought to be due primarily to inhibition of mitosis at metaphase through its interaction with tubulin. Vinorelbine may also interfere with: 1) amino acid, cyclic AMP and glutathione metabolism, 2) calmodulin-dependent Ca++-transport ATPase activity, 3) cellular respiration, and 4) nucleic acid and lipid biosynthesis.\" ([DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397), 버전 2026-09-28; 확인일 2026-12-20).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397",
+     "accessed": "2026-12-20",
+     "excerpt": "Vinorelbine is a vinca alkaloid that interferes with microtubule assembly. The antitumor activity of vinorelbine is thought to be due primarily to inhibition of mitosis at metaphase through its interaction with tubulin. Vinorelbine may also interfere with: 1) amino acid, cyclic AMP and glutathione metabolism, 2) calmodulin-dependent Ca++-transport ATPase activity, 3) cellular respiration, and 4) nucleic acid and lipid biosynthesis.",
+     "label_version": "2026-09-28",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "10a70995-e04d-4044-b1dc-c9aa27460397",
+     "translation": "Vinorelbine은 미세소관 조립을 방해하는 빈카 알칼로이드이다. Vinorelbine의 항종양 활성은 주로 튜불린과의 상호작용을 통해 중기(metaphase)에서 유사분열을 억제하는 데 기인하는 것으로 생각된다. Vinorelbine은 또한 다음을 방해할 수 있다: 1) 아미노산, cyclic AMP 및 글루타티온 대사, 2) 칼모듈린 의존성 Ca++-수송 ATPase 활성, 3) 세포 호흡, 4) 핵산 및 지질 생합성.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-20); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-20",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261220-isoproterenol_hydrochloride-1",
+   "drug": "isoproterenol_hydrochloride",
+   "file": "isoproterenol_hydrochloride.md",
+   "action": "mechanism",
+   "claim": "현재 상세한 작용 기전 데이터가 없습니다.",
+   "replacement": "미국 FDA가 승인한 Isoproterenol Hydrochloride 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “이소프로테레놀은 알파‑아드레날린 수용체에 대한 친화도가 매우 낮은 강력한 비선택적 베타-아드레날린 작용제이다.” 영어 원문: \"Isoproterenol is a potent nonselective beta-adrenergic agonist with very low affinity for alpha‑adrenergic receptors.\" ([DailyMed: isoproterenol hydrochloride prescribing information, KVK-Tech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=051acbc2-7bf8-4059-e063-6394a90a115b), 버전 2026-11-12; 확인일 2026-12-20).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: isoproterenol hydrochloride prescribing information, KVK-Tech, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=051acbc2-7bf8-4059-e063-6394a90a115b",
+     "accessed": "2026-12-20",
+     "excerpt": "Isoproterenol is a potent nonselective beta-adrenergic agonist with very low affinity for alpha‑adrenergic receptors.",
+     "label_version": "2026-11-12",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "051acbc2-7bf8-4059-e063-6394a90a115b",
+     "translation": "이소프로테레놀은 알파‑아드레날린 수용체에 대한 친화도가 매우 낮은 강력한 비선택적 베타-아드레날린 작용제이다.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-20); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-20",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "kr-moa-20261220-vinorelbine_tartrate-2",
+   "drug": "vinorelbine_tartrate",
+   "file": "vinorelbine_tartrate.md",
+   "action": "mechanism",
+   "claim": "이 약의 작용 기전에 관한 상세 데이터는 이번에 수집된 자료에 포함되어 있지 않으며, 위 설명은 예측 근거 분석에 기재된 내용입니다.",
+   "replacement": "미국 FDA가 승인한 Vinorelbine Tartrate 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “Vinorelbine은 미세소관 조립을 방해하는 빈카 알칼로이드이다. Vinorelbine의 항종양 활성은 주로 튜불린과의 상호작용을 통해 중기(metaphase)에서 유사분열을 억제하는 데 기인하는 것으로 생각된다. Vinorelbine은 또한 다음을 방해할 수 있다: 1) 아미노산, cyclic AMP 및 글루타티온 대사, 2) 칼모듈린 의존성 Ca++-수송 ATPase 활성, 3) 세포 호흡, 4) 핵산 및 지질 생합성.” 영어 원문: \"Vinorelbine is a vinca alkaloid that interferes with microtubule assembly. The antitumor activity of vinorelbine is thought to be due primarily to inhibition of mitosis at metaphase through its interaction with tubulin. Vinorelbine may also interfere with: 1) amino acid, cyclic AMP and glutathione metabolism, 2) calmodulin-dependent Ca++-transport ATPase activity, 3) cellular respiration, and 4) nucleic acid and lipid biosynthesis.\" ([DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397), 버전 2026-09-28; 확인일 2026-12-20).",
+   "summary": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397",
+     "accessed": "2026-12-20",
+     "excerpt": "Vinorelbine is a vinca alkaloid that interferes with microtubule assembly. The antitumor activity of vinorelbine is thought to be due primarily to inhibition of mitosis at metaphase through its interaction with tubulin. Vinorelbine may also interfere with: 1) amino acid, cyclic AMP and glutathione metabolism, 2) calmodulin-dependent Ca++-transport ATPase activity, 3) cellular respiration, and 4) nucleic acid and lipid biosynthesis.",
+     "label_version": "2026-09-28",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "10a70995-e04d-4044-b1dc-c9aa27460397",
+     "translation": "Vinorelbine은 미세소관 조립을 방해하는 빈카 알칼로이드이다. Vinorelbine의 항종양 활성은 주로 튜불린과의 상호작용을 통해 중기(metaphase)에서 유사분열을 억제하는 데 기인하는 것으로 생각된다. Vinorelbine은 또한 다음을 방해할 수 있다: 1) 아미노산, cyclic AMP 및 글루타티온 대사, 2) 칼모듈린 의존성 Ca++-수송 ATPase 활성, 3) 세포 호흡, 4) 핵산 및 지질 생합성.",
+     "translation_lang": "ko",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-20); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-20",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

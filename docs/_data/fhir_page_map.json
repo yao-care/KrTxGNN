@@ -28,16 +28,6 @@
         "SgTxGNN"
       ]
     },
-    "db00134": {
-      "page": "methionine",
-      "sources": [
-        "BrTxGNN",
-        "CaTxGNN",
-        "HkTxGNN",
-        "UkTxGNN",
-        "ZaTxGNN"
-      ]
-    },
     "db00143": {
       "page": "glutathione",
       "sources": [
@@ -91,22 +81,6 @@
         "HkTxGNN"
       ]
     },
-    "db00361": {
-      "page": "vinorelbine",
-      "sources": [
-        "AuTxGNN",
-        "CHTxGNN",
-        "CaTxGNN",
-        "ESTxGNN",
-        "HkTxGNN",
-        "ITTxGNN",
-        "InTxGNN",
-        "NZTxGNN",
-        "SATxGNN",
-        "SgTxGNN",
-        "UsTxGNN"
-      ]
-    },
     "db00363": {
       "page": "clozapine",
       "sources": [
@@ -154,6 +128,7 @@
         "HkTxGNN",
         "SgTxGNN",
         "UkTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -166,6 +141,7 @@
         "HkTxGNN",
         "SgTxGNN",
         "UkTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -231,7 +207,8 @@
         "AuTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "UkTxGNN"
+        "UkTxGNN",
+        "UsTxGNN"
       ]
     },
     "db00909": {
@@ -598,6 +575,7 @@
       "page": "soybean_oil",
       "sources": [
         "CaTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -622,7 +600,8 @@
       "sources": [
         "AuTxGNN",
         "HkTxGNN",
-        "UkTxGNN"
+        "UkTxGNN",
+        "UsTxGNN"
       ]
     },
     "db11251": {
@@ -637,7 +616,8 @@
         "AuTxGNN",
         "CaTxGNN",
         "DkTxGNN",
-        "HkTxGNN"
+        "HkTxGNN",
+        "MyTxGNN"
       ]
     },
     "db11942": {
@@ -742,7 +722,8 @@
     "db13144": {
       "page": "lenograstim",
       "sources": [
-        "UkTxGNN"
+        "UkTxGNN",
+        "UsTxGNN"
       ]
     },
     "db13200": {

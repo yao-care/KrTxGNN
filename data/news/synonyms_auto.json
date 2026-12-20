@@ -916,6 +916,16 @@
         "기관지염": "page"
       }
     },
+    "bronchus adenoma": {
+      "terms": [
+        "기관지 선종",
+        "기관지선종"
+      ],
+      "sources": {
+        "기관지 선종": "llm",
+        "기관지선종": "llm"
+      }
+    },
     "bulbar polio": {
       "terms": [
         "구마비 소아마비",
@@ -1818,6 +1828,26 @@
       ],
       "sources": {
         "풍토성 갑상선종": "page"
+      }
+    },
+    "endobronchial leiomyoma": {
+      "terms": [
+        "기관지내 평활근종",
+        "기관지 평활근종"
+      ],
+      "sources": {
+        "기관지내 평활근종": "llm",
+        "기관지 평활근종": "llm"
+      }
+    },
+    "endobronchial lipoma": {
+      "terms": [
+        "기관지내 지방종",
+        "기관지 지방종"
+      ],
+      "sources": {
+        "기관지내 지방종": "llm",
+        "기관지 지방종": "llm"
       }
     },
     "endocarditis": {
@@ -7732,6 +7762,9 @@
     "glycerol metabolism disease": "2026-12-20",
     "ochronosis disorder": "2026-12-20",
     "psychotic disorder": "2026-12-20",
-    "treatment-refractory schizophrenia": "2026-12-20"
+    "treatment-refractory schizophrenia": "2026-12-20",
+    "bronchus adenoma": "2026-12-20",
+    "endobronchial leiomyoma": "2026-12-20",
+    "endobronchial lipoma": "2026-12-20"
   }
 }

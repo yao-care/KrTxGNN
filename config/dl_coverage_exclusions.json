@@ -1,0 +1,9 @@
+{
+  "note": "2026-12-19：check_dl_coverage.py 改成「沒有頁面的證據包也檢查」之後，這些證據包的 resolve_dl_drug 對到的不是同一個藥，不補預測、不產頁面。每筆附理由。",
+  "exclusions": {
+    "benfotiamine": "DL 對到 Thiamine；benfotiamine 是硫胺的硫酯前驅物，另一個分子",
+    "fursultiamine": "DL 對到 Thiamine；fursultiamine 是硫胺的二硫化物衍生物，另一個分子",
+    "fursultiamine_hydrochloride": "同 fursultiamine",
+    "licorice": "DL 對到 Glycyrrhizic acid；licorice 是甘草萃取，不等於其中單一成分"
+  }
+}

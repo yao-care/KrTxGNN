@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-20",
-  "total_count": 1014,
+  "total_count": 1016,
   "source": "KrTxGNN",
   "drugs": [
     {
@@ -5144,6 +5144,16 @@
       "url": "/drugs/isoniazid/"
     },
     {
+      "slug": "isoproterenol-hydrochloride",
+      "name": "Isoproterenol Hydrochloride",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/isoproterenol-hydrochloride/"
+    },
+    {
       "slug": "isosorbide-dinitrate",
       "name": "Isosorbide Dinitrate",
       "evidence_level": "L5",
@@ -10002,6 +10012,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/vinorelbine/"
+    },
+    {
+      "slug": "vinorelbine-tartrate",
+      "name": "Vinorelbine Tartrate",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vinorelbine-tartrate/"
     },
     {
       "slug": "vitamin-a",

@@ -1,6 +1,6 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db00134-cortical-cataract",
+  "id": "vinorelbine-tartrate-fibromatosis-gingival",
   "meta": {
     "profile": [
       "https://krtxgnn.yao.care/fhir/StructureDefinition/KrTxGNNClinicalUseDefinition"
@@ -9,13 +9,13 @@
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/db00134"
+      "reference": "MedicationKnowledge/vinorelbine-tartrate"
     }
   ],
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "cortical cataract"
+        "text": "fibromatosis, gingival"
       }
     }
   },
@@ -23,10 +23,6 @@
     {
       "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"
-    },
-    {
-      "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/txgnn-score",
-      "valueDecimal": 1.0
     },
     {
       "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/prediction-source",

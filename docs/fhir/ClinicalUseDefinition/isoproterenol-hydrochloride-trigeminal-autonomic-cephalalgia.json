@@ -1,6 +1,6 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db00361-pulmonary-sulcus-neoplasm",
+  "id": "isoproterenol-hydrochloride-trigeminal-autonomic-cephalalgia",
   "meta": {
     "profile": [
       "https://krtxgnn.yao.care/fhir/StructureDefinition/KrTxGNNClinicalUseDefinition"
@@ -9,13 +9,13 @@
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/db00361"
+      "reference": "MedicationKnowledge/isoproterenol-hydrochloride"
     }
   ],
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "pulmonary sulcus neoplasm"
+        "text": "trigeminal autonomic cephalalgia"
       }
     }
   },
@@ -23,10 +23,6 @@
     {
       "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"
-    },
-    {
-      "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/txgnn-score",
-      "valueDecimal": 0.9999
     },
     {
       "url": "https://krtxgnn.yao.care/fhir/StructureDefinition/prediction-source",

@@ -1,6 +1,6 @@
 {
   "resourceType": "MedicationKnowledge",
-  "id": "db00134",
+  "id": "vinorelbine-tartrate",
   "meta": {
     "profile": [
       "https://krtxgnn.yao.care/fhir/StructureDefinition/KrTxGNNMedicationKnowledge"
@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "DB00134",
-        "display": "DB00134"
+        "code": "vinorelbine-tartrate",
+        "display": "Vinorelbine Tartrate"
       }
     ]
   },
