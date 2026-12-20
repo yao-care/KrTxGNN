@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cytarabine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Cytarabine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Cytarabine 관련 뉴스는 무엇인가요?">
-<strong>Cytarabine</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Cytarabine</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (4건)
+
+### [한미약품 투스페티닙 3제 병용, 급성골수성백혈병 1/2상서 34명 중 28명 반응](https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTUczUWJhRG5VZ2pBcklDSWpmQzZFTVBoNGFIMHJjWWFaVUZBNkliUk4zbms3dXBpREs5c2lqamJUMjk5alNlUnN2Qy1iMnkwNHlrNUZVVHlOelJlb01DcFRMTzFNOG5OeldsYXlzNklzaVA3anRz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 기존 적응증</span>
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTUczUWJhRG5VZ2pBcklDSWpmQzZFTVBoNGFIMHJjWWFaVUZBNkliUk4zbms3dXBpREs5c2lqamJUMjk5alNlUnN2Qy1iMnkwNHlrNUZVVHlOelJlb01DcFRMTzFNOG5OeldsYXlzNklzaVA3anRz?oc=5)
+
+---
+
+### [한미약품, 급성골수성백혈병 후보물질 병용요법서 효과성 규명](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BQWVhU2dmVjBMSTMyNjNSWnhaRm1uOXhlR1J6OW1YSTJHSkRRLVF1bmF6LUNDazA4dlZ0aGRGcFA5eHpwZTA5MW1ZenR0Mk9jUlFuTGdUNldYVy1jQkppcQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 기존 적응증</span>
+
+출처: [뉴스토마토](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BQWVhU2dmVjBMSTMyNjNSWnhaRm1uOXhlR1J6OW1YSTJHSkRRLVF1bmF6LUNDazA4dlZ0aGRGcFA5eHpwZTA5MW1ZenR0Mk9jUlFuTGdUNldYVy1jQkppcQ?oc=5)
+
+---
+
+### [IDH1 변이 급성골수성백혈병, 이보시데닙 함께 쓰니 3년생존율 20% 높아져](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1TlZnUW56SEtYbXVfRFA4d0VsNEY1ck1YbjcwRWtjOGdvTURMNmpFTGp2VU1QOXNOUnIxNUZDS2tJck9HdU85QWNuTVUxS0o1Y3ZUb1p2a3RIRmQ5cllENHloak5yZGRfQnlnTktDQnY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 기존 적응증</span>
+
+출처: [캔서앤서](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1TlZnUW56SEtYbXVfRFA4d0VsNEY1ck1YbjcwRWtjOGdvTURMNmpFTGp2VU1QOXNOUnIxNUZDS2tJck9HdU85QWNuTVUxS0o1Y3ZUb1p2a3RIRmQ5cllENHloak5yZGRfQnlnTktDQnY?oc=5)
+
+---
 
 ### [만성골수성백혈병 약물 내성 해법, 투여 순서 바꿨더니 치료 길 열렸다](https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2VmbVo3b2JoUm5wSXdlcUwtakZVQ0VpdzY2bnN2MnBqZ3JXYmVKZGZlSmN4RmhtdUl0VmRPdm1WcV9MLTFianJQa2V1TU9GYjFEYlYzVG16WkxjaGxsV29UQVVwQzZUdTg5WTZyY2dOTExwUmZmWkM5cXQ0QlJQMjFDZDQ?oc=5)
 

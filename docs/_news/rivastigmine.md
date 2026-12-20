@@ -35,6 +35,26 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
+
+2026-12-20 <span class="news-indication-tag">암</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
+
+---
+
+### [알츠하이머 항암제 세라마이드, 뇌세포 청소 되살려 동물 기억 개선](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Y3dfRnh2NzIxU29VWHhnOThLaGVWUU9EeEc3ZGdPQkVINWp0Tm1qVmRpc3BPcFJVYzhNcVFjNS0xZjluUXFkMXpWYjBsWnVjNUdmVGR1SEYyal9FNW05a2d2NnVzWkk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Y3dfRnh2NzIxU29VWHhnOThLaGVWUU9EeEc3ZGdPQkVINWp0Tm1qVmRpc3BPcFJVYzhNcVFjNS0xZjluUXFkMXpWYjBsWnVjNUdmVGR1SEYyal9FNW05a2d2NnVzWkk?oc=5)
+
+---
+
 ### [“목소리만 들어도 뇌 나이가 보인다?”… 2,928명 분석한 ‘말투 시계’의 반전](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FZnZ2a0U1b0p5TExGZVVFN3ItaUt4dWpVeTk3dGdSWlhwRmtkNzgtVElJM3lLWmxlemlaTlZyTXRYZ0FwMmZzT2diR2dMR0k?oc=5)
 
 2026-12-20 <span class="news-indication-tag">치매</span>
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SanNPZmcwVm1CYjZ1eW9tYTVQNnFqYVhfMzZwY1lYNThLb0JPNVJfYTNLUmtEdmx1TUhmYnR4Vnh4RjNpR0N6ZjZuTUhadkk4ZG5iZ3k5THp4RGZhMk5LRkRB?oc=5)
-
----
-
-### [치매 위험 요인 1위는 ‘청력 저하’…이어폰 즐겨 쓴다면 주의해야](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5)
-
----
-
-### [‘백 투 더 퓨처’ 주인공의 35년 싸움… “손 떨리기 전, 파킨슨병을 막아라”](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVJZWDF2X3JzSEFfSXVWSmtuNkNTOVAwTVhCMHpUNmstQ3ZFeUlaV0xlOHc2T1lNRWQxdE04bXVUTWtIY1p4RFg0QXFud05GaGllNy1DOXUzd1VIT2JBbUpDOUZmZ3J4dU56VU8yYmJMVlUyTUo4Mk5FbVNVRkw1TjF6Zw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
-
-출처: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVJZWDF2X3JzSEFfSXVWSmtuNkNTOVAwTVhCMHpUNmstQ3ZFeUlaV0xlOHc2T1lNRWQxdE04bXVUTWtIY1p4RFg0QXFud05GaGllNy1DOXUzd1VIT2JBbUpDOUZmZ3J4dU56VU8yYmJMVlUyTUo4Mk5FbVNVRkw1TjF6Zw?oc=5)
 
 ---
 

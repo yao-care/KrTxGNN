@@ -37,6 +37,16 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮아](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
+
+---
+
 ### [“당·나트륨만 줄이면 끝?”… 음료·과자 ‘색소’ 많이 먹으면 고혈압 위험 39% 높았다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTXJZZVZieFotT3AxbFlnd1JEdElTVm1GVjJjZnItZ1VxRHppX3QwTTZ1cjN0eFFyRzZkUm9PX3QxTlBCdDJWUktodmRmU1k?oc=5)
 
 2026-12-20 <span class="news-indication-tag">고혈압</span>
@@ -44,6 +54,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTXJZZVZieFotT3AxbFlnd1JEdElTVm1GVjJjZnItZ1VxRHppX3QwTTZ1cjN0eFFyRzZkUm9PX3QxTlBCdDJWUktodmRmU1k?oc=5)
+
+---
+
+### ["배변할 때 힘 주다가 심장에 무리"... 변비 있으면 심부전 위험 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTE1McWpHak5BUHhoVUFxWnl6X0d0cmhob0twNTZyNkItMWdINFMyNjBMQUtLMWp2RnZQV0EtQWE3SmsweF9mVk1JM1k4b3B0WmRoS3FaUTc5VFF4MVFKb2sxMU5FcFlqZkVuLWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">뇌내출혈</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1McWpHak5BUHhoVUFxWnl6X0d0cmhob0twNTZyNkItMWdINFMyNjBMQUtLMWp2RnZQV0EtQWE3SmsweF9mVk1JM1k4b3B0WmRoS3FaUTc5VFF4MVFKb2sxMU5FcFlqZkVuLWc?oc=5)
 
 ---
 
@@ -64,16 +84,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
-
----
-
-### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
 
 ---
 
@@ -269,9 +279,9 @@ last_modified_at: 2026-12-20
 
 ### [뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
 
-2026-12-17 <span class="news-indication-tag">혈압</span>
+2026-12-17 <span class="news-indication-tag">고혈압</span>
 
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
-
----
-
-### [일상 속 가벼운 움직임에도 숨 차고 발목 붓는다면…‘심부전’ 적신호](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXVpbmZ0Uy1HV0Fab3BwRkc5S3NXLXJGMjdIMjBvcm52QnZsSlk0d2hXanhEYXdVZ3dMZENySzAtQVNqTldLRmdOeWlGSGZidXVQRGhOV19ZYUUySGgzT1ZWTjV2SWFBYTFORA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [와이드경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXVpbmZ0Uy1HV0Fab3BwRkc5S3NXLXJGMjdIMjBvcm52QnZsSlk0d2hXanhEYXdVZ3dMZENySzAtQVNqTldLRmdOeWlGSGZidXVQRGhOV19ZYUUySGgzT1ZWTjV2SWFBYTFORA?oc=5)
 
 ---
 

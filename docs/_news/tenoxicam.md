@@ -52,6 +52,46 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [[ET특징주] “골관절염 치료제 추가 3상 준비”… 코오롱, 티슈진에 1000억 쏟는다](https://news.google.com/rss/articles/CBMi-gZBVV95cUxNVTljbk1Vdy1KSGJmbWdMOWhaRjhwZVlWdEg3SG9oLVFzME40OTczbTVOZEc5UGVJSVRWMlNubXpGTzJrLTJrVFI5QzUzc1JYOTIyRkQ0OVdKM1EzNXJ0RFZDQ3Awa0ktVDVYUWIwXzR2dEx6OVVxNE9MQS1heGZOWW15MER5Y2lqb1FQZzdkcWtFU0pCQjdXbVFEdjJfLWNWYS1mOGl2UnJHMEFOeldmaWM4VlRWd1VoVEFURm9vcnVhVU10OVNtVDZMX0lhQUE1MXBmUEFvUFluS1JkakpIc0g5YUdQUmpGeWFUellVbzJDRVFkSVpNazBhVzhXOXpwd3JpRkdRdnpBUDhfY0FHdlBLOUU3Z2dMRGdNSXM3NWV1WUEycWRZNWVlYUYwLTNER0pQTlF3emdPdi1NSUZWRjNrVmRRNmlDTl84VkRZOVNGdm1Fc3Z3TnczQ05PbEhKT2JrcXc5cUh3enlDR3haOWJYZFpfTDNURGt4SWJIcmFMY0NMcWprTHNoTUFrTDBNb19yVEZ5VEdZR05kY1VkUThUZDY5dHFpeDNqLUtPbndVWEJRa3JNMEtZTTV5dXdheUFEVEJuTnMwSE9TUW9IVUdNSi1lczVZSWhhWk03c0s4SXNIbzJkQ2M4RlpTR1NUZG84bmF4OGtrNWJaYzdZTWZYNlFrVWpTZzNZMmtYOU0ybnZVMTR4QVNrUlFTc2VuYnhBV1V4S05Ba3ZPRzFiM1NrSmI0ZVNvYXhhWmRoS2w2U3RTMEIwc3dWMTViQ0hUUlQwOFZVbXMyM3pYRGJjc05JVkNBRHVnSWJIVVp5Vk53dHptWmVMSVlzVVQxcGNoSVZNNVBZT21BYmVGa2RqWG83OWQwbS1MeGpvRlNUTWdwZ19XSFRIbVVYSDBvTll0eGZhZGFXWmhPY3h2NEc5Q09VNXBPalpxempqSUdSejRvdFpxT19HQ0poRzkxbzRRVi03S3VIWGFhdm1jRzhpZmVtWUxnczJzaER2cktrTmx3WThlajFvVU1ib2pwbWMyUURWRVFId05JWDVoU2hvYVVJVXJFTm1NMlJnUThZbkpFRGladXdkU1o2UmtpLUtNNmczSVFIZ01lYThvUVBUdk9SQWJiOTlfeTZoOEhsNkRKZ2oxLXNtNHNhSHhVR1NlNVpjai1rVWdYZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMi-gZBVV95cUxNVTljbk1Vdy1KSGJmbWdMOWhaRjhwZVlWdEg3SG9oLVFzME40OTczbTVOZEc5UGVJSVRWMlNubXpGTzJrLTJrVFI5QzUzc1JYOTIyRkQ0OVdKM1EzNXJ0RFZDQ3Awa0ktVDVYUWIwXzR2dEx6OVVxNE9MQS1heGZOWW15MER5Y2lqb1FQZzdkcWtFU0pCQjdXbVFEdjJfLWNWYS1mOGl2UnJHMEFOeldmaWM4VlRWd1VoVEFURm9vcnVhVU10OVNtVDZMX0lhQUE1MXBmUEFvUFluS1JkakpIc0g5YUdQUmpGeWFUellVbzJDRVFkSVpNazBhVzhXOXpwd3JpRkdRdnpBUDhfY0FHdlBLOUU3Z2dMRGdNSXM3NWV1WUEycWRZNWVlYUYwLTNER0pQTlF3emdPdi1NSUZWRjNrVmRRNmlDTl84VkRZOVNGdm1Fc3Z3TnczQ05PbEhKT2JrcXc5cUh3enlDR3haOWJYZFpfTDNURGt4SWJIcmFMY0NMcWprTHNoTUFrTDBNb19yVEZ5VEdZR05kY1VkUThUZDY5dHFpeDNqLUtPbndVWEJRa3JNMEtZTTV5dXdheUFEVEJuTnMwSE9TUW9IVUdNSi1lczVZSWhhWk03c0s4SXNIbzJkQ2M4RlpTR1NUZG84bmF4OGtrNWJaYzdZTWZYNlFrVWpTZzNZMmtYOU0ybnZVMTR4QVNrUlFTc2VuYnhBV1V4S05Ba3ZPRzFiM1NrSmI0ZVNvYXhhWmRoS2w2U3RTMEIwc3dWMTViQ0hUUlQwOFZVbXMyM3pYRGJjc05JVkNBRHVnSWJIVVp5Vk53dHptWmVMSVlzVVQxcGNoSVZNNVBZT21BYmVGa2RqWG83OWQwbS1MeGpvRlNUTWdwZ19XSFRIbVVYSDBvTll0eGZhZGFXWmhPY3h2NEc5Q09VNXBPalpxempqSUdSejRvdFpxT19HQ0poRzkxbzRRVi03S3VIWGFhdm1jRzhpZmVtWUxnczJzaER2cktrTmx3WThlajFvVU1ib2pwbWMyUURWRVFId05JWDVoU2hvYVVJVXJFTm1NMlJnUThZbkpFRGladXdkU1o2UmtpLUtNNmczSVFIZ01lYThvUVBUdk9SQWJiOTlfeTZoOEhsNkRKZ2oxLXNtNHNhSHhVR1NlNVpjai1rVWdYZw?oc=5)
+
+---
+
+### [하루 걸음 수 1000보 줄었다면…무릎 관절염 3개월 전부터 경고 신호](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
+
+---
+
+### [“하루 걸음 수 1,000보 줄었다면?”…무릎 관절염 가능성 70% 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
+
+---
+
+### [무릎골관절염 줄기세포 치료, 정부가 안전성·유효성 검증…인하대병원 점검](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aejNUQWxkRGROMW5HYnoyY3dHUFVLSDlWenM1bm1KV0RRc2hjd2c0ajFUelZrRVVEaG9iQUYzOFJMekJ1MmZGU2F5VkJtTlM4SkJ3UnZGclZJRE9lNUhJZFpITHJ1ektxdDd3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aejNUQWxkRGROMW5HYnoyY3dHUFVLSDlWenM1bm1KV0RRc2hjd2c0ajFUelZrRVVEaG9iQUYzOFJMekJ1MmZGU2F5VkJtTlM4SkJ3UnZGclZJRE9lNUhJZFpITHJ1ektxdDd3?oc=5)
+
+---
+
 ### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 
 2026-12-18 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
@@ -59,6 +99,26 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
+
+---
+
+### [연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Qc1RfSFZxY2VPQnVfRjdIU002TEF4ejJWbmotMzlfS3hDTnJTcHFOaWREUjhtUFlqcHdmTGlrVnZBalY4NUlUd215OWxzRVFjZXBZaEwwN0Q5SDkwZktmN3pPVUw5Rkp0NUw1Yg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Qc1RfSFZxY2VPQnVfRjdIU002TEF4ejJWbmotMzlfS3hDTnJTcHFOaWREUjhtUFlqcHdmTGlrVnZBalY4NUlUd215OWxzRVFjZXBZaEwwN0Q5SDkwZktmN3pPVUw5Rkp0NUw1Yg?oc=5)
+
+---
+
+### [무릎골관절염 줄기세포 임상연구 점검..."안전성·유효성 검증"](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZV0F5SDNlVTlKVU0xck9FeWxEUHp1RXU5OFVyUmdneW1DTGc5N0YtbDYtMHg4c3o2cURKaHBrNTZyNlNoLVNMRXRHd2oybEpzM1E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZV0F5SDNlVTlKVU0xck9FeWxEUHp1RXU5OFVyUmdneW1DTGc5N0YtbDYtMHg4c3o2cURKaHBrNTZyNlNoLVNMRXRHd2oybEpzM1E?oc=5)
 
 ---
 
@@ -479,66 +539,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
 
 출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
-
----
-
-### [무릎 관절염, 걸음걸이와 팔 흔들림까지 바꾼다...보행 기능 회복이 중요](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
-
-2026-12-10 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [글로벌경제신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
-
----
-
-### [한올 신약, 난치성 관절염 반응 확인…3상 설계가 고비](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
-
----
-
-### ["추워서 무릎 시큰한 줄 알았는데"…관절염 아닌 '이 질환'일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
-
----
-
-### [무릎 통증에 계단 오르내리기 힘들다면… 골관절염 신호일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">골관절염</span>
-
-<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
-
----
-
-### [[정형외과 수술 바로알기]무릎이 보내는 신호 ‘퇴행성 관절염’ 초기 확인 핵심](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
-2026-12-08 <span class="news-indication-tag">퇴행성 관절염</span>
-
-<span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
----
-
-### [빔젤릭스, 건선성 관절염·강직성 척추염 건강보험 급여 확대](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
-
-2026-12-03 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
 
 ---
 

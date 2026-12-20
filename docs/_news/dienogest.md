@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dienogest 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dienogest 관련 뉴스
@@ -56,7 +56,7 @@ last_modified_at: 2026-12-19
 
 ### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
 
-2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+2026-12-19 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">조기폐경</span>
 
 <span class="news-basis">연결 근거: “조기폐경” → 예측 적응증 ‘primary ovarian failure’ (L5)</span>
 

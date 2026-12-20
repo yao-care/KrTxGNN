@@ -522,6 +522,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [매년 겨울 찾아오는 무기력감…‘계절성 정동장애’일까? [Isseu Pick]](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PYk5iVW8wdGdNM2FoRy1Bck1UNVRXU1drTS1FbG03LUd5SnJrbmR4R1pmVTFndURwcWFDY0RXblYwZXZ5Q2ZaZU45YU9hRGpfNGpORw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PYk5iVW8wdGdNM2FoRy1Bck1UNVRXU1drTS1FbG03LUd5SnJrbmR4R1pmVTFndURwcWFDY0RXblYwZXZ5Q2ZaZU45YU9hRGpfNGpORw?oc=5)
+
+---
+
 ### [옴니씨앤에스, VR 우울장애 디지털 치료기기 과제로 한국전파진흥협회장상 수상](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
 
 2026-12-14 <span class="news-indication-tag">우울장애</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “우울장애” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
 
 출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
-
----
-
-### [빅파마, 환각제 기반 우울증 치료제 주목](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZnBGWWdkekNKVXJma1BHUUoxV1Bkb0I0QzNWVTIwQm1VbURzczEzZVlBbzB5MlRSTENDcFFTTDJBOFVvTUJDdXNEbnRXUzB3QnFDRk5zeG84QUdJSGl4SjRhVzZRVzNfTmNr?oc=5)
-
-2026-12-13 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZnBGWWdkekNKVXJma1BHUUoxV1Bkb0I0QzNWVTIwQm1VbURzczEzZVlBbzB5MlRSTENDcFFTTDJBOFVvTUJDdXNEbnRXUzB3QnFDRk5zeG84QUdJSGl4SjRhVzZRVzNfTmNr?oc=5)
 
 ---
 

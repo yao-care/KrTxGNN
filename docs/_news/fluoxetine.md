@@ -62,6 +62,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [14세 청소년, 광공포증·금단 증상으로 흡연 애원](https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xOEVJTUVSa3BKcHVXR2RPUlluMUZfUWFJcW1JRGdqYkVxbF9NM1RpOXJrQlp4cEJqQzFqNlpnUmF4a3dfYXJFVw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [씬짜오베트남](https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xOEVJTUVSa3BKcHVXR2RPUlluMUZfUWFJcW1JRGdqYkVxbF9NM1RpOXJrQlp4cEJqQzFqNlpnUmF4a3dfYXJFVw?oc=5)
+
+---
+
 ### [‘투투’ 출신 김지훈 사망…"우울증 인한 자살 추정"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">우울증</span>
@@ -222,6 +232,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [“낯익은 얼굴만 수두룩” 리치→송도현 올하트, 박지후 무대공포증 재등장(미트4)](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQ01zWk9BaEZzblM4YkQyNjRRVGljcDZlVExoWXpOTFhHZkhHQ19vSXBZQy1fMHE4Y1JORHZtQzZUNjJ2Nm5QX05zb0kwZlBTc29lNUNpV2sxdngzVmY5UFFTbVRVLTRu?oc=5)
+
+2026-12-17 <span class="news-indication-tag">수두</span> <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQ01zWk9BaEZzblM4YkQyNjRRVGljcDZlVExoWXpOTFhHZkhHQ19vSXBZQy1fMHE4Y1JORHZtQzZUNjJ2Nm5QX05zb0kwZlBTc29lNUNpV2sxdngzVmY5UFFTbVRVLTRu?oc=5)
+
+---
+
 ### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 
 2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
@@ -259,6 +279,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “depression” → 기존 적응증</span>
 
 출처: [TIKR.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1k3OFRpdG5jYk5FRjhNYTg1NkVYQ0xkVTNqcDliTldMMmxHekNGWGJGX1lUTU5TbU9qZjJndng2V0pPdk11aGcyWDhhbTFGRHZnT2pqak9rNzJVNlkxWV9QLTNOUE11Z253ZVJBc3p6eWM4MFMwWWZhTU1KQVZSTFhlMDlwRmhvNDRxX3BONWthOWF1Y0VPU0Q5dkpmZWVuVUNGOGtPaWtrd0ZxSmxoRHo3QUl2LXN1QXZiRzB2ZHVNSlU?oc=5)
+
+---
+
+### [‘파이널 테이블’ 안효섭, 홍화연 요리 공포증 치유 돕는다](https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYlZINXU1VUIwaEt4bVFaR3VLZFkxTVFISzRTTWVCdWduN3daMk1vWDdHYk84MUFoUUw2V2R3UWdCZlpHLVBOZXg2QWczbVNidHR4Y3NMWDlVazhLdHdITDBmWmVrdTZCZ0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYlZINXU1VUIwaEt4bVFaR3VLZFkxTVFISzRTTWVCdWduN3daMk1vWDdHYk84MUFoUUw2V2R3UWdCZlpHLVBOZXg2QWczbVNidHR4Y3NMWDlVazhLdHdITDBmWmVrdTZCZ0E?oc=5)
 
 ---
 
@@ -502,43 +532,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [옴니씨앤에스, VR 우울장애 디지털 치료기기 과제로 한국전파진흥협회장상 수상](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
+### [매년 겨울 찾아오는 무기력감…‘계절성 정동장애’일까? [Isseu Pick]](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PYk5iVW8wdGdNM2FoRy1Bck1UNVRXU1drTS1FbG03LUd5SnJrbmR4R1pmVTFndURwcWFDY0RXblYwZXZ5Q2ZaZU45YU9hRGpfNGpORw?oc=5)
 
-2026-12-14 <span class="news-indication-tag">우울장애</span>
-
-<span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
-
-출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
-
----
-
-### [빅파마, 환각제 기반 우울증 치료제 주목](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZnBGWWdkekNKVXJma1BHUUoxV1Bkb0I0QzNWVTIwQm1VbURzczEzZVlBbzB5MlRSTENDcFFTTDJBOFVvTUJDdXNEbnRXUzB3QnFDRk5zeG84QUdJSGl4SjRhVzZRVzNfTmNr?oc=5)
-
-2026-12-13 <span class="news-indication-tag">우울증</span>
+2026-12-14 <span class="news-indication-tag">우울증</span>
 
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZnBGWWdkekNKVXJma1BHUUoxV1Bkb0I0QzNWVTIwQm1VbURzczEzZVlBbzB5MlRSTENDcFFTTDJBOFVvTUJDdXNEbnRXUzB3QnFDRk5zeG84QUdJSGl4SjRhVzZRVzNfTmNr?oc=5)
-
----
-
-### [김우빈, 배우 생활 어떻게 했나 "주목 공포증 있어…촬영 중 보지 말아달라고" (혤's club)](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZTFRIaGk5Q3FhbF92RFg5c1NYbzVFYzlIc3NhQ3FMQlZkd2FuSUE1X0daVzhucVNnVEM2TmdaNC1jYWJJZEFSY01Ob1lzYmxpb0ZaNQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">공포증</span>
-
-<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
-
-출처: [엑스포츠뉴스](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZTFRIaGk5Q3FhbF92RFg5c1NYbzVFYzlIc3NhQ3FMQlZkd2FuSUE1X0daVzhucVNnVEM2TmdaNC1jYWJJZEFSY01Ob1lzYmxpb0ZaNQ?oc=5)
-
----
-
-### [건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">우울장애</span> <span class="news-indication-tag">건선</span>
-
-<span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
+출처: [매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PYk5iVW8wdGdNM2FoRy1Bck1UNVRXU1drTS1FbG03LUd5SnJrbmR4R1pmVTFndURwcWFDY0RXblYwZXZ5Q2ZaZU45YU9hRGpfNGpORw?oc=5)
 
 ---
 

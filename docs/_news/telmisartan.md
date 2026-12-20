@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Telmisartan 관련 뉴스는 무엇인가요?">
-<strong>Telmisartan</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Telmisartan</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,24 @@ last_modified_at: 2026-12-20
 <li>폐질환 및/또는 저산소증에 의한 폐고혈압 (pulmonary hypertension owing to lung disease and/or hypoxia)</li>
 <li>원인 불명확한 다인성 폐고혈압 (pulmonary hypertension with unclear multifactorial mechanism)</li>
 <li>악성 고혈압성 신질환 (malignant hypertensive renal disease)</li>
-<li>intracerebral hemorrhage</li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 뇌내출혈</span></li>
 <li>Braddock syndrome</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (42건)
+## 관련 뉴스 (43건)
+
+### [[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮아](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
+
+---
 
 ### [“당·나트륨만 줄이면 끝?”… 음료·과자 ‘색소’ 많이 먹으면 고혈압 위험 39% 높았다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTXJZZVZieFotT3AxbFlnd1JEdElTVm1GVjJjZnItZ1VxRHppX3QwTTZ1cjN0eFFyRzZkUm9PX3QxTlBCdDJWUktodmRmU1k?oc=5)
 
@@ -53,6 +63,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### ["배변할 때 힘 주다가 심장에 무리"... 변비 있으면 심부전 위험 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTE1McWpHak5BUHhoVUFxWnl6X0d0cmhob0twNTZyNkItMWdINFMyNjBMQUtLMWp2RnZQV0EtQWE3SmsweF9mVk1JM1k4b3B0WmRoS3FaUTc5VFF4MVFKb2sxMU5FcFlqZkVuLWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">뇌내출혈</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “뇌내출혈” → 예측 적응증 ‘intracerebral hemorrhage’ (L5)</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1McWpHak5BUHhoVUFxWnl6X0d0cmhob0twNTZyNkItMWdINFMyNjBMQUtLMWp2RnZQV0EtQWE3SmsweF9mVk1JM1k4b3B0WmRoS3FaUTc5VFF4MVFKb2sxMU5FcFlqZkVuLWc?oc=5)
+
+---
+
 ### [“혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나타난 놀라운 변화 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
@@ -60,16 +80,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
-
----
-
-### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
 
 ---
 
@@ -135,9 +145,9 @@ last_modified_at: 2026-12-20
 
 ### [뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
 
-2026-12-17 <span class="news-indication-tag">혈압</span>
+2026-12-17 <span class="news-indication-tag">고혈압</span>
 
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
 

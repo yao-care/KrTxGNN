@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Streptokinase 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Streptokinase 관련 뉴스
@@ -46,16 +46,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
-
----
-
-### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
 
 ---
 
@@ -536,6 +526,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “혈전증” → 기존 적응증</span>
 
 출처: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
+
+---
+
+### [GSK, ‘싱그릭스’ 심근경색·뇌졸중 예방효과 검증 착수](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DOWRaV05JVGRkV3BvX21wdHVuWHBSMURVOVkwN0puZTNfOUkxVDJEWjh2YXBSbXQ1QVFLQzd0dnpjMXU1VnJ4ZVhqTDVYMW1qLWlTdjdkVk1iUjktRVhhaFFFWGRtc2ZXTnNiXw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DOWRaV05JVGRkV3BvX21wdHVuWHBSMURVOVkwN0puZTNfOUkxVDJEWjh2YXBSbXQ1QVFLQzd0dnpjMXU1VnJ4ZVhqTDVYMW1qLWlTdjdkVk1iUjktRVhhaFFFWGRtc2ZXTnNiXw?oc=5)
 
 ---
 

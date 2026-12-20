@@ -34,6 +34,22 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
+
+2026-12-20
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
+
+---
+
+### [알츠하이머 항암제 세라마이드, 뇌세포 청소 되살려 동물 기억 개선](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Y3dfRnh2NzIxU29VWHhnOThLaGVWUU9EeEc3ZGdPQkVINWp0Tm1qVmRpc3BPcFJVYzhNcVFjNS0xZjluUXFkMXpWYjBsWnVjNUdmVGR1SEYyal9FNW05a2d2NnVzWkk?oc=5)
+
+2026-12-20
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Y3dfRnh2NzIxU29VWHhnOThLaGVWUU9EeEc3ZGdPQkVINWp0Tm1qVmRpc3BPcFJVYzhNcVFjNS0xZjluUXFkMXpWYjBsWnVjNUdmVGR1SEYyal9FNW05a2d2NnVzWkk?oc=5)
+
+---
+
 ### [“목소리만 들어도 뇌 나이가 보인다?”… 2,928명 분석한 ‘말투 시계’의 반전](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FZnZ2a0U1b0p5TExGZVVFN3ItaUt4dWpVeTk3dGdSWlhwRmtkNzgtVElJM3lLWmxlemlaTlZyTXRYZ0FwMmZzT2diR2dMR0k?oc=5)
 
 2026-12-20
@@ -415,22 +431,6 @@ last_modified_at: 2026-12-20
 2026-12-10
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBxZHNOSm00bU15SGhNOVlGVHhKMU5uQ0tSUXpNQkE0am85U21Qd3BUOUZvcE5mUEtyMGE1X3hCa2hQVi1ESGUwSEtGTVh2SktNR0VmbENaSjVvX0h5UVY4aTJQTUc5dkdEaW5MMFNldGZDOUNhUUQzNllPNDBndU0?oc=5)
-
----
-
-### [하루 2분, 짧고 강하게… 치매 위험 낮춘 ‘계단 오르기’](https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSS1kWmhzdE1MNlJfWmk5ck53ZDRwZE51OEszVFVjb3czQmdoUW9SWHY3ZHJnYjhyeUpERU9GQnIyb2RSWTBhYUZoMzBNbkdxc2pNR1NZTmlaWVB1Zk5NbDlOUTlyRmh5RFFQOERjMlg3VlM5YjB6UWxkR3lDZmc?oc=5)
-
-2026-12-10
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSS1kWmhzdE1MNlJfWmk5ck53ZDRwZE51OEszVFVjb3czQmdoUW9SWHY3ZHJnYjhyeUpERU9GQnIyb2RSWTBhYUZoMzBNbkdxc2pNR1NZTmlaWVB1Zk5NbDlOUTlyRmh5RFFQOERjMlg3VlM5YjB6UWxkR3lDZmc?oc=5)
-
----
-
-### [“안경 도수 바꿔도 잘 안 보인다”… 치매 신호라고?](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTmRkcy1vWnJndTJWd1hpcWxyNWpPOGNNY09KbklNYW5CRHBmaV92bnVTa1pmaXNZRDBuM0pSTTJZUk1IQ3hkM3ZTU2NveG1OVDkzWkZCMnlxX3l1a1BVN0tCSkRjLS1SM2ZfZ0lfa3lQN0xiSzdZT3lBUU84RHM?oc=5)
-
-2026-12-10
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTmRkcy1vWnJndTJWd1hpcWxyNWpPOGNNY09KbklNYW5CRHBmaV92bnVTa1pmaXNZRDBuM0pSTTJZUk1IQ3hkM3ZTU2NveG1OVDkzWkZCMnlxX3l1a1BVN0tCSkRjLS1SM2ZfZ0lfa3lQN0xiSzdZT3lBUU84RHM?oc=5)
 
 ---
 

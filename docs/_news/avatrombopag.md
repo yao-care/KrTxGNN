@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Avatrombopag 관련 뉴스는 무엇인가요?">
-<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (28건)
 
 ### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWnZ1cG16V01tQWNvQ2dhSUZ3WUFCLVJoUS1rdS1UVmVHeEdwT3lJbzFuMVVFUXdWdDlWVE5scnhCNGlMcW5wOTZhV2RyVzktUTRyVi05RmZpYk5JMzE0a1ZvZGk0cWM?oc=5)
+
+---
+
+### [[보도참고] 식약처, 근위축성 측삭경화증 치료 희귀의약품 허가](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">근위축성 측삭경화증</span>
+
+<span class="news-basis">연결 근거: “근위축성 측삭경화증” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
 
 ---
 

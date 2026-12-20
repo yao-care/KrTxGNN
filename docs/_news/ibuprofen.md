@@ -51,6 +51,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [[ET특징주] “골관절염 치료제 추가 3상 준비”… 코오롱, 티슈진에 1000억 쏟는다](https://news.google.com/rss/articles/CBMi-gZBVV95cUxNVTljbk1Vdy1KSGJmbWdMOWhaRjhwZVlWdEg3SG9oLVFzME40OTczbTVOZEc5UGVJSVRWMlNubXpGTzJrLTJrVFI5QzUzc1JYOTIyRkQ0OVdKM1EzNXJ0RFZDQ3Awa0ktVDVYUWIwXzR2dEx6OVVxNE9MQS1heGZOWW15MER5Y2lqb1FQZzdkcWtFU0pCQjdXbVFEdjJfLWNWYS1mOGl2UnJHMEFOeldmaWM4VlRWd1VoVEFURm9vcnVhVU10OVNtVDZMX0lhQUE1MXBmUEFvUFluS1JkakpIc0g5YUdQUmpGeWFUellVbzJDRVFkSVpNazBhVzhXOXpwd3JpRkdRdnpBUDhfY0FHdlBLOUU3Z2dMRGdNSXM3NWV1WUEycWRZNWVlYUYwLTNER0pQTlF3emdPdi1NSUZWRjNrVmRRNmlDTl84VkRZOVNGdm1Fc3Z3TnczQ05PbEhKT2JrcXc5cUh3enlDR3haOWJYZFpfTDNURGt4SWJIcmFMY0NMcWprTHNoTUFrTDBNb19yVEZ5VEdZR05kY1VkUThUZDY5dHFpeDNqLUtPbndVWEJRa3JNMEtZTTV5dXdheUFEVEJuTnMwSE9TUW9IVUdNSi1lczVZSWhhWk03c0s4SXNIbzJkQ2M4RlpTR1NUZG84bmF4OGtrNWJaYzdZTWZYNlFrVWpTZzNZMmtYOU0ybnZVMTR4QVNrUlFTc2VuYnhBV1V4S05Ba3ZPRzFiM1NrSmI0ZVNvYXhhWmRoS2w2U3RTMEIwc3dWMTViQ0hUUlQwOFZVbXMyM3pYRGJjc05JVkNBRHVnSWJIVVp5Vk53dHptWmVMSVlzVVQxcGNoSVZNNVBZT21BYmVGa2RqWG83OWQwbS1MeGpvRlNUTWdwZ19XSFRIbVVYSDBvTll0eGZhZGFXWmhPY3h2NEc5Q09VNXBPalpxempqSUdSejRvdFpxT19HQ0poRzkxbzRRVi03S3VIWGFhdm1jRzhpZmVtWUxnczJzaER2cktrTmx3WThlajFvVU1ib2pwbWMyUURWRVFId05JWDVoU2hvYVVJVXJFTm1NMlJnUThZbkpFRGladXdkU1o2UmtpLUtNNmczSVFIZ01lYThvUVBUdk9SQWJiOTlfeTZoOEhsNkRKZ2oxLXNtNHNhSHhVR1NlNVpjai1rVWdYZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMi-gZBVV95cUxNVTljbk1Vdy1KSGJmbWdMOWhaRjhwZVlWdEg3SG9oLVFzME40OTczbTVOZEc5UGVJSVRWMlNubXpGTzJrLTJrVFI5QzUzc1JYOTIyRkQ0OVdKM1EzNXJ0RFZDQ3Awa0ktVDVYUWIwXzR2dEx6OVVxNE9MQS1heGZOWW15MER5Y2lqb1FQZzdkcWtFU0pCQjdXbVFEdjJfLWNWYS1mOGl2UnJHMEFOeldmaWM4VlRWd1VoVEFURm9vcnVhVU10OVNtVDZMX0lhQUE1MXBmUEFvUFluS1JkakpIc0g5YUdQUmpGeWFUellVbzJDRVFkSVpNazBhVzhXOXpwd3JpRkdRdnpBUDhfY0FHdlBLOUU3Z2dMRGdNSXM3NWV1WUEycWRZNWVlYUYwLTNER0pQTlF3emdPdi1NSUZWRjNrVmRRNmlDTl84VkRZOVNGdm1Fc3Z3TnczQ05PbEhKT2JrcXc5cUh3enlDR3haOWJYZFpfTDNURGt4SWJIcmFMY0NMcWprTHNoTUFrTDBNb19yVEZ5VEdZR05kY1VkUThUZDY5dHFpeDNqLUtPbndVWEJRa3JNMEtZTTV5dXdheUFEVEJuTnMwSE9TUW9IVUdNSi1lczVZSWhhWk03c0s4SXNIbzJkQ2M4RlpTR1NUZG84bmF4OGtrNWJaYzdZTWZYNlFrVWpTZzNZMmtYOU0ybnZVMTR4QVNrUlFTc2VuYnhBV1V4S05Ba3ZPRzFiM1NrSmI0ZVNvYXhhWmRoS2w2U3RTMEIwc3dWMTViQ0hUUlQwOFZVbXMyM3pYRGJjc05JVkNBRHVnSWJIVVp5Vk53dHptWmVMSVlzVVQxcGNoSVZNNVBZT21BYmVGa2RqWG83OWQwbS1MeGpvRlNUTWdwZ19XSFRIbVVYSDBvTll0eGZhZGFXWmhPY3h2NEc5Q09VNXBPalpxempqSUdSejRvdFpxT19HQ0poRzkxbzRRVi03S3VIWGFhdm1jRzhpZmVtWUxnczJzaER2cktrTmx3WThlajFvVU1ib2pwbWMyUURWRVFId05JWDVoU2hvYVVJVXJFTm1NMlJnUThZbkpFRGladXdkU1o2UmtpLUtNNmczSVFIZ01lYThvUVBUdk9SQWJiOTlfeTZoOEhsNkRKZ2oxLXNtNHNhSHhVR1NlNVpjai1rVWdYZw?oc=5)
+
+---
+
 ### [리센느 원이, 12월 19일 팬사인회 불참…감기·발열 증세로 휴식 권고](https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMmhwWjJhTnlSY3FGQnVLQ0RoVVg2c0F3X2dtOEYwWVdnUWZSai1KbUIyWlJMN0RIdXFxeFJ2cVprSDkzT0MxWnNyUU1GSnFkNFZITVVpLWsyNEhlYXpJcjJTelFoRTlmUGxfOEYyLTZRX2Fm?oc=5)
 
 2026-12-19 <span class="news-indication-tag">감기</span>
@@ -131,6 +141,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [하루 걸음 수 1000보 줄었다면…무릎 관절염 3개월 전부터 경고 신호](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
+
+---
+
 ### [감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5)
 
 2026-12-19 <span class="news-indication-tag">감기</span>
@@ -138,6 +158,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5)
+
+---
+
+### [“하루 걸음 수 1,000보 줄었다면?”…무릎 관절염 가능성 70% 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
 
 ---
 
@@ -191,6 +221,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [무릎골관절염 줄기세포 치료, 정부가 안전성·유효성 검증…인하대병원 점검](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aejNUQWxkRGROMW5HYnoyY3dHUFVLSDlWenM1bm1KV0RRc2hjd2c0ajFUelZrRVVEaG9iQUYzOFJMekJ1MmZGU2F5VkJtTlM4SkJ3UnZGclZJRE9lNUhJZFpITHJ1ektxdDd3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aejNUQWxkRGROMW5HYnoyY3dHUFVLSDlWenM1bm1KV0RRc2hjd2c0ajFUelZrRVVEaG9iQUYzOFJMekJ1MmZGU2F5VkJtTlM4SkJ3UnZGclZJRE9lNUhJZFpITHJ1ektxdDd3?oc=5)
+
+---
+
 ### [암 치료 마친 뒤 건강관리…고용량 비타민C 정맥주사 고려 시 확인할 사항은?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5)
 
 2026-12-18 <span class="news-indication-tag">암</span> <span class="news-indication-tag">감기</span>
@@ -208,6 +248,26 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
+
+---
+
+### [연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Qc1RfSFZxY2VPQnVfRjdIU002TEF4ejJWbmotMzlfS3hDTnJTcHFOaWREUjhtUFlqcHdmTGlrVnZBalY4NUlUd215OWxzRVFjZXBZaEwwN0Q5SDkwZktmN3pPVUw5Rkp0NUw1Yg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Qc1RfSFZxY2VPQnVfRjdIU002TEF4ejJWbmotMzlfS3hDTnJTcHFOaWREUjhtUFlqcHdmTGlrVnZBalY4NUlUd215OWxzRVFjZXBZaEwwN0Q5SDkwZktmN3pPVUw5Rkp0NUw1Yg?oc=5)
+
+---
+
+### [무릎골관절염 줄기세포 임상연구 점검..."안전성·유효성 검증"](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZV0F5SDNlVTlKVU0xck9FeWxEUHp1RXU5OFVyUmdneW1DTGc5N0YtbDYtMHg4c3o2cURKaHBrNTZyNlNoLVNMRXRHd2oybEpzM1E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZV0F5SDNlVTlKVU0xck9FeWxEUHp1RXU5OFVyUmdneW1DTGc5N0YtbDYtMHg4c3o2cURKaHBrNTZyNlNoLVNMRXRHd2oybEpzM1E?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5)
-
----
-
-### [CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1scEVOQVA3TGhIZWxzMlFETGFUSjR2LTFhX21tbzJVcjE0T04xaUloUnVRbFE4V0d1Sldna1FsSlAyZW1pOWxCc0NidmVVaHppVmdTaWdQQWloakNNY3Zjb2FIWUE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1scEVOQVA3TGhIZWxzMlFETGFUSjR2LTFhX21tbzJVcjE0T04xaUloUnVRbFE4V0d1Sldna1FsSlAyZW1pOWxCc0NidmVVaHppVmdTaWdQQWloakNNY3Zjb2FIWUE?oc=5)
-
----
-
-### [CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzlUVVllbmhQemdicEZnQnZqUC1LV1lCY2d2bHp0Ukx0SUtkczBxYlg0UXJtS0FYckNpQlpocGt5WGRCRGpJekJ1VXpId18tOF90a0xuWHdWSkxvc1RV?oc=5)
-
-2026-12-05 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [라디오코리아](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzlUVVllbmhQemdicEZnQnZqUC1LV1lCY2d2bHp0Ukx0SUtkczBxYlg0UXJtS0FYckNpQlpocGt5WGRCRGpJekJ1VXpId18tOF90a0xuWHdWSkxvc1RV?oc=5)
-
----
-
-### [소아 리노바이러스 검출 절반, 15개 유형에 집중…감기 백신 연구 단서](https://news.google.com/rss/articles/CBMibEFVX3lxTE00QUZwUmQ0SVo2RmhnUFVXc0U1V19jZkVUcl9mcDJadUFKcDMzUWpTRUdnazZ3RGU2UG9iSjhBdUFCam94Rm5sbjVBNnc5V1RlWWl5MXFGVkVKQVFJMlNrdkhWSjZROW5aNGg3dw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE00QUZwUmQ0SVo2RmhnUFVXc0U1V19jZkVUcl9mcDJadUFKcDMzUWpTRUdnazZ3RGU2UG9iSjhBdUFCam94Rm5sbjVBNnc5V1RlWWl5MXFGVkVKQVFJMlNrdkhWSjZROW5aNGg3dw?oc=5)
-
----
-
-### [[헬스&라이프] “부모에겐 감기, 아이에겐 폐렴”…겨울철 RSV 감염 주의보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdGNwaDFScjJDdl9Xa3B1dk42WGtqZnB2aGZqRFo5aFBnNWdmWU9lSks0Tl9fUUdmUXhvZlJXRUJZNEh3YWtQS2VxV1VDWlNGckY4eUNUTVdwM1lIYU9UZEVrVVc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [디지털데일리](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdGNwaDFScjJDdl9Xa3B1dk42WGtqZnB2aGZqRFo5aFBnNWdmWU9lSks0Tl9fUUdmUXhvZlJXRUJZNEh3YWtQS2VxV1VDWlNGckY4eUNUTVdwM1lIYU9UZEVrVVc?oc=5)
-
----
-
-### [키보드로 더 착착 감기는 태그 전투, '아스트라에 오라티오'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQ1RVZEdUZmJwZWY2NWJGd1BCNUtyNGlFckR6S3pacDB4RERmT19VMVVRS1JweXNYTXl1cUlYU0ZrTXNuRGJhSUpZOGU0MkNkVGJwdU1kTTg2TUtwanc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [인벤](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQ1RVZEdUZmJwZWY2NWJGd1BCNUtyNGlFckR6S3pacDB4RERmT19VMVVRS1JweXNYTXl1cUlYU0ZrTXNuRGJhSUpZOGU0MkNkVGJwdU1kTTg2TUtwanc?oc=5)
-
----
-
-### [DXMON社区帖子 - 감기조심🤧😇 - HEE](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4YURwYkNHTGpTM3N0cjRldEFqNTU1YXRtaV9TZVo4VEJ4V0gwRG43VHhhLUdtRnBraklvRHBvQXRfM1JlQ2ZaVk95RmpqdVhPRGNrOFdzTVE5V0s0NkF2NUNn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [Weverse](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4YURwYkNHTGpTM3N0cjRldEFqNTU1YXRtaV9TZVo4VEJ4V0gwRG43VHhhLUdtRnBraklvRHBvQXRfM1JlQ2ZaVk95RmpqdVhPRGNrOFdzTVE5V0s0NkF2NUNn?oc=5)
 
 ---
 

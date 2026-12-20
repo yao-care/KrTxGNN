@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Erdafitinib 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Erdafitinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Erdafitinib 관련 뉴스는 무엇인가요?">
-<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (17건)
 
 ### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
+
+---
+
+### [[보도참고] 식약처, 근위축성 측삭경화증 치료 희귀의약품 허가](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">근위축성 측삭경화증</span>
+
+<span class="news-basis">연결 근거: “근위축성 측삭경화증” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
 
 ---
 

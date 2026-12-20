@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flunitrazepam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Flunitrazepam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Flunitrazepam 관련 뉴스는 무엇인가요?">
-<strong>Flunitrazepam</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Flunitrazepam</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (36건)
+## 관련 뉴스 (38건)
+
+### [[성주원의 건강산책] 공황장애, 몸과 마음을 함께 살펴야](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcU5GUGwzQUNPdU0zZTJLLUtCbEkwZzh3MmpnOGRUaV9PNFY1bUVYVWZsekJ1dXZtaERvMHJtMEt5WDNjcjlub3o4bUpGTDltc21EMUZIeXlRa1ZvWWZKVU15dE5Udw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [울산제일일보](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcU5GUGwzQUNPdU0zZTJLLUtCbEkwZzh3MmpnOGRUaV9PNFY1bUVYVWZsekJ1dXZtaERvMHJtMEt5WDNjcjlub3o4bUpGTDltc21EMUZIeXlRa1ZvWWZKVU15dE5Udw?oc=5)
+
+---
+
+### [연예인과 결혼 안 한다던 솔비 “공황장애 겪다 ♥이규한 만나 안정적” 눈물(전참시)[어제TV]](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TR0Y1dkcwdzl3b2dDMThvbmNvUGdNYUVxcEhCNTVBc0ZHVnFMTnJ1T3M0RlBMa1J5WWFXdUpoYk1qX1pLalhwdGN4MDdJZmdNZGNCUVNpLTJFcGJXNWJ1R29mZlAzTTQxU1hCZ0hoSVo5Y0ttWFBmbUljaw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TR0Y1dkcwdzl3b2dDMThvbmNvUGdNYUVxcEhCNTVBc0ZHVnFMTnJ1T3M0RlBMa1J5WWFXdUpoYk1qX1pLalhwdGN4MDdJZmdNZGNCUVNpLTJFcGJXNWJ1R29mZlAzTTQxU1hCZ0hoSVo5Y0ttWFBmbUljaw?oc=5)
+
+---
 
 ### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 41건, 관련 의약품 2개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 42건, 관련 의약품 2개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 관련 의약품은 2개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (41건)
+## 관련 뉴스 (42건)
+
+### [혈액암 환자들이 질병을 발견하는 데 도움이 된 증상에 대해 이야기합니다.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS21KSW9EVmQxakM0RjBXY25hQ1VmdnJNSnpwQ3NhYmt1Q1RWSXdhQXVjZ3BFR2VLYmZ6NlNMSGlZdVFlenZDQ2RHUjdvcmhOOWh6cUFISnp2WkVwU0x6YmdpRzBJRTQwbzJ1Q1pKbEoxeUVZcXJzc2pYaGZRSlo3aWxaXzRSdHhtc1NhRlV0QUdkV1E?oc=5)
+
+2026-12-20
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS21KSW9EVmQxakM0RjBXY25hQ1VmdnJNSnpwQ3NhYmt1Q1RWSXdhQXVjZ3BFR2VLYmZ6NlNMSGlZdVFlenZDQ2RHUjdvcmhOOWh6cUFISnp2WkVwU0x6YmdpRzBJRTQwbzJ1Q1pKbEoxeUVZcXJzc2pYaGZRSlo3aWxaXzRSdHhtc1NhRlV0QUdkV1E?oc=5)
+
+---
 
 ### [발달로 인한 관절통인 줄 알았는데, 검진 결과 혈액암 진단](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEctbmNLZDk5TkJlaGVEWjd2QWRDbnpxN3h6UVkzeWdWUHFOeXk3T01zRktBTGo0TEZ1VDlaZ05XdXBuREVMR3pDVXBvOEc3ZzkyUDNyY2E0dXBfNE1yNDBYY2xNcWNNRFRPQ25OaEx0TUVCU2NHd3hKTXVhYVY5c3VvZEc5bFhDOWJmOFhkd08yWVJzS1d0VXhaUDNTQlVPRUlNQVBfbDg3Yk11ZHBfMQ?oc=5)
 

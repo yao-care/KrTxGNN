@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cabozantinib 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Cabozantinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Cabozantinib 관련 뉴스는 무엇인가요?">
-<strong>Cabozantinib</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Cabozantinib</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [[보도참고] 식약처, 근위축성 측삭경화증 치료 희귀의약품 허가](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">근위축성 측삭경화증</span>
+
+<span class="news-basis">연결 근거: “근위축성 측삭경화증” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
+
+---
 
 ### [[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스"
+title: "근위축성 측삭경화증 (amyotrophic lateral sclerosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "루게릭병 (amyotrophic lateral sclerosis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 7개."
+description: "근위축성 측삭경화증 (amyotrophic lateral sclerosis) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 7개."
 permalink: /news/amyotrophic-lateral-sclerosis/
 last_modified_at: 2026-12-20
 ---
 
-# 루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스
+# 근위축성 측삭경화증 (amyotrophic lateral sclerosis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스는 무엇인가요?">
-<strong>루게릭병 (amyotrophic lateral sclerosis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 7개입니다.
+<p class="key-answer" data-question="근위축성 측삭경화증 (amyotrophic lateral sclerosis) 관련 뉴스는 무엇인가요?">
+<strong>근위축성 측삭경화증 (amyotrophic lateral sclerosis)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘루게릭병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘근위축성 측삭경화증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [[보도참고] 식약처, 근위축성 측삭경화증 치료 희귀의약품 허가](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
+
+2026-12-18
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
+
+---
 
 ### [[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ebastine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Ebastine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Ebastine 관련 뉴스는 무엇인가요?">
-<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (25건)
+
+### [[DH times/AI]“AI로 불필요한 침습적 심장검사를 줄일 수 있을까”…관상동맥질환 진단의 경제성 주목](https://news.google.com/rss/articles/CBMiakFVX3lxTE9KLUVlRWhmRk9mcHNlQjdmSnZKRlNfakQ5VFJyZV92SGhLdEl3MzhDZlFTVjlIZVZDZTVyWkFlS3Z2YWJpXzBQUkNvNXFVQ2xmZElWN0lsSWNiWDhoTVB4Z0xFM0Z3NXg4VkE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">관상동맥질환</span>
+
+<span class="news-basis">연결 근거: “관상동맥질환” → 예측 적응증 ‘관상동맥질환 (coronary artery disease)’ (L5)</span>
+
+출처: [https://www.dhtimes.co.kr/](https://news.google.com/rss/articles/CBMiakFVX3lxTE9KLUVlRWhmRk9mcHNlQjdmSnZKRlNfakQ5VFJyZV92SGhLdEl3MzhDZlFTVjlIZVZDZTVyWkFlS3Z2YWJpXzBQUkNvNXFVQ2xmZElWN0lsSWNiWDhoTVB4Z0xFM0Z3NXg4VkE?oc=5)
+
+---
 
 ### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
 

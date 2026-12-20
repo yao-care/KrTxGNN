@@ -3,9 +3,9 @@ layout: default
 title: "관상동맥질환 (coronary artery disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관상동맥질환 (coronary artery disease) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 3개."
+description: "관상동맥질환 (coronary artery disease) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 3개."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # 관상동맥질환 (coronary artery disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="관상동맥질환 (coronary artery disease) 관련 뉴스는 무엇인가요?">
-<strong>관상동맥질환 (coronary artery disease)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 3개입니다.
+<strong>관상동맥질환 (coronary artery disease)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [[DH times/AI]“AI로 불필요한 침습적 심장검사를 줄일 수 있을까”…관상동맥질환 진단의 경제성 주목](https://news.google.com/rss/articles/CBMiakFVX3lxTE9KLUVlRWhmRk9mcHNlQjdmSnZKRlNfakQ5VFJyZV92SGhLdEl3MzhDZlFTVjlIZVZDZTVyWkFlS3Z2YWJpXzBQUkNvNXFVQ2xmZElWN0lsSWNiWDhoTVB4Z0xFM0Z3NXg4VkE?oc=5)
+
+2026-12-18
+
+출처: [https://www.dhtimes.co.kr/](https://news.google.com/rss/articles/CBMiakFVX3lxTE9KLUVlRWhmRk9mcHNlQjdmSnZKRlNfakQ5VFJyZV92SGhLdEl3MzhDZlFTVjlIZVZDZTVyWkFlS3Z2YWJpXzBQUkNvNXFVQ2xmZElWN0lsSWNiWDhoTVB4Z0xFM0Z3NXg4VkE?oc=5)
+
+---
 
 ### [복잡한 관상동맥질환, 우회술 장기 이점은 심근경색·재시술 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVm44NGdpeC1CVzVEeDlvcXFhckxOWTEwblhGazliQlNndDJjeHBxaXBFVzlya2xMRlZuZTNMY0QzeFRQdE91NDJFTldNTTdBNHM4ZlNkQTVHcWlxVWpQMEJFLUpIZk5GRWw2NQ?oc=5)
 

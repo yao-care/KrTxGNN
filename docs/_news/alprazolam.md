@@ -36,6 +36,16 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [[성주원의 건강산책] 공황장애, 몸과 마음을 함께 살펴야](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcU5GUGwzQUNPdU0zZTJLLUtCbEkwZzh3MmpnOGRUaV9PNFY1bUVYVWZsekJ1dXZtaERvMHJtMEt5WDNjcjlub3o4bUpGTDltc21EMUZIeXlRa1ZvWWZKVU15dE5Udw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 기존 적응증</span>
+
+출처: [울산제일일보](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcU5GUGwzQUNPdU0zZTJLLUtCbEkwZzh3MmpnOGRUaV9PNFY1bUVYVWZsekJ1dXZtaERvMHJtMEt5WDNjcjlub3o4bUpGTDltc21EMUZIeXlRa1ZvWWZKVU15dE5Udw?oc=5)
+
+---
+
 ### [우울증 근로자 병가 승인 제각각…울산시 산하기관 형평성 논란 - 울산매일 - 울산최초, 최고의 조간신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RS1B3dEtYal9LMHBUbjJlTFhjQlpjc0d4WjNTRG5IX1NGV3lNRjR0SWczaUN2QmZCTWZ1S2o5bDViZVYxWEJTb0VmaWRYbXJDb2pVZzVvbThaOVNpQ2J4OEVKQVFYSU43WVHSAW5BVV95cUxQWnpYdC1lU0VLYm9CbDJLejNaNm5udFNEcWlzVkxWbi12VVBRN3dSQ1NBTGpYYnNySmRRNy01NVl1NnBUN3Q2R3hma3YxNm4wYmJ6cjEtMm5fMHZWYnhTQ3laWHhRXzdNMUZ4S0tlQQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">우울증</span>
@@ -73,6 +83,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE02VlJKVUhURm96VDFBeXcyeldoeklkYXJfN25IbWh0QnR1eXBFSk9vNkJjQXFKTjdMQU5Xc0JUUDFIM1g4cGJfdE53d1NqNEQxYkdSY2dXZmZkNlFZMy0xR0R0OG1hX0lpYlRxZHdybUNwX1A1M1HSAWZBVV95cUxPbV9MSGlpWHpvRjcwN2s0R201ZE1yUTZ0RUEzNFNkTFNLdXlVZGxCYXR6TDdmZFFYaThRY29haURCT2x2ckpwcWsteTF4dS01SnB2WUhCMU9fcEVkUmdsbjNWY3Fscmc?oc=5)
+
+---
+
+### [연예인과 결혼 안 한다던 솔비 “공황장애 겪다 ♥이규한 만나 안정적” 눈물(전참시)[어제TV]](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TR0Y1dkcwdzl3b2dDMThvbmNvUGdNYUVxcEhCNTVBc0ZHVnFMTnJ1T3M0RlBMa1J5WWFXdUpoYk1qX1pLalhwdGN4MDdJZmdNZGNCUVNpLTJFcGJXNWJ1R29mZlAzTTQxU1hCZ0hoSVo5Y0ttWFBmbUljaw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 기존 적응증</span>
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TR0Y1dkcwdzl3b2dDMThvbmNvUGdNYUVxcEhCNTVBc0ZHVnFMTnJ1T3M0RlBMa1J5WWFXdUpoYk1qX1pLalhwdGN4MDdJZmdNZGNCUVNpLTJFcGJXNWJ1R29mZlAzTTQxU1hCZ0hoSVo5Y0ttWFBmbUljaw?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
-
----
-
-### [육중완 "7년간 공황장애로 잠적…김광규·윤택, 술 사준다고 매일 불러내 '은인'"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VnZVUG9STEFEQ1lfTUdRYnJWSndJazNfNnVYWXNEQk9hVjIwLTRJRl9MdHIxOEdZQWdRSGllejM3X2VseVNBUTFvNUhHdk1KRE1mbERKUFVRZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 기존 적응증</span>
-
-출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VnZVUG9STEFEQ1lfTUdRYnJWSndJazNfNnVYWXNEQk9hVjIwLTRJRl9MdHIxOEdZQWdRSGllejM3X2VseVNBUTFvNUhHdk1KRE1mbERKUFVRZw?oc=5)
-
----
-
-### [육중완, 무급 노동→공황장애로 힘겨웠던 7년…”김광규·윤택이 끝까지 붙잡아” (‘말자쇼’)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kSGV3b2VhUWRFemE0TUl1WGlQNC1pcElHZFlWaGRSS1BJeEQyQ1ZuMnl6VlI4cnRQUVlRaXI4QWhqdTJCLTZMUHJzQmE3ckZpUVB0ZWstbDVuTFBXdV9lTmZqVdIBaEFVX3lxTE5ISVZQdUZvMlEtdTNLdzYxakQtMWtYUERTRzlXR0N2UjJkYnQ0YlpPU0NwMEhWM05vbkQyVXRUQkpuU24wNzlVaHRud2ZaSXFhZzQ3QXh4Vnh3RFBiX25DWE90X244V2hE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 기존 적응증</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kSGV3b2VhUWRFemE0TUl1WGlQNC1pcElHZFlWaGRSS1BJeEQyQ1ZuMnl6VlI4cnRQUVlRaXI4QWhqdTJCLTZMUHJzQmE3ckZpUVB0ZWstbDVuTFBXdV9lTmZqVdIBaEFVX3lxTE5ISVZQdUZvMlEtdTNLdzYxakQtMWtYUERTRzlXR0N2UjJkYnQ0YlpPU0NwMEhWM05vbkQyVXRUQkpuU24wNzlVaHRud2ZaSXFhZzQ3QXh4Vnh3RFBiX25DWE90X244V2hE?oc=5)
 
 ---
 

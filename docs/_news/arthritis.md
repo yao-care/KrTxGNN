@@ -3,7 +3,7 @@ layout: default
 title: "류마티스 (arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "류마티스 (arthritis) 관련 건강 뉴스. 뉴스 19건, 관련 의약품 31개."
+description: "류마티스 (arthritis) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 31개."
 permalink: /news/arthritis/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="류마티스 (arthritis) 관련 뉴스는 무엇인가요?">
-<strong>류마티스 (arthritis)</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 관련 의약품은 31개입니다.
+<strong>류마티스 (arthritis)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 31개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -56,13 +56,29 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (21건)
 
 ### [대한류마티스학회, 1월 17일 연수강좌…8일까지 사전등록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV2cxdkYwOGU4N2RHVkVQdXRLMXZOTnRYSk04OFphX3d0dXJFLWt1SUpmZDFIUTdVQlkxRENGZnN5cGFCLS1kQjBZR3NLdnktWVEtazZkbVRNOXRIaUFQT29pR2k?oc=5)
 
 2026-12-19
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV2cxdkYwOGU4N2RHVkVQdXRLMXZOTnRYSk04OFphX3d0dXJFLWt1SUpmZDFIUTdVQlkxRENGZnN5cGFCLS1kQjBZR3NLdnktWVEtazZkbVRNOXRIaUFQT29pR2k?oc=5)
+
+---
+
+### [하루 걸음 수 1000보 줄었다면…무릎 관절염 3개월 전부터 경고 신호](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
+
+2026-12-19
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
+
+---
+
+### [“하루 걸음 수 1,000보 줄었다면?”…무릎 관절염 가능성 70% 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
+
+2026-12-18
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
 
 ---
 

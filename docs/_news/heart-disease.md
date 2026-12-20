@@ -99,6 +99,14 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [창원파티마병원, 심혈관질환 치료 역량 강화](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLNFJGZ2ZHSmhfYmMtZG5kUFRYZ0FTNTU5VGRNektORjhVd0R6bk4zWjFHVWpWckVvbTdraG5MbkRQNlRuSGZ2MU9Ub1A3SHZKeTJMSWFxcXRrRzhxVWlzVkQ2OA?oc=5)
+
+2026-12-18
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLNFJGZ2ZHSmhfYmMtZG5kUFRYZ0FTNTU5VGRNektORjhVd0R6bk4zWjFHVWpWckVvbTdraG5MbkRQNlRuSGZ2MU9Ub1A3SHZKeTJMSWFxcXRrRzhxVWlzVkQ2OA?oc=5)
+
+---
+
 ### [[위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
 
 2026-12-17
@@ -424,14 +432,6 @@ last_modified_at: 2026-12-20
 2026-12-02
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZ0t1WTZheERTSm1TWnVoMEtzN2wwWUxYRTRHQWZqSm1xR0FvMTVhblZ5UW1pSUZqSzhpZndhRms2RlliREU4V3NhR3RXaGszUWZfSV9vZWE1aHRGZGQ0cmNaaEJ3US1zZEN6bWRTcmg3QWktdkl5WXpTcHFkS1k?oc=5)
-
----
-
-### [“30분 더 잘까, 움직일까?”… 사망 위험 낮추는 선택은](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVlVtUWF5eXVtLVExV3JwZ3NRZlVvV2dLSkhITFhwTVRPajlURndOV1Z5OVJyMDNvNGE0QnJWRVBxMnBUbFRrUS1BOWsyekxsQ2pUNHgyZ0FvUWY3V2VtVDVHMkxodFRoQmc?oc=5)
-
-2026-12-02
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVlVtUWF5eXVtLVExV3JwZ3NRZlVvV2dLSkhITFhwTVRPajlURndOV1Z5OVJyMDNvNGE0QnJWRVBxMnBUbFRrUS1BOWsyekxsQ2pUNHgyZ0FvUWY3V2VtVDVHMkxodFRoQmc?oc=5)
 
 ---
 

@@ -76,7 +76,7 @@ last_modified_at: 2026-12-20
 
 ### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
 
-2026-12-19 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
+2026-12-19 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">조기폐경</span>
 
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
@@ -121,6 +121,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBlaXNrVUdyUWlWUG14a3BmcVlSUkREd2w4QXRleGRoNHM5b2EwWUJRaC1fc2s4RGxrblVXal93Z0haMms?oc=5)
+
+---
+
+### [창원파티마병원, 심혈관질환 치료 역량 강화](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLNFJGZ2ZHSmhfYmMtZG5kUFRYZ0FTNTU5VGRNektORjhVd0R6bk4zWjFHVWpWckVvbTdraG5MbkRQNlRuSGZ2MU9Ub1A3SHZKeTJMSWFxcXRrRzhxVWlzVkQ2OA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLNFJGZ2ZHSmhfYmMtZG5kUFRYZ0FTNTU5VGRNektORjhVd0R6bk4zWjFHVWpWckVvbTdraG5MbkRQNlRuSGZ2MU9Ub1A3SHZKeTJMSWFxcXRrRzhxVWlzVkQ2OA?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZ0t1WTZheERTSm1TWnVoMEtzN2wwWUxYRTRHQWZqSm1xR0FvMTVhblZ5UW1pSUZqSzhpZndhRms2RlliREU4V3NhR3RXaGszUWZfSV9vZWE1aHRGZGQ0cmNaaEJ3US1zZEN6bWRTcmg3QWktdkl5WXpTcHFkS1k?oc=5)
-
----
-
-### [“30분 더 잘까, 움직일까?”… 사망 위험 낮추는 선택은](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVlVtUWF5eXVtLVExV3JwZ3NRZlVvV2dLSkhITFhwTVRPajlURndOV1Z5OVJyMDNvNGE0QnJWRVBxMnBUbFRrUS1BOWsyekxsQ2pUNHgyZ0FvUWY3V2VtVDVHMkxodFRoQmc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVlVtUWF5eXVtLVExV3JwZ3NRZlVvV2dLSkhITFhwTVRPajlURndOV1Z5OVJyMDNvNGE0QnJWRVBxMnBUbFRrUS1BOWsyekxsQ2pUNHgyZ0FvUWY3V2VtVDVHMkxodFRoQmc?oc=5)
 
 ---
 
