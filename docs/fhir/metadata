@@ -6,9 +6,9 @@
   "name": "KrTxGNNFHIRServer",
   "title": "KrTxGNN FHIR Server - 한국 의약품 약물재창출",
   "status": "active",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "publisher": "KrTxGNN Project",
-  "description": "한국 MFDS 의약품 약물재창출 예측 시스템 FHIR API. Contains 885 drugs and 4905 predicted indications.",
+  "description": "한국 MFDS 의약품 약물재창출 예측 시스템 FHIR API. Contains 973 drugs and 5519 predicted indications.",
   "kind": "instance",
   "fhirVersion": "4.0.1",
   "format": [
@@ -43,15 +43,15 @@
       "extension": [
         {
           "url": "MedicationKnowledge",
-          "valueInteger": 885
+          "valueInteger": 973
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 4905
+          "valueInteger": 5519
         },
         {
           "url": "countedAt",
-          "valueDate": "2026-12-19"
+          "valueDate": "2026-12-20"
         }
       ]
     }

@@ -1,0 +1,135 @@
+---
+layout: default
+title: Ephedra Herb
+parent: 모델 예측만 (L5)
+nav_order: 406
+evidence_level: L5
+indication_count: 2
+drugbank_id: DB01364
+monitor_inn: "Ephedrine"
+predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
+last_modified_at: 2026-12-20
+description: "Ephedra Herb: 예측 신규 적응증 비강 질환 (nasal cavity disease) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Ephedra Herb
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **2** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Ephedra Herb: 비강 질환 (nasal cavity disease)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Ephedra Herb(마황)는 에페드린과 슈도에페드린을 함유한 생약 성분으로, 한국에서는 여러 한방 복합제의 구성 성분으로 허가되어 있습니다.
+TxGNN 모델은 **비강 질환(nasal cavity disease)**에 효과가 있을 수 있다고 예측합니다.
+다만 이 질환을 직접 다룬 임상시험은 없고, 관련성이 낮은 문헌 2편만 확인되어 근거는 모델 예측 수준에 머뭅니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202401444/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202103615/EE); 이 약은 기침, 가래, 천식에 사용합니다.; [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/198901461/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200201673/EE); https://nedrug.mfds.go.kr/pbp/cmn/p |
+| 예측 신규 적응증 | 비강 질환 (nasal cavity disease) |
+| TxGNN 예측 점수 | 0.9990 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 최소 20건 (목록은 일부만 표시되었을 수 있음) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+미국 FDA가 승인한 Ephedra Herb 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “에페드린 황산염은 α- 및 β-아드레날린 수용체에 작용제로서 직접 작용하고 교감신경 뉴런으로부터 노르에피네프린의 방출을 간접적으로 유발하는 교감신경 흥분성 아민이다. 알파- 및 베타-아드레날린 수용체의 직접적인 활성화에 의한 승압 효과는 동맥압, 심박출량 및 말초 저항의 증가에 의해 매개된다.” 영어 원문: "Ephedrine sulfate is a sympathomimetic amine that directly acts as an agonist at α- and β-adrenergic receptors and indirectly causes the release of norepinephrine from sympathetic neurons. Pressor effects by direct alpha- and beta-adrenergic receptor activation are mediated by increases in arterial pressures, cardiac output, and peripheral resistance." ([DailyMed: Emerphed Pfs (ephedrine sulfate) prescribing information, Nexus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14601778-93ac-43ec-b66b-5a942317133f), 버전 2024-09-16; 확인일 2026-12-20). 알려진 정보에 따르면 마황은 에페드린과 슈도에페드린 같은 교감신경 작용 알칼로이드를 함유하며, 이들은 알파 아드레날린 작용과 노르에피네프린 유리를 통해 작용합니다.
+
+비점막 혈관의 알파-1 매개 수축은 충혈을 줄일 수 있어, 비염에서 코막힘을 완화하는 기전으로 생물학적으로 일관됩니다. 에페드린과 슈도에페드린이 비충혈 제거제로 쓰인다는 점도 이 가설과 부합합니다.
+
+다만 이 논리는 분리된 알칼로이드에 대한 것이며, 생약 전체에 대한 근거는 제한적입니다. 0.9990이라는 높은 점수는 계산상의 예측일 뿐 임상 근거를 대신하지 못합니다.
+
+## 임상시험 근거
+
+현재 관련 임상시험 등록이 없습니다.
+
+## 문헌 근거
+
+| PMID | 연도 | 유형 | 저널 | 주요 발견 |
+|------|-----|------|------|---------|
+| [11789239](https://pubmed.ncbi.nlm.nih.gov/11789239/) | 2000 | 예비 임상 관찰(비대조) | Zhongguo Zhong Xi Yi Jie He Za Zhi | 비염 스프레이(복합제, 마황이 성분 중 하나일 가능성)의 만성 비염 효과를 관찰한 예비 연구. 초록에는 결과가 기재되어 있지 않음 |
+| [14211229](https://pubmed.ncbi.nlm.nih.gov/14211229/) | 1964 | 기타 | Svenska Lakartidningen | 비강 내 N-하이드록시에틸프로메타진과 에페드린 염산염 복합제의 실험적 임상 시험. 마황 단독이 아니며 초록 없음 |
+
+두 문헌 모두 마황 단독 생약을 평가한 것이 아니어서 직접적인 근거로 보기 어렵습니다.
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 195900045 | 자모 | 적갈색의 감미가 있는 연조엑스제이다. | 정우신약(주) | — | 유효 |
+| 198000358 | 한신마행감석탕엑스과립 | 본 품은 회갈색의 과립제이다. | (주)한국신약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/198000358/EE) | 유효 |
+| 198300660 | 신텍스소청룡탕엑스과립 | 회갈색 과립제 | 한국신텍스제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/198300660/EE) | 유효 |
+| 198500296 | 한해산(소청룡탕엑스과립) | 담갈색의 과립제 | 신화제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/198500296/EE) | 유효 |
+| 198901461 | 신텍스마행의감탕엑스과립 | 황갈색의 과립제 | 한국신텍스제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/198901461/EE) | 유효 |
+
+위 표는 허가 최소 20건 중 5건입니다.
+
+<!-- licenses:end -->
+
+위 허가는 모두 복합제이며, 단일 성분 허가는 확인되지 않았습니다. 허가 목록은 일부만 표시되었을 수 있습니다.
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+다만 에페드린 계열 성분은 일반적으로 고혈압, 빈맥 등 심혈관계 부작용 위험이 있어, 신규 적응증 검토 시 별도의 안전성 평가가 필요합니다.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+- 비강 질환을 직접 다룬 임상시험이나 마황 단독 문헌이 없어 근거 수준은 L5입니다.
+- 기전은 그럴듯하지만, 분리된 알칼로이드에 대한 설명이며 생약 전체에 대한 근거는 부족합니다.
+
+**진행하려면 필요한 것:**
+- 허가사항(첨부문서)의 경고·금기 정보 확보 (식약처 의약품안전나라에서 PDF 확인)
+- 작용 기전(MOA) 데이터 보완 (DrugBank 조회)
+- 비염 등 비강 질환에서 마황 또는 마황 함유 제제를 직접 평가한 임상 근거 수집
+- 심혈관계 위험을 포함한 안전성 검토와 투여 경로 적합성 평가
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Emerphed Pfs (ephedrine sulfate) prescribing information, Nexus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14601778-93ac-43ec-b66b-5a942317133f) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

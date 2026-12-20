@@ -3,7 +3,7 @@ layout: default
 title: 높은 근거 (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "이 사이트(대한민국)의 근거 수준 L1–L2 의약품 38개(예: Bendamustine Hydrochloride, Bromfenac, Bupropion Hydrochloride). 의약품별 주요 예측 적응증, 의약품 허가 품목 수, 검토 기록을 보여 줍니다."
+description: "이 사이트(대한민국)의 근거 수준 L1–L2 의약품 43개(예: Bendamustine Hydrochloride, Bromfenac, Bupropion Hydrochloride). 의약품별 주요 예측 적응증, 의약품 허가 품목 수, 검토 기록을 보여 줍니다."
 ---
 
 # 높은 근거 (L1-L2)

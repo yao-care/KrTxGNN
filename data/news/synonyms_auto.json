@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "synonyms": {
     "abdominal ectopic pregnancy": {
       "terms": [
@@ -265,11 +265,13 @@
     "alopecia mucinosa": {
       "terms": [
         "알로페시아 뮤시노사",
-        "점액성 탈모증"
+        "점액성 탈모증",
+        "알로페시아 뮤키노사"
       ],
       "sources": {
         "알로페시아 뮤시노사": "page",
-        "점액성 탈모증": "page"
+        "점액성 탈모증": "page",
+        "알로페시아 뮤키노사": "page"
       }
     },
     "ambras type hypertrichosis universalis congenita": {
@@ -815,11 +817,13 @@
     "brachydactyly-syndactyly syndrome": {
       "terms": [
         "단지증-합지증 증후군",
-        "합지증·단지증 증후군"
+        "합지증·단지증 증후군",
+        "중수지증-합지증 증후군"
       ],
       "sources": {
         "단지증-합지증 증후군": "page",
-        "합지증·단지증 증후군": "page"
+        "합지증·단지증 증후군": "page",
+        "중수지증-합지증 증후군": "page"
       }
     },
     "brachyolmia": {
@@ -1241,11 +1245,13 @@
     "chronic hepatitis c virus infection": {
       "terms": [
         "만성 C형 간염",
-        "만성 C형간염"
+        "만성 C형간염",
+        "만성 C형 간염 바이러스 감염"
       ],
       "sources": {
         "만성 C형 간염": "page",
-        "만성 C형간염": "llm"
+        "만성 C형간염": "llm",
+        "만성 C형 간염 바이러스 감염": "page"
       }
     },
     "chronic myelogenous leukemia, bcr-abl1 positive": {
@@ -1313,11 +1319,15 @@
     "classic stiff person syndrome": {
       "terms": [
         "고전형 강직인간증후군",
-        "고전적 강직인간증후군"
+        "고전적 강직인간증후군",
+        "고전적 강직인 증후군",
+        "고전적 경직 인간 증후군"
       ],
       "sources": {
         "고전형 강직인간증후군": "page",
-        "고전적 강직인간증후군": "page"
+        "고전적 강직인간증후군": "page",
+        "고전적 강직인 증후군": "page",
+        "고전적 경직 인간 증후군": "page"
       }
     },
     "clear cell renal carcinoma": {
@@ -1354,10 +1364,12 @@
     },
     "colobomatous microphthalmia-rhizomelic dysplasia syndrome": {
       "terms": [
-        "콜로보마성 소안구증-근위지단 이형성 증후군"
+        "콜로보마성 소안구증-근위지단 이형성 증후군",
+        "콜로보마성 소안구증-근위부 단지증 이형성 증후군"
       ],
       "sources": {
-        "콜로보마성 소안구증-근위지단 이형성 증후군": "page"
+        "콜로보마성 소안구증-근위지단 이형성 증후군": "page",
+        "콜로보마성 소안구증-근위부 단지증 이형성 증후군": "page"
       }
     },
     "common cold": {
@@ -1400,10 +1412,12 @@
     },
     "congenital disorder of glycosylation with defective fucosylation": {
       "terms": [
-        "푸코실화 결함을 동반한 선천성 당화 이상증"
+        "푸코실화 결함을 동반한 선천성 당화 이상증",
+        "당화 결함을 동반한 선천성 당화 장애"
       ],
       "sources": {
-        "푸코실화 결함을 동반한 선천성 당화 이상증": "page"
+        "푸코실화 결함을 동반한 선천성 당화 이상증": "page",
+        "당화 결함을 동반한 선천성 당화 장애": "page"
       }
     },
     "congenital hypotrichosis with juvenile macular dystrophy": {
@@ -1708,10 +1722,12 @@
     },
     "duodenal obstruction": {
       "terms": [
-        "십이지장 폐색"
+        "십이지장 폐색",
+        "십이지장 폐쇄"
       ],
       "sources": {
-        "십이지장 폐색": "page"
+        "십이지장 폐색": "page",
+        "십이지장 폐쇄": "page"
       }
     },
     "duodenal ulcer": {
@@ -1929,11 +1945,13 @@
     "esophageal varices with bleeding": {
       "terms": [
         "식도 정맥류 출혈",
-        "식도정맥류 출혈"
+        "식도정맥류 출혈",
+        "출혈을 동반한 식도 정맥류"
       ],
       "sources": {
         "식도 정맥류 출혈": "page",
-        "식도정맥류 출혈": "llm"
+        "식도정맥류 출혈": "llm",
+        "출혈을 동반한 식도 정맥류": "page"
       }
     },
     "esotropia": {
@@ -1956,10 +1974,12 @@
     },
     "exercise-induced malignant hyperthermia": {
       "terms": [
-        "운동 유발성 악성 고열증"
+        "운동 유발성 악성 고열증",
+        "운동 유발 악성 고열증"
       ],
       "sources": {
-        "운동 유발성 악성 고열증": "page"
+        "운동 유발성 악성 고열증": "page",
+        "운동 유발 악성 고열증": "page"
       }
     },
     "exocrine pancreatic insufficiency": {
@@ -2062,10 +2082,12 @@
     },
     "familial visceral myopathy": {
       "terms": [
-        "가족성 내장 근병증"
+        "가족성 내장 근병증",
+        "가족성 내장근병증"
       ],
       "sources": {
-        "가족성 내장 근병증": "page"
+        "가족성 내장 근병증": "page",
+        "가족성 내장근병증": "page"
       }
     },
     "fascioliasis": {
@@ -2168,6 +2190,20 @@
       "sources": {
         "국소 경직 사지 증후군": "page",
         "국소 강직 사지 증후군": "page"
+      }
+    },
+    "folic acid deficiency anemia": {
+      "terms": [
+        "엽산결핍성 빈혈",
+        "엽산 결핍성 빈혈",
+        "엽산결핍빈혈",
+        "엽산 결핍 빈혈"
+      ],
+      "sources": {
+        "엽산결핍성 빈혈": "llm",
+        "엽산 결핍성 빈혈": "llm",
+        "엽산결핍빈혈": "llm",
+        "엽산 결핍 빈혈": "llm"
       }
     },
     "follicular lymphoma": {
@@ -3080,12 +3116,22 @@
       "terms": [
         "과민성 장 증후군",
         "과민성대장증후군",
-        "과민대장증후군"
+        "과민대장증후군",
+        "과민성 대장 증후군"
       ],
       "sources": {
         "과민성 장 증후군": "page",
         "과민성대장증후군": "llm",
-        "과민대장증후군": "llm"
+        "과민대장증후군": "llm",
+        "과민성 대장 증후군": "page"
+      }
+    },
+    "ischemic disease": {
+      "terms": [
+        "허혈성 질환"
+      ],
+      "sources": {
+        "허혈성 질환": "page"
       }
     },
     "isotretinoin-like syndrome": {
@@ -3651,11 +3697,13 @@
     "multiple endocrine neoplasia": {
       "terms": [
         "다발성 내분비 종양",
-        "다발성 내분비샘 종양"
+        "다발성 내분비샘 종양",
+        "다발성 내분비 종양증"
       ],
       "sources": {
         "다발성 내분비 종양": "page",
-        "다발성 내분비샘 종양": "llm"
+        "다발성 내분비샘 종양": "llm",
+        "다발성 내분비 종양증": "page"
       }
     },
     "multiple sclerosis": {
@@ -3919,13 +3967,15 @@
         "신장성 항이뇨호르몬 부적절 분비 증후군",
         "신성 항이뇨 부적절 증후군",
         "신성 항이뇨호르몬 부적절 분비 증후군",
-        "신장성 항이뇨 부적절 증후군"
+        "신장성 항이뇨 부적절 증후군",
+        "신증후성 항이뇨 부적절 증후군"
       ],
       "sources": {
         "신장성 항이뇨호르몬 부적절 분비 증후군": "page",
         "신성 항이뇨 부적절 증후군": "page",
         "신성 항이뇨호르몬 부적절 분비 증후군": "page",
-        "신장성 항이뇨 부적절 증후군": "page"
+        "신장성 항이뇨 부적절 증후군": "page",
+        "신증후성 항이뇨 부적절 증후군": "page"
       }
     },
     "nephrolithiasis": {
@@ -4152,6 +4202,18 @@
       ],
       "sources": {
         "폐쇄성 폐질환": "page"
+      }
+    },
+    "ochronosis disorder": {
+      "terms": [
+        "조직흑변증",
+        "알캅톤뇨증",
+        "흑뇨증"
+      ],
+      "sources": {
+        "조직흑변증": "llm",
+        "알캅톤뇨증": "llm",
+        "흑뇨증": "llm"
       }
     },
     "odontogenic cyst": {
@@ -4570,10 +4632,12 @@
     },
     "pleural empyema": {
       "terms": [
-        "농흉"
+        "농흉",
+        "흉막 농흉"
       ],
       "sources": {
-        "농흉": "page"
+        "농흉": "page",
+        "흉막 농흉": "page"
       }
     },
     "pleural mesothelioma": {
@@ -4728,12 +4792,14 @@
       "terms": [
         "칼륨 결핍증",
         "저칼륨혈증",
-        "칼륨 결핍"
+        "칼륨 결핍",
+        "칼륨 결핍 질환"
       ],
       "sources": {
         "칼륨 결핍증": "page",
         "저칼륨혈증": "llm",
-        "칼륨 결핍": "llm"
+        "칼륨 결핍": "llm",
+        "칼륨 결핍 질환": "page"
       }
     },
     "pre-malignant neoplasm": {
@@ -4849,11 +4915,13 @@
     "prinzmetal angina": {
       "terms": [
         "변이형 협심증",
-        "혈관연축성 협심증"
+        "혈관연축성 협심증",
+        "프린츠메탈 협심증"
       ],
       "sources": {
         "변이형 협심증": "page",
-        "혈관연축성 협심증": "llm"
+        "혈관연축성 협심증": "llm",
+        "프린츠메탈 협심증": "page"
       }
     },
     "proctitis": {
@@ -4946,6 +5014,18 @@
       "sources": {
         "심인성 운동장애": "page",
         "기능성 운동장애": "llm"
+      }
+    },
+    "psychotic disorder": {
+      "terms": [
+        "정신병적 장애",
+        "정신증",
+        "정신병"
+      ],
+      "sources": {
+        "정신병적 장애": "llm",
+        "정신증": "llm",
+        "정신병": "llm"
       }
     },
     "pulmonary arterial hypertension": {
@@ -5292,10 +5372,12 @@
     },
     "rosacea conjunctivitis": {
       "terms": [
-        "주사비 결막염"
+        "주사비 결막염",
+        "주사비성 결막염"
       ],
       "sources": {
-        "주사비 결막염": "page"
+        "주사비 결막염": "page",
+        "주사비성 결막염": "page"
       }
     },
     "salmonellosis": {
@@ -5400,12 +5482,14 @@
       "terms": [
         "지루각화증",
         "지루성 각화증",
-        "검버섯"
+        "검버섯",
+        "지루 각화증"
       ],
       "sources": {
         "지루각화증": "page",
         "지루성 각화증": "llm",
-        "검버섯": "llm"
+        "검버섯": "llm",
+        "지루 각화증": "page"
       }
     },
     "senile cataract": {
@@ -5500,12 +5584,14 @@
       "terms": [
         "원숭이면역결핍바이러스 감염",
         "원숭이면역결핍바이러스",
-        "원숭이 면역결핍 바이러스 감염"
+        "원숭이 면역결핍 바이러스 감염",
+        "원숭이 면역결핍바이러스 감염"
       ],
       "sources": {
         "원숭이면역결핍바이러스 감염": "page",
         "원숭이면역결핍바이러스": "llm",
-        "원숭이 면역결핍 바이러스 감염": "page"
+        "원숭이 면역결핍 바이러스 감염": "page",
+        "원숭이 면역결핍바이러스 감염": "page"
       }
     },
     "sinoatrial block": {
@@ -5934,6 +6020,20 @@
         "횡질중격": "llm"
       }
     },
+    "treatment-refractory schizophrenia": {
+      "terms": [
+        "치료저항성 조현병",
+        "치료 저항성 조현병",
+        "난치성 조현병",
+        "치료불응성 조현병"
+      ],
+      "sources": {
+        "치료저항성 조현병": "llm",
+        "치료 저항성 조현병": "llm",
+        "난치성 조현병": "llm",
+        "치료불응성 조현병": "llm"
+      }
+    },
     "trichotillomania": {
       "terms": [
         "발모벽",
@@ -5957,11 +6057,13 @@
     "trigeminal nerve neoplasm": {
       "terms": [
         "삼차신경 종양",
-        "삼차신경초종"
+        "삼차신경초종",
+        "삼차신경 신생물"
       ],
       "sources": {
         "삼차신경 종양": "page",
-        "삼차신경초종": "llm"
+        "삼차신경초종": "llm",
+        "삼차신경 신생물": "page"
       }
     },
     "trigeminal neuralgia": {
@@ -6202,10 +6304,12 @@
     },
     "visceral calciphylaxis": {
       "terms": [
-        "내장 석회화 방어"
+        "내장 석회화 방어",
+        "내장 칼시필락시스"
       ],
       "sources": {
-        "내장 석회화 방어": "page"
+        "내장 석회화 방어": "page",
+        "내장 칼시필락시스": "page"
       }
     },
     "vitamin deficiency disorder": {
@@ -6299,6 +6403,9 @@
     "acromesomelic dysplasia, campailla martinelli type": {
       "말단중간이형성증, Campailla Martinelli형": "含標點（不是單一說法）"
     },
+    "acromesomelic dysplasia, hunter-thompson type": {
+      "말단중간지골 이형성증, 헌터-톰슨형": "含標點（不是單一說法）"
+    },
     "acute contagious conjunctivitis": {
       "눈병": "同一個詞指到 2 個預測病名（['acute contagious conjunctivitis', 'conjunctivitis']）"
     },
@@ -6327,7 +6434,8 @@
       "ITP": "不是本站語言的文字"
     },
     "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome": {
-      "상염색체 우성 가족성 혈뇨-망막 세동맥 사행-구축 증후군": "長度不在 2～60 字或超過 6 個詞"
+      "상염색체 우성 가족성 혈뇨-망막 세동맥 사행-구축 증후군": "長度不在 2～60 字或超過 6 個詞",
+      "상염색체 우성 가족성 혈뇨-망막 세동맥 곡절-구축 증후군": "長度不在 2～60 字或超過 6 個詞"
     },
     "autosomal recessive severe congenital neutropenia due to g6pc3 deficiency": {
       "G6PC3 결핍에 의한 상염색체 열성 중증 선천성 호중구감소증": "長度不在 2～60 字或超過 6 個詞"
@@ -7619,6 +7727,11 @@
     "toxocariasis": "2026-12-19",
     "toxoplasmosis": "2026-12-19",
     "variably protease-sensitive prionopathy": "2026-12-19",
-    "wound myiasis": "2026-12-19"
+    "wound myiasis": "2026-12-19",
+    "folic acid deficiency anemia": "2026-12-20",
+    "glycerol metabolism disease": "2026-12-20",
+    "ochronosis disorder": "2026-12-20",
+    "psychotic disorder": "2026-12-20",
+    "treatment-refractory schizophrenia": "2026-12-20"
   }
 }

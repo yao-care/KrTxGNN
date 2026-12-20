@@ -1,0 +1,125 @@
+---
+layout: default
+title: Caffeine Sodium Benzoate
+parent: 모델 예측만 (L5)
+nav_order: 182
+evidence_level: L5
+indication_count: 7
+drugbank_id: DB00201
+monitor_inn: "Caffeine"
+predicted_indications: ["nasal cavity disease", "thrombotic disease", "papillary conjunctivitis", "glossodynia", "coccygodynia", "trigeminal autonomic cephalalgia", "vein disease"]
+last_modified_at: 2026-12-20
+description: "Caffeine Sodium Benzoate: 예측 신규 적응증 비강 질환 (nasal cavity disease) (근거 수준 L5). 기존 적응증: 이 약은 감기의 여러 증상(콧물, 코막힘, 재채기, 인후(목구멍)통, 기침, 가래, 오한(춥고 떨리는 증상), 발열, 두통…"
+---
+
+# Caffeine Sodium Benzoate
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **7** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Caffeine Sodium Benzoate: 비강 질환 (nasal cavity disease)
+{: .text-alpha }
+
+## 한 문장 요약
+
+CAFFEINE·SODIUM BENZOATE는 카페인과 안식향산나트륨의 복합 성분으로, 국내에서 주사제, 정제, 산제, 시럽제 등 다양한 제형으로 시판되고 있습니다.
+TxGNN 모델은 **비강 질환(nasal cavity disease)**에 효과가 있을 수 있다고 예측하지만, 이 질환을 직접 연구한 임상시험이나 문헌은 없습니다.
+현재 **임상시험 0건**과 간접적으로 관련된 **문헌 3편**만 확인되어 근거 수준은 낮습니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | 이 약은 감기의 여러 증상(콧물, 코막힘, 재채기, 인후(목구멍)통, 기침, 가래, 오한(춥고 떨리는 증상), 발열, 두통, 관절통, 근육통)의 완화에 사용합니다.; [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200403900/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201003573/EE); 이 약은 두통, 치통, 발치후 동통, 인후통, 귀의 통증, 관절통, 신경통, 요통, 근육통, 견통, 타박통, 골절통, 염좌통, 월경통(생리통), 외상통의 진 |
+| 예측 신규 적응증 | 비강 질환 (nasal cavity disease) |
+| TxGNN 예측 점수 | 0.9991 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | ✓ 시판 중 |
+| 허가증 수 | 최소 20건 (목록이 일부만 제시되었을 수 있음) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+미국 FDA가 승인한 Caffeine Sodium Benzoate 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “카페인은 다른 메틸잔틴류, 테오필린 및 테오브로민과 구조적으로 관련이 있다. 카페인은 기관지 평활근 이완제, CNS 자극제, 심근 자극제 및 이뇨제이다. 미숙아 무호흡에서 카페인의 작용 기전은 알려져 있지 않지만, 여러 기전이 가설로 제시되어 왔다.” 영어 원문: "Caffeine is structurally related to other methylxanthines, theophylline, and theobromine. It is a bronchial smooth muscle relaxant, a CNS stimulant, a cardiac muscle stimulant, and a diuretic. Although the mechanism of action of caffeine in apnea of prematurity is not known, several mechanisms have been hypothesized." ([DailyMed: caffeine citrate prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21489401-f2a7-47d3-897a-4b7efa04dd7a), 버전 2024-04-08; 확인일 2026-12-20). 일반적으로 카페인은 아데노신 수용체 길항제이자 포스포디에스테라제 억제제로 알려져 있으며, 기도 상피의 쓴맛 수용체(TAS2R)가 카페인에 반응한다는 보고가 있습니다. 이는 점액섬모 청소와 선천 방어에 영향을 줄 가능성을 시사하지만, 가설 수준입니다.
+
+검색된 문헌 3편은 이 예측을 직접 뒷받침하지 못합니다. 기도 쓴맛 수용체 약리학 종설 1편, 인지 기능 개선을 위한 카페인 비강 겔 제형 연구 1편(비강 질환이 아닌 약물 전달 연구), 흑차와 카페인의 쥐 폐 발암 억제 연구 1편입니다. 비강 질환 환자를 대상으로 한 임상 자료는 없으며, 높은 예측 점수는 모델의 예측일 뿐입니다.
+
+## 임상시험 근거
+
+현재 관련 임상시험 등록이 없습니다.
+
+## 문헌 근거
+
+| PMID | 연도 | 유형 | 저널 | 주요 발견 |
+|------|-----|------|------|---------|
+| [26272040](https://pubmed.ncbi.nlm.nih.gov/26272040/) | 2015 | Review | Pharmacology & therapeutics | 비강을 포함한 기도에서 쓴맛 수용체의 발현과 약리학을 정리한 종설 |
+| [35579146](https://pubmed.ncbi.nlm.nih.gov/35579146/) | 2022 | 전임상 제형 연구 | Current drug delivery | 수면 부족 후 인지 개선을 위한 카페인 비강 온도감응성 겔 (비강 질환 연구 아님) |
+| [9751618](https://pubmed.ncbi.nlm.nih.gov/9751618/) | 1998 | 동물 연구 | Cancer research | 쥐에서 흑차와 카페인이 폐 발암을 억제 (비강 질환과 무관) |
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 195700015 | 안나카주사액20%(제일벤조산나트륨카페인주)(수출용) | 무색~거의 투명한 액이 든 무색 투명한 앰플주사제 | (주)제일제약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/195700015/EE) | 유효 |
+| 195700016 | 안나카주사액10%(제일벤조산나트륨카페인주)(수출용) | 무색~거의 투명한 액이 든 무색 투명한 앰플주사제 | (주)제일제약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/195700016/EE) | 유효 |
+| 196500051 | 지엘타이밍정(카페인무수물) | 노란색의 팔각형 정제 | 지엘파마(주) | — | 유효 |
+| 197200483 | 뇌선 | 흰색 ~ 연한 노란색의 산제 | 씨에이치디제약주식회사 | — | 유효 |
+| 199500967 | 뇌신에이산 | 흰색~ 연한 노란의 산제 | 씨에이치디제약주식회사 | — | 유효 |
+
+위 표는 허가 최소 20건 중 5건입니다.
+
+<!-- licenses:end -->
+
+위 표는 일부 허가만 보여주며, 전체 허가 목록은 더 많을 수 있습니다. 위 제품 중 다수는 복합제 허가이므로 단일 성분의 허가 현황으로 해석해서는 안 됩니다.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+비강 질환을 직접 연구한 임상시험이나 문헌이 없고, 예측 점수 외에는 이를 뒷받침하는 근거가 없어 근거 수준은 L5입니다. 작용 기전 자료와 허가사항의 안전성 정보도 확보되지 않았습니다.
+
+**진행하려면 필요한 것:**
+- 비강 질환에서 카페인의 효과를 직접 평가한 전임상 또는 임상 연구
+- 작용 기전(MOA) 자료 확보 (DrugBank 조회)
+- 식약처 허가사항(경고, 금기)의 확인 및 정리
+- 비강 투여 경로의 적합성과 제형 가능성 검토
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: caffeine citrate prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21489401-f2a7-47d3-897a-4b7efa04dd7a) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

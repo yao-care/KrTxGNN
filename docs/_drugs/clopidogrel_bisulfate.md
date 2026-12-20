@@ -1,0 +1,125 @@
+---
+layout: default
+title: Clopidogrel Bisulfate
+parent: 모델 예측만 (L5)
+nav_order: 280
+evidence_level: L5
+indication_count: 7
+drugbank_id: DB00758
+monitor_inn: "Clopidogrel"
+predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "rheumatoid arthritis"]
+last_modified_at: 2026-12-20
+description: "Clopidogrel Bisulfate: 예측 신규 적응증 뇌간 조짐 편두통 (migraine with brainstem aura) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# Clopidogrel Bisulfate
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **7** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## Clopidogrel Bisulfate: 뇌간 조짐 편두통 (migraine with brainstem aura)
+{: .text-alpha }
+
+## 한 문장 요약
+
+Clopidogrel Bisulfate는 혈소판 P2Y12 수용체를 억제하는 항혈소판제입니다.
+TxGNN 모델은 **뇌간 조짐 편두통(migraine with brainstem aura)**에 효과가 있을 수 있다고 예측하지만, 이 아형을 직접 다룬 임상시험은 없고 문헌도 일반 조짐 편두통이나 난원공 개존(PFO) 동반 편두통에 관한 간접 자료입니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201206830/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200600522/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201800144/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907801/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200805936/EE);  |
+| 예측 신규 적응증 | 뇌간 조짐 편두통 (migraine with brainstem aura) |
+| TxGNN 예측 점수 | 0.9944 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 최소 20건 (목록이 일부일 수 있음) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+현재 상세한 작용 기전 데이터가 수집되지 않았습니다. 알려진 정보로는 Clopidogrel이 P2Y12 수용체를 통해 혈소판 활성화를 억제하는 약물입니다.
+
+일반적인 조짐 편두통과 PFO 동반 편두통 연구에서는 혈소판 매개 미세색전이나 세로토닌 등 혈관활성 물질의 방출을 줄여 편두통을 완화할 수 있다는 가설이 제시되었습니다. 또한 P2Y12 수용체는 마우스 편두통 모델에서 통증 및 신경염증 신호와 관련이 있는 것으로 보고되었습니다.
+
+다만 뇌간 조짐은 드물고 독립적인 표현형이므로 이러한 간접 소견을 그대로 적용할 수 없습니다. TxGNN 점수는 예측값일 뿐 임상 근거가 아닙니다.
+
+## 임상시험 근거
+
+이 질환(뇌간 조짐 편두통)에 대해 현재 관련 임상시험 등록이 없습니다.
+
+## 문헌 근거
+
+아래 문헌은 뇌간 조짐 편두통 자체가 아니라 일반 조짐 편두통 또는 PFO 동반 편두통을 다룬 것입니다.
+
+| PMID | 연도 | 유형 | 저널 | 주요 발견 |
+|------|-----|------|------|---------|
+| [24836213](https://pubmed.ncbi.nlm.nih.gov/24836213/) | 2014 | RCT (파일럿) | Cephalalgia | 편두통 예방 목적의 clopidogrel 파일럿 무작위 대조 연구 |
+| [39989443](https://pubmed.ncbi.nlm.nih.gov/39989443/) | 2025 | 체계적 문헌고찰 | Headache | 편두통 예방에서 항혈전제의 역할을 검토 |
+| [32848048](https://pubmed.ncbi.nlm.nih.gov/32848048/) | 2020 | 코호트 | J Investig Med | 약물 불응성 PFO 동반 편두통에서 clopidogrel 75 mg/일 추가 시 보조 예방 효과 가능성 |
+| [30478066](https://pubmed.ncbi.nlm.nih.gov/30478066/) | 2018 | 후향 코호트 | Neurology | PFO 동반 편두통 환자에서 thienopyridine 계열 약물의 오프라벨 사용 경험 |
+| [16103551](https://pubmed.ncbi.nlm.nih.gov/16103551/) | 2005 | 코호트 | Heart | 심방 단락 폐쇄술 후 clopidogrel 사용 시 조짐 편두통 감소 |
+| [24770421](https://pubmed.ncbi.nlm.nih.gov/24770421/) | 2014 | 후향적 고찰 | Cephalalgia | 우-좌 단락이 있는 편두통 환자에서 clopidogrel을 일차 치료로 사용한 경험 |
+| [30478067](https://pubmed.ncbi.nlm.nih.gov/30478067/) | 2018 | 공개 라벨 파일럿 | Neurology | 난치성 PFO 동반 편두통에서 ticagrelor(비-thienopyridine P2Y12 억제제) 평가 |
+| [43163069](https://pubmed.ncbi.nlm.nih.gov/43163069/) | 2026 | 고찰 | Front Neurol | PFO 연관 편두통의 항혈전 치료와 COMPETE 시험, 폐쇄술 대상 선택 |
+| [15966922](https://pubmed.ncbi.nlm.nih.gov/15966922/) | 2005 | 관찰 연구 | J Interv Cardiol | 심방중격결손 폐쇄 후 발생한 편두통이 clopidogrel 300 mg 투여 후 빠르게 완화 |
+
+## 한국 시판 정보
+
+허가 적응증 항목은 허가 문서 링크로만 기록되어 있어 본문을 확인할 수 없습니다. 아래 목록은 일부이며, 복합제(플빅스에이캡슐)는 단일 성분 약물의 허가 현황으로 간주하지 않습니다.
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 200501667 | 클로피젠정(클로피도그렐황산염) | 분홍색의 원형 필름코팅정 | (주)셀릭스 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200501667/EE) | 유효 |
+| 200600522 | 크라빅스정(클로피도그렐황산수소염) | 분홍색의 원형 필름코팅정 | 영풍제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200600522/EE) | 유효 |
+| 200608038 | 클로아트정(클로피도그렐황산염) | 분홍색의 원형 필름코팅정제 | (주)대웅제약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200608038/EE) | 유효 |
+| 200805936 | 필그렐정(클로피도그렐황산수소염) | 분홍색의 원형필름코팅정 | 제일약품(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200805936/EE) | 유효 |
+| 201206830 | 프라임테보랄정(황산수소클로피도그렐)(수출용) | 분홍색의 원형 필름코팅정 | 한국프라임제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201206830/EE) | 유효 |
+
+위 표는 허가 최소 20건 중 5건입니다.
+
+<!-- licenses:end -->
+
+## 안전성 고려사항
+
+안전성 정보는 허가사항을 참조하세요.
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+뇌간 조짐 편두통을 직접 연구한 임상시험이나 문헌이 없고, 근거는 일반 조짐 편두통과 PFO 동반 편두통에 대한 간접 자료뿐이므로 근거 수준은 L5입니다. 높은 TxGNN 점수만으로는 임상 적용을 뒷받침할 수 없습니다.
+
+**진행하려면 필요한 것:**
+- 뇌간 조짐 편두통 환자를 대상으로 한 직접 연구 또는 증례 자료
+- 허가사항(경고, 금기, 상호작용)의 확보 및 검토
+- 상세한 작용 기전 데이터 확보
+- PFO 동반 편두통 시험(COMPETE 등) 결과의 확인과, 이를 뇌간 조짐 아형에 외삽할 수 있는지에 대한 평가
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+

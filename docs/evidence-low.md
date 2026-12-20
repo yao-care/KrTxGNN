@@ -3,7 +3,7 @@ layout: default
 title: 모델 예측만 (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "이 사이트(대한민국)의 근거 수준 L5 의약품 739개(예: Acetylsalicylic Acid, Alfacalcidol, Allantoin). 의약품별 주요 예측 적응증, 의약품 허가 품목 수, 검토 기록을 보여 줍니다."
+description: "이 사이트(대한민국)의 근거 수준 L5 의약품 854개(예: Acetylsalicylic Acid, Alfacalcidol, Allantoin). 의약품별 주요 예측 적응증, 의약품 허가 품목 수, 검토 기록을 보여 줍니다."
 ---
 
 # 모델 예측만 (L5)

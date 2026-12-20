@@ -1,0 +1,119 @@
+---
+layout: default
+title: D-Mannitol
+parent: 모델 예측만 (L5)
+nav_order: 299
+evidence_level: L5
+indication_count: 9
+drugbank_id: DB00742
+monitor_inn: "Mannitol"
+predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "acute pulmonary heart disease", "exercise-induced malignant hyperthermia", "familial periodic paralysis", "hypokalemic periodic paralysis", "congenital multicore myopathy with external ophthalmoplegia", "moderate multiminicore disease with hand involvement", "nephrogenic diabetes insipidus", "central core myopathy"]
+last_modified_at: 2026-12-20
+description: "D-Mannitol: 예측 신규 적응증 신장성 항이뇨호르몬 부적절 분비 증후군 (nephrogenic syndrome of inappropriate antidiuresis) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
+---
+
+# D-Mannitol
+{: .fs-9 }
+
+근거 수준: **L5** | 예측 적응증: **9** 건
+{: .fs-6 .fw-300 }
+
+---
+
+## 목차
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## 약사 평가 보고서
+
+</div>
+
+## D-Mannitol: 신장성 항이뇨호르몬 부적절 분비 증후군 (nephrogenic syndrome of inappropriate antidiuresis)
+{: .text-alpha }
+
+## 한 문장 요약
+
+D-만니톨은 삼투성 이뇨 작용을 가진 약물로, 국내에서 주사제와 흡입제 등으로 허가되어 있습니다.
+TxGNN 모델은 **신장성 항이뇨호르몬 부적절 분비 증후군(nephrogenic syndrome of inappropriate antidiuresis)**에 효과가 있을 수 있다고 예측하지만, 이를 직접 뒷받침하는 임상시험은 없고 저하나트륨혈증 평가에 관한 일반 문헌 **1편**만 확인되었습니다.
+
+## 빠른 개요
+
+| 항목 | 내용 |
+|------|------|
+| 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197100027/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199101334/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200805048/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197500054/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197100029/EE);  |
+| 예측 신규 적응증 | 신장성 항이뇨호르몬 부적절 분비 증후군 (nephrogenic syndrome of inappropriate antidiuresis) |
+| TxGNN 예측 점수 | 0.9997 |
+| 근거 수준 | L5 |
+| 한국 시판 현황 | 시판 중 |
+| 허가증 수 | 9건 (단일제 8건, 복합제 1건) |
+| 권장 결정 | Hold |
+
+## 이 예측이 타당한 이유는?
+
+미국 FDA가 승인한 D-Mannitol 처방 정보(Prescribing Information)의 “Mechanism of Action” 항목에 따르면(비공식 번역): “만니톨은 정맥 투여 시 주로 세포외 공간에 국한되는 비교적 작은 분자 크기의 용질로서 삼투성 이뇨 효과를 나타낸다. 만니톨은 사구체 여과액의 삼투질 농도를 높여 세뇨관의 수분 재흡수를 저해하고 나트륨 및 염화물의 배설을 증가시킨다.” 영어 원문: "Mannitol, when administered intravenously, exerts its osmotic diuretic effect as a solute of relatively small molecular size being largely confined to the extracellular space. Mannitol hinders tubular reabsorption of water and enhances excretion of sodium and chloride by elevating the osmolarity of the glomerular filtrate." ([DailyMed: Osmitrol (mannitol) prescribing information, Baxter Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc), 버전 2025-08-26; 확인일 2026-12-20). 일반적으로 만니톨은 삼투성 이뇨제로 알려져 있어, 이론상 자유수 배설을 촉진할 가능성을 생각해 볼 수 있습니다.
+
+그러나 이 질환은 바소프레신 V2 수용체의 기능 획득 변이로 발생하며, 삼투압 부하는 확립된 치료법이 아닙니다. 연결된 문헌도 저하나트륨혈증 평가 시 흔한 함정을 다룬 일반 리뷰 1편뿐이어서 약물 특이적 근거를 제공하지 못합니다. 높은 TxGNN 점수는 네트워크 기반 예측일 뿐, 임상적 타당성을 입증하지 않습니다.
+
+## 문헌 근거
+
+| PMID | 연도 | 유형 | 저널 | 주요 발견 |
+|------|-----|------|------|---------|
+| [26706473](https://pubmed.ncbi.nlm.nih.gov/26706473/) | 2016 | Review | European Journal of Internal Medicine | 저하나트륨혈증 환자 평가 시 흔한 함정 10가지를 정리한 리뷰로, 만니톨에 대한 직접 근거는 없음 |
+
+현재 관련 임상시험 등록이 없습니다.
+
+## 한국 시판 정보
+
+<!-- licenses:begin -->
+
+| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
+|------|------|------|------|------|------|
+| 196800016 | 중외15%만니톨주사액 | 폴리프로필렌, 다층필름 플라스틱용기, 또는 유리용기에 든 무색투명한 액 | 제이더블유중외제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/196800016/EE) | 유효 |
+| 197100027 | 대한디-만니톨주사액(25%) | 이 약은 무색투명한 유리 또는 플라스틱 용기에 단맛을 가진 무색투명한 액… | 대한약품공업(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197100027/EE) | 유효 |
+| 197100028 | 대한디-만니톨주사액20% | 이 약은 무색투명한 유리 또는 플라스틱 용기에 단맛을 가진 무색투명한 액… | 대한약품공업(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197100028/EE) | 유효 |
+| 197100029 | 대한디-만니톨주사액(15%) | 이 약은 무색투명한 유리 또는 플라스틱 용기에 단맛을 가진 무색투명한 액… | 대한약품공업(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197100029/EE) | 유효 |
+| 197500054 | 중외20%만니톨주 | 폴리프로필렌, 다층필름플라스틱용기에 든 무색투명한 액 | 제이더블유중외제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197500054/EE) | 유효 |
+
+위 표는 허가 9건 중 5건입니다.
+
+<!-- licenses:end -->
+
+## 결론 및 다음 단계
+
+**결정: Hold**
+
+**사유:**
+해당 질환을 직접 연구한 임상시험이나 문헌이 없어 근거 수준은 L5입니다. 기전상으로도 질환의 원인(V2 수용체 기능 획득 변이)과 맞지 않아 임상적 타당성이 확인되지 않았습니다.
+
+**진행하려면 필요한 것:**
+- 허가사항(경고, 금기, 상호작용)의 확보 및 검토
+- 상세한 약물 작용 기전 데이터 확보
+- 신장성 항이뇨호르몬 부적절 분비 증후군에서 만니톨의 자유수 배설 효과를 검증하는 전임상 또는 소규모 임상 연구
+- 삼투압 부하가 질환 병태생리에 미치는 영향에 대한 전문가 검토
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Osmitrol (mannitol) prescribing information, Baxter Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc) |
+| 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Osmitrol (mannitol) prescribing information, Baxter Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc) |
+
+<!-- review:end log -->
+
+## 면책 조항
+
+본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
+임상 적용 전에 임상적 검증이 필요합니다.
+
+---
+
