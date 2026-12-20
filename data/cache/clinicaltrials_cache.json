@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-19T16:33:20.808465",
+  "last_check": "2026-12-20T03:28:37.424116",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -6434,6 +6434,18 @@
       "NCT01479842",
       "NCT07225985",
       "NCT06091254"
+    ],
+    "Daunorubicin Hydrochloride": [
+      "NCT06172296"
+    ],
+    "Fludarabine Phosphate": [
+      "NCT05564390",
+      "NCT02727803",
+      "NCT03613532",
+      "NCT07149857",
+      "NCT04923893",
+      "NCT05991908",
+      "NCT06325748"
     ]
   }
 }

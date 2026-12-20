@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-19T16:49:27.093483",
+  "last_check": "2026-12-20T03:48:00.349168",
   "seen_pmids": {
     "Abatacept": [
       "42858118",
@@ -14390,6 +14390,16 @@
     ],
     "Bendamustine Hydrochloride": [
       "43183195"
+    ],
+    "Doxorubicin Hydrochloride": [
+      "43202320",
+      "43201812"
+    ],
+    "L-Tryptophan": [
+      "43177764"
+    ],
+    "Salbutamol Sulfate": [
+      "43207994"
     ]
   }
 }
