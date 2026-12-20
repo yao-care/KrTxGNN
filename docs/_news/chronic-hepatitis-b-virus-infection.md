@@ -3,7 +3,7 @@ layout: default
 title: "만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "만성 B형간염 (chronic hepatitis b virus infection) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 6개."
+description: "만성 B형간염 (chronic hepatitis b virus infection) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 6개."
 permalink: /news/chronic-hepatitis-b-virus-infection/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스는 무엇인가요?">
-<strong>만성 B형간염 (chronic hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 6개입니다.
+<strong>만성 B형간염 (chronic hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,21 +40,13 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (5건)
 
 ### [[건강 100세를 위하여] 만성 B형간염 완치 가능한가?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeWtKYmxFRF9WVUQxM0VjTVYtaFF4OGd6WGJta0FLd3NwMXNtSUhpMHhRaGhldEs2Nk1XQmREVlprTjNhd3YwUUZXcjU0a3pRTWUyOXFTdXJNdHFISS1VWHg0RE85UEVFb0E?oc=5)
 
 2026-12-19
 
 출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeWtKYmxFRF9WVUQxM0VjTVYtaFF4OGd6WGJta0FLd3NwMXNtSUhpMHhRaGhldEs2Nk1XQmREVlprTjNhd3YwUUZXcjU0a3pRTWUyOXFTdXJNdHFISS1VWHg0RE85UEVFb0E?oc=5)
-
----
-
-### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
-
-2026-12-18
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "심혈관질환 (heart disease) 관련 뉴스"
+title: "심장병 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 5개."
+description: "심장병 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 5개."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-20
 ---
 
-# 심혈관질환 (heart disease) 관련 뉴스
+# 심장병 (heart disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="심혈관질환 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 5개입니다.
+<p class="key-answer" data-question="심장병 (heart disease) 관련 뉴스는 무엇인가요?">
+<strong>심장병 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘심혈관질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘심장병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -35,11 +35,27 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [잠 잘 잤는데 하품 쏟아진다? 뇌졸중·심장병 경고하는 병적 하품?!!](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95b0daRHpzZmhnMzdIZlQ4djhhRmxuNFhRVnh6anJMVXR5YUVhdmhPLVROSThscWVXTG95TWg4WVhGVWJwckVVTmkwMnBXZU0?oc=5)
+
+2026-12-20
+
+출처: [뉴스N연합](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95b0daRHpzZmhnMzdIZlQ4djhhRmxuNFhRVnh6anJMVXR5YUVhdmhPLVROSThscWVXTG95TWg4WVhGVWJwckVVTmkwMnBXZU0?oc=5)
+
+---
+
 ### [술 마실 때 심장 핑계 그만..."전자담배도 금연 권고"](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
 
 2026-12-19
 
 출처: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
+
+---
+
+### ["달걀프라이 만들 때 '이 한 방울' 올려 보세요"… 담백하면서도 건강하게 먹는 방법입니다](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2o3R1lsbkREYW9qRFg0S3lxUDdKSEpZeFBYNWZGZ1EyX2lyclM4R1N4WWZRWUxCS1labl9ObWNPdDdEdkZ2WDlOOEI0YW5TX1Rwcl80aUpXZkVKNFdQXzNxQjBkY3RLVUJ4dFAtMNIBc0FVX3lxTE15TmU5aDRVTmNuNnBGYTlwRGpId2ZTcjF5b2x3SkVqVFBQVWpwQ09GeXdsSDdFbzhzc3B3MDJJbVJUdmVQeDY2YldkSEVxdzNTNXdJd0RZOGFNSEpySlk1eVFSejZucXFQOUdER3hVMW00V28?oc=5)
+
+2026-12-19
+
+출처: [아던트뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2o3R1lsbkREYW9qRFg0S3lxUDdKSEpZeFBYNWZGZ1EyX2lyclM4R1N4WWZRWUxCS1labl9ObWNPdDdEdkZ2WDlOOEI0YW5TX1Rwcl80aUpXZkVKNFdQXzNxQjBkY3RLVUJ4dFAtMNIBc0FVX3lxTE15TmU5aDRVTmNuNnBGYTlwRGpId2ZTcjF5b2x3SkVqVFBQVWpwQ09GeXdsSDdFbzhzc3B3MDJJbVJUdmVQeDY2YldkSEVxdzNTNXdJd0RZOGFNSEpySlk1eVFSejZucXFQOUdER3hVMW00V28?oc=5)
 
 ---
 
@@ -416,22 +432,6 @@ last_modified_at: 2026-12-20
 2026-12-02
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVlVtUWF5eXVtLVExV3JwZ3NRZlVvV2dLSkhITFhwTVRPajlURndOV1Z5OVJyMDNvNGE0QnJWRVBxMnBUbFRrUS1BOWsyekxsQ2pUNHgyZ0FvUWY3V2VtVDVHMkxodFRoQmc?oc=5)
-
----
-
-### [“심근경색부터 부정맥까지”… 서울 동부권 심장질환 치료 인프라 강화](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
-2026-12-02
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
----
-
-### [명지병원, 고난도 심혈관질환 치료 경험 공유...지역 의료협력 강화](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYkcyX3VmWWFIVmR6bWE4RlV2aXBqWkY0WGJoNnh0SXJTbzRZcEw1d2p5WWRHVjBTSE5nS3lVVHkyX25Oak1xV0dzV3pLbjRCbFpZanRlWjFLVEFQVVhKZ2FPUl8zZTA4anc?oc=5)
-
-2026-12-02
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYkcyX3VmWWFIVmR6bWE4RlV2aXBqWkY0WGJoNnh0SXJTbzRZcEw1d2p5WWRHVjBTSE5nS3lVVHkyX25Oak1xV0dzV3pLbjRCbFpZanRlWjFLVEFQVVhKZ2FPUl8zZTA4anc?oc=5)
 
 ---
 

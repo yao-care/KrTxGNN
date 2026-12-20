@@ -42,6 +42,16 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [“당·나트륨만 줄이면 끝?”… 음료·과자 ‘색소’ 많이 먹으면 고혈압 위험 39% 높았다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTXJZZVZieFotT3AxbFlnd1JEdElTVm1GVjJjZnItZ1VxRHppX3QwTTZ1cjN0eFFyRzZkUm9PX3QxTlBCdDJWUktodmRmU1k?oc=5)
+
+2026-12-20 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTXJZZVZieFotT3AxbFlnd1JEdElTVm1GVjJjZnItZ1VxRHppX3QwTTZ1cjN0eFFyRzZkUm9PX3QxTlBCdDJWUktodmRmU1k?oc=5)
+
+---
+
 ### [“혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나타난 놀라운 변화 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
-
----
-
-### [심장마비·뇌졸중 위험, 30년 전부터 예측 가능](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
-
-출처: [위클리코리아](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Chlorprothixene 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/chlorprothixene/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Chlorprothixene 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Chlorprothixene 관련 뉴스는 무엇인가요?">
-<strong>Chlorprothixene</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Chlorprothixene</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/chlorprothixene/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (15건)
+
+### [조현병 위험 큰 사람들이 보인 특징… “두서없이 말하고, 문장 단순”](https://news.google.com/rss/articles/CBMif0FVX3lxTE14ODRxRXl5YzdhNkZtX0FhOW5ubXV5cXNzX0dTYk9Wd2JVR1ZSakRUeDktNzNFR1VBSnFhZzhZQUJzd0VaSWNsU3B2X0tiVjVicGJzRWZjN3d2VTMxS3FmRzB2ZTBTV0x1T0VHWjhJVWRRU0NvN1E5LVppNWxkeWs?oc=5)
+
+2026-12-20 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE14ODRxRXl5YzdhNkZtX0FhOW5ubXV5cXNzX0dTYk9Wd2JVR1ZSakRUeDktNzNFR1VBSnFhZzhZQUJzd0VaSWNsU3B2X0tiVjVicGJzRWZjN3d2VTMxS3FmRzB2ZTBTV0x1T0VHWjhJVWRRU0NvN1E5LVppNWxkeWs?oc=5)
+
+---
 
 ### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 

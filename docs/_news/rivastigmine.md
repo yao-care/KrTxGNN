@@ -65,6 +65,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [늘어나는 젊은 치매… 20대 보호자도 늘어난다](https://news.google.com/rss/articles/CBMia0FVX3lxTE9LeWFaSUxDa2taTkhuUVBXRVV1elRBRGFwalF0NWQxY3E4SmRYMXZ3XzhWVTZaTXRFaXdwVlQxWTAtQXRwcUl2ODRlMWFiWWtoUVhYM3ZTb1JDUXhHU1o1MmFETXVXRmRTeWQw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTE9LeWFaSUxDa2taTkhuUVBXRVV1elRBRGFwalF0NWQxY3E4SmRYMXZ3XzhWVTZaTXRFaXdwVlQxWTAtQXRwcUl2ODRlMWFiWWtoUVhYM3ZTb1JDUXhHU1o1MmFETXVXRmRTeWQw?oc=5)
+
+---
+
 ### [블루베리 매일 한 컵 3개월, 노인 뇌 혈류 7% 늘었다…인지 개선은 아직](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pUkhRX1kxUk9WYWhLb3M0RXpINHY5blZMdnlwWnE2VDBoR2xVZDZGZk9xZnZyNk4zMkdNcl8yRzVVQ2hOYnFtV1VWTEpRTEhXUnJqSWlVeEQ0SEpFa2VTN1NGaU5BU2s?oc=5)
 
 2026-12-19 <span class="news-indication-tag">치매</span>
@@ -92,6 +102,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VeFBMNFJqR3JKZnZ2cnNlcFowdTNweEp5OVFwYm9feHhZLVZ2TkRNY0w3TGluVDQwYk50Rlc2UkFFdm8xRHNhZTFQTU5mNEk?oc=5)
+
+---
+
+### ["달걀프라이 만들 때 '이 한 방울' 올려 보세요"… 담백하면서도 건강하게 먹는 방법입니다](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2o3R1lsbkREYW9qRFg0S3lxUDdKSEpZeFBYNWZGZ1EyX2lyclM4R1N4WWZRWUxCS1labl9ObWNPdDdEdkZ2WDlOOEI0YW5TX1Rwcl80aUpXZkVKNFdQXzNxQjBkY3RLVUJ4dFAtMNIBc0FVX3lxTE15TmU5aDRVTmNuNnBGYTlwRGpId2ZTcjF5b2x3SkVqVFBQVWpwQ09GeXdsSDdFbzhzc3B3MDJJbVJUdmVQeDY2YldkSEVxdzNTNXdJd0RZOGFNSEpySlk1eVFSejZucXFQOUdER3hVMW00V28?oc=5)
+
+2026-12-19 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [아던트뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2o3R1lsbkREYW9qRFg0S3lxUDdKSEpZeFBYNWZGZ1EyX2lyclM4R1N4WWZRWUxCS1labl9ObWNPdDdEdkZ2WDlOOEI0YW5TX1Rwcl80aUpXZkVKNFdQXzNxQjBkY3RLVUJ4dFAtMNIBc0FVX3lxTE15TmU5aDRVTmNuNnBGYTlwRGpId2ZTcjF5b2x3SkVqVFBQVWpwQ09GeXdsSDdFbzhzc3B3MDJJbVJUdmVQeDY2YldkSEVxdzNTNXdJd0RZOGFNSEpySlk1eVFSejZucXFQOUdER3hVMW00V28?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
 
 출처: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVJZWDF2X3JzSEFfSXVWSmtuNkNTOVAwTVhCMHpUNmstQ3ZFeUlaV0xlOHc2T1lNRWQxdE04bXVUTWtIY1p4RFg0QXFud05GaGllNy1DOXUzd1VIT2JBbUpDOUZmZ3J4dU56VU8yYmJMVlUyTUo4Mk5FbVNVRkw1TjF6Zw?oc=5)
-
----
-
-### [치매 청소세포, 도구는 늘었는데 스위치 꺼져…치료 패러다임 전환](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJS0dsXzdaWGZnU2JlVWRSUUt2SF9OUGxQZ1hVRUNrWnExY28zNFFYYUlaMFNJa0JFN0prZ19DQ3hxXzg2UjBiQjZSRl9wMERhcy05T1NR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJS0dsXzdaWGZnU2JlVWRSUUt2SF9OUGxQZ1hVRUNrWnExY28zNFFYYUlaMFNJa0JFN0prZ19DQ3hxXzg2UjBiQjZSRl9wMERhcy05T1NR?oc=5)
-
----
-
-### [‘하루 4.5분’에 치매 위험 50% 뚝… 연구로 밝혀진 비밀](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
 
 ---
 

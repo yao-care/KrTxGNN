@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ioversol 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ioversol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Ioversol 관련 뉴스는 무엇인가요?">
-<strong>Ioversol</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ioversol</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (45건)
 
 ### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
 
@@ -90,6 +90,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [일간투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWm9tbTVmMVA5cmw3dTltb0ZIcUpoRXFieUdiZDRJa0RyMjZSVzN2eklaZXFnZmJwWnE4X0xBWTBXOU5rY3lBSTR6RllXYldvTmhYWG41V3hEMkc0NW43VVkycVdGZlNlUXE0?oc=5)
+
+---
+
+### [탈모 치료, 얼마나 받아야 효과가 나타날까?｜남성탈모·원형탈모 실제 사례](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">탈모</span> <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
 
 ---
 

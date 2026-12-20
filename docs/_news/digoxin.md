@@ -38,6 +38,16 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [“당·나트륨만 줄이면 끝?”… 음료·과자 ‘색소’ 많이 먹으면 고혈압 위험 39% 높았다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTXJZZVZieFotT3AxbFlnd1JEdElTVm1GVjJjZnItZ1VxRHppX3QwTTZ1cjN0eFFyRzZkUm9PX3QxTlBCdDJWUktodmRmU1k?oc=5)
+
+2026-12-20 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTXJZZVZieFotT3AxbFlnd1JEdElTVm1GVjJjZnItZ1VxRHppX3QwTTZ1cjN0eFFyRzZkUm9PX3QxTlBCdDJWUktodmRmU1k?oc=5)
+
+---
+
 ### [“혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나타난 놀라운 변화 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
-
----
-
-### [늙으면 피도 늙는다⋯혈액암·심근경색 부르는 ‘혈액 변이’ 정체](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">혈액암</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hX3Mxbm1OeFlsNUdpelpaYlpvYUlUTV9kZW9pakYzZU53SzJEOXg1LXkyczBvUkRfUkxHTEw4ak9aUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dactinomycin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-20
 ---
 
 # Dactinomycin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Dactinomycin 관련 뉴스는 무엇인가요?">
-<strong>Dactinomycin</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Dactinomycin</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [오렌지카운티 라데라 랜치서 희귀암 ‘유잉육종’ 집단발병 확인…기대치의 7.5배 - Radio Seoul](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00clFsWVNzWUNMQXJPSVM4MnBReFN3ZnFCWWV6M1NPcHBqVjZwR0xCWXJEeUxuc3ZvSXNvX0Exbk1UblBvVklIS2VnX3pKU1lnbE5lTDJlZ1NaUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">암</span> <span class="news-indication-tag">유잉육종</span>
+
+<span class="news-basis">연결 근거: “유잉육종” → 기존 적응증</span>
+
+출처: [Radio Seoul](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00clFsWVNzWUNMQXJPSVM4MnBReFN3ZnFCWWV6M1NPcHBqVjZwR0xCWXJEeUxuc3ZvSXNvX0Exbk1UblBvVklIS2VnX3pKU1lnbE5lTDJlZ1NaUQ?oc=5)
+
+---
 
 ### [[ESMO Asia 2026] JNJ “폐암ㆍ두경부암ㆍ방광암ㆍ소화기암 리더십 확장”](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IbnhIVk9iZDlxazZNQTlTMEtvTGtzZE9GRTQ0ZDF5Z0JOcXFqb2ZIb1Y2eGZrNWk2cGF1ZjZ6cWl2RXdZbk5Fak8wcVNCc3FFWTgzUGZoSVFrYl81VGQ2ay1nSERiRHY2?oc=5)
 

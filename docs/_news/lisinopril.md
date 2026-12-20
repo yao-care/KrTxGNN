@@ -40,7 +40,17 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
-### [속 편하자고 먹은 음식이…혈당지수가 라면의 2배?](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LUmlQdEM0UFQ4T0s3c3dURFhUSEVaSnh6Q1JsQU8zTkRPNFd5cTd4eDBtelZOcHluSFliaGlBQi1GbGpCRHFmVzViNjF2QQ?oc=5)
+### [“당·나트륨만 줄이면 끝?”… 음료·과자 ‘색소’ 많이 먹으면 고혈압 위험 39% 높았다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTXJZZVZieFotT3AxbFlnd1JEdElTVm1GVjJjZnItZ1VxRHppX3QwTTZ1cjN0eFFyRzZkUm9PX3QxTlBCdDJWUktodmRmU1k?oc=5)
+
+2026-12-20 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mTXJZZVZieFotT3AxbFlnd1JEdElTVm1GVjJjZnItZ1VxRHppX3QwTTZ1cjN0eFFyRzZkUm9PX3QxTlBCdDJWUktodmRmU1k?oc=5)
+
+---
+
+### [속 편하자고 먹은 흰죽이…혈당지수가 라면의 2배?](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LUmlQdEM0UFQ4T0s3c3dURFhUSEVaSnh6Q1JsQU8zTkRPNFd5cTd4eDBtelZOcHluSFliaGlBQi1GbGpCRHFmVzViNjF2QQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">혈당</span>
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Bcm9kS1JhMDR1QmM5OFkteTFjRFFZYTEzc1k0UTBmVjZxaWMtNmRabFRTT0NGVW5KOTR6Ulh2aEdveVhTeGw5SU53eFJVSVNHMjE2M3htNzNYRXdzWmRwdkFCVnRCam55OGxrRms3Mk9XRS11VmdpYi16eHB3Q2s?oc=5)
-
----
-
-### [[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필터' 활성화](https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOWl0aUtGUUp4ZC15RTNhVWM0bkF3cWZ2SEpfbWwySy1RcnE5RGZEY0xxLWctNW1iRlk5NUhYckdtc2h6OEVRY2oxMUNDV21BeXR3a09OVS1SRUJDRUVVelRObkd5RGZGQkxVUnR4LUd0UlHSAXdBVV95cUxNamgwS1hOdjZfQ3EyTFB3Uk1qWnRXdU43MjQ5YVVDNkN2Sm03ZTZwRW1RM0otRjREZTRzRHVqQUNtN3hLdEJmYjN3NC0zMmNRWU45cGF2dGJURTBLQkF0TnFCSW1fUXkwYS11UUtCcTZhd0x2eHpRQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [여성경제신문](https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOWl0aUtGUUp4ZC15RTNhVWM0bkF3cWZ2SEpfbWwySy1RcnE5RGZEY0xxLWctNW1iRlk5NUhYckdtc2h6OEVRY2oxMUNDV21BeXR3a09OVS1SRUJDRUVVelRObkd5RGZGQkxVUnR4LUd0UlHSAXdBVV95cUxNamgwS1hOdjZfQ3EyTFB3Uk1qWnRXdU43MjQ5YVVDNkN2Sm03ZTZwRW1RM0otRjREZTRzRHVqQUNtN3hLdEJmYjN3NC0zMmNRWU45cGF2dGJURTBLQkF0TnFCSW1fUXkwYS11UUtCcTZhd0x2eHpRQQ?oc=5)
 
 ---
 

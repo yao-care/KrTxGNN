@@ -39,7 +39,7 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
-### [속 편하자고 먹은 음식이…혈당지수가 라면의 2배?](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LUmlQdEM0UFQ4T0s3c3dURFhUSEVaSnh6Q1JsQU8zTkRPNFd5cTd4eDBtelZOcHluSFliaGlBQi1GbGpCRHFmVzViNjF2QQ?oc=5)
+### [속 편하자고 먹은 흰죽이…혈당지수가 라면의 2배?](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LUmlQdEM0UFQ4T0s3c3dURFhUSEVaSnh6Q1JsQU8zTkRPNFd5cTd4eDBtelZOcHluSFliaGlBQi1GbGpCRHFmVzViNjF2QQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">혈당</span>
 

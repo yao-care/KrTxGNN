@@ -3,9 +3,9 @@ layout: default
 title: "원형탈모 (alopecia areata) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "원형탈모 (alopecia areata) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 5개."
+description: "원형탈모 (alopecia areata) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 5개."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # 원형탈모 (alopecia areata) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="원형탈모 (alopecia areata) 관련 뉴스는 무엇인가요?">
-<strong>원형탈모 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 5개입니다.
+<strong>원형탈모 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [탈모 치료, 얼마나 받아야 효과가 나타날까?｜남성탈모·원형탈모 실제 사례](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
+
+2026-12-14
+
+출처: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
+
+---
 
 ### [미용실에서 처음 들은 뒷머리 빈자리, 원형탈모 크기 변화 확인 필요](https://news.google.com/rss/articles/CBMibEFVX3lxTFBBa0dxMnNsNmtPd0cyck9YZ3MyUS1uVndYQ1RvSVdtSjFTaG1WTmdPaUJNdnFELVNmSm9pRDROVFNXR3MwTWo3QW9aTHVPX3pqQzJXLThYRG1RcWx1dmF5TVhna1NhMzR2aE0ySQ?oc=5)
 

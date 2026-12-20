@@ -3,9 +3,9 @@ layout: default
 title: "요로상피암 (transitional cell carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "요로상피암 (transitional cell carcinoma) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 1개."
+description: "요로상피암 (transitional cell carcinoma) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 1개."
 permalink: /news/transitional-cell-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # 요로상피암 (transitional cell carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="요로상피암 (transitional cell carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>요로상피암 (transitional cell carcinoma)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 1개입니다.
+<strong>요로상피암 (transitional cell carcinoma)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [[보도참고] 식약처, 요로상피암 환자에게 새로운 치료 기회 제공](https://news.google.com/rss/articles/CBMie0FVX3lxTE1lS0cyZGhEQjU5b1BCaWJ3Wkt5TjRXbkctMTVsY19GRUduWU05LVZjY214eEdMd0Z4dWZoRER3bWJMZ0VqbklWU0N3XzVyR2wzWHpONkQtX3dnYVpjcURWU0ZGSlI4NmpvbUcyaERtS2JsSzh1NUdqTlpfbw?oc=5)
+
+2026-12-18
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1lS0cyZGhEQjU5b1BCaWJ3Wkt5TjRXbkctMTVsY19GRUduWU05LVZjY214eEdMd0Z4dWZoRER3bWJMZ0VqbklWU0N3XzVyR2wzWHpONkQtX3dnYVpjcURWU0ZGSlI4NmpvbUcyaERtS2JsSzh1NUdqTlpfbw?oc=5)
+
+---
 
 ### [[보도참고] 식약처, 요로상피암 환자에게 새로운 치료 기회 제공](https://news.google.com/rss/articles/CBMie0FVX3lxTE93NzVjVTRzQzdSTnlENURsaXlCakMtNXNQbXNJeTNJQTJPY0FjU2dPN0FMaE9EVGo4ekE3bDNCTlltWjREQjM4YWFVOEZuYkJ2SzBZM0RpaXEzTWFKZFl6b0ZmT1FZU0F3UHpnLVJGdlEtanpQbXQwSzZFcw?oc=5)
 
