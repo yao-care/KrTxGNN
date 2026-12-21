@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Riluzole 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/riluzole/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Riluzole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Riluzole 관련 뉴스는 무엇인가요?">
-<strong>Riluzole</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Riluzole</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/riluzole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [[광학 생검의 시대 ③] 아미디스 AMDX-8050, 루게릭병 임상 2상 진입 예고하며 신약 개발 판도 바꾼다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
+
+2026-12-20 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 기존 적응증</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
+
+---
 
 ### [[보도참고] 식약처, 근위축성 측삭경화증 치료 희귀의약품 허가](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
 

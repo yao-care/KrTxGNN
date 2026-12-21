@@ -3,9 +3,9 @@ layout: default
 title: "수막구균 감염 (meningococcal infection) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "수막구균 감염 (meningococcal infection) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 6개."
+description: "수막구균 감염 (meningococcal infection) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 6개."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 수막구균 감염 (meningococcal infection) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="수막구균 감염 (meningococcal infection) 관련 뉴스는 무엇인가요?">
-<strong>수막구균 감염 (meningococcal infection)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 6개입니다.
+<strong>수막구균 감염 (meningococcal infection)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [환자가 생존하더라도 이 질병은 평생 후유증을 남길 수 있습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1FUcXZaaXdFZDhIdnBBeFVpSFQxbXBVRjJ4V2wyNWZSZm9ILWRYaWwxRXlmNTBRRDBQc2lSWW1sd2lRUy1tb1NRbWVZWXZ3d182WldlbXg2ZDBIUzJ2WURnRVpqOUJBZk0wanNKMk5XUUtzc2ZKSGhBZTczeVo2Zkc3akNBT0l4UkxB?oc=5)
+
+2026-12-20
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1FUcXZaaXdFZDhIdnBBeFVpSFQxbXBVRjJ4V2wyNWZSZm9ILWRYaWwxRXlmNTBRRDBQc2lSWW1sd2lRUy1tb1NRbWVZWXZ3d182WldlbXg2ZDBIUzJ2WURnRVpqOUJBZk0wanNKMk5XUUtzc2ZKSGhBZTczeVo2Zkc3akNBT0l4UkxB?oc=5)
+
+---
 
 ### [수막구균성 질환 확산 위험에 대한 사전 예방 및 통제.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdTQtbXlCMmNFX1V4ckt6bktHREFrLVcwUDFoRmxXNzh1ZHg4ejU2MW1iNjVPU1VCazlMeUw2Qjl6d0dSd200YThNX2xxRFozNllSWnF6WmtPZHA1WkRQbmo0cUV0VUQ0aHZGc2Z3S0hBYzBfM3FtMkJielVJY1pHUk9Mb0Q1eDdkb1ZfTXlENEk?oc=5)
 

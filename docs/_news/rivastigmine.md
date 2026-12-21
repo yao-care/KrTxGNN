@@ -35,6 +35,16 @@ last_modified_at: 2026-12-21
 
 ## 관련 뉴스 (50건)
 
+### [[특별기고] 발기부전약 ‘미로데나필’ 치매 예방 치료의 새 시대를 연다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5faVpPcEVEQVNIV0VPTHQ5ZVUwWU41WkEtYTg5dmZoN29zenVva0tidTZVbEVYYjI5WFZCeVY3Wm5xUnZGeHRfRkFkalpTREJIekkyQjRQZjJ5T1RHQnVFQWw0aW1KTVI4Q2QyV9IBcEFVX3lxTFBnTUxuUHhBWGwyN28xMlhPakl1MXAydlZwUnFtN1dPcTZ5MGNPWEQ4NEFtX0N2TlY0OS0wOG1vWHZ6cmpYandwR3E1d2ZrTWtRVmEzWUUyUm9NeFFWRmdPbk8wY3otR2RmVFU5RFlXbnE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE5faVpPcEVEQVNIV0VPTHQ5ZVUwWU41WkEtYTg5dmZoN29zenVva0tidTZVbEVYYjI5WFZCeVY3Wm5xUnZGeHRfRkFkalpTREJIekkyQjRQZjJ5T1RHQnVFQWw0aW1KTVI4Q2QyV9IBcEFVX3lxTFBnTUxuUHhBWGwyN28xMlhPakl1MXAydlZwUnFtN1dPcTZ5MGNPWEQ4NEFtX0N2TlY0OS0wOG1vWHZ6cmpYandwR3E1d2ZrTWtRVmEzWUUyUm9NeFFWRmdPbk8wY3otR2RmVFU5RFlXbnE?oc=5)
+
+---
+
 ### [[장석영의 '실버 산업' 현황과 전망] 너무 이른 나이에 찾아온 치매, 흔들리는 가족의 시간](https://news.google.com/rss/articles/CBMiakFVX3lxTE96RmtpQzhON0tHbVZXSG1lOG9UY05MTmYxeF83WjZfLUE4MXlCMThBaDVtS2ZJM3dwZ2hnblI0MnFCS09xX3dIaDRzekluSWdVRDJ3ZWhwaG15RkJfUDdEU28zWXBEbWNnRVE?oc=5)
 
 2026-12-21 <span class="news-indication-tag">치매</span>
@@ -45,6 +55,16 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [주 1회 '집밥' 요리 습관, 고령층 치매 발병 위험 최대 67% 낮춘다 : 라이프](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWnRraFh6VTZzM0NaLWVQcmIydmVBLXhfNGo0N3hqRXlseVhuY2owZ1NPellKLVhuRGRTd0RPN3RNd2pZQUtGSlpSZjU2el9HRXgzWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWnRraFh6VTZzM0NaLWVQcmIydmVBLXhfNGo0N3hqRXlseVhuY2owZ1NPellKLVhuRGRTd0RPN3RNd2pZQUtGSlpSZjU2el9HRXgzWQ?oc=5)
+
+---
+
 ### [치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
 
 2026-12-20 <span class="news-indication-tag">암</span> <span class="news-indication-tag">치매</span>
@@ -52,6 +72,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
+
+---
+
+### [[광학 생검의 시대 ③] 아미디스 AMDX-8050, 루게릭병 임상 2상 진입 예고하며 신약 개발 판도 바꾼다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
+
+2026-12-20 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
-
----
-
-### [“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
-
----
-
-### [하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [건강+]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVXdVcWhKeWo3YTZ6Tl91enByNzFfYlBoV21LSXJsaHBuVUJsakwzSXJlamxyY3NMeXNnQUFvNkV1ZG1vd2RONFR6NnZkTG1PNGtaeEJjTk_SAVRBVV95cUxQdFp2Qkw2QUlOTzV3aWF1eDU1TkZkby1RVU9XNzBEZ0NnYmJOcHhibjYxMnU0LXJWblV0WTdSTmhES2JMNzdjNzZyeTdnOUQ4WlI1UHQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVXdVcWhKeWo3YTZ6Tl91enByNzFfYlBoV21LSXJsaHBuVUJsakwzSXJlamxyY3NMeXNnQUFvNkV1ZG1vd2RONFR6NnZkTG1PNGtaeEJjTk_SAVRBVV95cUxQdFp2Qkw2QUlOTzV3aWF1eDU1TkZkby1RVU9XNzBEZ0NnYmJOcHhibjYxMnU0LXJWblV0WTdSTmhES2JMNzdjNzZyeTdnOUQ4WlI1UHQ?oc=5)
-
----
-
-### [서울대학교 묵인희 교수팀, 알츠하이머병 미세아교세포의 AXL 기능 저하 원인 규명](https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTUI3c2Y5T0hZM1R1YUFLb0VQZ1ExanBLdjdSemVaMmxDQmY2TFlzTmFpT01UR0drd2RwZDNweVh2eXBSZHRHTU9vckx4U3FrUlctYXA5M2diZzlEQ3ZBR2hXVW15RGFUWWdvQmtVVkM?oc=5)
-
-2026-12-13 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [한국강사신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTUI3c2Y5T0hZM1R1YUFLb0VQZ1ExanBLdjdSemVaMmxDQmY2TFlzTmFpT01UR0drd2RwZDNweVh2eXBSZHRHTU9vckx4U3FrUlctYXA5M2diZzlEQ3ZBR2hXVW15RGFUWWdvQmtVVkM?oc=5)
 
 ---
 

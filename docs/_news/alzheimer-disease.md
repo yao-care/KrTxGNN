@@ -34,6 +34,14 @@ last_modified_at: 2026-12-21
 
 ## 관련 뉴스 (50건)
 
+### [[특별기고] 발기부전약 ‘미로데나필’ 치매 예방 치료의 새 시대를 연다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5faVpPcEVEQVNIV0VPTHQ5ZVUwWU41WkEtYTg5dmZoN29zenVva0tidTZVbEVYYjI5WFZCeVY3Wm5xUnZGeHRfRkFkalpTREJIekkyQjRQZjJ5T1RHQnVFQWw0aW1KTVI4Q2QyV9IBcEFVX3lxTFBnTUxuUHhBWGwyN28xMlhPakl1MXAydlZwUnFtN1dPcTZ5MGNPWEQ4NEFtX0N2TlY0OS0wOG1vWHZ6cmpYandwR3E1d2ZrTWtRVmEzWUUyUm9NeFFWRmdPbk8wY3otR2RmVFU5RFlXbnE?oc=5)
+
+2026-12-21
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE5faVpPcEVEQVNIV0VPTHQ5ZVUwWU41WkEtYTg5dmZoN29zenVva0tidTZVbEVYYjI5WFZCeVY3Wm5xUnZGeHRfRkFkalpTREJIekkyQjRQZjJ5T1RHQnVFQWw0aW1KTVI4Q2QyV9IBcEFVX3lxTFBnTUxuUHhBWGwyN28xMlhPakl1MXAydlZwUnFtN1dPcTZ5MGNPWEQ4NEFtX0N2TlY0OS0wOG1vWHZ6cmpYandwR3E1d2ZrTWtRVmEzWUUyUm9NeFFWRmdPbk8wY3otR2RmVFU5RFlXbnE?oc=5)
+
+---
+
 ### [[장석영의 '실버 산업' 현황과 전망] 너무 이른 나이에 찾아온 치매, 흔들리는 가족의 시간](https://news.google.com/rss/articles/CBMiakFVX3lxTE96RmtpQzhON0tHbVZXSG1lOG9UY05MTmYxeF83WjZfLUE4MXlCMThBaDVtS2ZJM3dwZ2hnblI0MnFCS09xX3dIaDRzekluSWdVRDJ3ZWhwaG15RkJfUDdEU28zWXBEbWNnRVE?oc=5)
 
 2026-12-21
@@ -42,11 +50,27 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [주 1회 '집밥' 요리 습관, 고령층 치매 발병 위험 최대 67% 낮춘다 : 라이프](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWnRraFh6VTZzM0NaLWVQcmIydmVBLXhfNGo0N3hqRXlseVhuY2owZ1NPellKLVhuRGRTd0RPN3RNd2pZQUtGSlpSZjU2el9HRXgzWQ?oc=5)
+
+2026-12-20
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWnRraFh6VTZzM0NaLWVQcmIydmVBLXhfNGo0N3hqRXlseVhuY2owZ1NPellKLVhuRGRTd0RPN3RNd2pZQUtGSlpSZjU2el9HRXgzWQ?oc=5)
+
+---
+
 ### [치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
 
 2026-12-20
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
+
+---
+
+### [[광학 생검의 시대 ③] 아미디스 AMDX-8050, 루게릭병 임상 2상 진입 예고하며 신약 개발 판도 바꾼다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
+
+2026-12-20
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ last_modified_at: 2026-12-21
 2026-12-12
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5)
-
----
-
-### [치매 청소세포, 도구는 늘었는데 스위치 꺼져…치료 패러다임 전환](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJS0dsXzdaWGZnU2JlVWRSUUt2SF9OUGxQZ1hVRUNrWnExY28zNFFYYUlaMFNJa0JFN0prZ19DQ3hxXzg2UjBiQjZSRl9wMERhcy05T1NR?oc=5)
-
-2026-12-11
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJS0dsXzdaWGZnU2JlVWRSUUt2SF9OUGxQZ1hVRUNrWnExY28zNFFYYUlaMFNJa0JFN0prZ19DQ3hxXzg2UjBiQjZSRl9wMERhcy05T1NR?oc=5)
-
----
-
-### [‘하루 4.5분’에 치매 위험 50% 뚝… 연구로 밝혀진 비밀](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
-
-2026-12-11
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
-
----
-
-### [입술포진 바이러스, 이제 알츠하이머병의 주요 원인 후보로 떠오름](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVY1lYNGNPd0JVQjVJRW1KMFdaX25FUmxwcUZDQXhaZUxKUDVFOWdOcFdLZTdOQ1NMTUNsLXc2TDZDREY4M1FsVTYxYw?oc=5)
-
-2026-12-10
-
-출처: [GeekNews](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVY1lYNGNPd0JVQjVJRW1KMFdaX25FUmxwcUZDQXhaZUxKUDVFOWdOcFdLZTdOQ1NMTUNsLXc2TDZDREY4M1FsVTYxYw?oc=5)
 
 ---
 

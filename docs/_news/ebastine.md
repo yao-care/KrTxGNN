@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ebastine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ebastine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Ebastine 관련 뉴스는 무엇인가요?">
-<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (27건)
+
+### [주사피부염 진단, 혈액 검사만으로 충분할까… 임상적 유용성 입증 실패 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
+
+---
+
+### [겨울 비염, 찬 공기에 콧물/재채기 터질 때 관리법](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRmhUdnJqMmt4c0pyTzNiWGY2YWpYMEdHTmZqWmE1NExBd2RZWnJPSVRBMDBMdXpuTlZlSmJJeXc5WUFQeHVFZXNFODZUc2c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [CCBS뉴스](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRmhUdnJqMmt4c0pyTzNiWGY2YWpYMEdHTmZqWmE1NExBd2RZWnJPSVRBMDBMdXpuTlZlSmJJeXc5WUFQeHVFZXNFODZUc2c?oc=5)
+
+---
 
 ### [[DH times/AI]“AI로 불필요한 침습적 심장검사를 줄일 수 있을까”…관상동맥질환 진단의 경제성 주목](https://news.google.com/rss/articles/CBMiakFVX3lxTE9KLUVlRWhmRk9mcHNlQjdmSnZKRlNfakQ5VFJyZV92SGhLdEl3MzhDZlFTVjlIZVZDZTVyWkFlS3Z2YWJpXzBQUkNvNXFVQ2xmZElWN0lsSWNiWDhoTVB4Z0xFM0Z3NXg4VkE?oc=5)
 

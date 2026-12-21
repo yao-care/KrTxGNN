@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "심장병 (heart disease) 관련 뉴스"
+title: "심혈관질환 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심장병 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 5개."
+description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 5개."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-21
 ---
 
-# 심장병 (heart disease) 관련 뉴스
+# 심혈관질환 (heart disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="심장병 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심장병 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 5개입니다.
+<p class="key-answer" data-question="심혈관질환 (heart disease) 관련 뉴스는 무엇인가요?">
+<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘심장병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘심혈관질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -34,6 +34,14 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [심혈관질환 위험 줄여주는 "SGLT2 억제제"](https://news.google.com/rss/articles/CBMiREFVX3lxTFBTT3FZX0FSUEp0RDBYUzFTQzNseV9Mc0RkY3o5WEZUVUQ1ekRIRk5SUmw5WW1EcEYzXzBtWElla3p3UXJl?oc=5)
+
+2026-12-21
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBTT3FZX0FSUEp0RDBYUzFTQzNseV9Mc0RkY3o5WEZUVUQ1ekRIRk5SUmw5WW1EcEYzXzBtWElla3p3UXJl?oc=5)
+
+---
 
 ### ["발기부전, 심장병의 전조일 수 있다"…혈관 기능 저하와 연관](https://news.google.com/rss/articles/CBMieEFVX3lxTE1VS1g4bk1JV3JjSl9hWE0wcmp1ZGtoUzJUenVUX3JZN1B4WXhpVzRPVUtzMTMwMnlNMy11QTVneU0tNnFOZTgyVmFCVlQzWjBwVGRfa0ZiWklVNXh6VlBIM2IzMjZkaE90UWJKMkI4VmloR1Z2Q0tQYw?oc=5)
 
@@ -424,14 +432,6 @@ last_modified_at: 2026-12-21
 2026-12-02
 
 출처: [서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQTk5RTVTa1JKd01pcWlDNXU2UnB2X0JZX05LUUxPaGpUNTFoVnNKM2hOaUUxcmNjWkRESGE1cHJKLXJwcUNJcEJfM3lJS0wwblhUNEFibFBHVlpickVDaU5OMHFsaDA?oc=5)
-
----
-
-### [하루에 100g만 더 먹어도 심혈관질환 위험 쑥 오르는 ‘초가공식품’](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZ0t1WTZheERTSm1TWnVoMEtzN2wwWUxYRTRHQWZqSm1xR0FvMTVhblZ5UW1pSUZqSzhpZndhRms2RlliREU4V3NhR3RXaGszUWZfSV9vZWE1aHRGZGQ0cmNaaEJ3US1zZEN6bWRTcmg3QWktdkl5WXpTcHFkS1k?oc=5)
-
-2026-12-02
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZ0t1WTZheERTSm1TWnVoMEtzN2wwWUxYRTRHQWZqSm1xR0FvMTVhblZ5UW1pSUZqSzhpZndhRms2RlliREU4V3NhR3RXaGszUWZfSV9vZWE1aHRGZGQ0cmNaaEJ3US1zZEN6bWRTcmg3QWktdkl5WXpTcHFkS1k?oc=5)
 
 ---
 

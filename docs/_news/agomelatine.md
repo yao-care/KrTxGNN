@@ -41,6 +41,26 @@ last_modified_at: 2026-12-21
 
 ## 관련 뉴스 (50건)
 
+### [겨울만 되면 무기력하고 단 음식만 당긴다면, 게으름이 아니라 '계절성 우울' 신호다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
+
+---
+
+### [생선과 우울, 22개 연구가 보여 준 것과 못 보여 준 것](https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rk5LdXo5NmpuRllpZmktbklRLXpXYm5WWHB5ZmQ2dWwzb0VUQnpEeTZ5M2lzeHE0SXRlUEp1enZkRVVwRThPNGQ4dVBTdkxmNzM0aWVXajhWV0dhNnhpLVZ0RE9NT1ZfS21tU01WMA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [피플투데이](https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rk5LdXo5NmpuRllpZmktbklRLXpXYm5WWHB5ZmQ2dWwzb0VUQnpEeTZ5M2lzeHE0SXRlUEp1enZkRVVwRThPNGQ4dVBTdkxmNzM0aWVXajhWV0dhNnhpLVZ0RE9NT1ZfS21tU01WMA?oc=5)
+
+---
+
 ### [산후우울증 앓던 트루디, ♥이대은과 뽀뽀 사진 공개 “벌써 5번째 결혼기념일”](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyQ3pPM3oxX1V0YldXM2VOTG9JNEhsdVM3WmNWVnBRS0t5THZVYWNzYjFPcG92X0hLT0xveFRCbzVEZTdXVVVTZVYtbER4R01ISmtNY19ZMjc0U3NiUHBfSEFCRUhFeW1z?oc=5)
 
 2026-12-21 <span class="news-indication-tag">우울증</span>
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlWmdwSUZxc0lhZHdEcjQ1TW00cWhRYmtjWUZhWjVHQndHWE1wNk5kQkthdE9QdmtnOU8xZHhDQ1I2WTNQeHRMaTRRdkJzNXg4b1htN3JNUENHcFR6dUkyM09QU0JpaXdwR09iVkNiTWU?oc=5)
-
----
-
-### [Xenon, 우울증 치료제 3상 임상시험 긍정적 결과에 주가 20% 급등 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNHkyVE5FVU1MM0MwWFJYOVNfUmhkVHdhLXNCdlpEQU1mWW5oOXg2LWxSVk85ZFVKNTNlNDVxZk1Gd01Nc3NtZXpUU3lvYzc2M1I0d0lubWJrUTFBNUV4ellCd3JMRS14bHJ5MzZ4eGs?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNHkyVE5FVU1MM0MwWFJYOVNfUmhkVHdhLXNCdlpEQU1mWW5oOXg2LWxSVk85ZFVKNTNlNDVxZk1Gd01Nc3NtZXpUU3lvYzc2M1I0d0lubWJrUTFBNUV4ellCd3JMRS14bHJ5MzZ4eGs?oc=5)
-
----
-
-### [Xenon, azetukalner 우울증 3상 시험서 1차 평가변수 달성 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOG9NT01WaVE3NVZxa3FEMkEwMFdNWjVBUFVzdE9uNEJiRWdnWkFBQWpURmZKSVVxeGcyR1JzdjRIc1phY0JnaTctUnJrcWdTa0lMRF95WGVqSy1ia254QU44SFF4bWc3MVpYQXN5akI?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOG9NT01WaVE3NVZxa3FEMkEwMFdNWjVBUFVzdE9uNEJiRWdnWkFBQWpURmZKSVVxeGcyR1JzdjRIc1phY0JnaTctUnJrcWdTa0lMRF95WGVqSy1ia254QU44SFF4bWc3MVpYQXN5akI?oc=5)
 
 ---
 

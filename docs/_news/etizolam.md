@@ -35,6 +35,26 @@ last_modified_at: 2026-12-21
 
 ## 관련 뉴스 (50건)
 
+### [겨울만 되면 무기력하고 단 음식만 당긴다면, 게으름이 아니라 '계절성 우울' 신호다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
+
+---
+
+### [생선과 우울, 22개 연구가 보여 준 것과 못 보여 준 것](https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rk5LdXo5NmpuRllpZmktbklRLXpXYm5WWHB5ZmQ2dWwzb0VUQnpEeTZ5M2lzeHE0SXRlUEp1enZkRVVwRThPNGQ4dVBTdkxmNzM0aWVXajhWV0dhNnhpLVZ0RE9NT1ZfS21tU01WMA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [피플투데이](https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rk5LdXo5NmpuRllpZmktbklRLXpXYm5WWHB5ZmQ2dWwzb0VUQnpEeTZ5M2lzeHE0SXRlUEp1enZkRVVwRThPNGQ4dVBTdkxmNzM0aWVXajhWV0dhNnhpLVZ0RE9NT1ZfS21tU01WMA?oc=5)
+
+---
+
 ### [산후우울증 앓던 트루디, ♥이대은과 뽀뽀 사진 공개 “벌써 5번째 결혼기념일”](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyQ3pPM3oxX1V0YldXM2VOTG9JNEhsdVM3WmNWVnBRS0t5THZVYWNzYjFPcG92X0hLT0xveFRCbzVEZTdXVVVTZVYtbER4R01ISmtNY19ZMjc0U3NiUHBfSEFCRUhFeW1z?oc=5)
 
 2026-12-21 <span class="news-indication-tag">우울증</span>
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOG9NT01WaVE3NVZxa3FEMkEwMFdNWjVBUFVzdE9uNEJiRWdnWkFBQWpURmZKSVVxeGcyR1JzdjRIc1phY0JnaTctUnJrcWdTa0lMRF95WGVqSy1ia254QU44SFF4bWc3MVpYQXN5akI?oc=5)
-
----
-
-### [근무 중 중상·우울증 겪다 숨진 합천경찰 순직 인정 추진](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eUUyTVFKQ2F6eTZoVXBTRVA1dlRXZkNmZC1LdEFyUXh2NzVwdFRrTTVBNTNwVGE5b1VlQS1wY2duQ0JFZ05iMm5JRGw0OVhqcWthWWhPOUhnQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [경남신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eUUyTVFKQ2F6eTZoVXBTRVA1dlRXZkNmZC1LdEFyUXh2NzVwdFRrTTVBNTNwVGE5b1VlQS1wY2duQ0JFZ05iMm5JRGw0OVhqcWthWWhPOUhnQQ?oc=5)
-
----
-
-### [직장 생활 멀쩡히 해내지만 주말엔 침대 밖 못 나오는 ‘고기능 우울증’의 실체](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wS1pwVXlXRWEySWZya1VqR0ZrYTVOTHZZNDdDQ2FSV1paSWVuQzdxQ1dtVHdnVGxWUzN4Q1hfdlFQdzNrd2VIWG5sX2c0Zw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [인사이트](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wS1pwVXlXRWEySWZya1VqR0ZrYTVOTHZZNDdDQ2FSV1paSWVuQzdxQ1dtVHdnVGxWUzN4Q1hfdlFQdzNrd2VIWG5sX2c0Zw?oc=5)
 
 ---
 

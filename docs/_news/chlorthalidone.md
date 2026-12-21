@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Chlorthalidone 관련 뉴스는 무엇인가요?">
-<strong>Chlorthalidone</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Chlorthalidone</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/chlorthalidone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (45건)
+
+### ["혈압·콜레스테롤보다 더 무섭잖아"…노년 건강 좌우하는 뜻밖의 복병](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
+
+---
 
 ### [[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮아](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
 

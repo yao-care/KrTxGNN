@@ -111,6 +111,16 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">안구건조증</span>
+
+<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘안구건조증 (dry eye syndrome)’ (L5)</span>
+
+출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+---
+
 ### [안구건조증 신약 ‘자이드라’ 특허 무효심판대 올랐다 … 한국 떠난 약, 국산 제네릭으로 돌아오나](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZGVnZW5pVTNySHVWcUttVmR2NUVVRUlVYnEtR3hjYng4aXBpTnpBeHU2UFd5dm93RDdWWTl4TlhrU1FKYnExSHVseHBxM1M4T0k2SC1PLWhQLUIzNTFwVHA5Y080bjA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">안구건조증</span>
@@ -128,16 +138,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
 
 출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tYUxBN2UxS2JsNVB5Z1B1cjFubkdrYXhoODdjRldpRmQydFE2b0ZOM0dtRC1FMHVEbGdjcGNPS0F5cnJCTVU0?oc=5)
-
----
-
-### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">안구건조증</span>
-
-<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘안구건조증 (dry eye syndrome)’ (L5)</span>
-
-출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
 
 ---
 

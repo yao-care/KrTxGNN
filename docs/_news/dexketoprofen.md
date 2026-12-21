@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexketoprofen 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Dexketoprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Dexketoprofen 관련 뉴스는 무엇인가요?">
-<strong>Dexketoprofen</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexketoprofen</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (24건)
+
+### [애런 위긴스, 왼쪽 아킬레스건염… 10~14일 후 재검진 예정](https://news.google.com/rss/articles/CBMiakFVX3lxTFA2ZGZhRG1zUHNmSVFFYklScC12em0wbHVSWE9MVlJOSWNFdHJsRGQ2eHJHVDZaRmk5Tzh6elFCWTJIZ0h5UkdQTG9tUjNBUm9TOXhydVh2bDJPSzduSlBVMFJCdTdYSGNXN3c?oc=5)
+
+2026-12-20 <span class="news-indication-tag">건염</span>
+
+<span class="news-basis">연결 근거: “건염” → 예측 적응증 ‘건염 (tendinitis)’ (L5)</span>
+
+출처: [루키](https://news.google.com/rss/articles/CBMiakFVX3lxTFA2ZGZhRG1zUHNmSVFFYklScC12em0wbHVSWE9MVlJOSWNFdHJsRGQ2eHJHVDZaRmk5Tzh6elFCWTJIZ0h5UkdQTG9tUjNBUm9TOXhydVh2bDJPSzduSlBVMFJCdTdYSGNXN3c?oc=5)
+
+---
 
 ### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
 

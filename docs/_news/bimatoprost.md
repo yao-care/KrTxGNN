@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bimatoprost 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Bimatoprost 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Bimatoprost 관련 뉴스는 무엇인가요?">
-<strong>Bimatoprost</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bimatoprost</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (45건)
+
+### [탈모부터 아토피·건선까지…치료 전 피부 상태 기록 중요한 이유](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+---
 
 ### [서제현 전문의, 한국녹내장학회 ‘연암학술상’ 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWXBWM3A0ZXVtTW5xOGN2Y3QtNWRNekFUZlh1blhtd2pBRTVGc1JRM3Z6bmRHMGlvOGZySDR1Vm9idERVTjZFMEVCRXRnYjJTZURBbk9YU20wekE3YnVjUFctZTRYZ0N2Mnc?oc=5)
 

@@ -35,6 +35,16 @@ last_modified_at: 2026-12-21
 
 ## 관련 뉴스 (50건)
 
+### ["혈압·콜레스테롤보다 더 무섭잖아"…노년 건강 좌우하는 뜻밖의 복병](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
+
+---
+
 ### [[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮아](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
 
 2026-12-20 <span class="news-indication-tag">고혈압</span>
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
 
 출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
-
----
-
-### [[건강포커스] "임신 중 고혈압 겪은 여성, 이후 주요 심혈관 사건 위험 2배"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
-
-2026-12-02 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
 
 ---
 

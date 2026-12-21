@@ -38,6 +38,16 @@ last_modified_at: 2026-12-21
 
 ## 관련 뉴스 (50건)
 
+### ["혈압·콜레스테롤보다 더 무섭잖아"…노년 건강 좌우하는 뜻밖의 복병](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
+
+---
+
 ### [[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮아](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
 
 2026-12-20 <span class="news-indication-tag">고혈압</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
-
----
-
-### [몸 많이 움직여야 건강에 좋다더니 “상식 깨졌다”…日서 나온 연구 결과 보니](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
 
 ---
 

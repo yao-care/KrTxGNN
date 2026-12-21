@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Plerixafor 관련 뉴스는 무엇인가요?">
-<strong>Plerixafor</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Plerixafor</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (36건)
 
 ### [Tempest, 다발성 골수종 CAR-T 임상서 평가 가능 환자 전원 반응 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heno5NDA1ZjIxck1jTTNadnF6MDRNakJyTWo2aW40WFRrWDZwbEl1YlJOZ21tV1AzSWhWWGx5R1ZPQk9tRzdJTHdEMTNyUjlFalA2anMwaEJJQkhrclZTZW81Tl94MnlUNDI0cTQ2bDY?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “다발성 골수종” → 기존 적응증</span>
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heno5NDA1ZjIxck1jTTNadnF6MDRNakJyTWo2aW40WFRrWDZwbEl1YlJOZ21tV1AzSWhWWGx5R1ZPQk9tRzdJTHdEMTNyUjlFalA2anMwaEJJQkhrclZTZW81Tl94MnlUNDI0cTQ2bDY?oc=5)
+
+---
+
+### [한미약품 급성골수성백혈병 신약 임상 1·2상서 '10명 중 8명' 치료 반응](https://news.google.com/rss/articles/CBMic0FVX3lxTFBaby10Vlo1MVVITnpiZG9ScHNIb2VGX010cUI3YzJvU05INmZuQzRFMjgxXzZIOGU3M2E2TGZlaE5VdDFMbDlGdmUtbGh5WTNoSFpuelVzbS1rTDNfdldmLUl1R2FDbDYxUEdRYjg5OU9zcjA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L5)</span>
+
+출처: [비즈니스포스트](https://news.google.com/rss/articles/CBMic0FVX3lxTFBaby10Vlo1MVVITnpiZG9ScHNIb2VGX010cUI3YzJvU05INmZuQzRFMjgxXzZIOGU3M2E2TGZlaE5VdDFMbDlGdmUtbGh5WTNoSFpuelVzbS1rTDNfdldmLUl1R2FDbDYxUEdRYjg5OU9zcjA?oc=5)
 
 ---
 

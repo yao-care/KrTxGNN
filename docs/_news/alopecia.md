@@ -3,9 +3,9 @@ layout: default
 title: "탈모 (alopecia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 34건, 관련 의약품 24개."
+description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 35건, 관련 의약품 24개."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 탈모 (alopecia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="탈모 (alopecia) 관련 뉴스는 무엇인가요?">
-<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 관련 의약품은 24개입니다.
+<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 관련 의약품은 24개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (34건)
+## 관련 뉴스 (35건)
+
+### [탈모부터 아토피·건선까지…치료 전 피부 상태 기록 중요한 이유](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+2026-12-21
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+---
 
 ### [24세에 탈모가 시작됐습니다.](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
 

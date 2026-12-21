@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bromfenac 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Bromfenac 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Bromfenac 관련 뉴스는 무엇인가요?">
-<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [제로멜크림 기미 얼굴 잡티 주근깨 흑자 검버섯 색소침착 피부착색 미백](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tVEMyb2poUUQySWx0RkRzQXFaYTRRSU5hUWN6MDBpUjZTRlFyVUZLVmd1VGxIRWJRR0pCcE5RbTE5cmZqanVn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
+
+출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tVEMyb2poUUQySWx0RkRzQXFaYTRRSU5hUWN6MDBpUjZTRlFyVUZLVmd1VGxIRWJRR0pCcE5RbTE5cmZqanVn?oc=5)
+
+---
 
 ### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ifosfamide 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Ifosfamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Ifosfamide 관련 뉴스는 무엇인가요?">
-<strong>Ifosfamide</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ifosfamide</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/ifosfamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [다이호, 'ASTX030' 골수이형성증후군 3상서 노출 동등성 충족](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0IzOHlvR0NMUDVjWDFtVmtMcVJqMVgyTlFaNk85YTdoRDQzYXVzUUdtVUJGUjJuODVDWU1QbTZyZ3o2cFZ1TFhMZmt2cU1kTFZNV3JBVVR0a2JwM0dsbThQV2YtMzY2M3RaMEFILWZRZ1piZklnd3hHYUlBRTc3SmJWRnRZeXVfbVN4VU5hd3U1RHNTeDIwZGpvRTRUZmNKemNNNVZiNHZPUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">골수이형성증후군</span>
+
+<span class="news-basis">연결 근거: “골수이형성증후군” → 예측 적응증 ‘골수이형성증후군 (myelodysplastic syndrome)’ (L5)</span>
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0IzOHlvR0NMUDVjWDFtVmtMcVJqMVgyTlFaNk85YTdoRDQzYXVzUUdtVUJGUjJuODVDWU1QbTZyZ3o2cFZ1TFhMZmt2cU1kTFZNV3JBVVR0a2JwM0dsbThQV2YtMzY2M3RaMEFILWZRZ1piZklnd3hHYUlBRTc3SmJWRnRZeXVfbVN4VU5hd3U1RHNTeDIwZGpvRTRUZmNKemNNNVZiNHZPUQ?oc=5)
+
+---
 
 ### [고등급 장액성 난소암 환자 295명 중 285명서 종양 유전체 분석 성공](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYUV4MjlWRXBDTU1BeWJKZi1SVUs1NUlJZ3FOdXlfdWVYdmkxWjJmLTNibnJMNHBXN0xpbEl6WGF3TXNuaUFuTFpkRTFBYzN2Mlp6SnU2R0Q3VVd1azZBQWpyVzc3RDA5Z05rTw?oc=5)
 

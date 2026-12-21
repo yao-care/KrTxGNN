@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "간질환 (hepatitis) 관련 뉴스"
+title: "B형간염 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "간질환 (hepatitis) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 10개."
+description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 10개."
 permalink: /news/hepatitis/
 last_modified_at: 2026-12-21
 ---
 
-# 간질환 (hepatitis) 관련 뉴스
+# B형간염 (hepatitis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="간질환 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>간질환 (hepatitis)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 10개입니다.
+<p class="key-answer" data-question="B형간염 (hepatitis) 관련 뉴스는 무엇인가요?">
+<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 10개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘간질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘B형간염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -37,7 +37,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (15건)
+
+### [만성 B형간염 치료문턱 낮췄다. - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+
+2026-12-21
+
+출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+
+---
 
 ### [간질환은 왜 뒤늦게 발견될까…조기 진단의 사각지대](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12Z3g5OGQzZGdaUUlCNlR4bElnamdOWXh3dGxFQ25hbHRGcWdHQllDNHY1SF9sOFRfek9URE45SWpQNmt5UjE2SF95dGNKbGVQaWFteGpUMVo3b0tOdFpidEY1QWNHb3M?oc=5)
 

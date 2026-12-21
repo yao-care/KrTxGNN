@@ -3,7 +3,7 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 47건, 관련 의약품 14개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 14개."
 permalink: /news/common-cold/
 last_modified_at: 2026-12-21
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 관련 의약품은 14개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 14개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,63 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (47건)
+## 관련 뉴스 (50건)
+
+### [옆 동네는 무료인데…대상포진 접종도 지역 격차 - KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE12Wlp6a0h4bFV4cGNCYU15dUlSZDVnMzNtTDRJTlJCUUNKQmJvb29wR25FczVpMksxVHNlTnZlYlZaNkpEQkJjZFJaU2dlN0JyaktzX2J5OWlZNTNUQmtYbkNzR3h3QQ?oc=5)
+
+2026-12-21
+
+출처: [KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE12Wlp6a0h4bFV4cGNCYU15dUlSZDVnMzNtTDRJTlJCUUNKQmJvb29wR25FczVpMksxVHNlTnZlYlZaNkpEQkJjZFJaU2dlN0JyaktzX2J5OWlZNTNUQmtYbkNzR3h3QQ?oc=5)
+
+---
+
+### [[질병과 건강 이야기] 겨울감기 나을 틈을 줘야 한다](https://news.google.com/rss/articles/CBMidEFVX3lxTE9oNS1HeE1PTXVjT3J2aFR1LTI2YTY3cV9vOEN5WTBPV1l5RUx2X0tzNDUzSVZKVk5nVndlZ1B0eUZMRHV4MkZfQWEyOF96MXpiVVZKNFhyakdXVFVORzdhOEt5a3NCd1huQllabGJzWTNrR0Vp?oc=5)
+
+2026-12-21
+
+출처: [부산일보](https://news.google.com/rss/articles/CBMidEFVX3lxTE9oNS1HeE1PTXVjT3J2aFR1LTI2YTY3cV9vOEN5WTBPV1l5RUx2X0tzNDUzSVZKVk5nVndlZ1B0eUZMRHV4MkZfQWEyOF96MXpiVVZKNFhyakdXVFVORzdhOEt5a3NCd1huQllabGJzWTNrR0Vp?oc=5)
+
+---
+
+### [조아제약, 종합 감기약 '콜콜콜드연질캡슐' 출시](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ib1F3Z214M0xVZWxWMU9VR1M3Tk1VNXpNMEJ4dHNXZDdiRFZGQTRNLVhhWXc2eXRmQTBpUFdwX0JUNndrUXpQRUVlVkdFVFFrN2UxV1pPQ1NWSTBBY2sySlo0OGFOYWRZd1loR9IBb0FVX3lxTE9LanJGUWNfUFlRb3VrSEw1VHJVNERBM3hnVFJRRkFOa0tMWmRnc2xnY3FWbHFNdTF4UFhBeTV2UzJNakVvVDduOVpxbDhWZk4xRER4NVVqY0JIbUpOSU9tMjRYenJZRHZRR1N2bXVvSQ?oc=5)
+
+2026-12-21
+
+출처: [e-의료정보](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ib1F3Z214M0xVZWxWMU9VR1M3Tk1VNXpNMEJ4dHNXZDdiRFZGQTRNLVhhWXc2eXRmQTBpUFdwX0JUNndrUXpQRUVlVkdFVFFrN2UxV1pPQ1NWSTBBY2sySlo0OGFOYWRZd1loR9IBb0FVX3lxTE9LanJGUWNfUFlRb3VrSEw1VHJVNERBM3hnVFJRRkFOa0tMWmRnc2xnY3FWbHFNdTF4UFhBeTV2UzJNakVvVDduOVpxbDhWZk4xRER4NVVqY0JIbUpOSU9tMjRYenJZRHZRR1N2bXVvSQ?oc=5)
+
+---
+
+### [SK바이오사이언스, 영아 감기·폐렴 막는 항체약 글로벌 임상 돌입](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Rdm1IX09qRXk4RHFVa3hkU2ZzMXFJNnd3OENZeEd0aWlOdmROOTRxRjVWc2VvZHI2RUYzd0szdExtcklYc3lWNjhOVHl0YmZSZU8tVjZydE9WdkJ0cjRJZG53?oc=5)
+
+2026-12-21
+
+출처: [이코노미스트](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Rdm1IX09qRXk4RHFVa3hkU2ZzMXFJNnd3OENZeEd0aWlOdmROOTRxRjVWc2VvZHI2RUYzd0szdExtcklYc3lWNjhOVHl0YmZSZU8tVjZydE9WdkJ0cjRJZG53?oc=5)
+
+---
+
+### [조아제약, ‘콜콜콜드’…"기침·코·목 어떤 감기든 콜콜"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZWVZBNlY2UmtqZTV0UUFZalVKYXNocV9oM25SR0pVd20xVFFtUXlrQlllbEhzcVlJTEhjNmdITlZROEh2SENqbG9JUkJzeUFJeFJBNk9DQ1ZyVUo4UWhMMg?oc=5)
+
+2026-12-21
+
+출처: [메트로신문](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZWVZBNlY2UmtqZTV0UUFZalVKYXNocV9oM25SR0pVd20xVFFtUXlrQlllbEhzcVlJTEhjNmdITlZROEh2SENqbG9JUkJzeUFJeFJBNk9DQ1ZyVUo4UWhMMg?oc=5)
+
+---
+
+### [조승우, 감기로 공연 불참 사과 "저질스러운 면역력… 제 탓"](https://news.google.com/rss/articles/CBMibkFVX3lxTE0tWnJjbkplRHFyc3VieFdmM1g4eERUamtwdzBzc29KS2FURzBaYTBydFRjWXNwVS1POWFkU3lkdkh3ZVU5YTM3Ty11WHpiWE9pZ1J0Y3ZuUTBuLWZaLXdCVUFOdi1lUDhMM2ctNWx30gFzQVVfeXFMTV9hb2hiazcwR19PUkJfSWo3SWtiT2Z4eEJJcVpkcWdSbFlGdFZKcmhJM2c1RlQ0ZnZuV3RibnktQVRDNGhEVVRYT3lkWXNrZWlxeFdoc1FPV01mOWNuV0FrOUdDakxOMndOaHdZQmNiZVBMbw?oc=5)
+
+2026-12-21
+
+출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE0tWnJjbkplRHFyc3VieFdmM1g4eERUamtwdzBzc29KS2FURzBaYTBydFRjWXNwVS1POWFkU3lkdkh3ZVU5YTM3Ty11WHpiWE9pZ1J0Y3ZuUTBuLWZaLXdCVUFOdi1lUDhMM2ctNWx30gFzQVVfeXFMTV9hb2hiazcwR19PUkJfSWo3SWtiT2Z4eEJJcVpkcWdSbFlGdFZKcmhJM2c1RlQ0ZnZuV3RibnktQVRDNGhEVVRYT3lkWXNrZWlxeFdoc1FPV01mOWNuV0FrOUdDakxOMndOaHdZQmNiZVBMbw?oc=5)
+
+---
+
+### [“추위·감기, 기본 상식만 지켜도 막는다”… 3대 수칙과 ‘V자 귀 마사지’ 소개](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4emthSnpwazVTWGtHdmwzMG9Nb3hiLVlBUFY1Z3JFZVI0UnU0dlhhaTNpQmVTOGp0U0VteVphS0Z2NlhqNEpfU3phTHBxc2c?oc=5)
+
+2026-12-21
+
+출처: [CCBS뉴스](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4emthSnpwazVTWGtHdmwzMG9Nb3hiLVlBUFY1Z3JFZVI0UnU0dlhhaTNpQmVTOGp0U0VteVphS0Z2NlhqNEpfU3phTHBxc2c?oc=5) · [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mSUhnTUZCRHVhYzhUWTBwS0cxSlJaUkl4VVVDSExmclBqa284Qi1mLXphQndQWkhVaEpqWGIxN25IWVN6cFFkalBHT1lUQQ?oc=5)
+
+---
 
 ### [“추위·감기, 기본 상식만 지켜도 막는다”… 3대 수칙과 ‘V자 귀 마사지’ 소개](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5Qm1UWUVJdldkUVZ0cVdXQzdHWVJ1RU1aNUJ0WG12VWQ3YkZlenVCa1FUX2FoYmhzQnB1alNxS1BPMmFyUDBjc3V2Z185cllwbjM4?oc=5)
 
@@ -381,38 +437,6 @@ last_modified_at: 2026-12-21
 2026-12-03
 
 출처: [로이슈](https://news.google.com/rss/articles/CBMid0FVX3lxTE1WbmFKNDkwaWtuZnZXc0pVMklOZTdNV2xxbmVYMUdFLVVsdmRMeTl3TjM5Z3U0MHU3VFhIS1RGaFgzTDhUb0hVbXczcFZhTFV3WkU5SVVxTHdXRTZQM2JDSUdHQ2pHLW8zRnBRalc4WmhkMk5saFcw?oc=5)
-
----
-
-### [일반 담배·전자담배 병행 흡연…알레르기 비염 진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
-
-2026-12-03
-
-출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
-
----
-
-### [때이른 독감에 약국 북적…고열·목 통증 호소 환자 늘어](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IdGtlUEhOX0NFVXIzNFUtcFFGc0Y5TUhPbV9qWGIzbUxyaURjcFdqRzlwc0tYYVlsWnNaM3pIdmdPRWctN09wLTV5ejVCYldVcVE5VDZVcFRUYWlaa0U4SXln?oc=5)
-
-2026-12-03
-
-출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IdGtlUEhOX0NFVXIzNFUtcFFGc0Y5TUhPbV9qWGIzbUxyaURjcFdqRzlwc0tYYVlsWnNaM3pIdmdPRWctN09wLTV5ejVCYldVcVE5VDZVcFRUYWlaa0U4SXln?oc=5)
-
----
-
-### [겨울철 알레르기 비염, 전자담배 병행 흡연도 위험…진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
-
-2026-12-03
-
-출처: [금융경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
-
----
-
-### [이기찬 ‘감기 2026’ 감기 예방 나선 질병청…노래로 건강 캠페인](https://news.google.com/rss/articles/CBMiO0FVX3lxTE54bUtNdEtETDQxUTZZb2l3amM1NGh2cHk1NWIyT3ZqWW5pY041NVoyeFMzUTlxMGpIYy1Z?oc=5)
-
-2026-12-01
-
-출처: [식약일보](https://news.google.com/rss/articles/CBMiO0FVX3lxTE54bUtNdEtETDQxUTZZb2l3amM1NGh2cHk1NWIyT3ZqWW5pY041NVoyeFMzUTlxMGpIYy1Z?oc=5)
 
 ---
 

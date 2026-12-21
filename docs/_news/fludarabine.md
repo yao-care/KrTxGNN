@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fludarabine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Fludarabine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Fludarabine 관련 뉴스는 무엇인가요?">
-<strong>Fludarabine</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Fludarabine</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (28건)
+
+### [다이호, 'ASTX030' 골수이형성증후군 3상서 노출 동등성 충족](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0IzOHlvR0NMUDVjWDFtVmtMcVJqMVgyTlFaNk85YTdoRDQzYXVzUUdtVUJGUjJuODVDWU1QbTZyZ3o2cFZ1TFhMZmt2cU1kTFZNV3JBVVR0a2JwM0dsbThQV2YtMzY2M3RaMEFILWZRZ1piZklnd3hHYUlBRTc3SmJWRnRZeXVfbVN4VU5hd3U1RHNTeDIwZGpvRTRUZmNKemNNNVZiNHZPUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">골수이형성증후군</span>
+
+<span class="news-basis">연결 근거: “골수이형성증후군” → 예측 적응증 ‘골수이형성증후군 (myelodysplastic syndrome)’ (L2)</span>
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0IzOHlvR0NMUDVjWDFtVmtMcVJqMVgyTlFaNk85YTdoRDQzYXVzUUdtVUJGUjJuODVDWU1QbTZyZ3o2cFZ1TFhMZmt2cU1kTFZNV3JBVVR0a2JwM0dsbThQV2YtMzY2M3RaMEFILWZRZ1piZklnd3hHYUlBRTc3SmJWRnRZeXVfbVN4VU5hd3U1RHNTeDIwZGpvRTRUZmNKemNNNVZiNHZPUQ?oc=5)
+
+---
 
 ### [Tempest, 다발성 골수종 CAR-T 임상서 평가 가능 환자 전원 반응 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heno5NDA1ZjIxck1jTTNadnF6MDRNakJyTWo2aW40WFRrWDZwbEl1YlJOZ21tV1AzSWhWWGx5R1ZPQk9tRzdJTHdEMTNyUjlFalA2anMwaEJJQkhrclZTZW81Tl94MnlUNDI0cTQ2bDY?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Calcipotriol 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Calcipotriol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Calcipotriol 관련 뉴스는 무엇인가요?">
-<strong>Calcipotriol</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Calcipotriol</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (37건)
+
+### [탈모부터 아토피·건선까지…치료 전 피부 상태 기록 중요한 이유](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+---
+
+### [제로멜크림 기미 얼굴 잡티 주근깨 흑자 검버섯 색소침착 피부착색 미백](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tVEMyb2poUUQySWx0RkRzQXFaYTRRSU5hUWN6MDBpUjZTRlFyVUZLVmd1VGxIRWJRR0pCcE5RbTE5cmZqanVn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L3)</span>
+
+출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tVEMyb2poUUQySWx0RkRzQXFaYTRRSU5hUWN6MDBpUjZTRlFyVUZLVmd1VGxIRWJRR0pCcE5RbTE5cmZqanVn?oc=5)
+
+---
 
 ### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 

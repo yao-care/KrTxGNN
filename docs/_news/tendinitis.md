@@ -3,9 +3,9 @@ layout: default
 title: "건염 (tendinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 11개."
+description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 11개."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 건염 (tendinitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="건염 (tendinitis) 관련 뉴스는 무엇인가요?">
-<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 11개입니다.
+<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [애런 위긴스, 왼쪽 아킬레스건염… 10~14일 후 재검진 예정](https://news.google.com/rss/articles/CBMiakFVX3lxTFA2ZGZhRG1zUHNmSVFFYklScC12em0wbHVSWE9MVlJOSWNFdHJsRGQ2eHJHVDZaRmk5Tzh6elFCWTJIZ0h5UkdQTG9tUjNBUm9TOXhydVh2bDJPSzduSlBVMFJCdTdYSGNXN3c?oc=5)
+
+2026-12-20
+
+출처: [루키](https://news.google.com/rss/articles/CBMiakFVX3lxTFA2ZGZhRG1zUHNmSVFFYklScC12em0wbHVSWE9MVlJOSWNFdHJsRGQ2eHJHVDZaRmk5Tzh6elFCWTJIZ0h5UkdQTG9tUjNBUm9TOXhydVh2bDJPSzduSlBVMFJCdTdYSGNXN3c?oc=5)
+
+---
 
 ### [[칼럼] 겨울철 준비운동 없이 달리기 시작했다면... 아킬레스건염 주의해야](https://news.google.com/rss/articles/CBMicEFVX3lxTE8xcmh3UERINDZ1MmlWcFFONmZid0FVZV9hdTZ2Q0JHTUV6ek80MXpudXRoMVhORmUwbDM4dUYyTXd1dkRwaTNsMEFzbEFvbEtlMGhEbUgzaTFxRFFQclVHLURoc1FHVVAwTGstelRqbnY?oc=5)
 

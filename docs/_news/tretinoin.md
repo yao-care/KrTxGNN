@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Tretinoin 관련 뉴스는 무엇인가요?">
-<strong>Tretinoin</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Tretinoin</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (31건)
+## 관련 뉴스 (34건)
+
+### [“하루 걸음 수 1000보 이상 줄었다면… 무릎 골관절염 의심을”](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
+
+---
+
+### [무릎 골관절염 환자 41.6%, 진단 전 하루 걸음 수 1000보 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MQldJOVBLZEl5eF80MDkwajN2RXJQSmFEcmQwb0hJTDFUc1JCV3FsUG1ULWlHeHRYVW1Qd3NJWUlGTWY1czRzSlR2ZXhLYzRwRTVsUzVLMXoteU9mVkJEcXpZU3NVMnpyZmhmbA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
+
+출처: [뉴스토피아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MQldJOVBLZEl5eF80MDkwajN2RXJQSmFEcmQwb0hJTDFUc1JCV3FsUG1ULWlHeHRYVW1Qd3NJWUlGTWY1czRzSlR2ZXhLYzRwRTVsUzVLMXoteU9mVkJEcXpZU3NVMnpyZmhmbA?oc=5)
+
+---
 
 ### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZzY2VXlVVlRDdWJRaVl2RE9WSkpEaGZ2d0owNmVVYjJWOUUzOEN3SU1Rdllkb18zM3RmU0VHakVORndTaDhSblQxTkFIOE1acVFCQnBB?oc=5)
 
@@ -60,6 +80,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
 
 출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUjcxbWxTOGlzUmljUTktLXB1Vi11eGs0RUdBbmtJNmh2RzRNV1IwZ0pIZnJjcy1vbmJBRjZlSWlkWm1ZelU3TnMzUjhhcEt0Y09MM3hSbGZ0VVBrcmNUWlhyaXZnQkE?oc=5)
+
+---
+
+### [TG-C도 못 넘은 골관절염 치료제 문턱…K바이오, 후보군 가능성은](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlNTX2JnR2ZVUkY3cU1xcGVUQlZKTzVHUUlIc29oV2c2eVVOUmMwQWRickxuMExLa3cwc01YZGNrcU9rdUdubW9NS0hDZy1kNE51YWpiUG5IckJYUUZxQUVoQ0VmeEt3eEVmVnZOVy1SNGJkUU1GTDJIeVNMMmlTLQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlNTX2JnR2ZVUkY3cU1xcGVUQlZKTzVHUUlIc29oV2c2eVVOUmMwQWRickxuMExLa3cwc01YZGNrcU9rdUdubW9NS0hDZy1kNE51YWpiUG5IckJYUUZxQUVoQ0VmeEt3eEVmVnZOVy1SNGJkUU1GTDJIeVNMMmlTLQ?oc=5)
 
 ---
 

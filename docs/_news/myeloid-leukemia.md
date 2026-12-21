@@ -3,9 +3,9 @@ layout: default
 title: "골수성백혈병 (myeloid leukemia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골수성백혈병 (myeloid leukemia) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 15개."
+description: "골수성백혈병 (myeloid leukemia) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 15개."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 골수성백혈병 (myeloid leukemia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="골수성백혈병 (myeloid leukemia) 관련 뉴스는 무엇인가요?">
-<strong>골수성백혈병 (myeloid leukemia)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 15개입니다.
+<strong>골수성백혈병 (myeloid leukemia)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 15개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [한미약품 급성골수성백혈병 신약 임상 1·2상서 '10명 중 8명' 치료 반응](https://news.google.com/rss/articles/CBMic0FVX3lxTFBaby10Vlo1MVVITnpiZG9ScHNIb2VGX010cUI3YzJvU05INmZuQzRFMjgxXzZIOGU3M2E2TGZlaE5VdDFMbDlGdmUtbGh5WTNoSFpuelVzbS1rTDNfdldmLUl1R2FDbDYxUEdRYjg5OU9zcjA?oc=5)
+
+2026-12-16
+
+출처: [비즈니스포스트](https://news.google.com/rss/articles/CBMic0FVX3lxTFBaby10Vlo1MVVITnpiZG9ScHNIb2VGX010cUI3YzJvU05INmZuQzRFMjgxXzZIOGU3M2E2TGZlaE5VdDFMbDlGdmUtbGh5WTNoSFpuelVzbS1rTDNfdldmLUl1R2FDbDYxUEdRYjg5OU9zcjA?oc=5)
+
+---
 
 ### [한미약품 투스페티닙 3제 병용, 급성골수성백혈병 1/2상서 34명 중 28명 반응](https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTUczUWJhRG5VZ2pBcklDSWpmQzZFTVBoNGFIMHJjWWFaVUZBNkliUk4zbms3dXBpREs5c2lqamJUMjk5alNlUnN2Qy1iMnkwNHlrNUZVVHlOelJlb01DcFRMTzFNOG5OeldsYXlzNklzaVA3anRz?oc=5)
 

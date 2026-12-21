@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Benralizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Benralizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Benralizumab 관련 뉴스는 무엇인가요?">
-<strong>Benralizumab</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Benralizumab</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (31건)
+## 관련 뉴스 (32건)
+
+### [주사피부염 진단, 혈액 검사만으로 충분할까… 임상적 유용성 입증 실패 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
+
+---
 
 ### [아트랄자 반응 아토피 피부염 환자, 투약 휴지 가능성 제시](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnUHQ5UzFJQXhObFQyMS1qXy1TNzdRRFdPNk5pNk8zTlJ4VU5UX1V4STZUMHp3MHR2NWVmZmF3empyODNwalE1cS1Kei1jZGo0VTJuYWIxdjhWQTYxTTJyODJnX0J4YWVu?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tocilizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Tocilizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Tocilizumab 관련 뉴스는 무엇인가요?">
-<strong>Tocilizumab</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Tocilizumab</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (40건)
+## 관련 뉴스 (44건)
+
+### [하루 걸음 수, 평소보다 1000보 줄었다면…무릎 관절염 신호일수도](https://news.google.com/rss/articles/CBMib0FVX3lxTE90UF96Y3ZLX2JOamxsRjgwSzJ4eDVRc3VyaUlUdUxjMXgxc0pVY2lFeVVWOGN2RzRMbEx1clZ6V1N3S29haWhtTzFKUFhNV2FidjExNjZONGlnLWlEM2VueWFRcWl2VWxaVGlFck1GQdIBZkFVX3lxTE5aNU1Ddzg1QUNVQzkyX1hGWXNHdFVTMzZYTkNIUVAyWVAyYWpXSDJiWnRwU0RNV21vQlQ5ejBGRXB1eklXMWNMaXVKczNBeGtxQXpQeUNXT2hjcEItUXY2NDhqX2tfZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE90UF96Y3ZLX2JOamxsRjgwSzJ4eDVRc3VyaUlUdUxjMXgxc0pVY2lFeVVWOGN2RzRMbEx1clZ6V1N3S29haWhtTzFKUFhNV2FidjExNjZONGlnLWlEM2VueWFRcWl2VWxaVGlFck1GQdIBZkFVX3lxTE5aNU1Ddzg1QUNVQzkyX1hGWXNHdFVTMzZYTkNIUVAyWVAyYWpXSDJiWnRwU0RNV21vQlQ5ejBGRXB1eklXMWNMaXVKczNBeGtxQXpQeUNXT2hjcEItUXY2NDhqX2tfZw?oc=5)
+
+---
+
+### [“관절염 초기 신호”…걸음 수 살펴봐야 하는 이유](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hanVSSFRPcGF4Rm1TY1B4czhNSTZ6cF9JWkg5dE1yMVI1MWIxTGNCeFhiTldwc0JyMDdXNC1zeWRYdzlEVVR2SFkyZXl1cEFJR29fMzN2REYyWl9mbS05WtIBeEFVX3lxTFBIUGVrcmtPZVg2TlN5Uk1ZSE96LVdsWmptMVByZzFEclJHZVpXQWdJd2JNbnVjQUhMUkgtLWlacFJiZmFzMTA5b21fY2w3WllTaHJEaWpDY3lHbllOcjNxcExzeTAzazNlb3VQcW5vc0hDN3NsQ0oxWg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hanVSSFRPcGF4Rm1TY1B4czhNSTZ6cF9JWkg5dE1yMVI1MWIxTGNCeFhiTldwc0JyMDdXNC1zeWRYdzlEVVR2SFkyZXl1cEFJR29fMzN2REYyWl9mbS05WtIBeEFVX3lxTFBIUGVrcmtPZVg2TlN5Uk1ZSE96LVdsWmptMVByZzFEclJHZVpXQWdJd2JNbnVjQUhMUkgtLWlacFJiZmFzMTA5b21fY2w3WllTaHJEaWpDY3lHbllOcjNxcExzeTAzazNlb3VQcW5vc0hDN3NsQ0oxWg?oc=5)
+
+---
 
 ### [대한류마티스학회, 1월 17일 연수강좌…8일까지 사전등록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV2cxdkYwOGU4N2RHVkVQdXRLMXZOTnRYSk04OFphX3d0dXJFLWt1SUpmZDFIUTdVQlkxRENGZnN5cGFCLS1kQjBZR3NLdnktWVEtazZkbVRNOXRIaUFQT29pR2k?oc=5)
 
@@ -136,6 +156,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
 
 출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
+
+---
+
+### [허리가 뻣뻣해지는 축성척추관절염 … 달라진 치료 기준 제시](https://news.google.com/rss/articles/CBMia0FVX3lxTE03SFl1T1I1bWhRcFlNMTQ4RG51YmZrd3dEQXRjMkFVak9fcTZoRVpvbGZmOU40djlkVWxHb0NMSFpIdGpuX2xBaEpFNzR2cld2SW9mMUFfakQzLVhwWWJuRWlwS1JCMWE0cE5z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [재활뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE03SFl1T1I1bWhRcFlNMTQ4RG51YmZrd3dEQXRjMkFVak9fcTZoRVpvbGZmOU40djlkVWxHb0NMSFpIdGpuX2xBaEpFNzR2cld2SW9mMUFfakQzLVhwWWJuRWlwS1JCMWE0cE5z?oc=5)
 
 ---
 
@@ -256,6 +286,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
 
 출처: [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE53N0pPMXJkNTZxZFplclMtdm9WUkhFU3UxU19wVWVyN2FRRmxBLWdkRTE4ZXJDNEwwSjBZUTgxdWM5OFhDWGhHa0pndVgwS3NCWTJLekltUWZ6QU52UDQ3RlBDVW1adWpfd0Qw?oc=5)
+
+---
+
+### [건국대병원 민홍기 교수, '축성척추관절염' 달라진 치료 기준 제시](https://news.google.com/rss/articles/CBMickFVX3lxTFBOZHNtVnZzRjd2aHRxRmJXYlVpcU1sTmYzdVQtWThCamczckJ3dnB1YjMyaTVaUGRUaTlxSkV6dTQyZk5pZDRIWTlDUkJDZFFvVWNvVTl4SzJVRlhGblh1R0tHa3prVDQxQS1ILW9femVNdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBOZHNtVnZzRjd2aHRxRmJXYlVpcU1sTmYzdVQtWThCamczckJ3dnB1YjMyaTVaUGRUaTlxSkV6dTQyZk5pZDRIWTlDUkJDZFFvVWNvVTl4SzJVRlhGblh1R0tHa3prVDQxQS1ILW9femVNdw?oc=5)
 
 ---
 

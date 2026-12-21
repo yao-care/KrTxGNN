@@ -44,6 +44,26 @@ last_modified_at: 2026-12-21
 
 ## 관련 뉴스 (50건)
 
+### [만성 B형간염 치료문턱 낮췄다. - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span> <span class="news-indication-tag">B형 간염</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
+
+출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+
+---
+
+### [AI로 뇌·암 연구 발표 빅파마는 임상보다 투자앞서](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kUDZQLTZjU0Q4SVBEYzZhSE9yVElMdUNILWtmcHNPbzFnaHpVa1lobHEyUENSVGlUQlFPajZzU25oTlBLUTNDTHU1Q2laNmg4RWZxYjNBQUdsbWZ0T3RoM3RsNjhMR29VamlPQ0dB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
+
+출처: [중소기업신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kUDZQLTZjU0Q4SVBEYzZhSE9yVElMdUNILWtmcHNPbzFnaHpVa1lobHEyUENSVGlUQlFPajZzU25oTlBLUTNDTHU1Q2laNmg4RWZxYjNBQUdsbWZ0T3RoM3RsNjhMR29VamlPQ0dB?oc=5)
+
+---
+
 ### [AI로 뇌·암 연구 발표 빅파마는 임상보다 투자앞서](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tT2V5cUxfa3lMb2dSWVd1c2JWRjZyMDFOMzU5LVpIS1J3dlFYNEY0dXMtME1WbEdXR1JBZkxLdDBJaENpbmVUWnNGcWtZYVR2YjB2Qkpya3dWNXFVSEdPUV9zX2FBQWdoNk9neQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">암</span>
@@ -141,6 +161,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
 
 출처: [소셜타임스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GeGVDWkI1ejZXc3RKTHotMnNWMVRMa250VzdBWm41dHg5MGlJN1ZkQTRQWEpHMTdNakctNlc2eTBHZ3NSMjJGdi1YeXhaazJHUjRlSjRmOUZKbEZ6T1hXbm9xTlczVFJNaW1TYWRIZ9IBc0FVX3lxTFBnN09Kb2k4NjVvb1NWYWxVQUtkM3dKUWp2bDdyWGd6U21YY0RuV1lvUkp4bGhuYU9heDNxYmRIVlZiNF9mMEtRVU50Zm5aSUJtaHdNSzZ3T0MzdjNEVFFhMFNiWFFuWXZRTHEyaEtCUHlXN2c?oc=5)
+
+---
+
+### [MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축](https://news.google.com/rss/articles/CBMiakFVX3lxTE5qcGJXZzJuREhBdzNvVERLbHJxZmg5aUlhS21Sb2RPMXljLVIwaUdRNmVyWnRJWGt2bmF2NXotaGU3Ym9ESllCTVE5NjE3VVRnMDYyUWVnVVNlYkx5dHpvczRZdEEtX0J1QlE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
+
+출처: [AI타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5qcGJXZzJuREhBdzNvVERLbHJxZmg5aUlhS21Sb2RPMXljLVIwaUdRNmVyWnRJWGt2bmF2NXotaGU3Ym9ESllCTVE5NjE3VVRnMDYyUWVnVVNlYkx5dHpvczRZdEEtX0J1QlE?oc=5)
 
 ---
 
@@ -291,6 +321,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yOFJGRDU5VlJnNXY2NTJWZTZYV3A2b2FjT1l5azdzLXRrSm43WVhpMURWUllBYkFoeGVJWVJXVGFlVkg1dlNEdlBzZVZhNDJYS1lWVkhWejc3VFZLdFplNkhWcE85U1NLQ0Ezb0pJbmI4ZWwyN2k1dkstLUpwM3c?oc=5)
+
+---
+
+### [AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?](https://news.google.com/rss/articles/CBMiXkFVX3lxTE85VEpHVWtBYjBqblVocGVYbU5JbFJPT1Rram9GY2prVl9JRWdlNGZfV0JvbWRxWHZ5UFY2eGl1Tmw2aEZPSkFYdVk3OENkVGp1MjhUVUViSVYwdlhSUFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
+
+출처: [주간경향](https://news.google.com/rss/articles/CBMiXkFVX3lxTE85VEpHVWtBYjBqblVocGVYbU5JbFJPT1Rram9GY2prVl9JRWdlNGZfV0JvbWRxWHZ5UFY2eGl1Tmw2aEZPSkFYdVk3OENkVGp1MjhUVUViSVYwdlhSUFE?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
 
 출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KN00xRHpfOEQzVlczXzV3YURBZTF2LWZIUlMxMEZDTGkwTHJTcEQxaGZISFo5UmRDcXFRSUVSOW5xQ21aZEs0M2lFa3pObm1zaGxiMVduVUE4dndTSldFejNSckQ?oc=5)
-
----
-
-### [MSD·모더나, 맞춤형 mRNA 항암백신 ‘방광암’서도 청신호…고형암 확장 기대](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQSEZnSS1qNXRQYVVhWmhWZDJpUnhXN0JlSDVETVVvTGlrb3RDbXNjNkdQaHFGbEJ5WmtCTVVGcEd1QXFZR1dJd2paUFFUMWVMOFJTQ1FpNm1LUmhhQ05RcGhmTklEYTRLYjdPWdIBcEFVX3lxTE9EampLdTFTY0p3NHh6NkNvQ0JaRTBadzVIaVB6ODRDYzBESVdNLTNfMnBjRXZjanFESVNIeEhTUGVQQmpEVlBWbmZXUEY4aXRWdFl6eEhFNGZxOWxZUGZIUTN1M2I4cTZmOEx4ajQxTXQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">방광암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQSEZnSS1qNXRQYVVhWmhWZDJpUnhXN0JlSDVETVVvTGlrb3RDbXNjNkdQaHFGbEJ5WmtCTVVGcEd1QXFZR1dJd2paUFFUMWVMOFJTQ1FpNm1LUmhhQ05RcGhmTklEYTRLYjdPWdIBcEFVX3lxTE9EampLdTFTY0p3NHh6NkNvQ0JaRTBadzVIaVB6ODRDYzBESVdNLTNfMnBjRXZjanFESVNIeEhTUGVQQmpEVlBWbmZXUEY4aXRWdFl6eEhFNGZxOWxZUGZIUTN1M2I4cTZmOEx4ajQxTXQ?oc=5)
-
----
-
-### [췌장암 더 일찍 발견할 순 없을까… 나이 들어 췌장 건강 지키는 식습관은?](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB3TmZnaXFMM1BMRFlPc3daOWFHZ1NGWUJSbWVvWjhqcG5va21Gd3RSWE9GMGJiUzVxQmRfbVBhT1VLdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB3TmZnaXFMM1BMRFlPc3daOWFHZ1NGWUJSbWVvWjhqcG5va21Gd3RSWE9GMGJiUzVxQmRfbVBhT1VLdw?oc=5)
-
----
-
-### [[신간]고려대 안암병원 장진우 교수, 정위기능 신경외과 교과서 공동 집필](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xQnVNSU5YNVFLYjVXVlM5OGNfdWU2ZFlOeXZMSzlRemJaSnRfOFEyaEx6OVF2eW9xd3dLajJkTHQ0cGROX1hPQnF5LTdON3dLNkMzTjJsUW5NMWxCTFQtV1ViRXNfcG42YXJR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
-
-출처: [재활뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xQnVNSU5YNVFLYjVXVlM5OGNfdWU2ZFlOeXZMSzlRemJaSnRfOFEyaEx6OVF2eW9xd3dLajJkTHQ0cGROX1hPQnF5LTdON3dLNkMzTjJsUW5NMWxCTFQtV1ViRXNfcG42YXJR?oc=5)
-
----
-
-### [모더나·MSD, mRNA 암백신 'mRNA-4157' 방광암 2상 중간분석 통과](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSU1NS2lEWTdXTW45TTFMYmJkZDhRSGNUcWhUckpsVzRfN29rWFNDUWtIbVRsdnBpRi0za3JLaG1BMGM2Qlhzc3JpTjhDeWJSVXIwSkZXNFB0eGx1YjlOa2xVSEgyRmNXZ0V0cXB6VFlTbkNQNTRjR3NtbEx3OUJpLTM5OWpyYnprcmZ3eFJUNHRxSHo0UmNGRXhzQ2JPX2ttaGp1eWpLQS11VS1wYThQVQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">방광암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘신세포암 (renal cell carcinoma (disease))’ (L3)</span>
-
-출처: [더파마뉴스](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSU1NS2lEWTdXTW45TTFMYmJkZDhRSGNUcWhUckpsVzRfN29rWFNDUWtIbVRsdnBpRi0za3JLaG1BMGM2Qlhzc3JpTjhDeWJSVXIwSkZXNFB0eGx1YjlOa2xVSEgyRmNXZ0V0cXB6VFlTbkNQNTRjR3NtbEx3OUJpLTM5OWpyYnprcmZ3eFJUNHRxSHo0UmNGRXhzQ2JPX2ttaGp1eWpLQS11VS1wYThQVQ?oc=5)
 
 ---
 
