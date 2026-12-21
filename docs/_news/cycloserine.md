@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cycloserine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Cycloserine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Cycloserine 관련 뉴스는 무엇인가요?">
-<strong>Cycloserine</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Cycloserine</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (25건)
+
+### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZzY2VXlVVlRDdWJRaVl2RE9WSkpEaGZ2d0owNmVVYjJWOUUzOEN3SU1Rdllkb18zM3RmU0VHakVORndTaDhSblQxTkFIOE1acVFCQnBB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZzY2VXlVVlRDdWJRaVl2RE9WSkpEaGZ2d0owNmVVYjJWOUUzOEN3SU1Rdllkb18zM3RmU0VHakVORndTaDhSblQxTkFIOE1acVFCQnBB?oc=5)
+
+---
+
+### [한 달째 안 씻은 메이크업 브러시, 여드름보다 무서운 건 '감염'이다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUjcxbWxTOGlzUmljUTktLXB1Vi11eGs0RUdBbmtJNmh2RzRNV1IwZ0pIZnJjcy1vbmJBRjZlSWlkWm1ZelU3TnMzUjhhcEt0Y09MM3hSbGZ0VVBrcmNUWlhyaXZnQkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUjcxbWxTOGlzUmljUTktLXB1Vi11eGs0RUdBbmtJNmh2RzRNV1IwZ0pIZnJjcy1vbmJBRjZlSWlkWm1ZelU3TnMzUjhhcEt0Y09MM3hSbGZ0VVBrcmNUWlhyaXZnQkE?oc=5)
+
+---
+
+### [[보도참고] 여드름 관련 화장품의 올바른 사용 방법](https://news.google.com/rss/articles/CBMie0FVX3lxTE05Ukowa0VkU0RnNGJCRnM5MTc5QlpiTHhFR2l5bzlOdkFLUk5SQm5ETHh3TDM0cG56OEdXRXY4OUlsZE12enZHbzFZMEZoMXE2dVlqZ2R5QTNVcV9IN2lnYjBicUJSWDYzb0oxbEZHQlJhZ3JXLW9qb3hvaw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTE05Ukowa0VkU0RnNGJCRnM5MTc5QlpiTHhFR2l5bzlOdkFLUk5SQm5ETHh3TDM0cG56OEdXRXY4OUlsZE12enZHbzFZMEZoMXE2dVlqZ2R5QTNVcV9IN2lnYjBicUJSWDYzb0oxbEZHQlJhZ3JXLW9qb3hvaw?oc=5)
+
+---
 
 ### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
 

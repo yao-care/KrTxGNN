@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ibuprofen 관련 뉴스
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“추위·감기, 기본 상식만 지켜도 막는다”… 3대 수칙과 ‘V자 귀 마사지’ 소개](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5Qm1UWUVJdldkUVZ0cVdXQzdHWVJ1RU1aNUJ0WG12VWQ3YkZlenVCa1FUX2FoYmhzQnB1alNxS1BPMmFyUDBjc3V2Z185cllwbjM4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5Qm1UWUVJdldkUVZ0cVdXQzdHWVJ1RU1aNUJ0WG12VWQ3YkZlenVCa1FUX2FoYmhzQnB1alNxS1BPMmFyUDBjc3V2Z185cllwbjM4?oc=5)
+
+---
+
+### [[기고] 피부 발진보다 먼저 찾아오는 대상포진 신경통… 조기 치료와 통증 관리 중요](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUEdFc2MtRGpMMVBKTE56YUtYU0dKU0dESzVVRjVhYk84N1JuM1lqUDNIOGlsaVpZY3JwSDJ6VlgtTk9pSTNxWDR0TjhCNHpRMmhBd3BQSFhJMWxSUVpabFFiaHhHbXpW?oc=5)
+
+2026-12-21 <span class="news-indication-tag">신경통</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [공감신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUEdFc2MtRGpMMVBKTE56YUtYU0dKU0dESzVVRjVhYk84N1JuM1lqUDNIOGlsaVpZY3JwSDJ6VlgtTk9pSTNxWDR0TjhCNHpRMmhBd3BQSFhJMWxSUVpabFFiaHhHbXpW?oc=5)
+
+---
 
 ### [대한류마티스학회, 1월 17일 연수강좌…8일까지 사전등록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV2cxdkYwOGU4N2RHVkVQdXRLMXZOTnRYSk04OFphX3d0dXJFLWt1SUpmZDFIUTdVQlkxRENGZnN5cGFCLS1kQjBZR3NLdnktWVEtazZkbVRNOXRIaUFQT29pR2k?oc=5)
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
 
 출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
----
-
-### [해열제에도 고열이 지속되면 독감일까요?](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVl9GdWJSWllzQVhNTnpQRUp2N0d2Tmg0bXhIMm1WRlNORXFHT1NrRU5LdHZGTU54dk9YcHZ0cTdVRy1LQ2k2cU1qLUl3d0tIVzZ4cDBRQV8zd2t2M1Z4ZVZtREQ3b0RqSGlQaFYtMXp4cjdnY05J?oc=5)
-
-2026-12-06 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVl9GdWJSWllzQVhNTnpQRUp2N0d2Tmg0bXhIMm1WRlNORXFHT1NrRU5LdHZGTU54dk9YcHZ0cTdVRy1LQ2k2cU1qLUl3d0tIVzZ4cDBRQV8zd2t2M1Z4ZVZtREQ3b0RqSGlQaFYtMXp4cjdnY05J?oc=5)
-
----
-
-### [노인의 계절성 독감 합병증 위험](https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5)
 
 ---
 

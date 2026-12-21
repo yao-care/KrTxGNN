@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ribavirin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ribavirin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ribavirin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Ribavirin 관련 뉴스는 무엇인가요?">
-<strong>Ribavirin</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ribavirin</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/ribavirin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
+
+### [간질환은 왜 뒤늦게 발견될까…조기 진단의 사각지대](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12Z3g5OGQzZGdaUUlCNlR4bElnamdOWXh3dGxFQ25hbHRGcWdHQllDNHY1SF9sOFRfek9URE45SWpQNmt5UjE2SF95dGNKbGVQaWFteGpUMVo3b0tOdFpidEY1QWNHb3M?oc=5)
+
+2026-12-21 <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12Z3g5OGQzZGdaUUlCNlR4bElnamdOWXh3dGxFQ25hbHRGcWdHQllDNHY1SF9sOFRfek9URE45SWpQNmt5UjE2SF95dGNKbGVQaWFteGpUMVo3b0tOdFpidEY1QWNHb3M?oc=5)
+
+---
 
 ### [[건강 100세를 위하여] 만성 B형간염 완치 가능한가?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeWtKYmxFRF9WVUQxM0VjTVYtaFF4OGd6WGJta0FLd3NwMXNtSUhpMHhRaGhldEs2Nk1XQmREVlprTjNhd3YwUUZXcjU0a3pRTWUyOXFTdXJNdHFISS1VWHg0RE85UEVFb0E?oc=5)
 

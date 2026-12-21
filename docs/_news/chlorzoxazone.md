@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Chlorzoxazone 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/chlorzoxazone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Chlorzoxazone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Chlorzoxazone 관련 뉴스는 무엇인가요?">
-<strong>Chlorzoxazone</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Chlorzoxazone</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/chlorzoxazone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (20건)
+
+### [[기고] 피부 발진보다 먼저 찾아오는 대상포진 신경통… 조기 치료와 통증 관리 중요](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUEdFc2MtRGpMMVBKTE56YUtYU0dKU0dESzVVRjVhYk84N1JuM1lqUDNIOGlsaVpZY3JwSDJ6VlgtTk9pSTNxWDR0TjhCNHpRMmhBd3BQSFhJMWxSUVpabFFiaHhHbXpW?oc=5)
+
+2026-12-21 <span class="news-indication-tag">신경통</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “신경통” → 기존 적응증</span>
+
+출처: [공감신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUEdFc2MtRGpMMVBKTE56YUtYU0dKU0dESzVVRjVhYk84N1JuM1lqUDNIOGlsaVpZY3JwSDJ6VlgtTk9pSTNxWDR0TjhCNHpRMmhBd3BQSFhJMWxSUVpabFFiaHhHbXpW?oc=5)
+
+---
 
 ### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
 

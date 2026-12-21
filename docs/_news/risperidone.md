@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risperidone 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Risperidone 관련 뉴스
@@ -37,6 +37,26 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[장석영의 '실버 산업' 현황과 전망] 너무 이른 나이에 찾아온 치매, 흔들리는 가족의 시간](https://news.google.com/rss/articles/CBMiakFVX3lxTE96RmtpQzhON0tHbVZXSG1lOG9UY05MTmYxeF83WjZfLUE4MXlCMThBaDVtS2ZJM3dwZ2hnblI0MnFCS09xX3dIaDRzekluSWdVRDJ3ZWhwaG15RkJfUDdEU28zWXBEbWNnRVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [청년일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE96RmtpQzhON0tHbVZXSG1lOG9UY05MTmYxeF83WjZfLUE4MXlCMThBaDVtS2ZJM3dwZ2hnblI0MnFCS09xX3dIaDRzekluSWdVRDJ3ZWhwaG15RkJfUDdEU28zWXBEbWNnRVE?oc=5)
+
+---
+
+### [‘키토 식단’이 ‘조현병 치료’에 끼치는 영향… “의외의 결과”](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
+
+---
 
 ### [치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJS0dsXzdaWGZnU2JlVWRSUUt2SF9OUGxQZ1hVRUNrWnExY28zNFFYYUlaMFNJa0JFN0prZ19DQ3hxXzg2UjBiQjZSRl9wMERhcy05T1NR?oc=5)
-
----
-
-### [‘하루 4.5분’에 치매 위험 50% 뚝… 연구로 밝혀진 비밀](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnBlc0hRUEZNSE5GbjdHVUJObXhHOU45cmdSZXZ6MV9wb2trQ0RZY0FtSmJNQzJ2RlBlOG11Y0hZNTlweERrcWlYMEVCSFpKOUppSk5COTR3ei1UQ1htdjNzM2lYVG94RUE?oc=5)
-
----
-
-### [뇌 신경신호 조절 수용체 구조 규명…조현병·우울증 새 치료제 개발 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">조현병</span>
-
-<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
 
 ---
 

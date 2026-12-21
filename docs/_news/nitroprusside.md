@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nitroprusside 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/nitroprusside/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nitroprusside 관련 뉴스
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
+
+---
+
+### [변기에서 힘줬을 뿐인데…1시간 내 ‘뇌내출혈’ 위험 37.6배](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOR1Jtd2Y5RDB0VXd0YmZhWkFBbEJZaUs0ZC1mRTE4SlNqYUdieVItbndhNHhUbnVRa05kSDIzVjcxRjZxeWdOMmhiS2x3bmdYWFdkamk1MmM?oc=5)
+
+2026-12-20 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">뇌내출혈</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOR1Jtd2Y5RDB0VXd0YmZhWkFBbEJZaUs0ZC1mRTE4SlNqYUdieVItbndhNHhUbnVRa05kSDIzVjcxRjZxeWdOMmhiS2x3bmdYWFdkamk1MmM?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YSEVsSjc0RDdSMjZrR09FRnBDWnAxUXotdjBsdk5qUzBYRHJfXzRuUTFwU2tSNHM2OFIwTGRVMktHazNqQktTb3I3OE5KcjBCT3hzQ19RVUFWWnVPaTc2ZjZPczZGMDNHV1pn?oc=5)
-
----
-
-### [이윤석, 가발 벗고 탈모 공개…“30대부터 시작”](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMnVmZDFQSUt6bnMwOE5hUDZLdmhHWVIyTVVpUHBKemtaY3BUM0wzdGtiV0lHZnZZY3hFNjZ1UGhDTnkxY2VEV0haUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMnVmZDFQSUt6bnMwOE5hUDZLdmhHWVIyTVVpUHBKemtaY3BUM0wzdGtiV0lHZnZZY3hFNjZ1UGhDTnkxY2VEV0haUQ?oc=5)
 
 ---
 

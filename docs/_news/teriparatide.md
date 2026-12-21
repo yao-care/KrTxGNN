@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Teriparatide 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Teriparatide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Teriparatide 관련 뉴스는 무엇인가요?">
-<strong>Teriparatide</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Teriparatide</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [식후 바로 앉아 있으면 혈당이 더 오른다, 10분 걷기의 힘](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NakE5M1dTVmxVQXRVZ1d6WXUza1k4ODJqX19GbFNwMnh5TU5CM2dxa3VGNy1ndUVGXzM5UWhPZFNXWXU2RUJDOGlmRWZsVmRRNC1sN2c3YzdENTV5LTJkU05uUktrckE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NakE5M1dTVmxVQXRVZ1d6WXUza1k4ODJqX19GbFNwMnh5TU5CM2dxa3VGNy1ndUVGXzM5UWhPZFNXWXU2RUJDOGlmRWZsVmRRNC1sN2c3YzdENTV5LTJkU05uUktrckE?oc=5)
+
+---
 
 ### [[더 건강한 나] 겨울철 고령층 ‘골다공증성 골절’ 주의보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zRXZSWmprb0RDN0E3ZVo3UDFEbGtlUXNZalg2cGI2QU5zeWJVX3NkSWtRLTBvQnVILWRqUTZJU243VkhXMm05LTJUcUVHU1lYdy1MS0NWQkdmR0nSAWBBVV95cUxOZFdIc1BzbEZwc0VvZXhnTlpYU0x5SlBoX0txYXdKelVpR0tfMzlpMHVmRXdyTjkyYUxkQmRtZHJFTy1DZ2tja0UyWnVQVU00YU1BQ05RZ1ltc2VVX2F0R3o?oc=5)
 

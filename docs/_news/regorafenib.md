@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Regorafenib 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Regorafenib 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [AI로 뇌·암 연구 발표 빅파마는 임상보다 투자앞서](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tT2V5cUxfa3lMb2dSWVd1c2JWRjZyMDFOMzU5LVpIS1J3dlFYNEY0dXMtME1WbEdXR1JBZkxLdDBJaENpbmVUWnNGcWtZYVR2YjB2Qkpya3dWNXFVSEdPUV9zX2FBQWdoNk9neQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L2)</span>
+
+출처: [중소기업신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tT2V5cUxfa3lMb2dSWVd1c2JWRjZyMDFOMzU5LVpIS1J3dlFYNEY0dXMtME1WbEdXR1JBZkxLdDBJaENpbmVUWnNGcWtZYVR2YjB2Qkpya3dWNXFVSEdPUV9zX2FBQWdoNk9neQ?oc=5)
+
+---
+
 ### [치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
 
 2026-12-20 <span class="news-indication-tag">암</span> <span class="news-indication-tag">치매</span>
@@ -49,6 +59,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L2)</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
+
+---
+
+### [제품 대신 ‘암 예방·연구’ 알렸다…노바티스·애브비, 소비자 반응 긍정적](https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0lfc2FKRVNhcFBQbko2V0tDYXNTU09xT0txR1dfcUl6eW5FbklvWFJRNXJBdTQtQ014YUpmWWVmV1dzWDBEOUwzcTFSaDl6MnNpS2M1ZTVweWtLajB2N3R4T0pEZDZ1dTNpaXRrOXY4aWJQTjJDUV9oV25zTFYyaHdRNDdEU1V2UXlfbElEdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L2)</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0lfc2FKRVNhcFBQbko2V0tDYXNTU09xT0txR1dfcUl6eW5FbklvWFJRNXJBdTQtQ014YUpmWWVmV1dzWDBEOUwzcTFSaDl6MnNpS2M1ZTVweWtLajB2N3R4T0pEZDZ1dTNpaXRrOXY4aWJQTjJDUV9oV25zTFYyaHdRNDdEU1V2UXlfbElEdw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L2)</span>
 
 출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDVsZFVTdjY1RjA1QVNtZU9FNkhCcVRHMWsxc08wZGJTTldXckJ4UFktay00SVNZeVViOXBRYnJjOHd4WUJraFZ4ODJPZzI2QTNOWEpNSklwcnVqY1h2TFVJWXBTR1VLSXZwZDdhNzNGenAyVWhmS3RJX0xGeHlQQg?oc=5)
-
----
-
-### [모더나·머크, 맞춤형 암백신 방광암서도 재발 억제 가능성…주가 40% 급등 - OBC 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUHd5UVB6czVPSWFqX25FeVREMndWS2ZKT3VCcnhtZ18tdkRHRFpLX0wxdS1qMkJ4M3RzNFhhdkJ3M0xDZkhYanlkRUpEeFdoT0JCSmJOeDhNbWZzMDFZLU5naHN0cDVFT3c?oc=5)
-
-2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">방광암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L2)</span>
-
-출처: [OBC 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUHd5UVB6czVPSWFqX25FeVREMndWS2ZKT3VCcnhtZ18tdkRHRFpLX0wxdS1qMkJ4M3RzNFhhdkJ3M0xDZkhYanlkRUpEeFdoT0JCSmJOeDhNbWZzMDFZLU5naHN0cDVFT3c?oc=5)
-
----
-
-### [화이자 ‘탈제나’+‘엑스탄디’ 전립선암 EU 허가](https://news.google.com/rss/articles/CBMib0FVX3lxTFBUMDFtMjJhOU1yMXJDc0RsWnZqbm5TRzFjQ1A1dF83NFVqZlA3NXd2cGlocExTbW5ob3hFZng1VEZaR1JuVk02aXRCTkFRTzBXbnNaNzJtd1ppNlltT2tsRlpzTUxENnM4ODk2Q0cyUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L2)</span>
-
-출처: [약업신문](https://news.google.com/rss/articles/CBMib0FVX3lxTFBUMDFtMjJhOU1yMXJDc0RsWnZqbm5TRzFjQ1A1dF83NFVqZlA3NXd2cGlocExTbW5ob3hFZng1VEZaR1JuVk02aXRCTkFRTzBXbnNaNzJtd1ppNlltT2tsRlpzTUxENnM4ODk2Q0cyUQ?oc=5)
 
 ---
 

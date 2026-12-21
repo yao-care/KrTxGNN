@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Voglibose 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/voglibose/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Voglibose 관련 뉴스
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“혈당만 낮추는 약인 줄 알았는데?”… 당뇨약 복용 2주 만에 심장 염증 세포가 줄었다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE50SVVlcm03TGxCLUVTRDdzOGs3aEVBUDBocUZ2UVk2ejlnUlo0c3ZoUi1sRDZTSGtXZFNXYmtFWmlIa3poaHNJUGlZS0NHVVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE50SVVlcm03TGxCLUVTRDdzOGs3aEVBUDBocUZ2UVk2ejlnUlo0c3ZoUi1sRDZTSGtXZFNXYmtFWmlIa3poaHNJUGlZS0NHVVU?oc=5)
+
+---
+
+### [식후 바로 앉아 있으면 혈당이 더 오른다, 10분 걷기의 힘](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NakE5M1dTVmxVQXRVZ1d6WXUza1k4ODJqX19GbFNwMnh5TU5CM2dxa3VGNy1ndUVGXzM5UWhPZFNXWXU2RUJDOGlmRWZsVmRRNC1sN2c3YzdENTV5LTJkU05uUktrckE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NakE5M1dTVmxVQXRVZ1d6WXUza1k4ODJqX19GbFNwMnh5TU5CM2dxa3VGNy1ndUVGXzM5UWhPZFNXWXU2RUJDOGlmRWZsVmRRNC1sN2c3YzdENTV5LTJkU05uUktrckE?oc=5)
+
+---
 
 ### [속 편하자고 먹은 흰죽이…혈당지수가 라면의 2배?](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LUmlQdEM0UFQ4T0s3c3dURFhUSEVaSnh6Q1JsQU8zTkRPNFd5cTd4eDBtelZOcHluSFliaGlBQi1GbGpCRHFmVzViNjF2QQ?oc=5)
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [한국식품의약신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ldlo3VEszaVNOSFRVNWoydkN4NTAyUjJacnlQXzJubFFIMGtsSUhYcXZpVzRKVEcydHdibGZRc3JhM0RRdFBzVFp4Nm56R01QcThlVWtnZU53bzBYR2RMbm1nMTVRSW8?oc=5)
-
----
-
-### [당뇨병 신약 연구서 출발한 세포랩, 1형 당뇨병 환아 돕는다](https://news.google.com/rss/articles/CBMibkFVX3lxTE5XalpENklXNUFRaVdLQUNYblR2QmZGbmxmSUJQUXRuWjFRNVFWYVJJdUluc3lyT0pFWElTWWhyWEF5cEZYTWxEQ2V6V2J5VnhuSTlVMjNESTZ6TW1KWF90eFFnMC04eE0xUmZ6aXFB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [팜이데일리](https://news.google.com/rss/articles/CBMibkFVX3lxTE5XalpENklXNUFRaVdLQUNYblR2QmZGbmxmSUJQUXRuWjFRNVFWYVJJdUluc3lyT0pFWElTWWhyWEF5cEZYTWxEQ2V6V2J5VnhuSTlVMjNESTZ6TW1KWF90eFFnMC04eE0xUmZ6aXFB?oc=5)
-
----
-
-### [퓨젠바이오 세포랩, 1형 소아당뇨 환아 지원 기부 캠페인 전개](https://news.google.com/rss/articles/CBMiekFVX3lxTE5TS09Lb0Q0OVh5blU4MEprU0JoZVUwbHVaNzYxOEE1SVZMT2YtNXBCV0ZHRnpwQkhEM2QwWDk2bXRVaTh1OXRjVTNqX3dVcjdqS0E1YzBUdlhBM3lYS0RHeUVtWGNoR3BnNy1WQ0l0NE1UUkVvUEpQVHRn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">소아당뇨</span>
-
-<span class="news-basis">연결 근거: “소아당뇨” → 예측 적응증 ‘IDDM 1’ (L5)</span>
-
-출처: [로이슈](https://news.google.com/rss/articles/CBMiekFVX3lxTE5TS09Lb0Q0OVh5blU4MEprU0JoZVUwbHVaNzYxOEE1SVZMT2YtNXBCV0ZHRnpwQkhEM2QwWDk2bXRVaTh1OXRjVTNqX3dVcjdqS0E1YzBUdlhBM3lYS0RHeUVtWGNoR3BnNy1WQ0l0NE1UUkVvUEpQVHRn?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 42건, 관련 의약품 2개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 43건, 관련 의약품 2개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 관련 의약품은 2개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (42건)
+## 관련 뉴스 (43건)
 
 ### [혈액암 환자들이 질병을 발견하는 데 도움이 된 증상에 대해 이야기합니다.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS21KSW9EVmQxakM0RjBXY25hQ1VmdnJNSnpwQ3NhYmt1Q1RWSXdhQXVjZ3BFR2VLYmZ6NlNMSGlZdVFlenZDQ2RHUjdvcmhOOWh6cUFISnp2WkVwU0x6YmdpRzBJRTQwbzJ1Q1pKbEoxeUVZcXJzc2pYaGZRSlo3aWxaXzRSdHhtc1NhRlV0QUdkV1E?oc=5)
 
@@ -77,6 +77,14 @@ last_modified_at: 2026-12-20
 2026-12-15
 
 출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zVjR4bmFpaTBKMGc2NjdrejF5bHFRbmRicEFudjNFSnRsczNPWmJHbG95WnVYWGpSbzg1U1dRdG1qVUZLNGxjWnJoRndtMDgtZGsxSUs1ZHFDQ09pckY0TVg5X3V6Zw?oc=5)
+
+---
+
+### [HLB이노베이션, 혈액암 CAR-T 치료제 임상 1상서 반응률 85.7%](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PUzlGeER5SVBManhFRktkM0VkTVVGVUstWk9SbHh2VndIQl91WkFuMXJkTHllaFRZM2NRN3JidXk0WnVwMlpYdVF3OVUwelpBaUhNa29Oblc3anMxUlc2ZldXR19qV2tDalRtanN1cGV0ZndVVS1jZnh6clo?oc=5)
+
+2026-12-14
+
+출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PUzlGeER5SVBManhFRktkM0VkTVVGVUstWk9SbHh2VndIQl91WkFuMXJkTHllaFRZM2NRN3JidXk0WnVwMlpYdVF3OVUwelpBaUhNa29Oblc3anMxUlc2ZldXR19qV2tDalRtanN1cGV0ZndVVS1jZnh6clo?oc=5)
 
 ---
 

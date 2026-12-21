@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Chlorambucil 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Chlorambucil 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Chlorambucil 관련 뉴스는 무엇인가요?">
-<strong>Chlorambucil</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Chlorambucil</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (8건)
+
+### [메나리니 그룹과 리부 테라퓨틱스, 2026년 미국혈액학회(ASH) 연례 학술대회에서 다수의 선행 치료 경험 재발성/불응성 공격성 B세포 비호지킨 림프종 환자 대상 초기 제2상 JASPIS-01 임상 데이터 발표](https://news.google.com/rss/articles/CBMic0FVX3lxTE52TEtTdXUxTkpkX1RCS3liTGhlNW5ZTW1KX2FMMG5xZHBSdUJETnV4WDFubFpZZHRUc25iZkE1Y0JHMEhHcVJYbW9nU0xqLW5LOVV1MFJkRldxbmZGdzBSdmNUT3Bma1AwWlBSUXBKRHZCZmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">호지킨 림프종</span>
+
+<span class="news-basis">연결 근거: “호지킨 림프종” → 기존 적응증</span>
+
+출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE52TEtTdXUxTkpkX1RCS3liTGhlNW5ZTW1KX2FMMG5xZHBSdUJETnV4WDFubFpZZHRUc25iZkE1Y0JHMEhHcVJYbW9nU0xqLW5LOVV1MFJkRldxbmZGdzBSdmNUT3Bma1AwWlBSUXBKRHZCZmc?oc=5)
+
+---
 
 ### [메나리니 그룹과 리부 테라퓨틱스, 2026년 미국혈액학회(ASH) 연례 학술대회에서 다수의 선행 치료 경험 재발성/불응성 공격성 B세포 비호지킨 림프종 환자 대상 초기 제2상 JASPIS-01 임상 데이터 발표](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRFV1UUhCUnJqZzJuT0lSRl9nTVZLV2RyX2NyY3BCcW1hWktFYzVGR0NPSkNLQlRuMC16WEQtdlBvLVd6UXVrOE1RUnowUHN2ZzlpYU9kX0x1Z0U?oc=5)
 
@@ -46,6 +56,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">연결 근거: “호지킨 림프종” → 기존 적응증</span>
 
 출처: [ACROFAN](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxRFV1UUhCUnJqZzJuT0lSRl9nTVZLV2RyX2NyY3BCcW1hWktFYzVGR0NPSkNLQlRuMC16WEQtdlBvLVd6UXVrOE1RUnowUHN2ZzlpYU9kX0x1Z0U?oc=5)
+
+---
+
+### [Arvinas, ASH 2026서 zaloblideg 비호지킨림프종 1상 데이터 발표 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iX3pRc2YzQ3Y1VzA4bGVmakxjODh3aG51VjZJQ3QtZXFXYUdJSERTQnh1d0NzRG5DRFFwZ2p3RDNUckVhY0NiTDVHcExtTU5UeVhGRXhxMjJ4QWJyREd5RWlnTkEtZjNGZ2czRTFhTVc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">호지킨림프종</span>
+
+<span class="news-basis">연결 근거: “호지킨림프종” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iX3pRc2YzQ3Y1VzA4bGVmakxjODh3aG51VjZJQ3QtZXFXYUdJSERTQnh1d0NzRG5DRFFwZ2p3RDNUckVhY0NiTDVHcExtTU5UeVhGRXhxMjJ4QWJyREd5RWlnTkEtZjNGZ2czRTFhTVc?oc=5)
 
 ---
 

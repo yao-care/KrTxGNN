@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "요로상피암 (transitional cell carcinoma) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 1개."
 permalink: /news/transitional-cell-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 요로상피암 (transitional cell carcinoma) 관련 뉴스
@@ -52,7 +52,7 @@ last_modified_at: 2026-12-20
 
 2026-12-18
 
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1WTFUb0xYZTFSTFZIUzZDQkx6aFhIWTFvd24wLVBpdUJ4RVBaYnlwMmp2Q3p0TFJOX1FOQ004cmxFS3YtUkZoRXc0Y1ZJVFptdmoxV1ViLVRnVHd4VHR3N25ySWlVR3FWdm1kRTFiOVdnSWc?oc=5)
+출처: [약업신문](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1WTFUb0xYZTFSTFZIUzZDQkx6aFhIWTFvd24wLVBpdUJ4RVBaYnlwMmp2Q3p0TFJOX1FOQ004cmxFS3YtUkZoRXc0Y1ZJVFptdmoxV1ViLVRnVHd4VHR3N25ySWlVR3FWdm1kRTFiOVdnSWc?oc=5)
 
 ---
 
