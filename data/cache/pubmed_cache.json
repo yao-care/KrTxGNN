@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-21T04:09:38.492514",
+  "last_check": "2026-12-21T21:09:25.606946",
   "seen_pmids": {
     "Abatacept": [
       "42858118",
@@ -14403,6 +14403,9 @@
     ],
     "Warfarin Sodium": [
       "43217312"
+    ],
+    "Ribociclib Succinate": [
+      "43218051"
     ]
   }
 }
