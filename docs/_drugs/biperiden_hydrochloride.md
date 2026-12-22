@@ -96,8 +96,8 @@ ChEMBL(EMBL-EBI)에 등록된 Biperiden Hydrochloride의 작용 기전(비공식
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
-| 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
-| 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
+| 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 보고서가 다시 생성되어 이 문장이 없음(2026-12-22: 2026-12-22 보고서 재생성으로 원래 문장이 페이지에 없습니다.; 원래: 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체) | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
+| 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 보고서가 다시 생성되어 이 문장이 없음(2026-12-22: 2026-12-22 보고서 재생성으로 원래 문장이 페이지에 없습니다.; 원래: 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체) | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
 
 <!-- review:end log -->
 

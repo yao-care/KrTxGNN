@@ -33646,7 +33646,10 @@
         }
       ],
       "checked": "2026-12-20",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "2026-12-22 보고서 재생성으로 원래 문장이 페이지에 없습니다."
     },
     {
       "id": "kr-moa-20261220-calcipotriol_monohydrate-1",
@@ -34926,7 +34929,10 @@
         }
       ],
       "checked": "2026-12-20",
-      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+      "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+      "status": "resolved_by_regeneration",
+      "resolved_on": "2026-12-22",
+      "resolved_note": "2026-12-22 보고서 재생성으로 원래 문장이 페이지에 없습니다."
     },
     {
       "id": "kr-moa-20261220-bromocriptine_mesylate-1",
