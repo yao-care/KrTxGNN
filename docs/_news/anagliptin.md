@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Anagliptin 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/anagliptin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Anagliptin 관련 뉴스
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[과학통통 시즌6] 유행에 논문 소매 넣기 - 으심되. 제로슈가.](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5)
+
+---
+
+### [채소 먼저 먹고 탄수화물은 나중에… ‘거꾸로 식사법’이 혈당 완만히 올리는 원리](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
+
+---
 
 ### [심혈관질환 위험 줄여주는 "SGLT2 억제제"](https://news.google.com/rss/articles/CBMiREFVX3lxTFBTT3FZX0FSUEp0RDBYUzFTQzNseV9Mc0RkY3o5WEZUVUQ1ekRIRk5SUmw5WW1EcEYzXzBtWElla3p3UXJl?oc=5)
 
@@ -79,6 +99,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NakE5M1dTVmxVQXRVZ1d6WXUza1k4ODJqX19GbFNwMnh5TU5CM2dxa3VGNy1ndUVGXzM5UWhPZFNXWXU2RUJDOGlmRWZsVmRRNC1sN2c3YzdENTV5LTJkU05uUktrckE?oc=5)
+
+---
+
+### [[데이터] 당뇨병 진단 후 치료율 93.4%…안질환 검사율은 37.8%](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZTRMUXMwQ0RwVVJmNzA0bE4xVDctZjZsdjdfcU9qNW4tV1N2ZkFQV0ZNNjJDM0FMVVdRM25HSmQ1NG9JYk52LVBjeHkybXktZlVzZ1hQSTMwaHMwcGNpSzd4SEg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZTRMUXMwQ0RwVVJmNzA0bE4xVDctZjZsdjdfcU9qNW4tV1N2ZkFQV0ZNNjJDM0FMVVdRM25HSmQ1NG9JYk52LVBjeHkybXktZlVzZ1hQSTMwaHMwcGNpSzd4SEg?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUjE3QlRCMjVQbjFjN2lWb25LOXQzM3BaX3I2RWVvWkhNckVZLTZnTWJBOF9PcWFMdVNjbnB0emIxMm11dUJZVWJZcmN2dFJxRDZfbFNpZW1BT1ZGd3E4ZTZrbmtNb3dDbEpnX05HeHVqLURoQkhUcW9UeUpQZ1E?oc=5)
-
----
-
-### [살 빠지고 혈당 오르자 4년간 당뇨 탓…췌장암 4기 진단 2시간 만에 숨졌다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUHhFallRVlZfUmI4YXlJT1Q1azNMODBpNDRlQTJnMWpuTi1YeEd2S3NmaDUxLVh5b2Z5aEpiRkRFdFpGbzZBbjVTRktsVlVMTmloVmUwa1XSAVRBVV95cUxNeDk4c1BQOGZVTlJacDFsdkxqUV82VXdjaXFkaW1wS28zbFhyNkJLMDA1cXpMMjZWTnlwdWlPclpGUkVSa25nNUNSaEw2cFZrZUh4RGY?oc=5)
-
-2026-12-07 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUHhFallRVlZfUmI4YXlJT1Q1azNMODBpNDRlQTJnMWpuTi1YeEd2S3NmaDUxLVh5b2Z5aEpiRkRFdFpGbzZBbjVTRktsVlVMTmloVmUwa1XSAVRBVV95cUxNeDk4c1BQOGZVTlJacDFsdkxqUV82VXdjaXFkaW1wS28zbFhyNkJLMDA1cXpMMjZWTnlwdWlPclpGUkVSa25nNUNSaEw2cFZrZUh4RGY?oc=5)
-
----
-
-### [“당뇨병 많아진 이유”… 의사는 ‘밥 먹고 한 행동’을 원인으로 지목](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
-
----
-
-### [GLP-1 비만 치료제, 오십견 치료 효과 가능성 확인](https://news.google.com/rss/articles/CBMia0FVX3lxTE41V3gxd3RuajNpVUtuekI5MllKSXBTcUpnLV9CQWlGb05lUlNWb3puTlVPTXA3clVWVDFHV2pFVTU0ajVuNHlrLTRXcjhaU285V0VvNEtmM2FSVkRnalk0U0d0cGg1X3BuZFA4?oc=5)
-
-2026-12-07 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE41V3gxd3RuajNpVUtuekI5MllKSXBTcUpnLV9CQWlGb05lUlNWb3puTlVPTXA3clVWVDFHV2pFVTU0ajVuNHlrLTRXcjhaU285V0VvNEtmM2FSVkRnalk0U0d0cGg1X3BuZFA4?oc=5)
 
 ---
 

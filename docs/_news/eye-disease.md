@@ -3,9 +3,9 @@ layout: default
 title: "안질환 (eye disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "안질환 (eye disease) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 2개."
+description: "안질환 (eye disease) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 2개."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # 안질환 (eye disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="안질환 (eye disease) 관련 뉴스는 무엇인가요?">
-<strong>안질환 (eye disease)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 2개입니다.
+<strong>안질환 (eye disease)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [[데이터] 당뇨병 진단 후 치료율 93.4%…안질환 검사율은 37.8%](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZTRMUXMwQ0RwVVJmNzA0bE4xVDctZjZsdjdfcU9qNW4tV1N2ZkFQV0ZNNjJDM0FMVVdRM25HSmQ1NG9JYk52LVBjeHkybXktZlVzZ1hQSTMwaHMwcGNpSzd4SEg?oc=5)
+
+2026-12-20
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZTRMUXMwQ0RwVVJmNzA0bE4xVDctZjZsdjdfcU9qNW4tV1N2ZkFQV0ZNNjJDM0FMVVdRM25HSmQ1NG9JYk52LVBjeHkybXktZlVzZ1hQSTMwaHMwcGNpSzd4SEg?oc=5)
+
+---
 
 ### [셀트리온, '아이덴젤트' 브라질 출시…안질환 공략](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UejlBUzZYakp0SG9hN3hzbF9rTG15UDFPTHdzbWNRckFxdWpRcVk1dExMS1ozcGRjZkh6c3dka0tYVHpDNzlUWEF4U1VfeWt2cGlwckhDZW9WNGdncTRqZtIBeEFVX3lxTFBRRGZPeVhrdTZTNGI1U3E2bHBSNzFNZ3h2UC00MzlTTzIyTGFOZlZFYUVZYjREVWRhelFMcVhCeEcxMjN5YUhpRHhsZ2djb2ZzSG1FOTVHaXB4c1NZLW1wWHhlWi1XMUxYd1Q5NWY0LTNqMWFqM3QzdA?oc=5)
 

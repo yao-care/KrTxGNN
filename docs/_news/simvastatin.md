@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Simvastatin 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Simvastatin 관련 뉴스
@@ -38,6 +38,26 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[과학통통 시즌6] 유행에 논문 소매 넣기 - 으심되. 제로슈가.](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5)
+
+---
+
+### [채소 먼저 먹고 탄수화물은 나중에… ‘거꾸로 식사법’이 혈당 완만히 올리는 원리](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
+
+---
 
 ### [심혈관질환 위험 줄여주는 "SGLT2 억제제"](https://news.google.com/rss/articles/CBMiREFVX3lxTFBTT3FZX0FSUEp0RDBYUzFTQzNseV9Mc0RkY3o5WEZUVUQ1ekRIRk5SUmw5WW1EcEYzXzBtWElla3p3UXJl?oc=5)
 
@@ -76,6 +96,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NakE5M1dTVmxVQXRVZ1d6WXUza1k4ODJqX19GbFNwMnh5TU5CM2dxa3VGNy1ndUVGXzM5UWhPZFNXWXU2RUJDOGlmRWZsVmRRNC1sN2c3YzdENTV5LTJkU05uUktrckE?oc=5)
+
+---
+
+### [[데이터] 당뇨병 진단 후 치료율 93.4%…안질환 검사율은 37.8%](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZTRMUXMwQ0RwVVJmNzA0bE4xVDctZjZsdjdfcU9qNW4tV1N2ZkFQV0ZNNjJDM0FMVVdRM25HSmQ1NG9JYk52LVBjeHkybXktZlVzZ1hQSTMwaHMwcGNpSzd4SEg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZTRMUXMwQ0RwVVJmNzA0bE4xVDctZjZsdjdfcU9qNW4tV1N2ZkFQV0ZNNjJDM0FMVVdRM25HSmQ1NG9JYk52LVBjeHkybXktZlVzZ1hQSTMwaHMwcGNpSzd4SEg?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE1CSHZENWxldGFWdWdBYndsYl9NSFd0Y2I0ZFFPTDZfbEhTMkxFMVZnUEpSc3p1b2ptdzNrOHBQN3Q3c0xNRU9hekFFWHZvTkN4My1Yb25zV01EWm94ZW00MHgzSEVLM3pFN3fSAW9BVV95cUxNN3l0S0pZOTBGMWNkZFhGNUZPUEZFZi04MzhHenZjdjVNMWt1dkU5MHY2eUgzOE1NeFFNMVlyZ2V5OVhFSV9CZUhGb3BseHFkWVJlX1lGc3ptWmZMNTFUZ2dhZWFMNW9FNUc1dGRKcXM?oc=5)
-
----
-
-### [당뇨·고혈압·심부전 아우른다…LG화학, 치료제 성장판 확대](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
-
----
-
-### [비만치료제, 오십견 치료 옵션 가능성 확인돼](https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaEpFM2pLeVBNcXJNYl91cUUwNEhNbElGM285SHE1el9rOVRLanVuNE92bzlaYWY5US0xekNWNjFuSzF1TW9sZTFqamlnaGpDemFTcVg4MmNIQk85SlNWejlzLUlSeVdFaFNv?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaEpFM2pLeVBNcXJNYl91cUUwNEhNbElGM285SHE1el9rOVRLanVuNE92bzlaYWY5US0xekNWNjFuSzF1TW9sZTFqamlnaGpDemFTcVg4MmNIQk85SlNWejlzLUlSeVdFaFNv?oc=5)
-
----
-
-### [“합병증 위험”… 당뇨병 환자가 ‘욕실’서 조심할 물건 3가지](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUjE3QlRCMjVQbjFjN2lWb25LOXQzM3BaX3I2RWVvWkhNckVZLTZnTWJBOF9PcWFMdVNjbnB0emIxMm11dUJZVWJZcmN2dFJxRDZfbFNpZW1BT1ZGd3E4ZTZrbmtNb3dDbEpnX05HeHVqLURoQkhUcW9UeUpQZ1E?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUjE3QlRCMjVQbjFjN2lWb25LOXQzM3BaX3I2RWVvWkhNckVZLTZnTWJBOF9PcWFMdVNjbnB0emIxMm11dUJZVWJZcmN2dFJxRDZfbFNpZW1BT1ZGd3E4ZTZrbmtNb3dDbEpnX05HeHVqLURoQkhUcW9UeUpQZ1E?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 치매 (alzheimer disease) 관련 뉴스
@@ -33,6 +33,14 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [치매 예방, 운동 지표처럼 관리하는 단계로 - K-EnterTech Hub](https://news.google.com/rss/articles/CBMidkFVX3lxTFB6ZWpBV3RiaG9GaG9yRmpRbVFIM2RNVGw0R3ZJYW1kNVlzNmdpbmV1UHhBOFdnWEk3N2NpQzh0OUYtdDFid3BsRFpBSGZFLXJ0WTdBeGhxTkg1VVZyeXpOcHFPbUZrSGxSQ21reGp2WlltWUR5anc?oc=5)
+
+2026-12-21
+
+출처: [K-EnterTech Hub](https://news.google.com/rss/articles/CBMidkFVX3lxTFB6ZWpBV3RiaG9GaG9yRmpRbVFIM2RNVGw0R3ZJYW1kNVlzNmdpbmV1UHhBOFdnWEk3N2NpQzh0OUYtdDFid3BsRFpBSGZFLXJ0WTdBeGhxTkg1VVZyeXpOcHFPbUZrSGxSQ21reGp2WlltWUR5anc?oc=5)
+
+---
 
 ### [[특별기고] 발기부전약 ‘미로데나필’ 치매 예방 치료의 새 시대를 연다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5faVpPcEVEQVNIV0VPTHQ5ZVUwWU41WkEtYTg5dmZoN29zenVva0tidTZVbEVYYjI5WFZCeVY3Wm5xUnZGeHRfRkFkalpTREJIekkyQjRQZjJ5T1RHQnVFQWw0aW1KTVI4Q2QyV9IBcEFVX3lxTFBnTUxuUHhBWGwyN28xMlhPakl1MXAydlZwUnFtN1dPcTZ5MGNPWEQ4NEFtX0N2TlY0OS0wOG1vWHZ6cmpYandwR3E1d2ZrTWtRVmEzWUUyUm9NeFFWRmdPbk8wY3otR2RmVFU5RFlXbnE?oc=5)
 
@@ -103,6 +111,14 @@ last_modified_at: 2026-12-21
 2026-12-20
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE93bkhVOVFJMG5PbGw3TFd3UExfNUowdTA2ekpScE02YUhIRDl5RmNLNlpSc0dYMi1GRk5PdmwzNXpwamI1NVozb3RuSW41VU0?oc=5)
+
+---
+
+### [잠든 사이 뇌를 씻는 ‘물결’, 나이 들면 왜 약해질까[신경과학 저널클럽]](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoZmdQNnRNb0ZDdDFlaHgzRmZxVGU4d2tjQnBDMHBLcl9MVThvX3MySXVoaHlZUDM4a01kZktVWl9pVldVUGFhNFhJVUpmaGpUZHh6YlVBTnRxUdIBX0FVX3lxTE9ibnlPa3ZHVUxsdnljOGpJVmplQlk5YVFIdW5XakxuZVZNa0UtdTF6U0FSYlJSR1pvYWYzbFFCT25jZWpzSW9Hbmc1SFVuU0ZfYjFKRXVPaC1vNDIyNXp3?oc=5)
+
+2026-12-19
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoZmdQNnRNb0ZDdDFlaHgzRmZxVGU4d2tjQnBDMHBLcl9MVThvX3MySXVoaHlZUDM4a01kZktVWl9pVldVUGFhNFhJVUpmaGpUZHh6YlVBTnRxUdIBX0FVX3lxTE9ibnlPa3ZHVUxsdnljOGpJVmplQlk5YVFIdW5XakxuZVZNa0UtdTF6U0FSYlJSR1pvYWYzbFFCT25jZWpzSW9Hbmc1SFVuU0ZfYjFKRXVPaC1vNDIyNXp3?oc=5)
 
 ---
 
@@ -415,22 +431,6 @@ last_modified_at: 2026-12-21
 2026-12-13
 
 출처: [한국강사신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTUI3c2Y5T0hZM1R1YUFLb0VQZ1ExanBLdjdSemVaMmxDQmY2TFlzTmFpT01UR0drd2RwZDNweVh2eXBSZHRHTU9vckx4U3FrUlctYXA5M2diZzlEQ3ZBR2hXVW15RGFUWWdvQmtVVkM?oc=5)
-
----
-
-### [운동 안해도 된다? 하루 2분만 `이것`하면 치매 위험 28% `뚝` [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SanNPZmcwVm1CYjZ1eW9tYTVQNnFqYVhfMzZwY1lYNThLb0JPNVJfYTNLUmtEdmx1TUhmYnR4Vnh4RjNpR0N6ZjZuTUhadkk4ZG5iZ3k5THp4RGZhMk5LRkRB?oc=5)
-
-2026-12-12
-
-출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SanNPZmcwVm1CYjZ1eW9tYTVQNnFqYVhfMzZwY1lYNThLb0JPNVJfYTNLUmtEdmx1TUhmYnR4Vnh4RjNpR0N6ZjZuTUhadkk4ZG5iZ3k5THp4RGZhMk5LRkRB?oc=5)
-
----
-
-### [치매 위험 요인 1위는 ‘청력 저하’…이어폰 즐겨 쓴다면 주의해야](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5)
-
-2026-12-12
-
-출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbURPRHBTQ1BWbG5CZUZFSXg5VDNtQ0VkTE5lMzZmc184QzNVVlJGdnNCeVJIQUhjRjNCN3dGMDFGQTBxTVdkSkdPVTFidTZ1dFlYbWZCSzFpR1lGdjdlUHhnajdnMlo4Rmtra05TallEdVJNYkHSAWZBVV95cUxOZVpOZEZ4OURFUGRmdkpNbFh1bEJyekNIdGMyXzE0WDVsbVQ3NE1JbkoxOEV3ekx4UHBKdTFZdE83QllZX3hOWEFwd3RpTTdCRll6WEFPc1U1MmxFWlJGODFXa0tpaEE?oc=5)
 
 ---
 

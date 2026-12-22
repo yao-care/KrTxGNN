@@ -3,9 +3,9 @@ layout: default
 title: "골다공증 (osteoporosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 2개."
+description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 2개."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 골다공증 (osteoporosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="골다공증 (osteoporosis) 관련 뉴스는 무엇인가요?">
-<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 2개입니다.
+<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [채소 먼저 먹고 탄수화물은 나중에… ‘거꾸로 식사법’이 혈당 완만히 올리는 원리](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
+
+2026-12-21
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
+
+---
 
 ### [식후 바로 앉아 있으면 혈당이 더 오른다, 10분 걷기의 힘](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NakE5M1dTVmxVQXRVZ1d6WXUza1k4ODJqX19GbFNwMnh5TU5CM2dxa3VGNy1ndUVGXzM5UWhPZFNXWXU2RUJDOGlmRWZsVmRRNC1sN2c3YzdENTV5LTJkU05uUktrckE?oc=5)
 

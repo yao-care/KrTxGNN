@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desvenlafaxine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Desvenlafaxine 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“우울증이 기분 문제뿐?”… 1,290명 뇌 영상 분석하니 ‘뇌 나이 2년 더 늙었다’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
+
+---
 
 ### [겨울만 되면 무기력하고 단 음식만 당긴다면, 게으름이 아니라 '계절성 우울' 신호다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
-
----
-
-### [제논, 우울증 신약 3상 성공…안전성 우려 해소](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5) · [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJTXdlUm1CaksxcUVBWUJDbzdPSWVzN3JYTGdFVHdweTBiV3MzeUI0T0VTVHdnNFpILVZvYktaZ2ZBTFRla09DajgzaHJpdHhFVkRSVGFB?oc=5)
 
 ---
 

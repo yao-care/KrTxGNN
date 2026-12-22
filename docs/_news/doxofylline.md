@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Doxofylline 관련 뉴스
@@ -43,6 +43,56 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [비아트리스 코리아, AI 기반 심혈관질환 관리 포럼 후원](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81ZEs2UDdUemNTTHFvQl9DMUw3b1hEeWlZUEU4WG9ocnNpb2Vsa0p6S2dXRHZXUjhpakRiV2g2eklpQzVxXzdKZEdmWWhoZTdxdG9OOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [이투데이](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81ZEs2UDdUemNTTHFvQl9DMUw3b1hEeWlZUEU4WG9ocnNpb2Vsa0p6S2dXRHZXUjhpakRiV2g2eklpQzVxXzdKZEdmWWhoZTdxdG9OOA?oc=5)
+
+---
+
+### [비아트리스 코리아, 심혈관질환 관리서 AI 활용 가능성 모색 포럼 후원](https://news.google.com/rss/articles/CBMibkFVX3lxTE5vNEpIYXdRd3gxSVp2X1FkVE5xSmlyZXVzN2RpZHJlc2xwVnZmMDJXY0NMalpTb3hCWEhZdG5zTHhUYWRFRkFtVnUxaWRmeEhWY2lxM3V1Uy1GbjBDcGZVYmJ5S3FjMERqZFdGWDNB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [데일리메디팜](https://news.google.com/rss/articles/CBMibkFVX3lxTE5vNEpIYXdRd3gxSVp2X1FkVE5xSmlyZXVzN2RpZHJlc2xwVnZmMDJXY0NMalpTb3hCWEhZdG5zTHhUYWRFRkFtVnUxaWRmeEhWY2lxM3V1Uy1GbjBDcGZVYmJ5S3FjMERqZFdGWDNB?oc=5)
+
+---
+
+### [[이엠디] 비아트리스 코리아, 심혈관질환 관리에서의 AI 활용 가능성 모색 위한 포럼 후원 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UbTdfb0gzUDN2anZDUWdiVTN1SnNoMk04R2FiMWcyTjM1cHVyWERLNU9XckFVZk5hWG9VbGVXb0E2SXgxUnFWMnZ2LWdtWUdjUExfV2hXbU1FU0NsTFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UbTdfb0gzUDN2anZDUWdiVTN1SnNoMk04R2FiMWcyTjM1cHVyWERLNU9XckFVZk5hWG9VbGVXb0E2SXgxUnFWMnZ2LWdtWUdjUExfV2hXbU1FU0NsTFE?oc=5)
+
+---
+
+### [비아트리스 코리아, 심혈관질환 AI 포럼 후원…예측·장기 관리 논의](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VV1FBRk1EMWNVWjdTZ2h1aEdxcGgxV25Oak1Xb3JVRDhEeWUxX3RCa0FIUklBQ056Ymk2NjFaR0xvZkVEWlJDcmVONnptbjBBcV9yZ3JBVEJtLUUwQkFqVFJzUF8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VV1FBRk1EMWNVWjdTZ2h1aEdxcGgxV25Oak1Xb3JVRDhEeWUxX3RCa0FIUklBQ056Ymk2NjFaR0xvZkVEWlJDcmVONnptbjBBcV9yZ3JBVEJtLUUwQkFqVFJzUF8?oc=5)
+
+---
+
+### [알보젠-비아트리스, 심혈관질환 치료제 바세파 국내 공급 '맞손'](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jSjVCRGw4MTVld3ByWlN1MjI3cEJDUFJjRThRX0VSZ1diUWFzbHRXNGNtX3lIT1BRYTNLTVZ2bk5hX3U2dTllNGwyRUt5eTZDYVdIRkJLemVlOU9SZ3FRbmxEbThRbkhMVVgzRmNGWkTSAXRBVV95cUxNTTExQ0hHeWVNU3ZaLWFiVmNBaGkwMVJleVpZNnZYVnBqdE9sdTdQeXlRMS1mSWh5R205M1JMeDRna1hWUy1JY1F1VjJkdU11MmFaRjZBLVNYRzFKTkhPSzdJRXZ5Y1NhUmE1NUhiWnFXZzh2SQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [청년의사](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jSjVCRGw4MTVld3ByWlN1MjI3cEJDUFJjRThRX0VSZ1diUWFzbHRXNGNtX3lIT1BRYTNLTVZ2bk5hX3U2dTllNGwyRUt5eTZDYVdIRkJLemVlOU9SZ3FRbmxEbThRbkhMVVgzRmNGWkTSAXRBVV95cUxNTTExQ0hHeWVNU3ZaLWFiVmNBaGkwMVJleVpZNnZYVnBqdE9sdTdQeXlRMS1mSWh5R205M1JMeDRna1hWUy1JY1F1VjJkdU11MmFaRjZBLVNYRzFKTkhPSzdJRXZ5Y1NhUmE1NUhiWnFXZzh2SQ?oc=5)
+
+---
 
 ### [심혈관질환 위험 줄여주는 "SGLT2 억제제"](https://news.google.com/rss/articles/CBMiREFVX3lxTFBTT3FZX0FSUEp0RDBYUzFTQzNseV9Mc0RkY3o5WEZUVUQ1ekRIRk5SUmw5WW1EcEYzXzBtWElla3p3UXJl?oc=5)
 
@@ -491,56 +541,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [더팩트](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcno2amRLVFJOaHBUc08xM1d0QUJ1cmlIOEItYURkYkYzeDJ1YmdKLVV3bWItZGp5MUVraU5zWXY0WlhrZWk4MVd1aU83WjZSaVZWbTdLVU1DODjSAVZBVV95cUxNRHdjTm5GNlZoZ0E1LW50bHdnTHpfRU9zQU1xR1kxSUZtZ1N4OWlDdE9nM1M3Y2xUTVprVnpSYW4tYUczVW02TXB6RTl4cmZGVDc4eGY0QQ?oc=5)
-
----
-
-### [[스타트UP] 심전도 데이터로 심장질환 찾는다…아슬론, AI 진단 기술 개발](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGRBamtJbzdlcXdyZDVlTUgyay1mTE50R3k5UTB3NHZQNXcwRG52RnVWLW5uMklJT1hNWExibm00T1pXTU8tSkhkR01aRTVkTUFodkJQemhJN1laVV9rX1J1VTFDbkQtbkg0Tk93bHIyeGRyaEZ0WUlHaVQ0VmlYQXc5TzNMbDlPYmMzUzdrX0nSAaQBQVVfeXFMUGk3LUZHWHdNNWJNQm9JWGFacmtKbTJCXzdTODE4TDc1YkNrXzVCQ1dlN1hsbW9PNEJUbGkyVjFJSHQzZDRTQXh0SHBNcTFQa0lmS3BTZDdRbHNMVTJaLTE3YWpLRDFlbHVlZWd3WDFPWkprcGF1LXF2M25oaTNWc1RRUHg3bnZRT0dESklfZ2xfelZRUG9YQ1pOS1ByQkdISEtFbGQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">심장질환</span>
-
-<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [Chosunbiz](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGRBamtJbzdlcXdyZDVlTUgyay1mTE50R3k5UTB3NHZQNXcwRG52RnVWLW5uMklJT1hNWExibm00T1pXTU8tSkhkR01aRTVkTUFodkJQemhJN1laVV9rX1J1VTFDbkQtbkg0Tk93bHIyeGRyaEZ0WUlHaVQ0VmlYQXc5TzNMbDlPYmMzUzdrX0nSAaQBQVVfeXFMUGk3LUZHWHdNNWJNQm9JWGFacmtKbTJCXzdTODE4TDc1YkNrXzVCQ1dlN1hsbW9PNEJUbGkyVjFJSHQzZDRTQXh0SHBNcTFQa0lmS3BTZDdRbHNMVTJaLTE3YWpLRDFlbHVlZWd3WDFPWkprcGF1LXF2M25oaTNWc1RRUHg3bnZRT0dESklfZ2xfelZRUG9YQ1pOS1ByQkdISEtFbGQ?oc=5)
-
----
-
-### [중증 천식약 효과 예측 임상연구 실시](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
-
----
-
-### [K-고혈압 관리, 세계 최고 반열에 우뚝 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
-
----
-
-### [의료 사각지대 심장질환 잡는다…'찾아가는 심초음파' 본격 가동 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcVp5SVZES0lsSUppSXRxRFhoZGVPUW9NVlNIOFd0WllpemZ6YkdzeTU3WVlCVUc2cm9OOUgxbUk2RENRSWszaV9HQi1QTkFTMVlhYQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">심장질환</span>
-
-<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxcVp5SVZES0lsSUppSXRxRFhoZGVPUW9NVlNIOFd0WllpemZ6YkdzeTU3WVlCVUc2cm9OOUgxbUk2RENRSWszaV9HQi1QTkFTMVlhYQ?oc=5)
-
----
-
-### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
-
-2026-12-06 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
 
 ---
 

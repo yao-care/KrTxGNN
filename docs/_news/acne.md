@@ -3,9 +3,9 @@ layout: default
 title: "여드름 (acne) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "여드름 (acne) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 26개."
+description: "여드름 (acne) 관련 건강 뉴스. 뉴스 26건, 관련 의약품 26개."
 permalink: /news/acne/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 여드름 (acne) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="여드름 (acne) 관련 뉴스는 무엇인가요?">
-<strong>여드름 (acne)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 26개입니다.
+<strong>여드름 (acne)</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 관련 의약품은 26개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -57,7 +57,31 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (26건)
+
+### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
+
+2026-12-21
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
+
+---
+
+### [대웅제약 이지덤 릴리프 여드름 트러블 패치, 42매, 6개](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBvZ1BDMnlhZ0lSRk92Q3h4aW9BQjI0M2dILXZQY3U1UnIycXUzcERRV2NUUlNhNTN6LTdPQlBYTHY?oc=5)
+
+2026-12-21
+
+출처: [toss.im](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBvZ1BDMnlhZ0lSRk92Q3h4aW9BQjI0M2dILXZQY3U1UnIycXUzcERRV2NUUlNhNTN6LTdPQlBYTHY?oc=5)
+
+---
+
+### [여드름 손으로 짰다가 흉터가 남았다, 10~15분 온찜질이 먼저인 이유](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RLWJkZ3ZvQWgxZm1ibWV6Q2w5M2pMdzlSOGVNYVRrSk5EWmlwNjZlYi1mVFBqT2daTW5WRmNuc1JaMlBGZkg4OEp2QVg5b0Q2dFlkS0pSUVJDUEp2U3pURWpEQTVPcGM?oc=5)
+
+2026-12-21
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RLWJkZ3ZvQWgxZm1ibWV6Q2w5M2pMdzlSOGVNYVRrSk5EWmlwNjZlYi1mVFBqT2daTW5WRmNuc1JaMlBGZkg4OEp2QVg5b0Q2dFlkS0pSUVJDUEp2U3pURWpEQTVPcGM?oc=5)
+
+---
 
 ### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZzY2VXlVVlRDdWJRaVl2RE9WSkpEaGZ2d0owNmVVYjJWOUUzOEN3SU1Rdllkb18zM3RmU0VHakVORndTaDhSblQxTkFIOE1acVFCQnBB?oc=5)
 

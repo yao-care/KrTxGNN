@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ketoconazole 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/ketoconazole/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Ketoconazole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Ketoconazole 관련 뉴스는 무엇인가요?">
-<strong>Ketoconazole</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Ketoconazole</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/ketoconazole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (38건)
+## 관련 뉴스 (42건)
+
+### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L4)</span>
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
+
+---
+
+### [대웅제약 이지덤 릴리프 여드름 트러블 패치, 42매, 6개](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBvZ1BDMnlhZ0lSRk92Q3h4aW9BQjI0M2dILXZQY3U1UnIycXUzcERRV2NUUlNhNTN6LTdPQlBYTHY?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L4)</span>
+
+출처: [toss.im](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBvZ1BDMnlhZ0lSRk92Q3h4aW9BQjI0M2dILXZQY3U1UnIycXUzcERRV2NUUlNhNTN6LTdPQlBYTHY?oc=5)
+
+---
+
+### [여드름 손으로 짰다가 흉터가 남았다, 10~15분 온찜질이 먼저인 이유](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RLWJkZ3ZvQWgxZm1ibWV6Q2w5M2pMdzlSOGVNYVRrSk5EWmlwNjZlYi1mVFBqT2daTW5WRmNuc1JaMlBGZkg4OEp2QVg5b0Q2dFlkS0pSUVJDUEp2U3pURWpEQTVPcGM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L4)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RLWJkZ3ZvQWgxZm1ibWV6Q2w5M2pMdzlSOGVNYVRrSk5EWmlwNjZlYi1mVFBqT2daTW5WRmNuc1JaMlBGZkg4OEp2QVg5b0Q2dFlkS0pSUVJDUEp2U3pURWpEQTVPcGM?oc=5)
+
+---
 
 ### [주사피부염 진단, 혈액 검사만으로 충분할까… 임상적 유용성 입증 실패 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
 
@@ -62,6 +92,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L4)</span>
 
 출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUjcxbWxTOGlzUmljUTktLXB1Vi11eGs0RUdBbmtJNmh2RzRNV1IwZ0pIZnJjcy1vbmJBRjZlSWlkWm1ZelU3TnMzUjhhcEt0Y09MM3hSbGZ0VVBrcmNUWlhyaXZnQkE?oc=5)
+
+---
+
+### [겨울철 심해지는 아토피 피부염, 올바른 치료와 꾸준한 관리가 중요 [김재원 원장 칼럼]](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKWjNPYzE5bUJTOUM1V3M0Q0hmVEtjdUt5SUdCajRBWEJBaHVja3NDS0gzT1NHdXN0WHhNODRRcWE0QUpJZnl2U3I0SDFramdPVHZlMkdsX1ZZLUIyc19rR3UtVnduaFdsZUJWaGd3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKWjNPYzE5bUJTOUM1V3M0Q0hmVEtjdUt5SUdCajRBWEJBaHVja3NDS0gzT1NHdXN0WHhNODRRcWE0QUpJZnl2U3I0SDFramdPVHZlMkdsX1ZZLUIyc19rR3UtVnduaFdsZUJWaGd3?oc=5)
 
 ---
 

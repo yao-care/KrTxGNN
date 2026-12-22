@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tretinoin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Tretinoin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Tretinoin 관련 뉴스는 무엇인가요?">
-<strong>Tretinoin</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Tretinoin</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (34건)
+## 관련 뉴스 (37건)
+
+### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
+
+---
+
+### [대웅제약 이지덤 릴리프 여드름 트러블 패치, 42매, 6개](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBvZ1BDMnlhZ0lSRk92Q3h4aW9BQjI0M2dILXZQY3U1UnIycXUzcERRV2NUUlNhNTN6LTdPQlBYTHY?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
+
+출처: [toss.im](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBvZ1BDMnlhZ0lSRk92Q3h4aW9BQjI0M2dILXZQY3U1UnIycXUzcERRV2NUUlNhNTN6LTdPQlBYTHY?oc=5)
+
+---
 
 ### [“하루 걸음 수 1000보 이상 줄었다면… 무릎 골관절염 의심을”](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
 
@@ -50,6 +70,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “골관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
+
+---
+
+### [여드름 손으로 짰다가 흉터가 남았다, 10~15분 온찜질이 먼저인 이유](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RLWJkZ3ZvQWgxZm1ibWV6Q2w5M2pMdzlSOGVNYVRrSk5EWmlwNjZlYi1mVFBqT2daTW5WRmNuc1JaMlBGZkg4OEp2QVg5b0Q2dFlkS0pSUVJDUEp2U3pURWpEQTVPcGM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RLWJkZ3ZvQWgxZm1ibWV6Q2w5M2pMdzlSOGVNYVRrSk5EWmlwNjZlYi1mVFBqT2daTW5WRmNuc1JaMlBGZkg4OEp2QVg5b0Q2dFlkS0pSUVJDUEp2U3pURWpEQTVPcGM?oc=5)
 
 ---
 

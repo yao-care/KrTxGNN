@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 5개."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 심혈관질환 (heart disease) 관련 뉴스
@@ -34,6 +34,46 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [비아트리스 코리아, AI 기반 심혈관질환 관리 포럼 후원](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81ZEs2UDdUemNTTHFvQl9DMUw3b1hEeWlZUEU4WG9ocnNpb2Vsa0p6S2dXRHZXUjhpakRiV2g2eklpQzVxXzdKZEdmWWhoZTdxdG9OOA?oc=5)
+
+2026-12-22
+
+출처: [이투데이](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81ZEs2UDdUemNTTHFvQl9DMUw3b1hEeWlZUEU4WG9ocnNpb2Vsa0p6S2dXRHZXUjhpakRiV2g2eklpQzVxXzdKZEdmWWhoZTdxdG9OOA?oc=5)
+
+---
+
+### [비아트리스 코리아, 심혈관질환 관리서 AI 활용 가능성 모색 포럼 후원](https://news.google.com/rss/articles/CBMibkFVX3lxTE5vNEpIYXdRd3gxSVp2X1FkVE5xSmlyZXVzN2RpZHJlc2xwVnZmMDJXY0NMalpTb3hCWEhZdG5zTHhUYWRFRkFtVnUxaWRmeEhWY2lxM3V1Uy1GbjBDcGZVYmJ5S3FjMERqZFdGWDNB?oc=5)
+
+2026-12-22
+
+출처: [데일리메디팜](https://news.google.com/rss/articles/CBMibkFVX3lxTE5vNEpIYXdRd3gxSVp2X1FkVE5xSmlyZXVzN2RpZHJlc2xwVnZmMDJXY0NMalpTb3hCWEhZdG5zTHhUYWRFRkFtVnUxaWRmeEhWY2lxM3V1Uy1GbjBDcGZVYmJ5S3FjMERqZFdGWDNB?oc=5)
+
+---
+
+### [[이엠디] 비아트리스 코리아, 심혈관질환 관리에서의 AI 활용 가능성 모색 위한 포럼 후원 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UbTdfb0gzUDN2anZDUWdiVTN1SnNoMk04R2FiMWcyTjM1cHVyWERLNU9XckFVZk5hWG9VbGVXb0E2SXgxUnFWMnZ2LWdtWUdjUExfV2hXbU1FU0NsTFE?oc=5)
+
+2026-12-22
+
+출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UbTdfb0gzUDN2anZDUWdiVTN1SnNoMk04R2FiMWcyTjM1cHVyWERLNU9XckFVZk5hWG9VbGVXb0E2SXgxUnFWMnZ2LWdtWUdjUExfV2hXbU1FU0NsTFE?oc=5)
+
+---
+
+### [비아트리스 코리아, 심혈관질환 AI 포럼 후원…예측·장기 관리 논의](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VV1FBRk1EMWNVWjdTZ2h1aEdxcGgxV25Oak1Xb3JVRDhEeWUxX3RCa0FIUklBQ056Ymk2NjFaR0xvZkVEWlJDcmVONnptbjBBcV9yZ3JBVEJtLUUwQkFqVFJzUF8?oc=5)
+
+2026-12-22
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VV1FBRk1EMWNVWjdTZ2h1aEdxcGgxV25Oak1Xb3JVRDhEeWUxX3RCa0FIUklBQ056Ymk2NjFaR0xvZkVEWlJDcmVONnptbjBBcV9yZ3JBVEJtLUUwQkFqVFJzUF8?oc=5)
+
+---
+
+### [알보젠-비아트리스, 심혈관질환 치료제 바세파 국내 공급 '맞손'](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jSjVCRGw4MTVld3ByWlN1MjI3cEJDUFJjRThRX0VSZ1diUWFzbHRXNGNtX3lIT1BRYTNLTVZ2bk5hX3U2dTllNGwyRUt5eTZDYVdIRkJLemVlOU9SZ3FRbmxEbThRbkhMVVgzRmNGWkTSAXRBVV95cUxNTTExQ0hHeWVNU3ZaLWFiVmNBaGkwMVJleVpZNnZYVnBqdE9sdTdQeXlRMS1mSWh5R205M1JMeDRna1hWUy1JY1F1VjJkdU11MmFaRjZBLVNYRzFKTkhPSzdJRXZ5Y1NhUmE1NUhiWnFXZzh2SQ?oc=5)
+
+2026-12-21
+
+출처: [청년의사](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jSjVCRGw4MTVld3ByWlN1MjI3cEJDUFJjRThRX0VSZ1diUWFzbHRXNGNtX3lIT1BRYTNLTVZ2bk5hX3U2dTllNGwyRUt5eTZDYVdIRkJLemVlOU9SZ3FRbmxEbThRbkhMVVgzRmNGWkTSAXRBVV95cUxNTTExQ0hHeWVNU3ZaLWFiVmNBaGkwMVJleVpZNnZYVnBqdE9sdTdQeXlRMS1mSWh5R205M1JMeDRna1hWUy1JY1F1VjJkdU11MmFaRjZBLVNYRzFKTkhPSzdJRXZ5Y1NhUmE1NUhiWnFXZzh2SQ?oc=5)
+
+---
 
 ### [심혈관질환 위험 줄여주는 "SGLT2 억제제"](https://news.google.com/rss/articles/CBMiREFVX3lxTFBTT3FZX0FSUEp0RDBYUzFTQzNseV9Mc0RkY3o5WEZUVUQ1ekRIRk5SUmw5WW1EcEYzXzBtWElla3p3UXJl?oc=5)
 
@@ -392,46 +432,6 @@ last_modified_at: 2026-12-21
 2026-12-02
 
 출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84YUhBRzhHckIyUGhPcDBEeG5JV3hYSXUwOFN4ZDEtWTZlVFVxZzhDTjNDY2NFOWRGcGJYWHY0d0JpSzA?oc=5)
-
----
-
-### [‘Partners’ Day’ 성료… 글로벌 VIP와 함께 심장병 어린이 후원, 두윈그룹](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92RTdyNUIydklpR1BmYURQQ0MwaG02UkpZZ1UtM0NENmlaZ3BFTFZ6SERmWGw5SGd6clRhLUtrUFIzZnI0ZlpkTTI5ZnVBUGtVeVFn?oc=5)
-
-2026-12-02
-
-출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92RTdyNUIydklpR1BmYURQQ0MwaG02UkpZZ1UtM0NENmlaZ3BFTFZ6SERmWGw5SGd6clRhLUtrUFIzZnI0ZlpkTTI5ZnVBUGtVeVFn?oc=5)
-
----
-
-### [필리핀 심장병 어린이들에게 희망 전해… 두윈그룹, 국제 자선 골프대회 성료](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnYWkzSklRQWhDZ2wzVEtOU1htSk1Lb3pRUExvQWNfLVV3a2p2Z2tsa203WHZhQWNacEFBODFDR1hXNTR3SGU3dU9EMi1OcmtTcDVj?oc=5)
-
-2026-12-02
-
-출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnYWkzSklRQWhDZ2wzVEtOU1htSk1Lb3pRUExvQWNfLVV3a2p2Z2tsa203WHZhQWNacEFBODFDR1hXNTR3SGU3dU9EMi1OcmtTcDVj?oc=5)
-
----
-
-### [두윈그룹, 스포츠 통한 기업 사회공헌 실천… 필리핀 심장병 어린이 치료비 후원](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WMkowV2wwYzdFSGhiekxSTUVHOHJvTnFrS0pLMlQ4UkF6SU01NHZZeVRBUVRsanZhZG5Zcm1sbWdzX3BNMVVrVTlwakw?oc=5)
-
-2026-12-02
-
-출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WMkowV2wwYzdFSGhiekxSTUVHOHJvTnFrS0pLMlQ4UkF6SU01NHZZeVRBUVRsanZhZG5Zcm1sbWdzX3BNMVVrVTlwakw?oc=5)
-
----
-
-### [인천시, 몽골 심장병 환아 4명 수술 마쳐…아시아권 의료지원 이어가](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FTV9wWU0xNy1NemVOZDNaQnVVTEJjSnpmTTljNW9XNEFtOVJ0YmNxTG15Q2ItcXlwQmpKdDZOT2RVYk9jVkdSYWZlelB0eDZkSGd6MmprdFhCejJLc1paWDY4SGk1TmZVSGc?oc=5)
-
-2026-12-02
-
-출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FTV9wWU0xNy1NemVOZDNaQnVVTEJjSnpmTTljNW9XNEFtOVJ0YmNxTG15Q2ItcXlwQmpKdDZOT2RVYk9jVkdSYWZlelB0eDZkSGd6MmprdFhCejJLc1paWDY4SGk1TmZVSGc?oc=5)
-
----
-
-### [선천성심장병 환우회 행사 - 서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQTk5RTVTa1JKd01pcWlDNXU2UnB2X0JZX05LUUxPaGpUNTFoVnNKM2hOaUUxcmNjWkRESGE1cHJKLXJwcUNJcEJfM3lJS0wwblhUNEFibFBHVlpickVDaU5OMHFsaDA?oc=5)
-
-2026-12-02
-
-출처: [서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQTk5RTVTa1JKd01pcWlDNXU2UnB2X0JZX05LUUxPaGpUNTFoVnNKM2hOaUUxcmNjWkRESGE1cHJKLXJwcUNJcEJfM3lJS0wwblhUNEFibFBHVlpickVDaU5OMHFsaDA?oc=5)
 
 ---
 

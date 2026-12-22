@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Daunorubicin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Daunorubicin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Daunorubicin 관련 뉴스는 무엇인가요?">
-<strong>Daunorubicin</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Daunorubicin</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
 
 ### [한미약품 급성골수성백혈병 신약 임상 1·2상서 '10명 중 8명' 치료 반응](https://news.google.com/rss/articles/CBMic0FVX3lxTFBaby10Vlo1MVVITnpiZG9ScHNIb2VGX010cUI3YzJvU05INmZuQzRFMjgxXzZIOGU3M2E2TGZlaE5VdDFMbDlGdmUtbGh5WTNoSFpuelVzbS1rTDNfdldmLUl1R2FDbDYxUEdRYjg5OU9zcjA?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “호지킨 림프종” → 예측 적응증 ‘Hodgkins lymphoma’ (L5)</span>
 
 출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE52TEtTdXUxTkpkX1RCS3liTGhlNW5ZTW1KX2FMMG5xZHBSdUJETnV4WDFubFpZZHRUc25iZkE1Y0JHMEhHcVJYbW9nU0xqLW5LOVV1MFJkRldxbmZGdzBSdmNUT3Bma1AwWlBSUXBKRHZCZmc?oc=5)
+
+---
+
+### [메나리니 그룹과 리부 테라퓨틱스, 2026년 미국혈액학회(ASH) 연례 학술대회에서 다수의 선행 치료 경험 재발성/불응성 공격성 B세포 비호지킨 림프종 환자 대상 초기 제2상 JASPIS-01 임상 데이터 발표 - PR Newswire](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX2ozT1FWcXVTNU9WemR1R3E2UUUxLTRGWXlDYTlaTHFBM3o0VC1qdk5EVmc5TFNxdnptdl9sRWZYVmV1YWVORVZ5VnRGZmRVcnFSSm4tQjN2Y1RzZ2pnRWpYZUZoRlRObFo4eHhEblhCLWtPZUxCS0xmUGhPLXZHbkVQNEdZOFZ2eTBLOG9uZW5FbzYyVWxVZ21tNFJZQzlGa2lndlV6RWlLN1BocWpiQktQT1dWczNIUFNPMkJLTWpQb0s4cHpVNU1lbi0tT1FRbll3eDF6THIxWHNzUy1DSVM2OWtuR1hXTWVyZUxhSDNNSldhZXRvazYzcjd5bXcxNHNnV1VsZmRrWHZ2YkM0LU03bDRmTm1YanVnaVl1M21TMXp1Qnc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">호지킨 림프종</span>
+
+<span class="news-basis">연결 근거: “호지킨 림프종” → 예측 적응증 ‘Hodgkins lymphoma’ (L5)</span>
+
+출처: [PR Newswire](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX2ozT1FWcXVTNU9WemR1R3E2UUUxLTRGWXlDYTlaTHFBM3o0VC1qdk5EVmc5TFNxdnptdl9sRWZYVmV1YWVORVZ5VnRGZmRVcnFSSm4tQjN2Y1RzZ2pnRWpYZUZoRlRObFo4eHhEblhCLWtPZUxCS0xmUGhPLXZHbkVQNEdZOFZ2eTBLOG9uZW5FbzYyVWxVZ21tNFJZQzlGa2lndlV6RWlLN1BocWpiQktQT1dWczNIUFNPMkJLTWpQb0s4cHpVNU1lbi0tT1FRbll3eDF6THIxWHNzUy1DSVM2OWtuR1hXTWVyZUxhSDNNSldhZXRvazYzcjd5bXcxNHNnV1VsZmRrWHZ2YkM0LU03bDRmTm1YanVnaVl1M21TMXp1Qnc?oc=5)
 
 ---
 

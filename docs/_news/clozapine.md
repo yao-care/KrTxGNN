@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clozapine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Clozapine 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“우울증이 기분 문제뿐?”… 1,290명 뇌 영상 분석하니 ‘뇌 나이 2년 더 늙었다’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
+
+---
 
 ### [겨울만 되면 무기력하고 단 음식만 당긴다면, 게으름이 아니라 '계절성 우울' 신호다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
 
 출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5) · [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJTXdlUm1CaksxcUVBWUJDbzdPSWVzN3JYTGdFVHdweTBiV3MzeUI0T0VTVHdnNFpILVZvYktaZ2ZBTFRla09DajgzaHJpdHhFVkRSVGFB?oc=5)
-
----
-
-### [제논 파머슈티컬, 우울증 3상 임상 탑라인 성공…주요 평가변수 충족](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [데이터투자](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
 
 ---
 

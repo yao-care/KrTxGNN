@@ -3,9 +3,9 @@ layout: default
 title: "만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "만성 B형간염 (chronic hepatitis b virus infection) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 6개."
+description: "만성 B형간염 (chronic hepatitis b virus infection) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 6개."
 permalink: /news/chronic-hepatitis-b-virus-infection/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스는 무엇인가요?">
-<strong>만성 B형간염 (chronic hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 6개입니다.
+<strong>만성 B형간염 (chronic hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [[송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
+
+2026-12-21
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
+
+---
 
 ### [만성 B형간염 치료문턱 낮췄다. - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
 

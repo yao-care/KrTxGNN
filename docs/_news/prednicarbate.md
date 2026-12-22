@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Prednicarbate 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/prednicarbate/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Prednicarbate 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-21
 
 ## 관련 뉴스 (50건)
 
+### [보손바이오사이언스, 재조합 단백질 기반 신약 개발 역량 강화… 아토피피부염 치료제 개발 본격화](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ1d3SEd0Z2swcXZLeU1rT2JZaXNoZF9rNUxMb3B3Und0SlllR2F6TEFBM3BlZ2djeVQ2N3ZKeFdIbEM1a0pBbUk1STZOa2ZsU1UyUE9IN1ExYnZ3a3pyNTNHdWpLaWVlSUJ6UA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">아토피피부염</span>
+
+<span class="news-basis">연결 근거: “아토피피부염” → 기존 적응증</span>
+
+출처: [바이오타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ1d3SEd0Z2swcXZLeU1rT2JZaXNoZF9rNUxMb3B3Und0SlllR2F6TEFBM3BlZ2djeVQ2N3ZKeFdIbEM1a0pBbUk1STZOa2ZsU1UyUE9IN1ExYnZ3a3pyNTNHdWpLaWVlSUJ6UA?oc=5)
+
+---
+
 ### [주사피부염 진단, 혈액 검사만으로 충분할까… 임상적 유용성 입증 실패 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">피부염</span>
@@ -58,6 +68,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
 출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+---
+
+### [겨울철 심해지는 아토피 피부염, 올바른 치료와 꾸준한 관리가 중요 [김재원 원장 칼럼]](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKWjNPYzE5bUJTOUM1V3M0Q0hmVEtjdUt5SUdCajRBWEJBaHVja3NDS0gzT1NHdXN0WHhNODRRcWE0QUpJZnl2U3I0SDFramdPVHZlMkdsX1ZZLUIyc19rR3UtVnduaFdsZUJWaGd3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKWjNPYzE5bUJTOUM1V3M0Q0hmVEtjdUt5SUdCajRBWEJBaHVja3NDS0gzT1NHdXN0WHhNODRRcWE0QUpJZnl2U3I0SDFramdPVHZlMkdsX1ZZLUIyc19rR3UtVnduaFdsZUJWaGd3?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
-
----
-
-### [지성 피부염과 건선을 구별하는 몇 가지 방법을 알려드립니다. 간과해서는 안 됩니다](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
-
-2026-12-01 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “건선” → 기존 적응증; “피부염” → 기존 적응증</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
-
----
-
-### [존슨앤드존슨 아토피피부염 신약, 임상 2상서 유의한 치료 효과 입증](https://news.google.com/rss/articles/CBMibEFVX3lxTE11TWRJNTFEREtvbExDaDRMQy0zRTU0Y1ZFOEFpZEdNNmczRnJRYTBFOWlOQklKb1phdGpvUHdFd0ZrbWx3UUMxOGFtWXpkSDRBM3NINGhwSFEtVkI2MFJpWExfbVhKYmx6V1RHeQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">아토피피부염</span>
-
-<span class="news-basis">연결 근거: “아토피피부염” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE11TWRJNTFEREtvbExDaDRMQy0zRTU0Y1ZFOEFpZEdNNmczRnJRYTBFOWlOQklKb1phdGpvUHdFd0ZrbWx3UUMxOGFtWXpkSDRBM3NINGhwSFEtVkI2MFJpWExfbVhKYmx6V1RHeQ?oc=5)
 
 ---
 

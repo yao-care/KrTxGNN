@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Methocarbamol 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Methocarbamol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Methocarbamol 관련 뉴스는 무엇인가요?">
-<strong>Methocarbamol</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Methocarbamol</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-18
 <li>마미증후군 (cauda equina syndrome)</li>
 <li>과민성 장 증후군 (irritable bowel syndrome)</li>
 <li>panuveitis (disease)</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 아나필락시스</span></li>
 <li>홍채 질환 (iris disease)</li>
 <li class="indication-matched">uveitis<span class="indication-tag">📰 포도막염</span></li>
 <li>ventricular tachycardia</li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (5건)
 
 ### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
 
@@ -51,6 +51,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L5)</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
+
+---
+
+### [91세 남성이 벌에 쏘여 아나필락시스 쇼크를 일으켰다.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01eFJrVzZ3M0hLTkRfaVlfU242ckJLQzF2Uy13SlJIRkk0Y05NLU41NjVBV1A0QjFQM0R2TTdGNHkzRUxCbEtUVG5RU1RyaktrZTlPNjJYMjJHRXFrNm5yN1EzSWotNVFKLUpnSVVvdjZDWm1kZTdIZV8wSUxQNjQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">아나필락시스</span>
+
+<span class="news-basis">연결 근거: “아나필락시스” → 예측 적응증 ‘anaphylaxis’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE01eFJrVzZ3M0hLTkRfaVlfU242ckJLQzF2Uy13SlJIRkk0Y05NLU41NjVBV1A0QjFQM0R2TTdGNHkzRUxCbEtUVG5RU1RyaktrZTlPNjJYMjJHRXFrNm5yN1EzSWotNVFKLUpnSVVvdjZDWm1kZTdIZV8wSUxQNjQ?oc=5)
+
+---
+
+### [한 노인이 벌에 쏘인 후 심각한 아나필락시스 쇼크를 일으켰습니다.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1EbC1HVkhVdFBkb2VOZEthNHpEaUd4cm1UdU1KT3RMbS00VmEyZ2cwY0lTRmFRbVFsZFNxWnJHclJuTjNwY19SMFY4cVpTa1ZSamRvdVIxLU5tMDlNNkJoeG5EdFNNMW9icjh3N2swcHJFRDA2UTBv?oc=5)
+
+2026-12-15 <span class="news-indication-tag">아나필락시스</span>
+
+<span class="news-basis">연결 근거: “아나필락시스” → 예측 적응증 ‘anaphylaxis’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1EbC1HVkhVdFBkb2VOZEthNHpEaUd4cm1UdU1KT3RMbS00VmEyZ2cwY0lTRmFRbVFsZFNxWnJHclJuTjNwY19SMFY4cVpTa1ZSamRvdVIxLU5tMDlNNkJoeG5EdFNNMW9icjh3N2swcHJFRDA2UTBv?oc=5)
 
 ---
 

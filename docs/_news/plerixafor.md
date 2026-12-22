@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Plerixafor 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Plerixafor 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Plerixafor 관련 뉴스는 무엇인가요?">
-<strong>Plerixafor</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Plerixafor</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (36건)
+## 관련 뉴스 (37건)
 
 ### [Tempest, 다발성 골수종 CAR-T 임상서 평가 가능 환자 전원 반응 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heno5NDA1ZjIxck1jTTNadnF6MDRNakJyTWo2aW40WFRrWDZwbEl1YlJOZ21tV1AzSWhWWGx5R1ZPQk9tRzdJTHdEMTNyUjlFalA2anMwaEJJQkhrclZTZW81Tl94MnlUNDI0cTQ2bDY?oc=5)
 
@@ -87,6 +87,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “호지킨 림프종” → 기존 적응증</span>
 
 출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE52TEtTdXUxTkpkX1RCS3liTGhlNW5ZTW1KX2FMMG5xZHBSdUJETnV4WDFubFpZZHRUc25iZkE1Y0JHMEhHcVJYbW9nU0xqLW5LOVV1MFJkRldxbmZGdzBSdmNUT3Bma1AwWlBSUXBKRHZCZmc?oc=5)
+
+---
+
+### [메나리니 그룹과 리부 테라퓨틱스, 2026년 미국혈액학회(ASH) 연례 학술대회에서 다수의 선행 치료 경험 재발성/불응성 공격성 B세포 비호지킨 림프종 환자 대상 초기 제2상 JASPIS-01 임상 데이터 발표 - PR Newswire](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX2ozT1FWcXVTNU9WemR1R3E2UUUxLTRGWXlDYTlaTHFBM3o0VC1qdk5EVmc5TFNxdnptdl9sRWZYVmV1YWVORVZ5VnRGZmRVcnFSSm4tQjN2Y1RzZ2pnRWpYZUZoRlRObFo4eHhEblhCLWtPZUxCS0xmUGhPLXZHbkVQNEdZOFZ2eTBLOG9uZW5FbzYyVWxVZ21tNFJZQzlGa2lndlV6RWlLN1BocWpiQktQT1dWczNIUFNPMkJLTWpQb0s4cHpVNU1lbi0tT1FRbll3eDF6THIxWHNzUy1DSVM2OWtuR1hXTWVyZUxhSDNNSldhZXRvazYzcjd5bXcxNHNnV1VsZmRrWHZ2YkM0LU03bDRmTm1YanVnaVl1M21TMXp1Qnc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">호지킨 림프종</span>
+
+<span class="news-basis">연결 근거: “호지킨 림프종” → 기존 적응증</span>
+
+출처: [PR Newswire](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX2ozT1FWcXVTNU9WemR1R3E2UUUxLTRGWXlDYTlaTHFBM3o0VC1qdk5EVmc5TFNxdnptdl9sRWZYVmV1YWVORVZ5VnRGZmRVcnFSSm4tQjN2Y1RzZ2pnRWpYZUZoRlRObFo4eHhEblhCLWtPZUxCS0xmUGhPLXZHbkVQNEdZOFZ2eTBLOG9uZW5FbzYyVWxVZ21tNFJZQzlGa2lndlV6RWlLN1BocWpiQktQT1dWczNIUFNPMkJLTWpQb0s4cHpVNU1lbi0tT1FRbll3eDF6THIxWHNzUy1DSVM2OWtuR1hXTWVyZUxhSDNNSldhZXRvazYzcjd5bXcxNHNnV1VsZmRrWHZ2YkM0LU03bDRmTm1YanVnaVl1M21TMXp1Qnc?oc=5)
 
 ---
 

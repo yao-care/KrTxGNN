@@ -3,9 +3,9 @@ layout: default
 title: "신경통 (neuralgia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신경통 (neuralgia) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 3개."
+description: "신경통 (neuralgia) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 3개."
 permalink: /news/neuralgia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 신경통 (neuralgia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="신경통 (neuralgia) 관련 뉴스는 무엇인가요?">
-<strong>신경통 (neuralgia)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 3개입니다.
+<strong>신경통 (neuralgia)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [옆 동네는 무료인데…대상포진 접종도 지역 격차 - KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YczNJVVpPQ1phQU5xN0JncW1kcEp6UWlsemdUUFNaR1doamgtTkU5U0FYVEJOdm1Uc1NzWW5MWThIRjRfc0xSdUJnT2FhY3A2Rm1Bby1zcWpMR3c?oc=5)
+
+2026-12-21
+
+출처: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YczNJVVpPQ1phQU5xN0JncW1kcEp6UWlsemdUUFNaR1doamgtTkU5U0FYVEJOdm1Uc1NzWW5MWThIRjRfc0xSdUJnT2FhY3A2Rm1Bby1zcWpMR3c?oc=5)
+
+---
 
 ### [옆 동네는 무료인데…대상포진 접종도 지역 격차 - KBS 뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE12Wlp6a0h4bFV4cGNCYU15dUlSZDVnMzNtTDRJTlJCUUNKQmJvb29wR25FczVpMksxVHNlTnZlYlZaNkpEQkJjZFJaU2dlN0JyaktzX2J5OWlZNTNUQmtYbkNzR3h3QQ?oc=5)
 

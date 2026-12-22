@@ -3,9 +3,9 @@ layout: default
 title: "호지킨 림프종 (hodgkins lymphoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "호지킨 림프종 (hodgkins lymphoma) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 10개."
+description: "호지킨 림프종 (hodgkins lymphoma) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 10개."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 호지킨 림프종 (hodgkins lymphoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="호지킨 림프종 (hodgkins lymphoma) 관련 뉴스는 무엇인가요?">
-<strong>호지킨 림프종 (hodgkins lymphoma)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 10개입니다.
+<strong>호지킨 림프종 (hodgkins lymphoma)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -43,13 +43,21 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
 
 ### [메나리니 그룹과 리부 테라퓨틱스, 2026년 미국혈액학회(ASH) 연례 학술대회에서 다수의 선행 치료 경험 재발성/불응성 공격성 B세포 비호지킨 림프종 환자 대상 초기 제2상 JASPIS-01 임상 데이터 발표](https://news.google.com/rss/articles/CBMic0FVX3lxTE52TEtTdXUxTkpkX1RCS3liTGhlNW5ZTW1KX2FMMG5xZHBSdUJETnV4WDFubFpZZHRUc25iZkE1Y0JHMEhHcVJYbW9nU0xqLW5LOVV1MFJkRldxbmZGdzBSdmNUT3Bma1AwWlBSUXBKRHZCZmc?oc=5)
 
 2026-12-15
 
 출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE52TEtTdXUxTkpkX1RCS3liTGhlNW5ZTW1KX2FMMG5xZHBSdUJETnV4WDFubFpZZHRUc25iZkE1Y0JHMEhHcVJYbW9nU0xqLW5LOVV1MFJkRldxbmZGdzBSdmNUT3Bma1AwWlBSUXBKRHZCZmc?oc=5)
+
+---
+
+### [메나리니 그룹과 리부 테라퓨틱스, 2026년 미국혈액학회(ASH) 연례 학술대회에서 다수의 선행 치료 경험 재발성/불응성 공격성 B세포 비호지킨 림프종 환자 대상 초기 제2상 JASPIS-01 임상 데이터 발표 - PR Newswire](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX2ozT1FWcXVTNU9WemR1R3E2UUUxLTRGWXlDYTlaTHFBM3o0VC1qdk5EVmc5TFNxdnptdl9sRWZYVmV1YWVORVZ5VnRGZmRVcnFSSm4tQjN2Y1RzZ2pnRWpYZUZoRlRObFo4eHhEblhCLWtPZUxCS0xmUGhPLXZHbkVQNEdZOFZ2eTBLOG9uZW5FbzYyVWxVZ21tNFJZQzlGa2lndlV6RWlLN1BocWpiQktQT1dWczNIUFNPMkJLTWpQb0s4cHpVNU1lbi0tT1FRbll3eDF6THIxWHNzUy1DSVM2OWtuR1hXTWVyZUxhSDNNSldhZXRvazYzcjd5bXcxNHNnV1VsZmRrWHZ2YkM0LU03bDRmTm1YanVnaVl1M21TMXp1Qnc?oc=5)
+
+2026-12-15
+
+출처: [PR Newswire](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX2ozT1FWcXVTNU9WemR1R3E2UUUxLTRGWXlDYTlaTHFBM3o0VC1qdk5EVmc5TFNxdnptdl9sRWZYVmV1YWVORVZ5VnRGZmRVcnFSSm4tQjN2Y1RzZ2pnRWpYZUZoRlRObFo4eHhEblhCLWtPZUxCS0xmUGhPLXZHbkVQNEdZOFZ2eTBLOG9uZW5FbzYyVWxVZ21tNFJZQzlGa2lndlV6RWlLN1BocWpiQktQT1dWczNIUFNPMkJLTWpQb0s4cHpVNU1lbi0tT1FRbll3eDF6THIxWHNzUy1DSVM2OWtuR1hXTWVyZUxhSDNNSldhZXRvazYzcjd5bXcxNHNnV1VsZmRrWHZ2YkM0LU03bDRmTm1YanVnaVl1M21TMXp1Qnc?oc=5)
 
 ---
 
