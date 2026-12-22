@@ -3,6 +3,7 @@ layout: default
 title: Capreomycin
 parent: 모델 예측만 (L5)
 nav_order: 178
+drugbank_id: DB00314
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Capreomycin"

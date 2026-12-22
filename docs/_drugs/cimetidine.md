@@ -3,6 +3,7 @@ layout: default
 title: Cimetidine
 parent: 모델 예측만 (L5)
 nav_order: 214
+drugbank_id: DB00501
 evidence_level: L5
 indication_count: 4
 monitor_inn: "CIMETIDINE"

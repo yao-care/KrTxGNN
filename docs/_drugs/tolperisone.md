@@ -3,6 +3,7 @@ layout: default
 title: Tolperisone
 parent: 모델 예측만 (L5)
 nav_order: 745
+drugbank_id: DB06264
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

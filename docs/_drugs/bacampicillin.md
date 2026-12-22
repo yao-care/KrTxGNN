@@ -3,6 +3,7 @@ layout: default
 title: Bacampicillin
 parent: 모델 예측만 (L5)
 nav_order: 118
+drugbank_id: DB01602
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

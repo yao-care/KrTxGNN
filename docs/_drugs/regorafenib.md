@@ -3,6 +3,7 @@ layout: default
 title: Regorafenib
 parent: 높은 근거 (L1-L2)
 nav_order: 648
+drugbank_id: DB08896
 evidence_level: L2
 indication_count: 8
 last_modified_at: 2026-11-24

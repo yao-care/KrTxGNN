@@ -1,29 +1,29 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 975,
+ "drugs_total": 908,
  "level_counts": {
-  "L1": 12,
-  "L2": 29,
+  "L1": 11,
+  "L2": 27,
   "L3": 29,
-  "L4": 45,
-  "L5": 820
+  "L4": 44,
+  "L5": 758
  },
- "level_na": 40,
- "public_pages": 975,
+ "level_na": 39,
+ "public_pages": 908,
  "licence_snapshot": "kr_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 669,
-  "drugs_with_current": 666,
+  "drugs_with_data": 633,
+  "drugs_with_current": 630,
   "drugs_none_current": 3,
-  "drugs_without_data": 306,
+  "drugs_without_data": 275,
   "drugs_partial": 0,
-  "items_total": 3327,
-  "items_current": 2953
+  "items_total": 3160,
+  "items_current": 2807
  },
  "reviews": {
   "records": 1246,
   "pages": 796,
-  "public_pages_with_records": 743,
+  "public_pages_with_records": 695,
   "by_action": {
    "correct": 549,
    "mechanism": 695,
@@ -32,8 +32,8 @@
   }
  },
  "fhir": {
-  "medication_knowledge": 971,
-  "clinical_use_definition": 5507
+  "medication_knowledge": 903,
+  "clinical_use_definition": 5013
  },
  "top_licensed": [
   {
@@ -159,15 +159,6 @@
    "i": "비강 질환"
   },
   {
-   "t": "Ciprofloxacin Hydrochloride",
-   "u": "/drugs/ciprofloxacin-hydrochloride/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 20,
-   "r": 4,
-   "i": "미만성 피부경화증"
-  },
-  {
    "t": "Daunorubicin",
    "u": "/drugs/daunorubicin/",
    "l": "L5",
@@ -193,6 +184,15 @@
    "lv": 20,
    "r": 4,
    "i": "primary cutaneous T-cell lymphoma"
+  },
+  {
+   "t": "Potassium Iodide",
+   "u": "/drugs/potassium-iodide/",
+   "l": "L4",
+   "lt": 0,
+   "lv": 20,
+   "r": 4,
+   "i": "nasal cavity disease"
   }
  ],
  "example": {
@@ -401,29 +401,29 @@
   }
  ],
  "files": {
-  "search_index": 975,
-  "drugs_json": 975
+  "search_index": 908,
+  "drugs_json": 908
  },
  "by_level": {
   "L1": {
-   "n": 12,
-   "current": 12
+   "n": 11,
+   "current": 11
   },
   "L2": {
-   "n": 29,
-   "current": 29
+   "n": 27,
+   "current": 27
   },
   "L3": {
    "n": 29,
    "current": 29
   },
   "L4": {
-   "n": 45,
-   "current": 45
+   "n": 44,
+   "current": 44
   },
   "L5": {
-   "n": 820,
-   "current": 817
+   "n": 758,
+   "current": 755
   }
  },
  "cross": {

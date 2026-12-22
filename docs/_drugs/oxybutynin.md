@@ -3,6 +3,7 @@ layout: default
 title: Oxybutynin
 parent: 모델 예측만 (L5)
 nav_order: 570
+drugbank_id: DB01062
 evidence_level: L5
 indication_count: 3
 last_modified_at: 2026-11-24

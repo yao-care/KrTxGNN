@@ -3,6 +3,7 @@ layout: default
 title: Phenytoin
 parent: 모델 예측만 (L5)
 nav_order: 600
+drugbank_id: DB00252
 evidence_level: L5
 indication_count: 3
 monitor_inn: "PHENYTOIN"

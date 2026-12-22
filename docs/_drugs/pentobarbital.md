@@ -3,6 +3,7 @@ layout: default
 title: Pentobarbital
 parent: 모델 예측만 (L5)
 nav_order: 590
+drugbank_id: DB00312
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Pentobarbital"

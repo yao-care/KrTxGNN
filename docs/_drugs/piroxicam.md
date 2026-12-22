@@ -3,6 +3,7 @@ layout: default
 title: Piroxicam
 parent: 모델 예측만 (L5)
 nav_order: 606
+drugbank_id: DB00554
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Piroxicam"

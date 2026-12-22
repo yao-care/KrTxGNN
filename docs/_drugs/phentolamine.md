@@ -3,6 +3,7 @@ layout: default
 title: Phentolamine
 parent: 모델 예측만 (L5)
 nav_order: 599
+drugbank_id: DB00692
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Phentolamine"

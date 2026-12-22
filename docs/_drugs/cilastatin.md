@@ -3,6 +3,7 @@ layout: default
 title: Cilastatin
 parent: 중등도 근거 (L3-L4)
 nav_order: 212
+drugbank_id: DB01597
 evidence_level: L3
 indication_count: 8
 monitor_inn: "Cilastatin"

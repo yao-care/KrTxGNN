@@ -3,6 +3,7 @@ layout: default
 title: Papaverine
 parent: 중등도 근거 (L3-L4)
 nav_order: 579
+drugbank_id: DB01113
 evidence_level: L4
 indication_count: 10
 monitor_inn: "Papaverine"

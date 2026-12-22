@@ -3,6 +3,7 @@ layout: default
 title: Biperiden
 parent: 모델 예측만 (L5)
 nav_order: 150
+drugbank_id: DB00810
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Biperiden"

@@ -3,6 +3,7 @@ layout: default
 title: Aripiprazole
 parent: 모델 예측만 (L5)
 nav_order: 85
+drugbank_id: DB01238
 evidence_level: L5
 indication_count: 8
 last_modified_at: 2026-11-25

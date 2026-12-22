@@ -3,6 +3,7 @@ layout: default
 title: Ampicillin
 parent: 중등도 근거 (L3-L4)
 nav_order: 71
+drugbank_id: DB00415
 evidence_level: L4
 indication_count: 7
 monitor_inn: "AMPICILLIN"

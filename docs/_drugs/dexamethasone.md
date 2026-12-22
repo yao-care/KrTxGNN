@@ -3,6 +3,7 @@ layout: default
 title: Dexamethasone
 parent: 모델 예측만 (L5)
 nav_order: 268
+drugbank_id: DB01234
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Dexamethasone"

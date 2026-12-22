@@ -3,6 +3,7 @@ layout: default
 title: Hydroxocobalamin
 parent: 모델 예측만 (L5)
 nav_order: 406
+drugbank_id: DB00200
 evidence_level: L5
 indication_count: 2
 last_modified_at: 2026-11-24

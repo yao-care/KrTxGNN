@@ -3,6 +3,7 @@ layout: default
 title: Phenobarbital
 parent: 모델 예측만 (L5)
 nav_order: 597
+drugbank_id: DB01174
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Phenobarbital"

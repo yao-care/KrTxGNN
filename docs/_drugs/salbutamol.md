@@ -3,6 +3,7 @@ layout: default
 title: Salbutamol
 parent: 모델 예측만 (L5)
 nav_order: 680
+drugbank_id: DB01001
 evidence_level: L5
 indication_count: 8
 last_modified_at: 2026-11-24

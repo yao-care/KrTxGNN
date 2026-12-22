@@ -3,6 +3,7 @@ layout: default
 title: Tenofovir Alafenamide
 parent: 모델 예측만 (L5)
 nav_order: 725
+drugbank_id: DB09299
 evidence_level: L5
 indication_count: 3
 monitor_inn: "TENOFOVIR ALAFENAMIDE"

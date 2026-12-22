@@ -3,6 +3,7 @@ layout: default
 title: Betamethasone
 parent: 중등도 근거 (L3-L4)
 nav_order: 143
+drugbank_id: DB00443
 evidence_level: L4
 indication_count: 7
 last_modified_at: 2026-11-25

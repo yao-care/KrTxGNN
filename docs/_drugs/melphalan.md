@@ -3,6 +3,7 @@ layout: default
 title: Melphalan
 parent: 모델 예측만 (L5)
 nav_order: 500
+drugbank_id: DB01042
 evidence_level: L5
 indication_count: 5
 monitor_inn: "Melphalan"

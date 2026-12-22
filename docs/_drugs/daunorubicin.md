@@ -3,6 +3,7 @@ layout: default
 title: Daunorubicin
 parent: 모델 예측만 (L5)
 nav_order: 254
+drugbank_id: DB00694
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Daunorubicin"

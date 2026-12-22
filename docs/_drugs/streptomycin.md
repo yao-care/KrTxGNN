@@ -3,6 +3,7 @@ layout: default
 title: Streptomycin
 parent: 중등도 근거 (L3-L4)
 nav_order: 704
+drugbank_id: DB01082
 evidence_level: L4
 indication_count: 10
 last_modified_at: 2026-11-24

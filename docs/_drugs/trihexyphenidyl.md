@@ -3,6 +3,7 @@ layout: default
 title: Trihexyphenidyl
 parent: 모델 예측만 (L5)
 nav_order: 765
+drugbank_id: DB00376
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Trihexyphenidyl"

@@ -3,6 +3,7 @@ layout: default
 title: Neratinib
 parent: 기존 용도만 (신규 예측 없음)
 nav_order: 542
+drugbank_id: DB11828
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24
