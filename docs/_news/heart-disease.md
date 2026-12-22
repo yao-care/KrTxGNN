@@ -3,7 +3,7 @@ layout: default
 title: "심장병 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심장병 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 5개."
+description: "심장병 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 4개."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="심장병 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심장병 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 5개입니다.
+<strong>심장병 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,6 +40,14 @@ last_modified_at: 2026-12-22
 2026-12-22
 
 출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeE15bXphRXkwRk1sVGFkSlhVeDJPWGZ0eDUyeGJUV3ljUFBqejlON25BN0xoWXc2Sk9IV2djU19zSDNROENBS0NndTZwVnM2d2ZGejg2VmdyMmI1R2RtTy1NZW56ZUU?oc=5)
+
+---
+
+### [[건강] 심장 질환도 재활 운동이 필수](https://news.google.com/rss/articles/CBMiakFVX3lxTE53SHBnaVlfbmZFMUFJN0NlRWw4NkFwTm0yenI0WE1oV3h0OGcxbDVQSkVka3FKbHFLYjIwWi14WV9Ca1JsSWpLZm1HNm1GWkNXRm45MWZMVWlYZEVWT0FBaTRGbkJBV1JCdHc?oc=5)
+
+2026-12-22
+
+출처: [경남도민일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE53SHBnaVlfbmZFMUFJN0NlRWw4NkFwTm0yenI0WE1oV3h0OGcxbDVQSkVka3FKbHFLYjIwWi14WV9Ca1JsSWpLZm1HNm1GWkNXRm45MWZMVWlYZEVWT0FBaTRGbkJBV1JCdHc?oc=5)
 
 ---
 
@@ -424,14 +432,6 @@ last_modified_at: 2026-12-22
 2026-12-03
 
 출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE9jMGI2QzRwMkhFYlEzNW5MbDYtVnl1TW1KV18zWGVOUm5INS0tcDE1LUVlV0tUcjBoTC1WcE9MV2U0VUNZYmJJY1hzOGJ4b0ZLVnQ4NUZubm9jLXJNclNqNFQtbFBJa1pRWUVwNnllcDN2UQ?oc=5)
-
----
-
-### [김수현, 심장병 앓았던 과거 고백 "부정맥도…"](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWDBXUEpXWnZKNEVZbUNEX2NIOGViRFRrQnpKaUJ4TEhwQkMyUzM2LU5wV25wOUUxNlE4OENEUFI1YU41UE5odmJQMmZaWGdZWTFRTg?oc=5)
-
-2026-12-03
-
-출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWDBXUEpXWnZKNEVZbUNEX2NIOGViRFRrQnpKaUJ4TEhwQkMyUzM2LU5wV25wOUUxNlE4OENEUFI1YU41UE5odmJQMmZaWGdZWTFRTg?oc=5)
 
 ---
 

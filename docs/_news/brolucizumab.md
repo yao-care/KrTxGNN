@@ -38,6 +38,26 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [서울대병원, 당뇨병콩팥병 정밀의료 4단계 모델 제시 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE85TkFfenUyUVVaVlNTVS1aODRTQjNGZDdEMFhxTHdMSjJsdkZNb1p4LXl4OFVTX1hxZUxpUDlzd0pySGlzUXJPWFVydXdzc0NSbndYOUFZbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE85TkFfenUyUVVaVlNTVS1aODRTQjNGZDdEMFhxTHdMSjJsdkZNb1p4LXl4OFVTX1hxZUxpUDlzd0pySGlzUXJPWFVydXdzc0NSbndYOUFZbw?oc=5)
+
+---
+
+### [“인생에서 가장 후회하는 일” 당뇨병 방치했던 30대 여성, 결국 ‘심부전’ 진단](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZRGNfbWlRUGItcXZTM2hMcDFtejNQbmtjLU9tSmp5Q0kyOXF5eGdUcmxtRUdKVlVvYzFlM1c1eVlwNFNXenRfY2ljSmNURHZEOWIzSXRPM1BZRkptME5ZNDVxajRRRVJlODExUkNDa2tUeVRuamIwT015OGFEMDQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZRGNfbWlRUGItcXZTM2hMcDFtejNQbmtjLU9tSmp5Q0kyOXF5eGdUcmxtRUdKVlVvYzFlM1c1eVlwNFNXenRfY2ljSmNURHZEOWIzSXRPM1BZRkptME5ZNDVxajRRRVJlODExUkNDa2tUeVRuamIwT015OGFEMDQ?oc=5)
+
+---
+
 ### [엘리베이터 대신 하루 50계단, 심장병·뇌졸중 위험 20% 갈랐다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeE15bXphRXkwRk1sVGFkSlhVeDJPWGZ0eDUyeGJUV3ljUFBqejlON25BN0xoWXc2Sk9IV2djU19zSDNROENBS0NndTZwVnM2d2ZGejg2VmdyMmI1R2RtTy1NZW56ZUU?oc=5)
 
 2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">심장병</span>
@@ -78,6 +98,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BX1NkWmlUcnNTNDZ1c3BncGNwa0tJbm15eUlfeFE3RVk5NGhPYXJJVHVFUzlvNkdTYjQtcDRMazRGdzR0enlDbHBSZjU0S3BsbHFuLVRPRjY0eXBtNHpiRGtZaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈관 질환</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BX1NkWmlUcnNTNDZ1c3BncGNwa0tJbm15eUlfeFE3RVk5NGhPYXJJVHVFUzlvNkdTYjQtcDRMazRGdzR0enlDbHBSZjU0S3BsbHFuLVRPRjY0eXBtNHpiRGtZaw?oc=5)
+
+---
+
 ### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xd09OaVo2aENvSlhOaUNJSWZETTNvby1pWWhZWDJzT1JxRm02SFFuS0cyeTlHeE1WMFBOSnRQMDVhQ05TOTN3aGswYVc4MVZidkwwaWdZWFJmQzgtdGRvS3loTmpYRkti?oc=5)
 
 2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈관 질환</span>
@@ -105,6 +135,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
+
+---
+
+### [“혈당 쑥 오른다”… 내과 의사가 경고한 ‘흔히 속는 위험한 음식’](https://news.google.com/rss/articles/CBMif0FVX3lxTE45WHIybnV1U19SR3BvRDd1NFNnZkt4YVJKMWtiUF9XSXlPZHlSV2xhb2hJTWtDMTVPOWd1UlNwTjgzUlBOdE1DTndDOXVGWkNiZ1lmcWw3c1Q2TDJwN3UydF9LaHdhc2wyZnVyTjl5RTg1dklyeEVjMnVaTEotU3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE45WHIybnV1U19SR3BvRDd1NFNnZkt4YVJKMWtiUF9XSXlPZHlSV2xhb2hJTWtDMTVPOWd1UlNwTjgzUlBOdE1DTndDOXVGWkNiZ1lmcWw3c1Q2TDJwN3UydF9LaHdhc2wyZnVyTjl5RTg1dklyeEVjMnVaTEotU3c?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
-
----
-
-### [운동·식단관리 하는데 '당뇨병 전단계'? 원인 찾아봤더니](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PV3FBR3VqMFJYWTBzTUd4cVhoUDA1MDVocURRR1lLNl8xV3pYdmlxM2RUaXBFdzU2N3c4Q1NBVGdWMW96aFNzX25ha3lUbmFrcjhFM3VGT2ZOeHZpWkcyOWF5YnlFTFRDTEE?oc=5)
-
----
-
-### [“기름진 맛 시원해지고, 식후혈당 잡는다” 케이윌이 라멘에 넣은 ‘식초’의 효과](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Bcm9kS1JhMDR1QmM5OFkteTFjRFFZYTEzc1k0UTBmVjZxaWMtNmRabFRTT0NGVW5KOTR6Ulh2aEdveVhTeGw5SU53eFJVSVNHMjE2M3htNzNYRXdzWmRwdkFCVnRCam55OGxrRms3Mk9XRS11VmdpYi16eHB3Q2s?oc=5)
-
-2026-12-10 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Bcm9kS1JhMDR1QmM5OFkteTFjRFFZYTEzc1k0UTBmVjZxaWMtNmRabFRTT0NGVW5KOTR6Ulh2aEdveVhTeGw5SU53eFJVSVNHMjE2M3htNzNYRXdzWmRwdkFCVnRCam55OGxrRms3Mk9XRS11VmdpYi16eHB3Q2s?oc=5)
-
----
-
-### [당뇨병은 혈당이 전부가 아니다](https://news.google.com/rss/articles/CBMia0FVX3lxTE5pRklfTENKajQzYXM4RHlHWHowZWZRM3F2TDFkc0h4d2F3SGNFcW4xYTBjaFNsVFFHci1GUjh2VHM2eEE1U19fdERFTE5SdXBlNlFNemt0amhRc25kMmViRXNXamowQnBMNmlZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5pRklfTENKajQzYXM4RHlHWHowZWZRM3F2TDFkc0h4d2F3SGNFcW4xYTBjaFNsVFFHci1GUjh2VHM2eEE1U19fdERFTE5SdXBlNlFNemt0amhRc25kMmViRXNXamowQnBMNmlZ?oc=5)
-
----
-
-### [굳어가는 어깨 '오십견'…비만 치료제가 새로운 대안 될까](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUjlyT0lnWmN1a2k3bmdlb240Tk5ZbE9vak5RYTQ0VjAxZlA3ZktYQUduNEhETVJ4OUo2Q1JFamNTeURZZHhQQ0xnOEtxdEJhdFhZNkUzbGt5Q3dXUFItMXNGN1FWOHJWTVU5UQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUjlyT0lnWmN1a2k3bmdlb240Tk5ZbE9vak5RYTQ0VjAxZlA3ZktYQUduNEhETVJ4OUo2Q1JFamNTeURZZHhQQ0xnOEtxdEJhdFhZNkUzbGt5Q3dXUFItMXNGN1FWOHJWTVU5UQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "척수염 (myelitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "척수염 (myelitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 10개."
+description: "척수염 (myelitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 7개."
 permalink: /news/myelitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 척수염 (myelitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="척수염 (myelitis) 관련 뉴스는 무엇인가요?">
-<strong>척수염 (myelitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 10개입니다.
+<strong>척수염 (myelitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">

@@ -54,6 +54,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [[건강] 심장 질환도 재활 운동이 필수](https://news.google.com/rss/articles/CBMiakFVX3lxTE53SHBnaVlfbmZFMUFJN0NlRWw4NkFwTm0yenI0WE1oV3h0OGcxbDVQSkVka3FKbHFLYjIwWi14WV9Ca1JsSWpLZm1HNm1GWkNXRm45MWZMVWlYZEVWT0FBaTRGbkJBV1JCdHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [경남도민일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE53SHBnaVlfbmZFMUFJN0NlRWw4NkFwTm0yenI0WE1oV3h0OGcxbDVQSkVka3FKbHFLYjIwWi14WV9Ca1JsSWpLZm1HNm1GWkNXRm45MWZMVWlYZEVWT0FBaTRGbkJBV1JCdHc?oc=5)
+
+---
+
 ### [심혈관질환 예방을 위한 피타바스타틴 기반 복합치료 전략 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jVTZWVEhURTZXdU5oMmo3NTRHRHlGSHZEajRGS1c4VlB5RWFYcGx3SHRrbnltQ21BTGFPb0JWcmpGSWxkNmQ1SlNXSTVBcGJiNVpoaS1aZVhJZWU2WGhGU1JDUGx2cUVtb2xiRko1bDU?oc=5)
 
 2026-12-22 <span class="news-indication-tag">심혈관질환</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWnEyc0piRGU2MjdxMmRQVVc5ejIwQm5uWEthSjVzLTdVaDVLcXo4bVEyZV9yckRwdFhuRW4xeHluT1ZzSWhJeUhnbVNSU2xtT3otTmlzUm8zWVQyLXhHTXFZOHg0SmNEb21MTQ?oc=5)
-
----
-
-### [베트남의 천식 치료 정책 및 관리 분야의 발전.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWY0bnlEbzdROFc1ZEM5eFo3RXdlOExLNnR2bjFNMmthYVVRVjVfZF9jTWxCUWpOREJxVEdpeEdvY3daX01NekpUNWhXRmRKNjFycm0xY1dleXlMRWwtSmx6Tjd1UkVYYjRYcGpwbTlEZWdRN0hJVWxwMS1CRXR4WnNzNmhlNnpTNWJoNTBpVjduMTVMOEVnMkxhNFRMYWFUb3ZTdlg4TUNWUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWY0bnlEbzdROFc1ZEM5eFo3RXdlOExLNnR2bjFNMmthYVVRVjVfZF9jTWxCUWpOREJxVEdpeEdvY3daX01NekpUNWhXRmRKNjFycm0xY1dleXlMRWwtSmx6Tjd1UkVYYjRYcGpwbTlEZWdRN0hJVWxwMS1CRXR4WnNzNmhlNnpTNWJoNTBpVjduMTVMOEVnMkxhNFRMYWFUb3ZTdlg4TUNWUQ?oc=5)
 
 ---
 

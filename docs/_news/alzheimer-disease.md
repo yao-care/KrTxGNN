@@ -34,6 +34,30 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+
+2026-12-22
+
+출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+
+---
+
+### [초고령사회, 치매 연구개발의 패러다임 전환 [한림원의 목소리 제125호]](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3FtdVk2U0xGZHpVRjM2dWRXMU9FaTdrSXB6dTNFamRNaHFxVlQyOW1JNm02bGMxRFFSOFloQzJlV09xRVdJYnYzTmwxcThPSDRxXzdtQmxDUTFCSlJGYzYwc0dNQ0dKM0FuNzJVQ2NCMXBkQjY1d2hXTjZ6dlBGNw?oc=5)
+
+2026-12-22
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3FtdVk2U0xGZHpVRjM2dWRXMU9FaTdrSXB6dTNFamRNaHFxVlQyOW1JNm02bGMxRFFSOFloQzJlV09xRVdJYnYzTmwxcThPSDRxXzdtQmxDUTFCSlJGYzYwc0dNQ0dKM0FuNzJVQ2NCMXBkQjY1d2hXTjZ6dlBGNw?oc=5)
+
+---
+
+### [“귀만 봐도 치매 압니다” 30년 명의가 경고한 위험 신호 5](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mbWROb3RkYlM3Z09GSlBfRFAwYV83TmhDQkltcl9PdXlTcVFyZHpUZFY1b1pUN2JzbWJ3cFZkRTJYbDhDVk1uZXBjVmRhc2NoNl96NnJabjNoemhhekxDaTJR?oc=5)
+
+2026-12-22
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mbWROb3RkYlM3Z09GSlBfRFAwYV83TmhDQkltcl9PdXlTcVFyZHpUZFY1b1pUN2JzbWJ3cFZkRTJYbDhDVk1uZXBjVmRhc2NoNl96NnJabjNoemhhekxDaTJR?oc=5)
+
+---
+
 ### ['노화 세포' 분비 단백질, 혈액검사로 봤더니...“중년부터 치매 위험 예측”](https://news.google.com/rss/articles/CBMickFVX3lxTE41QlZLMElKWEpJam45aGFHUHJNSnB4TVBGaFhaTGQ3Zkl6dTZNU2x0aUpwbjREck1CeWthT3ROWHNCclB3VlpEdzNGVGFBVDd1b1BXSTcwMHlqdVQ4cGhLRFBObkU0Q2FrRHVtZmRQaXl6UQ?oc=5)
 
 2026-12-22
@@ -407,30 +431,6 @@ last_modified_at: 2026-12-22
 2026-12-14
 
 출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rUkRTTXNTY1daMkR5am9aZEtSdkk2eHZ0UzJ3X2U1UVBTUXRwTDdMcFpSYmhzYVdhSXN0QVVma1ZQVHZzYnJERk9mTnAydk1tRlpia0hqX3lfY0pNVXQyUWxpOA?oc=5)
-
----
-
-### [“설마 나도?”…한국인 70% 몸속 ‘이 바이러스’, 치매 위험 48% 껑충 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoUmdmRC1zZnNmTV9xS21pSkp5aXluaXNQMmtTbFRya21IM0ZuWWktMl9Tc3d2anlyQU9PUEgzczZzVzZ5NXdGaV9IeTV2U0lDLTNNZURqWlpZQWlJYk42bVlpS2NfMTlseUdJVThRTjFyZjFKTVRBbFdUdw?oc=5)
-
-2026-12-14
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoUmdmRC1zZnNmTV9xS21pSkp5aXluaXNQMmtTbFRya21IM0ZuWWktMl9Tc3d2anlyQU9PUEgzczZzVzZ5NXdGaV9IeTV2U0lDLTNNZURqWlpZQWlJYk42bVlpS2NfMTlseUdJVThRTjFyZjFKTVRBbFdUdw?oc=5)
-
----
-
-### [[지식채널e] 늦게 나타난 알츠하이머병 증상, 뇌에서 찾은 치료의 실마리 - Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydUkzOFdYTmNfZlVfdXhsdXkzQ3BUWnduZGk5TWNqa1JkZU8wOVdNRm03WTlmLVptdjhkaXdEYXNlM2VlR0FjOUJzclVsa0Zab09uTzdzRjQtM3l6alBqMXRqRDZhc3hw?oc=5)
-
-2026-12-14
-
-출처: [Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydUkzOFdYTmNfZlVfdXhsdXkzQ3BUWnduZGk5TWNqa1JkZU8wOVdNRm03WTlmLVptdjhkaXdEYXNlM2VlR0FjOUJzclVsa0Zab09uTzdzRjQtM3l6alBqMXRqRDZhc3hw?oc=5)
-
----
-
-### [소리만 키워주는 줄 알았는데…보청기가 노년기 낙상과 치매까지 막는다](https://news.google.com/rss/articles/CBMigwFBVV95cUxOblpCd1h6Q1Fuc1Ftb0tWSi01cFRieUJPSzEtQjlwZGtWSkE0alB0a0N3bkV6Rnh6WndDNjlNSV9JMXdYcmIycGhkWENtaUpoUG5vVXcxMXFqMnJOTVdjYjNTNS1qZGNDMDNfXy10dHB2R2hBZHdibVRST0Zfc3pKcnRXUQ?oc=5)
-
-2026-12-14
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxOblpCd1h6Q1Fuc1Ftb0tWSi01cFRieUJPSzEtQjlwZGtWSkE0alB0a0N3bkV6Rnh6WndDNjlNSV9JMXdYcmIycGhkWENtaUpoUG5vVXcxMXFqMnJOTVdjYjNTNS1qZGNDMDNfXy10dHB2R2hBZHdibVRST0Zfc3pKcnRXUQ?oc=5)
 
 ---
 

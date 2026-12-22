@@ -134,6 +134,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [[지금, 명의] “임신 중 치솟는 혈압·갑작스러운 출혈…산모 생명 위협”](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTXZuVmZtblcxcGZMQk80RDhmMllGRWF5OERXVk5mVWoxV3dPaTNkWi12MzBISnNpTUxkOHoyLVBIWER4Z1BXZGRJdlpnQ2RPOGfSAVNBVV95cUxPbVFXY3Byay1aMHUzY1MyQ3VDUlpHLVBtb0NQYWJhUkNxY1dfZXg3ZmhNaFUtekRibEhLbVJZN0FiclVxRVF5MlB0d3RMV0EyYzZydw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTXZuVmZtblcxcGZMQk80RDhmMllGRWF5OERXVk5mVWoxV3dPaTNkWi12MzBISnNpTUxkOHoyLVBIWER4Z1BXZGRJdlpnQ2RPOGfSAVNBVV95cUxPbVFXY3Byay1aMHUzY1MyQ3VDUlpHLVBtb0NQYWJhUkNxY1dfZXg3ZmhNaFUtekRibEhLbVJZN0FiclVxRVF5MlB0d3RMV0EyYzZydw?oc=5)
+
+---
+
 ### [혈당부터 수면·혈압·기분까지… 식후 걷기의 효과 9가지](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
 
 2026-12-18 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “요로상피암” → 예측 적응증 ‘transitional cell carcinoma’ (L5)</span>
 
 출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QYmg5WmhudW5zeEdWWGxMSGQ2T2R5RHVLY096VVZNMWcwcmIzV3lIMXE0VDlrOGZZTXJLSTRZZXZUNUdGTDJNdkp2MGZac3pxZU9hNm53aG9fc01jNHAwR3VmT0cxN1U?oc=5)
-
----
-
-### [[이엠디] 고혈압 위험과도 연관된 잇몸병 예방하려면 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "호지킨 림프종 (hodgkins lymphoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "호지킨 림프종 (hodgkins lymphoma) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 10개."
+description: "호지킨 림프종 (hodgkins lymphoma) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 9개."
 permalink: /news/hodgkins-lymphoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="호지킨 림프종 (hodgkins lymphoma) 관련 뉴스는 무엇인가요?">
-<strong>호지킨 림프종 (hodgkins lymphoma)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 10개입니다.
+<strong>호지킨 림프종 (hodgkins lymphoma)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">

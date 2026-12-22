@@ -45,6 +45,14 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [우울증 있으면 뇌에 ‘의외의’ 변화가… 1290명 분석](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUm1yY00xMFJrd3VtMlBBUmE2NVdTcktRVVNPNlF5Zl8zcXpYYk1OZVVCUndvaktaY3hEdGlEc1hGWVJadlVFdlVWM1JyZkdYMlVKOE1QZ3VmakE2ZjRqMUtUejQ4RHZuSkE5SjM2dUtYbU9CSUFCanNyS2pjcEk?oc=5)
+
+2026-12-22
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUm1yY00xMFJrd3VtMlBBUmE2NVdTcktRVVNPNlF5Zl8zcXpYYk1OZVVCUndvaktaY3hEdGlEc1hGWVJadlVFdlVWM1JyZkdYMlVKOE1QZ3VmakE2ZjRqMUtUejQ4RHZuSkE5SjM2dUtYbU9CSUFCanNyS2pjcEk?oc=5)
+
+---
+
 ### [“우울증이 기분 문제뿐?”… 1,290명 뇌 영상 분석하니 ‘뇌 나이 2년 더 늙었다’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
 
 2026-12-22
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-22
 2026-12-16
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlWmdwSUZxc0lhZHdEcjQ1TW00cWhRYmtjWUZhWjVHQndHWE1wNk5kQkthdE9QdmtnOU8xZHhDQ1I2WTNQeHRMaTRRdkJzNXg4b1htN3JNUENHcFR6dUkyM09QU0JpaXdwR09iVkNiTWU?oc=5)
-
----
-
-### [Xenon, 우울증 치료제 3상 임상시험 긍정적 결과에 주가 20% 급등 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNHkyVE5FVU1MM0MwWFJYOVNfUmhkVHdhLXNCdlpEQU1mWW5oOXg2LWxSVk85ZFVKNTNlNDVxZk1Gd01Nc3NtZXpUU3lvYzc2M1I0d0lubWJrUTFBNUV4ellCd3JMRS14bHJ5MzZ4eGs?oc=5)
-
-2026-12-16
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNHkyVE5FVU1MM0MwWFJYOVNfUmhkVHdhLXNCdlpEQU1mWW5oOXg2LWxSVk85ZFVKNTNlNDVxZk1Gd01Nc3NtZXpUU3lvYzc2M1I0d0lubWJrUTFBNUV4ellCd3JMRS14bHJ5MzZ4eGs?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "혈관 질환 (vascular disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈관 질환 (vascular disease) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 9개."
+description: "혈관 질환 (vascular disease) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 8개."
 permalink: /news/vascular-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="혈관 질환 (vascular disease) 관련 뉴스는 무엇인가요?">
-<strong>혈관 질환 (vascular disease)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 9개입니다.
+<strong>혈관 질환 (vascular disease)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BX1NkWmlUcnNTNDZ1c3BncGNwa0tJbm15eUlfeFE3RVk5NGhPYXJJVHVFUzlvNkdTYjQtcDRMazRGdzR0enlDbHBSZjU0S3BsbHFuLVRPRjY0eXBtNHpiRGtZaw?oc=5)
+
+2026-12-22
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BX1NkWmlUcnNTNDZ1c3BncGNwa0tJbm15eUlfeFE3RVk5NGhPYXJJVHVFUzlvNkdTYjQtcDRMazRGdzR0enlDbHBSZjU0S3BsbHFuLVRPRjY0eXBtNHpiRGtZaw?oc=5)
+
+---
 
 ### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xd09OaVo2aENvSlhOaUNJSWZETTNvby1pWWhZWDJzT1JxRm02SFFuS0cyeTlHeE1WMFBOSnRQMDVhQ05TOTN3aGswYVc4MVZidkwwaWdZWFJmQzgtdGRvS3loTmpYRkti?oc=5)
 

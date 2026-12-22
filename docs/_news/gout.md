@@ -3,7 +3,7 @@ layout: default
 title: "통풍 (gout) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "통풍 (gout) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 19개."
+description: "통풍 (gout) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 17개."
 permalink: /news/gout/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="통풍 (gout) 관련 뉴스는 무엇인가요?">
-<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 19개입니다.
+<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 17개입니다.
 </p>
 
 <div class="key-takeaway">

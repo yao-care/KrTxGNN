@@ -3,7 +3,7 @@ layout: default
 title: "편두통 (migraine disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "편두통 (migraine disorder) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 68개."
+description: "편두통 (migraine disorder) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 66개."
 permalink: /news/migraine-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="편두통 (migraine disorder) 관련 뉴스는 무엇인가요?">
-<strong>편두통 (migraine disorder)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 68개입니다.
+<strong>편두통 (migraine disorder)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 66개입니다.
 </p>
 
 <div class="key-takeaway">

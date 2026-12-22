@@ -129,6 +129,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [[지금, 명의] “임신 중 치솟는 혈압·갑작스러운 출혈…산모 생명 위협”](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTXZuVmZtblcxcGZMQk80RDhmMllGRWF5OERXVk5mVWoxV3dPaTNkWi12MzBISnNpTUxkOHoyLVBIWER4Z1BXZGRJdlpnQ2RPOGfSAVNBVV95cUxPbVFXY3Byay1aMHUzY1MyQ3VDUlpHLVBtb0NQYWJhUkNxY1dfZXg3ZmhNaFUtekRibEhLbVJZN0FiclVxRVF5MlB0d3RMV0EyYzZydw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTXZuVmZtblcxcGZMQk80RDhmMllGRWF5OERXVk5mVWoxV3dPaTNkWi12MzBISnNpTUxkOHoyLVBIWER4Z1BXZGRJdlpnQ2RPOGfSAVNBVV95cUxPbVFXY3Byay1aMHUzY1MyQ3VDUlpHLVBtb0NQYWJhUkNxY1dfZXg3ZmhNaFUtekRibEhLbVJZN0FiclVxRVF5MlB0d3RMV0EyYzZydw?oc=5)
+
+---
+
 ### [혈당부터 수면·혈압·기분까지… 식후 걷기의 효과 9가지](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
 
 2026-12-18 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
-
----
-
-### [임신 중 고혈압, 출산 후 심혈관질환 위험 높여 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
 
 ---
 

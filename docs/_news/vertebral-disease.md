@@ -3,9 +3,9 @@ layout: default
 title: "척추질환 (vertebral disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "척추질환 (vertebral disease) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 4개."
+description: "척추질환 (vertebral disease) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 4개."
 permalink: /news/vertebral-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # 척추질환 (vertebral disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="척추질환 (vertebral disease) 관련 뉴스는 무엇인가요?">
-<strong>척추질환 (vertebral disease)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 4개입니다.
+<strong>척추질환 (vertebral disease)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [본서부병원, 신경외과 김상덕 원장 영입…척추질환 진료 역량 강화](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Cb2FmTU5lRnBYZ3I5UXJjd0JjNmE0c3pHZFlOVTVWXzdPVGJjTXNVZ3VkMS1fTENLaThWRDNITUp6ZVE5QU9zOXhQTzZ2TkVPd1BGNmh4UzcwRGxVcDFKeEpfRFFZbHRvRE1TOUR2dw?oc=5)
+
+2026-12-21
+
+출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Cb2FmTU5lRnBYZ3I5UXJjd0JjNmE0c3pHZFlOVTVWXzdPVGJjTXNVZ3VkMS1fTENLaThWRDNITUp6ZVE5QU9zOXhQTzZ2TkVPd1BGNmh4UzcwRGxVcDFKeEpfRFFZbHRvRE1TOUR2dw?oc=5)
+
+---
 
 ### ['O다리' 방치땐 관절염·척추질환까지 부른다](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cc3NacmNNMFY1YXh0V0c1cDIwMTA3MzFudGp0VElnV1JaSXpCNE91RWN2MFRqZXQ3NnBlc0FOTm9WLTlUZWNNeWl6N2hudEhBeG5MQzBzN3djdw?oc=5)
 

@@ -42,6 +42,16 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [우울증 있으면 뇌에 ‘의외의’ 변화가… 1290명 분석](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUm1yY00xMFJrd3VtMlBBUmE2NVdTcktRVVNPNlF5Zl8zcXpYYk1OZVVCUndvaktaY3hEdGlEc1hGWVJadlVFdlVWM1JyZkdYMlVKOE1QZ3VmakE2ZjRqMUtUejQ4RHZuSkE5SjM2dUtYbU9CSUFCanNyS2pjcEk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUm1yY00xMFJrd3VtMlBBUmE2NVdTcktRVVNPNlF5Zl8zcXpYYk1OZVVCUndvaktaY3hEdGlEc1hGWVJadlVFdlVWM1JyZkdYMlVKOE1QZ3VmakE2ZjRqMUtUejQ4RHZuSkE5SjM2dUtYbU9CSUFCanNyS2pjcEk?oc=5)
+
+---
+
 ### [“우울증이 기분 문제뿐?”… 1,290명 뇌 영상 분석하니 ‘뇌 나이 2년 더 늙었다’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
 
 2026-12-22 <span class="news-indication-tag">우울증</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
-
----
-
-### [제논 우울증 치료제, 후기 임상시험 성공…주가 급등](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
 
 ---
 

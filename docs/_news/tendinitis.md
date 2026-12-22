@@ -3,9 +3,9 @@ layout: default
 title: "건염 (tendinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 11개."
+description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 10개."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 건염 (tendinitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="건염 (tendinitis) 관련 뉴스는 무엇인가요?">
-<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 11개입니다.
+<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 10개입니다.
 </p>
 
 <div class="key-takeaway">

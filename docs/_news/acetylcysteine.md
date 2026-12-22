@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Acetylcysteine 관련 뉴스는 무엇인가요?">
-<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (39건)
+## 관련 뉴스 (41건)
 
 ### [[건강톡톡] 축농증 수술 후 재발 막으려면?](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Kemk0b1dZNm9IempsLWZnZkN2bUJXeXpCUVBQb3dXSF9PVjNJeGVLY0JVc3Jic09HMTVfWjlBbV9BcjhzLU5JYlhZVVo1VGgxeDd1RXo1WVFGenUtM3N4VXR2RWVZWWZldHcyb29R?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRTkyMWhBcVVGRGJZM25JRnNkNFZZcTVvUnFWWUd1cmlMbnhkSE10V1hzN3VBcHV4d21pNDlYNGhnM2VhVk9sUWt1S3NoTEtjVnI0eG9qbXd0d3R2cDlmaGVleUpIWVZX?oc=5)
+
+---
+
+### [축농증 수술 뒤 다시 코가 막힌다면…재발 줄이는 두 가지 조건](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rbjZGXzRaYmRmS01qR1BwNUZqTU5iS1pCTGpVbjY5aUtrSGwyQUppaHNxTkF6OGJ5VDc3Y0xZVlhEdXBHM1pGeUhEaUUwWmFPeU9qQjA1VW0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rbjZGXzRaYmRmS01qR1BwNUZqTU5iS1pCTGpVbjY5aUtrSGwyQUppaHNxTkF6OGJ5VDc3Y0xZVlhEdXBHM1pGeUhEaUUwWmFPeU9qQjA1VW0?oc=5)
 
 ---
 
@@ -111,6 +121,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
 
 출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+---
+
+### [한쪽 축농증 반복, 위쪽 치아 염증도 원인일 수 있어](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GSVdpbXg2R09MS21lTHpoSjVEUm5VWVhmNzVPblpHVko4bkRqMUtudjNLcnM4Z0dXMkhxSXVNUHVGdXlXVlBNZHVBbUFqX0J4REFCcUdtcGRmbEtRbEpFR1dveXE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GSVdpbXg2R09MS21lTHpoSjVEUm5VWVhmNzVPblpHVko4bkRqMUtudjNLcnM4Z0dXMkhxSXVNUHVGdXlXVlBNZHVBbUFqX0J4REFCcUdtcGRmbEtRbEpFR1dveXE?oc=5)
 
 ---
 

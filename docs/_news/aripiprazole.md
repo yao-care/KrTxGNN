@@ -42,6 +42,16 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [우울증 있으면 뇌에 ‘의외의’ 변화가… 1290명 분석](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUm1yY00xMFJrd3VtMlBBUmE2NVdTcktRVVNPNlF5Zl8zcXpYYk1OZVVCUndvaktaY3hEdGlEc1hGWVJadlVFdlVWM1JyZkdYMlVKOE1QZ3VmakE2ZjRqMUtUejQ4RHZuSkE5SjM2dUtYbU9CSUFCanNyS2pjcEk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUm1yY00xMFJrd3VtMlBBUmE2NVdTcktRVVNPNlF5Zl8zcXpYYk1OZVVCUndvaktaY3hEdGlEc1hGWVJadlVFdlVWM1JyZkdYMlVKOE1QZ3VmakE2ZjRqMUtUejQ4RHZuSkE5SjM2dUtYbU9CSUFCanNyS2pjcEk?oc=5)
+
+---
+
 ### [“우울증이 기분 문제뿐?”… 1,290명 뇌 영상 분석하니 ‘뇌 나이 2년 더 늙었다’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
 
 2026-12-22 <span class="news-indication-tag">우울증</span>
@@ -49,6 +59,26 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
+
+---
+
+### [“전교 꼴찌→6등, 그때 뇌 망가졌다” 조현병 교수의 후회](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mSFdoMXctamt3YzNFOHQ5TVBpcnpJVGNmYzhXdFppbFNxcFZHQU9mY1B1dmZsNjdXVjhRXzFaZGxUWFI5VmpjWFItTUcwNnB2a1NncEln?oc=5)
+
+2026-12-21 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mSFdoMXctamt3YzNFOHQ5TVBpcnpJVGNmYzhXdFppbFNxcFZHQU9mY1B1dmZsNjdXVjhRXzFaZGxUWFI5VmpjWFItTUcwNnB2a1NncEln?oc=5)
+
+---
+
+### [시끄럽다고 이웃 살해 30대男, 체포…"조현병 있어"](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yRXQ2SEFzc1Y0Tm94RFdwZWE1SDR2cUM2Q2pFdmJPdU94M1o3enNndGZ0c1Q3Z0Mxb01PRkNleEV5NDNoNkVLVVhqaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [아이뉴스24](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yRXQ2SEFzc1Y0Tm94RFdwZWE1SDR2cUM2Q2pFdmJPdU94M1o3enNndGZ0c1Q3Z0Mxb01PRkNleEV5NDNoNkVLVVhqaw?oc=5)
 
 ---
 
@@ -322,6 +352,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [“병명 아닌 아이 가능성으로 봐달라”… 웅진재단, 아동기 조현병 만화책 배포](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZazM2dElQS2JtWF81Sm40V29fRS1yWDJRYjN5djl2Zmd3Qlh5SkpYTmZoTnVGSlVsaUU5aGtIMHVLR3d5d3R0QmtNUEpSRDVuTmkwZVB4N1NkbjYyekJCdDQ0Qk1rUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [이로운넷](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZazM2dElQS2JtWF81Sm40V29fRS1yWDJRYjN5djl2Zmd3Qlh5SkpYTmZoTnVGSlVsaUU5aGtIMHVLR3d5d3R0QmtNUEpSRDVuTmkwZVB4N1NkbjYyekJCdDQ0Qk1rUQ?oc=5)
+
+---
+
 ### [[메디컬·노인의학] 매일 온천하는 고령자 우울증 63% 급감… 심부 체온 조절 뒤에 숨은 ‘혈관·정신건강’의 경고](https://news.google.com/rss/articles/CBMiREFVX3lxTE1kRkpKYVkwM0RhRkRXRl85VDI2NUpYdzE5M2V5NGI0UXZ5OXk1WnlQWEJZVmJza2RReG5jaEFnblhJaFhT?oc=5)
 
 2026-12-18 <span class="news-indication-tag">우울증</span>
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWF9KRy1rRHg4Mmo1c2pNU08tXzdpenVBUGVzT0liUDluZFhJOGdfclVxRmstSjdycDdkRzN3VU5qRzRxZ2hxZGx1YWtueXlaa0xMNXJxQ0VTdWZfc09SSGdFNm41Ti1LZVVkQw?oc=5)
-
----
-
-### [“생선 많이 먹는 사람, 우울증 위험 17% 낮아” - VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
-
----
-
-### [“양극성장애·조현 증상 악화”→’향년 29세’ 추락사 비보…故 진데님, 벌써 1년 [RE:멤버]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRjhkMTc4RXI1V256MkhlNi1QSDREdDB2ZnlYZk5JUnpvM1F2LURrX1FuazFUN2NCcmYxWnZQcThfek5aMjdPVTlBb3RHSWJQd0FJSDRGUVBGU0swYUc1d0gxVdIBaEFVX3lxTE5fTXdwN2dqc28zMHlhbGhVaW5Pb0lIcFYwVXNuVUdfbGlWQVRGUUlKWnlyS3hkYkpxVE5IaWpkM3lkY1p1SUdBQmNCc0trQWFZb2ttM2hROTY0N2xYdmwxZWxmS3hSTXF3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">양극성장애</span>
-
-<span class="news-basis">연결 근거: “양극성장애” → 기존 적응증</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRjhkMTc4RXI1V256MkhlNi1QSDREdDB2ZnlYZk5JUnpvM1F2LURrX1FuazFUN2NCcmYxWnZQcThfek5aMjdPVTlBb3RHSWJQd0FJSDRGUVBGU0swYUc1d0gxVdIBaEFVX3lxTE5fTXdwN2dqc28zMHlhbGhVaW5Pb0lIcFYwVXNuVUdfbGlWQVRGUUlKWnlyS3hkYkpxVE5IaWpkM3lkY1p1SUdBQmNCc0trQWFZb2ttM2hROTY0N2xYdmwxZWxmS3hSTXF3?oc=5)
-
----
-
-### [제논 우울증 치료제, 후기 임상시험 성공…주가 급등](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
-
----
-
-### [제논, 우울증 신약 3상 성공…안전성 우려 해소](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5) · [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJTXdlUm1CaksxcUVBWUJDbzdPSWVzN3JYTGdFVHdweTBiV3MzeUI0T0VTVHdnNFpILVZvYktaZ2ZBTFRla09DajgzaHJpdHhFVkRSVGFB?oc=5)
 
 ---
 

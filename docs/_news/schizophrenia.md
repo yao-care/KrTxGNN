@@ -3,9 +3,9 @@ layout: default
 title: "조현병 (schizophrenia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "조현병 (schizophrenia) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 16개."
+description: "조현병 (schizophrenia) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 15개."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 조현병 (schizophrenia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="조현병 (schizophrenia) 관련 뉴스는 무엇인가요?">
-<strong>조현병 (schizophrenia)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 16개입니다.
+<strong>조현병 (schizophrenia)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 15개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,23 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (7건)
+
+### [“전교 꼴찌→6등, 그때 뇌 망가졌다” 조현병 교수의 후회](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mSFdoMXctamt3YzNFOHQ5TVBpcnpJVGNmYzhXdFppbFNxcFZHQU9mY1B1dmZsNjdXVjhRXzFaZGxUWFI5VmpjWFItTUcwNnB2a1NncEln?oc=5)
+
+2026-12-21
+
+출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mSFdoMXctamt3YzNFOHQ5TVBpcnpJVGNmYzhXdFppbFNxcFZHQU9mY1B1dmZsNjdXVjhRXzFaZGxUWFI5VmpjWFItTUcwNnB2a1NncEln?oc=5)
+
+---
+
+### [시끄럽다고 이웃 살해 30대男, 체포…"조현병 있어"](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yRXQ2SEFzc1Y0Tm94RFdwZWE1SDR2cUM2Q2pFdmJPdU94M1o3enNndGZ0c1Q3Z0Mxb01PRkNleEV5NDNoNkVLVVhqaw?oc=5)
+
+2026-12-21
+
+출처: [아이뉴스24](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yRXQ2SEFzc1Y0Tm94RFdwZWE1SDR2cUM2Q2pFdmJPdU94M1o3enNndGZ0c1Q3Z0Mxb01PRkNleEV5NDNoNkVLVVhqaw?oc=5)
+
+---
 
 ### [‘키토 식단’이 ‘조현병 치료’에 끼치는 영향… “의외의 결과”](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
 
@@ -62,6 +78,22 @@ last_modified_at: 2026-12-21
 2026-12-20
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE14ODRxRXl5YzdhNkZtX0FhOW5ubXV5cXNzX0dTYk9Wd2JVR1ZSakRUeDktNzNFR1VBSnFhZzhZQUJzd0VaSWNsU3B2X0tiVjVicGJzRWZjN3d2VTMxS3FmRzB2ZTBTV0x1T0VHWjhJVWRRU0NvN1E5LVppNWxkeWs?oc=5)
+
+---
+
+### [“병명 아닌 아이 가능성으로 봐달라”… 웅진재단, 아동기 조현병 만화책 배포](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZazM2dElQS2JtWF81Sm40V29fRS1yWDJRYjN5djl2Zmd3Qlh5SkpYTmZoTnVGSlVsaUU5aGtIMHVLR3d5d3R0QmtNUEpSRDVuTmkwZVB4N1NkbjYyekJCdDQ0Qk1rUQ?oc=5)
+
+2026-12-18
+
+출처: [이로운넷](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZazM2dElQS2JtWF81Sm40V29fRS1yWDJRYjN5djl2Zmd3Qlh5SkpYTmZoTnVGSlVsaUU5aGtIMHVLR3d5d3R0QmtNUEpSRDVuTmkwZVB4N1NkbjYyekJCdDQ0Qk1rUQ?oc=5)
+
+---
+
+### [웅진재단, 만화책 ‘아동기 발병 조현병’ 발간·무상배포](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5md0ZiQmJyYWMzWlo0d0JnVWNyOXdsaHNfeEVoUVozeUkxc0FpcVFrVktZdUVEMGlEVnBvNmpDSXNwUEMxaElqdS01cWdTUU1y?oc=5)
+
+2026-12-16
+
+출처: [문화일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5md0ZiQmJyYWMzWlo0d0JnVWNyOXdsaHNfeEVoUVozeUkxc0FpcVFrVktZdUVEMGlEVnBvNmpDSXNwUEMxaElqdS01cWdTUU1y?oc=5)
 
 ---
 

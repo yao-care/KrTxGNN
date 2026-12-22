@@ -3,7 +3,7 @@ layout: default
 title: "HIV 감염 (hiv infectious disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 30개."
+description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 27개."
 permalink: /news/hiv-infectious-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="HIV 감염 (hiv infectious disease) 관련 뉴스는 무엇인가요?">
-<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 30개입니다.
+<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 27개입니다.
 </p>
 
 <div class="key-takeaway">

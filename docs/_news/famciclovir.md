@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Famciclovir 관련 뉴스는 무엇인가요?">
-<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [제주 수두 발생률 전국 2배·SFTS 3.5배…감염병 10종 집중관리 나선다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14eFltaDFod3ZYN1V6SzFFWWFYV1FkVURfN0xmNWc3YnNBMFF3S0FZTWtrOEZfR3BRR2ZTdGl5QXpQTC1yc3cxeXgtLU96N1pLX2ZXdnYyLTBEZVBCNHRPS3hRQmlqY28?oc=5)
+
+2026-12-22 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [뉴스N제주](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14eFltaDFod3ZYN1V6SzFFWWFYV1FkVURfN0xmNWc3YnNBMFF3S0FZTWtrOEZfR3BRR2ZTdGl5QXpQTC1yc3cxeXgtLU96N1pLX2ZXdnYyLTBEZVBCNHRPS3hRQmlqY28?oc=5)
+
+---
 
 ### [제주도, 2027년 집중관리 감염병 10종 선정](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85TnNoRGtkVUlhdUFxVGItbWg1OUlkdER1MllmYUFabnpIYi1tX0RQcXUtWk1NSEJfU05LQy1TUlgwWGc4VU44Um01emlWSzI0VVhTZUh0cUZLLWF0?oc=5)
 

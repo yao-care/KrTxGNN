@@ -54,6 +54,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [[건강] 심장 질환도 재활 운동이 필수](https://news.google.com/rss/articles/CBMiakFVX3lxTE53SHBnaVlfbmZFMUFJN0NlRWw4NkFwTm0yenI0WE1oV3h0OGcxbDVQSkVka3FKbHFLYjIwWi14WV9Ca1JsSWpLZm1HNm1GWkNXRm45MWZMVWlYZEVWT0FBaTRGbkJBV1JCdHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [경남도민일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE53SHBnaVlfbmZFMUFJN0NlRWw4NkFwTm0yenI0WE1oV3h0OGcxbDVQSkVka3FKbHFLYjIwWi14WV9Ca1JsSWpLZm1HNm1GWkNXRm45MWZMVWlYZEVWT0FBaTRGbkJBV1JCdHc?oc=5)
+
+---
+
 ### [심혈관질환 예방을 위한 피타바스타틴 기반 복합치료 전략 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jVTZWVEhURTZXdU5oMmo3NTRHRHlGSHZEajRGS1c4VlB5RWFYcGx3SHRrbnltQ21BTGFPb0JWcmpGSWxkNmQ1SlNXSTVBcGJiNVpoaS1aZVhJZWU2WGhGU1JDUGx2cUVtb2xiRko1bDU?oc=5)
 
 2026-12-22 <span class="news-indication-tag">심혈관질환</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE9jMGI2QzRwMkhFYlEzNW5MbDYtVnl1TW1KV18zWGVOUm5INS0tcDE1LUVlV0tUcjBoTC1WcE9MV2U0VUNZYmJJY1hzOGJ4b0ZLVnQ4NUZubm9jLXJNclNqNFQtbFBJa1pRWUVwNnllcDN2UQ?oc=5)
-
----
-
-### [김수현, 심장병 앓았던 과거 고백 "부정맥도…"](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWDBXUEpXWnZKNEVZbUNEX2NIOGViRFRrQnpKaUJ4TEhwQkMyUzM2LU5wV25wOUUxNlE4OENEUFI1YU41UE5odmJQMmZaWGdZWTFRTg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWDBXUEpXWnZKNEVZbUNEX2NIOGViRFRrQnpKaUJ4TEhwQkMyUzM2LU5wV25wOUUxNlE4OENEUFI1YU41UE5odmJQMmZaWGdZWTFRTg?oc=5)
 
 ---
 

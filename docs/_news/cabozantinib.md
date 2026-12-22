@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cabozantinib 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Cabozantinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Cabozantinib 관련 뉴스는 무엇인가요?">
-<strong>Cabozantinib</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Cabozantinib</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
 
 ### [[광학 생검의 시대 ③] 아미디스 AMDX-8050, 루게릭병 임상 2상 진입 예고하며 신약 개발 판도 바꾼다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
 
@@ -66,6 +66,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
 출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
+
+---
+
+### [90세 NPR 전설 다이언 럼, 말기 지방육종 진단 후 존엄사 계획 직접 밝혔다](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBQR3RkQlZoQU5GTUVPZ2FEYnYzdVRCczdKWDhYUGxVMDhKWkRjUnMzNXR5bGxfQmw1ZDVJejhrRDV1YTg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">지방육종</span>
+
+<span class="news-basis">연결 근거: “지방육종” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L5)</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBQR3RkQlZoQU5GTUVPZ2FEYnYzdVRCczdKWDhYUGxVMDhKWkRjUnMzNXR5bGxfQmw1ZDVJejhrRDV1YTg?oc=5)
 
 ---
 

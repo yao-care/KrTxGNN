@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tenoxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Tenoxicam 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [아침에 머리 감았는데 오후면 정수리 냄새…탈모와 연관 있을까](https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcDZPOU5pTWpsenlvQzhMLWFZOUJTNnpPdVVVdDZKNnc4Z05lQk5XTk5lRlktdldUQnRBSU91em1DcU44T2FIWGlKQ3AzcDg2cW5CWXRfWWc1T25TV0J5TldfclZGak94Rnlqcg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcDZPOU5pTWpsenlvQzhMLWFZOUJTNnpPdVVVdDZKNnc4Z05lQk5XTk5lRlktdldUQnRBSU91em1DcU44T2FIWGlKQ3AzcDg2cW5CWXRfWWc1T25TV0J5TldfclZGak94Rnlqcg?oc=5)
+
+---
 
 ### [“하루 걸음 수 1000보 이상 줄었다면… 무릎 골관절염 의심을”](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [애니멀플래닛](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXaUI2Y2FBWXVvU2taN2tWY3k2anNPTXhyaGtfalZ1RTFOOTVjN0tlQ1dGWU43QThtNFpIQm5mSmtlQkV5WW5Yci00V09xUEJnalFYMzNOZFNKbTdvVi1F?oc=5)
-
----
-
-### [이윤석, 가발 벗고 탈모 공개…“30대부터 시작”](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMnVmZDFQSUt6bnMwOE5hUDZLdmhHWVIyTVVpUHBKemtaY3BUM0wzdGtiV0lHZnZZY3hFNjZ1UGhDTnkxY2VEV0haUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMnVmZDFQSUt6bnMwOE5hUDZLdmhHWVIyTVVpUHBKemtaY3BUM0wzdGtiV0lHZnZZY3hFNjZ1UGhDTnkxY2VEV0haUQ?oc=5)
 
 ---
 

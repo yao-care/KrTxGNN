@@ -43,6 +43,16 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [아침에 머리 감았는데 오후면 정수리 냄새…탈모와 연관 있을까](https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcDZPOU5pTWpsenlvQzhMLWFZOUJTNnpPdVVVdDZKNnc4Z05lQk5XTk5lRlktdldUQnRBSU91em1DcU44T2FIWGlKQ3AzcDg2cW5CWXRfWWc1T25TV0J5TldfclZGak94Rnlqcg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcDZPOU5pTWpsenlvQzhMLWFZOUJTNnpPdVVVdDZKNnc4Z05lQk5XTk5lRlktdldUQnRBSU91em1DcU44T2FIWGlKQ3AzcDg2cW5CWXRfWWc1T25TV0J5TldfclZGak94Rnlqcg?oc=5)
+
+---
+
 ### [고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반질환' 맞춤형으로](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">고혈압</span>
@@ -140,6 +150,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [브런치](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iZ3Z3TW45eTNqZFFHa3dCUmM2ajQ0bHQ5WmQyQm5oaG1maEVOQWpaOVR2NWhmdXZDLTZtMTYwZlZwMVQ0M2JwdUl3?oc=5)
+
+---
+
+### [[지금, 명의] “임신 중 치솟는 혈압·갑작스러운 출혈…산모 생명 위협”](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTXZuVmZtblcxcGZMQk80RDhmMllGRWF5OERXVk5mVWoxV3dPaTNkWi12MzBISnNpTUxkOHoyLVBIWER4Z1BXZGRJdlpnQ2RPOGfSAVNBVV95cUxPbVFXY3Byay1aMHUzY1MyQ3VDUlpHLVBtb0NQYWJhUkNxY1dfZXg3ZmhNaFUtekRibEhLbVJZN0FiclVxRVF5MlB0d3RMV0EyYzZydw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTXZuVmZtblcxcGZMQk80RDhmMllGRWF5OERXVk5mVWoxV3dPaTNkWi12MzBISnNpTUxkOHoyLVBIWER4Z1BXZGRJdlpnQ2RPOGfSAVNBVV95cUxPbVFXY3Byay1aMHUzY1MyQ3VDUlpHLVBtb0NQYWJhUkNxY1dfZXg3ZmhNaFUtekRibEhLbVJZN0FiclVxRVF5MlB0d3RMV0EyYzZydw?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNnRQRUdVYWZNS3ZYbHctSWlkbnVNN3JkM0Z0N2I3eGotcUFxT3htSzJDT1Jsel9WaTg2eDRadE1CQ3RlQXlLX3pZU1hoR2JCTU9IUnl3clBFTEpmYWVmZGRLQk9WeVd3b3p3Xw?oc=5)
-
----
-
-### [54세 이윤석, 충격 탈모 근황…이경규 “짠하다 윤형빈 때문에 들통나”[핫피플]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4MEVfSjZVVjg5bURnUjZXN0FhcXdxdHphSTR1TXpSTUZQaE5HQ1hPdmxSdC03VFpqN0JENEVXdlJLUjBabzJ0aXpseWgyQW95TmU0Vg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4MEVfSjZVVjg5bURnUjZXN0FhcXdxdHphSTR1TXpSTUZQaE5HQ1hPdmxSdC03VFpqN0JENEVXdlJLUjBabzJ0aXpseWgyQW95TmU0Vg?oc=5)
-
----
-
-### [54세 이윤석 맞아? 충격 탈모 비주얼 "어머니가 우셨다" 먹먹 근황[스타이슈]](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5eDBEMWhzdkp1Yll6WDU2ZFMxbU05cDBtVVVhYkhIaW5Pbm1sVmF1aFZFX3FiT2ktRDV0ZnhlYlVVMFFCZ3VSVW41QThxVG56SUJzX2l3U3pqbFVCRGEyM2JpYm1xNzdndmx2TmFpZDRTT2c?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5eDBEMWhzdkp1Yll6WDU2ZFMxbU05cDBtVVVhYkhIaW5Pbm1sVmF1aFZFX3FiT2ktRDV0ZnhlYlVVMFFCZ3VSVW41QThxVG56SUJzX2l3U3pqbFVCRGEyM2JpYm1xNzdndmx2TmFpZDRTT2c?oc=5)
 
 ---
 

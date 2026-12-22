@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tocilizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Tocilizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Tocilizumab 관련 뉴스는 무엇인가요?">
-<strong>Tocilizumab</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Tocilizumab</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (45건)
 
 ### [하루 걸음 수, 평소보다 1000보 줄었다면…무릎 관절염 신호일수도](https://news.google.com/rss/articles/CBMib0FVX3lxTE90UF96Y3ZLX2JOamxsRjgwSzJ4eDVRc3VyaUlUdUxjMXgxc0pVY2lFeVVWOGN2RzRMbEx1clZ6V1N3S29haWhtTzFKUFhNV2FidjExNjZONGlnLWlEM2VueWFRcWl2VWxaVGlFck1GQdIBZkFVX3lxTE5aNU1Ddzg1QUNVQzkyX1hGWXNHdFVTMzZYTkNIUVAyWVAyYWpXSDJiWnRwU0RNV21vQlQ5ejBGRXB1eklXMWNMaXVKczNBeGtxQXpQeUNXT2hjcEItUXY2NDhqX2tfZw?oc=5)
 
@@ -56,6 +56,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hanVSSFRPcGF4Rm1TY1B4czhNSTZ6cF9JWkg5dE1yMVI1MWIxTGNCeFhiTldwc0JyMDdXNC1zeWRYdzlEVVR2SFkyZXl1cEFJR29fMzN2REYyWl9mbS05WtIBeEFVX3lxTFBIUGVrcmtPZVg2TlN5Uk1ZSE96LVdsWmptMVByZzFEclJHZVpXQWdJd2JNbnVjQUhMUkgtLWlacFJiZmFzMTA5b21fY2w3WllTaHJEaWpDY3lHbllOcjNxcExzeTAzazNlb3VQcW5vc0hDN3NsQ0oxWg?oc=5)
+
+---
+
+### [본서부병원, 신경외과 김상덕 원장 영입…척추질환 진료 역량 강화](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Cb2FmTU5lRnBYZ3I5UXJjd0JjNmE0c3pHZFlOVTVWXzdPVGJjTXNVZ3VkMS1fTENLaThWRDNITUp6ZVE5QU9zOXhQTzZ2TkVPd1BGNmh4UzcwRGxVcDFKeEpfRFFZbHRvRE1TOUR2dw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">척추질환</span>
+
+<span class="news-basis">연결 근거: “척추질환” → 예측 적응증 ‘vertebral disease’ (L5)</span>
+
+출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Cb2FmTU5lRnBYZ3I5UXJjd0JjNmE0c3pHZFlOVTVWXzdPVGJjTXNVZ3VkMS1fTENLaThWRDNITUp6ZVE5QU9zOXhQTzZ2TkVPd1BGNmh4UzcwRGxVcDFKeEpfRFFZbHRvRE1TOUR2dw?oc=5)
 
 ---
 

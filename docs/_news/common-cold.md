@@ -3,7 +3,7 @@ layout: default
 title: "감기 (common cold) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 14개."
+description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 13개."
 permalink: /news/common-cold/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="감기 (common cold) 관련 뉴스는 무엇인가요?">
-<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 14개입니다.
+<strong>감기 (common cold)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 13개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -133,6 +133,14 @@ last_modified_at: 2026-12-22
 2026-12-19
 
 출처: [스타데일리뉴스](https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMmhwWjJhTnlSY3FGQnVLQ0RoVVg2c0F3X2dtOEYwWVdnUWZSai1KbUIyWlJMN0RIdXFxeFJ2cVprSDkzT0MxWnNyUU1GSnFkNFZITVVpLWsyNEhlYXpJcjJTelFoRTlmUGxfOEYyLTZRX2Fm?oc=5)
+
+---
+
+### [감기처럼 시작 마비까지 … 가주 호흡기 바이러스 ‘EV-D68’ 확산 비상](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbWpWcWdxdnEyamVtNzdZUWtwS1RPZHozN0UzZzU0MS1lSDItYUlYZTh1NEUyelNoUUc0ZWh5YUc5djRDU19OLVdaZl95NVE0NXAtS1hMZjZ6dw?oc=5)
+
+2026-12-19
+
+출처: [KNEWSLA](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbWpWcWdxdnEyamVtNzdZUWtwS1RPZHozN0UzZzU0MS1lSDItYUlYZTh1NEUyelNoUUc0ZWh5YUc5djRDU19OLVdaZl95NVE0NXAtS1hMZjZ6dw?oc=5)
 
 ---
 
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-22
 2026-12-04
 
 출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE50ZVViQUJkNWpNYlJEX0dTOFZaVzBTY3JVOFJscXR4eDNzT19tZXFvb3lLeHFPRjJoVUVuOTVFcXBOUmVhYlF1cGViaEJfT2ZILW5WaFA5MWt4eEhjanRsamdpemxaZFAtMXR4ZEVEM18wUFk?oc=5)
-
----
-
-### ['비서진' 화사 "짝사랑 앞 수줍은 성격, 최대 플러팅=머리 감기"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE51SUctSTRTdXdJenk1SkdmUnFsdU1MZFM3dkxOdEZPWFhjT0xpbW1qVGY3dnpTQlkxUlZLTVVpS0xvSDFubHFCRW1WQUEyaE0?oc=5)
-
-2026-12-04
-
-출처: [조이뉴스24](https://news.google.com/rss/articles/CBMiT0FVX3lxTE51SUctSTRTdXdJenk1SkdmUnFsdU1MZFM3dkxOdEZPWFhjT0xpbW1qVGY3dnpTQlkxUlZLTVVpS0xvSDFubHFCRW1WQUEyaE0?oc=5)
 
 ---
 

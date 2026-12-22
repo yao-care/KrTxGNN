@@ -3,7 +3,7 @@ layout: default
 title: "아나필락시스 (anaphylaxis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "아나필락시스 (anaphylaxis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 9개."
+description: "아나필락시스 (anaphylaxis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 8개."
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="아나필락시스 (anaphylaxis) 관련 뉴스는 무엇인가요?">
-<strong>아나필락시스 (anaphylaxis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 9개입니다.
+<strong>아나필락시스 (anaphylaxis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Imatinib 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/imatinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Imatinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Imatinib 관련 뉴스는 무엇인가요?">
-<strong>Imatinib</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Imatinib</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/imatinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [90세 NPR 전설 다이언 럼, 말기 지방육종 진단 후 존엄사 계획 직접 밝혔다](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBQR3RkQlZoQU5GTUVPZ2FEYnYzdVRCczdKWDhYUGxVMDhKWkRjUnMzNXR5bGxfQmw1ZDVJejhrRDV1YTg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">지방육종</span>
+
+<span class="news-basis">연결 근거: “지방육종” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L5)</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBQR3RkQlZoQU5GTUVPZ2FEYnYzdVRCczdKWDhYUGxVMDhKWkRjUnMzNXR5bGxfQmw1ZDVJejhrRDV1YTg?oc=5)
+
+---
 
 ### [한미약품 급성골수성백혈병 신약 임상 1·2상서 '10명 중 8명' 치료 반응](https://news.google.com/rss/articles/CBMic0FVX3lxTFBaby10Vlo1MVVITnpiZG9ScHNIb2VGX010cUI3YzJvU05INmZuQzRFMjgxXzZIOGU3M2E2TGZlaE5VdDFMbDlGdmUtbGh5WTNoSFpuelVzbS1rTDNfdldmLUl1R2FDbDYxUEdRYjg5OU9zcjA?oc=5)
 

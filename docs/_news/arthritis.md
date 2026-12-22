@@ -3,9 +3,9 @@ layout: default
 title: "관절염 (arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 31개."
+description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 29개."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 관절염 (arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="관절염 (arthritis) 관련 뉴스는 무엇인가요?">
-<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 31개입니다.
+<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 29개입니다.
 </p>
 
 <div class="key-takeaway">

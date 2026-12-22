@@ -3,7 +3,7 @@ layout: default
 title: "투렛 증후군 (tourette syndrome) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "투렛 증후군 (tourette syndrome) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 17개."
+description: "투렛 증후군 (tourette syndrome) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 15개."
 permalink: /news/tourette-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="투렛 증후군 (tourette syndrome) 관련 뉴스는 무엇인가요?">
-<strong>투렛 증후군 (tourette syndrome)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 17개입니다.
+<strong>투렛 증후군 (tourette syndrome)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 15개입니다.
 </p>
 
 <div class="key-takeaway">

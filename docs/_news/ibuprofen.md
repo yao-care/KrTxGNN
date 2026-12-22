@@ -231,6 +231,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [감기처럼 시작 마비까지 … 가주 호흡기 바이러스 ‘EV-D68’ 확산 비상](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbWpWcWdxdnEyamVtNzdZUWtwS1RPZHozN0UzZzU0MS1lSDItYUlYZTh1NEUyelNoUUc0ZWh5YUc5djRDU19OLVdaZl95NVE0NXAtS1hMZjZ6dw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [KNEWSLA](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbWpWcWdxdnEyamVtNzdZUWtwS1RPZHozN0UzZzU0MS1lSDItYUlYZTh1NEUyelNoUUc0ZWh5YUc5djRDU19OLVdaZl95NVE0NXAtS1hMZjZ6dw?oc=5)
+
+---
+
 ### [“감기 및 발열 증세” 리센느 원이, 건강 적신호…오늘(19일) 팬사인회 불참](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kSDd4N2JSY0JLbFlfdmpxRU54bDJLdWl3VTZLZDBRQnFhdUVPQ2MxWnNET2llYjVvLVNoVXB2emowS2F6a05Ma3U1bWJqYnM4dWV6Ri1qaTNRdDV4VXJ5SURtMkdSM0Jweld2TWFLRzRudzliTDByWFE4WQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">감기</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
-
----
-
-### [美 펜실베이니아 홍역 확진 1930명…일주일 새 110명 늘어](https://news.google.com/rss/articles/CBMibEFVX3lxTE05U3RwME9mREx6NlJBc0RjRlA3QzVkUVgzZEQzS3FOR1NuRWpCTnFSTmxwVE5RZEw4SUdvdzNBaU5NYWRwSERrX0w3SGdiTWZYQXl1ZUIwRV9MYklVNlhubmRpWGQ3QjljUDNodA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE05U3RwME9mREx6NlJBc0RjRlA3QzVkUVgzZEQzS3FOR1NuRWpCTnFSTmxwVE5RZEw4SUdvdzNBaU5NYWRwSERrX0w3SGdiTWZYQXl1ZUIwRV9MYklVNlhubmRpWGQ3QjljUDNodA?oc=5)
 
 ---
 

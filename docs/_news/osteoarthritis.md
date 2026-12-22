@@ -3,9 +3,9 @@ layout: default
 title: "골관절염 (osteoarthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골관절염 (osteoarthritis) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 36개."
+description: "골관절염 (osteoarthritis) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 33개."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 골관절염 (osteoarthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="골관절염 (osteoarthritis) 관련 뉴스는 무엇인가요?">
-<strong>골관절염 (osteoarthritis)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 36개입니다.
+<strong>골관절염 (osteoarthritis)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 33개입니다.
 </p>
 
 <div class="key-takeaway">

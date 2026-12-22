@@ -36,6 +36,16 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [우울증 있으면 뇌에 ‘의외의’ 변화가… 1290명 분석](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUm1yY00xMFJrd3VtMlBBUmE2NVdTcktRVVNPNlF5Zl8zcXpYYk1OZVVCUndvaktaY3hEdGlEc1hGWVJadlVFdlVWM1JyZkdYMlVKOE1QZ3VmakE2ZjRqMUtUejQ4RHZuSkE5SjM2dUtYbU9CSUFCanNyS2pjcEk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUm1yY00xMFJrd3VtMlBBUmE2NVdTcktRVVNPNlF5Zl8zcXpYYk1OZVVCUndvaktaY3hEdGlEc1hGWVJadlVFdlVWM1JyZkdYMlVKOE1QZ3VmakE2ZjRqMUtUejQ4RHZuSkE5SjM2dUtYbU9CSUFCanNyS2pjcEk?oc=5)
+
+---
+
 ### [“우울증이 기분 문제뿐?”… 1,290명 뇌 영상 분석하니 ‘뇌 나이 2년 더 늙었다’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
 
 2026-12-22 <span class="news-indication-tag">우울증</span>
@@ -406,6 +416,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [불안감, 심계항진 - 이게 뭘까요?](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhRTVhZzJac2s4a2VNZXFDRE5Uc0I0TWRYaUZXWm1tN2t4bHNMX1Q2M0FRVXFfN2l6OTBwNDh6WkpPaVpONDhQRVdNdTdwMXpWd0xQWVM2dHAwczlkQVJQMjVVdndDWW5P?oc=5)
+
+2026-12-17 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhRTVhZzJac2s4a2VNZXFDRE5Uc0I0TWRYaUZXWm1tN2t4bHNMX1Q2M0FRVXFfN2l6OTBwNDh6WkpPaVpONDhQRVdNdTdwMXpWd0xQWVM2dHAwczlkQVJQMjVVdndDWW5P?oc=5)
+
+---
+
 ### [제논 파머슈티컬(XENE), 우울증 신약 3상 1차 지표 충족...주가 24.88%↑](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCamFncW1oV1I3YjVPM3cyajNRb0hoQTh1T29OMGgzaldqYlh3YWNzaE9hVFpyeG41dTJpYmsyc0dtYk9KQ0dsTTZDY2VPcGgzNUxMOEdrMHZnVjZBdEp2Q3VVaHZad2hnXzZ0NXFYQnJ5MmNteFE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">우울증</span>
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
-
----
-
-### [제논, 우울증 신약 3상 성공…안전성 우려 해소](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5) · [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJTXdlUm1CaksxcUVBWUJDbzdPSWVzN3JYTGdFVHdweTBiV3MzeUI0T0VTVHdnNFpILVZvYktaZ2ZBTFRla09DajgzaHJpdHhFVkRSVGFB?oc=5)
-
----
-
-### [제논 파머슈티컬, 우울증 3상 임상 탑라인 성공…주요 평가변수 충족](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [데이터투자](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
 
 ---
 

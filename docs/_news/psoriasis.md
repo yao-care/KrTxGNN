@@ -3,9 +3,9 @@ layout: default
 title: "건선 (psoriasis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 14개."
+description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 12개."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 건선 (psoriasis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="건선 (psoriasis) 관련 뉴스는 무엇인가요?">
-<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 14개입니다.
+<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 12개입니다.
 </p>
 
 <div class="key-takeaway">

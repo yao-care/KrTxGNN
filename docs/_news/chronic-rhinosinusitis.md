@@ -3,7 +3,7 @@ layout: default
 title: "만성 비부비동염 (chronic rhinosinusitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "만성 비부비동염 (chronic rhinosinusitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 7개."
+description: "만성 비부비동염 (chronic rhinosinusitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 5개."
 permalink: /news/chronic-rhinosinusitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="만성 비부비동염 (chronic rhinosinusitis) 관련 뉴스는 무엇인가요?">
-<strong>만성 비부비동염 (chronic rhinosinusitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 7개입니다.
+<strong>만성 비부비동염 (chronic rhinosinusitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">

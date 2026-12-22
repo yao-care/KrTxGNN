@@ -3,9 +3,9 @@ layout: default
 title: "포도막염 (uveitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "포도막염 (uveitis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 4개."
+description: "포도막염 (uveitis) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 3개."
 permalink: /news/uveitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 포도막염 (uveitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="포도막염 (uveitis) 관련 뉴스는 무엇인가요?">
-<strong>포도막염 (uveitis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 4개입니다.
+<strong>포도막염 (uveitis)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
