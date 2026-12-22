@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00810
 monitor_inn: "Biperiden"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration", "transaldolase deficiency", "fructose-1,6-bisphosphatase deficiency", "progressive supranuclear palsy-corticobasal syndrome", "paralysis agitans, juvenile, of Hunt", "Lewy body dementia", "attention deficit-hyperactivity disorder", "X-linked intellectual disability-ataxia-apraxia syndrome"]
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 description: "Biperiden Hydrochloride: 예측 신규 적응증 라스무센 아급성 뇌염 (Rasmussen subacute encephalitis) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
 ---
 
@@ -39,8 +39,8 @@ description: "Biperiden Hydrochloride: 예측 신규 적응증 라스무센 아�
 
 ## 한 문장 요약
 
-Biperiden Hydrochloride는 중추 작용 무스카린 길항제 계열의 약물입니다.
-TxGNN 모델은 **라스무센 아급성 뇌염(Rasmussen subacute encephalitis)**에 효과가 있을 수 있다고 예측했지만, 이를 뒷받침하는 임상시험과 문헌은 **0건**입니다. 모델 예측만 있는 단계입니다.
+Biperiden Hydrochloride는 무스카린 M1 수용체 선택적 항콜린제입니다.
+TxGNN 모델은 **라스무센 아급성 뇌염(Rasmussen subacute encephalitis)**에 효과가 있을 수 있다고 예측하지만, 이 질환을 직접 다룬 임상시험과 문헌은 현재 없어 **모델 예측만 존재하는 단계**입니다.
 
 ## 빠른 개요
 
@@ -56,17 +56,9 @@ TxGNN 모델은 **라스무센 아급성 뇌염(Rasmussen subacute encephalitis)
 
 ## 이 예측이 타당한 이유는?
 
-ChEMBL(EMBL-EBI)에 등록된 Biperiden Hydrochloride의 작용 기전(비공식 번역): “무스카린성 아세틸콜린 수용체 M1 길항제”. 영어 원문: "Muscarinic acetylcholine receptor M1 antagonist" ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035), CC BY-SA 3.0; 확인일 2026-12-20). 알려진 정보에 따르면 biperiden은 중추 신경계에 작용하는 무스카린 수용체 길항제입니다.
+ChEMBL(EMBL-EBI)에 등록된 Biperiden Hydrochloride의 작용 기전(비공식 번역): “무스카린성 아세틸콜린 수용체 M1 길항제”. 영어 원문: "Muscarinic acetylcholine receptor M1 antagonist" ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035), CC BY-SA 3.0; 확인일 2026-12-22). 다만 Biperiden은 중추 무스카린 M1 수용체를 선택적으로 차단하는 항콜린제로 알려져 있습니다.
 
-라스무센 뇌염은 면역 매개 염증이 병리의 중심인 질환입니다. 항콜린 작용이 이 면역 병리에 관여한다는 근거는 확립되어 있지 않습니다. 따라서 높은 TxGNN 점수는 계산 모델의 예측일 뿐, 기전상 타당성이 확인된 것은 아닙니다.
-
-## 임상시험 근거
-
-현재 관련 임상시험 등록이 없습니다.
-
-## 문헌 근거
-
-현재 관련 문헌이 없습니다.
+라스무센 뇌염은 T세포가 주도하는 면역 매개 질환으로, 항콜린 작용과의 기전적 연결고리는 확인되지 않았습니다. 높은 예측 점수는 치료 기전보다는 네트워크상의 근접성을 반영했을 가능성이 큽니다. 따라서 이 예측은 가설 수준으로 보아야 합니다.
 
 ## 한국 시판 정보
 
@@ -78,8 +70,6 @@ ChEMBL(EMBL-EBI)에 등록된 Biperiden Hydrochloride의 작용 기전(비공식
 
 <!-- licenses:end -->
 
-이 허가는 수출용 단일제 1건이며, 현재 유효합니다. 국내 판매용 허가는 없습니다.
-
 ## 안전성 고려사항
 
 안전성 정보는 허가사항을 참조하세요.
@@ -89,13 +79,14 @@ ChEMBL(EMBL-EBI)에 등록된 Biperiden Hydrochloride의 작용 기전(비공식
 **결정: Hold**
 
 **사유:**
-라스무센 아급성 뇌염에 대한 임상시험이나 문헌이 전혀 없고, 기전상 연결 고리도 확인되지 않았습니다. 근거 수준은 L5(모델 예측만 존재)입니다.
+- 예측 질환을 직접 연구한 임상시험이나 문헌이 없고 근거 수준이 L5입니다.
+- 면역 매개 질환인 라스무센 뇌염과 항콜린 기전 사이의 타당한 연결도 확인되지 않았습니다.
 
 **진행하려면 필요한 것:**
-- 작용 기전(MOA) 데이터 확보 및 라스무센 뇌염 병리와의 기전적 연관성 분석
-- 허가사항(경고, 금기, 약물 상호작용)의 확보 및 안전성 검토
-- 라스무센 뇌염을 직접 다룬 전임상 또는 임상 연구 근거
-- 국내 판매용 허가가 없으므로, 국내 적용 시 허가 및 공급 경로 확인
+- 라스무센 뇌염에서 Biperiden의 효과를 다룬 전임상 또는 임상 근거
+- 작용 기전(MOA) 데이터 보완
+- 허가사항(경고·금기) 확보 및 안전성 검토
+- 약물 상호작용 정보 확인
 
 <!-- review:begin log -->
 
@@ -107,6 +98,8 @@ ChEMBL(EMBL-EBI)에 등록된 Biperiden Hydrochloride의 작용 기전(비공식
 |------|------|------|------|
 | 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
 | 2026-12-20 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
+| 2026-12-22 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
+| 2026-12-22 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
 
 <!-- review:end log -->
 
