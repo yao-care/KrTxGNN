@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "cefprozil",
-        "display": "DB01150"
+        "code": "DB01150",
+        "display": "Cefprozil"
       }
     ]
   },

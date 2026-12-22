@@ -1,37 +1,39 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 1016,
+ "drugs_total": 975,
  "level_counts": {
   "L1": 12,
-  "L2": 31,
-  "L3": 32,
+  "L2": 29,
+  "L3": 29,
   "L4": 45,
-  "L5": 856
+  "L5": 820
  },
  "level_na": 40,
- "public_pages": 1016,
+ "public_pages": 975,
  "licence_snapshot": "kr_licenses.json.gz",
  "licence": {
   "drugs_with_data": 495,
   "drugs_with_current": 492,
   "drugs_none_current": 3,
-  "drugs_without_data": 521,
+  "drugs_without_data": 480,
   "drugs_partial": 0,
   "items_total": 2357,
   "items_current": 2101
  },
  "reviews": {
-  "records": 1245,
-  "pages": 797,
-  "public_pages_with_records": 763,
+  "records": 1246,
+  "pages": 796,
+  "public_pages_with_records": 743,
   "by_action": {
    "correct": 549,
-   "mechanism": 696
+   "mechanism": 695,
+   "rereview": 1,
+   "rereview_result": 1
   }
  },
  "fhir": {
-  "medication_knowledge": 973,
-  "clinical_use_definition": 5519
+  "medication_knowledge": 971,
+  "clinical_use_definition": 5507
  },
  "top_licensed": [
   {
@@ -204,6 +206,12 @@
  },
  "recent_reviews": [
   {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "호지킨 림프종 재검토 결과",
+   "d": "2026-12-22"
+  },
+  {
    "t": "Vitamin A",
    "u": "/drugs/vitamin-a/",
    "s": "description: «육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감» → «국내 허가 자료에 적응증 기재 없음»",
@@ -340,12 +348,6 @@
    "u": "/drugs/selinexor/",
    "s": "„국내에서는 단일제로 허가되어 있음“ → 국내 허가 자료의 제품은 단일제",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Salsalate",
-   "u": "/drugs/salsalate/",
-   "s": "„단일제 정제(수출용)로 허가되어 있음“ → 허가 자료의 제품",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
@@ -399,8 +401,8 @@
   }
  ],
  "files": {
-  "search_index": 1016,
-  "drugs_json": 1016
+  "search_index": 975,
+  "drugs_json": 975
  },
  "by_level": {
   "L1": {
@@ -408,11 +410,11 @@
    "current": 7
   },
   "L2": {
-   "n": 31,
+   "n": 29,
    "current": 26
   },
   "L3": {
-   "n": 32,
+   "n": 29,
    "current": 23
   },
   "L4": {
@@ -420,7 +422,7 @@
    "current": 40
   },
   "L5": {
-   "n": 856,
+   "n": 820,
    "current": 569
   }
  },

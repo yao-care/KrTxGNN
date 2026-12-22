@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "dantrolene",
-        "display": "DB01219"
+        "code": "DB01219",
+        "display": "Dantrolene"
       }
     ]
   },

@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "acetylsalicylic-acid",
-        "display": "DB00945"
+        "code": "DB00945",
+        "display": "Acetylsalicylic Acid"
       }
     ]
   },

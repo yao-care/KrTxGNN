@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "sorafenib",
-        "display": "DB00398"
+        "code": "DB00398",
+        "display": "Sorafenib"
       }
     ]
   },

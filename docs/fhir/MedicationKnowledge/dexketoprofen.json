@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "dexketoprofen",
-        "display": "DB09214"
+        "code": "DB09214",
+        "display": "Dexketoprofen"
       }
     ]
   },

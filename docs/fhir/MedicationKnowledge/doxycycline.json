@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "doxycycline",
-        "display": "DB00254"
+        "code": "DB00254",
+        "display": "Doxycycline"
       }
     ]
   },

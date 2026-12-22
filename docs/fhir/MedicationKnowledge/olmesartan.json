@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "olmesartan",
-        "display": "DB00275"
+        "code": "DB00275",
+        "display": "Olmesartan"
       }
     ]
   },

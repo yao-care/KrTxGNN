@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "elafibranor",
-        "display": "DB05187"
+        "code": "DB05187",
+        "display": "Elafibranor"
       }
     ]
   },

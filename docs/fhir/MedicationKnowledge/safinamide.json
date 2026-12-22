@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "safinamide",
-        "display": "DB06654"
+        "code": "DB06654",
+        "display": "Safinamide"
       }
     ]
   },

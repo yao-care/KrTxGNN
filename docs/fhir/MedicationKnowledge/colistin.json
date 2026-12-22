@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "colistin",
-        "display": "DB00803"
+        "code": "DB00803",
+        "display": "Colistin"
       }
     ]
   },

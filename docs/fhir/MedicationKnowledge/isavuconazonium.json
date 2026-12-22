@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "isavuconazonium",
-        "display": "DB06636"
+        "code": "DB06636",
+        "display": "Isavuconazonium"
       }
     ]
   },

@@ -1,118 +1,17 @@
 ---
-layout: default
-title: Trimebutine Maleate
-parent: 높은 근거 (L1-L2)
-nav_order: 1055
-evidence_level: L2
-indication_count: 2
-drugbank_id: DB09089
-monitor_inn: "Trimebutine"
-predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
-last_modified_at: 2026-12-20
-description: "Trimebutine Maleate: 예측 신규 적응증 편두통 (migraine disorder) (근거 수준 L2). 기존 적응증: 이 약은 식도역류 및 열공헤르니아(틈새 탈장), 위ㆍ십이지장염, 위ㆍ십이지장궤양에 있어서의 소화기능이상(복통, 소화불량…"
+layout: id_redirect
+permalink: /drugs/trimebutine-maleate/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+last_modified_at: 2026-12-22
 ---
-
-# Trimebutine Maleate
-{: .fs-9 }
-
-근거 수준: **L2** | 예측 적응증: **2** 건
-{: .fs-6 .fw-300 }
-
----
-
-## 목차
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## 약사 평가 보고서
-
-</div>
-
-## Trimebutine Maleate: 편두통 (migraine disorder)
-{: .text-alpha }
-
-## 한 문장 요약
-
-Trimebutine Maleate는 위장관 운동 조절에 쓰이는 약물입니다.
-TxGNN 모델은 **편두통(migraine disorder)**에 효과가 있을 수 있다고 예측합니다.
-다만 이 질환을 직접 다룬 임상시험은 없고, 문헌 3편 중 직접 관련된 연구는 리자트립탄 병용 무작위 대조시험 1건뿐이어서 근거는 매우 제한적입니다.
-
-## 빠른 개요
-
-| 항목 | 내용 |
-|------|------|
-| 기존 적응증 | 이 약은 식도역류 및 열공헤르니아(틈새 탈장), 위ㆍ십이지장염, 위ㆍ십이지장궤양에 있어서의 소화기능이상(복통, 소화불량, 구역, 구토)과 과민성대장증후군, 경련성 결장 및 소아 질환(습관성 구토, 비감염성 장관통과장애(변비, 설사))에 사용합니다.; 이 약은 식도역류 및 열공헤르니아, 위 십이지장염, 위ㆍ십이지장궤양에 있어서의 소화기능이상 (복통, 소화불량,구역, 구토)과 과민성대장증후군 및 경련성 결장과 소아 질환(습관성 구토, 비감염성 장관 통과 장애(변비, 설사))에 사용합니다.; 이 약은 식도역류 및 열공헤르니아, 위 십이지 |
-| 예측 신규 적응증 | 편두통 (migraine disorder) |
-| TxGNN 예측 점수 | 0.9964 |
-| 근거 수준 | L2 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 최소 20건 (목록이 일부일 수 있음) |
-| 권장 결정 | Hold |
-
-## 이 예측이 타당한 이유는?
-
-현재 상세한 작용 기전 데이터가 없습니다. 일반적인 약리 지식으로는 trimebutine은 말초 오피오이드 수용체(mu, kappa, delta)에 작용하는 약물로, 장관 운동과 이온 채널에 영향을 줍니다.
-
-편두통과의 연결 고리는 두 가지로 추정됩니다. 첫째, 편두통 발작 중에는 위 배출 지연(위마비)이 흔하며, 이로 인해 경구 트립탄의 흡수가 늦어질 수 있습니다. 운동 조절 효과가 급성기 치료 반응을 개선할 가능성이 있습니다. 둘째, 내장 및 말초 통증 신호를 조절할 가능성이 있습니다.
-
-2006년 시험은 trimebutine을 리자트립탄에 추가하는 방식으로 평가했으며, 이는 독립적인 편두통 치료 효과보다 흡수·운동 가설에 더 부합합니다. 이 연결은 가설이며 확인되지 않았습니다.
-
-## 임상시험 근거
-
-현재 관련 임상시험 등록이 없습니다.
-
-## 문헌 근거
-
-| PMID | 연도 | 유형 | 저널 | 주요 발견 |
-|------|-----|------|------|---------|
-| [16776704](https://pubmed.ncbi.nlm.nih.gov/16776704/) | 2006 | RCT | Cephalalgia | 편두통 급성기 치료에서 리자트립탄 단독 대비 리자트립탄+trimebutine 병용을 이중맹검, 교차, 위약대조로 비교. 위마비가 트립탄 효과를 늦출 수 있다는 가설에 근거 |
-| [19220673](https://pubmed.ncbi.nlm.nih.gov/19220673/) | 2009 | Review | J Gastroenterol Hepatol | 위장관 운동촉진제가 중추신경계 등 위장관 외 질환에 미치는 효과를 고찰 |
-| [16245431](https://pubmed.ncbi.nlm.nih.gov/16245431/) | 2005 | Case report | Pol Merkur Lekarski | 9세 여아의 복부 편두통 사례. drotaverine, mebeverine, trimebutine 등 일반 기능성 복통 약물에 반응하지 않았음 |
-
-## 한국 시판 정보
-
-<!-- licenses:begin -->
-
-| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
-|------|------|------|------|------|------|
-| 198200120 | 타라부틴정(트리메부틴말레산염)(수출명:뉴트리소젠정) | 흰색의 원형 정제 | 국제약품(주) | — | 유효 |
-| 198700476 | 벤즈날정(트리메부틴말레산염) | 흰색의 원형 정제 | (주)마더스제약 | — | 유효 |
-| 198900578 | 크로부틴정(트리메부틴말레산염) | 백색의 원형정제 | 대우제약(주) | — | 유효 |
-| 199100968 | 삼천당트리메부틴정(트리메부틴말레산염)(수출용) | 백색의 원형 정제 | 삼천당제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199100968/EE) | 유효 |
-| 199500530 | 크로부틴정200밀리그램(트리메부틴말레산염)(수출용) | 흰색의 원형 정제 | 대우제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199500530/EE) | 유효 |
-
-위 표는 허가 최소 20건 중 5건입니다.
-
-<!-- licenses:end -->
-
-허가 목록은 일부일 수 있으며, 위 표는 주요 5건만 제시했습니다.
-
-## 안전성 고려사항
-
-안전성 정보는 허가사항을 참조하세요.
-
-## 결론 및 다음 단계
-
-**결정: Hold**
-
-**사유:**
-편두통을 직접 다룬 연구는 리자트립탄 병용 RCT 1건뿐이고, 이는 독립적인 편두통 치료 효과가 아니라 트립탄 흡수 개선 가설을 검증한 것입니다. 편두통 직접 연구가 있어 L2로 평가되지만 단일 시험이며 임상시험 등록도 없어, 현 시점에서는 연구 질문 단계로 보류가 적절합니다.
-
-**진행하려면 필요한 것:**
-- 2006년 RCT의 결과 상세 검토(효과 크기, 평가변수, 표본 수)와 재현 연구 가능성 평가
-- 작용 기전(MOA) 데이터 확보
-- 허가사항의 경고·금기 등 안전성 정보 확보
-- 편두통 환자 대상 추가 임상시험 계획 여부 검토
-## 면책 조항
-
-본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
-임상 적용 전에 임상적 검증이 필요합니다.
-
----
-
+<!DOCTYPE html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/trimebutine/">
+<meta http-equiv="refresh" content="0; url=/drugs/trimebutine/">
+<script>location="/drugs/trimebutine/"</script>
+<a href="/drugs/trimebutine/">/drugs/trimebutine/</a>
+</html>

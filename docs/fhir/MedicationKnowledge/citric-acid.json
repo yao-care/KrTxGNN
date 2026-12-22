@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "citric-acid",
-        "display": "DB04272"
+        "code": "DB04272",
+        "display": "Citric Acid"
       }
     ]
   },

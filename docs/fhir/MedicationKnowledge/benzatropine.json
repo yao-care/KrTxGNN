@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "benzatropine",
-        "display": "DB00245"
+        "code": "DB00245",
+        "display": "Benzatropine"
       }
     ]
   },

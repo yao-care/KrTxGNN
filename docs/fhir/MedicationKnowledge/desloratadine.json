@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "desloratadine",
-        "display": "DB00967"
+        "code": "DB00967",
+        "display": "Desloratadine"
       }
     ]
   },

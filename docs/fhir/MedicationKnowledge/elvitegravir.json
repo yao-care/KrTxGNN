@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "elvitegravir",
-        "display": "DB09101"
+        "code": "DB09101",
+        "display": "Elvitegravir"
       }
     ]
   },

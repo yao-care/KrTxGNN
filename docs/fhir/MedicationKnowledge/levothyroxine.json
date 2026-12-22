@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "levothyroxine",
-        "display": "DB00451"
+        "code": "DB00451",
+        "display": "Levothyroxine"
       }
     ]
   },

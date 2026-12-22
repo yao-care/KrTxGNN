@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "pantoprazole",
-        "display": "DB00213"
+        "code": "DB00213",
+        "display": "Pantoprazole"
       }
     ]
   },

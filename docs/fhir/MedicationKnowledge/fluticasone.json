@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "fluticasone",
-        "display": "DB13867"
+        "code": "DB13867",
+        "display": "Fluticasone"
       }
     ]
   },

@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "tiotropium",
-        "display": "DB01409"
+        "code": "DB01409",
+        "display": "Tiotropium"
       }
     ]
   },

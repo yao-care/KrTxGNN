@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "isosorbide-dinitrate",
-        "display": "DB00883"
+        "code": "DB00883",
+        "display": "Isosorbide Dinitrate"
       }
     ]
   },

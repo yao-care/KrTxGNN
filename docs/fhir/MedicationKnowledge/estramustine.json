@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "estramustine",
-        "display": "DB01196"
+        "code": "DB01196",
+        "display": "Estramustine"
       }
     ]
   },

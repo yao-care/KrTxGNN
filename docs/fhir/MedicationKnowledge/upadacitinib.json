@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "upadacitinib",
-        "display": "DB15091"
+        "code": "DB15091",
+        "display": "Upadacitinib"
       }
     ]
   },

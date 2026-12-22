@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "beta-carotene",
-        "display": "DB06755"
+        "code": "DB06755",
+        "display": "Beta Carotene"
       }
     ]
   },

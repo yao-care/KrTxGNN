@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "fludrocortisone",
-        "display": "DB00687"
+        "code": "DB00687",
+        "display": "Fludrocortisone"
       }
     ]
   },

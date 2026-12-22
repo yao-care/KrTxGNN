@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "salmeterol",
-        "display": "DB00938"
+        "code": "DB00938",
+        "display": "Salmeterol"
       }
     ]
   },

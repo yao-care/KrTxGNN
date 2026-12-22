@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "rimegepant",
-        "display": "DB12457"
+        "code": "DB12457",
+        "display": "Rimegepant"
       }
     ]
   },

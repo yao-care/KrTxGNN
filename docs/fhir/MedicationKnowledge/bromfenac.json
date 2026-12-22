@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "bromfenac",
-        "display": "DB00963"
+        "code": "DB00963",
+        "display": "Bromfenac"
       }
     ]
   },

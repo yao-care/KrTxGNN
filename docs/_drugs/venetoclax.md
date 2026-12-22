@@ -137,19 +137,27 @@ TxGNN 모델은 **전배중심 CLL/SLL(pregerminal center CLL/SLL, IGHV 비돌�
 | 골수성 백혈병(AML) | L1 | Proceed with Guardrails | Phase 3(NCT06852222)는 모집 중이며, L1 판정은 외부 표준치료 근거에 의존하므로 허가 적응증 여부와 함께 확인이 필요합니다. |
 | 만성 골수성 백혈병(BCR-ABL1 양성) | L2 | Proceed with Guardrails | 소규모 단일군 Phase 2 중심이며, 일부 시험은 조기 종결되었습니다. |
 | 여포성 림프종 | L2 | Proceed with Guardrails | 단독요법의 효과는 제한적이고, 병용요법 Phase 2 근거가 있습니다. |
-| 호지킨 림프종, 전이성 종양 | L3 | Research Question | 직접 근거가 없고 다른 질환 시험이 넓은 분류로 매칭된 결과입니다. |
+| 호지킨 림프종, 전이성 종양 | L5 | Research Question | 직접 근거가 없고 다른 질환 시험이 넓은 분류로 매칭된 결과입니다. |
 | Ewing 육종, 악성 나선선종, t(8;21) AML, CLL/SLL 돌연변이 아형 | L4–L5 | Hold | 임상 근거가 없거나 간접적입니다. |
+
+<!-- review:begin kr-rr-20261222-venetoclax-1-result -->
+
+> **재검토 결과 (2026-12-22)**: **하향** (근거 수준 L3 → L5). 호지킨 림프종에 대한 베네토클락스의 근거는 전임상 연구([PMID 33421528](https://pubmed.ncbi.nlm.nih.gov/33421528/))와 증례 보고 1건([PMID 42220531](https://pubmed.ncbi.nlm.nih.gov/42220531/))뿐이며, 방법론의 L3(관찰 연구·대규모 증례군)에는 미치지 못합니다. 권장 결정(Research Question)은 그대로입니다. 이 페이지의 근거 수준은(는) 재검토 결과에 맞게 수정했으며, 원래 값은 아래 검토 기록에 있습니다. 근거: [KrTxGNN – 방법론: 근거 수준 L1–L5](https://krtxgnn.yao.care/methodology/); [PubMed: Venetoclax combined with chidamide and decitabine in relapsed/refractory classical Hodgkin lymphoma (증례 보고, 2026)](https://pubmed.ncbi.nlm.nih.gov/42220531/); [PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (전임상, 2021)](https://pubmed.ncbi.nlm.nih.gov/33421528/).
+
+<!-- review:end kr-rr-20261222-venetoclax-1-result -->
 
 <!-- review:begin log -->
 
 ## 검토 기록
 
-이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다.
+이 페이지의 검토 기록입니다. 정정은 기본적인 사실 진술에 한정되며 모델 예측 원문은 고쳐 쓰지 않았습니다. 근거 수준과 결정은 재검토 결과(하향·상향·철회)로만 바뀌었으며, 원래 값은 아래 표에 있습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다.
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
 | 2026-11-24 | 단일·복합 표기: “Venetoclax는 BCL-2를 선택적으로 억제하는 경구 항종양제로, …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-22 | 호지킨 림프종 등급 재검토 | 재검토 표시 → 재검토 완료(재검토 결과 참조) | [KrTxGNN – 방법론: 근거 수준 L1–L5](https://krtxgnn.yao.care/methodology/); [PubMed: Venetoclax combined with chidamide and decitabine in relapsed/refractory classical Hodgkin lymphoma (증례 보고, 2026)](https://pubmed.ncbi.nlm.nih.gov/42220531/); [PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (전임상, 2021)](https://pubmed.ncbi.nlm.nih.gov/33421528/) |
+| 2026-12-22 | 호지킨 림프종 재검토 결과 | 재검토: 하향, 근거 수준 L3 → L5; 근거 수준: “호지킨 림프종, 전이성 종양 / L3 / Research Question / 직접 근거가 없고 다른 질환 시험이 넓은 분류로 매칭된 결과입니다.” → “호지킨 림프종, 전이성 종양 / L5 / Research Question / 직접 근거가 없고 다른 질환 시험이 넓은 분류로 매칭된 결과입니다.” | [KrTxGNN – 방법론: 근거 수준 L1–L5](https://krtxgnn.yao.care/methodology/); [PubMed: Venetoclax combined with chidamide and decitabine in relapsed/refractory classical Hodgkin lymphoma (증례 보고, 2026)](https://pubmed.ncbi.nlm.nih.gov/42220531/); [PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (전임상, 2021)](https://pubmed.ncbi.nlm.nih.gov/33421528/) |
 
 <!-- review:end log -->
 

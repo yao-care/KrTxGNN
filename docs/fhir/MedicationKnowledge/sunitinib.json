@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "sunitinib",
-        "display": "DB01268"
+        "code": "DB01268",
+        "display": "Sunitinib"
       }
     ]
   },

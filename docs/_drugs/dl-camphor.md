@@ -1,121 +1,17 @@
 ---
-layout: default
-title: Dl-Camphor
-parent: 모델 예측만 (L5)
-nav_order: 356
-evidence_level: L5
-indication_count: 9
-drugbank_id: DB01744
-monitor_inn: "Camphor"
-predicted_indications: ["migraine disorder", "migraine with brainstem aura", "erectile dysfunction (disease)", "pulmonary hypertension", "kyphoscoliotic heart disease", "ulerythema ophryogenesis", "Raynaud disease", "atrophoderma vermiculata", "Tourette syndrome"]
-last_modified_at: 2026-12-20
-description: "Dl-Camphor: 예측 신규 적응증 편두통 (migraine disorder) (근거 수준 L5). 기존 적응증: 이 약은 염좌(삠), 타박, 근육통, 관절통, 골절통, 요(허리)통, 견통(어깨통증)의 진통 • 소염(항염)에 사용합니다"
+layout: id_redirect
+permalink: /drugs/dl-camphor/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+last_modified_at: 2026-12-22
 ---
-
-# Dl-Camphor
-{: .fs-9 }
-
-근거 수준: **L5** | 예측 적응증: **9** 건
-{: .fs-6 .fw-300 }
-
----
-
-## 목차
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## 약사 평가 보고서
-
-</div>
-
-## Dl-Camphor: 편두통 (migraine disorder)
-{: .text-alpha }
-
-## 한 문장 요약
-
-DL-CAMPHOR(dl-캄파)는 한국에서 주로 파스·카타플라스마 등 외용 복합제의 성분으로 허가되어 있습니다.
-TxGNN 모델은 **편두통(migraine disorder)**에 효과가 있을 수 있다고 예측하지만, 현재 등록된 임상시험은 **0건**이며 직접 관련된 문헌도 사례 보고 2건과 전임상 연구 1건에 그칩니다.
-따라서 이 예측은 아직 가설 단계입니다.
-
-## 빠른 개요
-
-| 항목 | 내용 |
-|------|------|
-| 기존 적응증 | 이 약은 염좌(삠), 타박, 근육통, 관절통, 골절통, 요(허리)통, 견통(어깨통증)의 진통 • 소염(항염)에 사용합니다.; 이 약은 요통, 관절통, 근육통, 타박상, 삠, 동창, 골절통, 어깨결림의 진통ㆍ소염에 사용합니다.; [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202500259/EE); 이 약은 삠, 타박상, 근육통, 관절통, 골절통, 요(허리)통, 어깨결림, 동창(언 상처) 증상의 진통·소염(항염)에 사용합니다.; https://nedrug.mfds.go.kr/pbp/cmn/pdfDo |
-| 예측 신규 적응증 | 편두통 (migraine disorder) |
-| TxGNN 예측 점수 | 0.9985 |
-| 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가 건수 | 최소 20건 (목록이 일부만 제시되었을 수 있음) |
-| 권장 결정 | Hold |
-
-## 이 예측이 타당한 이유는?
-
-현재 상세한 작용 기전 데이터는 수집되지 않았습니다. 알려진 정보에 따르면 캄파는 TRPV1, TRPA1, TRPM8 채널을 조절하는 물질로, 피부에 바르면 대항자극과 국소 감각 둔화 효과를 냅니다.
-
-이들 채널은 삼차신경혈관계 통증 전달과 CGRP 분비에 관여하는 것으로 알려져 있어, 두통과 연결될 수 있는 기전적 가능성이 있습니다. 전임상 연구(PMID 42849823)에서는 레serpine 유발 편두통 모델에서 천연 (+)-캄파가 뇌 국소 혈관경련을 억제하여 증상을 완화했다고 보고했습니다. 다만 이 논문의 게재 연도가 2027년으로 기록되어 있어, 현재 시점보다 미래이므로 기록의 정확성을 먼저 확인해야 합니다.
-
-반면 사람을 대상으로 한 대조 연구는 없습니다. 사례 보고 2건은 캄파·유칼립투스 등 정유 성분이 든 치약 사용과 군발두통 발생의 시간적 연관을 보고한 것으로, 오히려 두통을 유발하거나 악화시킬 수 있다는 점을 시사합니다. 이는 치료 효과를 지지하는 근거가 아닙니다.
-
-## 임상시험 근거
-
-현재 관련 임상시험 등록이 없습니다.
-
-## 문헌 근거
-
-| PMID | 연도 | 유형 | 저널 | 주요 발견 |
-|------|-----|------|------|---------|
-| [42849823](https://pubmed.ncbi.nlm.nih.gov/42849823/) | 2027 (확인 필요) | 전임상 동물 연구 | Journal of Ethnopharmacology | 레serpine 유발 편두통 모델에서 천연 (+)-캄파가 p38β MAPK/ATF2 경로를 억제하며 증상 완화 |
-| [34373243](https://pubmed.ncbi.nlm.nih.gov/34373243/) | 2021 | 증례 보고 | BMJ Case Reports | 캄파·유칼립투스 정유 함유 치약 사용과 군발두통 2례의 시간적 연관 |
-| [35856604](https://pubmed.ncbi.nlm.nih.gov/35856604/) | 2022 | 증례 시리즈 | Headache | 경련 유발 가능성이 있는 정유 함유 치약 사용 후 발생한 군발두통 5례 |
-| [27058833](https://pubmed.ncbi.nlm.nih.gov/27058833/) | 2016 | 리뷰(역사 분석) | Z Kinder Jugendpsychiatr Psychother | 1940~50년대 소아청소년 신경정신약물치료의 기원 분석 (간접 관련) |
-
-위 문헌 가운데 편두통 자체를 직접 연구한 것은 전임상 연구 1건뿐이며, 사람 대상 치료 근거는 없습니다.
-
-## 한국 시판 정보
-
-아래 허가는 모두 복합제 허가이며, 단일 성분 DL-CAMPHOR의 허가 현황을 나타내지 않습니다. 허가 목록은 일부만 제시되었을 수 있습니다.
-
-<!-- licenses:begin -->
-
-| 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
-|------|------|------|------|------|------|
-| 197400233 | 신신파스(수출용)(수출명:별첨) | 이 약은 흰색~미황색의 린트포에 약품을 전포한 첩부제로, 표면에 기공이… | 신신제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/197400233/EE) | 유효 |
-| 198200353 | 캡시쿰프라스타(수출용)(수출명: 별첨) | 이 약은 흰색 또는 살구색의 면포에 약품을 전포한 것으로 적색 점착면이… | 신신제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/198200353/EE) | 유효 |
-| 198400250 | 제일쿨파프 | 이 약은 백색-담회백색의 약액을 폴리에스텔 필름에 도포하고(바르고) 부직… | 제일헬스사이언스(주) | — | 유효 |
-| 198700387 | 사니크린카타플라스마 | 이 약은 미황백색 - 황백색의 약액을 박리지에 도포하고 부직포를 덮은 것… | 제일헬스사이언스(주) | — | 유효 |
-| 198800991 | 신신물파스에스(수출명:HEATWAVE,ARTHROHONLINIMENT,PANOPAS,Y&JWATER) | 무색-담황색의 액으로서 특이한 냄새가 있는 외용 도포(바르다)제임. | 신신제약(주) | — | 유효 |
-
-위 표는 허가 최소 20건 중 5건입니다.
-
-<!-- licenses:end -->
-
-## 안전성 고려사항
-
-안전성 정보는 허가사항을 참조하세요.
-
-## 결론 및 다음 단계
-
-**결정: Hold**
-
-**사유:**
-편두통을 직접 다룬 연구는 전임상 동물 연구 1건뿐이고 임상시험이 없으며, 사례 보고는 오히려 캄파 함유 정유와 두통 발생의 연관을 시사합니다. 모델 예측 점수만으로는 진행하기 어려워 근거 수준은 L5입니다.
-
-**진행하려면 필요한 것:**
-- 전임상 논문(PMID 42849823)의 게재 연도 및 기록 정확성 확인
-- 허가사항(경고·금기) 확보 및 안전성 검토
-- 작용 기전(MOA) 데이터 보완
-- 편두통에 대한 국소 투여 경로의 적합성 평가와 사람 대상 탐색 연구 설계
-## 면책 조항
-
-본 콘텐츠는 연구 목적으로만 제공되며 의학적 조언을 구성하지 않습니다.
-임상 적용 전에 임상적 검증이 필요합니다.
-
----
-
+<!DOCTYPE html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/camphor/">
+<meta http-equiv="refresh" content="0; url=/drugs/camphor/">
+<script>location="/drugs/camphor/"</script>
+<a href="/drugs/camphor/">/drugs/camphor/</a>
+</html>

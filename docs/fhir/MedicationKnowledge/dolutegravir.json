@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "dolutegravir",
-        "display": "DB08930"
+        "code": "DB08930",
+        "display": "Dolutegravir"
       }
     ]
   },

@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "indomethacin",
-        "display": "DB00328"
+        "code": "DB00328",
+        "display": "Indomethacin"
       }
     ]
   },

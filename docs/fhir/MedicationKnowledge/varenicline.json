@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "varenicline",
-        "display": "DB01273"
+        "code": "DB01273",
+        "display": "Varenicline"
       }
     ]
   },

@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "mitomycin",
-        "display": "DB00305"
+        "code": "DB00305",
+        "display": "Mitomycin"
       }
     ]
   },

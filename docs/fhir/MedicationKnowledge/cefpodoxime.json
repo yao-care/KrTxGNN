@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "cefpodoxime",
-        "display": "DB01416"
+        "code": "DB01416",
+        "display": "Cefpodoxime"
       }
     ]
   },

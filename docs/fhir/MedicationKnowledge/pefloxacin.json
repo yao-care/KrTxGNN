@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "pefloxacin",
-        "display": "DB00487"
+        "code": "DB00487",
+        "display": "Pefloxacin"
       }
     ]
   },

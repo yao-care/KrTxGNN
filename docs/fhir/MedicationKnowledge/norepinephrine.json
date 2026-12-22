@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "norepinephrine",
-        "display": "DB00368"
+        "code": "DB00368",
+        "display": "Norepinephrine"
       }
     ]
   },

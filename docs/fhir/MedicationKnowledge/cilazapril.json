@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "cilazapril",
-        "display": "DB01340"
+        "code": "DB01340",
+        "display": "Cilazapril"
       }
     ]
   },

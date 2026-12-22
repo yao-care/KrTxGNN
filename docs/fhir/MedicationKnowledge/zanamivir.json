@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "zanamivir",
-        "display": "DB00558"
+        "code": "DB00558",
+        "display": "Zanamivir"
       }
     ]
   },

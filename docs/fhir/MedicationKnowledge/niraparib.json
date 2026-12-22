@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "niraparib",
-        "display": "DB11793"
+        "code": "DB11793",
+        "display": "Niraparib"
       }
     ]
   },

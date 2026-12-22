@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "nitroprusside",
-        "display": "DB00325"
+        "code": "DB00325",
+        "display": "Nitroprusside"
       }
     ]
   },

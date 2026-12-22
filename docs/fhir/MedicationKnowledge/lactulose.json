@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "lactulose",
-        "display": "DB00581"
+        "code": "DB00581",
+        "display": "Lactulose"
       }
     ]
   },

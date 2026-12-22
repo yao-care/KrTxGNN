@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "mometasone",
-        "display": "DB00764"
+        "code": "DB00764",
+        "display": "Mometasone"
       }
     ]
   },

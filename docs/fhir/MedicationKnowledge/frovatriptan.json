@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "frovatriptan",
-        "display": "DB00998"
+        "code": "DB00998",
+        "display": "Frovatriptan"
       }
     ]
   },

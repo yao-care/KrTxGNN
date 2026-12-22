@@ -3,7 +3,7 @@ layout: default
 title: 중등도 근거 (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "이 사이트(대한민국)의 근거 수준 L3–L4 의약품 77개(예: Abatacept, Beclomethasone Dipropionate, Brentuximab Vedotin). 의약품별 주요 예측 적응증, 의약품 허가 품목 수, 검토 기록을 보여 줍니다."
+description: "이 사이트(대한민국)의 근거 수준 L3–L4 의약품 74개(예: Abatacept, Beclomethasone Dipropionate, Brentuximab Vedotin). 의약품별 주요 예측 적응증, 의약품 허가 품목 수, 검토 기록을 보여 줍니다."
 ---
 
 # 중등도 근거 (L3-L4)

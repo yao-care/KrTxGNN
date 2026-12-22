@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "polyethylene-glycol",
-        "display": "DB09287"
+        "code": "DB09287",
+        "display": "Polyethylene Glycol"
       }
     ]
   },

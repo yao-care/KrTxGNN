@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "ipratropium",
-        "display": "DB00332"
+        "code": "DB00332",
+        "display": "Ipratropium"
       }
     ]
   },

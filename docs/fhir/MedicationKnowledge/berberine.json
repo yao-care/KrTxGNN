@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "berberine",
-        "display": "DB04115"
+        "code": "DB04115",
+        "display": "Berberine"
       }
     ]
   },

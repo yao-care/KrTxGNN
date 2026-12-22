@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "almotriptan",
-        "display": "DB00918"
+        "code": "DB00918",
+        "display": "Almotriptan"
       }
     ]
   },

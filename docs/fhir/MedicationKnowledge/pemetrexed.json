@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "pemetrexed",
-        "display": "DB00642"
+        "code": "DB00642",
+        "display": "Pemetrexed"
       }
     ]
   },

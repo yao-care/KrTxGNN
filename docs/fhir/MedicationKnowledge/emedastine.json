@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "emedastine",
-        "display": "DB01084"
+        "code": "DB01084",
+        "display": "Emedastine"
       }
     ]
   },

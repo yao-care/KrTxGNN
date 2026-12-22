@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://go.drugbank.com/drugs/",
-        "code": "tacrolimus",
-        "display": "DB00864"
+        "code": "DB00864",
+        "display": "Tacrolimus"
       }
     ]
   },
