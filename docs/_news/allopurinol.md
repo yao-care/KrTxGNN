@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Allopurinol 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Allopurinol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Allopurinol 관련 뉴스는 무엇인가요?">
-<strong>Allopurinol</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Allopurinol</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
+
+---
 
 ### [압타바이오, JPM서 신장질환 치료제 패키지 딜 공략…빅파마 후속 협상](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vbTJkUllVVEI3YUNnTHZRejdNTmhMSkpPRWVFLXgwaVV1WWVwLVZ5MjM3UjBSSmtNRWRXejI1ZURlQ0ZNbnVXUXpsOW01NWpfNzlWMEduam9Nbmlpb01uUUFVTFFkYkxraEtOTGxn?oc=5)
 

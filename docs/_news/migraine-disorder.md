@@ -3,9 +3,9 @@ layout: default
 title: "편두통 (migraine disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "편두통 (migraine disorder) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 77개."
+description: "편두통 (migraine disorder) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 68개."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 편두통 (migraine disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="편두통 (migraine disorder) 관련 뉴스는 무엇인가요?">
-<strong>편두통 (migraine disorder)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 77개입니다.
+<strong>편두통 (migraine disorder)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 68개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,6 @@ last_modified_at: 2026-12-20
 <li><a href="{{ '/drugs/chlorzoxazone/' | relative_url }}">Chlorzoxazone</a></li>
 <li><a href="{{ '/drugs/clonidine/' | relative_url }}">Clonidine</a></li>
 <li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
-<li><a href="{{ '/drugs/dl-camphor/' | relative_url }}">Dl-Camphor</a></li>
 <li><a href="{{ '/drugs/ethanol/' | relative_url }}">Ethanol</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
 <li><a href="{{ '/drugs/exemestane/' | relative_url }}">Exemestane</a></li>

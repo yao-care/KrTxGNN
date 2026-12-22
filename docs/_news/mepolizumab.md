@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Mepolizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/mepolizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Mepolizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Mepolizumab 관련 뉴스는 무엇인가요?">
-<strong>Mepolizumab</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Mepolizumab</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,44 @@ last_modified_at: 2026-12-19
 <li>면역 파괴에 의한 혈소판감소증 (thrombocytopenia due to immune destruction)</li>
 <li>혈소판 방출 장애 (primary release disorder of platelets)</li>
 <li>가성 폰빌레브란트병 (pseudo-von Willebrand disease)</li>
-<li>autoimmune thrombocytopenic</li>
+<li class="indication-matched">autoimmune thrombocytopenic<span class="indication-tag">📰 면역혈소판감소증</span></li>
 <li>Glanzmann 혈소판무력증 (Glanzmann thrombasthenia)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/mepolizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (20건)
+
+### [노바티스 콘다야, 1차 면역혈소판감소증 3상 실패](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YRXFSZ1hiMEhPSHg2cFVwSjM3RU9vQmY1RlJIQ1VBNl9QUTRXdjZfRHBDenZPa0k3blBOb2JiNExxV2NXVWZGUDJHM3VVTWdEN1RuQVF3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">면역혈소판감소증</span>
+
+<span class="news-basis">연결 근거: “면역혈소판감소증” → 예측 적응증 ‘autoimmune thrombocytopenic’ (L5)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YRXFSZ1hiMEhPSHg2cFVwSjM3RU9vQmY1RlJIQ1VBNl9QUTRXdjZfRHBDenZPa0k3blBOb2JiNExxV2NXVWZGUDJHM3VVTWdEN1RuQVF3?oc=5)
+
+---
+
+### [Novartis, ianalumab 면역성 혈소판감소증 임상 3상 1차 목표 달성 실패 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZm5HQ0RwbXVBUWNBRXJmRXlHRDM5NkFVUVJPWVJrcGs0cGZ0SEF5aTNzc193U0VPV3l4YTU3dGZTa0pTSFFlQ002WUpHQUZYZFF5OW85LVdmeC1PTFU3eFczd3hCNmFVQ0RtZjY1V0Y?oc=5)
+
+2026-12-21 <span class="news-indication-tag">면역성 혈소판감소증</span>
+
+<span class="news-basis">연결 근거: “면역성 혈소판감소증” → 예측 적응증 ‘면역 파괴에 의한 혈소판감소증 (thrombocytopenia due to immune destruction)’ (L5)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZm5HQ0RwbXVBUWNBRXJmRXlHRDM5NkFVUVJPWVJrcGs0cGZ0SEF5aTNzc193U0VPV3l4YTU3dGZTa0pTSFFlQ002WUpHQUZYZFF5OW85LVdmeC1PTFU3eFczd3hCNmFVQ0RtZjY1V0Y?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+---
 
 ### [독감 검사 음성 후 열이 다시 나면 재검해야 하나요?](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
 

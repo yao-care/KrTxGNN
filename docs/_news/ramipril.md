@@ -42,6 +42,16 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xd09OaVo2aENvSlhOaUNJSWZETTNvby1pWWhZWDJzT1JxRm02SFFuS0cyeTlHeE1WMFBOSnRQMDVhQ05TOTN3aGswYVc4MVZidkwwaWdZWFJmQzgtdGRvS3loTmpYRkti?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈관 질환</span>
+
+<span class="news-basis">연결 근거: “혈관 질환” → 기존 적응증</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xd09OaVo2aENvSlhOaUNJSWZETTNvby1pWWhZWDJzT1JxRm02SFFuS0cyeTlHeE1WMFBOSnRQMDVhQ05TOTN3aGswYVc4MVZidkwwaWdZWFJmQzgtdGRvS3loTmpYRkti?oc=5)
+
+---
+
 ### [고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반질환' 맞춤형으로](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">고혈압</span>
@@ -49,6 +59,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
+
+---
+
+### ["하루 8시간 자도 안심 못 한다?"… 심장 건강에 중요한 두 가지](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TeTZrNjZ6VFYyWExxek5RTE5hYkJUaE00akdKb014OVQ2NFc3azRZVXhqVUJVaHN4UWluTDVJTGpiVHdxanlRSnYtcWx5OEVvS3VqbWtzVE1OS1JTTjlRTVBOSno4QUJ6TFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TeTZrNjZ6VFYyWExxek5RTE5hYkJUaE00akdKb014OVQ2NFc3azRZVXhqVUJVaHN4UWluTDVJTGpiVHdxanlRSnYtcWx5OEVvS3VqbWtzVE1OS1JTTjlRTVBOSno4QUJ6TFE?oc=5)
 
 ---
 
@@ -422,16 +442,6 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
-
----
-
 ### [심근경색 및 뇌졸중 수일 전 예측: PREDICT-HS, 비포 헬스 인텔리전스의 AI 기술 평가](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWDc3OTMtNHJxX3VyWFQ2U2ZSZmkzUVp2T0YwRS03MXRnNjF0bWRCaVdKMzFDZ0ctcUc3d3VnQ1JoRmM2WkdsUmFnTm5HVnJxUmozWjhGUUdmeGwtaGxxdEtycEhuLXFnUl9RdDM5OUg?oc=5)
 
 2026-12-15 <span class="news-indication-tag">심근경색</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
-
----
-
-### [여성 심혈관질환, 더 이상 남성만의 병이 아니다… 폐경 이후 심근경색·뇌졸중 위험 높아지는 이유](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
-
-출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pranlukast 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/pranlukast/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Pranlukast 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Pranlukast 관련 뉴스는 무엇인가요?">
-<strong>Pranlukast</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Pranlukast</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/pranlukast/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (28건)
 
 ### [겨울 비염, 찬 공기에 콧물/재채기 터질 때 관리법](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRmhUdnJqMmt4c0pyTzNiWGY2YWpYMEdHTmZqWmE1NExBd2RZWnJPSVRBMDBMdXpuTlZlSmJJeXc5WUFQeHVFZXNFODZUc2c?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
 
 출처: [CCBS뉴스](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRmhUdnJqMmt4c0pyTzNiWGY2YWpYMEdHTmZqWmE1NExBd2RZWnJPSVRBMDBMdXpuTlZlSmJJeXc5WUFQeHVFZXNFODZUc2c?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
 
 ---
 

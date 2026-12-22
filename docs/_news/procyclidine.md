@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Procyclidine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Procyclidine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Procyclidine 관련 뉴스는 무엇인가요?">
-<strong>Procyclidine</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Procyclidine</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/procyclidine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (17건)
+
+### [파킨슨병 예방 임상시험, 진단 전에 개입한다 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5wT25UaEdFUjRlTlFwaTR5aGdKSGwwVnN4YXBMSW42eVRVUjNtUzh3d2s3T25tcFpqeXBFaVJqb0NWd3pfNXYyWVM1NU1xaXdhWFJtWFdQcnB2SmRETndyeGZRZVdPTW1tU09iYmp3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5wT25UaEdFUjRlTlFwaTR5aGdKSGwwVnN4YXBMSW42eVRVUjNtUzh3d2s3T25tcFpqeXBFaVJqb0NWd3pfNXYyWVM1NU1xaXdhWFJtWFdQcnB2SmRETndyeGZRZVdPTW1tU09iYmp3?oc=5)
+
+---
 
 ### [파킨슨병·우울증 '뇌 회로 조절'로 치료… 뇌심부자극술 영문 교과서 출간](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
 

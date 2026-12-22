@@ -3,9 +3,9 @@ layout: default
 title: "수두 (chickenpox) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 1개."
+description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 1개."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 수두 (chickenpox) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="수두 (chickenpox) 관련 뉴스는 무엇인가요?">
-<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 1개입니다.
+<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
+
+### [제주도, 2027년 집중관리 감염병 10종 선정](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85TnNoRGtkVUlhdUFxVGItbWg1OUlkdER1MllmYUFabnpIYi1tX0RQcXUtWk1NSEJfU05LQy1TUlgwWGc4VU44Um01emlWSzI0VVhTZUh0cUZLLWF0?oc=5)
+
+2026-12-22
+
+출처: [누리일보](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85TnNoRGtkVUlhdUFxVGItbWg1OUlkdER1MllmYUFabnpIYi1tX0RQcXUtWk1NSEJfU05LQy1TUlgwWGc4VU44Um01emlWSzI0VVhTZUh0cUZLLWF0?oc=5)
+
+---
 
 ### [“낯익은 얼굴만 수두룩” 리치→송도현 올하트, 박지후 무대공포증 재등장(미트4)](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQ01zWk9BaEZzblM4YkQyNjRRVGljcDZlVExoWXpOTFhHZkhHQ19vSXBZQy1fMHE4Y1JORHZtQzZUNjJ2Nm5QX05zb0kwZlBTc29lNUNpV2sxdngzVmY5UFFTbVRVLTRu?oc=5)
 

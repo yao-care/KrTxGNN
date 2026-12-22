@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Atosiban 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Atosiban 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Atosiban 관련 뉴스는 무엇인가요?">
-<strong>Atosiban</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Atosiban</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (40건)
+## 관련 뉴스 (41건)
+
+### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xd09OaVo2aENvSlhOaUNJSWZETTNvby1pWWhZWDJzT1JxRm02SFFuS0cyeTlHeE1WMFBOSnRQMDVhQ05TOTN3aGswYVc4MVZidkwwaWdZWFJmQzgtdGRvS3loTmpYRkti?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈관 질환</span>
+
+<span class="news-basis">연결 근거: “혈관 질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xd09OaVo2aENvSlhOaUNJSWZETTNvby1pWWhZWDJzT1JxRm02SFFuS0cyeTlHeE1WMFBOSnRQMDVhQ05TOTN3aGswYVc4MVZidkwwaWdZWFJmQzgtdGRvS3loTmpYRkti?oc=5)
+
+---
 
 ### [탈모부터 아토피·건선까지…치료 전 피부 상태 기록 중요한 이유](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
 

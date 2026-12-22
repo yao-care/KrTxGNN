@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Enzalutamide 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/enzalutamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Enzalutamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Enzalutamide 관련 뉴스는 무엇인가요?">
-<strong>Enzalutamide</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Enzalutamide</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/enzalutamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (7건)
+
+### [집에서 발생하는 무증상 저체온증: 많은 사람들이 쉽게 간과하는 위험한 경고 신호.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZm1FOW51NmJFVnA4c05lZTNyV2hUQ2FfSUQ4YUpVOGQ3dDROZEVGQkhUeFV4Sjl1RUZNQXdFUUx3TTcwT0N1SmZ3RlV5akZadjhpdVRTMmk3ZVR0N0RWd3hqU2RPNjgxMWE3cTJDNHhleTZrb0xxdE1tLVRHdmZPd1RqelZSV1VqalRIc25jcTVyM3dVVlNPSTJwLVhEaU8tWWItMFFKRlpCQUU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">무증상</span>
+
+<span class="news-basis">연결 근거: “무증상” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZm1FOW51NmJFVnA4c05lZTNyV2hUQ2FfSUQ4YUpVOGQ3dDROZEVGQkhUeFV4Sjl1RUZNQXdFUUx3TTcwT0N1SmZ3RlV5akZadjhpdVRTMmk3ZVR0N0RWd3hqU2RPNjgxMWE3cTJDNHhleTZrb0xxdE1tLVRHdmZPd1RqelZSV1VqalRIc25jcTVyM3dVVlNPSTJwLVhEaU8tWWItMFFKRlpCQUU?oc=5)
+
+---
+
+### [네이쳐 메디슨 선정 "2027년 주목할 주요 임상..월1회 비만·무증상 치매 예방"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5pZFpqdHk4YjVqZjBZb2l4b1loWnBUQlhwNmZhYjIzRVZ6ck0ycGdnakhsUnQ4RGRSUGw3SDIyRmx5bkJTdDV4MXRDMF8yXzIzRWpic1pkbF9zTC1mUFV3UmcwLXlxWkpLSXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">무증상</span>
+
+<span class="news-basis">연결 근거: “무증상” → 기존 적응증</span>
+
+출처: [파이낸스스코프](https://news.google.com/rss/articles/CBMiakFVX3lxTE5pZFpqdHk4YjVqZjBZb2l4b1loWnBUQlhwNmZhYjIzRVZ6ck0ycGdnakhsUnQ4RGRSUGw3SDIyRmx5bkJTdDV4MXRDMF8yXzIzRWpic1pkbF9zTC1mUFV3UmcwLXlxWkpLSXc?oc=5)
+
+---
 
 ### [무증상 승모판 역류증…"6개월 내 수술, 생존율↑"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zQkVXS05XTUxjRnl4Si1jdkN0Y254Q3RyRGZNaHc1aWtEeGUxM1pXQkxZQTZyMDhXUktuOVJSbTMwZUJqc2RRMjNmZFlPSEJKemROWGViN25icFFTQ0NkN9IBeEFVX3lxTFBXSTQ4ZVZoT25tVENQMEl0dU1UY3VoUDRXd1I4OHdETXMyRHFldmVBS3cybHo2amo5UFcyakJzU2tULVJRZWdHbkp1bm93eV96N1hqSEJZOHZOT0JuY0RvMlBBRVlDaTBFeEw4NHU2eWFjVWZaRGgxRw?oc=5)
 

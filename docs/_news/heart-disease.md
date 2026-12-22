@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "심혈관질환 (heart disease) 관련 뉴스"
+title: "심장병 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 5개."
+description: "심장병 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 5개."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-22
 ---
 
-# 심혈관질환 (heart disease) 관련 뉴스
+# 심장병 (heart disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="심혈관질환 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 5개입니다.
+<p class="key-answer" data-question="심장병 (heart disease) 관련 뉴스는 무엇인가요?">
+<strong>심장병 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘심혈관질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘심장병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -34,6 +34,30 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [엘리베이터 대신 하루 50계단, 심장병·뇌졸중 위험 20% 갈랐다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeE15bXphRXkwRk1sVGFkSlhVeDJPWGZ0eDUyeGJUV3ljUFBqejlON25BN0xoWXc2Sk9IV2djU19zSDNROENBS0NndTZwVnM2d2ZGejg2VmdyMmI1R2RtTy1NZW56ZUU?oc=5)
+
+2026-12-22
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeE15bXphRXkwRk1sVGFkSlhVeDJPWGZ0eDUyeGJUV3ljUFBqejlON25BN0xoWXc2Sk9IV2djU19zSDNROENBS0NndTZwVnM2d2ZGejg2VmdyMmI1R2RtTy1NZW56ZUU?oc=5)
+
+---
+
+### [심혈관질환 예방을 위한 피타바스타틴 기반 복합치료 전략 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jVTZWVEhURTZXdU5oMmo3NTRHRHlGSHZEajRGS1c4VlB5RWFYcGx3SHRrbnltQ21BTGFPb0JWcmpGSWxkNmQ1SlNXSTVBcGJiNVpoaS1aZVhJZWU2WGhGU1JDUGx2cUVtb2xiRko1bDU?oc=5)
+
+2026-12-22
+
+출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jVTZWVEhURTZXdU5oMmo3NTRHRHlGSHZEajRGS1c4VlB5RWFYcGx3SHRrbnltQ21BTGFPb0JWcmpGSWxkNmQ1SlNXSTVBcGJiNVpoaS1aZVhJZWU2WGhGU1JDUGx2cUVtb2xiRko1bDU?oc=5)
+
+---
+
+### [전 세계 단 1%만 실천 중… ‘심혈관질환 막는’ 과일 섭취](https://news.google.com/rss/articles/CBMif0FVX3lxTE5YNGs5cDZXU1RXNE1pQWFkSjgtcEZRbUdWQUF0bmktRlp5eDNhVndxRjJIcHpQY0lYdzJPZXpyaXZMeVlCd3pTVUpQVlAyTFJNek90YklYZ3FoWmlkZlhCWkJqQVh1MnMyS3JLODBuUHgwYl9aLUU2dFA0bTFZb3c?oc=5)
+
+2026-12-22
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5YNGs5cDZXU1RXNE1pQWFkSjgtcEZRbUdWQUF0bmktRlp5eDNhVndxRjJIcHpQY0lYdzJPZXpyaXZMeVlCd3pTVUpQVlAyTFJNek90YklYZ3FoWmlkZlhCWkJqQVh1MnMyS3JLODBuUHgwYl9aLUU2dFA0bTFZb3c?oc=5)
+
+---
 
 ### [비아트리스 코리아, AI 기반 심혈관질환 관리 포럼 후원](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81ZEs2UDdUemNTTHFvQl9DMUw3b1hEeWlZUEU4WG9ocnNpb2Vsa0p6S2dXRHZXUjhpakRiV2g2eklpQzVxXzdKZEdmWWhoZTdxdG9OOA?oc=5)
 
@@ -144,6 +168,14 @@ last_modified_at: 2026-12-22
 2026-12-18
 
 출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBlaXNrVUdyUWlWUG14a3BmcVlSUkREd2w4QXRleGRoNHM5b2EwWUJRaC1fc2s4RGxrblVXal93Z0haMms?oc=5)
+
+---
+
+### [비만 동반 심혈관질환 환자에서 Semaglutide의 심혈관 혜택](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5aGVNWWx1ajh0aGtIQUFzUU9IQlZWLTF3dm4zNXIwYTdlUnEzaU1Rc0ExQldHVENiWXotQWpkNnY1ZGotM2t5Q29BM2c0aUd0VFVXWXN2NlFtalBwWThkR1JKWEJhR1VxZFJn?oc=5)
+
+2026-12-18
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5aGVNWWx1ajh0aGtIQUFzUU9IQlZWLTF3dm4zNXIwYTdlUnEzaU1Rc0ExQldHVENiWXotQWpkNnY1ZGotM2t5Q29BM2c0aUd0VFVXWXN2NlFtalBwWThkR1JKWEJhR1VxZFJn?oc=5)
 
 ---
 
@@ -400,38 +432,6 @@ last_modified_at: 2026-12-22
 2026-12-03
 
 출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWDBXUEpXWnZKNEVZbUNEX2NIOGViRFRrQnpKaUJ4TEhwQkMyUzM2LU5wV25wOUUxNlE4OENEUFI1YU41UE5odmJQMmZaWGdZWTFRTg?oc=5)
-
----
-
-### [몸 많이 움직여야 건강에 좋다더니 “상식 깨졌다”…日서 나온 연구 결과 보니](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
-
-2026-12-03
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBobUFxcTh4OHdXY3NNelhsQlJ0ZTZKZFpYVmhIZDFBRWZGM2RJNWZmX1hnYmNfazkwU3dUXzFfcG9SSXpLeXFMbXJNS3pXVi1RYmfSAVNBVV95cUxNSC1SaXdOTm14d0hxS0pfcUI1RlZQZlpsdFl2SllwZUZnS0o0eHVaSWMyVmNRX0RhVkdVeDZCRWtnZEFiYThsNkU1VzdKWlliams1OA?oc=5)
-
----
-
-### [인천세종병원, 몽골 심장병 환자들 위한 의료기술 나눔](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0YTNXaDJVY2FrcURoaFdtWlNGaVE0U29YeFFtSGw4SUNQc0JaWmI4V2dyX1pud2FkQzlCZ1J2UTMtOU80TWRMb3dqbnVqcDVFS0E?oc=5)
-
-2026-12-03
-
-출처: [노컷뉴스](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0YTNXaDJVY2FrcURoaFdtWlNGaVE0U29YeFFtSGw4SUNQc0JaWmI4V2dyX1pud2FkQzlCZ1J2UTMtOU80TWRMb3dqbnVqcDVFS0E?oc=5)
-
----
-
-### [가천대 길병원, 몽골 심장병 환아 4명 초청해 건강한 심장 선물](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kMzI2MzZ5WkpWRllqSV94RlY5dlBtWWdwazJrcmlhOVRzQ0ZQX3otUGVBdm5SQmxpSTlhR0JDQVhpajVpUVEtQlVlM1dqZ1d0NEpkY1BnYlpxajNJSnRhQVVSeW5IQjZyMlg3TFVwUEM?oc=5)
-
-2026-12-03
-
-출처: [팍스메디컬뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kMzI2MzZ5WkpWRllqSV94RlY5dlBtWWdwazJrcmlhOVRzQ0ZQX3otUGVBdm5SQmxpSTlhR0JDQVhpajVpUVEtQlVlM1dqZ1d0NEpkY1BnYlpxajNJSnRhQVVSeW5IQjZyMlg3TFVwUEM?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE50QmRuVnBuRmlMRzV6MWtiMnJXQnRIRFpSLTFuLUNUSUlmQk9mMmtzZ2VzVm5ibGtxRWQ4UGRpX2puV1pFNUwzRXlzdGZ0WHNLNmdEWUtjS2x3ZWVWallmM3BMUTBBTlVjREE?oc=5)
-
----
-
-### [울란바타르서 찾은 몽골 심장병 환아 4명, 인천서 수술 마쳐](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84YUhBRzhHckIyUGhPcDBEeG5JV3hYSXUwOFN4ZDEtWTZlVFVxZzhDTjNDY2NFOWRGcGJYWHY0d0JpSzA?oc=5)
-
-2026-12-02
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84YUhBRzhHckIyUGhPcDBEeG5JV3hYSXUwOFN4ZDEtWTZlVFVxZzhDTjNDY2NFOWRGcGJYWHY0d0JpSzA?oc=5)
 
 ---
 

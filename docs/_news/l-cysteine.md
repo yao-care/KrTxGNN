@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="L-Cysteine 관련 뉴스는 무엇인가요?">
-<strong>L-Cysteine</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 7개입니다.
+<strong>L-Cysteine</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/l-cysteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (34건)
+## 관련 뉴스 (33건)
 
 ### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
 
@@ -118,16 +118,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘안구건조증 (dry eye syndrome)’ (L5)</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CYTVSa2llRDlSb3MyNGJETlVvb1lBZDFnV0EwNkhWNjF1NFF1dm9pTUVjLTlsa2ZfaFBYcUI2Yjh0T1hMeUMtN201eXdfY0U?oc=5)
-
----
-
-### [눈 뻑뻑해 ‘오메가3’ 1년 먹었는데…가짜약과 큰 차이 없었다고?](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpOHVHXzJPek8zTEJlcHNOblpFY25Zc2lENVJyWDdYby1yR3RxY1RPY3BpaDlkbDk4dm9uejVJejJ3bWlPMlV3R043LWdyOTg2YnZwNnJiaVg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">안구건조증</span>
-
-<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘안구건조증 (dry eye syndrome)’ (L5)</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpOHVHXzJPek8zTEJlcHNOblpFY25Zc2lENVJyWDdYby1yR3RxY1RPY3BpaDlkbDk4dm9uejVJejJ3bWlPMlV3R043LWdyOTg2YnZwNnJiaVg?oc=5)
 
 ---
 

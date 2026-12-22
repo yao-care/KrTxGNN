@@ -3,9 +3,9 @@ layout: default
 title: "소화불량 (dyspepsia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "소화불량 (dyspepsia) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 8개."
+description: "소화불량 (dyspepsia) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 6개."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 소화불량 (dyspepsia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="소화불량 (dyspepsia) 관련 뉴스는 무엇인가요?">
-<strong>소화불량 (dyspepsia)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 8개입니다.
+<strong>소화불량 (dyspepsia)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,6 @@ last_modified_at: 2026-12-20
 <strong>기존 적응증에 이 질환이 언급된 의약품</strong>
 <p>다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:</p>
 <ul>
-<li><a href="{{ '/drugs/l-arginine/' | relative_url }}">L-Arginine</a></li>
 <li><a href="{{ '/drugs/l-glutamine/' | relative_url }}">L-Glutamine</a></li>
 <li><a href="{{ '/drugs/pancreatin/' | relative_url }}">Pancreatin</a></li>
 <li><a href="{{ '/drugs/pancrelipase/' | relative_url }}">Pancrelipase</a></li>

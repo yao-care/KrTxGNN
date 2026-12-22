@@ -47,6 +47,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### ["하루 8시간 자도 안심 못 한다?"… 심장 건강에 중요한 두 가지](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TeTZrNjZ6VFYyWExxek5RTE5hYkJUaE00akdKb014OVQ2NFc3azRZVXhqVUJVaHN4UWluTDVJTGpiVHdxanlRSnYtcWx5OEVvS3VqbWtzVE1OS1JTTjlRTVBOSno4QUJ6TFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TeTZrNjZ6VFYyWExxek5RTE5hYkJUaE00akdKb014OVQ2NFc3azRZVXhqVUJVaHN4UWluTDVJTGpiVHdxanlRSnYtcWx5OEVvS3VqbWtzVE1OS1JTTjlRTVBOSno4QUJ6TFE?oc=5)
+
+---
+
 ### ["혈압·콜레스테롤보다 더 무섭잖아"…노년 건강 좌우하는 뜻밖의 복병](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
 
 2026-12-21 <span class="news-indication-tag">혈압</span>
@@ -394,16 +404,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbkotZ1BvakVNZEZIUFIxRUpaanR0Ty1MYk82Q1RWYzR6eGJ6a0xUY05vRExKZnVleVpkdDRIYWVGcXl0UUhlZEpqTWJLQUdNRlZob0o1dS1rOC01dkJPODlSU2U?oc=5)
-
----
-
-### [[전문의 칼럼] 증상 없이 진행되는 죽상동맥경화증...겨울철 더 주의해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1VEUmlYSi1WLURNdWZPNWlOVkNCV2ZJQWVaaWdhSTk2YXdfU3dHbmhTRFlrNkZ5azZ3cjBoaDRYTllSX0FsY2VnQUVZempzY0V6cnlMaEhIOUFGYnFQNHRtdzhRd29ReDdXOW1MSXJoZTY2eVl6WnNLVlpaaVNEMQ?oc=5)
 
 ---
 

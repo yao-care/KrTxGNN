@@ -42,6 +42,36 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### ['노화 세포' 분비 단백질, 혈액검사로 봤더니...“중년부터 치매 위험 예측”](https://news.google.com/rss/articles/CBMickFVX3lxTE41QlZLMElKWEpJam45aGFHUHJNSnB4TVBGaFhaTGQ3Zkl6dTZNU2x0aUpwbjREck1CeWthT3ROWHNCclB3VlpEdzNGVGFBVDd1b1BXSTcwMHlqdVQ4cGhLRFBObkU0Q2FrRHVtZmRQaXl6UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE41QlZLMElKWEpJam45aGFHUHJNSnB4TVBGaFhaTGQ3Zkl6dTZNU2x0aUpwbjREck1CeWthT3ROWHNCclB3VlpEdzNGVGFBVDd1b1BXSTcwMHlqdVQ4cGhLRFBObkU0Q2FrRHVtZmRQaXl6UQ?oc=5)
+
+---
+
+### [초고령사회, 치매 연구개발의 패러다임 전환 [한림원의 목소리 제125호]](https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGpMT19QOVRLNkx5MFZPbnFKU3dqdGZEN0JJeHNlMkdsWFVfblJOQ1lsSFpEOVNDZXZkRGpPeW84QkY5eHhkN094Y0FRdXJiUDBPMnRYeW9PQTV1em9qcXk1RURySXdCem1KSUozUG0tZWtQZnlNb3lhYjY4NVRfdVNzbmNoaFdvaV9vX3VXRjBRVDFqYzZKQ2tITFoxYnNwd0tCOEwwYkg1ZmFN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [BRIC](https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGpMT19QOVRLNkx5MFZPbnFKU3dqdGZEN0JJeHNlMkdsWFVfblJOQ1lsSFpEOVNDZXZkRGpPeW84QkY5eHhkN094Y0FRdXJiUDBPMnRYeW9PQTV1em9qcXk1RURySXdCem1KSUozUG0tZWtQZnlNb3lhYjY4NVRfdVNzbmNoaFdvaV9vX3VXRjBRVDFqYzZKQ2tITFoxYnNwd0tCOEwwYkg1ZmFN?oc=5)
+
+---
+
+### [주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
+
+---
+
 ### [치매 예방, 운동 지표처럼 관리하는 단계로 - K-EnterTech Hub](https://news.google.com/rss/articles/CBMidkFVX3lxTFB6ZWpBV3RiaG9GaG9yRmpRbVFIM2RNVGw0R3ZJYW1kNVlzNmdpbmV1UHhBOFdnWEk3N2NpQzh0OUYtdDFid3BsRFpBSGZFLXJ0WTdBeGhxTkg1VVZyeXpOcHFPbUZrSGxSQ21reGp2WlltWUR5anc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">치매</span>
@@ -259,6 +289,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBOb1FEUXdLdEt3T0t4cVVqblVDcjFFM3l6T1NTZWN2N0FveUlQaDAwZTJVbWxyX1o0SG1zaUtsVkd4M0dqY0RwQUZIdEtJSGhvQnhqNnJDcXdSOFRVd0FUdmdKTmJQVklsVkhF?oc=5)
+
+---
+
+### [네이쳐 메디슨 선정 "2027년 주목할 주요 임상..월1회 비만·무증상 치매 예방"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5pZFpqdHk4YjVqZjBZb2l4b1loWnBUQlhwNmZhYjIzRVZ6ck0ycGdnakhsUnQ4RGRSUGw3SDIyRmx5bkJTdDV4MXRDMF8yXzIzRWpic1pkbF9zTC1mUFV3UmcwLXlxWkpLSXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">무증상</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [파이낸스스코프](https://news.google.com/rss/articles/CBMiakFVX3lxTE5pZFpqdHk4YjVqZjBZb2l4b1loWnBUQlhwNmZhYjIzRVZ6ck0ycGdnakhsUnQ4RGRSUGw3SDIyRmx5bkJTdDV4MXRDMF8yXzIzRWpic1pkbF9zTC1mUFV3UmcwLXlxWkpLSXc?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxOblpCd1h6Q1Fuc1Ftb0tWSi01cFRieUJPSzEtQjlwZGtWSkE0alB0a0N3bkV6Rnh6WndDNjlNSV9JMXdYcmIycGhkWENtaUpoUG5vVXcxMXFqMnJOTVdjYjNTNS1qZGNDMDNfXy10dHB2R2hBZHdibVRST0Zfc3pKcnRXUQ?oc=5)
-
----
-
-### [루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
-
-2026-12-13 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
-
----
-
-### [“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
-
----
-
-### [하루 4분30초 격하게 움직이면 ‘치매 위험’ 50% ‘뚝’ [건강+]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVXdVcWhKeWo3YTZ6Tl91enByNzFfYlBoV21LSXJsaHBuVUJsakwzSXJlamxyY3NMeXNnQUFvNkV1ZG1vd2RONFR6NnZkTG1PNGtaeEJjTk_SAVRBVV95cUxQdFp2Qkw2QUlOTzV3aWF1eDU1TkZkby1RVU9XNzBEZ0NnYmJOcHhibjYxMnU0LXJWblV0WTdSTmhES2JMNzdjNzZyeTdnOUQ4WlI1UHQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVXdVcWhKeWo3YTZ6Tl91enByNzFfYlBoV21LSXJsaHBuVUJsakwzSXJlamxyY3NMeXNnQUFvNkV1ZG1vd2RONFR6NnZkTG1PNGtaeEJjTk_SAVRBVV95cUxQdFp2Qkw2QUlOTzV3aWF1eDU1TkZkby1RVU9XNzBEZ0NnYmJOcHhibjYxMnU0LXJWblV0WTdSTmhES2JMNzdjNzZyeTdnOUQ4WlI1UHQ?oc=5)
-
----
-
-### [서울대학교 묵인희 교수팀, 알츠하이머병 미세아교세포의 AXL 기능 저하 원인 규명](https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTUI3c2Y5T0hZM1R1YUFLb0VQZ1ExanBLdjdSemVaMmxDQmY2TFlzTmFpT01UR0drd2RwZDNweVh2eXBSZHRHTU9vckx4U3FrUlctYXA5M2diZzlEQ3ZBR2hXVW15RGFUWWdvQmtVVkM?oc=5)
-
-2026-12-13 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [한국강사신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTUI3c2Y5T0hZM1R1YUFLb0VQZ1ExanBLdjdSemVaMmxDQmY2TFlzTmFpT01UR0drd2RwZDNweVh2eXBSZHRHTU9vckx4U3FrUlctYXA5M2diZzlEQ3ZBR2hXVW15RGFUWWdvQmtVVkM?oc=5)
 
 ---
 

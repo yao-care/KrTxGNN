@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Tranilast 관련 뉴스는 무엇인가요?">
-<strong>Tranilast</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Tranilast</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/tranilast/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (43건)
+## 관련 뉴스 (44건)
 
 ### [주사피부염 진단, 혈액 검사만으로 충분할까… 임상적 유용성 입증 실패 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKWjNPYzE5bUJTOUM1V3M0Q0hmVEtjdUt5SUdCajRBWEJBaHVja3NDS0gzT1NHdXN0WHhNODRRcWE0QUpJZnl2U3I0SDFramdPVHZlMkdsX1ZZLUIyc19rR3UtVnduaFdsZUJWaGd3?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
 
 ---
 

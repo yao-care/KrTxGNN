@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Lamivudine 관련 뉴스는 무엇인가요?">
-<strong>Lamivudine</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Lamivudine</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (21건)
+
+### [HIV 또는 B형 간염에 감염된 산모에게서 태어난 아이들을 보호하는 것.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9IanMzam5NNWpKNkExaFIwWTJLajRpb3JmeDlLc3hhS1ZTck9KMmtTUXYydy1OS0pHQXM4OWNYYjZ4c2U3bHlLQzVIcXk5X2JMU1Bqd25nbzZXbjVyWEFyOGg4ZG53c1FSVjJ1YWpicjdhTmZ0Y3RxZUwwYw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">B형 간염</span>
+
+<span class="news-basis">연결 근거: “B형 간염” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9IanMzam5NNWpKNkExaFIwWTJLajRpb3JmeDlLc3hhS1ZTck9KMmtTUXYydy1OS0pHQXM4OWNYYjZ4c2U3bHlLQzVIcXk5X2JMU1Bqd25nbzZXbjVyWEFyOGg4ZG53c1FSVjJ1YWpicjdhTmZ0Y3RxZUwwYw?oc=5)
+
+---
+
+### [술 안 마시고 간 수치 정상이어도 안심 금물…B형간염 환자 간암 주의](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
+
+---
 
 ### [[송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
 
@@ -49,13 +69,23 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [만성 B형간염 치료문턱 낮췄다. - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+### [B형간염, 증상 없어도 간암 위험…치료율 22.2%에 머문 이유와 조기 치료의 중요성](https://news.google.com/rss/articles/CBMickFVX3lxTE1kYWk0YVlpLUtZS2xRTGp3VlY0VzJfMzBaNHVFcXpmQ1V5MXJsVWFWdVA3QmpyYmNaZHEtMUhXR3llZjR3T1ZjS1Ffb1RYT25mTWpUZ2pJRDROSUlpbWhkUFhVbHFSTW54azVCNFV3dmFkdw?oc=5)
 
-2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span> <span class="news-indication-tag">B형 간염</span>
+2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
 
-<span class="news-basis">연결 근거: “B형간염” → 기존 적응증; “B형 간염” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
-출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+출처: [jinju.news](https://news.google.com/rss/articles/CBMickFVX3lxTE1kYWk0YVlpLUtZS2xRTGp3VlY0VzJfMzBaNHVFcXpmQ1V5MXJsVWFWdVA3QmpyYmNaZHEtMUhXR3llZjR3T1ZjS1Ffb1RYT25mTWpUZ2pJRDROSUlpbWhkUFhVbHFSTW54azVCNFV3dmFkdw?oc=5)
+
+---
+
+### [술보다 흔한 간암 원인…'B형간염' 소리 없이 온다](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNUlObjZEZEV0bDJkR0pQNE9tSElBYk5MbUdUbmFtRTdqS2R3TVg0aUZ6TnByNjdFN0RQWFlqRklFVVJwLW94Y0p3SGxzTnpVVFZtazIwenM5dXJBSmYtMNIBeEFVX3lxTE5tUjhNV010Mm5pcjVyXzMtX21Uc05qOXRKVkRGeHlQTEt0dXhrcGJSa2x2alE4S2N1TWUzd2hMNm5jWWNBMUtUcmdpcWozbXJ6Yk1pS1RwUXZQRDRXQWkzOUdfby1Ibmo2TWRCbTdfQktVWDlyeFktSA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNUlObjZEZEV0bDJkR0pQNE9tSElBYk5MbUdUbmFtRTdqS2R3TVg0aUZ6TnByNjdFN0RQWFlqRklFVVJwLW94Y0p3SGxzTnpVVFZtazIwenM5dXJBSmYtMNIBeEFVX3lxTE5tUjhNV010Mm5pcjVyXzMtX21Uc05qOXRKVkRGeHlQTEt0dXhrcGJSa2x2alE4S2N1TWUzd2hMNm5jWWNBMUtUcmdpcWozbXJ6Yk1pS1RwUXZQRDRXQWkzOUdfby1Ibmo2TWRCbTdfQktVWDlyeFktSA?oc=5)
 
 ---
 
@@ -76,6 +106,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “B형 간염” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWRiejR4Mms2dGxKMHlCeTJzTjh2eUhjc05vM2tVVGRzMmJya1BDXzhra0VLS2xkcWtnMHVKMlBTSWU3d3ZCSzBJeXl3TGQ1alZiUWNYemtuY1ZTdVJCUUp3ZzRhX1dnejBUb2VKalBOQjUwS3JUaWUzSE53aWFRcU0wc00?oc=5)
+
+---
+
+### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wVFUyQVpiRkNscEk3U1kwa010bmRmYVlZVkJBaUN2amVENk84VkNNTHk4QllTOXFfRFBRemZKRUZkTl81Y0pldDBnSldZM05POENoME5JRmY1R2p4amI1QTlYMDZ3Ml9Y?oc=5)
+
+2026-12-18 <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wVFUyQVpiRkNscEk3U1kwa010bmRmYVlZVkJBaUN2amVENk84VkNNTHk4QllTOXFfRFBRemZKRUZkTl81Y0pldDBnSldZM05POENoME5JRmY1R2p4amI1QTlYMDZ3Ml9Y?oc=5)
 
 ---
 

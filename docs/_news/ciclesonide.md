@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Ciclesonide 관련 뉴스는 무엇인가요?">
-<strong>Ciclesonide</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Ciclesonide</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (30건)
 
 ### [보손바이오사이언스, 재조합 단백질 기반 신약 개발 역량 강화… 아토피피부염 치료제 개발 본격화](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ1d3SEd0Z2swcXZLeU1rT2JZaXNoZF9rNUxMb3B3Und0SlllR2F6TEFBM3BlZ2djeVQ2N3ZKeFdIbEM1a0pBbUk1STZOa2ZsU1UyUE9IN1ExYnZ3a3pyNTNHdWpLaWVlSUJ6UA?oc=5)
 
@@ -46,6 +46,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
 
 출처: [바이오타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ1d3SEd0Z2swcXZLeU1rT2JZaXNoZF9rNUxMb3B3Und0SlllR2F6TEFBM3BlZ2djeVQ2N3ZKeFdIbEM1a0pBbUk1STZOa2ZsU1UyUE9IN1ExYnZ3a3pyNTNHdWpLaWVlSUJ6UA?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
 
 ---
 

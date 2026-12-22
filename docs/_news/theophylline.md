@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Theophylline 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Theophylline 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Theophylline 관련 뉴스는 무엇인가요?">
-<strong>Theophylline</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Theophylline</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (21건)
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+---
 
 ### [복통과 전신 부종을 동반한 한 어린 소녀가 루푸스로 인한 신정맥 혈전증 진단을 받았습니다.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0w0SGNMUnMtSGE1R0doWHEycmxib0hNR1g3WFFRazZyY01YZnpPMi1LTmN4R3MzQVVmZGE2WVk5aTBSS2ZzZk9yLTdJb2tzWWo0dHNiMXliUk52bmZXVkpialN2cDFDM1dUUGFtNE13Zmx0Tm9XOTVUUF9hSElwS3pRam9Md1VSNnlBZ3lmcl9vQ2JRUGRsOV83ejFhVU9LZXc?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "경련 (epilepsy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "경련 (epilepsy) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 25개."
+description: "경련 (epilepsy) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 24개."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 경련 (epilepsy) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="경련 (epilepsy) 관련 뉴스는 무엇인가요?">
-<strong>경련 (epilepsy)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 25개입니다.
+<strong>경련 (epilepsy)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 24개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,6 @@ last_modified_at: 2026-12-20
 <li><a href="{{ '/drugs/brivaracetam/' | relative_url }}">Brivaracetam</a></li>
 <li><a href="{{ '/drugs/carbamazepine/' | relative_url }}">Carbamazepine</a></li>
 <li><a href="{{ '/drugs/clonazepam/' | relative_url }}">Clonazepam</a></li>
-<li><a href="{{ '/drugs/l-arginine/' | relative_url }}">L-Arginine</a></li>
 <li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
 <li><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Lamotrigine</a></li>
 <li><a href="{{ '/drugs/levetiracetam/' | relative_url }}">Levetiracetam</a></li>

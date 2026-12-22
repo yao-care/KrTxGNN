@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Carbocisteine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Carbocisteine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Carbocisteine 관련 뉴스는 무엇인가요?">
-<strong>Carbocisteine</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Carbocisteine</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (34건)
+## 관련 뉴스 (37건)
+
+### [[건강톡톡] 축농증 수술 후 재발 막으려면?](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Kemk0b1dZNm9IempsLWZnZkN2bUJXeXpCUVBQb3dXSF9PVjNJeGVLY0JVc3Jic09HMTVfWjlBbV9BcjhzLU5JYlhZVVo1VGgxeDd1RXo1WVFGenUtM3N4VXR2RWVZWWZldHcyb29R?oc=5)
+
+2026-12-22 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Kemk0b1dZNm9IempsLWZnZkN2bUJXeXpCUVBQb3dXSF9PVjNJeGVLY0JVc3Jic09HMTVfWjlBbV9BcjhzLU5JYlhZVVo1VGgxeDd1RXo1WVFGenUtM3N4VXR2RWVZWWZldHcyb29R?oc=5)
+
+---
+
+### [축농증, 수술하면 끝일까? 재발 막으려면 수술 후 관리가 중요](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRTkyMWhBcVVGRGJZM25JRnNkNFZZcTVvUnFWWUd1cmlMbnhkSE10V1hzN3VBcHV4d21pNDlYNGhnM2VhVk9sUWt1S3NoTEtjVnI0eG9qbXd0d3R2cDlmaGVleUpIWVZX?oc=5)
+
+2026-12-22 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRTkyMWhBcVVGRGJZM25JRnNkNFZZcTVvUnFWWUd1cmlMbnhkSE10V1hzN3VBcHV4d21pNDlYNGhnM2VhVk9sUWt1S3NoTEtjVnI0eG9qbXd0d3R2cDlmaGVleUpIWVZX?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+---
 
 ### [독감 검사 음성 후 열이 다시 나면 재검해야 하나요?](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
 

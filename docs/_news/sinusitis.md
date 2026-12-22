@@ -3,9 +3,9 @@ layout: default
 title: "축농증 (sinusitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "축농증 (sinusitis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 9개."
+description: "축농증 (sinusitis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 9개."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 축농증 (sinusitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="축농증 (sinusitis) 관련 뉴스는 무엇인가요?">
-<strong>축농증 (sinusitis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 9개입니다.
+<strong>축농증 (sinusitis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (6건)
+
+### [[건강톡톡] 축농증 수술 후 재발 막으려면?](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Kemk0b1dZNm9IempsLWZnZkN2bUJXeXpCUVBQb3dXSF9PVjNJeGVLY0JVc3Jic09HMTVfWjlBbV9BcjhzLU5JYlhZVVo1VGgxeDd1RXo1WVFGenUtM3N4VXR2RWVZWWZldHcyb29R?oc=5)
+
+2026-12-22
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Kemk0b1dZNm9IempsLWZnZkN2bUJXeXpCUVBQb3dXSF9PVjNJeGVLY0JVc3Jic09HMTVfWjlBbV9BcjhzLU5JYlhZVVo1VGgxeDd1RXo1WVFGenUtM3N4VXR2RWVZWWZldHcyb29R?oc=5)
+
+---
+
+### [축농증, 수술하면 끝일까? 재발 막으려면 수술 후 관리가 중요](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRTkyMWhBcVVGRGJZM25JRnNkNFZZcTVvUnFWWUd1cmlMbnhkSE10V1hzN3VBcHV4d21pNDlYNGhnM2VhVk9sUWt1S3NoTEtjVnI0eG9qbXd0d3R2cDlmaGVleUpIWVZX?oc=5)
+
+2026-12-22
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRTkyMWhBcVVGRGJZM25JRnNkNFZZcTVvUnFWWUd1cmlMbnhkSE10V1hzN3VBcHV4d21pNDlYNGhnM2VhVk9sUWt1S3NoTEtjVnI0eG9qbXd0d3R2cDlmaGVleUpIWVZX?oc=5)
+
+---
 
 ### [‘축농증’ 가볍게 여겼는데...만성 부비동염 환자, 치매 위험 1.7배](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Acetylcysteine 관련 뉴스는 무엇인가요?">
-<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (37건)
+## 관련 뉴스 (39건)
+
+### [[건강톡톡] 축농증 수술 후 재발 막으려면?](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Kemk0b1dZNm9IempsLWZnZkN2bUJXeXpCUVBQb3dXSF9PVjNJeGVLY0JVc3Jic09HMTVfWjlBbV9BcjhzLU5JYlhZVVo1VGgxeDd1RXo1WVFGenUtM3N4VXR2RWVZWWZldHcyb29R?oc=5)
+
+2026-12-22 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Kemk0b1dZNm9IempsLWZnZkN2bUJXeXpCUVBQb3dXSF9PVjNJeGVLY0JVc3Jic09HMTVfWjlBbV9BcjhzLU5JYlhZVVo1VGgxeDd1RXo1WVFGenUtM3N4VXR2RWVZWWZldHcyb29R?oc=5)
+
+---
+
+### [축농증, 수술하면 끝일까? 재발 막으려면 수술 후 관리가 중요](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRTkyMWhBcVVGRGJZM25JRnNkNFZZcTVvUnFWWUd1cmlMbnhkSE10V1hzN3VBcHV4d21pNDlYNGhnM2VhVk9sUWt1S3NoTEtjVnI0eG9qbXd0d3R2cDlmaGVleUpIWVZX?oc=5)
+
+2026-12-22 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRTkyMWhBcVVGRGJZM25JRnNkNFZZcTVvUnFWWUd1cmlMbnhkSE10V1hzN3VBcHV4d21pNDlYNGhnM2VhVk9sUWt1S3NoTEtjVnI0eG9qbXd0d3R2cDlmaGVleUpIWVZX?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+---
 
 ### [안경과 렌즈 너머의 진짜 눈 건강 - 안구건조증에서 황반변성까지, 최신 현대과학적 논문으로 살펴본 본초학의 근거와 한계에 대해서](https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOGlxNml1X2lYQTQ0dGRtbHRWaFFzVDdrSWJTWDBVQnRoUC02ZW1vdjE5RzNsRTJjb2Q5b3JHQjhENjd0SGVwVmJWWEduWEpvLTJ6cFlrRGplN3ZzRTdHV3NtRXZVeVBPX1ozUA?oc=5)
 
@@ -61,16 +91,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CYTVSa2llRDlSb3MyNGJETlVvb1lBZDFnV0EwNkhWNjF1NFF1dm9pTUVjLTlsa2ZfaFBYcUI2Yjh0T1hMeUMtN201eXdfY0U?oc=5)
-
----
-
-### [눈 뻑뻑해 ‘오메가3’ 1년 먹었는데…가짜약과 큰 차이 없었다고?](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpOHVHXzJPek8zTEJlcHNOblpFY25Zc2lENVJyWDdYby1yR3RxY1RPY3BpaDlkbDk4dm9uejVJejJ3bWlPMlV3R043LWdyOTg2YnZwNnJiaVg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">안구건조증</span>
-
-<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpOHVHXzJPek8zTEJlcHNOblpFY25Zc2lENVJyWDdYby1yR3RxY1RPY3BpaDlkbDk4dm9uejVJejJ3bWlPMlV3R043LWdyOTg2YnZwNnJiaVg?oc=5)
 
 ---
 

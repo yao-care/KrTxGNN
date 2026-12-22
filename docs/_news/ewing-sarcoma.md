@@ -3,9 +3,9 @@ layout: default
 title: "유잉육종 (ewing sarcoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "유잉육종 (ewing sarcoma) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 12개."
+description: "유잉육종 (ewing sarcoma) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 11개."
 permalink: /news/ewing-sarcoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 유잉육종 (ewing sarcoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="유잉육종 (ewing sarcoma) 관련 뉴스는 무엇인가요?">
-<strong>유잉육종 (ewing sarcoma)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 12개입니다.
+<strong>유잉육종 (ewing sarcoma)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "B형 간염 (hepatitis b virus infection) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 5개."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # B형 간염 (hepatitis b virus infection) 관련 뉴스
@@ -42,11 +42,11 @@ last_modified_at: 2026-12-21
 
 ## 관련 뉴스 (2건)
 
-### [만성 B형간염 치료문턱 낮췄다. - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+### [HIV 또는 B형 간염에 감염된 산모에게서 태어난 아이들을 보호하는 것.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9IanMzam5NNWpKNkExaFIwWTJLajRpb3JmeDlLc3hhS1ZTck9KMmtTUXYydy1OS0pHQXM4OWNYYjZ4c2U3bHlLQzVIcXk5X2JMU1Bqd25nbzZXbjVyWEFyOGg4ZG53c1FSVjJ1YWpicjdhTmZ0Y3RxZUwwYw?oc=5)
 
-2026-12-21
+2026-12-22
 
-출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9IanMzam5NNWpKNkExaFIwWTJLajRpb3JmeDlLc3hhS1ZTck9KMmtTUXYydy1OS0pHQXM4OWNYYjZ4c2U3bHlLQzVIcXk5X2JMU1Bqd25nbzZXbjVyWEFyOGg4ZG53c1FSVjJ1YWpicjdhTmZ0Y3RxZUwwYw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "식도질환 (esophageal disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "식도질환 (esophageal disease) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 5개."
+description: "식도질환 (esophageal disease) 관련 건강 뉴스. 뉴스 1건, 관련 의약품 4개."
 permalink: /news/esophageal-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 식도질환 (esophageal disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="식도질환 (esophageal disease) 관련 뉴스는 무엇인가요?">
-<strong>식도질환 (esophageal disease)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 5개입니다.
+<strong>식도질환 (esophageal disease)</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">

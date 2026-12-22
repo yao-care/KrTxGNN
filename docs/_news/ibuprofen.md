@@ -41,6 +41,16 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1VWVHaXc1VmphelYzQ1BXWW1mVW1DN3JxRjJFc1ZiQkZONldheHdfV0hqR1pYR0tuSDZwcFp2Q2FyOUFUdGpfN0hwSGs0Nk5CN2pBT25ZOVo5b2VLcmt1a3Flc1hRaDZMM0MwR0VaTzFrWmwtZjY2QjhESQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [부산일보](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1VWVHaXc1VmphelYzQ1BXWW1mVW1DN3JxRjJFc1ZiQkZONldheHdfV0hqR1pYR0tuSDZwcFp2Q2FyOUFUdGpfN0hwSGs0Nk5CN2pBT25ZOVo5b2VLcmt1a3Flc1hRaDZMM0MwR0VaTzFrWmwtZjY2QjhESQ?oc=5)
+
+---
+
 ### [“하루 걸음 수 1000보 이상 줄었다면… 무릎 골관절염 의심을”](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">골관절염</span>
@@ -491,6 +501,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### ["감기는 다 나았는데 귀가 먹먹?"…그냥 넘기면 안 되는 이유](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JbkdQRl83aVpZRGMzMzJHeVhjQkhuQnRQRmQ4RklCR0MtM0w5VFNyYmJFQnF2SHhjWFVtaFZLVmFqdHZXMWxhMnR4MDYyX0FIVk9JREZDNE9nZEdiQjZ1NWdlV1ByYktrRFFVSA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JbkdQRl83aVpZRGMzMzJHeVhjQkhuQnRQRmQ4RklCR0MtM0w5VFNyYmJFQnF2SHhjWFVtaFZLVmFqdHZXMWxhMnR4MDYyX0FIVk9JREZDNE9nZEdiQjZ1NWdlV1ByYktrRFFVSA?oc=5)
+
+---
+
 ### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
 
 2026-12-16 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">감기</span>
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE05U3RwME9mREx6NlJBc0RjRlA3QzVkUVgzZEQzS3FOR1NuRWpCTnFSTmxwVE5RZEw4SUdvdzNBaU5NYWRwSERrX0w3SGdiTWZYQXl1ZUIwRV9MYklVNlhubmRpWGQ3QjljUDNodA?oc=5)
-
----
-
-### [겨울철 감기 치료 후 나타난 질 가려움…항생제 복용과 질염의 연관성은?](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVmtvQzlRa2MwY1ZETUVzS2tIbVVDYUJkTXBLcUtzS0l5TWRtcW5NclNhbGpxWVJlZ1p5SHUtSXVUVEVrNWQxWHpIX19JR1pZdmdfaUE1Zlc5VjhSM2tJd1oxQzRVT1BremV1eQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVmtvQzlRa2MwY1ZETUVzS2tIbVVDYUJkTXBLcUtzS0l5TWRtcW5NclNhbGpxWVJlZ1p5SHUtSXVUVEVrNWQxWHpIX19JR1pZdmdfaUE1Zlc5VjhSM2tJd1oxQzRVT1BremV1eQ?oc=5)
-
----
-
-### [[분당제생병원과 건강상식] 독감, 단순한 감기가 아니다](https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [경기신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5)
 
 ---
 

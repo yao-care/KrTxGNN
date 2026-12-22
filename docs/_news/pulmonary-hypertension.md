@@ -3,9 +3,9 @@ layout: default
 title: "폐고혈압 (pulmonary hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "폐고혈압 (pulmonary hypertension) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 25개."
+description: "폐고혈압 (pulmonary hypertension) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 21개."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 폐고혈압 (pulmonary hypertension) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="폐고혈압 (pulmonary hypertension) 관련 뉴스는 무엇인가요?">
-<strong>폐고혈압 (pulmonary hypertension)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 25개입니다.
+<strong>폐고혈압 (pulmonary hypertension)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 21개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,6 @@ last_modified_at: 2026-12-20
 <li><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bicalutamide</a></li>
 <li><a href="{{ '/drugs/camphor/' | relative_url }}">Camphor</a></li>
 <li><a href="{{ '/drugs/chlorzoxazone/' | relative_url }}">Chlorzoxazone</a></li>
-<li><a href="{{ '/drugs/dl-camphor/' | relative_url }}">Dl-Camphor</a></li>
 <li><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Erdafitinib</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
 <li><a href="{{ '/drugs/nitroprusside/' | relative_url }}">Nitroprusside</a></li>

@@ -40,6 +40,14 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1VWVHaXc1VmphelYzQ1BXWW1mVW1DN3JxRjJFc1ZiQkZONldheHdfV0hqR1pYR0tuSDZwcFp2Q2FyOUFUdGpfN0hwSGs0Nk5CN2pBT25ZOVo5b2VLcmt1a3Flc1hRaDZMM0MwR0VaTzFrWmwtZjY2QjhESQ?oc=5)
+
+2026-12-21
+
+출처: [부산일보](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1VWVHaXc1VmphelYzQ1BXWW1mVW1DN3JxRjJFc1ZiQkZONldheHdfV0hqR1pYR0tuSDZwcFp2Q2FyOUFUdGpfN0hwSGs0Nk5CN2pBT25ZOVo5b2VLcmt1a3Flc1hRaDZMM0MwR0VaTzFrWmwtZjY2QjhESQ?oc=5)
+
+---
+
 ### [옆 동네는 무료인데…대상포진 접종도 지역 격차 - KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YczNJVVpPQ1phQU5xN0JncW1kcEp6UWlsemdUUFNaR1doamgtTkU5U0FYVEJOdm1Uc1NzWW5MWThIRjRfc0xSdUJnT2FhY3A2Rm1Bby1zcWpMR3c?oc=5)
 
 2026-12-21
@@ -256,6 +264,14 @@ last_modified_at: 2026-12-22
 
 ---
 
+### ["감기는 다 나았는데 귀가 먹먹?"…그냥 넘기면 안 되는 이유](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JbkdQRl83aVpZRGMzMzJHeVhjQkhuQnRQRmQ4RklCR0MtM0w5VFNyYmJFQnF2SHhjWFVtaFZLVmFqdHZXMWxhMnR4MDYyX0FIVk9JREZDNE9nZEdiQjZ1NWdlV1ByYktrRFFVSA?oc=5)
+
+2026-12-16
+
+출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JbkdQRl83aVpZRGMzMzJHeVhjQkhuQnRQRmQ4RklCR0MtM0w5VFNyYmJFQnF2SHhjWFVtaFZLVmFqdHZXMWxhMnR4MDYyX0FIVk9JREZDNE9nZEdiQjZ1NWdlV1ByYktrRFFVSA?oc=5)
+
+---
+
 ### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
 
 2026-12-16
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-22
 2026-12-04
 
 출처: [조이뉴스24](https://news.google.com/rss/articles/CBMiT0FVX3lxTE51SUctSTRTdXdJenk1SkdmUnFsdU1MZFM3dkxOdEZPWFhjT0xpbW1qVGY3dnpTQlkxUlZLTVVpS0xvSDFubHFCRW1WQUEyaE0?oc=5)
-
----
-
-### [경남장애인체육회, 교육감기 장애학생체육대회 평가회의 개최](https://news.google.com/rss/articles/CBMic0FVX3lxTE51VzRnU1BYSXFBanl3UXBrUkVsMHZJN3lDZktpZy1fN1VpbkVLLXNoQWVDX0ZLUms2UUNIOGI5RHZHRGhGLXVrVlpSaXFLd3pYM2pIbzlocTJGT1ZfV3dvd2FJWW0yZXF0YUlZX2lNa0gyd3M?oc=5)
-
-2026-12-04
-
-출처: [배리어프리뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE51VzRnU1BYSXFBanl3UXBrUkVsMHZJN3lDZktpZy1fN1VpbkVLLXNoQWVDX0ZLUms2UUNIOGI5RHZHRGhGLXVrVlpSaXFLd3pYM2pIbzlocTJGT1ZfV3dvd2FJWW0yZXF0YUlZX2lNa0gyd3M?oc=5)
-
----
-
-### [독감≠일반감기, 이런 증상 나타나면 버티지 말아야--건강](https://news.google.com/rss/articles/CBMibkFVX3lxTE8yQ0xYMWIwejRnMGJNS0VyTHFvX2hyVWl2MzB6b1lSLVNkY3ZqN29JUzJCZmxwdTlQZFIzZ1o3cUZSTHVGVkQtWGRvUFNPeHN5LXJYVDlUOXZLaG1wYkNjeXFKTDJsbFZYbGJhSGFn?oc=5)
-
-2026-12-04
-
-출처: [인민넷](https://news.google.com/rss/articles/CBMibkFVX3lxTE8yQ0xYMWIwejRnMGJNS0VyTHFvX2hyVWl2MzB6b1lSLVNkY3ZqN29JUzJCZmxwdTlQZFIzZ1o3cUZSTHVGVkQtWGRvUFNPeHN5LXJYVDlUOXZLaG1wYkNjeXFKTDJsbFZYbGJhSGFn?oc=5)
 
 ---
 

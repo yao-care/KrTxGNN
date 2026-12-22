@@ -3,9 +3,9 @@ layout: default
 title: "천식 (asthma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "천식 (asthma) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 21개."
+description: "천식 (asthma) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 21개."
 permalink: /news/asthma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 천식 (asthma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="천식 (asthma) 관련 뉴스는 무엇인가요?">
-<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 21개입니다.
+<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 21개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+2026-12-20
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+---
 
 ### [독감 검사 음성 후 열이 다시 나면 재검해야 하나요?](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
 

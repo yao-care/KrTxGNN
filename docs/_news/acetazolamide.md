@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetazolamide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Acetazolamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Acetazolamide 관련 뉴스는 무엇인가요?">
-<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (33건)
+## 관련 뉴스 (37건)
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+---
+
+### [[의료 연구 브리프] 대동맥판막 수술 / 만성폐쇄성폐질환 걷기 / 헬리코박터균과 면역항암제](https://news.google.com/rss/articles/CBMiakFVX3lxTFBSTWJWbVdmbzJVblhlQmZPUE10a0stcmMzXzdqODEzUVlJekw0Y0ctUVVPa0htdjVDcUJTalVpSm9DUTlQbi0zamR3aFhEbFRqTVlBZTF4ekpkdC1FZGVVNU9COUVxU3Vta2c?oc=5)
+
+2026-12-20 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">만성폐쇄성폐질환</span>
+
+<span class="news-basis">연결 근거: “만성폐쇄성폐질환” → 기존 적응증</span>
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBSTWJWbVdmbzJVblhlQmZPUE10a0stcmMzXzdqODEzUVlJekw0Y0ctUVVPa0htdjVDcUJTalVpSm9DUTlQbi0zamR3aFhEbFRqTVlBZTF4ekpkdC1FZGVVNU9COUVxU3Vta2c?oc=5)
+
+---
 
 ### [주산기 심근병증으로 쇼크 겪은 환자 17명, 두 약제 병용 후 급성기 생존](https://news.google.com/rss/articles/CBMibEFVX3lxTFBsS3hXNGNiVnBUSldQUlAzUUZpcXI0VXZrenlTSExualhFZjZzOFZWUDZHUFdaVjR5X0NXMGd0YlA2Y2huYnNKU1VhR0R0clJWT0JhejJOOEtsR3hRS1hwUmVyYUlndUxJR09GWQ?oc=5)
 
@@ -61,6 +81,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
 
 출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWXBWM3A0ZXVtTW5xOGN2Y3QtNWRNekFUZlh1blhtd2pBRTVGc1JRM3Z6bmRHMGlvOGZySDR1Vm9idERVTjZFMEVCRXRnYjJTZURBbk9YU20wekE3YnVjUFctZTRYZ0N2Mnc?oc=5)
+
+---
+
+### [COPD 진단, 기류 제한 넘어 영상학적 소견도 고려해야](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZQjNiUXJVVnZRcU1taXg1aktXQl9VS2o3VzA3a25VMWNwZlNKdFhFUFIxaEhzUWVfQ3dIZ25Xd1pkdU5SRTR3bTZncnlZVHB2QXl4eWJ2UGV6bkJrNWFONW9lQ0tGVXRXYnpR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZQjNiUXJVVnZRcU1taXg1aktXQl9VS2o3VzA3a25VMWNwZlNKdFhFUFIxaEhzUWVfQ3dIZ25Xd1pkdU5SRTR3bTZncnlZVHB2QXl4eWJ2UGV6bkJrNWFONW9lQ0tGVXRXYnpR?oc=5)
 
 ---
 
@@ -111,6 +141,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
 
 출처: [헬스케어N](https://news.google.com/rss/articles/CBMidEFVX3lxTE5aVmZ1TVRSeWZLWU9uQkdaNFMtOW4xeXItQVJpd1YzOVBjVXhLUWt6VUlmYTZuaWs0UmVndjVGMmN5QXp2cUs3R2RGbU5fcVUwX0NsTHVCY2R0ektqV1pnLU5id09RTG11RUp1WlFNMTdlVEZ2?oc=5)
+
+---
+
+### ["계단만 올라도 숨이 찬다면"...70대 넷 중 한명이 COPD [헬스톡]](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NdUVjWnJEbG56czJtZFlFTG5mbk5XT1kwMHdmbTZwTTN4ZFpEaDRhUTN4NXBnWkhKVkZacFpCbWdYcUU1UkdWbGkxLWhRV1ZsT283anZpRjVoUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NdUVjWnJEbG56czJtZFlFTG5mbk5XT1kwMHdmbTZwTTN4ZFpEaDRhUTN4NXBnWkhKVkZacFpCbWdYcUU1UkdWbGkxLWhRV1ZsT283anZpRjVoUQ?oc=5)
 
 ---
 
