@@ -41,8 +41,8 @@ evidence_level: N/A
 | 항목 | 내용 |
 |------|------|
 | 기존 적응증 | [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200002939/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/199101531/EE); [MFDS 허가사항 PDF](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/198600903/EE) |
-| 한국 시판 현황 | ✓ 시판 중 |
-| 허가증 수 | 6건 (단일 성분 제제 6건: 유효 3건, 취하·취소 3건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 3건 / 전체 6건) |
+| 허가증 수 | 6건 (유효 3건) |
 
 ## 한국 시판 정보
 

@@ -51,8 +51,8 @@ TxGNN 모델은 **운동 유발 악성 고열증(exercise-induced malignant hype
 | 예측 신규 적응증 | 운동 유발 악성 고열증 (exercise-induced malignant hyperthermia) |
 | TxGNN 예측 점수 | 0.9940 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 최소 20건 (목록이 일부만 제시되었을 수 있음) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 15건) |
+| 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

@@ -49,8 +49,8 @@ Bendamustine Hydrochloride는 DNA 가교를 일으키는 이중 기능 알킬화
 | 예측 신규 적응증 | 외투세포림프종 (mantle cell lymphoma) |
 | TxGNN 예측 점수 | 0.9963 |
 | 근거 수준 | L1 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 4건 (유효 3건, 취소 1건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 3건 / 전체 4건) |
+| 허가증 수 | 4건 (유효 3건) |
 | 권장 결정 | Proceed with Guardrails |
 
 ## 이 예측이 타당한 이유는?

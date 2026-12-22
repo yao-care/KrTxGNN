@@ -50,8 +50,8 @@ TxGNN 모델은 **불분명한 다인성 기전의 폐고혈압(pulmonary hypert
 | 예측 신규 적응증 | 불분명한 다인성 기전의 폐고혈압 (pulmonary hypertension with unclear multifactorial mechanism) |
 | TxGNN 예측 점수 | 0.9926 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | ✓ 시판 중 |
-| 허가증 수 | 7건 (유효 4건, 취소 3건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 4건 / 전체 7건) |
+| 허가증 수 | 7건 (유효 4건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

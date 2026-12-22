@@ -50,8 +50,8 @@ TxGNN 모델은 **소아 양성 발작성 사경(benign paroxysmal torticollis o
 | 예측 신규 적응증 | 소아 양성 발작성 사경 (benign paroxysmal torticollis of infancy) |
 | TxGNN 예측 점수 | 0.9985 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 8건 (단일제 8건: 유효 4건, 취소 4건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 4건 / 전체 8건) |
+| 허가증 수 | 8건 (유효 4건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

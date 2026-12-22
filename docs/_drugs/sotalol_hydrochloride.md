@@ -51,8 +51,8 @@ TxGNN 모델은 **sick sinus syndrome 2, autosomal dominant(상염색체 우성 
 | 예측 신규 적응증 | Sick sinus syndrome 2, autosomal dominant |
 | TxGNN 예측 점수 | 0.9976 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | ✓ 시판 중 |
-| 허가증 수 | 1건 |
+| 한국 시판 현황 | 시판 중 (유효 허가 1건 / 전체 1건) |
+| 허가증 수 | 1건 (유효 1건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

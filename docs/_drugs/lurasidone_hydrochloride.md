@@ -51,8 +51,8 @@ TxGNN 모델은 **망막 이영양증(retinal dystrophy with or without extraocu
 | 예측 신규 적응증 | 망막 이영양증 (retinal dystrophy with or without extraocular anomalies) |
 | TxGNN 예측 점수 | 0.9995 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 5건 (단일 성분 5건 모두 유효) |
+| 한국 시판 현황 | 시판 중 (유효 허가 5건 / 전체 5건) |
+| 허가증 수 | 5건 (유효 5건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

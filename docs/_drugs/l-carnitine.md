@@ -50,8 +50,8 @@ TxGNN 모델은 **상염색체 우성 가족성 혈뇨-망막 세동맥 곡절-�
 | 예측 신규 적응증 | 상염색체 우성 가족성 혈뇨-망막 세동맥 곡절-구축 증후군 (autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome) |
 | TxGNN 예측 점수 | 0.9994 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | ✓ 시판 중 |
-| 허가증 수 | 최소 20건 (목록이 일부만 제시되었을 수 있음) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 20건) |
+| 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

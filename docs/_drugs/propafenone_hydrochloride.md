@@ -50,8 +50,8 @@ TxGNN 모델은 **조증 양극성 정동장애(manic bipolar affective disorder
 | 예측 신규 적응증 | 조증 양극성 정동장애 (manic bipolar affective disorder) |
 | TxGNN 예측 점수 | 0.9980 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 7건 (유효 5건, 취소 2건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 5건 / 전체 7건) |
+| 허가증 수 | 7건 (유효 5건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

@@ -50,8 +50,8 @@ TxGNN 모델은 **상염색체 열성 가족성 지중해열(autosomal recessive
 | 예측 신규 적응증 | 상염색체 열성 가족성 지중해열 (autosomal recessive familial Mediterranean fever) |
 | TxGNN 예측 점수 | 0.9982 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 1건 |
+| 한국 시판 현황 | 시판 중 (유효 허가 1건 / 전체 1건) |
+| 허가증 수 | 1건 (유효 1건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

@@ -50,8 +50,8 @@ TxGNN 모델은 **혈소판 분비 장애(primary release disorder of platelets)
 | 예측 신규 적응증 | 혈소판 분비 장애 (primary release disorder of platelets) |
 | TxGNN 예측 점수 | 0.9971 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 6건 (단일 성분 6건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 6건 / 전체 6건) |
+| 허가증 수 | 6건 (유효 6건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

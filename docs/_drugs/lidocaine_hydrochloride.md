@@ -50,8 +50,8 @@ TxGNN 모델은 **점상 상피성 각결막염(punctate epithelial keratoconjun
 | 예측 신규 적응증 | 점상 상피성 각결막염 (punctate epithelial keratoconjunctivitis) |
 | TxGNN 예측 점수 | 0.9999 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 최소 20건 (일부 목록만 확인됨, 실제 허가증 수는 더 많을 수 있음) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 18건) |
+| 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

@@ -51,8 +51,8 @@ TxGNN 모델은 **근막통증증후군(myofascial pain syndrome)**에 효과가
 | 예측 신규 적응증 | 근막통증증후군 (myofascial pain syndrome) |
 | TxGNN 예측 점수 | 0.9909 |
 | 근거 수준 | L4 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 2건 |
+| 한국 시판 현황 | 시판 중 (유효 허가 2건 / 전체 2건) |
+| 허가증 수 | 2건 (유효 2건) |
 | 권장 결정 | Proceed with Guardrails |
 
 ## 이 예측이 타당한 이유는?

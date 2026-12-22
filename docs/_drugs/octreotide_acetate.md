@@ -51,8 +51,8 @@ TxGNN 모델은 **외음부 역전 모낭각화증(vulvar inverted follicular ke
 | 예측 신규 적응증 | 외음부 역전 모낭각화증 (vulvar inverted follicular keratosis) |
 | TxGNN 예측 점수 | 0.9958 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 9건 |
+| 한국 시판 현황 | 시판 중 (유효 허가 9건 / 전체 9건) |
+| 허가증 수 | 9건 (유효 9건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

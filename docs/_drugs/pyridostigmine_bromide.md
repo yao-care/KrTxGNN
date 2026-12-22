@@ -50,8 +50,8 @@ TxGNN 모델은 **말초신경계 자가면역질환(autoimmune disease of perip
 | 예측 신규 적응증 | 말초신경계 자가면역질환 (autoimmune disease of peripheral nervous system) |
 | TxGNN 예측 점수 | 0.9975 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 9건 (유효 8건, 취소 1건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 8건 / 전체 9건) |
+| 허가증 수 | 9건 (유효 8건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

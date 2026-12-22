@@ -50,8 +50,8 @@ TxGNN 모델은 **주의력결핍 과잉행동장애(attention deficit-hyperacti
 | 예측 신규 적응증 | 주의력결핍 과잉행동장애 (attention deficit-hyperactivity disorder) |
 | TxGNN 예측 점수 | 0.9942 |
 | 근거 수준 | L1 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 2건 |
+| 한국 시판 현황 | 시판 중 (유효 허가 2건 / 전체 2건) |
+| 허가증 수 | 2건 (유효 2건) |
 | 권장 결정 | Proceed with Guardrails |
 
 ## 이 예측이 타당한 이유는?

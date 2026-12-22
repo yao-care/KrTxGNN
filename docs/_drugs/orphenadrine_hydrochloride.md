@@ -49,8 +49,8 @@ Orphenadrine은 항콜린 및 항히스타민 작용과 NMDA 길항 작용을 �
 | 예측 신규 적응증 | 망막 이영양증 (retinal dystrophy with or without extraocular anomalies) |
 | TxGNN 예측 점수 | 0.9929 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 12건 (모두 유효, 단일 성분) |
+| 한국 시판 현황 | 시판 중 (유효 허가 12건 / 전체 12건) |
+| 허가증 수 | 12건 (유효 12건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

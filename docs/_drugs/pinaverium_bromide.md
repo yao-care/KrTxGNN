@@ -50,8 +50,8 @@ TxGNN 모델은 **양성 전립선 비대증(benign prostatic hyperplasia)**에 
 | 예측 신규 적응증 | Benign prostatic hyperplasia (disease) |
 | TxGNN 예측 점수 | 0.9922 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | ✓ 시판 중 |
-| 허가증 수 | 3건 (단일제 3건, 이 중 유효 2건, 취소 1건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 2건 / 전체 3건) |
+| 허가증 수 | 3건 (유효 2건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

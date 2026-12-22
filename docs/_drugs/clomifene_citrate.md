@@ -50,8 +50,8 @@ TxGNN 모델은 **고환 스테로이드 생합성 결함에 의한 46,XY 성분
 | 예측 신규 적응증 | 46,XY disorder of sex development due to testicular steroidogenesis defect |
 | TxGNN 예측 점수 | 0.9990 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가증 수 | 1건 |
+| 한국 시판 현황 | 시판 중 (유효 허가 1건 / 전체 1건) |
+| 허가증 수 | 1건 (유효 1건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?

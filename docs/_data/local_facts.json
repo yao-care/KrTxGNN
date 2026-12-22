@@ -12,13 +12,13 @@
  "public_pages": 975,
  "licence_snapshot": "kr_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 495,
-  "drugs_with_current": 492,
+  "drugs_with_data": 669,
+  "drugs_with_current": 666,
   "drugs_none_current": 3,
-  "drugs_without_data": 480,
+  "drugs_without_data": 306,
   "drugs_partial": 0,
-  "items_total": 2357,
-  "items_current": 2101
+  "items_total": 3327,
+  "items_current": 2953
  },
  "reviews": {
   "records": 1246,
@@ -162,8 +162,8 @@
    "t": "Ciprofloxacin Hydrochloride",
    "u": "/drugs/ciprofloxacin-hydrochloride/",
    "l": "L5",
-   "lt": null,
-   "lv": null,
+   "lt": 0,
+   "lv": 20,
    "r": 4,
    "i": "미만성 피부경화증"
   },
@@ -407,23 +407,23 @@
  "by_level": {
   "L1": {
    "n": 12,
-   "current": 7
+   "current": 12
   },
   "L2": {
    "n": 29,
-   "current": 26
+   "current": 29
   },
   "L3": {
    "n": 29,
-   "current": 23
+   "current": 29
   },
   "L4": {
    "n": 45,
-   "current": 40
+   "current": 45
   },
   "L5": {
    "n": 820,
-   "current": 569
+   "current": 817
   }
  },
  "cross": {

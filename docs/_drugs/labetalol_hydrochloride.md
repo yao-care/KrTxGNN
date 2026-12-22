@@ -51,8 +51,8 @@ TxGNN 모델은 **악성 고혈압성 신질환(malignant hypertensive renal dis
 | 예측 신규 적응증 | 악성 고혈압성 신질환 (malignant hypertensive renal disease) |
 | TxGNN 예측 점수 | 0.9908 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 |
-| 허가 수 | 5건 (단일 성분 5건: 유효 4건, 취하·취소 1건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 4건 / 전체 5건) |
+| 허가 수 | 5건 (유효 4건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
