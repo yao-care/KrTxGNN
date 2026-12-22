@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cefoperazone 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Cefoperazone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Cefoperazone 관련 뉴스는 무엇인가요?">
-<strong>Cefoperazone</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Cefoperazone</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (20건)
+
+### [환자가 생존하더라도 이 질병은 평생 후유증을 남길 수 있습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1FUcXZaaXdFZDhIdnBBeFVpSFQxbXBVRjJ4V2wyNWZSZm9ILWRYaWwxRXlmNTBRRDBQc2lSWW1sd2lRUy1tb1NRbWVZWXZ3d182WldlbXg2ZDBIUzJ2WURnRVpqOUJBZk0wanNKMk5XUUtzc2ZKSGhBZTczeVo2Zkc3akNBT0l4UkxB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">수막구균 감염</span>
+
+<span class="news-basis">연결 근거: “수막구균 감염” → 예측 적응증 ‘수막구균 감염 (meningococcal infection)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1FUcXZaaXdFZDhIdnBBeFVpSFQxbXBVRjJ4V2wyNWZSZm9ILWRYaWwxRXlmNTBRRDBQc2lSWW1sd2lRUy1tb1NRbWVZWXZ3d182WldlbXg2ZDBIUzJ2WURnRVpqOUJBZk0wanNKMk5XUUtzc2ZKSGhBZTczeVo2Zkc3akNBT0l4UkxB?oc=5)
+
+---
 
 ### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
 

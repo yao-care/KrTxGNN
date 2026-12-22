@@ -3,9 +3,9 @@ layout: default
 title: "건선 (psoriasis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 30건, 관련 의약품 14개."
+description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 14개."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 건선 (psoriasis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="건선 (psoriasis) 관련 뉴스는 무엇인가요?">
-<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 관련 의약품은 14개입니다.
+<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 14개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (30건)
+## 관련 뉴스 (31건)
+
+### [탈모부터 아토피·건선까지…치료 전 피부 상태 기록 중요한 이유](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+2026-12-21
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+---
 
 ### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 

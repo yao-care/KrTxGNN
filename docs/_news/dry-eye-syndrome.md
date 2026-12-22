@@ -3,9 +3,9 @@ layout: default
 title: "안구건조증 (dry eye syndrome) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "안구건조증 (dry eye syndrome) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 4개."
+description: "안구건조증 (dry eye syndrome) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 4개."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 안구건조증 (dry eye syndrome) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="안구건조증 (dry eye syndrome) 관련 뉴스는 무엇인가요?">
-<strong>안구건조증 (dry eye syndrome)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 4개입니다.
+<strong>안구건조증 (dry eye syndrome)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [안경과 렌즈 너머의 진짜 눈 건강 - 안구건조증에서 황반변성까지, 최신 현대과학적 논문으로 살펴본 본초학의 근거와 한계에 대해서](https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOGlxNml1X2lYQTQ0dGRtbHRWaFFzVDdrSWJTWDBVQnRoUC02ZW1vdjE5RzNsRTJjb2Q5b3JHQjhENjd0SGVwVmJWWEduWEpvLTJ6cFlrRGplN3ZzRTdHV3NtRXZVeVBPX1ozUA?oc=5)
+
+2026-12-20
+
+출처: [베이비뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOGlxNml1X2lYQTQ0dGRtbHRWaFFzVDdrSWJTWDBVQnRoUC02ZW1vdjE5RzNsRTJjb2Q5b3JHQjhENjd0SGVwVmJWWEduWEpvLTJ6cFlrRGplN3ZzRTdHV3NtRXZVeVBPX1ozUA?oc=5)
+
+---
 
 ### [난방·스마트폰에 마르는 눈… 안구건조증 줄이는 인공눈물·생활 수칙](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CYTVSa2llRDlSb3MyNGJETlVvb1lBZDFnV0EwNkhWNjF1NFF1dm9pTUVjLTlsa2ZfaFBYcUI2Yjh0T1hMeUMtN201eXdfY0U?oc=5)
 
@@ -50,19 +58,19 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+2026-12-17
+
+출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+---
+
 ### [안구건조증 신약 ‘자이드라’ 특허 무효심판대 올랐다 … 한국 떠난 약, 국산 제네릭으로 돌아오나](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZGVnZW5pVTNySHVWcUttVmR2NUVVRUlVYnEtR3hjYng4aXBpTnpBeHU2UFd5dm93RDdWWTl4TlhrU1FKYnExSHVseHBxM1M4T0k2SC1PLWhQLUIzNTFwVHA5Y080bjA?oc=5)
 
 2026-12-16
 
 출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZGVnZW5pVTNySHVWcUttVmR2NUVVRUlVYnEtR3hjYng4aXBpTnpBeHU2UFd5dm93RDdWWTl4TlhrU1FKYnExSHVseHBxM1M4T0k2SC1PLWhQLUIzNTFwVHA5Y080bjA?oc=5)
-
----
-
-### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
-
-2026-12-15
-
-출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
 
 ---
 

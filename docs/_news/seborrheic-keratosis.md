@@ -3,9 +3,9 @@ layout: default
 title: "검버섯 (seborrheic keratosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "검버섯 (seborrheic keratosis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 10개."
+description: "검버섯 (seborrheic keratosis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 10개."
 permalink: /news/seborrheic-keratosis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 검버섯 (seborrheic keratosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="검버섯 (seborrheic keratosis) 관련 뉴스는 무엇인가요?">
-<strong>검버섯 (seborrheic keratosis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 10개입니다.
+<strong>검버섯 (seborrheic keratosis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [제로멜크림 기미 얼굴 잡티 주근깨 흑자 검버섯 색소침착 피부착색 미백](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tVEMyb2poUUQySWx0RkRzQXFaYTRRSU5hUWN6MDBpUjZTRlFyVUZLVmd1VGxIRWJRR0pCcE5RbTE5cmZqanVn?oc=5)
+
+2026-12-19
+
+출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tVEMyb2poUUQySWx0RkRzQXFaYTRRSU5hUWN6MDBpUjZTRlFyVUZLVmd1VGxIRWJRR0pCcE5RbTE5cmZqanVn?oc=5)
+
+---
 
 ### [차승원, "검버섯 폈다" 박명수 민낯 저격... 필사적 얼굴 사수](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLLWxQLWljblhXampWdTVLSUJmSWt4anpQdjEyUWFYR3AtREZCQzRWX25lQ2JUNl9NRkpodnJ1bEJnYVMyaTZ1YVNNcmVDQQ?oc=5)
 

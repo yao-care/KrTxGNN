@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clozapine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Clozapine 관련 뉴스
@@ -42,6 +42,206 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (50건)
 
+### [“우울증이 기분 문제뿐?”… 1,290명 뇌 영상 분석하니 ‘뇌 나이 2년 더 늙었다’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
+
+---
+
+### [겨울만 되면 무기력하고 단 음식만 당긴다면, 게으름이 아니라 '계절성 우울' 신호다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
+
+---
+
+### [생선과 우울, 22개 연구가 보여 준 것과 못 보여 준 것](https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rk5LdXo5NmpuRllpZmktbklRLXpXYm5WWHB5ZmQ2dWwzb0VUQnpEeTZ5M2lzeHE0SXRlUEp1enZkRVVwRThPNGQ4dVBTdkxmNzM0aWVXajhWV0dhNnhpLVZ0RE9NT1ZfS21tU01WMA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [피플투데이](https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rk5LdXo5NmpuRllpZmktbklRLXpXYm5WWHB5ZmQ2dWwzb0VUQnpEeTZ5M2lzeHE0SXRlUEp1enZkRVVwRThPNGQ4dVBTdkxmNzM0aWVXajhWV0dhNnhpLVZ0RE9NT1ZfS21tU01WMA?oc=5)
+
+---
+
+### [산후우울증 앓던 트루디, ♥이대은과 뽀뽀 사진 공개 “벌써 5번째 결혼기념일”](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyQ3pPM3oxX1V0YldXM2VOTG9JNEhsdVM3WmNWVnBRS0t5THZVYWNzYjFPcG92X0hLT0xveFRCbzVEZTdXVVVTZVYtbER4R01ISmtNY19ZMjc0U3NiUHBfSEFCRUhFeW1z?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyQ3pPM3oxX1V0YldXM2VOTG9JNEhsdVM3WmNWVnBRS0t5THZVYWNzYjFPcG92X0hLT0xveFRCbzVEZTdXVVVTZVYtbER4R01ISmtNY19ZMjc0U3NiUHBfSEFCRUhFeW1z?oc=5)
+
+---
+
+### [권민아, 잇단 사건·사고 속 우울증·공황장애 치료…”무기력하고 지쳐 힘들다” [RE:스타]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWGdtT1ZDc3QyeUVoWWhEcnE1M2tKQXZReXZtUGFDd3hTbEhJMW51ME9OdjNXT3FQV2RITTNBSDZMay1LbGg4YWp4elVPLVhTbWhxVWtRcVZFSzMyblZ0NnF3UdIBaEFVX3lxTE5VeEIzcmdXWGVpTWJibHlBekNoYlJyZWxaMnk3b3o2bERGeC03VVY2MUNwdkJ2bU1VNHhZcnpEOWd6Q0FEUGp2MVVpX0w1eURpMWZrZHNERkg2NjZzZTFkcXVFdXM0Sk9u?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWGdtT1ZDc3QyeUVoWWhEcnE1M2tKQXZReXZtUGFDd3hTbEhJMW51ME9OdjNXT3FQV2RITTNBSDZMay1LbGg4YWp4elVPLVhTbWhxVWtRcVZFSzMyblZ0NnF3UdIBaEFVX3lxTE5VeEIzcmdXWGVpTWJibHlBekNoYlJyZWxaMnk3b3o2bERGeC03VVY2MUNwdkJ2bU1VNHhZcnpEOWd6Q0FEUGp2MVVpX0w1eURpMWZrZHNERkg2NjZzZTFkcXVFdXM0Sk9u?oc=5)
+
+---
+
+### [헤이지니, 악재 연속…노동 착취 논란→우울증 고백→사기 피해까지 “너무 화가 나” [RE:뷰]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xbEZoM1JMQ1F5ejNYWDcta2FvN2l5NnppbXI0TFpiRk9LLUdJbVNpTmNuSVQ2R2d2UG4tZTV4RXdFRFpnbHdILUQxa3E0b0FVb2Z4WVFkbFZmZ001c3V2dGQtNNIBaEFVX3lxTE1oOFBJY2FMX2hMcEdZckdHT05taHNxQ3RtYmQ3U183R1RSZjQyYTYtZ0pzeHRTMHUtMXVaVXZ5N0VVMHYwT0VPcThTZ3NBNkpXV3BGUl9keUp6dnQ0R2gwUW1QMC1rRThB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xbEZoM1JMQ1F5ejNYWDcta2FvN2l5NnppbXI0TFpiRk9LLUdJbVNpTmNuSVQ2R2d2UG4tZTV4RXdFRFpnbHdILUQxa3E0b0FVb2Z4WVFkbFZmZ001c3V2dGQtNNIBaEFVX3lxTE1oOFBJY2FMX2hMcEdZckdHT05taHNxQ3RtYmQ3U183R1RSZjQyYTYtZ0pzeHRTMHUtMXVaVXZ5N0VVMHYwT0VPcThTZ3NBNkpXV3BGUl9keUp6dnQ0R2gwUW1QMC1rRThB?oc=5)
+
+---
+
+### [유명 男코미디언, 공황장애·우울증 투병 고백…"죽지 않겠다는 마음으로 버텨" [MHN:글로벌]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VY3hfNERhTkt1WG81dUlpLTNteVdpUlJYSTlvekY4bFU2OWcwS0pneWpoWG5POG1IQUVXY01fRGxTTUdfSUhhRkZtamVPaFlYeXZNYnVua3ZlZUZhRmRkNngtYw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VY3hfNERhTkt1WG81dUlpLTNteVdpUlJYSTlvekY4bFU2OWcwS0pneWpoWG5POG1IQUVXY01fRGxTTUdfSUhhRkZtamVPaFlYeXZNYnVua3ZlZUZhRmRkNngtYw?oc=5)
+
+---
+
+### [권민아, 장기간 우울증 약 복용 고백](https://news.google.com/rss/articles/CBMickFVX3lxTE9YLURKX1ZNeGpNMHVWZURLNjdWVHFnUlZScDRqbTJvTWNZcGhXZGNxakJ0azMySUhxWllaT1BlZlNHZjVnMUZILXB3Y18xN2tQMVRWT18walVsVTJPRkIyLVYxWWNhVDJnU3NLVzlROWx0UQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [톱스타뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9YLURKX1ZNeGpNMHVWZURLNjdWVHFnUlZScDRqbTJvTWNZcGhXZGNxakJ0azMySUhxWllaT1BlZlNHZjVnMUZILXB3Y18xN2tQMVRWT18walVsVTJPRkIyLVYxWWNhVDJnU3NLVzlROWx0UQ?oc=5)
+
+---
+
+### [‘키토 식단’이 ‘조현병 치료’에 끼치는 영향… “의외의 결과”](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
+
+---
+
+### ["우울증 완치 판정 받았다"…7호선 안내방송에 '울컥' - SBS 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE50TWZUbDRHSndUaGFEcHdfdm8wR09tT3ZnLWhSMVJLOUtoZGZYdUFYdVh0MXVDNlYtc0wtUVMyLTgzQUttYkgwZFR2cmRHVlpIdnE0TDQzTHZoTFpxRXNfSGhsR241SjI5cnfSAWZBVV95cUxQNmo2VmpGZXJxTW9rX1F2TkdlaXNzb3VQdy05Y0J6N0RVTkpvNUkzbjVMVndqVUVyRzFYSHRacHlzY3MtWFVhN0NMUzBFa2NHVTVMT09GQkJ3aUZiVEppczkyRjRwY2c?oc=5)
+
+2026-12-20 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [SBS 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE50TWZUbDRHSndUaGFEcHdfdm8wR09tT3ZnLWhSMVJLOUtoZGZYdUFYdVh0MXVDNlYtc0wtUVMyLTgzQUttYkgwZFR2cmRHVlpIdnE0TDQzTHZoTFpxRXNfSGhsR241SjI5cnfSAWZBVV95cUxQNmo2VmpGZXJxTW9rX1F2TkdlaXNzb3VQdy05Y0J6N0RVTkpvNUkzbjVMVndqVUVyRzFYSHRacHlzY3MtWFVhN0NMUzBFa2NHVTVMT09GQkJ3aUZiVEppczkyRjRwY2c?oc=5)
+
+---
+
+### [성폭행·사기 피해 호소해온 전 걸그룹 멤버, "14년째 우울증·공황장애…이젠 무기력해"](https://news.google.com/rss/articles/CBMiekFVX3lxTE1uRGcyWlV6ZFVPQnc3NjFOc0dVWENYOFpjb2V1RzNxNmRNLWlFdU9QZ3JadkUwcDVQWVVJeU56MnZhZ202ZEVPVDNFdTZjNUlQdUU5ZFJlX0VoYnFBcDRXWml6eTVjR0xtTlppZDVzY2NLY3pwRHlQREJn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [픽콘](https://news.google.com/rss/articles/CBMiekFVX3lxTE1uRGcyWlV6ZFVPQnc3NjFOc0dVWENYOFpjb2V1RzNxNmRNLWlFdU9QZ3JadkUwcDVQWVVJeU56MnZhZ202ZEVPVDNFdTZjNUlQdUU5ZFJlX0VoYnFBcDRXWml6eTVjR0xtTlppZDVzY2NLY3pwRHlQREJn?oc=5)
+
+---
+
+### [기관사 또 목숨 끊어…"평소 우울증·수면장애 시달려"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45RlVQNnBtNk9qMU1UWGlGOXA2cmZiUUphQUF2UC1tWVVVc1c1VVA0bHVlRnQ2STMxN0N1WjNtTUk2VDdfNzhhLWpvTUZjWF9lX1N2Sg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45RlVQNnBtNk9qMU1UWGlGOXA2cmZiUUphQUF2UC1tWVVVc1c1VVA0bHVlRnQ2STMxN0N1WjNtTUk2VDdfNzhhLWpvTUZjWF9lX1N2Sg?oc=5)
+
+---
+
+### ["겉으론 멀쩡한데 속으로 무너진다"…'고기능 우울증'의 위험성](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9STkdZd3FaVHZWSjZ2THdZaU9teHgtZWhHc19Vd1NRLXRkalpEQXZtcXlYZWV6YkJtTEE5VnI2czRXenJEbjM0Y3R1NHNmWWRPMC1VR0ltVGVhU0VnektnQdIBeEFVX3lxTE45Z1plYkg2ZjFXejBaWFM3RHl0WUplckNwRnJ1d3dZVFA0enlOdDVEcHB5QzRYanVGVnpHRUVDTkFBWkN6QnJCX3pJNlpBYkxkUzE1VGhlM1hqU3k4V0IyYUgxVEhMOU5FS0ZRWUZwellNNHlDZ214ZA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9STkdZd3FaVHZWSjZ2THdZaU9teHgtZWhHc19Vd1NRLXRkalpEQXZtcXlYZWV6YkJtTEE5VnI2czRXenJEbjM0Y3R1NHNmWWRPMC1VR0ltVGVhU0VnektnQdIBeEFVX3lxTE45Z1plYkg2ZjFXejBaWFM3RHl0WUplckNwRnJ1d3dZVFA0enlOdDVEcHB5QzRYanVGVnpHRUVDTkFBWkN6QnJCX3pJNlpBYkxkUzE1VGhlM1hqU3k4V0IyYUgxVEhMOU5FS0ZRWUZwellNNHlDZ214ZA?oc=5)
+
+---
+
+### [우울증 근로자 병가 승인 제각각…울산시 산하기관 형평성 논란 - 울산매일 - 울산최초, 최고의 조간신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RS1B3dEtYal9LMHBUbjJlTFhjQlpjc0d4WjNTRG5IX1NGV3lNRjR0SWczaUN2QmZCTWZ1S2o5bDViZVYxWEJTb0VmaWRYbXJDb2pVZzVvbThaOVNpQ2J4OEVKQVFYSU43WVHSAW5BVV95cUxQWnpYdC1lU0VLYm9CbDJLejNaNm5udFNEcWlzVkxWbi12VVBRN3dSQ1NBTGpYYnNySmRRNy01NVl1NnBUN3Q2R3hma3YxNm4wYmJ6cjEtMm5fMHZWYnhTQ3laWHhRXzdNMUZ4S0tlQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [울산매일 - 울산최초, 최고의 조간신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RS1B3dEtYal9LMHBUbjJlTFhjQlpjc0d4WjNTRG5IX1NGV3lNRjR0SWczaUN2QmZCTWZ1S2o5bDViZVYxWEJTb0VmaWRYbXJDb2pVZzVvbThaOVNpQ2J4OEVKQVFYSU43WVHSAW5BVV95cUxQWnpYdC1lU0VLYm9CbDJLejNaNm5udFNEcWlzVkxWbi12VVBRN3dSQ1NBTGpYYnNySmRRNy01NVl1NnBUN3Q2R3hma3YxNm4wYmJ6cjEtMm5fMHZWYnhTQ3laWHhRXzdNMUZ4S0tlQQ?oc=5)
+
+---
+
+### [조현병 위험 큰 사람들이 보인 특징… “두서없이 말하고, 문장 단순”](https://news.google.com/rss/articles/CBMif0FVX3lxTE14ODRxRXl5YzdhNkZtX0FhOW5ubXV5cXNzX0dTYk9Wd2JVR1ZSakRUeDktNzNFR1VBSnFhZzhZQUJzd0VaSWNsU3B2X0tiVjVicGJzRWZjN3d2VTMxS3FmRzB2ZTBTV0x1T0VHWjhJVWRRU0NvN1E5LVppNWxkeWs?oc=5)
+
+2026-12-20 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE14ODRxRXl5YzdhNkZtX0FhOW5ubXV5cXNzX0dTYk9Wd2JVR1ZSakRUeDktNzNFR1VBSnFhZzhZQUJzd0VaSWNsU3B2X0tiVjVicGJzRWZjN3d2VTMxS3FmRzB2ZTBTV0x1T0VHWjhJVWRRU0NvN1E5LVppNWxkeWs?oc=5)
+
+---
+
+### ["퇴근 뒤 TV 보는 시간 일부를 '이렇게' 써보세요" 중년의 우울증 위험이 더 낮았습니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFanRFam5fbE10TUFFMk5XWmJFR2JRVnRBSTZDQ0VmYk1tTllIVUdWZkRJdmE4QzJkVDFOdVpJM29jY2wwZHhvWW9BM3FBQmJQQ3liSHhLT3RZSzlkQlZWQ2JvMURCY25y0gFsQVVfeXFMTmk1ZTlGVFBZZGZzbjNaNjBaNlp4NDZiOUN1Nl9ZYnRzdWpGVkJtRDVOTW1lNjNsUERtQ3Y2YmEzUElQRUcyVS1YbnNIMWZlVVk0d0gwVG1WOUV2bEIzUmlYbElmMnZYOHhaX3Ri?oc=5)
+
+2026-12-20 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFanRFam5fbE10TUFFMk5XWmJFR2JRVnRBSTZDQ0VmYk1tTllIVUdWZkRJdmE4QzJkVDFOdVpJM29jY2wwZHhvWW9BM3FBQmJQQ3liSHhLT3RZSzlkQlZWQ2JvMURCY25y0gFsQVVfeXFMTmk1ZTlGVFBZZGZzbjNaNjBaNlp4NDZiOUN1Nl9ZYnRzdWpGVkJtRDVOTW1lNjNsUERtQ3Y2YmEzUElQRUcyVS1YbnNIMWZlVVk0d0gwVG1WOUV2bEIzUmlYbElmMnZYOHhaX3Ri?oc=5)
+
+---
+
+### [‘투투’ 출신 김지훈 사망…"우울증 인한 자살 추정"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
+
+---
+
+### [“2027년 모든 일이 잘 풀리길”…우울증 이겨낸 7호선 기관사의 따뜻한 응원](https://news.google.com/rss/articles/CBMidkFVX3lxTE02VlJKVUhURm96VDFBeXcyeldoeklkYXJfN25IbWh0QnR1eXBFSk9vNkJjQXFKTjdMQU5Xc0JUUDFIM1g4cGJfdE53d1NqNEQxYkdSY2dXZmZkNlFZMy0xR0R0OG1hX0lpYlRxZHdybUNwX1A1M1HSAWZBVV95cUxPbV9MSGlpWHpvRjcwN2s0R201ZE1yUTZ0RUEzNFNkTFNLdXlVZGxCYXR6TDdmZFFYaThRY29haURCT2x2ckpwcWsteTF4dS01SnB2WUhCMU9fcEVkUmdsbjNWY3Fscmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE02VlJKVUhURm96VDFBeXcyeldoeklkYXJfN25IbWh0QnR1eXBFSk9vNkJjQXFKTjdMQU5Xc0JUUDFIM1g4cGJfdE53d1NqNEQxYkdSY2dXZmZkNlFZMy0xR0R0OG1hX0lpYlRxZHdybUNwX1A1M1HSAWZBVV95cUxPbV9MSGlpWHpvRjcwN2s0R201ZE1yUTZ0RUEzNFNkTFNLdXlVZGxCYXR6TDdmZFFYaThRY29haURCT2x2ckpwcWsteTF4dS01SnB2WUhCMU9fcEVkUmdsbjNWY3Fscmc?oc=5)
+
+---
+
+### [김경아, 권재관 ’10개월 무직’에 생활고→산후우울증까지…”너무 외로웠다” 고백](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sdHl6ZHAtNVJObUV0LXdRTHFKS3BicnRTZHVrRG8wUmRQejdxRFUzSEI2UUJiZW5vUUQ5VlVXLWlhY1hHMEpDRk93NE1rdmZZelR3VzU5azVqZWtBNlJTcXV1MNIBaEFVX3lxTE55NTAxY0pOUnNBb25qbGwtT0twN3FFd0NDZ2Uza2pDM0JISEkwNVRvX1RRamhRcExFOTNaeVdwQllGZ0Vxak16VjlXSHdSZUFPa0pjM0wtTGIzbHlOMWxWVkhfVEE4Z2NT?oc=5)
+
+2026-12-19 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sdHl6ZHAtNVJObUV0LXdRTHFKS3BicnRTZHVrRG8wUmRQejdxRFUzSEI2UUJiZW5vUUQ5VlVXLWlhY1hHMEpDRk93NE1rdmZZelR3VzU5azVqZWtBNlJTcXV1MNIBaEFVX3lxTE55NTAxY0pOUnNBb25qbGwtT0twN3FFd0NDZ2Uza2pDM0JISEkwNVRvX1RRamhRcExFOTNaeVdwQllGZ0Vxak16VjlXSHdSZUFPa0pjM0wtTGIzbHlOMWxWVkhfVEE4Z2NT?oc=5)
+
+---
+
+### [‘산후우울증 고백’ 트루디, 이대은과 5번째 ‘결기’에 활짝! 입맞춤까지 “내 사랑”](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZN19oLWhfRGx3OFlUSHFJc2tNZF9iclNJa0ZiaGRWczNXOUdOcEprMExxSVRoM3FSOE82VHJTcFM5NkJKS1c1a005SEE5eGtyVmdZUg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZN19oLWhfRGx3OFlUSHFJc2tNZF9iclNJa0ZiaGRWczNXOUdOcEprMExxSVRoM3FSOE82VHJTcFM5NkJKS1c1a005SEE5eGtyVmdZUg?oc=5)
+
+---
+
 ### [평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
 
 2026-12-19 <span class="news-indication-tag">우울증</span>
@@ -49,6 +249,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
 
 출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
+
+---
+
+### [[논문 읽기]우울증 치료 결심, 질환의 심각성보다 ‘치료 효과에 대한 믿음’이 중요](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MR2x3NVN3QkF3TmptUkF3cUFaYm5uZnVXUzV6NWxUaUpGLWl1SnFaaXVxY2xQMGtTdFB5cmx6TkdkOTF0S0tsM2laa1JhZ0F3cndyUEFHUU4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MR2x3NVN3QkF3TmptUkF3cUFaYm5uZnVXUzV6NWxUaUpGLWl1SnFaaXVxY2xQMGtTdFB5cmx6TkdkOTF0S0tsM2laa1JhZ0F3cndyUEFHUU4?oc=5)
+
+---
+
+### ['500만닉스' 전망에 몰빵했다가 '120만닉스' 공포에 팔고 우울증 걸린 김부장...수백년 전 이 투자서적 읽었더라면[인치범의 주식투자 부트캠프]](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdGs4VXMzNW5ncG9qblRGTHJlQjYzX0E5Z3gzQS1BZW1TYkJqV0dTUk5VaGN1OHJaQ19meHZ5WEpjTUJxay1FLTVSS1BsMzJrZDV4bWppNVZpUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdGs4VXMzNW5ncG9qblRGTHJlQjYzX0E5Z3gzQS1BZW1TYkJqV0dTUk5VaGN1OHJaQ19meHZ5WEpjTUJxay1FLTVSS1BsMzJrZDV4bWppNVZpUQ?oc=5)
 
 ---
 
@@ -169,6 +389,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
+
+---
+
+### [Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry”](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1k3OFRpdG5jYk5FRjhNYTg1NkVYQ0xkVTNqcDliTldMMmxHekNGWGJGX1lUTU5TbU9qZjJndng2V0pPdk11aGcyWDhhbTFGRHZnT2pqak9rNzJVNlkxWV9QLTNOUE11Z253ZVJBc3p6eWM4MFMwWWZhTU1KQVZSTFhlMDlwRmhvNDRxX3BONWthOWF1Y0VPU0Q5dkpmZWVuVUNGOGtPaWtrd0ZxSmxoRHo3QUl2LXN1QXZiRzB2ZHVNSlU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">연결 근거: “depression” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
+
+출처: [TIKR.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1k3OFRpdG5jYk5FRjhNYTg1NkVYQ0xkVTNqcDliTldMMmxHekNGWGJGX1lUTU5TbU9qZjJndng2V0pPdk11aGcyWDhhbTFGRHZnT2pqak9rNzJVNlkxWV9QLTNOUE11Z253ZVJBc3p6eWM4MFMwWWZhTU1KQVZSTFhlMDlwRmhvNDRxX3BONWthOWF1Y0VPU0Q5dkpmZWVuVUNGOGtPaWtrd0ZxSmxoRHo3QUl2LXN1QXZiRzB2ZHVNSlU?oc=5)
 
 ---
 
@@ -309,236 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
 
 출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5) · [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJTXdlUm1CaksxcUVBWUJDbzdPSWVzN3JYTGdFVHdweTBiV3MzeUI0T0VTVHdnNFpILVZvYktaZ2ZBTFRla09DajgzaHJpdHhFVkRSVGFB?oc=5)
-
----
-
-### [제논 파머슈티컬, 우울증 3상 임상 탑라인 성공…주요 평가변수 충족](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [데이터투자](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
-
----
-
-### [FDA, Neuronetics의 NeuroStar 가속형 우울증 치료 허가 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlWmdwSUZxc0lhZHdEcjQ1TW00cWhRYmtjWUZhWjVHQndHWE1wNk5kQkthdE9QdmtnOU8xZHhDQ1I2WTNQeHRMaTRRdkJzNXg4b1htN3JNUENHcFR6dUkyM09QU0JpaXdwR09iVkNiTWU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlWmdwSUZxc0lhZHdEcjQ1TW00cWhRYmtjWUZhWjVHQndHWE1wNk5kQkthdE9QdmtnOU8xZHhDQ1I2WTNQeHRMaTRRdkJzNXg4b1htN3JNUENHcFR6dUkyM09QU0JpaXdwR09iVkNiTWU?oc=5)
-
----
-
-### [Xenon, 우울증 치료제 3상 임상시험 긍정적 결과에 주가 20% 급등 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNHkyVE5FVU1MM0MwWFJYOVNfUmhkVHdhLXNCdlpEQU1mWW5oOXg2LWxSVk85ZFVKNTNlNDVxZk1Gd01Nc3NtZXpUU3lvYzc2M1I0d0lubWJrUTFBNUV4ellCd3JMRS14bHJ5MzZ4eGs?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNHkyVE5FVU1MM0MwWFJYOVNfUmhkVHdhLXNCdlpEQU1mWW5oOXg2LWxSVk85ZFVKNTNlNDVxZk1Gd01Nc3NtZXpUU3lvYzc2M1I0d0lubWJrUTFBNUV4ellCd3JMRS14bHJ5MzZ4eGs?oc=5)
-
----
-
-### [Xenon, azetukalner 우울증 3상 시험서 1차 평가변수 달성 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOG9NT01WaVE3NVZxa3FEMkEwMFdNWjVBUFVzdE9uNEJiRWdnWkFBQWpURmZKSVVxeGcyR1JzdjRIc1phY0JnaTctUnJrcWdTa0lMRF95WGVqSy1ia254QU44SFF4bWc3MVpYQXN5akI?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOG9NT01WaVE3NVZxa3FEMkEwMFdNWjVBUFVzdE9uNEJiRWdnWkFBQWpURmZKSVVxeGcyR1JzdjRIc1phY0JnaTctUnJrcWdTa0lMRF95WGVqSy1ia254QU44SFF4bWc3MVpYQXN5akI?oc=5)
-
----
-
-### [근무 중 중상·우울증 겪다 숨진 합천경찰 순직 인정 추진](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eUUyTVFKQ2F6eTZoVXBTRVA1dlRXZkNmZC1LdEFyUXh2NzVwdFRrTTVBNTNwVGE5b1VlQS1wY2duQ0JFZ05iMm5JRGw0OVhqcWthWWhPOUhnQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [경남신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eUUyTVFKQ2F6eTZoVXBTRVA1dlRXZkNmZC1LdEFyUXh2NzVwdFRrTTVBNTNwVGE5b1VlQS1wY2duQ0JFZ05iMm5JRGw0OVhqcWthWWhPOUhnQQ?oc=5)
-
----
-
-### [직장 생활 멀쩡히 해내지만 주말엔 침대 밖 못 나오는 ‘고기능 우울증’의 실체](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wS1pwVXlXRWEySWZya1VqR0ZrYTVOTHZZNDdDQ2FSV1paSWVuQzdxQ1dtVHdnVGxWUzN4Q1hfdlFQdzNrd2VIWG5sX2c0Zw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [인사이트](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wS1pwVXlXRWEySWZya1VqR0ZrYTVOTHZZNDdDQ2FSV1paSWVuQzdxQ1dtVHdnVGxWUzN4Q1hfdlFQdzNrd2VIWG5sX2c0Zw?oc=5)
-
----
-
-### [우울증·불면증 유전적 소인 높을수록 코로나19 때 보고한 증상 더 많아](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zbFBmWDgtaGN0cFc4MVVkcWs3SHBJTUd4TGEyNVE5RGtnaDRXTlF1OEZlSzVXUm1sbnBiaGotc0pqUUpGc3duei16Y0ZqZGRheDZMdGdNVmhjR2c0b0ZsLTg1SWdHVEx3QzR2LQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zbFBmWDgtaGN0cFc4MVVkcWs3SHBJTUd4TGEyNVE5RGtnaDRXTlF1OEZlSzVXUm1sbnBiaGotc0pqUUpGc3duei16Y0ZqZGRheDZMdGdNVmhjR2c0b0ZsLTg1SWdHVEx3QzR2LQ?oc=5)
-
----
-
-### [해 짧아지면 무기력·폭식… 우울증 113만 명, 2주 넘으면 진료](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BODlHLS1wS0kwYjZZcE03Tnhaem1VeUdqQXdyRWgwV2pkWmxicWZDcktVTjFOdFhldl9zWmY5NTh2ay1rdHl1MkZEaDVBemc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BODlHLS1wS0kwYjZZcE03Tnhaem1VeUdqQXdyRWgwV2pkWmxicWZDcktVTjFOdFhldl9zWmY5NTh2ay1rdHl1MkZEaDVBemc?oc=5)
-
----
-
-### [제이블랙♥마리, 코로나로 3년간 무대 잃었다.."우울증·공황장애 겪어"[동상이몽2][★밤TV]](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [스타뉴스](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
-
----
-
-### [“두 아들, 10년 간격으로 조울증”…아빠가 찾은 공통점](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MREpISGVwa0E5OEFTMXlmdEtJZGhfZGYxRGJILVUwS3otVk9mVXBMNEJZa1pRVnFuSkVLcXk3aUlmdENVT09RUkgyNFF2bWd2Y29ZeGpiamJlb2lzOWpLYWFn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">조울증</span>
-
-<span class="news-basis">연결 근거: “조울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MREpISGVwa0E5OEFTMXlmdEtJZGhfZGYxRGJILVUwS3otVk9mVXBMNEJZa1pRVnFuSkVLcXk3aUlmdENVT09RUkgyNFF2bWd2Y29ZeGpiamJlb2lzOWpLYWFn?oc=5)
-
----
-
-### [﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
-
----
-
-### [옴니씨앤에스, VR 우울장애 디지털 치료기기 과제로 한국전파진흥협회장상 수상](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
-
-2026-12-14 <span class="news-indication-tag">우울장애</span>
-
-<span class="news-basis">연결 근거: “우울장애” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNk9kTVNmSW8tM1FMWUZlYUU3cHRSWmJlUVgyMl9tV0Zsc0FIZWRIR3NPaWJyRlpaM0dES2JwQkZ1SDB0UkNnbzZkN3Q0MzhzcEYwVG1LR1VFMWNTN2NfYW1Dek4?oc=5)
-
----
-
-### [빅파마, 환각제 기반 우울증 치료제 주목](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZnBGWWdkekNKVXJma1BHUUoxV1Bkb0I0QzNWVTIwQm1VbURzczEzZVlBbzB5MlRSTENDcFFTTDJBOFVvTUJDdXNEbnRXUzB3QnFDRk5zeG84QUdJSGl4SjRhVzZRVzNfTmNr?oc=5)
-
-2026-12-13 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZnBGWWdkekNKVXJma1BHUUoxV1Bkb0I0QzNWVTIwQm1VbURzczEzZVlBbzB5MlRSTENDcFFTTDJBOFVvTUJDdXNEbnRXUzB3QnFDRk5zeG84QUdJSGl4SjRhVzZRVzNfTmNr?oc=5)
-
----
-
-### [건선 환자, 동반질환 유형에 따라 주요우울장애 발생 위험 증가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">우울장애</span> <span class="news-indication-tag">건선</span>
-
-<span class="news-basis">연결 근거: “우울장애” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QYzBmanhvcHBsN1RfR1I1R1Z5aklaRlJqQWlKUHk5aFBMMUVCSGVpVnpodWhib0xJYVh5dU90VEtrOTJqS0xQakJzU19WTU9BejdWcHVNaGN3c09ET2UwTk5ldGc5dWszTE44WA?oc=5)
-
----
-
-### [뇌 신경신호 조절 수용체 구조 규명…조현병·우울증 새 치료제 개발 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">조현병</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5); “조현병” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
-
----
-
-### [[아침마다 지혜 #565] 투렛 증후군 연기한 배우, 대사보다 사람을 먼저 배웠다 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GN3lMYngzOUQwVEtJU3FlLUhnN05CT2l6ZXFGcHpNOXYxWjR4US1rSzY0ME95UVV1eTNoZ1VlUF9sUndweVhRZW9DWWVGUUdxU3RIX004c2phenQ5eW1kWWFfakhhSmhLSGpYdXN3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">투렛 증후군</span>
-
-<span class="news-basis">연결 근거: “투렛 증후군” → 예측 적응증 ‘투렛 증후군 (Tourette syndrome)’ (L5)</span>
-
-출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5GN3lMYngzOUQwVEtJU3FlLUhnN05CT2l6ZXFGcHpNOXYxWjR4US1rSzY0ME95UVV1eTNoZ1VlUF9sUndweVhRZW9DWWVGUUdxU3RIX004c2phenQ5eW1kWWFfakhhSmhLSGpYdXN3?oc=5)
-
----
-
-### [뇌파·맥파로 우울증·공황장애 구분한다... AI 분류 정확도 74.9%](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYjlyNmx4dHBFSTdKX1h6QXV0blFqRGtMZ3pIWE9YVlczLUpCTVBHdlRoS1pWMWRtV2NGQ21MYkM2UUhtZHk2eWpWeFF2cERINHRGNW0tR0Z6YzI0OFdIQTdDV0wxSlNj?oc=5)
-
-2026-12-10 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYjlyNmx4dHBFSTdKX1h6QXV0blFqRGtMZ3pIWE9YVlczLUpCTVBHdlRoS1pWMWRtV2NGQ21MYkM2UUhtZHk2eWpWeFF2cERINHRGNW0tR0Z6YzI0OFdIQTdDV0wxSlNj?oc=5)
-
----
-
-### [설문만으론 놓치는 우울증 환자⋯뇌파·맥파 5분 검사 더했더니](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE40QnRhUUUwb3NQUVFCZ2FlS0t0VklyZ1ZRUEI1Tkp2eGVUbnpXdzNDMGMySFVEOTZnZ3M0M1FvVV9hQQ?oc=5)
-
----
-
-### [우울증 치료받는 여성, 임신하기 더 어려울까…난임환자 1만3101명 분석](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ck1FOEtyZ0xtbEtzSWMyb2VZQ054VFVDLVNoUC03R0t1cG16NlRmZHBiVDNSSWZ5T3VsVnVZWlNabGZpUE1iaFc1RVprRlBRUC1kUlFRYm41ay0yT2QtN3hndlQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [용인신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ck1FOEtyZ0xtbEtzSWMyb2VZQ054VFVDLVNoUC03R0t1cG16NlRmZHBiVDNSSWZ5T3VsVnVZWlNabGZpUE1iaFc1RVprRlBRUC1kUlFRYm41ay0yT2QtN3hndlQ?oc=5)
-
----
-
-### [여성 우울증 열쇠 '뇌 혈관세포'…'PDGF-BB' 지표 포착](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdVVlYlRnc1dhMFJVUms2NjVMeHI0bHBDUEYxQXpqX0F0azNxeXlSYUVnYzF6YTVQTTZjM2ZKRjFoNEtYMVRlRDY3RWs0SFFHeVFjMy01d1c3U3RqZVRsUGgtWU1EX1nSAWdBVV95cUxNbXVVZWJUZ3NXYTBSVVJrNjY1THhyNGxwQ1BGMUF6al9BdGszcXl5UmFFZ2MxemE1UE02YzNmSkYxaDRLWDFUZUQ2N0VrNEhRR3lRYzMtNXdXN1N0amVUbFBoLVlNRF9Z?oc=5)
-
-2026-12-09 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [국민기자뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tdVVlYlRnc1dhMFJVUms2NjVMeHI0bHBDUEYxQXpqX0F0azNxeXlSYUVnYzF6YTVQTTZjM2ZKRjFoNEtYMVRlRDY3RWs0SFFHeVFjMy01d1c3U3RqZVRsUGgtWU1EX1nSAWdBVV95cUxNbXVVZWJUZ3NXYTBSVVJrNjY1THhyNGxwQ1BGMUF6al9BdGszcXl5UmFFZ2MxemE1UE02YzNmSkYxaDRLWDFUZUQ2N0VrNEhRR3lRYzMtNXdXN1N0amVUbFBoLVlNRF9Z?oc=5)
-
----
-
-### [생선 많이 먹을수록 우울증 위험 낮아…육류는 종류별 연관성 달라](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TTnF0V3IxVFhjU0pGRnlqdG1WMUpMZWFqSE54Nm03dmIzM2I5YlRxMHVhakgzUkFmQURpdGpBVmlzRm14VWVzZ1N5Y3I2WVRBOWQzM2MxY2l0Qm4taXlERzJFYlFWclZfamJIaw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TTnF0V3IxVFhjU0pGRnlqdG1WMUpMZWFqSE54Nm03dmIzM2I5YlRxMHVhakgzUkFmQURpdGpBVmlzRm14VWVzZ1N5Y3I2WVRBOWQzM2MxY2l0Qm4taXlERzJFYlFWclZfamJIaw?oc=5)
-
----
-
-### [[4th- Infra] 고령자 우울증 사각지대…자살 위험 조기 발견 체계 시급](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pM0pwX2g5NjVia2lQX0JaNnkwQlpjU1Btb3pRMG1DLW1KRUx4VTZNalVRZjJIYVhjVjlEdm1FRkdzQ2dmNThCQnIydTcwWHluZjFRUExYVTFrSWJpYkdSR3poVQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [포쓰저널](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pM0pwX2g5NjVia2lQX0JaNnkwQlpjU1Btb3pRMG1DLW1KRUx4VTZNalVRZjJIYVhjVjlEdm1FRkdzQ2dmNThCQnIydTcwWHluZjFRUExYVTFrSWJpYkdSR3poVQ?oc=5)
-
----
-
-### [이특 "일주일에 6일 촬영→행복하지 않아"…과거 우울증 고백 [MHN:픽]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kc2xrdWFRWmdiN0k0WGFIdm4xNDNzMy1pVFdLdFNYX1NGZGhmNmNLSlJ2V0N0MFl0NWp2ZFkyN09QQ21sa2ZNUU0tREZxcVZoRmNWOFpuVExLUUtlQ2NhbENOYw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
-
-출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kc2xrdWFRWmdiN0k0WGFIdm4xNDNzMy1pVFdLdFNYX1NGZGhmNmNLSlJ2V0N0MFl0NWp2ZFkyN09QQ21sa2ZNUU0tREZxcVZoRmNWOFpuVExLUUtlQ2NhbENOYw?oc=5)
 
 ---
 

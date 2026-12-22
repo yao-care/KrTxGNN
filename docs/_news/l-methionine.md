@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "L-Methionine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/l-methionine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # L-Methionine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="L-Methionine 관련 뉴스는 무엇인가요?">
-<strong>L-Methionine</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 10개입니다.
+<strong>L-Methionine</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/l-methionine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (26건)
+
+### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L5)</span>
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
+
+---
+
+### [대웅제약 이지덤 릴리프 여드름 트러블 패치, 42매, 6개](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBvZ1BDMnlhZ0lSRk92Q3h4aW9BQjI0M2dILXZQY3U1UnIycXUzcERRV2NUUlNhNTN6LTdPQlBYTHY?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L5)</span>
+
+출처: [toss.im](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBvZ1BDMnlhZ0lSRk92Q3h4aW9BQjI0M2dILXZQY3U1UnIycXUzcERRV2NUUlNhNTN6LTdPQlBYTHY?oc=5)
+
+---
+
+### [여드름 손으로 짰다가 흉터가 남았다, 10~15분 온찜질이 먼저인 이유](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RLWJkZ3ZvQWgxZm1ibWV6Q2w5M2pMdzlSOGVNYVRrSk5EWmlwNjZlYi1mVFBqT2daTW5WRmNuc1JaMlBGZkg4OEp2QVg5b0Q2dFlkS0pSUVJDUEp2U3pURWpEQTVPcGM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L5)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RLWJkZ3ZvQWgxZm1ibWV6Q2w5M2pMdzlSOGVNYVRrSk5EWmlwNjZlYi1mVFBqT2daTW5WRmNuc1JaMlBGZkg4OEp2QVg5b0Q2dFlkS0pSUVJDUEp2U3pURWpEQTVPcGM?oc=5)
+
+---
+
+### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZzY2VXlVVlRDdWJRaVl2RE9WSkpEaGZ2d0owNmVVYjJWOUUzOEN3SU1Rdllkb18zM3RmU0VHakVORndTaDhSblQxTkFIOE1acVFCQnBB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L5)</span>
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZzY2VXlVVlRDdWJRaVl2RE9WSkpEaGZ2d0owNmVVYjJWOUUzOEN3SU1Rdllkb18zM3RmU0VHakVORndTaDhSblQxTkFIOE1acVFCQnBB?oc=5)
+
+---
+
+### [한 달째 안 씻은 메이크업 브러시, 여드름보다 무서운 건 '감염'이다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUjcxbWxTOGlzUmljUTktLXB1Vi11eGs0RUdBbmtJNmh2RzRNV1IwZ0pIZnJjcy1vbmJBRjZlSWlkWm1ZelU3TnMzUjhhcEt0Y09MM3hSbGZ0VVBrcmNUWlhyaXZnQkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L5)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUjcxbWxTOGlzUmljUTktLXB1Vi11eGs0RUdBbmtJNmh2RzRNV1IwZ0pIZnJjcy1vbmJBRjZlSWlkWm1ZelU3TnMzUjhhcEt0Y09MM3hSbGZ0VVBrcmNUWlhyaXZnQkE?oc=5)
+
+---
+
+### [[보도참고] 여드름 관련 화장품의 올바른 사용 방법](https://news.google.com/rss/articles/CBMie0FVX3lxTE05Ukowa0VkU0RnNGJCRnM5MTc5QlpiTHhFR2l5bzlOdkFLUk5SQm5ETHh3TDM0cG56OEdXRXY4OUlsZE12enZHbzFZMEZoMXE2dVlqZ2R5QTNVcV9IN2lnYjBicUJSWDYzb0oxbEZHQlJhZ3JXLW9qb3hvaw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTE05Ukowa0VkU0RnNGJCRnM5MTc5QlpiTHhFR2l5bzlOdkFLUk5SQm5ETHh3TDM0cG56OEdXRXY4OUlsZE12enZHbzFZMEZoMXE2dVlqZ2R5QTNVcV9IN2lnYjBicUJSWDYzb0oxbEZHQlJhZ3JXLW9qb3hvaw?oc=5)
+
+---
 
 ### [현대약품 '윈레비' 출시…성인 여성 여드름 활용 모색](https://news.google.com/rss/articles/CBMickFVX3lxTE1kZlR0R21ZOGhJR2RjQlhxamxqTWFGYy1BZXZ6ckNma2NGY1FDeUNVZTJ6TC1xNFh4b1ZQQ29FNXNPSW15Ni04RWljMWp4N3lxTkFOTUZGTHVpX2lXb3BlWTNmUEtLb1Nia2pGcXhmNFI4Zw?oc=5)
 

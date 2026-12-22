@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sennosides 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/sennosides/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Sennosides 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Sennosides 관련 뉴스는 무엇인가요?">
-<strong>Sennosides</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Sennosides</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/sennosides/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (33건)
+## 관련 뉴스 (35건)
+
+### [탈모부터 아토피·건선까지…치료 전 피부 상태 기록 중요한 이유](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+---
 
 ### [24세에 탈모가 시작됐습니다.](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
 
@@ -57,6 +67,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [일간투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWm9tbTVmMVA5cmw3dTltb0ZIcUpoRXFieUdiZDRJa0RyMjZSVzN2eklaZXFnZmJwWnE4X0xBWTBXOU5rY3lBSTR6RllXYldvTmhYWG41V3hEMkc0NW43VVkycVdGZlNlUXE0?oc=5)
+
+---
+
+### [탈모 치료, 얼마나 받아야 효과가 나타날까?｜남성탈모·원형탈모 실제 사례](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">탈모</span> <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
 
 ---
 

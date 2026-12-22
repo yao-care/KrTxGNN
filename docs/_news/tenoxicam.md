@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tenoxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Tenoxicam 관련 뉴스
@@ -42,6 +42,66 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [“하루 걸음 수 1000보 이상 줄었다면… 무릎 골관절염 의심을”](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
+
+---
+
+### [무릎 골관절염 환자 41.6%, 진단 전 하루 걸음 수 1000보 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MQldJOVBLZEl5eF80MDkwajN2RXJQSmFEcmQwb0hJTDFUc1JCV3FsUG1ULWlHeHRYVW1Qd3NJWUlGTWY1czRzSlR2ZXhLYzRwRTVsUzVLMXoteU9mVkJEcXpZU3NVMnpyZmhmbA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [뉴스토피아](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MQldJOVBLZEl5eF80MDkwajN2RXJQSmFEcmQwb0hJTDFUc1JCV3FsUG1ULWlHeHRYVW1Qd3NJWUlGTWY1czRzSlR2ZXhLYzRwRTVsUzVLMXoteU9mVkJEcXpZU3NVMnpyZmhmbA?oc=5)
+
+---
+
+### [탈모부터 아토피·건선까지…치료 전 피부 상태 기록 중요한 이유](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+---
+
+### [하루 걸음 수, 평소보다 1000보 줄었다면…무릎 관절염 신호일수도](https://news.google.com/rss/articles/CBMib0FVX3lxTE90UF96Y3ZLX2JOamxsRjgwSzJ4eDVRc3VyaUlUdUxjMXgxc0pVY2lFeVVWOGN2RzRMbEx1clZ6V1N3S29haWhtTzFKUFhNV2FidjExNjZONGlnLWlEM2VueWFRcWl2VWxaVGlFck1GQdIBZkFVX3lxTE5aNU1Ddzg1QUNVQzkyX1hGWXNHdFVTMzZYTkNIUVAyWVAyYWpXSDJiWnRwU0RNV21vQlQ5ejBGRXB1eklXMWNMaXVKczNBeGtxQXpQeUNXT2hjcEItUXY2NDhqX2tfZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE90UF96Y3ZLX2JOamxsRjgwSzJ4eDVRc3VyaUlUdUxjMXgxc0pVY2lFeVVWOGN2RzRMbEx1clZ6V1N3S29haWhtTzFKUFhNV2FidjExNjZONGlnLWlEM2VueWFRcWl2VWxaVGlFck1GQdIBZkFVX3lxTE5aNU1Ddzg1QUNVQzkyX1hGWXNHdFVTMzZYTkNIUVAyWVAyYWpXSDJiWnRwU0RNV21vQlQ5ejBGRXB1eklXMWNMaXVKczNBeGtxQXpQeUNXT2hjcEItUXY2NDhqX2tfZw?oc=5)
+
+---
+
+### [“관절염 초기 신호”…걸음 수 살펴봐야 하는 이유](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hanVSSFRPcGF4Rm1TY1B4czhNSTZ6cF9JWkg5dE1yMVI1MWIxTGNCeFhiTldwc0JyMDdXNC1zeWRYdzlEVVR2SFkyZXl1cEFJR29fMzN2REYyWl9mbS05WtIBeEFVX3lxTFBIUGVrcmtPZVg2TlN5Uk1ZSE96LVdsWmptMVByZzFEclJHZVpXQWdJd2JNbnVjQUhMUkgtLWlacFJiZmFzMTA5b21fY2w3WllTaHJEaWpDY3lHbllOcjNxcExzeTAzazNlb3VQcW5vc0hDN3NsQ0oxWg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hanVSSFRPcGF4Rm1TY1B4czhNSTZ6cF9JWkg5dE1yMVI1MWIxTGNCeFhiTldwc0JyMDdXNC1zeWRYdzlEVVR2SFkyZXl1cEFJR29fMzN2REYyWl9mbS05WtIBeEFVX3lxTFBIUGVrcmtPZVg2TlN5Uk1ZSE96LVdsWmptMVByZzFEclJHZVpXQWdJd2JNbnVjQUhMUkgtLWlacFJiZmFzMTA5b21fY2w3WllTaHJEaWpDY3lHbllOcjNxcExzeTAzazNlb3VQcW5vc0hDN3NsQ0oxWg?oc=5)
+
+---
+
+### [TG-C도 못 넘은 골관절염 치료제 문턱…K바이오, 후보군 가능성은](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlNTX2JnR2ZVUkY3cU1xcGVUQlZKTzVHUUlIc29oV2c2eVVOUmMwQWRickxuMExLa3cwc01YZGNrcU9rdUdubW9NS0hDZy1kNE51YWpiUG5IckJYUUZxQUVoQ0VmeEt3eEVmVnZOVy1SNGJkUU1GTDJIeVNMMmlTLQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlNTX2JnR2ZVUkY3cU1xcGVUQlZKTzVHUUlIc29oV2c2eVVOUmMwQWRickxuMExLa3cwc01YZGNrcU9rdUdubW9NS0hDZy1kNE51YWpiUG5IckJYUUZxQUVoQ0VmeEt3eEVmVnZOVy1SNGJkUU1GTDJIeVNMMmlTLQ?oc=5)
+
+---
+
 ### [대한류마티스학회, 1월 17일 연수강좌…8일까지 사전등록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV2cxdkYwOGU4N2RHVkVQdXRLMXZOTnRYSk04OFphX3d0dXJFLWt1SUpmZDFIUTdVQlkxRENGZnN5cGFCLS1kQjBZR3NLdnktWVEtazZkbVRNOXRIaUFQT29pR2k?oc=5)
 
 2026-12-19 <span class="news-indication-tag">류마티스</span>
@@ -52,6 +112,46 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [[ET특징주] “골관절염 치료제 추가 3상 준비”… 코오롱, 티슈진에 1000억 쏟는다](https://news.google.com/rss/articles/CBMi-gZBVV95cUxNVTljbk1Vdy1KSGJmbWdMOWhaRjhwZVlWdEg3SG9oLVFzME40OTczbTVOZEc5UGVJSVRWMlNubXpGTzJrLTJrVFI5QzUzc1JYOTIyRkQ0OVdKM1EzNXJ0RFZDQ3Awa0ktVDVYUWIwXzR2dEx6OVVxNE9MQS1heGZOWW15MER5Y2lqb1FQZzdkcWtFU0pCQjdXbVFEdjJfLWNWYS1mOGl2UnJHMEFOeldmaWM4VlRWd1VoVEFURm9vcnVhVU10OVNtVDZMX0lhQUE1MXBmUEFvUFluS1JkakpIc0g5YUdQUmpGeWFUellVbzJDRVFkSVpNazBhVzhXOXpwd3JpRkdRdnpBUDhfY0FHdlBLOUU3Z2dMRGdNSXM3NWV1WUEycWRZNWVlYUYwLTNER0pQTlF3emdPdi1NSUZWRjNrVmRRNmlDTl84VkRZOVNGdm1Fc3Z3TnczQ05PbEhKT2JrcXc5cUh3enlDR3haOWJYZFpfTDNURGt4SWJIcmFMY0NMcWprTHNoTUFrTDBNb19yVEZ5VEdZR05kY1VkUThUZDY5dHFpeDNqLUtPbndVWEJRa3JNMEtZTTV5dXdheUFEVEJuTnMwSE9TUW9IVUdNSi1lczVZSWhhWk03c0s4SXNIbzJkQ2M4RlpTR1NUZG84bmF4OGtrNWJaYzdZTWZYNlFrVWpTZzNZMmtYOU0ybnZVMTR4QVNrUlFTc2VuYnhBV1V4S05Ba3ZPRzFiM1NrSmI0ZVNvYXhhWmRoS2w2U3RTMEIwc3dWMTViQ0hUUlQwOFZVbXMyM3pYRGJjc05JVkNBRHVnSWJIVVp5Vk53dHptWmVMSVlzVVQxcGNoSVZNNVBZT21BYmVGa2RqWG83OWQwbS1MeGpvRlNUTWdwZ19XSFRIbVVYSDBvTll0eGZhZGFXWmhPY3h2NEc5Q09VNXBPalpxempqSUdSejRvdFpxT19HQ0poRzkxbzRRVi03S3VIWGFhdm1jRzhpZmVtWUxnczJzaER2cktrTmx3WThlajFvVU1ib2pwbWMyUURWRVFId05JWDVoU2hvYVVJVXJFTm1NMlJnUThZbkpFRGladXdkU1o2UmtpLUtNNmczSVFIZ01lYThvUVBUdk9SQWJiOTlfeTZoOEhsNkRKZ2oxLXNtNHNhSHhVR1NlNVpjai1rVWdYZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [전자신문](https://news.google.com/rss/articles/CBMi-gZBVV95cUxNVTljbk1Vdy1KSGJmbWdMOWhaRjhwZVlWdEg3SG9oLVFzME40OTczbTVOZEc5UGVJSVRWMlNubXpGTzJrLTJrVFI5QzUzc1JYOTIyRkQ0OVdKM1EzNXJ0RFZDQ3Awa0ktVDVYUWIwXzR2dEx6OVVxNE9MQS1heGZOWW15MER5Y2lqb1FQZzdkcWtFU0pCQjdXbVFEdjJfLWNWYS1mOGl2UnJHMEFOeldmaWM4VlRWd1VoVEFURm9vcnVhVU10OVNtVDZMX0lhQUE1MXBmUEFvUFluS1JkakpIc0g5YUdQUmpGeWFUellVbzJDRVFkSVpNazBhVzhXOXpwd3JpRkdRdnpBUDhfY0FHdlBLOUU3Z2dMRGdNSXM3NWV1WUEycWRZNWVlYUYwLTNER0pQTlF3emdPdi1NSUZWRjNrVmRRNmlDTl84VkRZOVNGdm1Fc3Z3TnczQ05PbEhKT2JrcXc5cUh3enlDR3haOWJYZFpfTDNURGt4SWJIcmFMY0NMcWprTHNoTUFrTDBNb19yVEZ5VEdZR05kY1VkUThUZDY5dHFpeDNqLUtPbndVWEJRa3JNMEtZTTV5dXdheUFEVEJuTnMwSE9TUW9IVUdNSi1lczVZSWhhWk03c0s4SXNIbzJkQ2M4RlpTR1NUZG84bmF4OGtrNWJaYzdZTWZYNlFrVWpTZzNZMmtYOU0ybnZVMTR4QVNrUlFTc2VuYnhBV1V4S05Ba3ZPRzFiM1NrSmI0ZVNvYXhhWmRoS2w2U3RTMEIwc3dWMTViQ0hUUlQwOFZVbXMyM3pYRGJjc05JVkNBRHVnSWJIVVp5Vk53dHptWmVMSVlzVVQxcGNoSVZNNVBZT21BYmVGa2RqWG83OWQwbS1MeGpvRlNUTWdwZ19XSFRIbVVYSDBvTll0eGZhZGFXWmhPY3h2NEc5Q09VNXBPalpxempqSUdSejRvdFpxT19HQ0poRzkxbzRRVi03S3VIWGFhdm1jRzhpZmVtWUxnczJzaER2cktrTmx3WThlajFvVU1ib2pwbWMyUURWRVFId05JWDVoU2hvYVVJVXJFTm1NMlJnUThZbkpFRGladXdkU1o2UmtpLUtNNmczSVFIZ01lYThvUVBUdk9SQWJiOTlfeTZoOEhsNkRKZ2oxLXNtNHNhSHhVR1NlNVpjai1rVWdYZw?oc=5)
+
+---
+
+### [하루 걸음 수 1000보 줄었다면…무릎 관절염 3개월 전부터 경고 신호](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
+
+---
+
+### [“하루 걸음 수 1,000보 줄었다면?”…무릎 관절염 가능성 70% 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
+
+---
+
+### [무릎골관절염 줄기세포 치료, 정부가 안전성·유효성 검증…인하대병원 점검](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aejNUQWxkRGROMW5HYnoyY3dHUFVLSDlWenM1bm1KV0RRc2hjd2c0ajFUelZrRVVEaG9iQUYzOFJMekJ1MmZGU2F5VkJtTlM4SkJ3UnZGclZJRE9lNUhJZFpITHJ1ektxdDd3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aejNUQWxkRGROMW5HYnoyY3dHUFVLSDlWenM1bm1KV0RRc2hjd2c0ajFUelZrRVVEaG9iQUYzOFJMekJ1MmZGU2F5VkJtTlM4SkJ3UnZGclZJRE9lNUhJZFpITHJ1ektxdDd3?oc=5)
+
+---
+
 ### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 
 2026-12-18 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
@@ -59,6 +159,26 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
+
+---
+
+### [연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Qc1RfSFZxY2VPQnVfRjdIU002TEF4ejJWbmotMzlfS3hDTnJTcHFOaWREUjhtUFlqcHdmTGlrVnZBalY4NUlUd215OWxzRVFjZXBZaEwwN0Q5SDkwZktmN3pPVUw5Rkp0NUw1Yg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Qc1RfSFZxY2VPQnVfRjdIU002TEF4ejJWbmotMzlfS3hDTnJTcHFOaWREUjhtUFlqcHdmTGlrVnZBalY4NUlUd215OWxzRVFjZXBZaEwwN0Q5SDkwZktmN3pPVUw5Rkp0NUw1Yg?oc=5)
+
+---
+
+### [무릎골관절염 줄기세포 임상연구 점검..."안전성·유효성 검증"](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZV0F5SDNlVTlKVU0xck9FeWxEUHp1RXU5OFVyUmdneW1DTGc5N0YtbDYtMHg4c3o2cURKaHBrNTZyNlNoLVNMRXRHd2oybEpzM1E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZV0F5SDNlVTlKVU0xck9FeWxEUHp1RXU5OFVyUmdneW1DTGc5N0YtbDYtMHg4c3o2cURKaHBrNTZyNlNoLVNMRXRHd2oybEpzM1E?oc=5)
 
 ---
 
@@ -139,6 +259,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
+
+---
+
+### [탈모 치료, 얼마나 받아야 효과가 나타날까?｜남성탈모·원형탈모 실제 사례](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">탈모</span> <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
 
 ---
 
@@ -409,136 +539,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMnVmZDFQSUt6bnMwOE5hUDZLdmhHWVIyTVVpUHBKemtaY3BUM0wzdGtiV0lHZnZZY3hFNjZ1UGhDTnkxY2VEV0haUQ?oc=5)
-
----
-
-### [‘탈모’ 이윤석, 최산 스타일 가발 쓰고 만족 “나 잘생겼네” - iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hUFJhX2ZPeW9QTUtnVU1rNjJ2SDhoTFYtSnAwdFZxRmZfVTNRZEdITklkMjRLa2NqOHp1OEhDM2ZPcjNFbmFvbmw1STBsYkhtU0dlbw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hUFJhX2ZPeW9QTUtnVU1rNjJ2SDhoTFYtSnAwdFZxRmZfVTNRZEdITklkMjRLa2NqOHp1OEhDM2ZPcjNFbmFvbmw1STBsYkhtU0dlbw?oc=5)
-
----
-
-### ['54세' 이윤석, 탈모 이렇게 심했나 "30대부터 시작"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12bUlHOGdYZG5NNlphUG1pcG91c2VFbzZuMDNNOTR1LXFOdGhqWnFtbWN5S3Q4bk8yN3lBcmdUY2dIRklfTWI5djVyVEQ3bkxZYnkwZFpWaTFfbF9kRFdGX9IBeEFVX3lxTFBtc0dzb180V3E4aGZZNURlUlE5WTlHSnNsUk5tZmNHSG5zRjVCMnVZM011RXB5MW9BTGVZSlRuY1AyZy1XbFVPU3VONEhqTDlJc0dWSVFJcTVINXgtSWhVcHdlMlhQQjdJYWdZUV9rYUhMNkQ2a3VXWg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12bUlHOGdYZG5NNlphUG1pcG91c2VFbzZuMDNNOTR1LXFOdGhqWnFtbWN5S3Q4bk8yN3lBcmdUY2dIRklfTWI5djVyVEQ3bkxZYnkwZFpWaTFfbF9kRFdGX9IBeEFVX3lxTFBtc0dzb180V3E4aGZZNURlUlE5WTlHSnNsUk5tZmNHSG5zRjVCMnVZM011RXB5MW9BTGVZSlRuY1AyZy1XbFVPU3VONEhqTDlJc0dWSVFJcTVINXgtSWhVcHdlMlhQQjdJYWdZUV9rYUhMNkQ2a3VXWg?oc=5)
-
----
-
-### [이윤석, 고작 50대인데···탈모로 어머니까지 울렸다('갓경규')](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tnc9IBpwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tncw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [Chosunbiz](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tnc9IBpwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tncw?oc=5)
-
----
-
-### [이윤석, 가발 벗고 탈모 상태 공개 "어머니도 우셔" (갓경규)](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEVzZZNDhzMHI2NkdGa21YTTZPeXRUVTdSMXB1WU5VZEpIUDNtUDJvUEozYm9jNDh2eDE4cFJPT2FDTnNWandnUUk5c0VESEpRTjRUUTlzR0hyUmtjRlp0MWxqLVVOZUxySXBj?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [티브이데일리](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEVzZZNDhzMHI2NkdGa21YTTZPeXRUVTdSMXB1WU5VZEpIUDNtUDJvUEozYm9jNDh2eDE4cFJPT2FDTnNWandnUUk5c0VESEpRTjRUUTlzR0hyUmtjRlp0MWxqLVVOZUxySXBj?oc=5)
-
----
-
-### [제주해녀 무릎관절염 진행 느리고 수술위험성 낮다!!](https://news.google.com/rss/articles/CBMibEFVX3lxTE96eW5kOWREeWpraGxYbDVaNlM1cXI4MTByTlh1Ny1NZUcwZEliV0FYZGpvR2dMbE5IcWtYOWJLWGdSdXh0enVOeFRPWDBKZ1ZaN1BWMGtNYV9VNURlbTNDNXhhT1dKeGZfdGJRVA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [일간제주](https://news.google.com/rss/articles/CBMibEFVX3lxTE96eW5kOWREeWpraGxYbDVaNlM1cXI4MTByTlh1Ny1NZUcwZEliV0FYZGpvR2dMbE5IcWtYOWJLWGdSdXh0enVOeFRPWDBKZ1ZaN1BWMGtNYV9VNURlbTNDNXhhT1dKeGZfdGJRVA?oc=5)
-
----
-
-### [12월 추워지는 날씨에 심해지는 퇴행성 관절염, 초기 치료 중요 [강영훈 원장 칼럼]](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">퇴행성 관절염</span>
-
-<span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
-
-출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
-
----
-
-### [무릎 관절염, 걸음걸이와 팔 흔들림까지 바꾼다...보행 기능 회복이 중요](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
-
-2026-12-10 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [글로벌경제신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
-
----
-
-### [한올 신약, 난치성 관절염 반응 확인…3상 설계가 고비](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
-
----
-
-### ["추워서 무릎 시큰한 줄 알았는데"…관절염 아닌 '이 질환'일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
-
----
-
-### [무릎 통증에 계단 오르내리기 힘들다면… 골관절염 신호일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">골관절염</span>
-
-<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
-
----
-
-### [[정형외과 수술 바로알기]무릎이 보내는 신호 ‘퇴행성 관절염’ 초기 확인 핵심](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
-2026-12-08 <span class="news-indication-tag">퇴행성 관절염</span>
-
-<span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
----
-
-### [빔젤릭스, 건선성 관절염·강직성 척추염 건강보험 급여 확대](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
-
-2026-12-03 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
-
----
-
-### [두피 깊숙이 약물 전달… 탈모 잡는 ‘전자 빗’](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0daQ3Y3VEpnbFJtZ1U0V2hXRXJtc1JfRTVkeEg5eE1fNWEwczQ3OC1mUkxyRXRiLTVuMFVtUm85dmNPTmpsZDUxTkRLeEo4bUVOSlQ1RTR3Y1B4X0NtMVpMLUdUeEJrakc2NFhTb19XZENsdUtCNTVNS1c2Z2hqaTJkVQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0daQ3Y3VEpnbFJtZ1U0V2hXRXJtc1JfRTVkeEg5eE1fNWEwczQ3OC1mUkxyRXRiLTVuMFVtUm85dmNPTmpsZDUxTkRLeEo4bUVOSlQ1RTR3Y1B4X0NtMVpMLUdUeEJrakc2NFhTb19XZENsdUtCNTVNS1c2Z2hqaTJkVQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Avatrombopag 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Avatrombopag 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Avatrombopag 관련 뉴스는 무엇인가요?">
-<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,51 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (32건)
+
+### [[송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
+
+---
+
+### [만성 B형간염 치료문턱 낮췄다. - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span> <span class="news-indication-tag">B형 간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ISmJ4empBbUQ0RjE4VktHRlNFWmVGZ25kamxMT0RhdWlkRU9iYWw4NWZWNlNhVDZ6ems4anYydXRyT0FkUzRnSTlGRzlDejNvTXQtb1ZFZmZKWGRRSnhCSS0ySTIwRm9vMU10d2RuSEw?oc=5)
+
+---
+
+### [간질환은 왜 뒤늦게 발견될까…조기 진단의 사각지대](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12Z3g5OGQzZGdaUUlCNlR4bElnamdOWXh3dGxFQ25hbHRGcWdHQllDNHY1SF9sOFRfek9URE45SWpQNmt5UjE2SF95dGNKbGVQaWFteGpUMVo3b0tOdFpidEY1QWNHb3M?oc=5)
+
+2026-12-21 <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12Z3g5OGQzZGdaUUlCNlR4bElnamdOWXh3dGxFQ25hbHRGcWdHQllDNHY1SF9sOFRfek9URE45SWpQNmt5UjE2SF95dGNKbGVQaWFteGpUMVo3b0tOdFpidEY1QWNHb3M?oc=5)
+
+---
+
+### [[광학 생검의 시대 ③] 아미디스 AMDX-8050, 루게릭병 임상 2상 진입 예고하며 신약 개발 판도 바꾼다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
+
+2026-12-20 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
+
+---
 
 ### [B형간염 치료 대상 ‘확대’…동아ST 타프리아정 주목](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRUFJd3FLcXNETzBCVFhwUG16QjZRLUFGNWhwMWhnc1l2b0ZFY01SY2dpR1lGVk9qejB1aEtkbk5UbGJNZXJKbkRGRHpqY29kak5UN3NTV0JjdGdTRngwM0FNYw?oc=5)
 
-2026-12-18 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
+2026-12-18 <span class="news-indication-tag">B형간염</span>
 
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
@@ -70,6 +110,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWnZ1cG16V01tQWNvQ2dhSUZ3WUFCLVJoUS1rdS1UVmVHeEdwT3lJbzFuMVVFUXdWdDlWVE5scnhCNGlMcW5wOTZhV2RyVzktUTRyVi05RmZpYk5JMzE0a1ZvZGk0cWM?oc=5)
+
+---
+
+### [[보도참고] 식약처, 근위축성 측삭경화증 치료 희귀의약품 허가](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">근위축성 측삭경화증</span>
+
+<span class="news-basis">연결 근거: “근위축성 측삭경화증” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5YXdIYV8zTUFqR2FPRVZSbXl0dFozVGZTckdkUHY3Nm1JT04yMnhtQ3FYX0FSYXFLZERjWndIaFNHUDl3ZXluVS1SZXl4X2U3MWxRaXZXalAzQm05MmZUczJNNDE2S3ZTaE1vd3FEVF85a3M2QmV4QTZ1VQ?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "공포증 (phobic disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 3개."
+description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 3개."
 permalink: /news/phobic-disorder/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="공포증 (phobic disorder) 관련 뉴스는 무엇인가요?">
-<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 3개입니다.
+<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (12건)
+
+### [14세 청소년, 광공포증·금단 증상으로 흡연 애원](https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xOEVJTUVSa3BKcHVXR2RPUlluMUZfUWFJcW1JRGdqYkVxbF9NM1RpOXJrQlp4cEJqQzFqNlpnUmF4a3dfYXJFVw?oc=5)
+
+2026-12-20
+
+출처: [씬짜오베트남](https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xOEVJTUVSa3BKcHVXR2RPUlluMUZfUWFJcW1JRGdqYkVxbF9NM1RpOXJrQlp4cEJqQzFqNlpnUmF4a3dfYXJFVw?oc=5)
+
+---
+
+### [“낯익은 얼굴만 수두룩” 리치→송도현 올하트, 박지후 무대공포증 재등장(미트4)](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQ01zWk9BaEZzblM4YkQyNjRRVGljcDZlVExoWXpOTFhHZkhHQ19vSXBZQy1fMHE4Y1JORHZtQzZUNjJ2Nm5QX05zb0kwZlBTc29lNUNpV2sxdngzVmY5UFFTbVRVLTRu?oc=5)
+
+2026-12-17
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQ01zWk9BaEZzblM4YkQyNjRRVGljcDZlVExoWXpOTFhHZkhHQ19vSXBZQy1fMHE4Y1JORHZtQzZUNjJ2Nm5QX05zb0kwZlBTc29lNUNpV2sxdngzVmY5UFFTbVRVLTRu?oc=5)
+
+---
+
+### [‘파이널 테이블’ 안효섭, 홍화연 요리 공포증 치유 돕는다](https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYlZINXU1VUIwaEt4bVFaR3VLZFkxTVFISzRTTWVCdWduN3daMk1vWDdHYk84MUFoUUw2V2R3UWdCZlpHLVBOZXg2QWczbVNidHR4Y3NMWDlVazhLdHdITDBmWmVrdTZCZ0E?oc=5)
+
+2026-12-17
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYlZINXU1VUIwaEt4bVFaR3VLZFkxTVFISzRTTWVCdWduN3daMk1vWDdHYk84MUFoUUw2V2R3UWdCZlpHLVBOZXg2QWczbVNidHR4Y3NMWDlVazhLdHdITDBmWmVrdTZCZ0E?oc=5)
+
+---
 
 ### [자폐 아동 40%가 겪는 ‘특정공포증’…3세부터 뇌 구조 차이 나타나](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KMHhvVEFNNi1ESExYY3pSSmRINnhhZXRxZmdCemhUZnJ2eEZFd2RZVW5GOFNwMWt6XzNma2lKM0hTYzN4WG84Vl9qWmRTTFhrLVZ1LUN6N1lza3IwRFRKU3I2MVpsbzFPMHk3dQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetylcysteine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Acetylcysteine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Acetylcysteine 관련 뉴스는 무엇인가요?">
-<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (36건)
+## 관련 뉴스 (37건)
+
+### [안경과 렌즈 너머의 진짜 눈 건강 - 안구건조증에서 황반변성까지, 최신 현대과학적 논문으로 살펴본 본초학의 근거와 한계에 대해서](https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOGlxNml1X2lYQTQ0dGRtbHRWaFFzVDdrSWJTWDBVQnRoUC02ZW1vdjE5RzNsRTJjb2Q5b3JHQjhENjd0SGVwVmJWWEduWEpvLTJ6cFlrRGplN3ZzRTdHV3NtRXZVeVBPX1ozUA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">안구건조증</span>
+
+<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
+
+출처: [베이비뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOGlxNml1X2lYQTQ0dGRtbHRWaFFzVDdrSWJTWDBVQnRoUC02ZW1vdjE5RzNsRTJjb2Q5b3JHQjhENjd0SGVwVmJWWEduWEpvLTJ6cFlrRGplN3ZzRTdHV3NtRXZVeVBPX1ozUA?oc=5)
+
+---
 
 ### [난방·스마트폰에 마르는 눈… 안구건조증 줄이는 인공눈물·생활 수칙](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CYTVSa2llRDlSb3MyNGJETlVvb1lBZDFnV0EwNkhWNjF1NFF1dm9pTUVjLTlsa2ZfaFBYcUI2Yjh0T1hMeUMtN201eXdfY0U?oc=5)
 
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “혈전증” → 예측 적응증 ‘혈전성 질환 (thrombotic disease)’ (L2)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0w0SGNMUnMtSGE1R0doWHEycmxib0hNR1g3WFFRazZyY01YZnpPMi1LTmN4R3MzQVVmZGE2WVk5aTBSS2ZzZk9yLTdJb2tzWWo0dHNiMXliUk52bmZXVkpialN2cDFDM1dUUGFtNE13Zmx0Tm9XOTVUUF9hSElwS3pRam9Md1VSNnlBZ3lmcl9vQ2JRUGRsOV83ejFhVU9LZXc?oc=5)
+
+---
+
+### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">안구건조증</span>
+
+<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
+
+출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
 
 ---
 
@@ -121,16 +141,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
-
----
-
-### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">안구건조증</span>
-
-<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
-
-출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
 
 ---
 

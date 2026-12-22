@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Olanzapine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Olanzapine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Olanzapine 관련 뉴스는 무엇인가요?">
-<strong>Olanzapine</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Olanzapine</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (8건)
+
+### [‘키토 식단’이 ‘조현병 치료’에 끼치는 영향… “의외의 결과”](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
+
+---
+
+### [조현병 위험 큰 사람들이 보인 특징… “두서없이 말하고, 문장 단순”](https://news.google.com/rss/articles/CBMif0FVX3lxTE14ODRxRXl5YzdhNkZtX0FhOW5ubXV5cXNzX0dTYk9Wd2JVR1ZSakRUeDktNzNFR1VBSnFhZzhZQUJzd0VaSWNsU3B2X0tiVjVicGJzRWZjN3d2VTMxS3FmRzB2ZTBTV0x1T0VHWjhJVWRRU0NvN1E5LVppNWxkeWs?oc=5)
+
+2026-12-20 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE14ODRxRXl5YzdhNkZtX0FhOW5ubXV5cXNzX0dTYk9Wd2JVR1ZSakRUeDktNzNFR1VBSnFhZzhZQUJzd0VaSWNsU3B2X0tiVjVicGJzRWZjN3d2VTMxS3FmRzB2ZTBTV0x1T0VHWjhJVWRRU0NvN1E5LVppNWxkeWs?oc=5)
+
+---
 
 ### [“양극성장애·조현 증상 악화”→’향년 29세’ 추락사 비보…故 진데님, 벌써 1년 [RE:멤버]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRjhkMTc4RXI1V256MkhlNi1QSDREdDB2ZnlYZk5JUnpvM1F2LURrX1FuazFUN2NCcmYxWnZQcThfek5aMjdPVTlBb3RHSWJQd0FJSDRGUVBGU0swYUc1d0gxVdIBaEFVX3lxTE5fTXdwN2dqc28zMHlhbGhVaW5Pb0lIcFYwVXNuVUdfbGlWQVRGUUlKWnlyS3hkYkpxVE5IaWpkM3lkY1p1SUdBQmNCc0trQWFZb2ttM2hROTY0N2xYdmwxZWxmS3hSTXF3?oc=5)
 

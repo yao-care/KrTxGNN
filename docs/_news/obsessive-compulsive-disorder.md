@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "강박증 (obsessive-compulsive disorder) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 6개."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # 강박증 (obsessive-compulsive disorder) 관련 뉴스
@@ -68,7 +68,7 @@ last_modified_at: 2026-12-19
 
 ### [약을 먹어도 그대로인 것 같다면? | 강박증 치료를 시작한 뒤에 ①](https://news.google.com/rss/articles/CBMic0FVX3lxTE9SWERBdzJ1SEZFeWZXQm1UbF9oLXdIWnhlU0tZV0ZfeDR4S2RHcTVjOUNGdTNwTXFDQ3h0bXJKa1Y5VnJNOHA5dGxRUkxrVGpSSnVVdFc5cEk5RjFfdUw4dVJjekFXS0UxcmpfeG9FZlpoWms?oc=5)
 
-2026-12-12
+2026-12-15
 
 출처: [정신의학신문](https://news.google.com/rss/articles/CBMic0FVX3lxTE9SWERBdzJ1SEZFeWZXQm1UbF9oLXdIWnhlU0tZV0ZfeDR4S2RHcTVjOUNGdTNwTXFDQ3h0bXJKa1Y5VnJNOHA5dGxRUkxrVGpSSnVVdFc5cEk5RjFfdUw4dVJjekFXS0UxcmpfeG9FZlpoWms?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 5개."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 심혈관질환 (heart disease) 관련 뉴스
@@ -35,6 +35,70 @@ last_modified_at: 2026-12-20
 
 ## 관련 뉴스 (50건)
 
+### [비아트리스 코리아, AI 기반 심혈관질환 관리 포럼 후원](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81ZEs2UDdUemNTTHFvQl9DMUw3b1hEeWlZUEU4WG9ocnNpb2Vsa0p6S2dXRHZXUjhpakRiV2g2eklpQzVxXzdKZEdmWWhoZTdxdG9OOA?oc=5)
+
+2026-12-22
+
+출처: [이투데이](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81ZEs2UDdUemNTTHFvQl9DMUw3b1hEeWlZUEU4WG9ocnNpb2Vsa0p6S2dXRHZXUjhpakRiV2g2eklpQzVxXzdKZEdmWWhoZTdxdG9OOA?oc=5)
+
+---
+
+### [비아트리스 코리아, 심혈관질환 관리서 AI 활용 가능성 모색 포럼 후원](https://news.google.com/rss/articles/CBMibkFVX3lxTE5vNEpIYXdRd3gxSVp2X1FkVE5xSmlyZXVzN2RpZHJlc2xwVnZmMDJXY0NMalpTb3hCWEhZdG5zTHhUYWRFRkFtVnUxaWRmeEhWY2lxM3V1Uy1GbjBDcGZVYmJ5S3FjMERqZFdGWDNB?oc=5)
+
+2026-12-22
+
+출처: [데일리메디팜](https://news.google.com/rss/articles/CBMibkFVX3lxTE5vNEpIYXdRd3gxSVp2X1FkVE5xSmlyZXVzN2RpZHJlc2xwVnZmMDJXY0NMalpTb3hCWEhZdG5zTHhUYWRFRkFtVnUxaWRmeEhWY2lxM3V1Uy1GbjBDcGZVYmJ5S3FjMERqZFdGWDNB?oc=5)
+
+---
+
+### [[이엠디] 비아트리스 코리아, 심혈관질환 관리에서의 AI 활용 가능성 모색 위한 포럼 후원 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UbTdfb0gzUDN2anZDUWdiVTN1SnNoMk04R2FiMWcyTjM1cHVyWERLNU9XckFVZk5hWG9VbGVXb0E2SXgxUnFWMnZ2LWdtWUdjUExfV2hXbU1FU0NsTFE?oc=5)
+
+2026-12-22
+
+출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UbTdfb0gzUDN2anZDUWdiVTN1SnNoMk04R2FiMWcyTjM1cHVyWERLNU9XckFVZk5hWG9VbGVXb0E2SXgxUnFWMnZ2LWdtWUdjUExfV2hXbU1FU0NsTFE?oc=5)
+
+---
+
+### [비아트리스 코리아, 심혈관질환 AI 포럼 후원…예측·장기 관리 논의](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VV1FBRk1EMWNVWjdTZ2h1aEdxcGgxV25Oak1Xb3JVRDhEeWUxX3RCa0FIUklBQ056Ymk2NjFaR0xvZkVEWlJDcmVONnptbjBBcV9yZ3JBVEJtLUUwQkFqVFJzUF8?oc=5)
+
+2026-12-22
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VV1FBRk1EMWNVWjdTZ2h1aEdxcGgxV25Oak1Xb3JVRDhEeWUxX3RCa0FIUklBQ056Ymk2NjFaR0xvZkVEWlJDcmVONnptbjBBcV9yZ3JBVEJtLUUwQkFqVFJzUF8?oc=5)
+
+---
+
+### [알보젠-비아트리스, 심혈관질환 치료제 바세파 국내 공급 '맞손'](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jSjVCRGw4MTVld3ByWlN1MjI3cEJDUFJjRThRX0VSZ1diUWFzbHRXNGNtX3lIT1BRYTNLTVZ2bk5hX3U2dTllNGwyRUt5eTZDYVdIRkJLemVlOU9SZ3FRbmxEbThRbkhMVVgzRmNGWkTSAXRBVV95cUxNTTExQ0hHeWVNU3ZaLWFiVmNBaGkwMVJleVpZNnZYVnBqdE9sdTdQeXlRMS1mSWh5R205M1JMeDRna1hWUy1JY1F1VjJkdU11MmFaRjZBLVNYRzFKTkhPSzdJRXZ5Y1NhUmE1NUhiWnFXZzh2SQ?oc=5)
+
+2026-12-21
+
+출처: [청년의사](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jSjVCRGw4MTVld3ByWlN1MjI3cEJDUFJjRThRX0VSZ1diUWFzbHRXNGNtX3lIT1BRYTNLTVZ2bk5hX3U2dTllNGwyRUt5eTZDYVdIRkJLemVlOU9SZ3FRbmxEbThRbkhMVVgzRmNGWkTSAXRBVV95cUxNTTExQ0hHeWVNU3ZaLWFiVmNBaGkwMVJleVpZNnZYVnBqdE9sdTdQeXlRMS1mSWh5R205M1JMeDRna1hWUy1JY1F1VjJkdU11MmFaRjZBLVNYRzFKTkhPSzdJRXZ5Y1NhUmE1NUhiWnFXZzh2SQ?oc=5)
+
+---
+
+### [심혈관질환 위험 줄여주는 "SGLT2 억제제"](https://news.google.com/rss/articles/CBMiREFVX3lxTFBTT3FZX0FSUEp0RDBYUzFTQzNseV9Mc0RkY3o5WEZUVUQ1ekRIRk5SUmw5WW1EcEYzXzBtWElla3p3UXJl?oc=5)
+
+2026-12-21
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBTT3FZX0FSUEp0RDBYUzFTQzNseV9Mc0RkY3o5WEZUVUQ1ekRIRk5SUmw5WW1EcEYzXzBtWElla3p3UXJl?oc=5)
+
+---
+
+### ["발기부전, 심장병의 전조일 수 있다"…혈관 기능 저하와 연관](https://news.google.com/rss/articles/CBMieEFVX3lxTE1VS1g4bk1JV3JjSl9hWE0wcmp1ZGtoUzJUenVUX3JZN1B4WXhpVzRPVUtzMTMwMnlNMy11QTVneU0tNnFOZTgyVmFCVlQzWjBwVGRfa0ZiWklVNXh6VlBIM2IzMjZkaE90UWJKMkI4VmloR1Z2Q0tQYw?oc=5)
+
+2026-12-21
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE1VS1g4bk1JV3JjSl9hWE0wcmp1ZGtoUzJUenVUX3JZN1B4WXhpVzRPVUtzMTMwMnlNMy11QTVneU0tNnFOZTgyVmFCVlQzWjBwVGRfa0ZiWklVNXh6VlBIM2IzMjZkaE90UWJKMkI4VmloR1Z2Q0tQYw?oc=5)
+
+---
+
+### [잠 잘 잤는데 하품 쏟아진다? 뇌졸중·심장병 경고하는 병적 하품?!!](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95b0daRHpzZmhnMzdIZlQ4djhhRmxuNFhRVnh6anJMVXR5YUVhdmhPLVROSThscWVXTG95TWg4WVhGVWJwckVVTmkwMnBXZU0?oc=5)
+
+2026-12-20
+
+출처: [뉴스N연합](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95b0daRHpzZmhnMzdIZlQ4djhhRmxuNFhRVnh6anJMVXR5YUVhdmhPLVROSThscWVXTG95TWg4WVhGVWJwckVVTmkwMnBXZU0?oc=5)
+
+---
+
 ### [술 마실 때 심장 핑계 그만..."전자담배도 금연 권고"](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
 
 2026-12-19
@@ -43,11 +107,11 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [‘심장에 좋다’며 술 마실 필요 없다…美 심장학계 새 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+### ["달걀프라이 만들 때 '이 한 방울' 올려 보세요"… 담백하면서도 건강하게 먹는 방법입니다](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2o3R1lsbkREYW9qRFg0S3lxUDdKSEpZeFBYNWZGZ1EyX2lyclM4R1N4WWZRWUxCS1labl9ObWNPdDdEdkZ2WDlOOEI0YW5TX1Rwcl80aUpXZkVKNFdQXzNxQjBkY3RLVUJ4dFAtMNIBc0FVX3lxTE15TmU5aDRVTmNuNnBGYTlwRGpId2ZTcjF5b2x3SkVqVFBQVWpwQ09GeXdsSDdFbzhzc3B3MDJJbVJUdmVQeDY2YldkSEVxdzNTNXdJd0RZOGFNSEpySlk1eVFSejZucXFQOUdER3hVMW00V28?oc=5)
 
 2026-12-19
 
-출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlpNNlVUazJTQ1hkeDFFWjN3NllSNGV2dmpXd1dGLV90OXExc0o2aGwtYWdBcmJWeVB3OXAyMHV3d3ZZNHJZUXBqU1hPZVdyeGs3eWZOa0tKdU96Rmx1WG9zdU1sRHFRUkFZ?oc=5)
+출처: [아던트뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2o3R1lsbkREYW9qRFg0S3lxUDdKSEpZeFBYNWZGZ1EyX2lyclM4R1N4WWZRWUxCS1labl9ObWNPdDdEdkZ2WDlOOEI0YW5TX1Rwcl80aUpXZkVKNFdQXzNxQjBkY3RLVUJ4dFAtMNIBc0FVX3lxTE15TmU5aDRVTmNuNnBGYTlwRGpId2ZTcjF5b2x3SkVqVFBQVWpwQ09GeXdsSDdFbzhzc3B3MDJJbVJUdmVQeDY2YldkSEVxdzNTNXdJd0RZOGFNSEpySlk1eVFSejZucXFQOUdER3hVMW00V28?oc=5)
 
 ---
 
@@ -80,6 +144,14 @@ last_modified_at: 2026-12-20
 2026-12-18
 
 출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBlaXNrVUdyUWlWUG14a3BmcVlSUkREd2w4QXRleGRoNHM5b2EwWUJRaC1fc2s4RGxrblVXal93Z0haMms?oc=5)
+
+---
+
+### [창원파티마병원, 심혈관질환 치료 역량 강화](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLNFJGZ2ZHSmhfYmMtZG5kUFRYZ0FTNTU5VGRNektORjhVd0R6bk4zWjFHVWpWckVvbTdraG5MbkRQNlRuSGZ2MU9Ub1A3SHZKeTJMSWFxcXRrRzhxVWlzVkQ2OA?oc=5)
+
+2026-12-18
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLNFJGZ2ZHSmhfYmMtZG5kUFRYZ0FTNTU5VGRNektORjhVd0R6bk4zWjFHVWpWckVvbTdraG5MbkRQNlRuSGZ2MU9Ub1A3SHZKeTJMSWFxcXRrRzhxVWlzVkQ2OA?oc=5)
 
 ---
 
@@ -360,78 +432,6 @@ last_modified_at: 2026-12-20
 2026-12-02
 
 출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84YUhBRzhHckIyUGhPcDBEeG5JV3hYSXUwOFN4ZDEtWTZlVFVxZzhDTjNDY2NFOWRGcGJYWHY0d0JpSzA?oc=5)
-
----
-
-### [‘Partners’ Day’ 성료… 글로벌 VIP와 함께 심장병 어린이 후원, 두윈그룹](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92RTdyNUIydklpR1BmYURQQ0MwaG02UkpZZ1UtM0NENmlaZ3BFTFZ6SERmWGw5SGd6clRhLUtrUFIzZnI0ZlpkTTI5ZnVBUGtVeVFn?oc=5)
-
-2026-12-02
-
-출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92RTdyNUIydklpR1BmYURQQ0MwaG02UkpZZ1UtM0NENmlaZ3BFTFZ6SERmWGw5SGd6clRhLUtrUFIzZnI0ZlpkTTI5ZnVBUGtVeVFn?oc=5)
-
----
-
-### [필리핀 심장병 어린이들에게 희망 전해… 두윈그룹, 국제 자선 골프대회 성료](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnYWkzSklRQWhDZ2wzVEtOU1htSk1Lb3pRUExvQWNfLVV3a2p2Z2tsa203WHZhQWNacEFBODFDR1hXNTR3SGU3dU9EMi1OcmtTcDVj?oc=5)
-
-2026-12-02
-
-출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnYWkzSklRQWhDZ2wzVEtOU1htSk1Lb3pRUExvQWNfLVV3a2p2Z2tsa203WHZhQWNacEFBODFDR1hXNTR3SGU3dU9EMi1OcmtTcDVj?oc=5)
-
----
-
-### [두윈그룹, 스포츠 통한 기업 사회공헌 실천… 필리핀 심장병 어린이 치료비 후원](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WMkowV2wwYzdFSGhiekxSTUVHOHJvTnFrS0pLMlQ4UkF6SU01NHZZeVRBUVRsanZhZG5Zcm1sbWdzX3BNMVVrVTlwakw?oc=5)
-
-2026-12-02
-
-출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WMkowV2wwYzdFSGhiekxSTUVHOHJvTnFrS0pLMlQ4UkF6SU01NHZZeVRBUVRsanZhZG5Zcm1sbWdzX3BNMVVrVTlwakw?oc=5)
-
----
-
-### [인천시, 몽골 심장병 환아 4명 수술 마쳐…아시아권 의료지원 이어가](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FTV9wWU0xNy1NemVOZDNaQnVVTEJjSnpmTTljNW9XNEFtOVJ0YmNxTG15Q2ItcXlwQmpKdDZOT2RVYk9jVkdSYWZlelB0eDZkSGd6MmprdFhCejJLc1paWDY4SGk1TmZVSGc?oc=5)
-
-2026-12-02
-
-출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FTV9wWU0xNy1NemVOZDNaQnVVTEJjSnpmTTljNW9XNEFtOVJ0YmNxTG15Q2ItcXlwQmpKdDZOT2RVYk9jVkdSYWZlelB0eDZkSGd6MmprdFhCejJLc1paWDY4SGk1TmZVSGc?oc=5)
-
----
-
-### [선천성심장병 환우회 행사 - 서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQTk5RTVTa1JKd01pcWlDNXU2UnB2X0JZX05LUUxPaGpUNTFoVnNKM2hOaUUxcmNjWkRESGE1cHJKLXJwcUNJcEJfM3lJS0wwblhUNEFibFBHVlpickVDaU5OMHFsaDA?oc=5)
-
-2026-12-02
-
-출처: [서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQTk5RTVTa1JKd01pcWlDNXU2UnB2X0JZX05LUUxPaGpUNTFoVnNKM2hOaUUxcmNjWkRESGE1cHJKLXJwcUNJcEJfM3lJS0wwblhUNEFibFBHVlpickVDaU5OMHFsaDA?oc=5)
-
----
-
-### [하루에 100g만 더 먹어도 심혈관질환 위험 쑥 오르는 ‘초가공식품’](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZ0t1WTZheERTSm1TWnVoMEtzN2wwWUxYRTRHQWZqSm1xR0FvMTVhblZ5UW1pSUZqSzhpZndhRms2RlliREU4V3NhR3RXaGszUWZfSV9vZWE1aHRGZGQ0cmNaaEJ3US1zZEN6bWRTcmg3QWktdkl5WXpTcHFkS1k?oc=5)
-
-2026-12-02
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZ0t1WTZheERTSm1TWnVoMEtzN2wwWUxYRTRHQWZqSm1xR0FvMTVhblZ5UW1pSUZqSzhpZndhRms2RlliREU4V3NhR3RXaGszUWZfSV9vZWE1aHRGZGQ0cmNaaEJ3US1zZEN6bWRTcmg3QWktdkl5WXpTcHFkS1k?oc=5)
-
----
-
-### [“30분 더 잘까, 움직일까?”… 사망 위험 낮추는 선택은](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVlVtUWF5eXVtLVExV3JwZ3NRZlVvV2dLSkhITFhwTVRPajlURndOV1Z5OVJyMDNvNGE0QnJWRVBxMnBUbFRrUS1BOWsyekxsQ2pUNHgyZ0FvUWY3V2VtVDVHMkxodFRoQmc?oc=5)
-
-2026-12-02
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVlVtUWF5eXVtLVExV3JwZ3NRZlVvV2dLSkhITFhwTVRPajlURndOV1Z5OVJyMDNvNGE0QnJWRVBxMnBUbFRrUS1BOWsyekxsQ2pUNHgyZ0FvUWY3V2VtVDVHMkxodFRoQmc?oc=5)
-
----
-
-### [“심근경색부터 부정맥까지”… 서울 동부권 심장질환 치료 인프라 강화](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
-2026-12-02
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
----
-
-### [명지병원, 고난도 심혈관질환 치료 경험 공유...지역 의료협력 강화](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYkcyX3VmWWFIVmR6bWE4RlV2aXBqWkY0WGJoNnh0SXJTbzRZcEw1d2p5WWRHVjBTSE5nS3lVVHkyX25Oak1xV0dzV3pLbjRCbFpZanRlWjFLVEFQVVhKZ2FPUl8zZTA4anc?oc=5)
-
-2026-12-02
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYkcyX3VmWWFIVmR6bWE4RlV2aXBqWkY0WGJoNnh0SXJTbzRZcEw1d2p5WWRHVjBTSE5nS3lVVHkyX25Oak1xV0dzV3pLbjRCbFpZanRlWjFLVEFQVVhKZ2FPUl8zZTA4anc?oc=5)
 
 ---
 

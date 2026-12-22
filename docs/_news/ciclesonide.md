@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ciclesonide 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Ciclesonide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Ciclesonide 관련 뉴스는 무엇인가요?">
-<strong>Ciclesonide</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Ciclesonide</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (29건)
+
+### [보손바이오사이언스, 재조합 단백질 기반 신약 개발 역량 강화… 아토피피부염 치료제 개발 본격화](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ1d3SEd0Z2swcXZLeU1rT2JZaXNoZF9rNUxMb3B3Und0SlllR2F6TEFBM3BlZ2djeVQ2N3ZKeFdIbEM1a0pBbUk1STZOa2ZsU1UyUE9IN1ExYnZ3a3pyNTNHdWpLaWVlSUJ6UA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">아토피피부염</span>
+
+<span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
+
+출처: [바이오타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ1d3SEd0Z2swcXZLeU1rT2JZaXNoZF9rNUxMb3B3Und0SlllR2F6TEFBM3BlZ2djeVQ2N3ZKeFdIbEM1a0pBbUk1STZOa2ZsU1UyUE9IN1ExYnZ3a3pyNTNHdWpLaWVlSUJ6UA?oc=5)
+
+---
 
 ### [[스타트업 모닝커피 1461회] 이노아울, 아토피피부염 진료를 위한 피부 전사체 분석](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrRDV6XzJKTGNUM3g0MXNyOW1PWE5BeUZ5dmlwd3JGT19DdG82LW1iZmpacDlSVTZ6RDZ5R2VLUmdmclZCVVR1cA?oc=5)
 

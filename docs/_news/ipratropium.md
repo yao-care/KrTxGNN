@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ipratropium 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # Ipratropium 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Ipratropium 관련 뉴스는 무엇인가요?">
-<strong>Ipratropium</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ipratropium</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,44 @@ last_modified_at: 2026-12-10
 <li>유두결막염 (papillary conjunctivitis)</li>
 <li>Rienhoff syndrome</li>
 <li>tracheal disease</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 아나필락시스</span></li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (7건)
+
+### [겨울 비염, 찬 공기에 콧물/재채기 터질 때 관리법](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRmhUdnJqMmt4c0pyTzNiWGY2YWpYMEdHTmZqWmE1NExBd2RZWnJPSVRBMDBMdXpuTlZlSmJJeXc5WUFQeHVFZXNFODZUc2c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [CCBS뉴스](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRmhUdnJqMmt4c0pyTzNiWGY2YWpYMEdHTmZqWmE1NExBd2RZWnJPSVRBMDBMdXpuTlZlSmJJeXc5WUFQeHVFZXNFODZUc2c?oc=5)
+
+---
+
+### [91세 남성이 벌에 쏘여 아나필락시스 쇼크를 일으켰다.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01eFJrVzZ3M0hLTkRfaVlfU242ckJLQzF2Uy13SlJIRkk0Y05NLU41NjVBV1A0QjFQM0R2TTdGNHkzRUxCbEtUVG5RU1RyaktrZTlPNjJYMjJHRXFrNm5yN1EzSWotNVFKLUpnSVVvdjZDWm1kZTdIZV8wSUxQNjQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">아나필락시스</span>
+
+<span class="news-basis">연결 근거: “아나필락시스” → 예측 적응증 ‘anaphylaxis’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE01eFJrVzZ3M0hLTkRfaVlfU242ckJLQzF2Uy13SlJIRkk0Y05NLU41NjVBV1A0QjFQM0R2TTdGNHkzRUxCbEtUVG5RU1RyaktrZTlPNjJYMjJHRXFrNm5yN1EzSWotNVFKLUpnSVVvdjZDWm1kZTdIZV8wSUxQNjQ?oc=5)
+
+---
+
+### [한 노인이 벌에 쏘인 후 심각한 아나필락시스 쇼크를 일으켰습니다.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1EbC1HVkhVdFBkb2VOZEthNHpEaUd4cm1UdU1KT3RMbS00VmEyZ2cwY0lTRmFRbVFsZFNxWnJHclJuTjNwY19SMFY4cVpTa1ZSamRvdVIxLU5tMDlNNkJoeG5EdFNNMW9icjh3N2swcHJFRDA2UTBv?oc=5)
+
+2026-12-15 <span class="news-indication-tag">아나필락시스</span>
+
+<span class="news-basis">연결 근거: “아나필락시스” → 예측 적응증 ‘anaphylaxis’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1EbC1HVkhVdFBkb2VOZEthNHpEaUd4cm1UdU1KT3RMbS00VmEyZ2cwY0lTRmFRbVFsZFNxWnJHclJuTjNwY19SMFY4cVpTa1ZSamRvdVIxLU5tMDlNNkJoeG5EdFNNMW9icjh3N2swcHJFRDA2UTBv?oc=5)
+
+---
 
 ### [겨울철 알레르기 비염… 일반·전자담배 이중흡연 주의](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xdkhBVE4yQ2tvM293bWQzQkttOU93VXUyMExlUzlIZGJ5RVlzV1dXdFR6cW43QzBoQzY3LUViVU90S1pfaHJWaFNPMTB1LWlPaEJSUzJOM1A4d2RCbVMtRm9R?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Hydroxyurea 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Hydroxyurea 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hydroxyurea 관련 뉴스는 무엇인가요?">
-<strong>Hydroxyurea</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Hydroxyurea</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (12건)
 
 ### [고등급 장액성 난소암 환자 295명 중 285명서 종양 유전체 분석 성공](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYUV4MjlWRXBDTU1BeWJKZi1SVUs1NUlJZ3FOdXlfdWVYdmkxWjJmLTNibnJMNHBXN0xpbEl6WGF3TXNuaUFuTFpkRTFBYzN2Mlp6SnU2R0Q3VVd1azZBQWpyVzc3RDA5Z05rTw?oc=5)
 
@@ -47,6 +47,46 @@ last_modified_at: 2026-12-19
 <span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYUV4MjlWRXBDTU1BeWJKZi1SVUs1NUlJZ3FOdXlfdWVYdmkxWjJmLTNibnJMNHBXN0xpbEl6WGF3TXNuaUFuTFpkRTFBYzN2Mlp6SnU2R0Q3VVd1azZBQWpyVzc3RDA5Z05rTw?oc=5)
+
+---
+
+### [한미약품 급성골수성백혈병 신약 임상 1·2상서 '10명 중 8명' 치료 반응](https://news.google.com/rss/articles/CBMic0FVX3lxTFBaby10Vlo1MVVITnpiZG9ScHNIb2VGX010cUI3YzJvU05INmZuQzRFMjgxXzZIOGU3M2E2TGZlaE5VdDFMbDlGdmUtbGh5WTNoSFpuelVzbS1rTDNfdldmLUl1R2FDbDYxUEdRYjg5OU9zcjA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 기존 적응증</span>
+
+출처: [비즈니스포스트](https://news.google.com/rss/articles/CBMic0FVX3lxTFBaby10Vlo1MVVITnpiZG9ScHNIb2VGX010cUI3YzJvU05INmZuQzRFMjgxXzZIOGU3M2E2TGZlaE5VdDFMbDlGdmUtbGh5WTNoSFpuelVzbS1rTDNfdldmLUl1R2FDbDYxUEdRYjg5OU9zcjA?oc=5)
+
+---
+
+### [한미약품 투스페티닙 3제 병용, 급성골수성백혈병 1/2상서 34명 중 28명 반응](https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTUczUWJhRG5VZ2pBcklDSWpmQzZFTVBoNGFIMHJjWWFaVUZBNkliUk4zbms3dXBpREs5c2lqamJUMjk5alNlUnN2Qy1iMnkwNHlrNUZVVHlOelJlb01DcFRMTzFNOG5OeldsYXlzNklzaVA3anRz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 기존 적응증</span>
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTUczUWJhRG5VZ2pBcklDSWpmQzZFTVBoNGFIMHJjWWFaVUZBNkliUk4zbms3dXBpREs5c2lqamJUMjk5alNlUnN2Qy1iMnkwNHlrNUZVVHlOelJlb01DcFRMTzFNOG5OeldsYXlzNklzaVA3anRz?oc=5)
+
+---
+
+### [한미약품, 급성골수성백혈병 후보물질 병용요법서 효과성 규명](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BQWVhU2dmVjBMSTMyNjNSWnhaRm1uOXhlR1J6OW1YSTJHSkRRLVF1bmF6LUNDazA4dlZ0aGRGcFA5eHpwZTA5MW1ZenR0Mk9jUlFuTGdUNldYVy1jQkppcQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 기존 적응증</span>
+
+출처: [뉴스토마토](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BQWVhU2dmVjBMSTMyNjNSWnhaRm1uOXhlR1J6OW1YSTJHSkRRLVF1bmF6LUNDazA4dlZ0aGRGcFA5eHpwZTA5MW1ZenR0Mk9jUlFuTGdUNldYVy1jQkppcQ?oc=5)
+
+---
+
+### [IDH1 변이 급성골수성백혈병, 이보시데닙 함께 쓰니 3년생존율 20% 높아져](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1TlZnUW56SEtYbXVfRFA4d0VsNEY1ck1YbjcwRWtjOGdvTURMNmpFTGp2VU1QOXNOUnIxNUZDS2tJck9HdU85QWNuTVUxS0o1Y3ZUb1p2a3RIRmQ5cllENHloak5yZGRfQnlnTktDQnY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">골수성백혈병</span>
+
+<span class="news-basis">연결 근거: “골수성백혈병” → 기존 적응증</span>
+
+출처: [캔서앤서](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1TlZnUW56SEtYbXVfRFA4d0VsNEY1ck1YbjcwRWtjOGdvTURMNmpFTGp2VU1QOXNOUnIxNUZDS2tJck9HdU85QWNuTVUxS0o1Y3ZUb1p2a3RIRmQ5cllENHloak5yZGRfQnlnTktDQnY?oc=5)
 
 ---
 

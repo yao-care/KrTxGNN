@@ -3,9 +3,9 @@ layout: default
 title: "공황장애 (anxiety disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공황장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 5개."
+description: "공황장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 5개."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # 공황장애 (anxiety disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="공황장애 (anxiety disorder) 관련 뉴스는 무엇인가요?">
-<strong>공황장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 5개입니다.
+<strong>공황장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (18건)
+
+### [권민아, 잇단 사건·사고 속 우울증·공황장애 치료…”무기력하고 지쳐 힘들다” [RE:스타]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWGdtT1ZDc3QyeUVoWWhEcnE1M2tKQXZReXZtUGFDd3hTbEhJMW51ME9OdjNXT3FQV2RITTNBSDZMay1LbGg4YWp4elVPLVhTbWhxVWtRcVZFSzMyblZ0NnF3UdIBaEFVX3lxTE5VeEIzcmdXWGVpTWJibHlBekNoYlJyZWxaMnk3b3o2bERGeC03VVY2MUNwdkJ2bU1VNHhZcnpEOWd6Q0FEUGp2MVVpX0w1eURpMWZrZHNERkg2NjZzZTFkcXVFdXM0Sk9u?oc=5)
+
+2026-12-21
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWGdtT1ZDc3QyeUVoWWhEcnE1M2tKQXZReXZtUGFDd3hTbEhJMW51ME9OdjNXT3FQV2RITTNBSDZMay1LbGg4YWp4elVPLVhTbWhxVWtRcVZFSzMyblZ0NnF3UdIBaEFVX3lxTE5VeEIzcmdXWGVpTWJibHlBekNoYlJyZWxaMnk3b3o2bERGeC03VVY2MUNwdkJ2bU1VNHhZcnpEOWd6Q0FEUGp2MVVpX0w1eURpMWZrZHNERkg2NjZzZTFkcXVFdXM0Sk9u?oc=5)
+
+---
+
+### [유명 男코미디언, 공황장애·우울증 투병 고백…"죽지 않겠다는 마음으로 버텨" [MHN:글로벌]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VY3hfNERhTkt1WG81dUlpLTNteVdpUlJYSTlvekY4bFU2OWcwS0pneWpoWG5POG1IQUVXY01fRGxTTUdfSUhhRkZtamVPaFlYeXZNYnVua3ZlZUZhRmRkNngtYw?oc=5)
+
+2026-12-21
+
+출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VY3hfNERhTkt1WG81dUlpLTNteVdpUlJYSTlvekY4bFU2OWcwS0pneWpoWG5POG1IQUVXY01fRGxTTUdfSUhhRkZtamVPaFlYeXZNYnVua3ZlZUZhRmRkNngtYw?oc=5)
+
+---
+
+### [성폭행·사기 피해 호소해온 전 걸그룹 멤버, "14년째 우울증·공황장애…이젠 무기력해"](https://news.google.com/rss/articles/CBMiekFVX3lxTE1uRGcyWlV6ZFVPQnc3NjFOc0dVWENYOFpjb2V1RzNxNmRNLWlFdU9QZ3JadkUwcDVQWVVJeU56MnZhZ202ZEVPVDNFdTZjNUlQdUU5ZFJlX0VoYnFBcDRXWml6eTVjR0xtTlppZDVzY2NLY3pwRHlQREJn?oc=5)
+
+2026-12-20
+
+출처: [픽콘](https://news.google.com/rss/articles/CBMiekFVX3lxTE1uRGcyWlV6ZFVPQnc3NjFOc0dVWENYOFpjb2V1RzNxNmRNLWlFdU9QZ3JadkUwcDVQWVVJeU56MnZhZ202ZEVPVDNFdTZjNUlQdUU5ZFJlX0VoYnFBcDRXWml6eTVjR0xtTlppZDVzY2NLY3pwRHlQREJn?oc=5)
+
+---
+
+### [[성주원의 건강산책] 공황장애, 몸과 마음을 함께 살펴야](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcU5GUGwzQUNPdU0zZTJLLUtCbEkwZzh3MmpnOGRUaV9PNFY1bUVYVWZsekJ1dXZtaERvMHJtMEt5WDNjcjlub3o4bUpGTDltc21EMUZIeXlRa1ZvWWZKVU15dE5Udw?oc=5)
+
+2026-12-20
+
+출처: [울산제일일보](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcU5GUGwzQUNPdU0zZTJLLUtCbEkwZzh3MmpnOGRUaV9PNFY1bUVYVWZsekJ1dXZtaERvMHJtMEt5WDNjcjlub3o4bUpGTDltc21EMUZIeXlRa1ZvWWZKVU15dE5Udw?oc=5)
+
+---
+
+### [연예인과 결혼 안 한다던 솔비 “공황장애 겪다 ♥이규한 만나 안정적” 눈물(전참시)[어제TV]](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TR0Y1dkcwdzl3b2dDMThvbmNvUGdNYUVxcEhCNTVBc0ZHVnFMTnJ1T3M0RlBMa1J5WWFXdUpoYk1qX1pLalhwdGN4MDdJZmdNZGNCUVNpLTJFcGJXNWJ1R29mZlAzTTQxU1hCZ0hoSVo5Y0ttWFBmbUljaw?oc=5)
+
+2026-12-19
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TR0Y1dkcwdzl3b2dDMThvbmNvUGdNYUVxcEhCNTVBc0ZHVnFMTnJ1T3M0RlBMa1J5WWFXdUpoYk1qX1pLalhwdGN4MDdJZmdNZGNCUVNpLTJFcGJXNWJ1R29mZlAzTTQxU1hCZ0hoSVo5Y0ttWFBmbUljaw?oc=5)
+
+---
 
 ### [박종석 "우울·공황장애 환자, 자신 성장 벨류업"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5aMUVpYVo0MlpTc1FMREt4MnFfQjh1eWhrYVZlamZCTzBXanBFaFU4ckxLRXhGTS1zellfSEd0WElLdHFEajBwNkFKbDFfSGVzRnFpRXJvRGhFZW5IeW5fNktfNW5ub3VCdUE?oc=5)
 

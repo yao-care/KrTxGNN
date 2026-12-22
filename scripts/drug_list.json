@@ -1,6 +1,6 @@
 {
-  "total": 974,
-  "generated_at": "2026-12-20T03:18:42.237590",
+  "total": 976,
+  "generated_at": "2026-12-22T05:13:21.636978",
   "drugs": [
     {
       "name": "Abacavir Sulfate",
@@ -7920,6 +7920,26 @@
       ]
     },
     {
+      "name": "Isoproterenol Hydrochloride",
+      "file": "isoproterenol_hydrochloride.md",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "predicted_indication": "",
+      "inn": "Isoprenaline",
+      "predicted_indications": [
+        "nasal cavity disease",
+        "headache disorder",
+        "pharyngitis",
+        "acute laryngopharyngitis",
+        "trigeminal autonomic cephalalgia",
+        "bronchial disease",
+        "endobronchial leiomyoma",
+        "allergic urticaria",
+        "endobronchial lipoma",
+        "bronchus adenoma"
+      ]
+    },
+    {
       "name": "Isosorbide Dinitrate",
       "file": "isosorbide_dinitrate.md",
       "evidence_level": "L5",
@@ -15280,6 +15300,24 @@
       "name": "Vinorelbine",
       "file": "vinorelbine.md",
       "evidence_level": "L2",
+      "indication_count": 8,
+      "predicted_indication": "",
+      "inn": "Vinorelbine",
+      "predicted_indications": [
+        "Ewing sarcoma",
+        "fibromatosis, gingival",
+        "fibroma of lung",
+        "pulmonary sulcus neoplasm",
+        "lung germ cell tumor",
+        "hamartoma of lung",
+        "lung benign neoplasm",
+        "pulmonary blastoma"
+      ]
+    },
+    {
+      "name": "Vinorelbine Tartrate",
+      "file": "vinorelbine_tartrate.md",
+      "evidence_level": "L5",
       "indication_count": 8,
       "predicted_indication": "",
       "inn": "Vinorelbine",
