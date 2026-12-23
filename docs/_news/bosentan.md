@@ -54,7 +54,7 @@ last_modified_at: 2026-12-23
 
 ### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
 
-2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">신부전</span>
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
@@ -69,6 +69,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
+
+---
+
+### [류마티스관절염, 치료 전문성 강화 및 산정특례 제도 개선 시급](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XSVFTa1FJQzJuYjNONXh1WHdua3QwbHZpblEtX29FeGFiZ0JxcVpZU19IYVdVSTcyLVBQZjdLRXNnQldHMFotdV9ad2JBV1hCMDBsMWotMWNWNUI4NmsyRHRYTWNlYTBHM1E?oc=5)
-
----
-
-### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
-
-2026-12-06 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
 
 ---
 

@@ -35,6 +35,26 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [지중해식 식단에 열량 제한·운동을 더했더니 당뇨 발생 위험 31% 낮아졌다](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzNWlPaVpNVGVuck50eHJwbG5PajNUVlVHX0VoZFd6N1JtYzltUkROa2lnaUdra2YtSndDMEx5VktaTjQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzNWlPaVpNVGVuck50eHJwbG5PajNUVlVHX0VoZFd6N1JtYzltUkROa2lnaUdra2YtSndDMEx5VktaTjQ?oc=5)
+
+---
+
+### [[건강 돋보기] 2형 당뇨병 환자, 저체중이면 비만보다 위장관암 사망 위험↑](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DTGV3NDlmZGFPYTh1UDRsRUdmRF9OZHdCcVdFYjRnTEdQTWRNOGdEN0hzS0ZMQlpieGxMS2toWkE2Q2lObXU3MTNrb2pjSjFFZW9DX3lpVzQyMkI2WFNITHoyMGlTUGpFNmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DTGV3NDlmZGFPYTh1UDRsRUdmRF9OZHdCcVdFYjRnTEdQTWRNOGdEN0hzS0ZMQlpieGxMS2toWkE2Q2lObXU3MTNrb2pjSjFFZW9DX3lpVzQyMkI2WFNITHoyMGlTUGpFNmc?oc=5)
+
+---
+
 ### [“당뇨병 시작됐다는 신호”… 의사 경고한 ‘위험한 식후 증상’](https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">당뇨병</span>
@@ -117,7 +137,7 @@ last_modified_at: 2026-12-23
 
 ### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
 
-2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">신부전</span>
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
 
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증; “혈압” → 기존 적응증</span>
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RVndzMmNkT1RmcFNTZkZETll2WmZzTjdNOS1jVGtYSXpRd2JhMXFEOVpCVzNVUFYycHNuRXNBcVplckdYTWFKcG9Ccw?oc=5)
-
----
-
-### [“단 음식 안 먹는데 당뇨?”… 생체리듬 무너지면 당뇨 위험 1.54배](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2eGdtRk1NUk5sMHMtS3pIM0YyeHdNVlhMVlNzcVV4Vkg5SnNLazk4bm9fTVU0MmZZZ1BVbnUybk85Q0wzeFJwWElDMjJ3enc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2eGdtRk1NUk5sMHMtS3pIM0YyeHdNVlhMVlNzcVV4Vkg5SnNLazk4bm9fTVU0MmZZZ1BVbnUybk85Q0wzeFJwWElDMjJ3enc?oc=5)
-
----
-
-### [껀터 지역의 고혈압 및 당뇨병 환자는 지역 보건소에서 관리받게 됩니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증; “고혈압” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
 
 ---
 

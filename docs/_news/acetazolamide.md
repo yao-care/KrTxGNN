@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetazolamide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Acetazolamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Acetazolamide 관련 뉴스는 무엇인가요?">
-<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (37건)
+## 관련 뉴스 (38건)
+
+### [Bausch + Lomb, 녹내장 치료기기 ELIOS System FDA 허가 획득 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
+
+---
 
 ### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
 

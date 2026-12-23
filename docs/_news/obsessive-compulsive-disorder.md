@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "강박증 (obsessive-compulsive disorder) 관련 뉴스"
+title: "강박장애 (obsessive-compulsive disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "강박증 (obsessive-compulsive disorder) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 6개."
+description: "강박장애 (obsessive-compulsive disorder) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 6개."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
-# 강박증 (obsessive-compulsive disorder) 관련 뉴스
+# 강박장애 (obsessive-compulsive disorder) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="강박증 (obsessive-compulsive disorder) 관련 뉴스는 무엇인가요?">
-<strong>강박증 (obsessive-compulsive disorder)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 6개입니다.
+<p class="key-answer" data-question="강박장애 (obsessive-compulsive disorder) 관련 뉴스는 무엇인가요?">
+<strong>강박장애 (obsessive-compulsive disorder)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘강박증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘강박장애’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [하루 20시간 샤워 영국 결벽증 여성, 세균 강박장애로 끝내 사망](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16MHdraGZCNllYWHB1cFhYcmZkcmhnQ3FYcHdTeS1yVVBVbFRoMzdSZGU2MmFMbjdxY1hsSGx2bkhzY1hMQVN3ZUNWWUhubHNnSG5ZODd1VkF6b2RhM19EZDM5U2k?oc=5)
+
+2026-12-20
+
+출처: [bnt뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16MHdraGZCNllYWHB1cFhYcmZkcmhnQ3FYcHdTeS1yVVBVbFRoMzdSZGU2MmFMbjdxY1hsSGx2bkhzY1hMQVN3ZUNWWUhubHNnSG5ZODd1VkF6b2RhM19EZDM5U2k?oc=5)
+
+---
 
 ### [강박증 앓는 공익요원, 도서관서 갑자기 ‘소화기 난사’](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mcFRWandXTVcxUGdjcXJKQXpNYUswVlZ0ZzItU3ZJSFRVMlM5anJScFNBYUlqNVJzcFFOSXpaVTU4WFMxcGNxeHVqWjNmdVlpSGxyUg?oc=5)
 

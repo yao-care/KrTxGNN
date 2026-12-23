@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Travoprost 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Travoprost 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Travoprost 관련 뉴스는 무엇인가요?">
-<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
 
 ### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BX1NkWmlUcnNTNDZ1c3BncGNwa0tJbm15eUlfeFE3RVk5NGhPYXJJVHVFUzlvNkdTYjQtcDRMazRGdzR0enlDbHBSZjU0S3BsbHFuLVRPRjY0eXBtNHpiRGtZaw?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “혈관 질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
 
 출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xd09OaVo2aENvSlhOaUNJSWZETTNvby1pWWhZWDJzT1JxRm02SFFuS0cyeTlHeE1WMFBOSnRQMDVhQ05TOTN3aGswYVc4MVZidkwwaWdZWFJmQzgtdGRvS3loTmpYRkti?oc=5)
+
+---
+
+### [Bausch + Lomb, 녹내장 치료기기 ELIOS System FDA 허가 획득 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
 
 ---
 

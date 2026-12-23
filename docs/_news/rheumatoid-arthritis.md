@@ -3,9 +3,9 @@ layout: default
 title: "류마티스관절염 (rheumatoid arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "류마티스관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 49개."
+description: "류마티스관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 49개."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 류마티스관절염 (rheumatoid arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="류마티스관절염 (rheumatoid arthritis) 관련 뉴스는 무엇인가요?">
-<strong>류마티스관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 49개입니다.
+<strong>류마티스관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 49개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -75,7 +75,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [류마티스관절염, 치료 전문성 강화 및 산정특례 제도 개선 시급](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
+
+2026-12-21
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
+
+---
 
 ### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
 

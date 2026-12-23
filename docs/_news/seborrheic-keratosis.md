@@ -3,9 +3,9 @@ layout: default
 title: "검버섯 (seborrheic keratosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "검버섯 (seborrheic keratosis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 9개."
+description: "검버섯 (seborrheic keratosis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 9개."
 permalink: /news/seborrheic-keratosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 검버섯 (seborrheic keratosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="검버섯 (seborrheic keratosis) 관련 뉴스는 무엇인가요?">
-<strong>검버섯 (seborrheic keratosis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 9개입니다.
+<strong>검버섯 (seborrheic keratosis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [연말 앞두고 늘어난 ‘흑자·검버섯’ 고민… ‘리팟레이저’ 효과ㆍ만족도 높이려면?](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2QjNuSlhJanBoazVsY09hbVdQU3FkUWZ4UVRDX3FMZ25UMVJqWi1NTUtKNU5mUnVFVjFiVm0zd3o1RUhzODVvWndIUkE1ZFFJWDJwUzBCQ01xMHN1clZMa3dDRmRPV0RUajNtZw?oc=5)
+
+2026-12-22
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2QjNuSlhJanBoazVsY09hbVdQU3FkUWZ4UVRDX3FMZ25UMVJqWi1NTUtKNU5mUnVFVjFiVm0zd3o1RUhzODVvWndIUkE1ZFFJWDJwUzBCQ01xMHN1clZMa3dDRmRPV0RUajNtZw?oc=5)
+
+---
 
 ### [제로멜크림 기미 얼굴 잡티 주근깨 흑자 검버섯 색소침착 피부착색 미백](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tVEMyb2poUUQySWx0RkRzQXFaYTRRSU5hUWN6MDBpUjZTRlFyVUZLVmd1VGxIRWJRR0pCcE5RbTE5cmZqanVn?oc=5)
 

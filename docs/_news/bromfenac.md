@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bromfenac 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Bromfenac 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Bromfenac 관련 뉴스는 무엇인가요?">
-<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
+
+### [연말 앞두고 늘어난 ‘흑자·검버섯’ 고민… ‘리팟레이저’ 효과ㆍ만족도 높이려면?](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2QjNuSlhJanBoazVsY09hbVdQU3FkUWZ4UVRDX3FMZ25UMVJqWi1NTUtKNU5mUnVFVjFiVm0zd3o1RUhzODVvWndIUkE1ZFFJWDJwUzBCQ01xMHN1clZMa3dDRmRPV0RUajNtZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">검버섯</span>
+
+<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2QjNuSlhJanBoazVsY09hbVdQU3FkUWZ4UVRDX3FMZ25UMVJqWi1NTUtKNU5mUnVFVjFiVm0zd3o1RUhzODVvWndIUkE1ZFFJWDJwUzBCQ01xMHN1clZMa3dDRmRPV0RUajNtZw?oc=5)
+
+---
 
 ### [[데이터] 당뇨병 진단 후 치료율 93.4%…안질환 검사율은 37.8%](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZTRMUXMwQ0RwVVJmNzA0bE4xVDctZjZsdjdfcU9qNW4tV1N2ZkFQV0ZNNjJDM0FMVVdRM25HSmQ1NG9JYk52LVBjeHkybXktZlVzZ1hQSTMwaHMwcGNpSzd4SEg?oc=5)
 

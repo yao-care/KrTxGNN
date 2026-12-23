@@ -3,9 +3,9 @@ layout: default
 title: "건선 (psoriasis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 12개."
+description: "건선 (psoriasis) 관련 건강 뉴스. 뉴스 32건, 관련 의약품 12개."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 건선 (psoriasis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="건선 (psoriasis) 관련 뉴스는 무엇인가요?">
-<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 12개입니다.
+<strong>건선 (psoriasis)</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 관련 의약품은 12개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (31건)
+## 관련 뉴스 (32건)
+
+### [Arcutis, ZORYVE 폼의 2~11세 건선 치료 적응증 확대 신청 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9rZEpVUkxISF9IZEJKVXlXT19CQW5CeE9xd2xVM3hpQndkWEZKc21ncG5tbFhJRE13SUxKM1JMaXlDbFQxLVBvRE5ETURGM2VmalVhaGVQZ0Vab0piNlhzSW9SZTZJMXNXQ1J2N2JNZDc?oc=5)
+
+2026-12-21
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9rZEpVUkxISF9IZEJKVXlXT19CQW5CeE9xd2xVM3hpQndkWEZKc21ncG5tbFhJRE13SUxKM1JMaXlDbFQxLVBvRE5ETURGM2VmalVhaGVQZ0Vab0piNlhzSW9SZTZJMXNXQ1J2N2JNZDc?oc=5)
+
+---
 
 ### [탈모부터 아토피·건선까지…치료 전 피부 상태 기록 중요한 이유](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
 

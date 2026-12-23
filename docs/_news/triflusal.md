@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Triflusal 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/triflusal/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Triflusal 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Triflusal 관련 뉴스는 무엇인가요?">
-<strong>Triflusal</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Triflusal</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/triflusal/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [류마티스관절염, 치료 전문성 강화 및 산정특례 제도 개선 시급](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
+
+---
 
 ### [실험실에서 키운 연골로 류마티스관절염 치료제 개발 앞당긴다](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVktYMkcybThzZDJuU0ZSTkU5UFZuUGpZbEdxSDQyTGNwdFUySHhfZDFWQVZObzNheU5lVV9HNXd0ZU1zenczU2pCQ3EzQ0g2Vjl3OGRvbEF5ZHBqOFpDVldZWlRGT1pGbVd0Tg?oc=5)
 

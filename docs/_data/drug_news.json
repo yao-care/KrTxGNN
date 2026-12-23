@@ -3,7 +3,7 @@
     {
       "url": "/news/abatacept/",
       "title": "Abatacept 관련 뉴스",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/arthritis/",
@@ -18,7 +18,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -39,7 +39,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -47,7 +47,7 @@
     {
       "url": "/news/aceclofenac/",
       "title": "Aceclofenac 관련 뉴스",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/arthritis/",
@@ -62,24 +62,24 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/acetazolamide/": [
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide 관련 뉴스",
-      "count": 37
+      "count": 38
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "녹내장 (glaucoma) 관련 뉴스",
+      "count": 11
     },
     {
       "url": "/news/copd/",
       "title": "만성폐쇄성폐질환 (copd) 관련 뉴스",
       "count": 11
-    },
-    {
-      "url": "/news/glaucoma/",
-      "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 10
     },
     {
       "url": "/news/epilepsy/",
@@ -150,7 +150,7 @@
     {
       "url": "/news/adalimumab/",
       "title": "Adalimumab 관련 뉴스",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/arthritis/",
@@ -160,7 +160,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/vertebral-disease/",
@@ -211,12 +211,12 @@
     {
       "url": "/news/alfacalcidol/",
       "title": "Alfacalcidol 관련 뉴스",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/kidney-disease/",
-      "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 10
+      "title": "신장질환 (kidney disease) 관련 뉴스",
+      "count": 9
     }
   ],
   "/drugs/alitretinoin/": [
@@ -235,12 +235,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol 관련 뉴스",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/kidney-disease/",
-      "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 10
+      "title": "신장질환 (kidney disease) 관련 뉴스",
+      "count": 9
     },
     {
       "url": "/news/gout/",
@@ -408,13 +408,13 @@
       "count": 3
     },
     {
-      "url": "/news/mycetoma/",
-      "title": "균종 (mycetoma) 관련 뉴스",
+      "url": "/news/conjunctivitis/",
+      "title": "결막염 (conjunctivitis) 관련 뉴스",
       "count": 1
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "결막염 (conjunctivitis) 관련 뉴스",
+      "url": "/news/mycetoma/",
+      "title": "균종 (mycetoma) 관련 뉴스",
       "count": 1
     }
   ],
@@ -426,7 +426,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -662,7 +662,7 @@
     {
       "url": "/news/balsalazide/",
       "title": "Balsalazide 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/inflammatory-spondylopathy/",
@@ -670,14 +670,14 @@
       "count": 11
     },
     {
-      "url": "/news/gout/",
-      "title": "통풍 (gout) 관련 뉴스",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
       "count": 8
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "url": "/news/gout/",
+      "title": "통풍 (gout) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -740,12 +740,12 @@
     {
       "url": "/news/betamethasone/",
       "title": "Betamethasone 관련 뉴스",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/dermatitis/",
@@ -779,7 +779,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Bimatoprost 관련 뉴스",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/alopecia/",
@@ -789,7 +789,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/biotin/": [
@@ -845,14 +845,14 @@
       "count": 49
     },
     {
-      "url": "/news/gout/",
-      "title": "통풍 (gout) 관련 뉴스",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
       "count": 8
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "url": "/news/gout/",
+      "title": "통풍 (gout) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -885,7 +885,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -915,17 +915,17 @@
     {
       "url": "/news/bromfenac/",
       "title": "Bromfenac 관련 뉴스",
-      "count": 12
+      "count": 13
+    },
+    {
+      "url": "/news/seborrheic-keratosis/",
+      "title": "검버섯 (seborrheic keratosis) 관련 뉴스",
+      "count": 6
     },
     {
       "url": "/news/eye-disease/",
       "title": "안질환 (eye disease) 관련 뉴스",
       "count": 6
-    },
-    {
-      "url": "/news/seborrheic-keratosis/",
-      "title": "검버섯 (seborrheic keratosis) 관련 뉴스",
-      "count": 5
     },
     {
       "url": "/news/conjunctivitis/",
@@ -978,7 +978,7 @@
     {
       "url": "/news/busulfan/",
       "title": "Busulfan 관련 뉴스",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -988,7 +988,7 @@
     {
       "url": "/news/seborrheic-keratosis/",
       "title": "검버섯 (seborrheic keratosis) 관련 뉴스",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -1000,24 +1000,24 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline 관련 뉴스",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/cabotegravir/": [
     {
       "url": "/news/cabotegravir/",
       "title": "Cabotegravir 관련 뉴스",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/bronchitis/",
@@ -1051,29 +1051,29 @@
     {
       "url": "/news/calcifediol/",
       "title": "Calcifediol 관련 뉴스",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/kidney-disease/",
-      "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 10
+      "title": "신장질환 (kidney disease) 관련 뉴스",
+      "count": 9
     }
   ],
   "/drugs/calcipotriol/": [
     {
       "url": "/news/calcipotriol/",
       "title": "Calcipotriol 관련 뉴스",
-      "count": 37
+      "count": 39
     },
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/seborrheic-keratosis/",
       "title": "검버섯 (seborrheic keratosis) 관련 뉴스",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -1119,7 +1119,7 @@
     {
       "url": "/news/capreomycin/",
       "title": "Capreomycin 관련 뉴스",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1127,14 +1127,14 @@
       "count": 11
     },
     {
-      "url": "/news/gout/",
-      "title": "통풍 (gout) 관련 뉴스",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
       "count": 8
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "url": "/news/gout/",
+      "title": "통풍 (gout) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/meningococcal-infection/",
@@ -1160,7 +1160,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -1253,17 +1253,17 @@
     {
       "url": "/news/cefoperazone/",
       "title": "Cefoperazone 관련 뉴스",
-      "count": 20
+      "count": 21
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/gout/",
       "title": "통풍 (gout) 관련 뉴스",
       "count": 8
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
     },
     {
       "url": "/news/meningococcal-infection/",
@@ -1280,7 +1280,7 @@
     {
       "url": "/news/cefpodoxime/",
       "title": "Cefpodoxime 관련 뉴스",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1290,7 +1290,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/mycetoma/",
@@ -1338,7 +1338,7 @@
     {
       "url": "/news/celecoxib/",
       "title": "Celecoxib 관련 뉴스",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/arthritis/",
@@ -1353,7 +1353,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ceritinib/": [
@@ -1457,12 +1457,12 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/neuralgia/",
       "title": "신경통 (neuralgia) 관련 뉴스",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1816,12 +1816,12 @@
     {
       "url": "/news/cyclofenil/",
       "title": "Cyclofenil 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
-      "title": "강박증 (obsessive-compulsive disorder) 관련 뉴스",
-      "count": 7
+      "title": "강박장애 (obsessive-compulsive disorder) 관련 뉴스",
+      "count": 8
     }
   ],
   "/drugs/cyclophosphamide/": [
@@ -1853,13 +1853,13 @@
       "count": 33
     },
     {
-      "url": "/news/mycetoma/",
-      "title": "균종 (mycetoma) 관련 뉴스",
+      "url": "/news/conjunctivitis/",
+      "title": "결막염 (conjunctivitis) 관련 뉴스",
       "count": 1
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "결막염 (conjunctivitis) 관련 뉴스",
+      "url": "/news/mycetoma/",
+      "title": "균종 (mycetoma) 관련 뉴스",
       "count": 1
     },
     {
@@ -1971,7 +1971,7 @@
     {
       "url": "/news/daptomycin/",
       "title": "Daptomycin 관련 뉴스",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1979,14 +1979,14 @@
       "count": 11
     },
     {
-      "url": "/news/gout/",
-      "title": "통풍 (gout) 관련 뉴스",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
       "count": 8
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "url": "/news/gout/",
+      "title": "통풍 (gout) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/mycetoma/",
@@ -2158,24 +2158,24 @@
     {
       "url": "/news/desonide/",
       "title": "Desonide 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     }
   ],
   "/drugs/desoximetasone/": [
     {
       "url": "/news/desoximetasone/",
       "title": "Desoximetasone 관련 뉴스",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/alopecia-areata/",
@@ -2196,8 +2196,8 @@
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
-      "title": "강박증 (obsessive-compulsive disorder) 관련 뉴스",
-      "count": 7
+      "title": "강박장애 (obsessive-compulsive disorder) 관련 뉴스",
+      "count": 8
     }
   ],
   "/drugs/dexamethasone/": [
@@ -2216,7 +2216,7 @@
     {
       "url": "/news/dexibuprofen/",
       "title": "Dexibuprofen 관련 뉴스",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/arthritis/",
@@ -2226,14 +2226,14 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/dexketoprofen/": [
     {
       "url": "/news/dexketoprofen/",
       "title": "Dexketoprofen 관련 뉴스",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2243,12 +2243,12 @@
     {
       "url": "/news/tendinitis/",
       "title": "건염 (tendinitis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/dexpanthenol/": [
@@ -2343,7 +2343,7 @@
     {
       "url": "/news/difluprednate/",
       "title": "Difluprednate 관련 뉴스",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/dermatitis/",
@@ -2358,7 +2358,7 @@
     {
       "url": "/news/seborrheic-keratosis/",
       "title": "검버섯 (seborrheic keratosis) 관련 뉴스",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/digoxin/": [
@@ -2609,7 +2609,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -2670,7 +2670,7 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Erdafitinib 관련 뉴스",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -2680,7 +2680,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2704,7 +2704,7 @@
     {
       "url": "/news/etanercept/",
       "title": "Etanercept 관련 뉴스",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/arthritis/",
@@ -2714,7 +2714,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/vertebral-disease/",
@@ -2843,12 +2843,12 @@
     {
       "url": "/news/evocalcet/",
       "title": "Evocalcet 관련 뉴스",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/kidney-disease/",
-      "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 10
+      "title": "신장질환 (kidney disease) 관련 뉴스",
+      "count": 9
     },
     {
       "url": "/news/pancreatitis/",
@@ -3083,12 +3083,12 @@
     {
       "url": "/news/fluorescein/",
       "title": "Fluorescein 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/fluorometholone/": [
@@ -3199,7 +3199,7 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Fulvestrant 관련 뉴스",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/acne/",
@@ -3207,14 +3207,14 @@
       "count": 33
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "HIV 감염 (hiv infectious disease) 관련 뉴스",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
       "count": 8
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV 감염 (hiv infectious disease) 관련 뉴스",
+      "count": 8
     }
   ],
   "/drugs/galcanezumab/": [
@@ -3257,17 +3257,17 @@
     {
       "url": "/news/gemfibrozil/",
       "title": "Gemfibrozil 관련 뉴스",
-      "count": 17
+      "count": 18
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "HIV 감염 (hiv infectious disease) 관련 뉴스",
       "count": 8
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -3339,7 +3339,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -3369,7 +3369,7 @@
     {
       "url": "/news/golimumab/",
       "title": "Golimumab 관련 뉴스",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/arthritis/",
@@ -3379,7 +3379,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/granisetron/": [
@@ -3425,12 +3425,12 @@
     {
       "url": "/news/guselkumab/",
       "title": "Guselkumab 관련 뉴스",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -3505,24 +3505,24 @@
     {
       "url": "/news/hydroquinone/",
       "title": "Hydroquinone 관련 뉴스",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/seborrheic-keratosis/",
       "title": "검버섯 (seborrheic keratosis) 관련 뉴스",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/hydroxocobalamin/": [
     {
       "url": "/news/hydroxocobalamin/",
       "title": "Hydroxocobalamin 관련 뉴스",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/neuralgia/",
       "title": "신경통 (neuralgia) 관련 뉴스",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/hydroxyurea/": [
@@ -3704,7 +3704,7 @@
     {
       "url": "/news/iodixanol/",
       "title": "Iodixanol 관련 뉴스",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/osteoarthritis/",
@@ -3714,7 +3714,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/iohexol/": [
@@ -3748,7 +3748,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ioversol/": [
@@ -3770,7 +3770,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ipilimumab/": [
@@ -3850,13 +3850,13 @@
       "count": 2
     },
     {
-      "url": "/news/mycetoma/",
-      "title": "균종 (mycetoma) 관련 뉴스",
+      "url": "/news/conjunctivitis/",
+      "title": "결막염 (conjunctivitis) 관련 뉴스",
       "count": 1
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "결막염 (conjunctivitis) 관련 뉴스",
+      "url": "/news/mycetoma/",
+      "title": "균종 (mycetoma) 관련 뉴스",
       "count": 1
     }
   ],
@@ -3922,17 +3922,17 @@
     {
       "url": "/news/l-carnitine/",
       "title": "L-Carnitine 관련 뉴스",
-      "count": 18
+      "count": 19
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/gout/",
       "title": "통풍 (gout) 관련 뉴스",
       "count": 8
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -4007,7 +4007,7 @@
     {
       "url": "/news/lacosamide/",
       "title": "Lacosamide 관련 뉴스",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4016,8 +4016,8 @@
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
-      "title": "강박증 (obsessive-compulsive disorder) 관련 뉴스",
-      "count": 7
+      "title": "강박장애 (obsessive-compulsive disorder) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/epilepsy/",
@@ -4121,19 +4121,19 @@
     {
       "url": "/news/latanoprost/",
       "title": "Latanoprost 관련 뉴스",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/leflunomide/": [
     {
       "url": "/news/leflunomide/",
       "title": "Leflunomide 관련 뉴스",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/arthritis/",
@@ -4143,7 +4143,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/lenalidomide/": [
@@ -4265,7 +4265,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -4307,7 +4307,7 @@
     {
       "url": "/news/lurbinectedin/",
       "title": "Lurbinectedin 관련 뉴스",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -4315,14 +4315,14 @@
       "count": 9
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "HIV 감염 (hiv infectious disease) 관련 뉴스",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
       "count": 8
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV 감염 (hiv infectious disease) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -4361,12 +4361,12 @@
     {
       "url": "/news/mannitol/",
       "title": "Mannitol 관련 뉴스",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/kidney-disease/",
-      "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 10
+      "title": "신장질환 (kidney disease) 관련 뉴스",
+      "count": 9
     }
   ],
   "/drugs/mecobalamin/": [
@@ -4475,7 +4475,7 @@
     {
       "url": "/news/mesalazine/",
       "title": "Mesalazine 관련 뉴스",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/osteoarthritis/",
@@ -4485,12 +4485,12 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/seborrheic-keratosis/",
       "title": "검버섯 (seborrheic keratosis) 관련 뉴스",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/methionine/": [
@@ -4610,7 +4610,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -4706,13 +4706,13 @@
       "count": 43
     },
     {
-      "url": "/news/mycetoma/",
-      "title": "균종 (mycetoma) 관련 뉴스",
+      "url": "/news/conjunctivitis/",
+      "title": "결막염 (conjunctivitis) 관련 뉴스",
       "count": 1
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "결막염 (conjunctivitis) 관련 뉴스",
+      "url": "/news/mycetoma/",
+      "title": "균종 (mycetoma) 관련 뉴스",
       "count": 1
     }
   ],
@@ -4720,7 +4720,7 @@
     {
       "url": "/news/nabumetone/",
       "title": "Nabumetone 관련 뉴스",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/arthritis/",
@@ -4735,7 +4735,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/nadifloxacin/": [
@@ -4801,14 +4801,14 @@
       "count": 11
     },
     {
-      "url": "/news/gout/",
-      "title": "통풍 (gout) 관련 뉴스",
+      "url": "/news/tendinitis/",
+      "title": "건염 (tendinitis) 관련 뉴스",
       "count": 8
     },
     {
-      "url": "/news/tendinitis/",
-      "title": "건염 (tendinitis) 관련 뉴스",
-      "count": 7
+      "url": "/news/gout/",
+      "title": "통풍 (gout) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -4820,12 +4820,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab 관련 뉴스",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -4900,17 +4900,17 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin 관련 뉴스",
-      "count": 19
+      "count": 20
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/gout/",
       "title": "통풍 (gout) 관련 뉴스",
       "count": 8
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -5097,7 +5097,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -5197,12 +5197,12 @@
     {
       "url": "/news/palbociclib/",
       "title": "Palbociclib 관련 뉴스",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -5598,7 +5598,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Prasugrel 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/leprosy/",
@@ -5613,7 +5613,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -5630,7 +5630,7 @@
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/dermatitis/",
@@ -5652,7 +5652,7 @@
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/dermatitis/",
@@ -5669,7 +5669,7 @@
     {
       "url": "/news/pregabalin/",
       "title": "Pregabalin 관련 뉴스",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/migraine-disorder/",
@@ -5679,7 +5679,7 @@
     {
       "url": "/news/tendinitis/",
       "title": "건염 (tendinitis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/epilepsy/",
@@ -5843,7 +5843,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -5953,7 +5953,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Rifampicin 관련 뉴스",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/acne/",
@@ -5961,14 +5961,14 @@
       "count": 33
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "HIV 감염 (hiv infectious disease) 관련 뉴스",
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
       "count": 8
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "url": "/news/hiv-infectious-disease/",
+      "title": "HIV 감염 (hiv infectious disease) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/conjunctivitis/",
@@ -6004,12 +6004,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "Risankizumab 관련 뉴스",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/dermatitis/",
@@ -6050,7 +6050,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban 관련 뉴스",
-      "count": 26
+      "count": 27
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
+      "count": 8
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -6061,11 +6066,6 @@
       "url": "/news/gout/",
       "title": "통풍 (gout) 관련 뉴스",
       "count": 8
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -6092,7 +6092,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/rocuronium/": [
@@ -6265,7 +6265,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -6424,7 +6424,7 @@
     {
       "url": "/news/sulfasalazine/",
       "title": "Sulfasalazine 관련 뉴스",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/arthritis/",
@@ -6439,7 +6439,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/sulindac/": [
@@ -6504,12 +6504,12 @@
     {
       "url": "/news/talc/",
       "title": "Talc 관련 뉴스",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/bronchitis/",
@@ -6551,12 +6551,12 @@
     {
       "url": "/news/tendinitis/",
       "title": "건염 (tendinitis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/telbivudine/": [
@@ -6779,7 +6779,7 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Tocilizumab 관련 뉴스",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/arthritis/",
@@ -6794,7 +6794,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -6864,7 +6864,7 @@
     {
       "url": "/news/tranilast/",
       "title": "Tranilast 관련 뉴스",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/asthma/",
@@ -6877,26 +6877,26 @@
       "count": 17
     },
     {
-      "url": "/news/rhinitis/",
-      "title": "비염 (rhinitis) 관련 뉴스",
+      "url": "/news/seborrheic-keratosis/",
+      "title": "검버섯 (seborrheic keratosis) 관련 뉴스",
       "count": 6
     },
     {
-      "url": "/news/seborrheic-keratosis/",
-      "title": "검버섯 (seborrheic keratosis) 관련 뉴스",
-      "count": 5
+      "url": "/news/rhinitis/",
+      "title": "비염 (rhinitis) 관련 뉴스",
+      "count": 6
     }
   ],
   "/drugs/travoprost/": [
     {
       "url": "/news/travoprost/",
       "title": "Travoprost 관련 뉴스",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/vascular-disease/",
@@ -6954,12 +6954,12 @@
     {
       "url": "/news/triflusal/",
       "title": "Triflusal 관련 뉴스",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -7053,12 +7053,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Ustekinumab 관련 뉴스",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/dermatitis/",
@@ -7164,7 +7164,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -7198,7 +7198,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -7231,12 +7231,12 @@
     {
       "url": "/news/tendinitis/",
       "title": "건염 (tendinitis) 관련 뉴스",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/zanamivir/": [

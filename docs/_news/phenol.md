@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Phenol 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/phenol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Phenol 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (7건)
 
+### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">안구건조증</span>
+
+<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
+
+출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
+
+---
+
 ### [안경과 렌즈 너머의 진짜 눈 건강 - 안구건조증에서 황반변성까지, 최신 현대과학적 논문으로 살펴본 본초학의 근거와 한계에 대해서](https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOGlxNml1X2lYQTQ0dGRtbHRWaFFzVDdrSWJTWDBVQnRoUC02ZW1vdjE5RzNsRTJjb2Q5b3JHQjhENjd0SGVwVmJWWEduWEpvLTJ6cFlrRGplN3ZzRTdHV3NtRXZVeVBPX1ozUA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">안구건조증</span>
@@ -59,16 +69,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CYTVSa2llRDlSb3MyNGJETlVvb1lBZDFnV0EwNkhWNjF1NFF1dm9pTUVjLTlsa2ZfaFBYcUI2Yjh0T1hMeUMtN201eXdfY0U?oc=5)
-
----
-
-### [안구건조증 환자 매년 느는데…인공눈물 가격 인상 예고 - :: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">안구건조증</span>
-
-<span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
-
-출처: [:: 위즈경제 ::](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE95Um51Wk1CeFZOUkZwcW12RGpPQklraXdOOXVCZGYxdHp2VlBwX0Z3NXpOLUxfMFBjRG8yalBfZkd3MnBROVhQMi1nMGNLSW5jMQ?oc=5)
 
 ---
 

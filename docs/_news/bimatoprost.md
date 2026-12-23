@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Bimatoprost 관련 뉴스는 무엇인가요?">
-<strong>Bimatoprost</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bimatoprost</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (47건)
+## 관련 뉴스 (48건)
 
 ### [비대면 초진서 먹는 여드름약 처방 '제한'…탈모약·인공눈물은 '허용' - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcHhQR05ycTBUMFNzcHhkVVU1WGtMeFYzZXMxdUdqb0tWTlNiZmNKLW1FbHFPVEVtbjFmV3Fsbmp6VVotZTFza1FXcGhEQ05ySmg0aUo1NA?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcDZPOU5pTWpsenlvQzhMLWFZOUJTNnpPdVVVdDZKNnc4Z05lQk5XTk5lRlktdldUQnRBSU91em1DcU44T2FIWGlKQ3AzcDg2cW5CWXRfWWc1T25TV0J5TldfclZGak94Rnlqcg?oc=5)
+
+---
+
+### [Bausch + Lomb, 녹내장 치료기기 ELIOS System FDA 허가 획득 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
 
 ---
 

@@ -38,6 +38,26 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [지중해식 식단에 열량 제한·운동을 더했더니 당뇨 발생 위험 31% 낮아졌다](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzNWlPaVpNVGVuck50eHJwbG5PajNUVlVHX0VoZFd6N1JtYzltUkROa2lnaUdra2YtSndDMEx5VktaTjQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzNWlPaVpNVGVuck50eHJwbG5PajNUVlVHX0VoZFd6N1JtYzltUkROa2lnaUdra2YtSndDMEx5VktaTjQ?oc=5)
+
+---
+
+### [[건강 돋보기] 2형 당뇨병 환자, 저체중이면 비만보다 위장관암 사망 위험↑](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DTGV3NDlmZGFPYTh1UDRsRUdmRF9OZHdCcVdFYjRnTEdQTWRNOGdEN0hzS0ZMQlpieGxMS2toWkE2Q2lObXU3MTNrb2pjSjFFZW9DX3lpVzQyMkI2WFNITHoyMGlTUGpFNmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DTGV3NDlmZGFPYTh1UDRsRUdmRF9OZHdCcVdFYjRnTEdQTWRNOGdEN0hzS0ZMQlpieGxMS2toWkE2Q2lObXU3MTNrb2pjSjFFZW9DX3lpVzQyMkI2WFNITHoyMGlTUGpFNmc?oc=5)
+
+---
+
 ### [“당뇨병 시작됐다는 신호”… 의사 경고한 ‘위험한 식후 증상’](https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">당뇨병</span>
@@ -120,7 +140,7 @@ last_modified_at: 2026-12-23
 
 ### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
 
-2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">신부전</span>
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
 
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSjBjZmdJcHdoWVpCdVJ5SXhWazU5aVBIWFNuc0FUdkdmMTg5LVNaM1NIM25qb1F4ODA1ZGlTZHVzdUZpTmg3cUpCeDlVbUZBU3dmazN5b1M4Tk5DMWVpM0xON0VhZ00xd1pzVTF3?oc=5)
-
----
-
-### [“똑같이 먹었는데 혈당은 왜 다르지?”…밥 먹고 30분 사이에 벌어지는 일 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvN2NWa2gzdFZVcWxjTGEwMndERUJJOFVJYVpzdlJKSkdTMmhRQ2VJbjBxUjJRRmRoeEZVR1pCS3ZMR3l6dHo1dElNSXdtT2tnSXfSAVNBVV95cUxORWg4NnZPb0lfd2Y2WlFsaDdCdnkzMDh0SGR0ZkI3RE5PY1Q0Ti1SbS1lYjVzZ3BWNjZsdDFxNEY5dHN1V3E4eklxTnhPQzNoZWF6VQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvN2NWa2gzdFZVcWxjTGEwMndERUJJOFVJYVpzdlJKSkdTMmhRQ2VJbjBxUjJRRmRoeEZVR1pCS3ZMR3l6dHo1dElNSXdtT2tnSXfSAVNBVV95cUxORWg4NnZPb0lfd2Y2WlFsaDdCdnkzMDh0SGR0ZkI3RE5PY1Q0Ti1SbS1lYjVzZ3BWNjZsdDFxNEY5dHN1V3E4eklxTnhPQzNoZWF6VQ?oc=5)
-
----
-
-### [당뇨약 복용 6개월 내 인슐린 전환…췌장암 위험 26.5배 높았다](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
-
-2026-12-12 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbW5WSnRZZWpTY01hUVFXRVNkZ0NmMndEcTNlYy1ieU5JZXQ1ZXJadEU5RFJ6b3YxRUVfVkpkTFBLdG5PNlBMbnpna0lNbkN4dmF6dE9ndXjSAVRBVV95cUxOSFh0ajJhdTRZMU1FRDV6TjFHSy1oaXZDQTlaVDVIUFFqdTBMWUNmS2kwU2lOOVZIYlZsMFlZWE95R09PQTdGUFAtbkxvajlVMzVNNl8?oc=5)
 
 ---
 

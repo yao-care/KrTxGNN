@@ -64,6 +64,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [석회성건염, 회전근개 파열, 어깨 탈구…생로병사의 비밀, 어깨 통증의 원인과 치료법 조명](https://news.google.com/rss/articles/CBMicEFVX3lxTE95YlM1Y19sWnBCQWpQbU1JVDFRREhJV3FmQjNqeUdRdXZZSUg3LUM2VEU1T0VYeS1pVXhjOGYzTDlrX2g1Q0k4bmdOcF9ycVBNZTRZX0ppSDlzWGdqSlVvNGNxYlpoQjdhZ1REYmlfUFc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">건염</span>
+
+<span class="news-basis">연결 근거: “건염” → 예측 적응증 ‘건염 (tendinitis)’ (L5)</span>
+
+출처: [한국강사신문](https://news.google.com/rss/articles/CBMicEFVX3lxTE95YlM1Y19sWnBCQWpQbU1JVDFRREhJV3FmQjNqeUdRdXZZSUg3LUM2VEU1T0VYeS1pVXhjOGYzTDlrX2g1Q0k4bmdOcF9ycVBNZTRZX0ppSDlzWGdqSlVvNGNxYlpoQjdhZ1REYmlfUFc?oc=5)
+
+---
+
 ### [비대면 초진서 먹는 여드름약 처방 '제한'…탈모약·인공눈물은 '허용' - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcHhQR05ycTBUMFNzcHhkVVU1WGtMeFYzZXMxdUdqb0tWTlNiZmNKLW1FbHFPVEVtbjFmV3Fsbmp6VVotZTFza1FXcGhEQ05ySmg0aUo1NA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">여드름</span> <span class="news-indication-tag">탈모</span>
@@ -91,6 +101,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
+
+---
+
+### [류마티스관절염, 치료 전문성 강화 및 산정특례 제도 개선 시급](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [에이빙](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
-
----
-
-### [겨울철 러닝, 아킬레스건염과 발목 염좌는 어떻게 다를까](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TOGlxcmhSNENieE5SYURtcVBROVRwdy0yaEhWRGhkclR2OGpSenpMNHBUbnBuX0tUWDdjX1YyU3JLRHFFaXhEcUlsdkNCOEk0cFlsbDJlallnVEdocWxXMlNVNDk4UQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">건염</span>
-
-<span class="news-basis">연결 근거: “건염” → 예측 적응증 ‘건염 (tendinitis)’ (L5)</span>
-
-출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TOGlxcmhSNENieE5SYURtcVBROVRwdy0yaEhWRGhkclR2OGpSenpMNHBUbnBuX0tUWDdjX1YyU3JLRHFFaXhEcUlsdkNCOEk0cFlsbDJlallnVEdocWxXMlNVNDk4UQ?oc=5)
-
----
-
-### [탈모·아토피·건선 꾸준한 관리 필요… 피부질환 치료 전후 사진 기록도](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
-
-2026-12-11 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdlFOWGhXcm5LenVHdjlWZ1laUXhDLXN0c3FqTmtNY2xNNzZmVXJMbV9PSXdzRXNhNU9UMzRjZl9sQUF6ZzZ0ZktrTTVFZ3lZcGNqbmNDRmh3WkQ3MUR3MUdVYlY?oc=5)
 
 ---
 

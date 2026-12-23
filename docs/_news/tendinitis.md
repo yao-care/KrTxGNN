@@ -3,9 +3,9 @@ layout: default
 title: "건염 (tendinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 10개."
+description: "건염 (tendinitis) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 10개."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 건염 (tendinitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="건염 (tendinitis) 관련 뉴스는 무엇인가요?">
-<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 10개입니다.
+<strong>건염 (tendinitis)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [석회성건염, 회전근개 파열, 어깨 탈구…생로병사의 비밀, 어깨 통증의 원인과 치료법 조명](https://news.google.com/rss/articles/CBMicEFVX3lxTE95YlM1Y19sWnBCQWpQbU1JVDFRREhJV3FmQjNqeUdRdXZZSUg3LUM2VEU1T0VYeS1pVXhjOGYzTDlrX2g1Q0k4bmdOcF9ycVBNZTRZX0ppSDlzWGdqSlVvNGNxYlpoQjdhZ1REYmlfUFc?oc=5)
+
+2026-12-22
+
+출처: [한국강사신문](https://news.google.com/rss/articles/CBMicEFVX3lxTE95YlM1Y19sWnBCQWpQbU1JVDFRREhJV3FmQjNqeUdRdXZZSUg3LUM2VEU1T0VYeS1pVXhjOGYzTDlrX2g1Q0k4bmdOcF9ycVBNZTRZX0ppSDlzWGdqSlVvNGNxYlpoQjdhZ1REYmlfUFc?oc=5)
+
+---
 
 ### [애런 위긴스, 왼쪽 아킬레스건염… 10~14일 후 재검진 예정](https://news.google.com/rss/articles/CBMiakFVX3lxTFA2ZGZhRG1zUHNmSVFFYklScC12em0wbHVSWE9MVlJOSWNFdHJsRGQ2eHJHVDZaRmk5Tzh6elFCWTJIZ0h5UkdQTG9tUjNBUm9TOXhydVh2bDJPSzduSlBVMFJCdTdYSGNXN3c?oc=5)
 

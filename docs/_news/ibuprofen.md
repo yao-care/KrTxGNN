@@ -41,6 +41,46 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [[건강 돋보기] 감기와 비슷한 RSV…어린 자녀 호흡 곤란·수유량 변화 살펴야](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5)
+
+---
+
+### [독감·감기 나았는데 마른기침은 계속… 감염 후 기침 및 후두 감각 과민증 의심해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IeVBuSGtMSWlvbHI4Q2ROaGFBN3E4YlFZQmRnOGNubU00RU5UV1VISWlYV21QRUFjMXV4bkUzb0lSN2dCVFViM0Z2VDdoTFF3LVJPeW51Wm5EU2ViSVk3ckZqNHdEaDZCVXBDWg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [바이오타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IeVBuSGtMSWlvbHI4Q2ROaGFBN3E4YlFZQmRnOGNubU00RU5UV1VISWlYV21QRUFjMXV4bkUzb0lSN2dCVFViM0Z2VDdoTFF3LVJPeW51Wm5EU2ViSVk3ckZqNHdEaDZCVXBDWg?oc=5)
+
+---
+
+### [한동수 제주도의원, 피감기관장 식사 논란… 과태료 최대 5배 법원행](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05WnFKb1NuNnVpQ2JESXlXcVNmVDZDa3dpS09fU0Npd01OVHpwYndOcEZOS0lhUTI4dFkzeXA2SFFtc3gyYl85RDI2ckFlOVRaRnlHUWk2Szg1aW5tNTZn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [자치의정브리핑](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05WnFKb1NuNnVpQ2JESXlXcVNmVDZDa3dpS09fU0Npd01OVHpwYndOcEZOS0lhUTI4dFkzeXA2SFFtc3gyYl85RDI2ckFlOVRaRnlHUWk2Szg1aW5tNTZn?oc=5)
+
+---
+
+### [대원제약, ‘코대원플러스정’ 1년 만에 누적 처방액 205억⋯기침감기약 시장 입지 확대](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBFNVZPZDZ4V1VYdFdZWXA2N1lfbG81YUt0VHN5bG1FaDFMekMzQkRkd0NNME9hS1NmekYyQnhuZFB3Zw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBFNVZPZDZ4V1VYdFdZWXA2N1lfbG81YUt0VHN5bG1FaDFMekMzQkRkd0NNME9hS1NmekYyQnhuZFB3Zw?oc=5)
+
+---
+
 ### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUk1uMDQ4Sl91bk83MEpXYnJRM215NWpJMm9EX2pqSzU1aWZ0Q0ZHaTh1ay10VEVtWDFwQmxROEhPR09lTmN6M3ZUQU9aaHdIMzRRY3lwOWVycnU5T1hrMG94eXEwWXdOS1FGMQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">골다공증</span>
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
-
----
-
-### [세브란스병원 류마티스내과, APLAR 우수센터 3회 선정](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">류마티스</span>
-
-<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
-
-출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWllNZDNHVlVETUxsQ0RaYkhEUHJHeEVIZEhTanJQVWlGUnJHYXZINnB4eE5ERERLb0o2T2Rqdkh6bDBMdUZ4VkJha1p0cGJySUc2bi1aeGwzdGhLRnRNTU1FOUg?oc=5)
-
----
-
-### [류마티스 임상비 고형암으로…페니트리움바이오, 美 법인에 100억 출자](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">암</span> <span class="news-indication-tag">류마티스</span>
-
-<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTVNbkU0amwyMms3QkNnSG5GcWFuZkprcWY3bEtVWXpRUi1sWno0T3VmUDBjeWVYak9SSVpXdzVPdTZ1VWtPN1VLZldaR2tKbWlCSC1seHNrUUk5cVdsdjdMMHVoakFIeldWQmhqRHVnTjMyVlJjM0hrVndsRkE0NA?oc=5)
-
----
-
-### [독감 검사 음성 후 열이 다시 나면 재검해야 하나요?](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
-
-2026-12-16 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
-
----
-
-### ['키트루다' 만료 앞둔 머크…신약 '툴리소키바트' 대장염 뚫고 류마티스 막혔다](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
-
-2026-12-16 <span class="news-indication-tag">류마티스</span>
-
-<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
-
-출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
 
 ---
 

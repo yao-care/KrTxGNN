@@ -3,7 +3,7 @@ layout: default
 title: "신경통 (neuralgia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신경통 (neuralgia) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 3개."
+description: "신경통 (neuralgia) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 3개."
 permalink: /news/neuralgia/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="신경통 (neuralgia) 관련 뉴스는 무엇인가요?">
-<strong>신경통 (neuralgia)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 3개입니다.
+<strong>신경통 (neuralgia)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (3건)
 
 ### [옆 동네는 무료인데…대상포진 접종도 지역 격차 - KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YczNJVVpPQ1phQU5xN0JncW1kcEp6UWlsemdUUFNaR1doamgtTkU5U0FYVEJOdm1Uc1NzWW5MWThIRjRfc0xSdUJnT2FhY3A2Rm1Bby1zcWpMR3c?oc=5)
 
@@ -54,14 +54,6 @@ last_modified_at: 2026-12-23
 2026-12-21
 
 출처: [공감신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUEdFc2MtRGpMMVBKTE56YUtYU0dKU0dESzVVRjVhYk84N1JuM1lqUDNIOGlsaVpZY3JwSDJ6VlgtTk9pSTNxWDR0TjhCNHpRMmhBd3BQSFhJMWxSUVpabFFiaHhHbXpW?oc=5)
-
----
-
-### [뼈·관절 통증으로 오인하기 쉬운 대상포진, 신경 손상 막는 골든타임과 예방법](https://news.google.com/rss/articles/CBMiXEFVX3lxTE90S29DVm1HMktPMXZsNEZzMG00VGcwRlBwRmEwM2lqMC02V1pBV2FnSHFySWxCM2ZEUkpJRWhqTjZXMGIwSHVpblUwTGpTalNxOHFnQjZ5cUc0S05O?oc=5)
-
-2026-12-18
-
-출처: [livesnews.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE90S29DVm1HMktPMXZsNEZzMG00VGcwRlBwRmEwM2lqMC02V1pBV2FnSHFySWxCM2ZEUkpJRWhqTjZXMGIwSHVpblUwTGpTalNxOHFnQjZ5cUc0S05O?oc=5)
 
 ---
 

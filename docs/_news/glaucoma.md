@@ -3,9 +3,9 @@ layout: default
 title: "녹내장 (glaucoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "녹내장 (glaucoma) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 8개."
+description: "녹내장 (glaucoma) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 8개."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # 녹내장 (glaucoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="녹내장 (glaucoma) 관련 뉴스는 무엇인가요?">
-<strong>녹내장 (glaucoma)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 8개입니다.
+<strong>녹내장 (glaucoma)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [Bausch + Lomb, 녹내장 치료기기 ELIOS System FDA 허가 획득 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
+
+2026-12-21
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
+
+---
 
 ### [서제현 전문의, 한국녹내장학회 ‘연암학술상’ 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWXBWM3A0ZXVtTW5xOGN2Y3QtNWRNekFUZlh1blhtd2pBRTVGc1JRM3Z6bmRHMGlvOGZySDR1Vm9idERVTjZFMEVCRXRnYjJTZURBbk9YU20wekE3YnVjUFctZTRYZ0N2Mnc?oc=5)
 

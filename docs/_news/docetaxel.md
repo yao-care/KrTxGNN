@@ -41,6 +41,26 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### ["1억3000만 세포보다 중요한 치료 반응"…지니너스 데이터는 어떻게 쌓이나](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbTBjeUsweEhWSFBGekVtcmJoXzhNVGNDenQ3RHFKQnJjbzlJbzRXM1VvalJzU25pYnBIYVptamxFdE91SlR0UzhsLW1MWC1yS3dVWXVRRm4yd0hCUFBBSndSZERrdUpUVXpyaW5fVVB5NGY4U1p0V1VHekx4a2hxZQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbTBjeUsweEhWSFBGekVtcmJoXzhNVGNDenQ3RHFKQnJjbzlJbzRXM1VvalJzU25pYnBIYVptamxFdE91SlR0UzhsLW1MWC1yS3dVWXVRRm4yd0hCUFBBSndSZERrdUpUVXpyaW5fVVB5NGY4U1p0V1VHekx4a2hxZQ?oc=5)
+
+---
+
+### [[건강 돋보기] 2형 당뇨병 환자, 저체중이면 비만보다 위장관암 사망 위험↑](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DTGV3NDlmZGFPYTh1UDRsRUdmRF9OZHdCcVdFYjRnTEdQTWRNOGdEN0hzS0ZMQlpieGxMS2toWkE2Q2lObXU3MTNrb2pjSjFFZW9DX3lpVzQyMkI2WFNITHoyMGlTUGpFNmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DTGV3NDlmZGFPYTh1UDRsRUdmRF9OZHdCcVdFYjRnTEdQTWRNOGdEN0hzS0ZMQlpieGxMS2toWkE2Q2lObXU3MTNrb2pjSjFFZW9DX3lpVzQyMkI2WFNITHoyMGlTUGpFNmc?oc=5)
+
+---
+
 ### [염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tWDlJN1BXbDFic2Y4TkstT3FWdzdDMXp1dVIzcEl1cjZ5d1FjdUpocGh2YXdoaHk4QjUzM1lTQ0xaYmJTOHNfYUg4QnlaTHM3WUYzN3h3NHJGOWR0b2FkcVJMTUZOTlJtalE?oc=5)
 
 2026-12-23 <span class="news-indication-tag">암</span>
@@ -48,6 +68,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tWDlJN1BXbDFic2Y4TkstT3FWdzdDMXp1dVIzcEl1cjZ5d1FjdUpocGh2YXdoaHk4QjUzM1lTQ0xaYmJTOHNfYUg4QnlaTHM3WUYzN3h3NHJGOWR0b2FkcVJMTUZOTlJtalE?oc=5)
+
+---
+
+### [HashKey Capital 해석: AI는 어떻게 암호화폐 자산의 포스트 양자 전환을 돕는가](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRWhIZmZxc05MaW1OYkxfeW1xRl9xa0dpdjVBamItMU5tVGtiODZOX2NjTEpHSFZwSEVScTdxZUNZRThQZ3g3d1pEeEo0VVlkSkNWTTlabU5TMnpTVFIxd2hxblNkQmNNcUxKYkxSbXNDVVFsMXJXdmowc01LbVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [PANews](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRWhIZmZxc05MaW1OYkxfeW1xRl9xa0dpdjVBamItMU5tVGtiODZOX2NjTEpHSFZwSEVScTdxZUNZRThQZ3g3d1pEeEo0VVlkSkNWTTlabU5TMnpTVFIxd2hxblNkQmNNcUxKYkxSbXNDVVFsMXJXdmowc01LbVE?oc=5)
 
 ---
 
@@ -108,6 +138,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTFBYQTA0SThhVE9wTk0xeVBTeER3bU83WXU1MFZtLUM2QmZWb3MzZlo4aWpzanNLQk5uYjFYOEhydWJEeHJBQXVSQWVCa0pFLUtRR0pEOXFWT1hWUzk5TDJmamM4dkthVmI3cEhqQVBYekhkZw?oc=5)
+
+---
+
+### [자궁경부암 예방 위한 HPV 자가검사, 장기적으로 비용 대비 효과 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5d1NVelR5VDRLdkdFamxWbHRjNWprRkZ2azd1bjFraUNlMWJWdVdBOE9HSUNMYWVndWE2dFc2ZVhmbWtsV1ZBYmkxTUNPZ0Y4dy1KbERWMkxKeWc4UVZfRXd1ZFNrMlJjaGFZbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5d1NVelR5VDRLdkdFamxWbHRjNWprRkZ2azd1bjFraUNlMWJWdVdBOE9HSUNMYWVndWE2dFc2ZVhmbWtsV1ZBYmkxTUNPZ0Y4dy1KbERWMkxKeWc4UVZfRXd1ZFNrMlJjaGFZbw?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE91SXhPNHJILTR3M0ViSGoza09JUGdQeUhMNUlPNHVHdE1UeXg3TEMwUkRvZGFXZ3p5Ml82MHdkTFcybG9ROHV5ZGcwcmFPT08xVVlkdUh0X3EwejZhMWpPZHpxNmlnWS1KZ0tn?oc=5)
-
----
-
-### [[송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
-
----
-
-### [B형간염, 증상 없어도 간암 위험…치료율 22.2%에 머문 이유와 조기 치료의 중요성](https://news.google.com/rss/articles/CBMickFVX3lxTE1kYWk0YVlpLUtZS2xRTGp3VlY0VzJfMzBaNHVFcXpmQ1V5MXJsVWFWdVA3QmpyYmNaZHEtMUhXR3llZjR3T1ZjS1Ffb1RYT25mTWpUZ2pJRDROSUlpbWhkUFhVbHFSTW54azVCNFV3dmFkdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [jinju.news](https://news.google.com/rss/articles/CBMickFVX3lxTE1kYWk0YVlpLUtZS2xRTGp3VlY0VzJfMzBaNHVFcXpmQ1V5MXJsVWFWdVA3QmpyYmNaZHEtMUhXR3llZjR3T1ZjS1Ffb1RYT25mTWpUZ2pJRDROSUlpbWhkUFhVbHFSTW54azVCNFV3dmFkdw?oc=5)
-
----
-
-### [술보다 흔한 간암 원인…'B형간염' 소리 없이 온다](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNUlObjZEZEV0bDJkR0pQNE9tSElBYk5MbUdUbmFtRTdqS2R3TVg0aUZ6TnByNjdFN0RQWFlqRklFVVJwLW94Y0p3SGxzTnpVVFZtazIwenM5dXJBSmYtMNIBeEFVX3lxTE5tUjhNV010Mm5pcjVyXzMtX21Uc05qOXRKVkRGeHlQTEt0dXhrcGJSa2x2alE4S2N1TWUzd2hMNm5jWWNBMUtUcmdpcWozbXJ6Yk1pS1RwUXZQRDRXQWkzOUdfby1Ibmo2TWRCbTdfQktVWDlyeFktSA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNUlObjZEZEV0bDJkR0pQNE9tSElBYk5MbUdUbmFtRTdqS2R3TVg0aUZ6TnByNjdFN0RQWFlqRklFVVJwLW94Y0p3SGxzTnpVVFZtazIwenM5dXJBSmYtMNIBeEFVX3lxTE5tUjhNV010Mm5pcjVyXzMtX21Uc05qOXRKVkRGeHlQTEt0dXhrcGJSa2x2alE4S2N1TWUzd2hMNm5jWWNBMUtUcmdpcWozbXJ6Yk1pS1RwUXZQRDRXQWkzOUdfby1Ibmo2TWRCbTdfQktVWDlyeFktSA?oc=5)
-
----
-
-### [지속적인 흉통 중에 발견된 드문 종격동 악성 종양.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0hlMTd1LXo0VkdHbE5TeWROLWhYRVJ6cU1ib1lScmU0SHZkTGZiaTQ4b2Q2VW1xS25TYm44aFFFdVFYOFZObGFkSXB3emswUVZNcU5tZHB1ZGdzdW1vczNvUXRfZkZfejZ1cW9yempBYU5HYTU4cXZLMTRjVENjRXVCNHZOb1dQeTZNS29BaU5yMkswT3VGUWtVbw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">종양</span>
-
-<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0hlMTd1LXo0VkdHbE5TeWROLWhYRVJ6cU1ib1lScmU0SHZkTGZiaTQ4b2Q2VW1xS25TYm44aFFFdVFYOFZObGFkSXB3emswUVZNcU5tZHB1ZGdzdW1vczNvUXRfZkZfejZ1cW9yempBYU5HYTU4cXZLMTRjVENjRXVCNHZOb1dQeTZNS29BaU5yMkswT3VGUWtVbw?oc=5)
 
 ---
 

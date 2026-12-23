@@ -40,6 +40,38 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [[건강 돋보기] 감기와 비슷한 RSV…어린 자녀 호흡 곤란·수유량 변화 살펴야](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5)
+
+2026-12-23
+
+출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5)
+
+---
+
+### [독감·감기 나았는데 마른기침은 계속… 감염 후 기침 및 후두 감각 과민증 의심해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IeVBuSGtMSWlvbHI4Q2ROaGFBN3E4YlFZQmRnOGNubU00RU5UV1VISWlYV21QRUFjMXV4bkUzb0lSN2dCVFViM0Z2VDdoTFF3LVJPeW51Wm5EU2ViSVk3ckZqNHdEaDZCVXBDWg?oc=5)
+
+2026-12-23
+
+출처: [바이오타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE5IeVBuSGtMSWlvbHI4Q2ROaGFBN3E4YlFZQmRnOGNubU00RU5UV1VISWlYV21QRUFjMXV4bkUzb0lSN2dCVFViM0Z2VDdoTFF3LVJPeW51Wm5EU2ViSVk3ckZqNHdEaDZCVXBDWg?oc=5)
+
+---
+
+### [한동수 제주도의원, 피감기관장 식사 논란… 과태료 최대 5배 법원행](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05WnFKb1NuNnVpQ2JESXlXcVNmVDZDa3dpS09fU0Npd01OVHpwYndOcEZOS0lhUTI4dFkzeXA2SFFtc3gyYl85RDI2ckFlOVRaRnlHUWk2Szg1aW5tNTZn?oc=5)
+
+2026-12-23
+
+출처: [자치의정브리핑](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05WnFKb1NuNnVpQ2JESXlXcVNmVDZDa3dpS09fU0Npd01OVHpwYndOcEZOS0lhUTI4dFkzeXA2SFFtc3gyYl85RDI2ckFlOVRaRnlHUWk2Szg1aW5tNTZn?oc=5)
+
+---
+
+### [대원제약, ‘코대원플러스정’ 1년 만에 누적 처방액 205억⋯기침감기약 시장 입지 확대](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBFNVZPZDZ4V1VYdFdZWXA2N1lfbG81YUt0VHN5bG1FaDFMekMzQkRkd0NNME9hS1NmekYyQnhuZFB3Zw?oc=5)
+
+2026-12-23
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBFNVZPZDZ4V1VYdFdZWXA2N1lfbG81YUt0VHN5bG1FaDFMekMzQkRkd0NNME9hS1NmekYyQnhuZFB3Zw?oc=5)
+
+---
+
 ### [대원제약 "코대원시리즈, 감기약 정제·시럽제 모두 처방액 1위"](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTlRINjZORy1FcHVUNkZtbXltajlpS2ZXbW1zVWJXYlFBLVRsTGtnNENBU0tjcUhVdmxjeDhEdkV5LXlpaFBjVnRQeFR0UW9wOGNKR2o3VDNPRXo0NFpMcHZjR2NWbk1n?oc=5)
 
 2026-12-23
@@ -405,38 +437,6 @@ last_modified_at: 2026-12-23
 2026-12-04
 
 출처: [인벤](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQ1RVZEdUZmJwZWY2NWJGd1BCNUtyNGlFckR6S3pacDB4RERmT19VMVVRS1JweXNYTXl1cUlYU0ZrTXNuRGJhSUpZOGU0MkNkVGJwdU1kTTg2TUtwanc?oc=5)
-
----
-
-### [DXMON社区帖子 - 감기조심🤧😇 - HEE](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4YURwYkNHTGpTM3N0cjRldEFqNTU1YXRtaV9TZVo4VEJ4V0gwRG43VHhhLUdtRnBraklvRHBvQXRfM1JlQ2ZaVk95RmpqdVhPRGNrOFdzTVE5V0s0NkF2NUNn?oc=5)
-
-2026-12-04
-
-출처: [Weverse](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4YURwYkNHTGpTM3N0cjRldEFqNTU1YXRtaV9TZVo4VEJ4V0gwRG43VHhhLUdtRnBraklvRHBvQXRfM1JlQ2ZaVk95RmpqdVhPRGNrOFdzTVE5V0s0NkF2NUNn?oc=5)
-
----
-
-### [감기·독감만 조심하면 되는 줄 알았는데… 4주 만에 환자 2배 넘게 늘어난 감염병](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rcno2REZlM19RYng4SmE0a0Z1YUdfNmYtTWozbEZWWWhsUi14cU1QN2dwZTh1RHhhd0wtejhaY3dIRXV5WnZwc1FiTHlwWDZCMk5yTEJR?oc=5)
-
-2026-12-04
-
-출처: [위키트리](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rcno2REZlM19RYng4SmE0a0Z1YUdfNmYtTWozbEZWWWhsUi14cU1QN2dwZTh1RHhhd0wtejhaY3dIRXV5WnZwc1FiTHlwWDZCMk5yTEJR?oc=5)
-
----
-
-### [JUSTBコミュニティの投稿 - 요즘 감기가 유행이니 옷을 따뜻하게 입고 답답하더라도 마스크 챙겨서 꼭 써요 - DY](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xVWFGNDhUTExodWdyaGFxUzV3TlJLVmh3cmpWX2hmWUlFb3duSUgyWDdQZW5EamFjVlVsbWM2QzZQem51TEN2S3RzdTZJaUJMOTRLMW81Y3g4dGY0MGc?oc=5)
-
-2026-12-04
-
-출처: [Weverse](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xVWFGNDhUTExodWdyaGFxUzV3TlJLVmh3cmpWX2hmWUlFb3duSUgyWDdQZW5EamFjVlVsbWM2QzZQem51TEN2S3RzdTZJaUJMOTRLMW81Y3g4dGY0MGc?oc=5)
-
----
-
-### [JUSTB社区帖子 - 요즘 감기가 유행이니 옷을 따뜻하게 입고 답답하더라](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aRXdKX2R0cktidUpVTWVJSmJ3ZjhtTGw5Z3pwZ3lSa3dTbzFzVVBpQnBVYVVKaWF3M25jVklfbmJodzRXTG1HVUcxRmRXejNHbGQxQk1fcVBIbm4tbnVPTWdR?oc=5)
-
-2026-12-04
-
-출처: [Weverse](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aRXdKX2R0cktidUpVTWVJSmJ3ZjhtTGw5Z3pwZ3lSa3dTbzFzVVBpQnBVYVVKaWF3M25jVklfbmJodzRXTG1HVUcxRmRXejNHbGQxQk1fcVBIbm4tbnVPTWdR?oc=5)
 
 ---
 
