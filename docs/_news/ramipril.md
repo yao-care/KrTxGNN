@@ -42,6 +42,16 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [CT는 검사 건수의 3.8%지만 피폭선량은 67.1%…의료방사선 검사, 불안보다 상담이 먼저](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
+
+---
+
 ### [“혈당·혈압만 잘 관리하면 될까?”… 만성질환자가 놓치기 쉬운 예방접종](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
@@ -49,6 +59,26 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
+
+---
+
+### [심장마비와 뇌졸중 위험을 줄이기 위해 매일 실천할 수 있는 세 가지 작은 변화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+---
+
+### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmxLbjc0bVdNZUtWN3JmblNrTDVxTUQ4OTREOElLZnFMYS1uZVJGVHRNN1lxNEdmakJDU0lFbVM4a0NMSFFoc0J2Q0xiaWpJcnFBWE82WEZMMG1IcG16azZwelV2MnI4T1cxWmotSDdqZGw1bFZHY2xoR21Yb1Jhc1lZVjJQZkUtWkpOTHVsMGNHWEZoblpLNHUxSzFiY2UwZXViXzVR?oc=5)
-
----
-
-### [옛 전남·광주 심근경색증 발생률 전국 1·2위…전국 평균 웃돌아](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2T3FKVENyNy1tQW5vdW44WGpLb0V6OE5VcXZMRkRoOWZjNlVBT0VhamctbGJSTm5YeGJMcGhNc3ZJWWM2djFET3I2dm1obE5uTDZyNU56NW5VWWZ3SFpWTW9sUHdvSXNodS1rbUhlZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">심근경색증</span>
-
-<span class="news-basis">연결 근거: “심근경색증” → 기존 적응증</span>
-
-출처: [전남일보|진일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2T3FKVENyNy1tQW5vdW44WGpLb0V6OE5VcXZMRkRoOWZjNlVBT0VhamctbGJSTm5YeGJMcGhNc3ZJWWM2djFET3I2dm1obE5uTDZyNU56NW5VWWZ3SFpWTW9sUHdvSXNodS1rbUhlZw?oc=5)
-
----
-
-### [심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은 오히려 높아졌다](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmRVBkVFV6Z3pKd2RGWjJWdlR6ZDljeEd2bnFfT29naU80a3VwMTdsSDRJWnVWVzRLYmlkd0RwZVFadGIzMkdjS25qYW1FTVR2Mkhz?oc=5)
-
-2026-12-15 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmRVBkVFV6Z3pKd2RGWjJWdlR6ZDljeEd2bnFfT29naU80a3VwMTdsSDRJWnVWVzRLYmlkd0RwZVFadGIzMkdjS25qYW1FTVR2Mkhz?oc=5)
-
----
-
-### [2030 청년층 위협하는 암·만성질환, 건강검진으로 조기 진단에 힘써야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
-
-출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
 
 ---
 

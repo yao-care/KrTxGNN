@@ -41,6 +41,16 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUk1uMDQ4Sl91bk83MEpXYnJRM215NWpJMm9EX2pqSzU1aWZ0Q0ZHaTh1ay10VEVtWDFwQmxROEhPR09lTmN6M3ZUQU9aaHdIMzRRY3lwOWVycnU5T1hrMG94eXEwWXdOS1FGMQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUk1uMDQ4Sl91bk83MEpXYnJRM215NWpJMm9EX2pqSzU1aWZ0Q0ZHaTh1ay10VEVtWDFwQmxROEhPR09lTmN6M3ZUQU9aaHdIMzRRY3lwOWVycnU5T1hrMG94eXEwWXdOS1FGMQ?oc=5)
+
+---
+
 ### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">골다공증</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
 
 출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNISzhDSVlhSDFYaVR2czlLVnRUNWpnSWRpYkpOQ3hwSy1GV3oyQ3k5OE05X0ZIR3EzRGZhdXJEcXpneUNvbHpFV25LRmRvN042cFVvSWlSRjlxQXV1VnVFaHAyYzNReWVLMTBsTTFCZHdaaHR4SnBWUjVnVHpVV1lRTVY?oc=5)
-
----
-
-### [발 관절염 깔창 효과 크지 않다?… "오히려 새 통증 유발할 수도"](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
-
-2026-12-16 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
 
 ---
 

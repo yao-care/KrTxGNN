@@ -37,6 +37,16 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [“당뇨병 시작됐다는 신호”… 의사 경고한 ‘위험한 식후 증상’](https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5)
+
+---
+
 ### [서울대병원, 당뇨병콩팥병 환자별 정밀의료 모델 제시](https://news.google.com/rss/articles/CBMiakFVX3lxTE5wR0Y5TlUxLTZHblJvV3k4Vkd4ZkFkQ19RUFkydENWdWV4ZUlyYnBMTWRhM2ZQQktTaDFvcVpRZnp0dkVOOFZLcl9zSlpvYmJlR2RzZ0Z6elpqbW9aY1EzRDZ2OWtmQjdhRWc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">당뇨병</span>
@@ -109,9 +119,9 @@ last_modified_at: 2026-12-23
 
 ### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
 
-2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">신부전</span>
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">신부전</span>
 
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증; “혈압” → 기존 적응증</span>
 
 출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증; “고혈압” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
----
-
-### [손발 끝 저리고 감각 무뎌진다면… 당뇨성 말초신경병증 주의보](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6X2l3TS1VX091X05sSU5iMHhlWUtxeUJFQ2lGRVNyTG1fOE9GdnlHVGdlMFViRzJKeXUwcUVSQm1FdXhTbkJPSUx6VTRJek0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6X2l3TS1VX091X05sSU5iMHhlWUtxeUJFQ2lGRVNyTG1fOE9GdnlHVGdlMFViRzJKeXUwcUVSQm1FdXhTbkJPSUx6VTRJek0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risankizumab 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Risankizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Risankizumab 관련 뉴스는 무엇인가요?">
-<strong>Risankizumab</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Risankizumab</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (46건)
+## 관련 뉴스 (47건)
+
+### [“재발할수록 더 심해져”… 이정재가 털어놓은 지독한 피부염](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L2)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+---
 
 ### [주사피부염 진단, 혈액 검사만으로 충분할까… 임상적 유용성 입증 실패 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
 

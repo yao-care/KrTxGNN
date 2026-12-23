@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flunitrazepam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Flunitrazepam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Flunitrazepam 관련 뉴스는 무엇인가요?">
-<strong>Flunitrazepam</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Flunitrazepam</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (42건)
+## 관련 뉴스 (43건)
+
+### [CT는 검사 건수의 3.8%지만 피폭선량은 67.1%…의료방사선 검사, 불안보다 상담이 먼저](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
+
+---
 
 ### [권민아, 잇단 사건·사고 속 우울증·공황장애 치료…”무기력하고 지쳐 힘들다” [RE:스타]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWGdtT1ZDc3QyeUVoWWhEcnE1M2tKQXZReXZtUGFDd3hTbEhJMW51ME9OdjNXT3FQV2RITTNBSDZMay1LbGg4YWp4elVPLVhTbWhxVWtRcVZFSzMyblZ0NnF3UdIBaEFVX3lxTE5VeEIzcmdXWGVpTWJibHlBekNoYlJyZWxaMnk3b3o2bERGeC03VVY2MUNwdkJ2bU1VNHhZcnpEOWd6Q0FEUGp2MVVpX0w1eURpMWZrZHNERkg2NjZzZTFkcXVFdXM0Sk9u?oc=5)
 

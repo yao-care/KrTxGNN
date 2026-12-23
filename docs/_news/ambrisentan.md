@@ -49,6 +49,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
+
+---
+
 ### [고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반질환' 맞춤형으로](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">고혈압</span>
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nYVlVX1FCdXVLclhlR1RuRFp0TjVoTE41VzdGdVBiZkxyRDFjeF9ybVpMOW9wdm9OcXdrWVNfSUwySmlTbzdhMC1RSENWZ2Q4alllcw?oc=5)
-
----
-
-### [임신 중 고혈압 위험한 이유…"이후 주요 심혈관 사건 위험 2배"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZzViVThCUURtbDFTV0tac21xY28xcjBPRWl2OTQzNDNPVnVrNVdKbDlxYml6SzlTWGM4dVlwUFRFemhyOU15Njg3ODd4YmtxekZGQkh0R0VSUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZzViVThCUURtbDFTV0tac21xY28xcjBPRWl2OTQzNDNPVnVrNVdKbDlxYml6SzlTWGM4dVlwUFRFemhyOU15Njg3ODd4YmtxekZGQkh0R0VSUQ?oc=5)
 
 ---
 

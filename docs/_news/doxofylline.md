@@ -64,6 +64,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [심장마비와 뇌졸중 위험을 줄이기 위해 매일 실천할 수 있는 세 가지 작은 변화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+---
+
 ### [엘리베이터 대신 하루 50계단, 심장병·뇌졸중 위험 20% 갈랐다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeE15bXphRXkwRk1sVGFkSlhVeDJPWGZ0eDUyeGJUV3ljUFBqejlON25BN0xoWXc2Sk9IV2djU19zSDNROENBS0NndTZwVnM2d2ZGejg2VmdyMmI1R2RtTy1NZW56ZUU?oc=5)
 
 2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">심장병</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [필드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5c9IBbEFVX3lxTE5tT2l4TDNCYmNSUzV1MEszSnlQQ2pTVUZvRWRnMVlJc2M2Y05ldzVvclFBZ0EwQ2dUVk5lM1hjZm5HZ3dTSVNxUTcybFo0S3o3clp5bFYzeG04MHl5SVpoSU1LNlBxd3lsb1N5cw?oc=5)
-
----
-
-### [한미약품 ‘로수젯’, 심혈관질환 고위험군 맞춤형 LDL-C 치료 옵션 주목](https://news.google.com/rss/articles/CBMibEFVX3lxTE55R0ZjNU9vS3dIR1k1MTZDZWNSRzh6aDZOOEdhbnlQXzBVOHRIcHJoQ1J5U0dwVXhwSjBDQnlJcUNBTU9SYUsyWFJzTXJWUUstOFREblpWVnFvdVFBelgyNnZzdDVhemdUNFJCaQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE55R0ZjNU9vS3dIR1k1MTZDZWNSRzh6aDZOOEdhbnlQXzBVOHRIcHJoQ1J5U0dwVXhwSjBDQnlJcUNBTU9SYUsyWFJzTXJWUUstOFREblpWVnFvdVFBelgyNnZzdDVhemdUNFJCaQ?oc=5)
 
 ---
 

@@ -43,6 +43,14 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [심장마비와 뇌졸중 위험을 줄이기 위해 매일 실천할 수 있는 세 가지 작은 변화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+2026-12-22
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+---
+
 ### [엘리베이터 대신 하루 50계단, 심장병·뇌졸중 위험 20% 갈랐다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeE15bXphRXkwRk1sVGFkSlhVeDJPWGZ0eDUyeGJUV3ljUFBqejlON25BN0xoWXc2Sk9IV2djU19zSDNROENBS0NndTZwVnM2d2ZGejg2VmdyMmI1R2RtTy1NZW56ZUU?oc=5)
 
 2026-12-22
@@ -424,14 +432,6 @@ last_modified_at: 2026-12-23
 2026-12-04
 
 출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
-
----
-
-### [척추측만증 있는 성인, 부정맥·심부전 등 심장질환 진단 더 많아](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLOEdheVpkQjZncEtMODlvZ1NoZ1dDc2JoOXF6b01qTll4VnN3UWNfdUpSQ3lVeDZ6b3N2VHVLQklXR1lXUDQzWFE0UHZfT21LOFRUaUxQcDFObS1qUUw3dE9OdFRQZy1EbkZKcA?oc=5)
-
-2026-12-03
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLOEdheVpkQjZncEtMODlvZ1NoZ1dDc2JoOXF6b01qTll4VnN3UWNfdUpSQ3lVeDZ6b3N2VHVLQklXR1lXUDQzWFE0UHZfT21LOFRUaUxQcDFObS1qUUw3dE9OdFRQZy1EbkZKcA?oc=5)
 
 ---
 

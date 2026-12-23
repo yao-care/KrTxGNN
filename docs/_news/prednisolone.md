@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Prednisolone 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Prednisolone 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“재발할수록 더 심해져”… 이정재가 털어놓은 지독한 피부염](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+---
 
 ### [주사피부염 진단, 혈액 검사만으로 충분할까… 임상적 유용성 입증 실패 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
-
----
-
-### [지성 피부염과 건선을 구별하는 몇 가지 방법을 알려드립니다. 간과해서는 안 됩니다](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
-
-2026-12-01 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “건선” → 기존 적응증; “피부염” → 기존 적응증</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
 
 ---
 

@@ -45,6 +45,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [CT는 검사 건수의 3.8%지만 피폭선량은 67.1%…의료방사선 검사, 불안보다 상담이 먼저](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
+
+---
+
 ### [코오롱제약, 리솔 우울증 전자약 국내 판촉…디지털 헬스케어 진출](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jNFBtdkxndmdXY05wUnFPRU9pMXJOSzZVSTQtTFZVMHVZa2xKYmtuRlBnMlY1Z1NDWlVPMHpZS3BvdWo4UHlLZ3hKeXRSWms1QWN3Qg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">우울증</span>
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWF9KRy1rRHg4Mmo1c2pNU08tXzdpenVBUGVzT0liUDluZFhJOGdfclVxRmstSjdycDdkRzN3VU5qRzRxZ2hxZGx1YWtueXlaa0xMNXJxQ0VTdWZfc09SSGdFNm41Ti1LZVVkQw?oc=5)
-
----
-
-### [“생선 많이 먹는 사람, 우울증 위험 17% 낮아” - VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
 
 ---
 

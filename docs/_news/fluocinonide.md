@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluocinonide 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/fluocinonide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Fluocinonide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Fluocinonide 관련 뉴스는 무엇인가요?">
-<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/fluocinonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (29건)
+
+### [“재발할수록 더 심해져”… 이정재가 털어놓은 지독한 피부염](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+---
 
 ### [보손바이오사이언스, 재조합 단백질 기반 신약 개발 역량 강화… 아토피피부염 치료제 개발 본격화](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ1d3SEd0Z2swcXZLeU1rT2JZaXNoZF9rNUxMb3B3Und0SlllR2F6TEFBM3BlZ2djeVQ2N3ZKeFdIbEM1a0pBbUk1STZOa2ZsU1UyUE9IN1ExYnZ3a3pyNTNHdWpLaWVlSUJ6UA?oc=5)
 

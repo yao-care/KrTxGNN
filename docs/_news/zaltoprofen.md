@@ -42,6 +42,16 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUk1uMDQ4Sl91bk83MEpXYnJRM215NWpJMm9EX2pqSzU1aWZ0Q0ZHaTh1ay10VEVtWDFwQmxROEhPR09lTmN6M3ZUQU9aaHdIMzRRY3lwOWVycnU5T1hrMG94eXEwWXdOS1FGMQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUk1uMDQ4Sl91bk83MEpXYnJRM215NWpJMm9EX2pqSzU1aWZ0Q0ZHaTh1ay10VEVtWDFwQmxROEhPR09lTmN6M3ZUQU9aaHdIMzRRY3lwOWVycnU5T1hrMG94eXEwWXdOS1FGMQ?oc=5)
+
+---
+
 ### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">골다공증</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “건염” → 예측 적응증 ‘건염 (tendinitis)’ (L5)</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
-
----
-
-### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">류마티스 관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스 관절염” → 기존 적응증</span>
-
-출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
 
 ---
 

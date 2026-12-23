@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Levonorgestrel 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/levonorgestrel/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Levonorgestrel 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Levonorgestrel 관련 뉴스는 무엇인가요?">
-<strong>Levonorgestrel</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Levonorgestrel</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,77 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (26건)
+## 관련 뉴스 (33건)
+
+### [비대면진료 처방 규제 강화…여드름약 초진 처방 금지](https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZ3VYWGJlSVdPdjY5NVlVeWZiQThBR2d2Q2NzSjV5Sk5xeXVLZEZnMG96dk9BVlY0T0tYOFpWS3RHMnlRckJ6NFE1bXVpWld6Nk9Wek9oOUxXRnNteUg1dVdoWllvS0dkUTNhdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZ3VYWGJlSVdPdjY5NVlVeWZiQThBR2d2Q2NzSjV5Sk5xeXVLZEZnMG96dk9BVlY0T0tYOFpWS3RHMnlRckJ6NFE1bXVpWld6Nk9Wek9oOUxXRnNteUg1dVdoWllvS0dkUTNhdw?oc=5)
+
+---
+
+### [여드름 치료, 병변 개선 넘어 '흉터 예방'까지 고려해야](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Dek9NY09BTENjblJpc0N3V0RCM0l1OHBWaDdHNW1kVFhycXh2R19KWTR6V3M3ZUFUWnlmMmZUTzNtXzRNRl9pTGNvZ2p3TU1HV1cwX2dldWpwSFpwdDlubldOdG8zZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L2)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Dek9NY09BTENjblJpc0N3V0RCM0l1OHBWaDdHNW1kVFhycXh2R19KWTR6V3M3ZUFUWnlmMmZUTzNtXzRNRl9pTGNvZ2p3TU1HV1cwX2dldWpwSFpwdDlubldOdG8zZw?oc=5)
+
+---
+
+### [한쪽 볼에만 여드름이 반복된다면, 베개커버 '주 1회'가 갈랐다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95RDJhb3o0RThfVFJlbjhXT005U0h6aHBqb0hnUlZHRzlIcjlnX2pYMmJQbUc2VVU3UFFORFFQaGpaY2JVZXRoRXRYWjBXNHJMQXJIb1NkSG5jVDJqbDNkTnNBXzhhREk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L2)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95RDJhb3o0RThfVFJlbjhXT005U0h6aHBqb0hnUlZHRzlIcjlnX2pYMmJQbUc2VVU3UFFORFFQaGpaY2JVZXRoRXRYWjBXNHJMQXJIb1NkSG5jVDJqbDNkTnNBXzhhREk?oc=5)
+
+---
+
+### [비대면 초진서 먹는 여드름약 처방 '제한'…탈모약·인공눈물은 '허용' - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcHhQR05ycTBUMFNzcHhkVVU1WGtMeFYzZXMxdUdqb0tWTlNiZmNKLW1FbHFPVEVtbjFmV3Fsbmp6VVotZTFza1FXcGhEQ05ySmg0aUo1NA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">여드름</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L2)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcHhQR05ycTBUMFNzcHhkVVU1WGtMeFYzZXMxdUdqb0tWTlNiZmNKLW1FbHFPVEVtbjFmV3Fsbmp6VVotZTFza1FXcGhEQ05ySmg0aUo1NA?oc=5)
+
+---
+
+### [여드름 흉터와 섬유성 유착, 피부 내부에서 일어나는 변화는?](https://news.google.com/rss/articles/CBMibEFVX3lxTE1XRzNDaktISWJLeW9wUG0yNFA3dHpNbHhfV3hUdEpkUWtrTG9mQk5rbWZ1RFBXdmMwSlJMLTYwcGdNU1hiR1JvQ2J1WldEMUJhWjJ4MUZJRnlhS1daemtkLW4wNzczODk4eFhaYQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1XRzNDaktISWJLeW9wUG0yNFA3dHpNbHhfV3hUdEpkUWtrTG9mQk5rbWZ1RFBXdmMwSlJMLTYwcGdNU1hiR1JvQ2J1WldEMUJhWjJ4MUZJRnlhS1daemtkLW4wNzczODk4eFhaYQ?oc=5)
+
+---
+
+### [슈주 동해, 여드름 때문에 대인기피증까지 왔었다…"지옥 같았다" (신애라이프)](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRb3gyMVZibFhOSmdkZnJzYmk2czFPRkFVMlktQ1pEQ2dNVUN5aHVhaE1lekU4Wnd3TFlJSFhEOXhMQi1IUGZWMGoxSDgybDZXaTR2Qw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L2)</span>
+
+출처: [엑스포츠뉴스](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRb3gyMVZibFhOSmdkZnJzYmk2czFPRkFVMlktQ1pEQ2dNVUN5aHVhaE1lekU4Wnd3TFlJSFhEOXhMQi1IUGZWMGoxSDgybDZXaTR2Qw?oc=5)
+
+---
+
+### [겨울철 여드름 치료, 연령별 발생 양상에 따른 맞춤 접근 중요](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LQjh1bjBTWUZycVhzeW1DajdBeUNMU2s4OGVIV0pZamNQQ2w5alhTMlQ0Yk1adW9obWZ4S2oxSWF5MmxlY0t4bGJyWTRydnNIZTBqZS0zU1RVYTdkczVVN1VvRnhQZlhxaFJUbm5n?oc=5)
+
+2026-12-22 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne (disease))’ (L2)</span>
+
+출처: [라포르시안](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LQjh1bjBTWUZycVhzeW1DajdBeUNMU2s4OGVIV0pZamNQQ2w5alhTMlQ0Yk1adW9obWZ4S2oxSWF5MmxlY0t4bGJyWTRydnNIZTBqZS0zU1RVYTdkczVVN1VvRnhQZlhxaFJUbm5n?oc=5)
+
+---
 
 ### [여드름약·트라마돌 초진 금지…비대면 처방제한 확정](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWERqb0FsU09HQ3FreGNIc181WkdsLVVVYkU5UmpjbVR3VXlqbm1hbVpoaUhyMnhVWFVXVWJhNGphdWwyVFpYOTk3RkJJeGds?oc=5)
 

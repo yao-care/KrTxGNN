@@ -42,6 +42,26 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [50대 치매 위험 높으면...20년 뒤 뇌혈류 조절 기능 낮아](https://news.google.com/rss/articles/CBMickFVX3lxTE1zbkRPOHh4cTBka0pWNjhvSGlrbzk0UnM2dm9Jc2Y0VUthVzZEQk9RZU9TRUhkT0RPaURkSmJWVGRyR3gyQ3BQd290T1pDVWZ1bHVoWGdhdmR4RkdSdGxDVnRMR2JQUzVJeGI3SDU0ZDNhZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE1zbkRPOHh4cTBka0pWNjhvSGlrbzk0UnM2dm9Jc2Y0VUthVzZEQk9RZU9TRUhkT0RPaURkSmJWVGRyR3gyQ3BQd290T1pDVWZ1bHVoWGdhdmR4RkdSdGxDVnRMR2JQUzVJeGI3SDU0ZDNhZw?oc=5)
+
+---
+
+### [“낮잠·수면 부족, 정말 뇌가 늙을까?”… 2만 3,000명 MRI가 지목한 3가지 수면 습관](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWjY2N285ODlfZHIxeGQycWszVVpJZW0ySXNMVkFIbkZKR2JKY1kwTVR6MHcyYjdETWpRTldONjNFbS1ZMm5oalJvd0xFdVk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWjY2N285ODlfZHIxeGQycWszVVpJZW0ySXNMVkFIbkZKR2JKY1kwTVR6MHcyYjdETWpRTldONjNFbS1ZMm5oalJvd0xFdVk?oc=5)
+
+---
+
 ### [나이 들어서일까? '노화'와 '병의 신호' 구분법](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">치매</span>
@@ -52,13 +72,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">알츠하이머병</span>
 
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
-출처: [dongascience.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IM2R1SmMwTTNFMDVRV3FGVXVoVXVvb3EySGlHLWc0YzhUc2MtXzdUQlo1VW1pWTRVSk0wN1h2YmJjUkxCWmhBYzVBUFhXZWoxZUR3QU54REJPMWtwaWxWTFJXdko?oc=5)
-
----
-
-### [매일 아침 ‘달걀’ 먹었다가 병원행…단백질 식단, 이런 사람들은 특히 조심해야](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TUhCOU5pTFI1SFBycm1oY1lJN0FxTGU1bDBOZEpMbGdiNkFLRkljbk9GZFhhcTBnZ1h2a3ZiX2JVd2xia2Y1MTFuLUFUUTY3LVHSAVNBVV95cUxNTTJwWUhwTHlsUFA3UWFieFByZ3hFRjRrU2pHTDJreXhOZkZOaV9uX3M2dWltQ2hwQ1hnWnM4ME44MXJoQ3hvbnRzYWFWWU5oWFE5dw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TUhCOU5pTFI1SFBycm1oY1lJN0FxTGU1bDBOZEpMbGdiNkFLRkljbk9GZFhhcTBnZ1h2a3ZiX2JVd2xia2Y1MTFuLUFUUTY3LVHSAVNBVV95cUxNTTJwWUhwTHlsUFA3UWFieFByZ3hFRjRrU2pHTDJreXhOZkZOaV9uX3M2dWltQ2hwQ1hnWnM4ME44MXJoQ3hvbnRzYWFWWU5oWFE5dw?oc=5)
-
----
-
-### [﻿3분만에 ‘뇌(腦) 나이 예측 AI’ 개발](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
 
 ---
 

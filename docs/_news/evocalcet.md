@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Evocalcet 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/evocalcet/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Evocalcet 관련 뉴스
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-22
 
 ### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
 
-2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">신부전</span>
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">신부전</span>
 
 <span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
 

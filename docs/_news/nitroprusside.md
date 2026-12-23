@@ -53,6 +53,26 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [비대면 초진서 먹는 여드름약 처방 '제한'…탈모약·인공눈물은 '허용' - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcHhQR05ycTBUMFNzcHhkVVU1WGtMeFYzZXMxdUdqb0tWTlNiZmNKLW1FbHFPVEVtbjFmV3Fsbmp6VVotZTFza1FXcGhEQ05ySmg0aUo1NA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">여드름</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcHhQR05ycTBUMFNzcHhkVVU1WGtMeFYzZXMxdUdqb0tWTlNiZmNKLW1FbHFPVEVtbjFmV3Fsbmp6VVotZTFza1FXcGhEQ05ySmg0aUo1NA?oc=5)
+
+---
+
+### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
+
+---
+
 ### [아침에 머리 감았는데 오후면 정수리 냄새…탈모와 연관 있을까](https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcDZPOU5pTWpsenlvQzhMLWFZOUJTNnpPdVVVdDZKNnc4Z05lQk5XTk5lRlktdldUQnRBSU91em1DcU44T2FIWGlKQ3AzcDg2cW5CWXRfWWc1T25TV0J5TldfclZGak94Rnlqcg?oc=5)
 
 2026-12-22 <span class="news-indication-tag">탈모</span>
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [뉴스플릭스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5pZW9ZdldQMWh3M1lwN09NRTJXa0xmMXZzeV92UGtoYVBZdmJ3SUVwSWtpRWNveGtlWDg2LW9JcmxnQUVwb1VhVHl2b0lNUm1RNHZjYUJBeUp2bzA2MVY1Z25sbEVOSUJaQjNvbQ?oc=5)
-
----
-
-### [마운자로로 살 뺐더니 머리카락이 빠진다?…급격한 체중 감량 뒤 탈모 점검](https://news.google.com/rss/articles/CBMib0FVX3lxTE51NDRzN0dFUjVFdU9zaUNNd0NLbjVhMEFxTkZHelJ5aXdhdEo2cVVkelBCQnFqbFd3aDlSemxyZVoyMUlZT3EzUmgycm1aUVFSTGVISnZ5XzdJSHdRY1pUU21rYURvMnFhUmRHcFd2QQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [이코노미사이언스](https://news.google.com/rss/articles/CBMib0FVX3lxTE51NDRzN0dFUjVFdU9zaUNNd0NLbjVhMEFxTkZHelJ5aXdhdEo2cVVkelBCQnFqbFd3aDlSemxyZVoyMUlZT3EzUmgycm1aUVFSTGVISnZ5XzdJSHdRY1pUU21rYURvMnFhUmRHcFd2QQ?oc=5)
-
----
-
-### [이윤석, 오랜 탈모 고민 고백…가발 벗은 아들 모습에 어머니 눈물](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TWxtdnVoZ2h4RWRObjJ3SGJhRnE2WXBhR2lITXFnOXVLenhLT0lnTnpTV3QxRmJGZThud1o5M2FIVE5IVHAtUnhqVWpIS25iRWp1NXZlcHNNdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TWxtdnVoZ2h4RWRObjJ3SGJhRnE2WXBhR2lITXFnOXVLenhLT0lnTnpTV3QxRmJGZThud1o5M2FIVE5IVHAtUnhqVWpIS25iRWp1NXZlcHNNdw?oc=5)
 
 ---
 

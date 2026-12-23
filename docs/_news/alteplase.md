@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alteplase 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/alteplase/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Alteplase 관련 뉴스
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [심장마비와 뇌졸중 위험을 줄이기 위해 매일 실천할 수 있는 세 가지 작은 변화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+---
 
 ### [[건강] 심장 질환도 재활 운동이 필수](https://news.google.com/rss/articles/CBMiakFVX3lxTE53SHBnaVlfbmZFMUFJN0NlRWw4NkFwTm0yenI0WE1oV3h0OGcxbDVQSkVka3FKbHFLYjIwWi14WV9Ca1JsSWpLZm1HNm1GWkNXRm45MWZMVWlYZEVWT0FBaTRGbkJBV1JCdHc?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
----
-
-### [심근경색 후 베타차단제, 환자 위험도 따라 효과 차이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aEFBNkJvSUZVclktSDV0V0JoR3N5MkViUEp5SFVtQXFUMnBXTk9LTkVna2gtc3ZybVZObWZIM0p6UWdHZWhTZks1SFRfdWhjYjFGSTg2OHpwN3dXM1hjTjZiLWFXVUlSOXZpR9IBb0FVX3lxTE5zM2VrQTFfeXlzRGp4N2hSZ2Z1WUd2d1RKZkdhTnk0X3ZDZlI3cmtVMS02LWNCR1RQNy1DdlhkYzVUazVlS1FiaGhZeUZnSDJMelZOckdNenAtc2Vqc3ZPUUVqSGdQRWF6Z214MDFZcw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [e-의료정보](https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aEFBNkJvSUZVclktSDV0V0JoR3N5MkViUEp5SFVtQXFUMnBXTk9LTkVna2gtc3ZybVZObWZIM0p6UWdHZWhTZks1SFRfdWhjYjFGSTg2OHpwN3dXM1hjTjZiLWFXVUlSOXZpR9IBb0FVX3lxTE5zM2VrQTFfeXlzRGp4N2hSZ2Z1WUd2d1RKZkdhTnk0X3ZDZlI3cmtVMS02LWNCR1RQNy1DdlhkYzVUazVlS1FiaGhZeUZnSDJMelZOckdNenAtc2Vqc3ZPUUVqSGdQRWF6Z214MDFZcw?oc=5)
 
 ---
 

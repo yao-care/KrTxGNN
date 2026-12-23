@@ -38,6 +38,16 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [50대 치매 위험 높으면...20년 뒤 뇌혈류 조절 기능 낮아](https://news.google.com/rss/articles/CBMickFVX3lxTE1zbkRPOHh4cTBka0pWNjhvSGlrbzk0UnM2dm9Jc2Y0VUthVzZEQk9RZU9TRUhkT0RPaURkSmJWVGRyR3gyQ3BQd290T1pDVWZ1bHVoWGdhdmR4RkdSdGxDVnRMR2JQUzVJeGI3SDU0ZDNhZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE1zbkRPOHh4cTBka0pWNjhvSGlrbzk0UnM2dm9Jc2Y0VUthVzZEQk9RZU9TRUhkT0RPaURkSmJWVGRyR3gyQ3BQd290T1pDVWZ1bHVoWGdhdmR4RkdSdGxDVnRMR2JQUzVJeGI3SDU0ZDNhZw?oc=5)
+
+---
+
 ### [70년 묵은 조현병 치료 공식...코로나 잡은 mRNA로 새 길 연다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
 
 2026-12-23 <span class="news-indication-tag">조현병</span>
@@ -45,6 +55,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
 
 출처: [자유일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
+
+---
+
+### [“낮잠·수면 부족, 정말 뇌가 늙을까?”… 2만 3,000명 MRI가 지목한 3가지 수면 습관](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWjY2N285ODlfZHIxeGQycWszVVpJZW0ySXNMVkFIbkZKR2JKY1kwTVR6MHcyYjdETWpRTldONjNFbS1ZMm5oalJvd0xFdVk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWjY2N285ODlfZHIxeGQycWszVVpJZW0ySXNMVkFIbkZKR2JKY1kwTVR6MHcyYjdETWpRTldONjNFbS1ZMm5oalJvd0xFdVk?oc=5)
 
 ---
 
@@ -58,13 +78,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">알츠하이머병</span>
 
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
-출처: [dongascience.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iaFl5MEoyOHBHNXdLU1ZHRGFzSXpxRlR6cEktZlZrbTBTcXZDa2FTcnc5d01hLWRIdG9tT3preTJoWUdTLS1LWF9jTUFaUWJ6d0o0Njd3?oc=5)
-
----
-
-### [웅진재단, 만화책 ‘아동기 발병 조현병’ 발간·무상배포](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5md0ZiQmJyYWMzWlo0d0JnVWNyOXdsaHNfeEVoUVozeUkxc0FpcVFrVktZdUVEMGlEVnBvNmpDSXNwUEMxaElqdS01cWdTUU1y?oc=5)
-
-2026-12-16 <span class="news-indication-tag">조현병</span>
-
-<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
-
-출처: [문화일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5md0ZiQmJyYWMzWlo0d0JnVWNyOXdsaHNfeEVoUVozeUkxc0FpcVFrVktZdUVEMGlEVnBvNmpDSXNwUEMxaElqdS01cWdTUU1y?oc=5)
-
----
-
-### [[허프 US] 노년층 잦은 낮잠, 치매 위험 '신호'일 수 있다 : 의사 권장 '적정 낮잠 시간'은 45분](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [허프포스트코리아](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5)
 
 ---
 

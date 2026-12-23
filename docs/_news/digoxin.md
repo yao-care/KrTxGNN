@@ -48,6 +48,26 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [심장마비와 뇌졸중 위험을 줄이기 위해 매일 실천할 수 있는 세 가지 작은 변화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+2026-12-22 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+---
+
+### [밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
+
+---
+
 ### [[건강] 심장 질환도 재활 운동이 필수](https://news.google.com/rss/articles/CBMiakFVX3lxTE53SHBnaVlfbmZFMUFJN0NlRWw4NkFwTm0yenI0WE1oV3h0OGcxbDVQSkVka3FKbHFLYjIwWi14WV9Ca1JsSWpLZm1HNm1GWkNXRm45MWZMVWlYZEVWT0FBaTRGbkJBV1JCdHc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span>
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vX1hseWM1cGVLcURVUXJlbGp0a1dvelIzS0tqaWZpQkozbHBDdDlzeFF6c0pjRFdpRGZLajlFQWJMSVloSmQ3S01RekozTkFtOEVwbWQ3WE1mRlBBX0cwV0RJRTU0dWRMSHpNWg?oc=5)
-
----
-
-### [옛 전남·광주 심근경색증 발생률 전국 1·2위…전국 평균 웃돌아](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2T3FKVENyNy1tQW5vdW44WGpLb0V6OE5VcXZMRkRoOWZjNlVBT0VhamctbGJSTm5YeGJMcGhNc3ZJWWM2djFET3I2dm1obE5uTDZyNU56NW5VWWZ3SFpWTW9sUHdvSXNodS1rbUhlZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">심근경색증</span>
-
-<span class="news-basis">연결 근거: “심근경색증” → 기존 적응증</span>
-
-출처: [전남일보|진일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2T3FKVENyNy1tQW5vdW44WGpLb0V6OE5VcXZMRkRoOWZjNlVBT0VhamctbGJSTm5YeGJMcGhNc3ZJWWM2djFET3I2dm1obE5uTDZyNU56NW5VWWZ3SFpWTW9sUHdvSXNodS1rbUhlZw?oc=5)
-
----
-
-### [양주시 보건소, ‘2026년 아토피·천식 예방관리사업’ 기관 부문 경기도지사상 수상](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [미디어투데이](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
 
 ---
 

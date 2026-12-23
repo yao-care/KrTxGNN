@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Benralizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Benralizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Benralizumab 관련 뉴스는 무엇인가요?">
-<strong>Benralizumab</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Benralizumab</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (36건)
+
+### [“재발할수록 더 심해져”… 이정재가 털어놓은 지독한 피부염](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+---
 
 ### [Novartis, ianalumab 면역성 혈소판감소증 임상 3상 1차 목표 달성 실패 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZm5HQ0RwbXVBUWNBRXJmRXlHRDM5NkFVUVJPWVJrcGs0cGZ0SEF5aTNzc193U0VPV3l4YTU3dGZTa0pTSFFlQ002WUpHQUZYZFF5OW85LVdmeC1PTFU3eFczd3hCNmFVQ0RtZjY1V0Y?oc=5)
 

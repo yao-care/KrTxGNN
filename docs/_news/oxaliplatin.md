@@ -38,6 +38,36 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tWDlJN1BXbDFic2Y4TkstT3FWdzdDMXp1dVIzcEl1cjZ5d1FjdUpocGh2YXdoaHk4QjUzM1lTQ0xaYmJTOHNfYUg4QnlaTHM3WUYzN3h3NHJGOWR0b2FkcVJMTUZOTlJtalE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tWDlJN1BXbDFic2Y4TkstT3FWdzdDMXp1dVIzcEl1cjZ5d1FjdUpocGh2YXdoaHk4QjUzM1lTQ0xaYmJTOHNfYUg4QnlaTHM3WUYzN3h3NHJGOWR0b2FkcVJMTUZOTlJtalE?oc=5)
+
+---
+
+### [`흡연의 끝은 폐암`…답뱃갑 경고문구 더 강해졌다](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1OTVTQmI2MzFzTWVZVmNzVXZxcnZ0ajAxRmU0T1BXSDhfTm5NN25PaUhnc2FpcUlQOGZGbWpYSG5NRlJsTG5CUnlB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [https://www.sisakoreanews.kr/](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1OTVTQmI2MzFzTWVZVmNzVXZxcnZ0ajAxRmU0T1BXSDhfTm5NN25PaUhnc2FpcUlQOGZGbWpYSG5NRlJsTG5CUnlB?oc=5)
+
+---
+
+### [성대 흉터, 수술전 약물 주입으로 감소 가능성 제시](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xRFBrNG1INFFkSENIYUNYV091blB5ak9QTXhZVXd0bVpNWjQxX1BIeFZEMXFMZTRmQm1zMlpNMlNYVmhDbVZMZGRuVWtFQVE0eGh5REI3Mkh0ZmJQOWxMcG5tNnRkdWs?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xRFBrNG1INFFkSENIYUNYV091blB5ak9QTXhZVXd0bVpNWjQxX1BIeFZEMXFMZTRmQm1zMlpNMlNYVmhDbVZMZGRuVWtFQVE0eGh5REI3Mkh0ZmJQOWxMcG5tNnRkdWs?oc=5)
+
+---
+
 ### [‘두 달에 한 번 염색하는’ 중년 여성, 대장암 위험 두 배로 높아](https://news.google.com/rss/articles/CBMif0FVX3lxTE9LNjJyRGFfNEdzTk9jYnlMbTBvU2NqX3FWS25IY2otZG03ZXplSlFFQ2hIdHhJYnpxS21HaFVsUS1NX0lqM0doVldGQkZ2ajdsMDFnZ29xWDVOU25LNUNteURLMFJrM0dJQ3MtZzF4VFhOR3U0ZDFfc1dXUE5vUmc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">암</span>
@@ -128,6 +158,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [[김양호 칼럼]암 예방, 건강한 습관을 일상의 루틴으로](https://news.google.com/rss/articles/CBMibkFVX3lxTE9TMTNQZG1naTkxUGpXMzRoUTFwVGxyVnFqRzZpMnZONFpFUkFpNTJscnozRHBDU3V5cXp6R1ZIU0RndmtyZGZCSWJjRFhmbzgxQTRubWdYclNiUFA2SE1haXZaT3BCbEFlempRb3B3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [울산일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE9TMTNQZG1naTkxUGpXMzRoUTFwVGxyVnFqRzZpMnZONFpFUkFpNTJscnozRHBDU3V5cXp6R1ZIU0RndmtyZGZCSWJjRFhmbzgxQTRubWdYclNiUFA2SE1haXZaT3BCbEFlempRb3B3?oc=5)
+
+---
+
 ### [위암 환자 복수로 생존 예측 가능성…특정 면역세포 지표 높으면 사망 위험 4배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Oa3pMLVpNMjR0SkFwSS1zRGRsUm9WVGNGV2hsUUF3bFlqRmM3ZURCSmlVNEduRWM5TEc2SnloVmgzWFl1WGdKRmExbFl4ZGNIM0NQWkFnel83aWtRTkxYWFBkb1h2MUhORzZJNA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">암</span>
@@ -148,6 +188,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [“폐암으로 가는 길”→“흡연의 끝은 폐암”…담뱃갑 경고 문구 강화](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zZ1JXbXpWbjVMZE9xMUE0R3NsU1BoNHY3NDYtOW9ob3N0Wk1sUDZ3MzVCUXB1bDVMYnhqWWZKX2hZVktkUWZMSUU1T0U0WHJLN0ZGazIyR2dyZ1dSSVRDSmJ5N1R5Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zZ1JXbXpWbjVMZE9xMUE0R3NsU1BoNHY3NDYtOW9ob3N0Wk1sUDZ3MzVCUXB1bDVMYnhqWWZKX2hZVktkUWZMSUU1T0U0WHJLN0ZGazIyR2dyZ1dSSVRDSmJ5N1R5Zw?oc=5)
+
+---
+
 ### [전립선암에서 종양 억제 유전자 ‘ZFHX3’ 기능 상실…전이까지 기간 짧아](https://news.google.com/rss/articles/CBMibEFVX3lxTE05NnRjRkRPb0d4OXVBRzFDVDJHX0tPWnZ5WjRyZHcxWHdCNl9pTmJXeHRkVURWOTl1MnFZWFB1bFRQNVMycU5IUzl2SGVCZ0RJX0RNUlJuVzRWaVNRYTdkWWlvVU9MRnVuUFlRMA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">암</span>
@@ -155,6 +205,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE05NnRjRkRPb0d4OXVBRzFDVDJHX0tPWnZ5WjRyZHcxWHdCNl9pTmJXeHRkVURWOTl1MnFZWFB1bFRQNVMycU5IUzl2SGVCZ0RJX0RNUlJuVzRWaVNRYTdkWWlvVU9MRnVuUFlRMA?oc=5)
+
+---
+
+### [Regular breast cancer screening linked to 53% lower risk of breast cancer death](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94RWpmclBFR0JBbkpyZHM2RUxVVEdxcThGZzFEa1N3LWJKbVNFOWNBeWp2bjVsaGwwWElRSkRISkxtVVNieFVkendaT3FpbGtPUmJyTnRmRkMwaDFOd0JSZzRabFRWTnM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">연결 근거: “cancer” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94RWpmclBFR0JBbkpyZHM2RUxVVEdxcThGZzFEa1N3LWJKbVNFOWNBeWp2bjVsaGwwWElRSkRISkxtVVNieFVkendaT3FpbGtPUmJyTnRmRkMwaDFOd0JSZzRabFRWTnM?oc=5)
 
 ---
 
@@ -175,6 +235,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRUGpsWm9mbmFseVRETHVWSldTSEtwQlQ2NlNBUHVrdEFycFFNSGM2UklGMDdfR0FCem9RcC1RZ1AxRVVHYUdOMDIyZ3JGcHhrLVRn?oc=5)
+
+---
+
+### [“흡연의 끝은 폐암” 담뱃갑 건강경고 10주년, 제6기 개편](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBfWnN4S2VjMllyU1lidy1sa3BYRXpzNXpZVXVKZFhwaV8yZGhBU2loV2NLWjNRdmgtcnZRRzVXSGs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [식약일보](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBfWnN4S2VjMllyU1lidy1sa3BYRXpzNXpZVXVKZFhwaV8yZGhBU2loV2NLWjNRdmgtcnZRRzVXSGs?oc=5)
 
 ---
 
@@ -205,6 +275,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
 
 출처: [메디칼트리뷴](https://news.google.com/rss/articles/CBMidkFVX3lxTE4ydnVyR0FpUnVKMTJlNy1OWXI3bG9nTkw4bDJrWFJkQWZsYlpfOHZNcVpFMkU2TkRCdjRTdWEtRmxRd0hmSzAwaEVYblg5S3RsdkFjWjVFNnRkWVBWaTJyTmtUZ21TVFh6LW9MY1ZpMlkzbi1KVkE?oc=5)
+
+---
+
+### [[2027 해외 유망주] 비원메디신① 브루킨사 흥행 넘어 글로벌 항암제 강자로 - 네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMie0FVX3lxTE40VjljQ3VtYkxQeTNYNUNEVUdmSUJhTEdCakZudFZQUUc5RG1BTjh1djNqenN5aXNIY1ZUWU44Mlh3TUhvOUQxWExRdHZXM05VZHNxQ1phd1BJZmJVS3lUczdiVDRHRW4wcmZ2dmR2Unc2bTdvc0tINFBMRQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">항암</span>
+
+<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMie0FVX3lxTE40VjljQ3VtYkxQeTNYNUNEVUdmSUJhTEdCakZudFZQUUc5RG1BTjh1djNqenN5aXNIY1ZUWU44Mlh3TUhvOUQxWExRdHZXM05VZHNxQ1phd1BJZmJVS3lUczdiVDRHRW4wcmZ2dmR2Unc2bTdvc0tINFBMRQ?oc=5) · [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MdUNrczU1TTVNX1NLaEwwNWY1UU0yMkZjZ240TVpWQ1VTOFlKMHJUSjl2Qi1IeVNYZnE0dDFMb21WaW5GQXBVMFZjSnhJMXNRUGZva1NRMFVTRjJFQmdzWWZfZFIxVUNBR3FlLWt6Q2xRdUFqblR2MUFmbw?oc=5)
 
 ---
 
@@ -278,6 +358,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [[심층분석] 뇌 분자지도 읽는 AI, 성능 경쟁 넘어 검증과 접근성의 문제로](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnTFNtVVhiRTlXT21pczdzOGRaRFVJODhZRHRFc2U0WE1NZGxwUk5KYzM1bFRKRUs1T0RQRGV5UGpCZXRRN0FXdjRDME5HcmNhZ05odkxtMklMd0hKWjgxWg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [데일리연합](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnTFNtVVhiRTlXT21pczdzOGRaRFVJODhZRHRFc2U0WE1NZGxwUk5KYzM1bFRKRUs1T0RQRGV5UGpCZXRRN0FXdjRDME5HcmNhZ05odkxtMklMd0hKWjgxWg?oc=5)
+
+---
+
 ### [엠비디, '온코센시'에 자궁내막암 검사 추가…적용 암종 5개로 확대](https://news.google.com/rss/articles/CBMibEFVX3lxTE9FVzREcWhOUDlrRUFrb3JiV3UweThoNFJ0c3VhTEEzbnItakdfX2ZkRmEzMktWc0F0ck5nQWVNZkpZbDBfTlBQeTNFc1FNcWV3TnhLVzR4aEpKZWVVdUNwRDUtUWx1VzVyMUVfLdIBckFVX3lxTE5jOVBOUU5NSUk2T1FVRWlGNWJvVEkwcjc1NzBrXzZwS29pdjd3M3ZsSDNLRUF4cFpPeExrSkFtcWo0ZWp1WUtyTzhjUUpEM0dTRFliR19VUG44SDhsaktQTmtvQ1RzSlRWaVdVYV95YU83dw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">암</span>
@@ -288,13 +378,23 @@ last_modified_at: 2026-12-23
 
 ---
 
-### ["흡연의 끝은 폐암" 담뱃갑 건강경고 강화해 새로 적용](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jeGRLTWozRERyeW1ncXNyenZNaU1TMzhha0R3TkFwdDk1OHYyNnN2b2R0Q2tZZDI2djVQa0t2ZF8wOHF2TVZFbGlYeXFSM0dpYWxTT0Y1NXlCNlnSAWBBVV95cUxNTWZlbjRFRW5SVFBfX0FxMHFveFVVMi1zMnZoQ0xBbVBGMHljeGxlNjBKT05MaWR0WXNCaUpTTmdEbGxWOS1WOTZVYUk0eDJxMjRMQUtaalU1RmxfTHZPMFA?oc=5)
+### [해외 40개국 급여 적용에도 국내선 ‘비급여’…“전이성 유방암 환자 치료 접근성 개선 시급”](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMkRQbFBkU0h0V0VCWjUzTlpWMHMwT0xwMU12Z2RpVnJrcmRZZThBaGNZQUotZE5zT0NodG1mQVl0eFVKU1N5T1JNZS1lVHVGbElrWVNHX2dUeTAtc3A1UW1xT180MkJfSG9EOQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">암</span>
 
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
 
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jeGRLTWozRERyeW1ncXNyenZNaU1TMzhha0R3TkFwdDk1OHYyNnN2b2R0Q2tZZDI2djVQa0t2ZF8wOHF2TVZFbGlYeXFSM0dpYWxTT0Y1NXlCNlnSAWBBVV95cUxNTWZlbjRFRW5SVFBfX0FxMHFveFVVMi1zMnZoQ0xBbVBGMHljeGxlNjBKT05MaWR0WXNCaUpTTmdEbGxWOS1WOTZVYUk0eDJxMjRMQUtaalU1RmxfTHZPMFA?oc=5)
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMkRQbFBkU0h0V0VCWjUzTlpWMHMwT0xwMU12Z2RpVnJrcmRZZThBaGNZQUotZE5zT0NodG1mQVl0eFVKU1N5T1JNZS1lVHVGbElrWVNHX2dUeTAtc3A1UW1xT180MkJfSG9EOQ?oc=5)
+
+---
+
+### ["흡연의 끝은 폐암" 담뱃갑 건강 경고 강화해 새로 적용](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3pTRGptc2ZzOHduZ0NqYWdkb0QtUTNfVG4zbTNVcHU4ak9BWWhEUXZ6X0JBSHh5OTl1RGFXVkNZdkZ2Zi0yb0FHcm4tLXJBMDdCc19nUWZ2Q1R3X3FEYTBRRkR0WU51VTNUSnVwbDlKdUtUUld5UWNJQmZ4a2lpLTVoRVVISTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3pTRGptc2ZzOHduZ0NqYWdkb0QtUTNfVG4zbTNVcHU4ak9BWWhEUXZ6X0JBSHh5OTl1RGFXVkNZdkZ2Zi0yb0FHcm4tLXJBMDdCc19nUWZ2Q1R3X3FEYTBRRkR0WU51VTNUSnVwbDlKdUtUUld5UWNJQmZ4a2lpLTVoRVVISTQ?oc=5) · [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jeGRLTWozRERyeW1ncXNyenZNaU1TMzhha0R3TkFwdDk1OHYyNnN2b2R0Q2tZZDI2djVQa0t2ZF8wOHF2TVZFbGlYeXFSM0dpYWxTT0Y1NXlCNlnSAWBBVV95cUxNTWZlbjRFRW5SVFBfX0FxMHFveFVVMi1zMnZoQ0xBbVBGMHljeGxlNjBKT05MaWR0WXNCaUpTTmdEbGxWOS1WOTZVYUk0eDJxMjRMQUtaalU1RmxfTHZPMFA?oc=5)
 
 ---
 
@@ -305,6 +405,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
 
 출처: [뉴시스](https://news.google.com/rss/articles/CBMieEFVX3lxTE5MdlhGV1ltdGkwV2tHa1hhWTVwbjZPUXlvd3Y1ZjZCVWNfQVJ4WHNmNVZ0dzhVaG5VcU5xbXNhWDRnSDBQNzVNWTBsSGRwdm4wcnBQeW9ESjBKcGRQdFQxNkw2cXVjY1ZzQlBvU2ZJSHNNRVBkRmdvNdIBeEFVX3lxTE5MdlhGV1ltdGkwV2tHa1hhWTVwbjZPUXlvd3Y1ZjZCVWNfQVJ4WHNmNVZ0dzhVaG5VcU5xbXNhWDRnSDBQNzVNWTBsSGRwdm4wcnBQeW9ESjBKcGRQdFQxNkw2cXVjY1ZzQlBvU2ZJSHNNRVBkRmdvNQ?oc=5)
+
+---
+
+### [검진 계속 받은 여성, 유방암 5년내 사망율 현저히 낮아](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JUC1oZGpPdGdOTm8zM1p4M2loMmlua0tjclNuTjh0QmVFV1RIWlRpUVc4Um9wYXBPUDktRzlBSmQ1d3FRNDV2ejdGdGN3ekM0eFBXeFIyQlpmdkhvejFBdUhhSXVHV3NpeUNSZldn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JUC1oZGpPdGdOTm8zM1p4M2loMmlua0tjclNuTjh0QmVFV1RIWlRpUVc4Um9wYXBPUDktRzlBSmQ1d3FRNDV2ejdGdGN3ekM0eFBXeFIyQlpmdkhvejFBdUhhSXVHV3NpeUNSZldn?oc=5)
 
 ---
 
@@ -340,7 +450,7 @@ last_modified_at: 2026-12-23
 
 ### [술 안 마시고 간 수치 정상이어도 안심 금물…B형간염 환자 간암 주의](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
 
-2026-12-22 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+2026-12-22 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
 
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
 
@@ -355,6 +465,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
 
 출처: [한겨레](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GbkZib3JJUmlQVzFIbkw2ZzJOMzM3MGtDYUE3VmQwTEpCazNTXzJLTUk5WlltblJrRmFFWmhoRGZCMUQ2UG9qdHhxaXE4STBpaTI5aGZJRk1jbl9nRUpmdGYwX21hVmc?oc=5)
+
+---
+
+### [소리 없이 찾아오는 위.대장암 조기 발견이 중요!](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuVjkxVWNSSTVlNUpDSEt4RFRmRHZCSFp6ZHdhZ29MNU0yc1B6RFJzX2xGOTZIc3p6eHZ2VXFUZlMyTUtCWFZYa1BUdkNuTS1KUENzS0I5ejNFMzN3dkNRY3l3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuVjkxVWNSSTVlNUpDSEt4RFRmRHZCSFp6ZHdhZ29MNU0yc1B6RFJzX2xGOTZIc3p6eHZ2VXFUZlMyTUtCWFZYa1BUdkNuTS1KUENzS0I5ejNFMzN3dkNRY3l3?oc=5)
 
 ---
 
@@ -415,126 +535,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0hlMTd1LXo0VkdHbE5TeWROLWhYRVJ6cU1ib1lScmU0SHZkTGZiaTQ4b2Q2VW1xS25TYm44aFFFdVFYOFZObGFkSXB3emswUVZNcU5tZHB1ZGdzdW1vczNvUXRfZkZfejZ1cW9yempBYU5HYTU4cXZLMTRjVENjRXVCNHZOb1dQeTZNS29BaU5yMkswT3VGUWtVbw?oc=5)
-
----
-
-### [만져서 나누고, 희망을 전하세요": 어려운 여성을 위한 2,010건의 무료 암 검진](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNUxXYTZha2x3OVp5YTNSQkN2MGhGckVoRkNnbFRjNkJHUXFVdDFCT1VDa2hhbk43SS1ydEZUbXczdVhMZGk5Y2VOR19nVjhrVDIydFFiOHVqbFE4OVU1dVJ0RjNuaHR2aWFjdVBWTW9aMW1DeDBoZk9ya3Q2UmtpcWZfRUtZclhHX29xcmVvTWg5ZVc5eVpPbGNaSm8tQ2hHYm5sYnFWSmNlZHhGcHpWWUFzaW16VjFWRGpPbmpHbWNUYW9LWl90UnRaVS12UERHTUNGZQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNUxXYTZha2x3OVp5YTNSQkN2MGhGckVoRkNnbFRjNkJHUXFVdDFCT1VDa2hhbk43SS1ydEZUbXczdVhMZGk5Y2VOR19nVjhrVDIydFFiOHVqbFE4OVU1dVJ0RjNuaHR2aWFjdVBWTW9aMW1DeDBoZk9ya3Q2UmtpcWZfRUtZclhHX29xcmVvTWg5ZVc5eVpPbGNaSm8tQ2hHYm5sYnFWSmNlZHhGcHpWWUFzaW16VjFWRGpPbmpHbWNUYW9LWl90UnRaVS12UERHTUNGZQ?oc=5)
-
----
-
-### [엠비디 '온코센시', 자궁내막암 검사 출시로 5개 암종 확대… IPO 성장 전략 '속도'](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YNFhJd00yU0tNS3BPVEREWWpIeWY1dUVFTHZacGNBck5fQnVEUGFQUjhlM3lweGc0c2hZdXBSa2tkXzM4RHh6OWsyaGVHNkMzZ0NxUC1qNWctNXFZOGR0dUh2QjA0ZjQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YNFhJd00yU0tNS3BPVEREWWpIeWY1dUVFTHZacGNBck5fQnVEUGFQUjhlM3lweGc0c2hZdXBSa2tkXzM4RHh6OWsyaGVHNkMzZ0NxUC1qNWctNXFZOGR0dUh2QjA0ZjQ?oc=5)
-
----
-
-### [엠비디, '온코센시' 대상 암종 자궁내막암 확대](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ba1VGYXBpem5pazg2TUhrWnFhMXpNSTNDQVU0NWFVcExaWTZpd3p1Nk1NOEpXYXFNaXRJWWhrQkdLQUtLMXRCMktWZGNRZlFDcnZfTlRXNUFaSlNhNVBDMTl0LWZXc2lTVTdwQjBwNNIBc0FVX3lxTE9WNVllSFN4dnZHWUVUSXA5TEhTLXMtWjFLMVh0UlkzMzYzM2NhbXVYOE8wUmFPckpCYjkzX29JM2thbHpzcTh3bFVuWWRocDhPTTlLNEFEYjlPMlZuY0xPenB5bnpwcTlhQjV2cDR1R2FXUmc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [데일리한국](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ba1VGYXBpem5pazg2TUhrWnFhMXpNSTNDQVU0NWFVcExaWTZpd3p1Nk1NOEpXYXFNaXRJWWhrQkdLQUtLMXRCMktWZGNRZlFDcnZfTlRXNUFaSlNhNVBDMTl0LWZXc2lTVTdwQjBwNNIBc0FVX3lxTE9WNVllSFN4dnZHWUVUSXA5TEhTLXMtWjFLMVh0UlkzMzYzM2NhbXVYOE8wUmFPckpCYjkzX29JM2thbHpzcTh3bFVuWWRocDhPTTlLNEFEYjlPMlZuY0xPenB5bnpwcTlhQjV2cDR1R2FXUmc?oc=5)
-
----
-
-### [[뉴스줌인] "검진 사각지대 암 겨냥"…FDA 승인 다중암 혈액검사, 무엇을 찾고 무엇을 놓치나](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWXhydUpQM2cwOTh2OHdHUElMNDJnSkRrU3g5VHl4M0pNT0FkSHZYd1EtOF9Ja2lKbGpIZTh2REVyMTNIemp2S2VvbThOYl9xcTJzaGE2NXFrVl9jR19LNDREWmFSbU4yNmc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [데일리팝](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWXhydUpQM2cwOTh2OHdHUElMNDJnSkRrU3g5VHl4M0pNT0FkSHZYd1EtOF9Ja2lKbGpIZTh2REVyMTNIemp2S2VvbThOYl9xcTJzaGE2NXFrVl9jR19LNDREWmFSbU4yNmc?oc=5)
-
----
-
-### [“악성종양”·“국민 기만”…TK 의원들, 曺 탄핵소추한 민주당 맹공](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PSG05OHk4Rmd0MjBfTU1HUFF4aFZHVFUtZTdPbzFhRW5lazZtNVNiSWE3NlpaaGhqa0lMb20tOUdtZU56SlFyV2wzVVoxQ2c0aGRKVU9wWFNOdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">악성종양</span>
-
-<span class="news-basis">연결 근거: “악성종양” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [경북매일](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PSG05OHk4Rmd0MjBfTU1HUFF4aFZHVFUtZTdPbzFhRW5lazZtNVNiSWE3NlpaaGhqa0lMb20tOUdtZU56SlFyV2wzVVoxQ2c0aGRKVU9wWFNOdw?oc=5)
-
----
-
-### [[서울행정법원 판결]외기순환장치가 설치되지 않은 밀폐된 공간에서 필터가 장착되지 않은 3D 프린터를 장시간 사용해 육종암이 발생한 사안에 대해](https://news.google.com/rss/articles/CBMieEFVX3lxTE0zLXFVV1RiQmxmSmg2QXlpN3VablVfNVY2QkczVnlpcHkwWVdEbllYZGVDV08zanRySzdVUWFMc245N253ajFJZXFYZ0NfZ0xvTlZFZkVUdUpfMWhERVdQalJNUUVHb21WbHJkb0RuWlNVaFdIUDhYSQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [로이슈](https://news.google.com/rss/articles/CBMieEFVX3lxTE0zLXFVV1RiQmxmSmg2QXlpN3VablVfNVY2QkczVnlpcHkwWVdEbllYZGVDV08zanRySzdVUWFMc245N253ajFJZXFYZ0NfZ0xvTlZFZkVUdUpfMWhERVdQalJNUUVHb21WbHJkb0RuWlNVaFdIUDhYSQ?oc=5)
-
----
-
-### [미국 연구진, 뇌종양 유발 IDH 돌연변이 기전 규명](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVd2gzMW9MMEY4M2xsQ0hpTE03Z3F2ell6bjA0Z3hXMk1ZTVFCaHhrMWxWTVhObUxjczFHVzkyb3BWVk00a3NZTjUwdFgyVmlkVF8zZ09B?oc=5)
-
-2026-12-21 <span class="news-indication-tag">종양</span>
-
-<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVd2gzMW9MMEY4M2xsQ0hpTE03Z3F2ell6bjA0Z3hXMk1ZTVFCaHhrMWxWTVhObUxjczFHVzkyb3BWVk00a3NZTjUwdFgyVmlkVF8zZ09B?oc=5)
-
----
-
-### ["내가 암이라니"…윤도현, 데뷔 31년차 로커 인생이 확 바뀐 순간](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmFWdi02ZURSMXhEeUtPMl84bTRWb1hmdFNTbEx1ek1TUk84NTA3dzFhQmpfcnJ5MmVnNEdqRzJScFNRdElabXhmUVZnWkQ4N2Zmb2k5WG9HNlR0bTdTUHlSaUthczNld2RhY3l1UHRLVko3LWlfTVhVTG1INXVXQXZSVkI2QWpCaDNMNWg0NkpDem9V?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [조선일보](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmFWdi02ZURSMXhEeUtPMl84bTRWb1hmdFNTbEx1ek1TUk84NTA3dzFhQmpfcnJ5MmVnNEdqRzJScFNRdElabXhmUVZnWkQ4N2Zmb2k5WG9HNlR0bTdTUHlSaUthczNld2RhY3l1UHRLVko3LWlfTVhVTG1INXVXQXZSVkI2QWpCaDNMNWg0NkpDem9V?oc=5)
-
----
-
-### [피 한 번 뽑아 최대 100종 암 신호 포착…美 FDA 첫 승인](https://news.google.com/rss/articles/CBMib0FVX3lxTFBETklfRm1hZUIwSXpyUGhmUUhOSDdGYzhVSmNsbnFuYUhPdW5RZThDRmJhOHdYOTVBeFJDSmpvdFZzUzBTOGFHbk8yd09ET3R0QlF6OXp3UXhsZ1VlZXB0VVpzVnFkZ3cySUh3NGRLTdIBZkFVX3lxTE1FaGxYcHo5NjhKWGY4WXladmlMSUtCNHEwNlg4empWdTB5ZUtlWGh3MDdzR1o3WmFoQlItZUpHTGt1RTItaUVMVkpzTWFMVEh3a0E5MDhRX3I3ajkzQVRlbnk0R0tiQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFBETklfRm1hZUIwSXpyUGhmUUhOSDdGYzhVSmNsbnFuYUhPdW5RZThDRmJhOHdYOTVBeFJDSmpvdFZzUzBTOGFHbk8yd09ET3R0QlF6OXp3UXhsZ1VlZXB0VVpzVnFkZ3cySUh3NGRLTdIBZkFVX3lxTE1FaGxYcHo5NjhKWGY4WXladmlMSUtCNHEwNlg4empWdTB5ZUtlWGh3MDdzR1o3WmFoQlItZUpHTGt1RTItaUVMVkpzTWFMVEh3a0E5MDhRX3I3ajkzQVRlbnk0R0tiQQ?oc=5)
-
----
-
-### [귀밑이나 볼·턱 주변에 만져지는 작은 혹 “침샘암" 위험 신호](https://news.google.com/rss/articles/CBMickFVX3lxTE5qSzQ1cEFBUlNOQnNmNlB6cjFpRUJMRG1odDh1RkY1NGQxeHhlbHhGWXRUTVJTUlQ1bHNieHZRVVhtcUF1MFNzdk91ajQ5YU5Ja29YT2lDZkNFWUVlNjlVS2xYV3lDRmxyLWVGT2VJTUgxQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5qSzQ1cEFBUlNOQnNmNlB6cjFpRUJMRG1odDh1RkY1NGQxeHhlbHhGWXRUTVJTUlQ1bHNieHZRVVhtcUF1MFNzdk91ajQ5YU5Ja29YT2lDZkNFWUVlNjlVS2xYV3lDRmxyLWVGT2VJTUgxQQ?oc=5)
-
----
-
-### [대장암 3기, 항암치료 생략 가능할까?…혈액검사·AI 활용 3상 임상 돌입 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zdVNsT084amhCemNQbTRDZkRza253SWVHNHY4Q2tOUTVBaWF0WHZoVmxoeExWSEwwam9OeTZSWE1fbXVpNjhwT1VDTzlGT05OQ1VCcg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zdVNsT084amhCemNQbTRDZkRza253SWVHNHY4Q2tOUTVBaWF0WHZoVmxoeExWSEwwam9OeTZSWE1fbXVpNjhwT1VDTzlGT05OQ1VCcg?oc=5)
-
----
-
-### [윤도현 “암 투병 전엔 욕망 많았는데 이젠 숨 쉬는 것도 감사해” (션과 함께)](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ta1l3MjZGZXhYd2dzelIwYlBKcG5mbzdCcUdTNlZ5c01ERE5XOXE5aTgxUGVYZnpDX3gzX3VESElQSjhtX3Z2UHd4dHpsV21yLV9ERzZNUDIzdTZXM2Jmb2hxU29ZUnBV?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘악성 흉막 중피종 (malignant pleural mesothelioma)’ (L2)</span>
-
-출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ta1l3MjZGZXhYd2dzelIwYlBKcG5mbzdCcUdTNlZ5c01ERE5XOXE5aTgxUGVYZnpDX3gzX3VESElQSjhtX3Z2UHd4dHpsV21yLV9ERzZNUDIzdTZXM2Jmb2hxU29ZUnBV?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pantoprazole 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/pantoprazole/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Pantoprazole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Pantoprazole 관련 뉴스는 무엇인가요?">
-<strong>Pantoprazole</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Pantoprazole</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/pantoprazole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
 
 ### [수면공학소 역류성 식도염 베개, 대형, 그레이, 50x51x17cm, 1개](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBIWlQxZXo3c2pVNDczVUpXejVmRlRoSzNXQmJJc0lMTERoYlgtcW9QQWxMcnM5bklwYVNkcVloaTQ?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">연결 근거: “역류성 식도염” → 기존 적응증</span>
 
 출처: [toss.im](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBIWlQxZXo3c2pVNDczVUpXejVmRlRoSzNXQmJJc0lMTERoYlgtcW9QQWxMcnM5bklwYVNkcVloaTQ?oc=5)
+
+---
+
+### [건강한 식생활로 해결한다! 역류성 식도염 ‘완화 비책’](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wVU9XVVFUak1RNTFWQmVjQUVDekktYmF4QnJiQjcxSmJOSnB6VmVmVjViMDZJSkpRY3d6VkZxdldwbkR6OC1RQWotS3FuS3I4alJWMy1IeDFVZUJ2NUdNSjhWZFlhaVZTcElpN09Ocw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">역류성 식도염</span>
+
+<span class="news-basis">연결 근거: “역류성 식도염” → 기존 적응증</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wVU9XVVFUak1RNTFWQmVjQUVDekktYmF4QnJiQjcxSmJOSnB6VmVmVjViMDZJSkpRY3d6VkZxdldwbkR6OC1RQWotS3FuS3I4alJWMy1IeDFVZUJ2NUdNSjhWZFlhaVZTcElpN09Ocw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Hydroxocobalamin 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/hydroxocobalamin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Hydroxocobalamin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hydroxocobalamin 관련 뉴스는 무엇인가요?">
-<strong>Hydroxocobalamin</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Hydroxocobalamin</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/hydroxocobalamin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
 
 ### [옆 동네는 무료인데…대상포진 접종도 지역 격차 - KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YczNJVVpPQ1phQU5xN0JncW1kcEp6UWlsemdUUFNaR1doamgtTkU5U0FYVEJOdm1Uc1NzWW5MWThIRjRfc0xSdUJnT2FhY3A2Rm1Bby1zcWpMR3c?oc=5)
 
@@ -63,6 +63,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “신경통” → 기존 적응증</span>
 
 출처: [공감신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUEdFc2MtRGpMMVBKTE56YUtYU0dKU0dESzVVRjVhYk84N1JuM1lqUDNIOGlsaVpZY3JwSDJ6VlgtTk9pSTNxWDR0TjhCNHpRMmhBd3BQSFhJMWxSUVpabFFiaHhHbXpW?oc=5)
+
+---
+
+### [뼈·관절 통증으로 오인하기 쉬운 대상포진, 신경 손상 막는 골든타임과 예방법](https://news.google.com/rss/articles/CBMiXEFVX3lxTE90S29DVm1HMktPMXZsNEZzMG00VGcwRlBwRmEwM2lqMC02V1pBV2FnSHFySWxCM2ZEUkpJRWhqTjZXMGIwSHVpblUwTGpTalNxOHFnQjZ5cUc0S05O?oc=5)
+
+2026-12-18 <span class="news-indication-tag">신경통</span>
+
+<span class="news-basis">연결 근거: “신경통” → 기존 적응증</span>
+
+출처: [livesnews.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTE90S29DVm1HMktPMXZsNEZzMG00VGcwRlBwRmEwM2lqMC02V1pBV2FnSHFySWxCM2ZEUkpJRWhqTjZXMGIwSHVpblUwTGpTalNxOHFnQjZ5cUc0S05O?oc=5)
 
 ---
 

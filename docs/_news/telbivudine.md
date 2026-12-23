@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Telbivudine 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/telbivudine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Telbivudine 관련 뉴스
@@ -55,9 +55,9 @@ last_modified_at: 2026-12-22
 
 ### [술 안 마시고 간 수치 정상이어도 안심 금물…B형간염 환자 간암 주의](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
 
-2026-12-22 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+2026-12-22 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
 
-<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증; “만성 B형간염” → 기존 적응증</span>
 
 출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
 

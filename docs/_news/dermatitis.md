@@ -3,9 +3,9 @@ layout: default
 title: "피부염 (dermatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 25개."
+description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 25개."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 피부염 (dermatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="피부염 (dermatitis) 관련 뉴스는 무엇인가요?">
-<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 25개입니다.
+<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 25개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -58,7 +58,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (17건)
+
+### [“재발할수록 더 심해져”… 이정재가 털어놓은 지독한 피부염](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+2026-12-23
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+---
 
 ### [주사피부염 진단, 혈액 검사만으로 충분할까… 임상적 유용성 입증 실패 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
 
