@@ -1,5 +1,11 @@
 
 
+## 許可證來源（nedrug.mfds.go.kr）連線與 Referer（2026-12-23）
+
+- `scripts/license_adapter.py` 的 getExcel **要帶 Referer**（`https://nedrug.mfds.go.kr/searchDrug`）：不帶時伺服器回 200，但內容是「오류가 발생하였습니다」的 HTML 錯誤頁，不是 xlsx（另一台主機實測；先 GET 取 cookie 再帶 Referer 才成功）。commit 906f8835 已補。
+- **雲端 session 的容器連不上這個來源**：443 在 TLS Client Hello 之後被重置（固定約 12.9 秒），換 UA、TLS 1.2、HTTP/1.1、不送 SNI、不送 Referer 都一樣；port 80 通（302 轉 https）。`apis.data.go.kr`、`www.data.go.kr` 也一樣。所以本機不能代跑 Kr 的許可證流程，只能用 GitHub Actions。
+- GitHub runner 則連得上：2026-12-23 以一次性 workflow 實測 `https://nedrug.mfds.go.kr/searchDrug` http=200（4.3 秒）。12-21～12-23 連續幾次「下載失敗：連線逾時」是來源端間歇性拒連，重跑即可（改 `.github/release-request` 推 main）。
+
 ## 原適應症取自多成分配方的頁更正（2026-12-01）
 
 用戶 2026-12-01 決定「只改確實錯的那類」：快速總覽原適應症寫的是多成分配方（胺基酸配方、維生素／礦物質複方、感冒或祛痰複方、透析液、心臟停搏液、順勢療法複方等，本藥只是其中一個成分）的適應症或類別原文的頁，逐頁對照證據包全部品項（Release data-20261130-165518）更正：本藥另有自己單方或主成分品項的改成該品項的登記原文，沒有的改成本站「本地資料未記載」寫法。
