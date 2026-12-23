@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cefpodoxime 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/cefpodoxime/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Cefpodoxime 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Cefpodoxime 관련 뉴스는 무엇인가요?">
-<strong>Cefpodoxime</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Cefpodoxime</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/cefpodoxime/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
+
+### [병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
+
+2026-12-22 <span class="news-indication-tag">균종</span>
+
+<span class="news-basis">연결 근거: “균종” → 기존 적응증</span>
+
+출처: [IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
+
+---
 
 ### [“하루 걸음 수 1000보 이상 줄었다면… 무릎 골관절염 의심을”](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHbUZVUHBmbUVvemtwSW9nLURkaExObU9acVlpQi1OdmhrLTFwUk83NDAySlRQWlJjMmhCOVlEYk9fZUllV20xd3NyRXp4NVhaY3ZBSzhRcDRXTUZBLVdsOE5BUHlBakdKX2pzOGRoZDAyNGZKZ2fSAWZBVV95cUxOc05pNmtMUEtEb09QVVplRVkxV0dMQVZ5NHNkeWd2dUEyUFJpRmZLSDNHNGg3STBZNW9RbS1NRGF4VjVmeUF2NVQtWkp4aGJtUlpKanp0SC1HQ25yR3p6UzMzMk0zLWc?oc=5)
 

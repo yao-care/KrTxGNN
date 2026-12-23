@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Iloprost 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/iloprost/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Iloprost 관련 뉴스
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“혈당·혈압만 잘 관리하면 될까?”… 만성질환자가 놓치기 쉬운 예방접종](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
+
+---
 
 ### [고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반질환' 맞춤형으로](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oM2pCRUhaeXpmazlSWGNZVEZnN0NXdHllV3o2Q0c1ZXBSVzFtUUhOd21nMjQyRVhQY2FBTWxPeGhYZVljbXgtSmlaUTZRTXhKei1SQmN3U2o4RE3SAWBBVV95cUxPc1N0U2psQjh1ZzNJTGVnVnBCUUo2NTJGOU42OFUxQ2p2WDNHVE91LThtMUp3b2FsYXh0Y0oybUFXNVp1dndyX2xWd0c1X0FkbHprMXU3M0ZqWmlzUVM1WXo?oc=5)
-
----
-
-### [임신 중 고혈압, 출산 후 심혈관질환 위험 높여 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVFg5MWFFN2lvY1ZJazBuRmdOQ3gyY3FiMmVOeWJBMWVvaUxXMEM1bHpTQVI5YzZqRWNmYzB4RU9hQVJyc2hVRGY2dUVaNzNhbDVLcQ?oc=5)
 
 ---
 

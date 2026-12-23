@@ -3,9 +3,9 @@ layout: default
 title: "관절염 (arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 29개."
+description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 29개."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 관절염 (arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="관절염 (arthritis) 관련 뉴스는 무엇인가요?">
-<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 29개입니다.
+<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 29개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -56,7 +56,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (24건)
+
+### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
+
+2026-12-23
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
+
+---
 
 ### [하루 걸음 수, 평소보다 1000보 줄었다면…무릎 관절염 신호일수도](https://news.google.com/rss/articles/CBMib0FVX3lxTE90UF96Y3ZLX2JOamxsRjgwSzJ4eDVRc3VyaUlUdUxjMXgxc0pVY2lFeVVWOGN2RzRMbEx1clZ6V1N3S29haWhtTzFKUFhNV2FidjExNjZONGlnLWlEM2VueWFRcWl2VWxaVGlFck1GQdIBZkFVX3lxTE5aNU1Ddzg1QUNVQzkyX1hGWXNHdFVTMzZYTkNIUVAyWVAyYWpXSDJiWnRwU0RNV21vQlQ5ejBGRXB1eklXMWNMaXVKczNBeGtxQXpQeUNXT2hjcEItUXY2NDhqX2tfZw?oc=5)
 

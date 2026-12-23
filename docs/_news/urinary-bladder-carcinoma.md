@@ -3,9 +3,9 @@ layout: default
 title: "방광암 (urinary bladder carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 20건, 관련 의약품 2개."
+description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 2개."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # 방광암 (urinary bladder carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="방광암 (urinary bladder carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 관련 의약품은 2개입니다.
+<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (23건)
+
+### [MSD·모더나 항암백신, 흑색종 넘어 방광암까지 '전진'](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
+
+2026-12-22
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
+
+---
+
+### [‘임핀지’, 위암ㆍ방광암ㆍ폐암 적응증 올해 ‘급여 탑승’ 막차 예약](https://news.google.com/rss/articles/CBMickFVX3lxTE9jc1M0ajBabTRra1FrdnhMVXVZZVZneEh6N2tpbTB4YlBvZEE0aXRhcm9Jdkp6NVhaUkNFRUphWmtQeVFwU0ZCdjc2M2VPWHVtZkw1Z19tQzVhWXF4dG9mQWktUVBGQUZwakhQOEpLZmxyd9IBdkFVX3lxTE5VdmdXWGdSUGd0RmYxOWQwM2RzMUw5RGlYNTVOTUpYY2RpS1llTWY4Rmt0Vm0tV3NaM0gtYnNnVlMwVlVraldnMUdXQ3BQSjFneEVSazFUdUpXZzU3Q1V2bC1XOFNkUm4yaVpZcnZHVTQ3VTFpblE?oc=5)
+
+2026-12-22
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9jc1M0ajBabTRra1FrdnhMVXVZZVZneEh6N2tpbTB4YlBvZEE0aXRhcm9Jdkp6NVhaUkNFRUphWmtQeVFwU0ZCdjc2M2VPWHVtZkw1Z19tQzVhWXF4dG9mQWktUVBGQUZwakhQOEpLZmxyd9IBdkFVX3lxTE5VdmdXWGdSUGd0RmYxOWQwM2RzMUw5RGlYNTVOTUpYY2RpS1llTWY4Rmt0Vm0tV3NaM0gtYnNnVlMwVlVraldnMUdXQ3BQSjFneEVSazFUdUpXZzU3Q1V2bC1XOFNkUm4yaVpZcnZHVTQ3VTFpblE?oc=5)
+
+---
+
+### ['임핀지+파드셉', 방광암 보조요법서 새 가능성 확인](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtLThNcDJkbF9CVkdZV2pXSk5mUThGYTlMMlVzYS00ZF9wcFFpcWstUXc4Zy1TU1ViYng3UTVJMWlncWxPUXVDUlc2ME43SXVLdTRN?oc=5)
+
+2026-12-22
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtLThNcDJkbF9CVkdZV2pXSk5mUThGYTlMMlVzYS00ZF9wcFFpcWstUXc4Zy1TU1ViYng3UTVJMWlncWxPUXVDUlc2ME43SXVLdTRN?oc=5)
+
+---
 
 ### [머크·모더나, mRNA 암 백신 방광암 임상 2상 확장 기준 충족… 흑색종 넘어 고형암 치료 가능성 입증](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMbFcycHY1TmR6cEJHa3AtNUFicW9DM2hOME96aVRxRUlPQUxpbkU2NG54TGFUU05lc2s1dUUyWHBvaWQ3RVJHWU5WREZjNkd0NlJ3?oc=5)
 

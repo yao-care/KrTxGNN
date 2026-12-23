@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Talniflumate 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/talniflumate/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Talniflumate 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
+
+---
 
 ### [아침에 머리 감았는데 오후면 정수리 냄새…탈모와 연관 있을까](https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcDZPOU5pTWpsenlvQzhMLWFZOUJTNnpPdVVVdDZKNnc4Z05lQk5XTk5lRlktdldUQnRBSU91em1DcU44T2FIWGlKQ3AzcDg2cW5CWXRfWWc1T25TV0J5TldfclZGak94Rnlqcg?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBZakZ6MUNJQU5UWHB3U1B4YTdKVTR3dXBZd0pjLUZDM2pLUlkwLTh1N0lJSklYRUd1UE12Mmwxc25fc3VNRTNyanBqMUg4T2tTMTVoblBBbWlLOFczdS1oVm9JeGZLQThJS2Z0Yg?oc=5)
-
----
-
-### [샤페론 자회사 니즈테크, 탈모 증상 완화 샴푸 출시…두피·모발 관리 시장 진출](https://news.google.com/rss/articles/CBMibEFVX3lxTE5pZW9ZdldQMWh3M1lwN09NRTJXa0xmMXZzeV92UGtoYVBZdmJ3SUVwSWtpRWNveGtlWDg2LW9JcmxnQUVwb1VhVHl2b0lNUm1RNHZjYUJBeUp2bzA2MVY1Z25sbEVOSUJaQjNvbQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [뉴스플릭스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5pZW9ZdldQMWh3M1lwN09NRTJXa0xmMXZzeV92UGtoYVBZdmJ3SUVwSWtpRWNveGtlWDg2LW9JcmxnQUVwb1VhVHl2b0lNUm1RNHZjYUJBeUp2bzA2MVY1Z25sbEVOSUJaQjNvbQ?oc=5)
 
 ---
 

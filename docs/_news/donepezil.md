@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Donepezil 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Donepezil 관련 뉴스
@@ -42,13 +42,23 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
-### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+### [나이 들어서일까? '노화'와 '병의 신호' 구분법](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">치매</span>
 
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+출처: [조세일보](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
+
+---
+
+### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [dongascience.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
 
 ---
 
@@ -129,6 +139,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [청년일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE96RmtpQzhON0tHbVZXSG1lOG9UY05MTmYxeF83WjZfLUE4MXlCMThBaDVtS2ZJM3dwZ2hnblI0MnFCS09xX3dIaDRzekluSWdVRDJ3ZWhwaG15RkJfUDdEU28zWXBEbWNnRVE?oc=5)
+
+---
+
+### [지엔티파마,치매 치료제 ‘크리스데살라진’ 신규 결정형 특허 일본서 첫 등록결정](https://news.google.com/rss/articles/CBMid0FVX3lxTE5zMElTeTU2am85U2dqYkFGeVkxY3dNNGpiM0RwdlZTVm04OWdtVjJXSlFrdmxXM1FZdUhPZFdoYTVVY1BpcGVnaGc5R0pNY3RqeVVuWl9QUW5ZN2pVRlVNbVNkamYzV1NpWHB6UGJnZzJUVlRqbFJn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMid0FVX3lxTE5zMElTeTU2am85U2dqYkFGeVkxY3dNNGpiM0RwdlZTVm04OWdtVjJXSlFrdmxXM1FZdUhPZFdoYTVVY1BpcGVnaGc5R0pNY3RqeVVuWl9QUW5ZN2pVRlVNbVNkamYzV1NpWHB6UGJnZzJUVlRqbFJn?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [데일리메디](https://news.google.com/rss/articles/CBMidEFVX3lxTE1MVXdLYmRQRHM3RGtESFhqMGZqSmlpa3g2THkydHdVWkoxSkU5RDM0Z1Rzdkl6WThza0h3ZGhlV3BmTE0yNDJsT2dBNW9rbDFqNERObzRyUkpZVGJvRXZRZkV0Y0F6RnRkb1ZHSjMwT1NWWlNM?oc=5)
-
----
-
-### [생쥐로 풀지 못한 치매 비밀, 반려견 통해 밝힐 수 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTFBCVHYwWThaaFNJZy1kdmY0VmR5QzUxOHljYTlmWjJoWTEyNWRhWGxlVkNBb0J1WTB5OVNTTkRXQkhjSk1KSHRub3lKd0s1T3cwc0Z5SnV5a3NhTVN1cHpnemdGNENIeVd5c2dpcWVQMC1CQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBCVHYwWThaaFNJZy1kdmY0VmR5QzUxOHljYTlmWjJoWTEyNWRhWGxlVkNBb0J1WTB5OVNTTkRXQkhjSk1KSHRub3lKd0s1T3cwc0Z5SnV5a3NhTVN1cHpnemdGNENIeVd5c2dpcWVQMC1CQQ?oc=5)
-
----
-
-### [치매 상병자 104만명 시대…경도인지장애 조기 관리, 치료 선택지는](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rUkRTTXNTY1daMkR5am9aZEtSdkk2eHZ0UzJ3X2U1UVBTUXRwTDdMcFpSYmhzYVdhSXN0QVVma1ZQVHZzYnJERk9mTnAydk1tRlpia0hqX3lfY0pNVXQyUWxpOA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rUkRTTXNTY1daMkR5am9aZEtSdkk2eHZ0UzJ3X2U1UVBTUXRwTDdMcFpSYmhzYVdhSXN0QVVma1ZQVHZzYnJERk9mTnAydk1tRlpia0hqX3lfY0pNVXQyUWxpOA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Moxifloxacin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Moxifloxacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Moxifloxacin 관련 뉴스는 무엇인가요?">
-<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (45건)
+
+### [병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
+
+2026-12-22 <span class="news-indication-tag">균종</span>
+
+<span class="news-basis">연결 근거: “균종” → 기존 적응증</span>
+
+출처: [IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
+
+---
 
 ### [혈액암 환자들이 질병을 발견하는 데 도움이 된 증상에 대해 이야기합니다.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS21KSW9EVmQxakM0RjBXY25hQ1VmdnJNSnpwQ3NhYmt1Q1RWSXdhQXVjZ3BFR2VLYmZ6NlNMSGlZdVFlenZDQ2RHUjdvcmhOOWh6cUFISnp2WkVwU0x6YmdpRzBJRTQwbzJ1Q1pKbEoxeUVZcXJzc2pYaGZRSlo3aWxaXzRSdHhtc1NhRlV0QUdkV1E?oc=5)
 

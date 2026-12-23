@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Orlistat 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Orlistat 관련 뉴스
@@ -34,6 +34,36 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [서울대병원, 당뇨병콩팥병 환자별 정밀의료 모델 제시](https://news.google.com/rss/articles/CBMiakFVX3lxTE5wR0Y5TlUxLTZHblJvV3k4Vkd4ZkFkQ19RUFkydENWdWV4ZUlyYnBMTWRhM2ZQQktTaDFvcVpRZnp0dkVOOFZLcl9zSlpvYmJlR2RzZ0Z6elpqbW9aY1EzRDZ2OWtmQjdhRWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5wR0Y5TlUxLTZHblJvV3k4Vkd4ZkFkQ19RUFkydENWdWV4ZUlyYnBMTWRhM2ZQQktTaDFvcVpRZnp0dkVOOFZLcl9zSlpvYmJlR2RzZ0Z6elpqbW9aY1EzRDZ2OWtmQjdhRWc?oc=5)
+
+---
+
+### [“혈당·혈압만 잘 관리하면 될까?”… 만성질환자가 놓치기 쉬운 예방접종](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증; “혈압” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
+
+---
+
+### [[기획① 환자단체의 오늘과 내일] 한국1형당뇨병환우회 “영화 ‘슈가’ 개봉·췌장장애 신설, 올해 가장 큰 성과”](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xMTJXdEFRSUV1Y29CWHJLUXVRcERBaEVBOU9mX0VNelBUUmFsQTQxckNHV1luQ2RFdFlYS19uS3hobW5vRnVsaWY5dmo2YlViMTc4MmNB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xMTJXdEFRSUV1Y29CWHJLUXVRcERBaEVBOU9mX0VNelBUUmFsQTQxckNHV1luQ2RFdFlYS19uS3hobW5vRnVsaWY5dmo2YlViMTc4MmNB?oc=5)
+
+---
 
 ### [서울대병원, 당뇨병콩팥병 정밀의료 4단계 모델 제시 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE85TkFfenUyUVVaVlNTVS1aODRTQjNGZDdEMFhxTHdMSjJsdkZNb1p4LXl4OFVTX1hxZUxpUDlzd0pySGlzUXJPWFVydXdzc0NSbndYOUFZbw?oc=5)
 
@@ -502,36 +532,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6X2l3TS1VX091X05sSU5iMHhlWUtxeUJFQ2lGRVNyTG1fOE9GdnlHVGdlMFViRzJKeXUwcUVSQm1FdXhTbkJPSUx6VTRJek0?oc=5)
-
----
-
-### [체중은 정상인데 혈당이 높다면… 당뇨 위험 10배 키우는 내장지방의 실체](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zUTlsOURiZ1lEUkM3M290TGZES09DaW9pYTVFZlNTb3VTYlQwSktRMmRiMnlTUFZOZDVUSDVzaUVnb1p3d3lfRTJnTmJUM0xiTE9n?oc=5)
-
-2026-12-15 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zUTlsOURiZ1lEUkM3M290TGZES09DaW9pYTVFZlNTb3VTYlQwSktRMmRiMnlTUFZOZDVUSDVzaUVnb1p3d3lfRTJnTmJUM0xiTE9n?oc=5)
-
----
-
-### [“혈당 관리, 체중보다 내장지방이 관건”... 당뇨병 위험 최대 10배까지 차이](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
-
----
-
-### [이 닦았을 뿐인데 혈당 오를 수도…매일 쓰는 칫솔에 이런 '비밀'이?](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMV95QXhUUzJETjJrOTZLM1Q4ZmtSSVJoemswcVhmUFNIUkYwNmZuUDc0bzIwUUpaTWpFRnJFNEo2ZTZLXzdYcEl1a3BHSFc4aHdnVTVRMS1KUV8xVVo0Zg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMV95QXhUUzJETjJrOTZLM1Q4ZmtSSVJoemswcVhmUFNIUkYwNmZuUDc0bzIwUUpaTWpFRnJFNEo2ZTZLXzdYcEl1a3BHSFc4aHdnVTVRMS1KUV8xVVo0Zg?oc=5)
 
 ---
 

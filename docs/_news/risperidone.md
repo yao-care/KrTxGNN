@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risperidone 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Risperidone 관련 뉴스
@@ -38,13 +38,33 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
-### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+### [70년 묵은 조현병 치료 공식...코로나 잡은 mRNA로 새 길 연다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [자유일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
+
+---
+
+### [나이 들어서일까? '노화'와 '병의 신호' 구분법](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">치매</span>
 
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+출처: [조세일보](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
+
+---
+
+### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [dongascience.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
 
 ---
 
@@ -155,6 +175,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
+
+---
+
+### [지엔티파마,치매 치료제 ‘크리스데살라진’ 신규 결정형 특허 일본서 첫 등록결정](https://news.google.com/rss/articles/CBMid0FVX3lxTE5zMElTeTU2am85U2dqYkFGeVkxY3dNNGpiM0RwdlZTVm04OWdtVjJXSlFrdmxXM1FZdUhPZFdoYTVVY1BpcGVnaGc5R0pNY3RqeVVuWl9QUW5ZN2pVRlVNbVNkamYzV1NpWHB6UGJnZzJUVlRqbFJn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMid0FVX3lxTE5zMElTeTU2am85U2dqYkFGeVkxY3dNNGpiM0RwdlZTVm04OWdtVjJXSlFrdmxXM1FZdUhPZFdoYTVVY1BpcGVnaGc5R0pNY3RqeVVuWl9QUW5ZN2pVRlVNbVNkamYzV1NpWHB6UGJnZzJUVlRqbFJn?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [허프포스트코리아](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5)
-
----
-
-### [[싱귤래리티헙] 이렇게 조작된 면역 세포는 쥐에서 독성 알츠하이머 플라크를 제거했다. CAR T 세포가 뇌에서 지속적인 활성을 유지하도록 하는 것은 알츠하이머병 및 기타 신경 질환 치료에 새로운 길을 열어줄 수 있](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tcFMxd1YycDlfVE1sNkdwejdOMV8zd256VzFyaFB2X3pSWDRwT2FZRXJJMmI2OERkQ2lkdjNFbTI?oc=5)
-
-2026-12-16 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tcFMxd1YycDlfVE1sNkdwejdOMV8zd256VzFyaFB2X3pSWDRwT2FZRXJJMmI2OERkQ2lkdjNFbTI?oc=5)
-
----
-
-### [대기 중 극초미세입자, 1㎤당 1만개 많을수록 치매 사망 위험 22% 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE5fQkFmM3dVYXh3dWdCTzdKV1hZMC1KZlFqbzUxcWp1a0ExLVNhcm9VT3QxVnpkTGpTYVBKVWtVVzJjaFBSc3ZCcUt5VG1rSWRDbW9NM3Ewb214Tm0xTlBPWm5Jc1cxTURNWmx5RA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5fQkFmM3dVYXh3dWdCTzdKV1hZMC1KZlFqbzUxcWp1a0ExLVNhcm9VT3QxVnpkTGpTYVBKVWtVVzJjaFBSc3ZCcUt5VG1rSWRDbW9NM3Ewb214Tm0xTlBPWm5Jc1cxTURNWmx5RA?oc=5)
-
----
-
-### [뚝배기 달걀찜 바닥까지 긁어 먹었는데…의사가 꼽은 최악의 조리법](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
-
-2026-12-15 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
 
 ---
 

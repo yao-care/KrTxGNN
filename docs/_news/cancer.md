@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "암 (cancer) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 20개."
 permalink: /news/cancer/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 암 (cancer) 관련 뉴스
@@ -47,6 +47,38 @@ last_modified_at: 2026-12-22
 
 ## 관련 뉴스 (50건)
 
+### [‘두 달에 한 번 염색하는’ 중년 여성, 대장암 위험 두 배로 높아](https://news.google.com/rss/articles/CBMif0FVX3lxTE9LNjJyRGFfNEdzTk9jYnlMbTBvU2NqX3FWS25IY2otZG03ZXplSlFFQ2hIdHhJYnpxS21HaFVsUS1NX0lqM0doVldGQkZ2ajdsMDFnZ29xWDVOU25LNUNteURLMFJrM0dJQ3MtZzF4VFhOR3U0ZDFfc1dXUE5vUmc?oc=5)
+
+2026-12-23
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9LNjJyRGFfNEdzTk9jYnlMbTBvU2NqX3FWS25IY2otZG03ZXplSlFFQ2hIdHhJYnpxS21HaFVsUS1NX0lqM0doVldGQkZ2ajdsMDFnZ29xWDVOU25LNUNteURLMFJrM0dJQ3MtZzF4VFhOR3U0ZDFfc1dXUE5vUmc?oc=5)
+
+---
+
+### [분당서울대병원, 성대 수술 후 흉터 줄일 단서 찾았다](https://news.google.com/rss/articles/CBMibkFVX3lxTE9UOG1JenhVbzFRUnZ5YnhKMkhxbGVRdFYzV0tJQU55U0xWbjZ3VXAwWm9LNFpBdk12U2czejdGOHdWcDFmdGhBTG93RURSbmZSUXdWYVRTWFJ4Y21OUUpoTDZjRzZubVI5YkpfdVpn?oc=5)
+
+2026-12-23
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE9UOG1JenhVbzFRUnZ5YnhKMkhxbGVRdFYzV0tJQU55U0xWbjZ3VXAwWm9LNFpBdk12U2czejdGOHdWcDFmdGhBTG93RURSbmZSUXdWYVRTWFJ4Y21OUUpoTDZjRzZubVI5YkpfdVpn?oc=5)
+
+---
+
+### [유방암 치료 뒤 안심했는데⋯심장병·뇌졸중 위험 예상의 2배](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6YlJ1X3pqVFg0ejVibXJqeGg0X2dvUWZmMGdudDJxRWRGd2Q0Z2ZPVkEycXUyMGJ3S00wTHd0T19zUQ?oc=5)
+
+2026-12-23
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6YlJ1X3pqVFg0ejVibXJqeGg0X2dvUWZmMGdudDJxRWRGd2Q0Z2ZPVkEycXUyMGJ3S00wTHd0T19zUQ?oc=5)
+
+---
+
+### [달 표면에서 ‘맨틀’ 암석 첫 발견](https://news.google.com/rss/articles/CBMickFVX3lxTFBYQTA0SThhVE9wTk0xeVBTeER3bU83WXU1MFZtLUM2QmZWb3MzZlo4aWpzanNLQk5uYjFYOEhydWJEeHJBQXVSQWVCa0pFLUtRR0pEOXFWT1hWUzk5TDJmamM4dkthVmI3cEhqQVBYekhkZw?oc=5)
+
+2026-12-23
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTFBYQTA0SThhVE9wTk0xeVBTeER3bU83WXU1MFZtLUM2QmZWb3MzZlo4aWpzanNLQk5uYjFYOEhydWJEeHJBQXVSQWVCa0pFLUtRR0pEOXFWT1hWUzk5TDJmamM4dkthVmI3cEhqQVBYekhkZw?oc=5)
+
+---
+
 ### [췌장암 항암제 내성에 도전하는 신약 후보…암 성장의 두 핵심 신호경로 동시 억제](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lVGkxTzJ6eHFCTmZqaU42VFZkMWNaQ0hxQnZXZE1HbTZvTDhrNzZMMXpQTzN0X09TYnlGcXM5aGNVNnlkZG16cm9BdHFHU1dhb2NZT0J1MWZ3R2dJOHNfczUxTUFjUFg1?oc=5)
 
 2026-12-22
@@ -71,6 +103,22 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [MSD·모더나 항암백신, 흑색종 넘어 방광암까지 '전진'](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
+
+2026-12-22
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
+
+---
+
+### [‘임핀지’, 위암ㆍ방광암ㆍ폐암 적응증 올해 ‘급여 탑승’ 막차 예약](https://news.google.com/rss/articles/CBMickFVX3lxTE9jc1M0ajBabTRra1FrdnhMVXVZZVZneEh6N2tpbTB4YlBvZEE0aXRhcm9Jdkp6NVhaUkNFRUphWmtQeVFwU0ZCdjc2M2VPWHVtZkw1Z19tQzVhWXF4dG9mQWktUVBGQUZwakhQOEpLZmxyd9IBdkFVX3lxTE5VdmdXWGdSUGd0RmYxOWQwM2RzMUw5RGlYNTVOTUpYY2RpS1llTWY4Rmt0Vm0tV3NaM0gtYnNnVlMwVlVraldnMUdXQ3BQSjFneEVSazFUdUpXZzU3Q1V2bC1XOFNkUm4yaVpZcnZHVTQ3VTFpblE?oc=5)
+
+2026-12-22
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9jc1M0ajBabTRra1FrdnhMVXVZZVZneEh6N2tpbTB4YlBvZEE0aXRhcm9Jdkp6NVhaUkNFRUphWmtQeVFwU0ZCdjc2M2VPWHVtZkw1Z19tQzVhWXF4dG9mQWktUVBGQUZwakhQOEpLZmxyd9IBdkFVX3lxTE5VdmdXWGdSUGd0RmYxOWQwM2RzMUw5RGlYNTVOTUpYY2RpS1llTWY4Rmt0Vm0tV3NaM0gtYnNnVlMwVlVraldnMUdXQ3BQSjFneEVSazFUdUpXZzU3Q1V2bC1XOFNkUm4yaVpZcnZHVTQ3VTFpblE?oc=5)
+
+---
+
 ### [위암 환자 복수로 생존 예측 가능성…특정 면역세포 지표 높으면 사망 위험 4배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Oa3pMLVpNMjR0SkFwSS1zRGRsUm9WVGNGV2hsUUF3bFlqRmM3ZURCSmlVNEduRWM5TEc2SnloVmgzWFl1WGdKRmExbFl4ZGNIM0NQWkFnel83aWtRTkxYWFBkb1h2MUhORzZJNA?oc=5)
 
 2026-12-22
@@ -92,6 +140,14 @@ last_modified_at: 2026-12-22
 2026-12-22
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE05NnRjRkRPb0d4OXVBRzFDVDJHX0tPWnZ5WjRyZHcxWHdCNl9pTmJXeHRkVURWOTl1MnFZWFB1bFRQNVMycU5IUzl2SGVCZ0RJX0RNUlJuVzRWaVNRYTdkWWlvVU9MRnVuUFlRMA?oc=5)
+
+---
+
+### [[산부인과 제대로 알기]뚜렷한 초기 증상 없는 ‘여성암’ 정기검진 통한 조기 발견 중요](https://news.google.com/rss/articles/CBMicEFVX3lxTE9VeUN2SzZTRnJPaGdLeFpsU3JsNmxQM240VVctQlluVDZKSnVpMmdNYjhybVlqa2lSQ3RqVjRRRVQxNEVxRTc3clo5N2dYaHN5NUFITWRYSUZWRS1sMEZ4eTdGd0t1LVUzb3pqRWxESE0?oc=5)
+
+2026-12-22
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE9VeUN2SzZTRnJPaGdLeFpsU3JsNmxQM240VVctQlluVDZKSnVpMmdNYjhybVlqa2lSQ3RqVjRRRVQxNEVxRTc3clo5N2dYaHN5NUFITWRYSUZWRS1sMEZ4eTdGd0t1LVUzb3pqRWxESE0?oc=5)
 
 ---
 
@@ -183,6 +239,14 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [엠비디, '온코센시'에 자궁내막암 검사 추가…적용 암종 5개로 확대](https://news.google.com/rss/articles/CBMibEFVX3lxTE9FVzREcWhOUDlrRUFrb3JiV3UweThoNFJ0c3VhTEEzbnItakdfX2ZkRmEzMktWc0F0ck5nQWVNZkpZbDBfTlBQeTNFc1FNcWV3TnhLVzR4aEpKZWVVdUNwRDUtUWx1VzVyMUVfLdIBckFVX3lxTE5jOVBOUU5NSUk2T1FVRWlGNWJvVEkwcjc1NzBrXzZwS29pdjd3M3ZsSDNLRUF4cFpPeExrSkFtcWo0ZWp1WUtyTzhjUUpEM0dTRFliR19VUG44SDhsaktQTmtvQ1RzSlRWaVdVYV95YU83dw?oc=5)
+
+2026-12-22
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9FVzREcWhOUDlrRUFrb3JiV3UweThoNFJ0c3VhTEEzbnItakdfX2ZkRmEzMktWc0F0ck5nQWVNZkpZbDBfTlBQeTNFc1FNcWV3TnhLVzR4aEpKZWVVdUNwRDUtUWx1VzVyMUVfLdIBckFVX3lxTE5jOVBOUU5NSUk2T1FVRWlGNWJvVEkwcjc1NzBrXzZwS29pdjd3M3ZsSDNLRUF4cFpPeExrSkFtcWo0ZWp1WUtyTzhjUUpEM0dTRFliR19VUG44SDhsaktQTmtvQ1RzSlRWaVdVYV95YU83dw?oc=5)
+
+---
+
 ### ["흡연의 끝은 폐암" 담뱃갑 건강경고 강화해 새로 적용](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jeGRLTWozRERyeW1ncXNyenZNaU1TMzhha0R3TkFwdDk1OHYyNnN2b2R0Q2tZZDI2djVQa0t2ZF8wOHF2TVZFbGlYeXFSM0dpYWxTT0Y1NXlCNlnSAWBBVV95cUxNTWZlbjRFRW5SVFBfX0FxMHFveFVVMi1zMnZoQ0xBbVBGMHljeGxlNjBKT05MaWR0WXNCaUpTTmdEbGxWOS1WOTZVYUk0eDJxMjRMQUtaalU1RmxfTHZPMFA?oc=5)
 
 2026-12-22
@@ -196,6 +260,14 @@ last_modified_at: 2026-12-22
 2026-12-22
 
 출처: [뉴시스](https://news.google.com/rss/articles/CBMieEFVX3lxTE5MdlhGV1ltdGkwV2tHa1hhWTVwbjZPUXlvd3Y1ZjZCVWNfQVJ4WHNmNVZ0dzhVaG5VcU5xbXNhWDRnSDBQNzVNWTBsSGRwdm4wcnBQeW9ESjBKcGRQdFQxNkw2cXVjY1ZzQlBvU2ZJSHNNRVBkRmdvNdIBeEFVX3lxTE5MdlhGV1ltdGkwV2tHa1hhWTVwbjZPUXlvd3Y1ZjZCVWNfQVJ4WHNmNVZ0dzhVaG5VcU5xbXNhWDRnSDBQNzVNWTBsSGRwdm4wcnBQeW9ESjBKcGRQdFQxNkw2cXVjY1ZzQlBvU2ZJSHNNRVBkRmdvNQ?oc=5)
+
+---
+
+### [모더나 주가 끌어올린 항암백신…진짜 시험대는 '이것'](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BRjlMMDVrazVrQm5DSkY2TmdxVkx6Znp0RE1BUll6TUVlSXBsNi1yOHJPSDFwaXpIVHZLc1hmeFdNaUlURXRwbXhCM0NySmVtOU5zcFVJREJUa2Z3bnVybdIBeEFVX3lxTE54bHktWC1DSHJoajV3U3Q0NGhaUjlaOXNUaHlYQldKQ2NEcnBEN0YtV2FCdkhwLU4wNVpUWlZsWmJwSEU5RXB1MUU2T2p6TmVVcnVLMFV5R3pFTzh1TzdqMGtQVnlyNUtGQmtfN2dkTFRhdGdBdlBleg?oc=5)
+
+2026-12-22
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BRjlMMDVrazVrQm5DSkY2TmdxVkx6Znp0RE1BUll6TUVlSXBsNi1yOHJPSDFwaXpIVHZLc1hmeFdNaUlURXRwbXhCM0NySmVtOU5zcFVJREJUa2Z3bnVybdIBeEFVX3lxTE54bHktWC1DSHJoajV3U3Q0NGhaUjlaOXNUaHlYQldKQ2NEcnBEN0YtV2FCdkhwLU4wNVpUWlZsWmJwSEU5RXB1MUU2T2p6TmVVcnVLMFV5R3pFTzh1TzdqMGtQVnlyNUtGQmtfN2dkTFRhdGdBdlBleg?oc=5)
 
 ---
 
@@ -239,6 +311,14 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [[송년특집] "항암부터 비만까지" 세계 학회서 선보인 국내 제약사 신약 임상 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTE91SXhPNHJILTR3M0ViSGoza09JUGdQeUhMNUlPNHVHdE1UeXg3TEMwUkRvZGFXZ3p5Ml82MHdkTFcybG9ROHV5ZGcwcmFPT08xVVlkdUh0X3EwejZhMWpPZHpxNmlnWS1KZ0tn?oc=5)
+
+2026-12-21
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE91SXhPNHJILTR3M0ViSGoza09JUGdQeUhMNUlPNHVHdE1UeXg3TEMwUkRvZGFXZ3p5Ml82MHdkTFcybG9ROHV5ZGcwcmFPT08xVVlkdUh0X3EwejZhMWpPZHpxNmlnWS1KZ0tn?oc=5)
+
+---
+
 ### [[송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
 
 2026-12-21
@@ -268,6 +348,38 @@ last_modified_at: 2026-12-22
 2026-12-21
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0hlMTd1LXo0VkdHbE5TeWROLWhYRVJ6cU1ib1lScmU0SHZkTGZiaTQ4b2Q2VW1xS25TYm44aFFFdVFYOFZObGFkSXB3emswUVZNcU5tZHB1ZGdzdW1vczNvUXRfZkZfejZ1cW9yempBYU5HYTU4cXZLMTRjVENjRXVCNHZOb1dQeTZNS29BaU5yMkswT3VGUWtVbw?oc=5)
+
+---
+
+### [만져서 나누고, 희망을 전하세요": 어려운 여성을 위한 2,010건의 무료 암 검진](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNUxXYTZha2x3OVp5YTNSQkN2MGhGckVoRkNnbFRjNkJHUXFVdDFCT1VDa2hhbk43SS1ydEZUbXczdVhMZGk5Y2VOR19nVjhrVDIydFFiOHVqbFE4OVU1dVJ0RjNuaHR2aWFjdVBWTW9aMW1DeDBoZk9ya3Q2UmtpcWZfRUtZclhHX29xcmVvTWg5ZVc5eVpPbGNaSm8tQ2hHYm5sYnFWSmNlZHhGcHpWWUFzaW16VjFWRGpPbmpHbWNUYW9LWl90UnRaVS12UERHTUNGZQ?oc=5)
+
+2026-12-21
+
+출처: [Laodong.vn](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNUxXYTZha2x3OVp5YTNSQkN2MGhGckVoRkNnbFRjNkJHUXFVdDFCT1VDa2hhbk43SS1ydEZUbXczdVhMZGk5Y2VOR19nVjhrVDIydFFiOHVqbFE4OVU1dVJ0RjNuaHR2aWFjdVBWTW9aMW1DeDBoZk9ya3Q2UmtpcWZfRUtZclhHX29xcmVvTWg5ZVc5eVpPbGNaSm8tQ2hHYm5sYnFWSmNlZHhGcHpWWUFzaW16VjFWRGpPbmpHbWNUYW9LWl90UnRaVS12UERHTUNGZQ?oc=5)
+
+---
+
+### [엠비디 '온코센시', 자궁내막암 검사 출시로 5개 암종 확대… IPO 성장 전략 '속도'](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YNFhJd00yU0tNS3BPVEREWWpIeWY1dUVFTHZacGNBck5fQnVEUGFQUjhlM3lweGc0c2hZdXBSa2tkXzM4RHh6OWsyaGVHNkMzZ0NxUC1qNWctNXFZOGR0dUh2QjA0ZjQ?oc=5)
+
+2026-12-21
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YNFhJd00yU0tNS3BPVEREWWpIeWY1dUVFTHZacGNBck5fQnVEUGFQUjhlM3lweGc0c2hZdXBSa2tkXzM4RHh6OWsyaGVHNkMzZ0NxUC1qNWctNXFZOGR0dUh2QjA0ZjQ?oc=5)
+
+---
+
+### [엠비디, '온코센시' 대상 암종 자궁내막암 확대](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ba1VGYXBpem5pazg2TUhrWnFhMXpNSTNDQVU0NWFVcExaWTZpd3p1Nk1NOEpXYXFNaXRJWWhrQkdLQUtLMXRCMktWZGNRZlFDcnZfTlRXNUFaSlNhNVBDMTl0LWZXc2lTVTdwQjBwNNIBc0FVX3lxTE9WNVllSFN4dnZHWUVUSXA5TEhTLXMtWjFLMVh0UlkzMzYzM2NhbXVYOE8wUmFPckpCYjkzX29JM2thbHpzcTh3bFVuWWRocDhPTTlLNEFEYjlPMlZuY0xPenB5bnpwcTlhQjV2cDR1R2FXUmc?oc=5)
+
+2026-12-21
+
+출처: [데일리한국](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ba1VGYXBpem5pazg2TUhrWnFhMXpNSTNDQVU0NWFVcExaWTZpd3p1Nk1NOEpXYXFNaXRJWWhrQkdLQUtLMXRCMktWZGNRZlFDcnZfTlRXNUFaSlNhNVBDMTl0LWZXc2lTVTdwQjBwNNIBc0FVX3lxTE9WNVllSFN4dnZHWUVUSXA5TEhTLXMtWjFLMVh0UlkzMzYzM2NhbXVYOE8wUmFPckpCYjkzX29JM2thbHpzcTh3bFVuWWRocDhPTTlLNEFEYjlPMlZuY0xPenB5bnpwcTlhQjV2cDR1R2FXUmc?oc=5)
+
+---
+
+### [[뉴스줌인] "검진 사각지대 암 겨냥"…FDA 승인 다중암 혈액검사, 무엇을 찾고 무엇을 놓치나](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWXhydUpQM2cwOTh2OHdHUElMNDJnSkRrU3g5VHl4M0pNT0FkSHZYd1EtOF9Ja2lKbGpIZTh2REVyMTNIemp2S2VvbThOYl9xcTJzaGE2NXFrVl9jR19LNDREWmFSbU4yNmc?oc=5)
+
+2026-12-21
+
+출처: [데일리팝](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWXhydUpQM2cwOTh2OHdHUElMNDJnSkRrU3g5VHl4M0pNT0FkSHZYd1EtOF9Ja2lKbGpIZTh2REVyMTNIemp2S2VvbThOYl9xcTJzaGE2NXFrVl9jR19LNDREWmFSbU4yNmc?oc=5)
 
 ---
 
@@ -303,6 +415,14 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [피 한 번 뽑아 최대 100종 암 신호 포착…美 FDA 첫 승인](https://news.google.com/rss/articles/CBMib0FVX3lxTFBETklfRm1hZUIwSXpyUGhmUUhOSDdGYzhVSmNsbnFuYUhPdW5RZThDRmJhOHdYOTVBeFJDSmpvdFZzUzBTOGFHbk8yd09ET3R0QlF6OXp3UXhsZ1VlZXB0VVpzVnFkZ3cySUh3NGRLTdIBZkFVX3lxTE1FaGxYcHo5NjhKWGY4WXladmlMSUtCNHEwNlg4empWdTB5ZUtlWGh3MDdzR1o3WmFoQlItZUpHTGt1RTItaUVMVkpzTWFMVEh3a0E5MDhRX3I3ajkzQVRlbnk0R0tiQQ?oc=5)
+
+2026-12-21
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFBETklfRm1hZUIwSXpyUGhmUUhOSDdGYzhVSmNsbnFuYUhPdW5RZThDRmJhOHdYOTVBeFJDSmpvdFZzUzBTOGFHbk8yd09ET3R0QlF6OXp3UXhsZ1VlZXB0VVpzVnFkZ3cySUh3NGRLTdIBZkFVX3lxTE1FaGxYcHo5NjhKWGY4WXladmlMSUtCNHEwNlg4empWdTB5ZUtlWGh3MDdzR1o3WmFoQlItZUpHTGt1RTItaUVMVkpzTWFMVEh3a0E5MDhRX3I3ajkzQVRlbnk0R0tiQQ?oc=5)
+
+---
+
 ### [귀밑이나 볼·턱 주변에 만져지는 작은 혹 “침샘암" 위험 신호](https://news.google.com/rss/articles/CBMickFVX3lxTE5qSzQ1cEFBUlNOQnNmNlB6cjFpRUJMRG1odDh1RkY1NGQxeHhlbHhGWXRUTVJTUlQ1bHNieHZRVVhtcUF1MFNzdk91ajQ5YU5Ja29YT2lDZkNFWUVlNjlVS2xYV3lDRmxyLWVGT2VJTUgxQQ?oc=5)
 
 2026-12-21
@@ -324,126 +444,6 @@ last_modified_at: 2026-12-22
 2026-12-21
 
 출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ta1l3MjZGZXhYd2dzelIwYlBKcG5mbzdCcUdTNlZ5c01ERE5XOXE5aTgxUGVYZnpDX3gzX3VESElQSjhtX3Z2UHd4dHpsV21yLV9ERzZNUDIzdTZXM2Jmb2hxU29ZUnBV?oc=5)
-
----
-
-### [암 제거부터 신경 보존까지…침샘암 치료의 ′두 과제′](https://news.google.com/rss/articles/CBMickFVX3lxTE9ZbXd2MnNCUEtMOFZFZVN4NFhoUnBYYnNkMG1UZVBDYmxCeFZOQjBsZ1dYcndpa0k1dzMxWDEyN2lLUDNNczU5ZEs2UWMxTXUxdWFIZzc4Zi1pU1RBWkZ6Tk95ekhoZnJZUmlSRUFlM3lwd9IBckFVX3lxTE9ZbXd2MnNCUEtMOFZFZVN4NFhoUnBYYnNkMG1UZVBDYmxCeFZOQjBsZ1dYcndpa0k1dzMxWDEyN2lLUDNNczU5ZEs2UWMxTXUxdWFIZzc4Zi1pU1RBWkZ6Tk95ekhoZnJZUmlSRUFlM3lwdw?oc=5)
-
-2026-12-21
-
-출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTE9ZbXd2MnNCUEtMOFZFZVN4NFhoUnBYYnNkMG1UZVBDYmxCeFZOQjBsZ1dYcndpa0k1dzMxWDEyN2lLUDNNczU5ZEs2UWMxTXUxdWFIZzc4Zi1pU1RBWkZ6Tk95ekhoZnJZUmlSRUFlM3lwd9IBckFVX3lxTE9ZbXd2MnNCUEtMOFZFZVN4NFhoUnBYYnNkMG1UZVBDYmxCeFZOQjBsZ1dYcndpa0k1dzMxWDEyN2lLUDNNczU5ZEs2UWMxTXUxdWFIZzc4Zi1pU1RBWkZ6Tk95ekhoZnJZUmlSRUFlM3lwdw?oc=5)
-
----
-
-### [Anthropic의 큰 그림 - 법으로 강제하고 암호학으로 검증하는 AI 안전장치](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIZ09PMG40TmFCZGhwWGpaamJTNzNLMW5xUURYcUdzNS1KQXNfZkRnVHc0dlJLTnU4alRwNl9DWnBYZjBRQ3IyYjRnRQ?oc=5)
-
-2026-12-21
-
-출처: [GeekNews](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIZ09PMG40TmFCZGhwWGpaamJTNzNLMW5xUURYcUdzNS1KQXNfZkRnVHc0dlJLTnU4alRwNl9DWnBYZjBRQ3IyYjRnRQ?oc=5)
-
----
-
-### [AI로 뇌·암 연구 발표 빅파마는 임상보다 투자앞서](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kUDZQLTZjU0Q4SVBEYzZhSE9yVElMdUNILWtmcHNPbzFnaHpVa1lobHEyUENSVGlUQlFPajZzU25oTlBLUTNDTHU1Q2laNmg4RWZxYjNBQUdsbWZ0T3RoM3RsNjhMR29VamlPQ0dB?oc=5)
-
-2026-12-21
-
-출처: [중소기업신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kUDZQLTZjU0Q4SVBEYzZhSE9yVElMdUNILWtmcHNPbzFnaHpVa1lobHEyUENSVGlUQlFPajZzU25oTlBLUTNDTHU1Q2laNmg4RWZxYjNBQUdsbWZ0T3RoM3RsNjhMR29VamlPQ0dB?oc=5)
-
----
-
-### [AI로 뇌·암 연구 발표 빅파마는 임상보다 투자앞서](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tT2V5cUxfa3lMb2dSWVd1c2JWRjZyMDFOMzU5LVpIS1J3dlFYNEY0dXMtME1WbEdXR1JBZkxLdDBJaENpbmVUWnNGcWtZYVR2YjB2Qkpya3dWNXFVSEdPUV9zX2FBQWdoNk9neQ?oc=5)
-
-2026-12-21
-
-출처: [중소기업신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tT2V5cUxfa3lMb2dSWVd1c2JWRjZyMDFOMzU5LVpIS1J3dlFYNEY0dXMtME1WbEdXR1JBZkxLdDBJaENpbmVUWnNGcWtZYVR2YjB2Qkpya3dWNXFVSEdPUV9zX2FBQWdoNk9neQ?oc=5)
-
----
-
-### [국민의힘, 김민석 발언에 "성장통 아닌 악성 종양" - SBS 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE8wNnpJWTdCcGhmWGswVkwtaUFSYVpxN0VPWmQwWDIta2dqZ1NsZy1uY1NzcC1PamhxUlBKWkl3cUhNOFh0ZmFBVjFOSmlZVUZiWHNPSmhtcEJwbUNYMS1BUGNUbmdZaDJYZ3c?oc=5)
-
-2026-12-21
-
-출처: [SBS 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE8wNnpJWTdCcGhmWGswVkwtaUFSYVpxN0VPWmQwWDIta2dqZ1NsZy1uY1NzcC1PamhxUlBKWkl3cUhNOFh0ZmFBVjFOSmlZVUZiWHNPSmhtcEJwbUNYMS1BUGNUbmdZaDJYZ3c?oc=5)
-
----
-
-### [국힘, '조희대 탄핵은 민주주의 성장통' 발언 맹공…"울화통·악성 종양"](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tcXdMeUJIM29wLWFkWmVxdF8yVXd4M3VoV2tCcmswa3RaaWpRNUtQWjBUaC12U2YyVnlqVDgyNjVia1FVZ0tvZUUyWlR3eU4ycGtOb3E3ZV9IUHc4akw0RF95dHViTUxp?oc=5)
-
-2026-12-21
-
-출처: [한국NGO신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tcXdMeUJIM29wLWFkWmVxdF8yVXd4M3VoV2tCcmswa3RaaWpRNUtQWjBUaC12U2YyVnlqVDgyNjVia1FVZ0tvZUUyWlR3eU4ycGtOb3E3ZV9IUHc4akw0RF95dHViTUxp?oc=5)
-
----
-
-### [국힘, 김민석 발언에 "성장통 아닌 악성종양, 국민이 도려낼 것"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE53MVp5TmE4a1NmVFk3S20tMmQ2eU51NGt5SHZTQ0lhelFqelc4NjNPY2hySUpTU0lxbjM5NHZPclpTLUJlbzkzR0kwaDFmdGU0VVJMZ0ZnUjFFbHfSAWBBVV95cUxPU1hyT1RFcXk4VXJZUDlSWWlHVm40TTZSWVVPa2xGdnBqWldidHhVejhEOXBUUFN1Zzg5aVk5X2Q3YWotV0cyNEFHb1pLdmVhME5VMDl6RllkRUplYVQxcEg?oc=5)
-
-2026-12-21
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE53MVp5TmE4a1NmVFk3S20tMmQ2eU51NGt5SHZTQ0lhelFqelc4NjNPY2hySUpTU0lxbjM5NHZPclpTLUJlbzkzR0kwaDFmdGU0VVJMZ0ZnUjFFbHfSAWBBVV95cUxPU1hyT1RFcXk4VXJZUDlSWWlHVm40TTZSWVVPa2xGdnBqWldidHhVejhEOXBUUFN1Zzg5aVk5X2Q3YWotV0cyNEFHb1pLdmVhME5VMDl6RllkRUplYVQxcEg?oc=5)
-
----
-
-### [국힘, 김민석 '曺 탄핵 성장통' 발언에 "성장통 아닌 울화통·악성 종양"](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FU1B4NlB2X1dqMUI3WEw3amJuWVRMZEVkOV84aHVkWDV6QTNyaTFYcWdxM0dNT1FldEVrQmJkWktyWThoV0pnVXd0dUFJa3lOQzA4RUlxMGxLdHZHdURnaU5ud0ZtTFc5?oc=5)
-
-2026-12-20
-
-출처: [대경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FU1B4NlB2X1dqMUI3WEw3amJuWVRMZEVkOV84aHVkWDV6QTNyaTFYcWdxM0dNT1FldEVrQmJkWktyWThoV0pnVXd0dUFJa3lOQzA4RUlxMGxLdHZHdURnaU5ud0ZtTFc5?oc=5) · [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53RjdBT2UzdkNkR2N5bUNQeVo0RFRXZUwxRk9fNmRVaEdoZ0JKQlN0S1hhUURPeW9XSjhicGxQWnZmREtBMzZWZ1VOTGpkUlhWeFNQMGNGZ2Z4QQ?oc=5)
-
----
-
-### [치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
-
-2026-12-20
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
-
----
-
-### [제품 대신 ‘암 예방·연구’ 알렸다…노바티스·애브비, 소비자 반응 긍정적](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SFk2U2p3ZHR4YlNOaV9DMVNBaWhjVEpYREJDTlRKaGhGZVVEZXdmRFFydjlvbm5MaVhfQ1VzR2piNzBvRlIzT1BsR3BTaVUtdDhsdWJBX0ttMEZmTHltNjZqbk1MUQ?oc=5)
-
-2026-12-20
-
-출처: [약업신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SFk2U2p3ZHR4YlNOaV9DMVNBaWhjVEpYREJDTlRKaGhGZVVEZXdmRFFydjlvbm5MaVhfQ1VzR2piNzBvRlIzT1BsR3BTaVUtdDhsdWJBX0ttMEZmTHltNjZqbk1MUQ?oc=5)
-
----
-
-### [제품 대신 ‘암 예방·연구’ 알렸다…노바티스·애브비, 소비자 반응 긍정적](https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0lfc2FKRVNhcFBQbko2V0tDYXNTU09xT0txR1dfcUl6eW5FbklvWFJRNXJBdTQtQ014YUpmWWVmV1dzWDBEOUwzcTFSaDl6MnNpS2M1ZTVweWtLajB2N3R4T0pEZDZ1dTNpaXRrOXY4aWJQTjJDUV9oV25zTFYyaHdRNDdEU1V2UXlfbElEdw?oc=5)
-
-2026-12-20
-
-출처: [약업신문](https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0lfc2FKRVNhcFBQbko2V0tDYXNTU09xT0txR1dfcUl6eW5FbklvWFJRNXJBdTQtQ014YUpmWWVmV1dzWDBEOUwzcTFSaDl6MnNpS2M1ZTVweWtLajB2N3R4T0pEZDZ1dTNpaXRrOXY4aWJQTjJDUV9oV25zTFYyaHdRNDdEU1V2UXlfbElEdw?oc=5)
-
----
-
-### [알츠하이머 항암제 세라마이드, 뇌세포 청소 되살려 동물 기억 개선](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Y3dfRnh2NzIxU29VWHhnOThLaGVWUU9EeEc3ZGdPQkVINWp0Tm1qVmRpc3BPcFJVYzhNcVFjNS0xZjluUXFkMXpWYjBsWnVjNUdmVGR1SEYyal9FNW05a2d2NnVzWkk?oc=5)
-
-2026-12-20
-
-출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Y3dfRnh2NzIxU29VWHhnOThLaGVWUU9EeEc3ZGdPQkVINWp0Tm1qVmRpc3BPcFJVYzhNcVFjNS0xZjluUXFkMXpWYjBsWnVjNUdmVGR1SEYyal9FNW05a2d2NnVzWkk?oc=5)
-
----
-
-### [라데라만 아니었다…리버사이드 어린이 희귀암 6건, 같은 집단인지 아직 몰라](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Na0dnYzQ0OXJBRWFfTzRVdUV3MGZtWHUyWUFUaDhWeGpVM3RyVll5cDExTEpiYUV1QU5RRXdDRVAwWEQ4V29vZmZSemlvblNIYnZoUnk2WUtOTXpWUGRYWVB0aWo?oc=5)
-
-2026-12-20
-
-출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Na0dnYzQ0OXJBRWFfTzRVdUV3MGZtWHUyWUFUaDhWeGpVM3RyVll5cDExTEpiYUV1QU5RRXdDRVAwWEQ4V29vZmZSemlvblNIYnZoUnk2WUtOTXpWUGRYWVB0aWo?oc=5)
-
----
-
-### [위암 유발 헬리코박터균, 면역항암제 효과 낮춘다](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XMmtMaGxwclM4RjJUWXV1ZzBqQm1Sd3V4Nkc0ZWVqcHBpOUE2TDhFbzlETE1FR0VyYUJxTUxMTS1CTDZwRWpZUE93bmhrcFhVT2VaeFNDdXVOTlVZSGfSAWNBVV95cUxQRS1pNTRic0xvTHdSUkY0MjIwajExcnUxbjBhZWNpaWFOTkg4V1BnUjJWcDRsclBHMlFCVmFXOHlFaTVDNDFfUnVPek84S2I0QVdsaEQ0bXFBLWlCTmFiTkdzbVU?oc=5)
-
-2026-12-20
-
-출처: [스포츠경향](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XMmtMaGxwclM4RjJUWXV1ZzBqQm1Sd3V4Nkc0ZWVqcHBpOUE2TDhFbzlETE1FR0VyYUJxTUxMTS1CTDZwRWpZUE93bmhrcFhVT2VaeFNDdXVOTlVZSGfSAWNBVV95cUxQRS1pNTRic0xvTHdSUkY0MjIwajExcnUxbjBhZWNpaWFOTkg4V1BnUjJWcDRsclBHMlFCVmFXOHlFaTVDNDFfUnVPek84S2I0QVdsaEQ0bXFBLWlCTmFiTkdzbVU?oc=5)
-
----
-
-### [캘리포니아에서 드문 골암 집단 발병 사례가 발견되었습니다.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNWG1mbjg5eERDQ284SjR5VlNZZ0V4cUM0a0lCZzRNYjhuSnoxSTk4SUVUVGp5MVExRGlFalBDTUFLcEFFV3NDc0JjUjlvOUVWcDlBT25xYi1MV01JNElocFZFVHNucjd1eHpBTl9NY0Z2ckFxbnE4VjBLSDE4dmY2VjhyVno?oc=5)
-
-2026-12-20
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNWG1mbjg5eERDQ284SjR5VlNZZ0V4cUM0a0lCZzRNYjhuSnoxSTk4SUVUVGp5MVExRGlFalBDTUFLcEFFV3NDc0JjUjlvOUVWcDlBT25xYi1MV01JNElocFZFVHNucjd1eHpBTl9NY0Z2ckFxbnE4VjBLSDE4dmY2VjhyVno?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "흑색종 (melanoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "흑색종 (melanoma) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 4개."
+description: "흑색종 (melanoma) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 4개."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # 흑색종 (melanoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="흑색종 (melanoma) 관련 뉴스는 무엇인가요?">
-<strong>흑색종 (melanoma)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 4개입니다.
+<strong>흑색종 (melanoma)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (22건)
+
+### [MSD·모더나 항암백신, 흑색종 넘어 방광암까지 '전진'](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
+
+2026-12-22
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
+
+---
 
 ### [머크·모더나, mRNA 암 백신 방광암 임상 2상 확장 기준 충족… 흑색종 넘어 고형암 치료 가능성 입증](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMbFcycHY1TmR6cEJHa3AtNUFicW9DM2hOME96aVRxRUlPQUxpbkU2NG54TGFUU05lc2s1dUUyWHBvaWQ3RVJHWU5WREZjNkd0NlJ3?oc=5)
 

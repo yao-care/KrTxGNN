@@ -3,9 +3,9 @@ layout: default
 title: "난소암 (ovarian cancer) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 7개."
+description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 7개."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # 난소암 (ovarian cancer) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="난소암 (ovarian cancer) 관련 뉴스는 무엇인가요?">
-<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 7개입니다.
+<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,23 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (9건)
+
+### [“난소암 4기? 포기 말라⋯ ‘첫 치료’ 제대로 하면 완치도 가능”](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ESUFvSGJuTS1kQVRuamhJeFBFbU85LWZZUG9QMjU3czZibEM3a1F4MjhIQ1Y0V2s1eTE4bXFBTFc1RkVXcHBBWGFqQ2xmWVIyMmdBM1JpY1A?oc=5)
+
+2026-12-21
+
+출처: [국민일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ESUFvSGJuTS1kQVRuamhJeFBFbU85LWZZUG9QMjU3czZibEM3a1F4MjhIQ1Y0V2s1eTE4bXFBTFc1RkVXcHBBWGFqQ2xmWVIyMmdBM1JpY1A?oc=5)
+
+---
+
+### ["신약은 눈앞에 있는데 제도는 거북이"… 난소암 환자 생존권 위협 낡은 급여 시스템](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlJPd1o5dFdIYmJCekhwQ3pRRjRzV3dvMFhKcHRnWGRqejBLWUVZVFk4dm5mRkpYRUFYRzNKTjJOdTMwcC1xckJiUjZWR1FDYldFT3ZsUHYwWXRGQ2hlS2tObkxFbTJsUDdHWHVVeW84QmF6TmdQQjl3aWxsRWkzYVpXV0trMEl6Ymk3ZThObFJjc1JNcHZTTG9B?oc=5)
+
+2026-12-21
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlJPd1o5dFdIYmJCekhwQ3pRRjRzV3dvMFhKcHRnWGRqejBLWUVZVFk4dm5mRkpYRUFYRzNKTjJOdTMwcC1xckJiUjZWR1FDYldFT3ZsUHYwWXRGQ2hlS2tObkxFbTJsUDdHWHVVeW84QmF6TmdQQjl3aWxsRWkzYVpXV0trMEl6Ymk3ZThObFJjc1JNcHZTTG9B?oc=5)
+
+---
 
 ### [고등급 장액성 난소암 환자 295명 중 285명서 종양 유전체 분석 성공](https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYUV4MjlWRXBDTU1BeWJKZi1SVUs1NUlJZ3FOdXlfdWVYdmkxWjJmLTNibnJMNHBXN0xpbEl6WGF3TXNuaUFuTFpkRTFBYzN2Mlp6SnU2R0Q3VVd1azZBQWpyVzc3RDA5Z05rTw?oc=5)
 

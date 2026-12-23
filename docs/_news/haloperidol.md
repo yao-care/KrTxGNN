@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Haloperidol 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/haloperidol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Haloperidol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Haloperidol 관련 뉴스는 무엇인가요?">
-<strong>Haloperidol</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Haloperidol</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/haloperidol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
+
+### [70년 묵은 조현병 치료 공식...코로나 잡은 mRNA로 새 길 연다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">조현병</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
+
+출처: [자유일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
+
+---
 
 ### [“전교 꼴찌→6등, 그때 뇌 망가졌다” 조현병 교수의 후회](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mSFdoMXctamt3YzNFOHQ5TVBpcnpJVGNmYzhXdFppbFNxcFZHQU9mY1B1dmZsNjdXVjhRXzFaZGxUWFI5VmpjWFItTUcwNnB2a1NncEln?oc=5)
 

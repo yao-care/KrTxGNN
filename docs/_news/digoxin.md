@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Digoxin 관련 뉴스
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“혈당·혈압만 잘 관리하면 될까?”… 만성질환자가 놓치기 쉬운 예방접종](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
+
+---
 
 ### [[건강] 심장 질환도 재활 운동이 필수](https://news.google.com/rss/articles/CBMiakFVX3lxTE53SHBnaVlfbmZFMUFJN0NlRWw4NkFwTm0yenI0WE1oV3h0OGcxbDVQSkVka3FKbHFLYjIwWi14WV9Ca1JsSWpLZm1HNm1GWkNXRm45MWZMVWlYZEVWT0FBaTRGbkJBV1JCdHc?oc=5)
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [미디어투데이](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYXYxSzRSZ3dZM2wwM0NPdC1acy1GbV9ZdzlCTGNlZXFtaS03U0VJUmJpOElXb0g4enBOWC1OSnFSTTZrdTlDV0pn?oc=5)
-
----
-
-### [심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은 오히려 높아졌다](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmRVBkVFV6Z3pKd2RGWjJWdlR6ZDljeEd2bnFfT29naU80a3VwMTdsSDRJWnVWVzRLYmlkd0RwZVFadGIzMkdjS25qYW1FTVR2Mkhz?oc=5)
-
-2026-12-15 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [패트론타임스](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmRVBkVFV6Z3pKd2RGWjJWdlR6ZDljeEd2bnFfT29naU80a3VwMTdsSDRJWnVWVzRLYmlkd0RwZVFadGIzMkdjS25qYW1FTVR2Mkhz?oc=5)
 
 ---
 

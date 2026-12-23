@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sotatercept 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Sotatercept 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“혈당·혈압만 잘 관리하면 될까?”… 만성질환자가 놓치기 쉬운 예방접종](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
+
+---
 
 ### [고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반질환' 맞춤형으로](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYWptODZYaUhwc0E3X2lUMUJKZEMtTzBwSmNZMFV0MUEtZ1dZUks1ZHpZN0RpTm9CVl9XLXZpcGFNV2luV3JqTG8tZUVNSnd3WkE2cDFiQ0FuNjl5dElIbFVXQnpxYWt3a08tb0RLQVM?oc=5)
-
----
-
-### [임팩트 바이오테크 파델리포르핀 VTP, 요로상피암 임상 3상서 완전 관해 70% 달성… 2027년 하반기 FDA 허가 신청 추진](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QYmg5WmhudW5zeEdWWGxMSGQ2T2R5RHVLY096VVZNMWcwcmIzV3lIMXE0VDlrOGZZTXJLSTRZZXZUNUdGTDJNdkp2MGZac3pxZU9hNm53aG9fc01jNHAwR3VmT0cxN1U?oc=5)
-
-2026-12-04 <span class="news-indication-tag">요로상피암</span>
-
-<span class="news-basis">연결 근거: “요로상피암” → 예측 적응증 ‘transitional cell carcinoma’ (L5)</span>
-
-출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QYmg5WmhudW5zeEdWWGxMSGQ2T2R5RHVLY096VVZNMWcwcmIzV3lIMXE0VDlrOGZZTXJLSTRZZXZUNUdGTDJNdkp2MGZac3pxZU9hNm53aG9fc01jNHAwR3VmT0cxN1U?oc=5)
 
 ---
 

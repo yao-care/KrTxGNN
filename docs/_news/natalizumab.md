@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Natalizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Natalizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Natalizumab 관련 뉴스는 무엇인가요?">
-<strong>Natalizumab</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Natalizumab</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (47건)
+## 관련 뉴스 (48건)
+
+### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
+
+2026-12-23 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L5)</span>
+
+출처: [시사캐스트](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
+
+---
 
 ### [탈모부터 아토피·건선까지…치료 전 피부 상태 기록 중요한 이유](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
 

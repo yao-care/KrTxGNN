@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pranlukast 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/pranlukast/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Pranlukast 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Pranlukast 관련 뉴스는 무엇인가요?">
-<strong>Pranlukast</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Pranlukast</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/pranlukast/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (30건)
+
+### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
+
+2026-12-23 <span class="news-indication-tag">기관지염</span>
+
+<span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L4)</span>
+
+출처: [시사캐스트](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
+
+---
 
 ### [비염으로 따가운 눈총에 시달린다?](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYnVCZDhOTDVrM0NqTGF0UVJfRFJER3ByZjdCN0Fod0duNTA0di16MTB6c0NjY0ZCWEJteHJhSlhlNXJrbG11WTFFa1J2eEpHQUZBLTctci0wSENWLTdZYkNxcEo?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "기관지염 (bronchitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "기관지염 (bronchitis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 25개."
+description: "기관지염 (bronchitis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 25개."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 기관지염 (bronchitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="기관지염 (bronchitis) 관련 뉴스는 무엇인가요?">
-<strong>기관지염 (bronchitis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 25개입니다.
+<strong>기관지염 (bronchitis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 25개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
+
+2026-12-23
+
+출처: [시사캐스트](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
+
+---
 
 ### [경기도, 닭 전염성기관지염 바이러스 유전형 분석](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
 

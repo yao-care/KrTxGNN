@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pretomanid 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Pretomanid 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Pretomanid 관련 뉴스는 무엇인가요?">
-<strong>Pretomanid</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Pretomanid</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
+
+### [병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
+
+2026-12-22 <span class="news-indication-tag">균종</span>
+
+<span class="news-basis">연결 근거: “균종” → 기존 적응증</span>
+
+출처: [IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
+
+---
 
 ### [[DH times/AI]“AI로 불필요한 침습적 심장검사를 줄일 수 있을까”…관상동맥질환 진단의 경제성 주목](https://news.google.com/rss/articles/CBMiakFVX3lxTE9KLUVlRWhmRk9mcHNlQjdmSnZKRlNfakQ5VFJyZV92SGhLdEl3MzhDZlFTVjlIZVZDZTVyWkFlS3Z2YWJpXzBQUkNvNXFVQ2xmZElWN0lsSWNiWDhoTVB4Z0xFM0Z3NXg4VkE?oc=5)
 

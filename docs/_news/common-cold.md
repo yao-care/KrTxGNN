@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 13개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -39,6 +39,22 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [대원제약 "코대원시리즈, 감기약 정제·시럽제 모두 처방액 1위"](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTlRINjZORy1FcHVUNkZtbXltajlpS2ZXbW1zVWJXYlFBLVRsTGtnNENBU0tjcUhVdmxjeDhEdkV5LXlpaFBjVnRQeFR0UW9wOGNKR2o3VDNPRXo0NFpMcHZjR2NWbk1n?oc=5)
+
+2026-12-23
+
+출처: [메디팜스투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTlRINjZORy1FcHVUNkZtbXltajlpS2ZXbW1zVWJXYlFBLVRsTGtnNENBU0tjcUhVdmxjeDhEdkV5LXlpaFBjVnRQeFR0UW9wOGNKR2o3VDNPRXo0NFpMcHZjR2NWbk1n?oc=5)
+
+---
+
+### [대원제약, 기침감기약 정제·시럽 시장 동반 1위](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSC1Za3l3ZDQ1d2lFa2xkSDlqT0JjV0VCTkpnbC1jLU91WjllOFY1ODRHdnBXNjFQcjMtcFliMXZhT3hEYzVjNF9ickdILUkydjRsSjhDT2x4SHN0eDZLTThsQ0MwQQ?oc=5)
+
+2026-12-23
+
+출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSC1Za3l3ZDQ1d2lFa2xkSDlqT0JjV0VCTkpnbC1jLU91WjllOFY1ODRHdnBXNjFQcjMtcFliMXZhT3hEYzVjNF9ickdILUkydjRsSjhDT2x4SHN0eDZLTThsQ0MwQQ?oc=5)
+
+---
 
 ### [감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1VWVHaXc1VmphelYzQ1BXWW1mVW1DN3JxRjJFc1ZiQkZONldheHdfV0hqR1pYR0tuSDZwcFp2Q2FyOUFUdGpfN0hwSGs0Nk5CN2pBT25ZOVo5b2VLcmt1a3Flc1hRaDZMM0MwR0VaTzFrWmwtZjY2QjhESQ?oc=5)
 
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-22
 2026-12-04
 
 출처: [Weverse](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aRXdKX2R0cktidUpVTWVJSmJ3ZjhtTGw5Z3pwZ3lSa3dTbzFzVVBpQnBVYVVKaWF3M25jVklfbmJodzRXTG1HVUcxRmRXejNHbGQxQk1fcVBIbm4tbnVPTWdR?oc=5)
-
----
-
-### [착착 감기는 연계기… 엔씨 ‘아스오라’ PC 버전 직접 해보니](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tYzR0elZwWEJaV3l4YXJJRVhFVnZQdVFxWFE1cVdWNXRRTkw4QjAwUUtNT0NiREl1c2VKanI4SDdUN0c4M25ydlBVelk5RURrSmFPYmV1cmc?oc=5)
-
-2026-12-04
-
-출처: [국민일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tYzR0elZwWEJaV3l4YXJJRVhFVnZQdVFxWFE1cVdWNXRRTkw4QjAwUUtNT0NiREl1c2VKanI4SDdUN0c4M25ydlBVelk5RURrSmFPYmV1cmc?oc=5)
-
----
-
-### [경남장애인체육회, 교육감기 장애학생체육대회 평가…더 나은 체육환경 조성](https://news.google.com/rss/articles/CBMic0FVX3lxTE50ZVViQUJkNWpNYlJEX0dTOFZaVzBTY3JVOFJscXR4eDNzT19tZXFvb3lLeHFPRjJoVUVuOTVFcXBOUmVhYlF1cGViaEJfT2ZILW5WaFA5MWt4eEhjanRsamdpemxaZFAtMXR4ZEVEM18wUFk?oc=5)
-
-2026-12-04
-
-출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE50ZVViQUJkNWpNYlJEX0dTOFZaVzBTY3JVOFJscXR4eDNzT19tZXFvb3lLeHFPRjJoVUVuOTVFcXBOUmVhYlF1cGViaEJfT2ZILW5WaFA5MWt4eEhjanRsamdpemxaZFAtMXR4ZEVEM18wUFk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etizolam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/etizolam/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Etizolam 관련 뉴스
@@ -34,6 +34,26 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [코오롱제약, 전자약 시장 진출…리솔과 우울증 치료기기 국내 판촉 계약](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ELTk3WlJjQTBERWdkaHdLY295RzJDaDcyd2dRSlVydHYtQlpNeTFtLU9kQmVqNWh0OHhtNk1xZUFMLUFJZG8xeGFwS01UdVZqTlA3cnNWX0lHal9KZkV0UHBFMFp0dG9BQzR1TXBmOTd0Qjh1a0xZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ELTk3WlJjQTBERWdkaHdLY295RzJDaDcyd2dRSlVydHYtQlpNeTFtLU9kQmVqNWh0OHhtNk1xZUFMLUFJZG8xeGFwS01UdVZqTlA3cnNWX0lHal9KZkV0UHBFMFp0dG9BQzR1TXBmOTd0Qjh1a0xZ?oc=5)
+
+---
+
+### [코오롱제약, 리솔 우울증 전자약 국내 판촉…디지털 헬스케어 진출](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jNFBtdkxndmdXY05wUnFPRU9pMXJOSzZVSTQtTFZVMHVZa2xKYmtuRlBnMlY1Z1NDWlVPMHpZS3BvdWo4UHlLZ3hKeXRSWms1QWN3Qg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [이투데이](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jNFBtdkxndmdXY05wUnFPRU9pMXJOSzZVSTQtTFZVMHVZa2xKYmtuRlBnMlY1Z1NDWlVPMHpZS3BvdWo4UHlLZ3hKeXRSWms1QWN3Qg?oc=5)
+
+---
 
 ### [우울증 있으면 뇌에 ‘의외의’ 변화가… 1290명 분석](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUm1yY00xMFJrd3VtMlBBUmE2NVdTcktRVVNPNlF5Zl8zcXpYYk1OZVVCUndvaktaY3hEdGlEc1hGWVJadlVFdlVWM1JyZkdYMlVKOE1QZ3VmakE2ZjRqMUtUejQ4RHZuSkE5SjM2dUtYbU9CSUFCanNyS2pjcEk?oc=5)
 
@@ -375,6 +395,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [[하이라이트] O튜브+AI에서 주워들은 정보로(!) 우울증 아내에게 '내현적 나르시시스트' 프레임 씌운 남편💢](https://news.google.com/rss/articles/CBMickFVX3lxTFBQYlh6RzhHNzBUWjJxMERKbW5kcnpFbG83SkF1dmI3Z21lZmVYVkFIM2dwdUNWaU1IXzBrUkZDXzlHTVo4OXkwaEhpSmhubmxMWEk3MjFNOGtQamZNb2N5Z1FpSkZkVXpXMk5sSHd1WE56UQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMickFVX3lxTFBQYlh6RzhHNzBUWjJxMERKbW5kcnpFbG83SkF1dmI3Z21lZmVYVkFIM2dwdUNWaU1IXzBrUkZDXzlHTVo4OXkwaEhpSmhubmxMWEk3MjFNOGtQamZNb2N5Z1FpSkZkVXpXMk5sSHd1WE56UQ?oc=5)
+
+---
+
 ### [Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry”](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1k3OFRpdG5jYk5FRjhNYTg1NkVYQ0xkVTNqcDliTldMMmxHekNGWGJGX1lUTU5TbU9qZjJndng2V0pPdk11aGcyWDhhbTFGRHZnT2pqak9rNzJVNlkxWV9QLTNOUE11Z253ZVJBc3p6eWM4MFMwWWZhTU1KQVZSTFhlMDlwRmhvNDRxX3BONWthOWF1Y0VPU0Q5dkpmZWVuVUNGOGtPaWtrd0ZxSmxoRHo3QUl2LXN1QXZiRzB2ZHVNSlU?oc=5)
 
 2026-12-17 <span class="news-indication-tag">depression</span>
@@ -502,36 +532,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
-
----
-
-### [제논 우울증 치료제, 후기 임상시험 성공…주가 급등](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
-
----
-
-### [제논, 우울증 신약 3상 성공…안전성 우려 해소](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcTZGUmplWVVmWjlDeV9jRjdrU1M1bWN3Z3Q4SFV1em90XzdLbmdlc0xTUGhDVTN5a0VsWENiQkN2elVVTkdpOGdKYmhERThGRHlHdkd3?oc=5) · [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJTXdlUm1CaksxcUVBWUJDbzdPSWVzN3JYTGdFVHdweTBiV3MzeUI0T0VTVHdnNFpILVZvYktaZ2ZBTFRla09DajgzaHJpdHhFVkRSVGFB?oc=5)
-
----
-
-### [제논 파머슈티컬, 우울증 3상 임상 탑라인 성공…주요 평가변수 충족](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
-
-2026-12-16 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [데이터투자](https://news.google.com/rss/articles/CBMic0FVX3lxTE9IOWVHZkR3RTEtUmJoNlNJWWFWNjJ2SE8xUHloa3RyUzJ3TnVWOGQxSDZVc1QzZGtKend4eDhqeEEwa1BPNFFVeGFEQU1sRVJ5bTNYd29BcjhWMV8xMS1kUU02NV9RTE1TSHJGZi1qX1NLN1U?oc=5)
 
 ---
 

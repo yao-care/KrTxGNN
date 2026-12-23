@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Ibuprofen 관련 뉴스
@@ -40,6 +40,36 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
+
+---
+
+### [대원제약 "코대원시리즈, 감기약 정제·시럽제 모두 처방액 1위"](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTlRINjZORy1FcHVUNkZtbXltajlpS2ZXbW1zVWJXYlFBLVRsTGtnNENBU0tjcUhVdmxjeDhEdkV5LXlpaFBjVnRQeFR0UW9wOGNKR2o3VDNPRXo0NFpMcHZjR2NWbk1n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [메디팜스투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTlRINjZORy1FcHVUNkZtbXltajlpS2ZXbW1zVWJXYlFBLVRsTGtnNENBU0tjcUhVdmxjeDhEdkV5LXlpaFBjVnRQeFR0UW9wOGNKR2o3VDNPRXo0NFpMcHZjR2NWbk1n?oc=5)
+
+---
+
+### [대원제약, 기침감기약 정제·시럽 시장 동반 1위](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSC1Za3l3ZDQ1d2lFa2xkSDlqT0JjV0VCTkpnbC1jLU91WjllOFY1ODRHdnBXNjFQcjMtcFliMXZhT3hEYzVjNF9ickdILUkydjRsSjhDT2x4SHN0eDZLTThsQ0MwQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSC1Za3l3ZDQ1d2lFa2xkSDlqT0JjV0VCTkpnbC1jLU91WjllOFY1ODRHdnBXNjFQcjMtcFliMXZhT3hEYzVjNF9ickdILUkydjRsSjhDT2x4SHN0eDZLTThsQ0MwQQ?oc=5)
+
+---
 
 ### [감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1VWVHaXc1VmphelYzQ1BXWW1mVW1DN3JxRjJFc1ZiQkZONldheHdfV0hqR1pYR0tuSDZwcFp2Q2FyOUFUdGpfN0hwSGs0Nk5CN2pBT25ZOVo5b2VLcmt1a3Flc1hRaDZMM0MwR0VaTzFrWmwtZjY2QjhESQ?oc=5)
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWmVjQUl3YUFSc3JMZ3M5SkkzRm5kM0liQXRQSGlVdjk4UE5YNU9ZRk9lOVNLeHVHRW1PZDJpdk1RMlFHQU16Sk1SSUN0dlVZbTliRnR2cmJnWG92VjZWVHl2SmFzdmlEa2c?oc=5)
-
----
-
-### ["감기는 다 나았는데 귀가 먹먹?"…그냥 넘기면 안 되는 이유](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JbkdQRl83aVpZRGMzMzJHeVhjQkhuQnRQRmQ4RklCR0MtM0w5VFNyYmJFQnF2SHhjWFVtaFZLVmFqdHZXMWxhMnR4MDYyX0FIVk9JREZDNE9nZEdiQjZ1NWdlV1ByYktrRFFVSA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JbkdQRl83aVpZRGMzMzJHeVhjQkhuQnRQRmQ4RklCR0MtM0w5VFNyYmJFQnF2SHhjWFVtaFZLVmFqdHZXMWxhMnR4MDYyX0FIVk9JREZDNE9nZEdiQjZ1NWdlV1ByYktrRFFVSA?oc=5)
-
----
-
-### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
-
----
-
-### [건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
 
 ---
 

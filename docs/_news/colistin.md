@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Colistin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/colistin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Colistin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Colistin 관련 뉴스는 무엇인가요?">
-<strong>Colistin</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Colistin</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
 
 ### [[건강톡톡] 축농증 수술 후 재발 막으려면?](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Kemk0b1dZNm9IempsLWZnZkN2bUJXeXpCUVBQb3dXSF9PVjNJeGVLY0JVc3Jic09HMTVfWjlBbV9BcjhzLU5JYlhZVVo1VGgxeDd1RXo1WVFGenUtM3N4VXR2RWVZWWZldHcyb29R?oc=5)
 
@@ -71,6 +71,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">연결 근거: “축농증” → 예측 적응증 ‘sinusitis’ (L5)</span>
 
 출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rbjZGXzRaYmRmS01qR1BwNUZqTU5iS1pCTGpVbjY5aUtrSGwyQUppaHNxTkF6OGJ5VDc3Y0xZVlhEdXBHM1pGeUhEaUUwWmFPeU9qQjA1VW0?oc=5)
+
+---
+
+### [병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
+
+2026-12-22 <span class="news-indication-tag">균종</span>
+
+<span class="news-basis">연결 근거: “균종” → 기존 적응증</span>
+
+출처: [IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
 
 ---
 
