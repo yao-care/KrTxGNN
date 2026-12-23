@@ -5,7 +5,7 @@ parent: 모델 예측만 (L5)
 nav_order: 151
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-24
 description: "Bismuth Subsalicylate: 예측 신규 적응증 파라티푸스열 (paratyphoid fever) (근거 수준 L5). 기존 적응증: - 여행자 설사 및 설사의 완화 - 과식 및 과음으로 인한 복부 불편감 완화 : 속쓰림, 소화불량…"
 monitor_inn: "Bismuth subsalicylate"
 predicted_indications: ["paratyphoid fever", "diffuse scleroderma", "salmonellosis", "typhoid fever", "conjunctivitis", "relapsing fever", "acute contagious conjunctivitis", "gingivitis", "punctate epithelial keratoconjunctivitis", "otitis externa"]
@@ -55,8 +55,8 @@ TxGNN 모델은 **파라티푸스열(paratyphoid fever)**에 효과가 있을 �
 | 예측 신규 적응증 | 파라티푸스열 (paratyphoid fever) |
 | TxGNN 예측 점수 | 0.9998 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 5건 / 전체 5건) |
-| 허가증 수 | 5건 (유효 5건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 6건 / 전체 6건) |
+| 허가증 수 | 6건 (유효 6건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -76,7 +76,7 @@ ChEMBL(EMBL-EBI)에 등록된 Bismuth Subsalicylate의 작용 기전(비공식 �
 | 202301911 | 싹프린현탁액(비스무트차살리실산염) | 포도향이 있는 분홍색 액이 알루미늄 호일 파우치에 든 현탁액 | (주)바스칸바이오제약 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202301911/EE) | 유효 |
 | 200710257 | 맥널티펩토비스몰현탁액(비스무트차살리실산염)(수출용) | 분홍색의 방향성 현탁액 | 맥널티제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200710257/EE) | 유효 |
 
-위 표는 허가 5건 중 4건입니다.
+위 표는 허가 6건 중 4건입니다.
 
 <!-- licenses:end -->
 

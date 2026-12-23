@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00686
 monitor_inn: "Pentosan polysulfate"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease"]
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 description: "Pentosan Polysulfate Sodium: 예측 신규 적응증 혈소판 분비 장애 (primary release disorder of platelets) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
 ---
 
@@ -50,8 +50,8 @@ TxGNN 모델은 **혈소판 분비 장애(primary release disorder of platelets)
 | 예측 신규 적응증 | 혈소판 분비 장애 (primary release disorder of platelets) |
 | TxGNN 예측 점수 | 0.9971 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 6건 / 전체 6건) |
-| 허가증 수 | 6건 (유효 6건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 7건 / 전체 7건) |
+| 허가증 수 | 7건 (유효 7건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -72,11 +72,11 @@ TxGNN 모델은 **혈소판 분비 장애(primary release disorder of platelets)
 | 202600777 | 한미펜토산캡슐(펜토산폴리설페이트나트륨) | — | 한미약품(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202600777/EE) | 유효 |
 | 202602164 | 폴미론캡슐(펜토산폴리설페이트나트륨) | — | 동국제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202602164/EE) | 유효 |
 
-위 표는 허가 6건 중 5건입니다.
+위 표는 허가 7건 중 5건입니다.
 
 <!-- licenses:end -->
 
-허가증은 총 6건이며 모두 단일 성분 제제로 유효합니다. 위 표에는 주요 5건만 나열했습니다.
+허가증은 총 7건이며 모두 단일 성분 제제로 유효합니다. 위 표에는 주요 5건만 나열했습니다.
 
 ## 안전성 고려사항
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Megestrol acetate"
 predicted_indications: ["hereditary breast ovarian cancer syndrome", "borderline epithelial tumor of ovary", "uterine carcinosarcoma", "placenta cancer", "ovarian clear cell adenocarcinoma", "ovarian cancer", "malignant dysgerminomatous germ cell tumor of ovary"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-24
 description: "Megestrol Acetate: 예측 신규 적응증 유전성 유방암·난소암 증후군 (hereditary breast ovarian cancer syndrome) (근거 수준 L5). 기존 적응증: 암 또는 AIDS 환자의 식욕부진, 악액질 또는 원인불명의 현저한 체중감소의 치료"
 ---
 
@@ -50,8 +50,8 @@ TxGNN 모델은 **유전성 유방암·난소암 증후군(hereditary breast ova
 | 예측 신규 적응증 | 유전성 유방암·난소암 증후군 (hereditary breast ovarian cancer syndrome) |
 | TxGNN 예측 점수 | 0.9989 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 16건 / 전체 17건) |
-| 허가증 수 | 17건 (유효 16건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 17건 / 전체 18건) |
+| 허가증 수 | 18건 (유효 17건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -88,7 +88,7 @@ TxGNN 모델은 **유전성 유방암·난소암 증후군(hereditary breast ova
 | 200802700 | 메게시아현탁액(메게스트롤아세테이트) | 포에 들어있는 오렌지 향과 맛이 있는 백색～크림색의 현탁액으로 진탕하면… | (주)다림바이오텍 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200802700/EE) | 유효 |
 | 200807474 | 메게시아정160mg(메게스트롤아세테이트) | 흰색의 장방형 정제 | (주)다림바이오텍 | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200807474/EE) | 유효 |
 
-위 표는 허가 17건 중 5건입니다.
+위 표는 허가 18건 중 5건입니다.
 
 <!-- licenses:end -->
 

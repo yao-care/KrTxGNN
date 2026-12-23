@@ -5,7 +5,7 @@ parent: 중등도 근거 (L3-L4)
 nav_order: 364
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-24
 description: "Folic Acid: 예측 신규 적응증 비오틴 대사 질환 (Biotin Metabolic Disease) (근거 수준 L4). 기존 적응증: 폴산결핍증의 예방 및 치료, 소모성 질환, 임부 및 수유부의 폴산 보급, 악성빈혈의 보조요법, 영양결핍성빈혈, 임신성빈혈…"
 monitor_inn: "FOLIC ACID"
 predicted_indications: ["biotin metabolic disease"]
@@ -49,7 +49,7 @@ TxGNN 모델은 **비오틴 대사 질환(Biotin Metabolic Disease)**에 효과�
 | 예측 신규 적응증 | 비오틴 대사 질환 (Biotin Metabolic Disease) |
 | TxGNN 예측 점수 | 0.9949 |
 | 근거 수준 | L4 (모델 예측과 기전적 인접성 수준의 간접 근거) |
-| 한국 시판 현황 | 시판 중 (유효 허가 최소 18건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 17건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
@@ -87,7 +87,7 @@ TxGNN 모델은 **비오틴 대사 질환(Biotin Metabolic Disease)**에 효과�
 |------|------|------|------|------|------|
 | 201405347 | 폴가정(폴산) | 노란색의 원형 정제 | (주)마더스제약 | — | 유효 |
 | 201110563 | 폴시드정0.4밀리그램(폴산) | 연노랑의 원형 정제 | 조아제약(주) | — | 유효 |
-| 201607223 | 폴리나인주(폴산) | 노란색 액이 갈색 앰플에 든 주사제 | 경남제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201607223/EE) | 유효 |
+| 201607223 | 폴리나인주(폴산) | 노란색 액이 갈색 앰플에 든 주사제 | 경남제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201607223/EE) | 유효기간만료 |
 | 201804840 | 폴민정(폴산) | 노란색의 원형 정제 | 한국휴텍스제약(주) | — | 취하 |
 | 202401203 | 메가벤포큐정 | 갈색의 타원형 필름코팅정 | 메딕스제약(주) | — | 유효 |
 

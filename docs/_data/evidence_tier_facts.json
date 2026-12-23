@@ -193,7 +193,7 @@
     "l": "L2",
     "i": "불면증",
     "lt": 11,
-    "lv": 8,
+    "lv": 7,
     "r": 1,
     "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
@@ -1029,7 +1029,7 @@
     "l": "L4",
     "i": "biotin metabolic disease",
     "lt": 0,
-    "lv": 18,
+    "lv": 17,
     "r": 1,
     "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
     "x": 0
@@ -1757,17 +1757,6 @@
     "lv": 20,
     "r": 1,
     "rs": "허가 정보: “그 외에도 총 20건의 유효 허가가 있으며, 모두 시판 중입니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표)",
-    "x": 0
-   },
-   {
-    "t": "Ebastine",
-    "u": "/drugs/ebastine/",
-    "l": "L5",
-    "i": "coronary artery disease",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "단일제·복합제 구분: “이 외에 4건(수출용 제품 포함)의 허가가 더 있으며, 총 9건이 모두 유효한 단일 성…” → 자료 기준으로 수정(건수는 빠른 개요와 표)",
     "x": 0
    },
    {
@@ -3047,6 +3036,17 @@
     "x": 0
    },
    {
+    "t": "Ebastine",
+    "u": "/drugs/ebastine/",
+    "l": "L5",
+    "i": "coronary artery disease",
+    "lt": 0,
+    "lv": 19,
+    "r": 2,
+    "rs": "단일제·복합제 구분: “이 외에 4건(수출용 제품 포함)의 허가가 더 있으며, 총 9건이 모두 유효한 단일 성…” → 자료 기준으로 수정(건수는 빠른 개요와 표)",
+    "x": 0
+   },
+   {
     "t": "Empagliflozin",
     "u": "/drugs/empagliflozin/",
     "l": "L5",
@@ -3806,6 +3806,17 @@
     "x": 0
    },
    {
+    "t": "Megestrol Acetate",
+    "u": "/drugs/megestrol-acetate/",
+    "l": "L5",
+    "i": "유전성 유방암·난소암 증후군",
+    "lt": 18,
+    "lv": 17,
+    "r": 2,
+    "rs": "단일·복합 표기: “나머지 허가도 모두 단일 성분 제제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표)",
+    "x": 0
+   },
+   {
     "t": "Metronidazole",
     "u": "/drugs/metronidazole/",
     "l": "L5",
@@ -3872,17 +3883,6 @@
     "x": 0
    },
    {
-    "t": "Alpha-Tocopherol",
-    "u": "/drugs/alpha-tocopherol/",
-    "l": "L5",
-    "i": "약물 유발 골다공증",
-    "lt": 0,
-    "lv": 16,
-    "r": 0,
-    "rs": "",
-    "x": 10
-   },
-   {
     "t": "Benzydamine Hydrochloride",
     "u": "/drugs/benzydamine-hydrochloride/",
     "l": "L5",
@@ -3927,17 +3927,6 @@
     "x": 10
    },
    {
-    "t": "Megestrol Acetate",
-    "u": "/drugs/megestrol-acetate/",
-    "l": "L5",
-    "i": "유전성 유방암·난소암 증후군",
-    "lt": 17,
-    "lv": 16,
-    "r": 2,
-    "rs": "단일·복합 표기: “나머지 허가도 모두 단일 성분 제제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표)",
-    "x": 0
-   },
-   {
     "t": "Nefopam",
     "u": "/drugs/nefopam/",
     "l": "L5",
@@ -3969,6 +3958,17 @@
     "r": 1,
     "rs": "삭제: “이 외에도 총 16건의 허가가 모두 유효한 단일성분 제품입니다”",
     "x": 1
+   },
+   {
+    "t": "Alpha-Tocopherol",
+    "u": "/drugs/alpha-tocopherol/",
+    "l": "L5",
+    "i": "약물 유발 골다공증",
+    "lt": 0,
+    "lv": 15,
+    "r": 0,
+    "rs": "",
+    "x": 10
    },
    {
     "t": "D-Sorbitol",
@@ -5115,6 +5115,17 @@
     "x": 0
    },
    {
+    "t": "Pentosan Polysulfate Sodium",
+    "u": "/drugs/pentosan-polysulfate-sodium/",
+    "l": "L5",
+    "i": "혈소판 분비 장애",
+    "lt": 7,
+    "lv": 7,
+    "r": 1,
+    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
+    "x": 3
+   },
+   {
     "t": "Phenobarbital",
     "u": "/drugs/phenobarbital/",
     "l": "L5",
@@ -5190,6 +5201,17 @@
     "r": 2,
     "rs": "허가 정보: “4건 모두 제이더블유중외제약(주)의 유효한 허가입니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표)",
     "x": 8
+   },
+   {
+    "t": "Bismuth Subsalicylate",
+    "u": "/drugs/bismuth-subsalicylate/",
+    "l": "L5",
+    "i": "파라티푸스열",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "허가 정보: “Bismuth subsalicylate는 한국에서 시판 중인 단일 성분 …” → 자료 기준으로 수정(건수는 빠른 개요와 표)",
+    "x": 0
    },
    {
     "t": "Cabergoline",
@@ -5324,17 +5346,6 @@
     "x": 0
    },
    {
-    "t": "Pentosan Polysulfate Sodium",
-    "u": "/drugs/pentosan-polysulfate-sodium/",
-    "l": "L5",
-    "i": "혈소판 분비 장애",
-    "lt": 6,
-    "lv": 6,
-    "r": 1,
-    "rs": "“작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체",
-    "x": 3
-   },
-   {
     "t": "Perindopril",
     "u": "/drugs/perindopril/",
     "l": "L5",
@@ -5431,17 +5442,6 @@
     "lv": 5,
     "r": 1,
     "rs": "“작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체",
-    "x": 0
-   },
-   {
-    "t": "Bismuth Subsalicylate",
-    "u": "/drugs/bismuth-subsalicylate/",
-    "l": "L5",
-    "i": "파라티푸스열",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "허가 정보: “Bismuth subsalicylate는 한국에서 시판 중인 단일 성분 …” → 자료 기준으로 수정(건수는 빠른 개요와 표)",
     "x": 0
    },
    {

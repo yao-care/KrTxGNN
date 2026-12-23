@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB14003
 monitor_inn: "alpha-Tocopherol acetate"
 predicted_indications: ["drug-induced osteoporosis", "diabetic cataract", "mature cataract", "diabetes mellitus type 2 associated cataract", "tetanic cataract", "immature cataract", "craniostenosis cataract", "cortical cataract", "nuclear senile cataract", "diabetic retinopathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-24
 description: "Alpha-Tocopherol: 예측 신규 적응증 약물 유발 골다공증 (drug-induced osteoporosis) (근거 수준 L5). 기존 적응증: 이 약은 노년기의 비타민 E의 보급과 말초혈행장애 및 갱년기 시 어깨, 목결림, 수족저림…"
 ---
 
@@ -51,7 +51,7 @@ TxGNN 모델은 **약물 유발 골다공증(drug-induced osteoporosis)**에 효
 | 예측 신규 적응증 | 약물 유발 골다공증 (drug-induced osteoporosis) |
 | TxGNN 예측 점수 | 0.9999 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 최소 16건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 15건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
