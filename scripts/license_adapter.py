@@ -51,6 +51,9 @@ def _batch(s, start):
 def fetch():
     s = requests.Session()
     s.headers["User-Agent"] = "Mozilla/5.0 (compatible; TxGNN/1.0; research)"
+    # 2026-12-23：不帶 Referer 時 getExcel 會回 200 但內容是「오류가 발생하였습니다」的 HTML 錯誤頁
+    # （從另一台主機實測：先 GET 取 cookie、再帶 Referer 才拿得到 xlsx）。
+    s.headers["Referer"] = BASE + "/searchDrug"
     s.get(BASE + "/searchDrug", timeout=60)
     out, start, short_retry, empty = [], 0, 0, 0
     while True:
