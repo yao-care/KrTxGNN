@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Iopromide 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/iopromide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Iopromide 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+---
 
 ### [비대면 초진서 먹는 여드름약 처방 '제한'…탈모약·인공눈물은 '허용' - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcHhQR05ycTBUMFNzcHhkVVU1WGtMeFYzZXMxdUdqb0tWTlNiZmNKLW1FbHFPVEVtbjFmV3Fsbmp6VVotZTFza1FXcGhEQ05ySmg0aUo1NA?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “퇴행성 관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
 
 출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
----
-
-### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">류마티스관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
 
 ---
 

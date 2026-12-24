@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Oxybutynin 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Oxybutynin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Oxybutynin 관련 뉴스는 무엇인가요?">
-<strong>Oxybutynin</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Oxybutynin</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (19건)
+
+### [일동제약, 소화성궤양 치료제 ‘큐라잔’ 품목허가 신청...글로벌 상용화 추진](https://news.google.com/rss/articles/CBMiakFVX3lxTFA5TWpkM29fUjNIY0tQOXhzVzRuc0lFb0dBTExaQktTbVgwY2FTNi1jNGNjdnhjMGJhV3lzdk5TY0MzdlpjNm5haGkyTklWS0R5VU9BbUt6czdNSDhBXzNPVUFNRHFUOHhETXc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">소화성궤양</span>
+
+<span class="news-basis">연결 근거: “소화성궤양” → 예측 적응증 ‘소화성 궤양 질환 (peptic ulcer disease)’ (L5)</span>
+
+출처: [https://www.moneystorm.kr/](https://news.google.com/rss/articles/CBMiakFVX3lxTFA5TWpkM29fUjNIY0tQOXhzVzRuc0lFb0dBTExaQktTbVgwY2FTNi1jNGNjdnhjMGJhV3lzdk5TY0MzdlpjNm5haGkyTklWS0R5VU9BbUt6czdNSDhBXzNPVUFNRHFUOHhETXc?oc=5)
+
+---
+
+### [일동제약, 소화성궤양치료 신약 '큐라잔' 품목허가 신청…상용화 시동](https://news.google.com/rss/articles/CBMiakFVX3lxTE83MUNSTDBQWkhHeFI0OU5weFQwWEt6WmdNdUwwSi05RzhmeXFlTWFXc1p2U05UY3Qwc3YwbEJzZER0WjJqdTItY2VCNlNWcUQ2QnViTnpQc192aTVXMy1SbkdOQzFkUzhIYVHSAW9BVV95cUxOSHRZeVhDWXQ2UnVUVW5XcVZ2cUtBRUpnZXQ3TklBTERDN2lST002bnF4ZDJWWFNLY08yTEM0SGI2V0dwbGY3Z2tGMVFQTWJBTFFXTFFOalE1OVZ2OXk5SXhOYUdWOTJCblN4MXZpQWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">소화성궤양</span>
+
+<span class="news-basis">연결 근거: “소화성궤양” → 예측 적응증 ‘소화성 궤양 질환 (peptic ulcer disease)’ (L5)</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE83MUNSTDBQWkhHeFI0OU5weFQwWEt6WmdNdUwwSi05RzhmeXFlTWFXc1p2U05UY3Qwc3YwbEJzZER0WjJqdTItY2VCNlNWcUQ2QnViTnpQc192aTVXMy1SbkdOQzFkUzhIYVHSAW9BVV95cUxOSHRZeVhDWXQ2UnVUVW5XcVZ2cUtBRUpnZXQ3TklBTERDN2lST002bnF4ZDJWWFNLY08yTEM0SGI2V0dwbGY3Z2tGMVFQTWJBTFFXTFFOalE1OVZ2OXk5SXhOYUdWOTJCblN4MXZpQWc?oc=5)
+
+---
+
+### [일동제약, 소화성궤양치료제 ‘큐라잔’ 식약처 품목허가 신청 外](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tNW9MS1RYWGxqeTJnVmN1TGVrZUM5SE5vUGFHLWthMmFDZ3lVbGZQbkdfcjJZbXg5LU8xMXdfZnFGb3NoV0J6eV9Od25SWnR4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">소화성궤양</span>
+
+<span class="news-basis">연결 근거: “소화성궤양” → 예측 적응증 ‘소화성 궤양 질환 (peptic ulcer disease)’ (L5)</span>
+
+출처: [톱데일리](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tNW9MS1RYWGxqeTJnVmN1TGVrZUM5SE5vUGFHLWthMmFDZ3lVbGZQbkdfcjJZbXg5LU8xMXdfZnFGb3NoV0J6eV9Od25SWnR4?oc=5) · [퍼블릭뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE14bzVyakg5VE5UQUpoYnlBNHA5UXBTVHRtQkstLVF1THR3WFkxMmxYY0QzWHhhS0ZXTTlHSzJmRE9LbjYwNnl1eWJ5eDR6b0MzUDhua21WYUFHbjNFQ1dRWXkwd2VFRkkwYWg0?oc=5) · [데일리e뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE94aHRCeEtYN0JuV19JaHJOMU82bHRNZGZzd01JbkMzWTlPLXlJT2pkdktuU0I1cnVCV05hUWRNOG42YnlxVUVpR0dYckItVzJSaExGMzBZbURjcUhjamJXQ0lBdWlXaVhGTmdNZnFlRQ?oc=5) · [뉴스드림](https://news.google.com/rss/articles/CBMia0FVX3lxTFBCZ3VsZmQ5T3NPMk1GY3ZNNWgwdjdWczA4OTlGaU5pVjJIcUx5T2hER3BzWkYxLUtqc0N1QjNHMjRBdG8zWm5NMm91WnNmRG5Jb25MUzM3c0hMcEo2c2hZT2pkZWpLZkxPOUQ00gFuQVVfeXFMTWdkMTRPV3dRWmxrZjJ2amV3VDljeENUWTdJX1RSWTZzcVg2XzZaOG90UnAyTzJ2R0RkWnRpNmhhaUFsQzV1X1ByeUdYRzhLdy1NSFNvUlhrZ0x2amQxdUR5QkdBRmxkZVpzMXY3V1E?oc=5) · [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SVjdvdzJUcGRveGk2amx3cmMteVp3QWxPVG43UzlDbnVtYWhCdzl1X1l5ZWJSdG8yU3V4R0lLcGNrTFI0WjRFU2FDemZBbHVDdzFBS2dvT3NYQk1xSG00S1JZaU1QQTlm?oc=5) · [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE9MMTVDNVJyVXUxd1RiOUdIcDE0bFN5VnFxR1hVVEN2X0tqdXpPUGhFMVlfd3VvWkJVdll6b01hM3BHc2d1dnpKWVZ5RHJLOVFoWXVmOHBRTXFtNGFlT0FFeXRKVElUUHcyNmtEctIBcEFVX3lxTE13UjhoSDRaX3FkNlVCVDlfMUh3a3ZCTVNLWHRsTEpIMmdib29DQ25HckpOVzJkaVE1a1lzb1ZYS2ZqYkt2WWJBMGdseDZDdi04cVpJX04wanBnUktlY2pPRC1VdkttV2Zab2o3MVdxTm8?oc=5) · [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE53eHdiWVd4NUFYeExlbTRXeEJzM1hjUzlvLUc0NFBQMmxNVmo3RVEwTXFTel9UOHN4X3Z4QXhUMjFZczNWaVVqR25Yak5ZYW9GU04wNG0xNjU1TGpnR2J4X9IBeEFVX3lxTE9qMk9PZ0pqbExJWEcxdnJjSHRrY2ZNUVJFVkljaWVBNWhnUFBUaTBhUFBMaC0xcDIwbmF1RnRnN1hRLUhWckItSDhLT2t5aWw5NGZCXzBBNG5QU0JTdFBXbU9NU1BFbm9sZm1LYWVncEZVREVnZzVBZw?oc=5) · [메디소비자뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE91Q2Fiak9RM2c2eFdaNHVVQjcwSW51SW4wdUpWUzZGaHlmdy04V3VIV0pqTDJZTUpVdmJxVHhCeWxxX2lTT1VKLXhqX0JjUVdXYzNNSE03YmViVjJkVXkxQnJlR0F5VkVYblJQSkFha29RNXPSAXZBVV95cUxQZTFfa0xUV0xyTndSclNDMU5QUnRkUVRyOEF1TnE1TjlndDJ2V1BSRDdoWl9LakpGN3R1OUZsODRzb2RaQkdmdVN4ejlQTTN0aWkzam9UY01Od0J0aU92ZnpPbmt4UTRFRFg3UnVua2g5ZlU3Z1Vn?oc=5)
+
+---
 
 ### [CT는 검사 건수의 3.8%지만 피폭선량은 67.1%…의료방사선 검사, 불안보다 상담이 먼저](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
 

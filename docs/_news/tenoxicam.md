@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tenoxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Tenoxicam 관련 뉴스
@@ -59,6 +59,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
+
+---
+
+### [거위 빠부 관절염 진단, 신혼 첫날부터 다리 저린 이유 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GWDRUeVQ2ZUFmYmJwbjIxZzFZRUtzcHZjYVpvdDVhdmdLc1Q4NXV1T1hYelBVYXQ4cmwtRXE1a2ZtbFdqOGFPTVFRNzR1SU10cE91cTdIdGhqTE94TW1jY2tFZUtMdi1wenJPQm1B?oc=5)
+
+2026-12-22 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GWDRUeVQ2ZUFmYmJwbjIxZzFZRUtzcHZjYVpvdDVhdmdLc1Q4NXV1T1hYelBVYXQ4cmwtRXE1a2ZtbFdqOGFPTVFRNzR1SU10cE91cTdIdGhqTE94TW1jY2tFZUtMdi1wenJPQm1B?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
-
----
-
-### [54세 이윤석, 충격 탈모 근황…이경규 “짠하다 윤형빈 때문에 들통나”[핫피플]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4MEVfSjZVVjg5bURnUjZXN0FhcXdxdHphSTR1TXpSTUZQaE5HQ1hPdmxSdC03VFpqN0JENEVXdlJLUjBabzJ0aXpseWgyQW95TmU0Vg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4MEVfSjZVVjg5bURnUjZXN0FhcXdxdHphSTR1TXpSTUZQaE5HQ1hPdmxSdC03VFpqN0JENEVXdlJLUjBabzJ0aXpseWgyQW95TmU0Vg?oc=5)
 
 ---
 

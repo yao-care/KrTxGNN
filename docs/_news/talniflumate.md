@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Talniflumate 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/talniflumate/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Talniflumate 관련 뉴스
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+---
+
 ### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUk1uMDQ4Sl91bk83MEpXYnJRM215NWpJMm9EX2pqSzU1aWZ0Q0ZHaTh1ay10VEVtWDFwQmxROEhPR09lTmN6M3ZUQU9aaHdIMzRRY3lwOWVycnU5T1hrMG94eXEwWXdOS1FGMQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">골다공증</span>
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wLTdnOFFzekVUMEgtZ1g5X0Q1c21Pc3pUckVDSkRuSUxXTXBhcjU4blhyZ0U4Um9LdWhaVm5nOERuOEFQUkJPMTlWQi1RMjV2b0xVY2NVaTZpNEdWZFBSWGNDNHA5Vjg?oc=5)
+
+---
+
+### [거위 빠부 관절염 진단, 신혼 첫날부터 다리 저린 이유 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GWDRUeVQ2ZUFmYmJwbjIxZzFZRUtzcHZjYVpvdDVhdmdLc1Q4NXV1T1hYelBVYXQ4cmwtRXE1a2ZtbFdqOGFPTVFRNzR1SU10cE91cTdIdGhqTE94TW1jY2tFZUtMdi1wenJPQm1B?oc=5)
+
+2026-12-22 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GWDRUeVQ2ZUFmYmJwbjIxZzFZRUtzcHZjYVpvdDVhdmdLc1Q4NXV1T1hYelBVYXQ4cmwtRXE1a2ZtbFdqOGFPTVFRNzR1SU10cE91cTdIdGhqTE94TW1jY2tFZUtMdi1wenJPQm1B?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [엑스포츠뉴스](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnajgtVXVXNmJvUFlNSXVubXpVckE2MUI2WlhEQ2RDZnR5V1pYZ0tUZGQ0dkR5NnpJTGU2dWo1aGNxcFVqVlN2WUhmQjJvQzRBX3RMUw?oc=5)
-
----
-
-### [이윤석, 모자 벗고 탈모 공개…30년 만 처음 본 이경규 “가슴이 찡하다”](https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ZV9RR0hZU1BrZ09KTmk2dDZ3Q3YtUTdiNHljc1dXcTAzbXBYRkJmN3FqMy02Tmo3ZWRrWHFDd2cxQVlrS1lFQ1pxN3VmWkd3QURSOHRxUHlJWDg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [일간스포츠](https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ZV9RR0hZU1BrZ09KTmk2dDZ3Q3YtUTdiNHljc1dXcTAzbXBYRkJmN3FqMy02Tmo3ZWRrWHFDd2cxQVlrS1lFQ1pxN3VmWkd3QURSOHRxUHlJWDg?oc=5)
-
----
-
-### [[COMEUP 2026 Booth Tour] 태국 스마일 마이그레인, 편두통 환자 위한 무료 관리 앱 소개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [에이빙](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
 
 ---
 

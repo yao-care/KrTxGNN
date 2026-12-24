@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tolperisone 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/tolperisone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Tolperisone 관련 뉴스
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-23
 <li>partial deletion of the long arm of chromosome 7</li>
 <li>pulmonary valve disease</li>
 <li>orofacial clefting syndrome</li>
-<li>mitral valve disease</li>
+<li class="indication-matched">mitral valve disease<span class="indication-tag">📰 승모판 질환</span></li>
 <li>심장 질환 (heart disease)</li>
 <li>disorder of fucoglycosan synthesis</li>
 <li>심실중격 동맥류 (interventricular septum aneurysm)</li>
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6YlJ1X3pqVFg0ejVibXJqeGg0X2dvUWZmMGdudDJxRWRGd2Q0Z2ZPVkEycXUyMGJ3S00wTHd0T19zUQ?oc=5)
+
+---
+
+### [승모판 질환 반려견 17마리, 초음파 혈류 지표 감소 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKendfWjJjN2ZPQVlkVm9TUmFTb09IVk1mMXFpMUlkVWc2UDdqZkZZM0dMWl9YT1gxMVJ4dFpCR1VrT3dXQndnN2czVnQ3RzFnakxqV2t0VThTRUVUbkxEUkgtN2pjaVFZVWVNY3Vn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">승모판 질환</span>
+
+<span class="news-basis">연결 근거: “승모판 질환” → 예측 적응증 ‘mitral valve disease’ (L5)</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKendfWjJjN2ZPQVlkVm9TUmFTb09IVk1mMXFpMUlkVWc2UDdqZkZZM0dMWl9YT1gxMVJ4dFpCR1VrT3dXQndnN2czVnQ3RzFnakxqV2t0VThTRUVUbkxEUkgtN2pjaVFZVWVNY3Vn?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESGF2LVVkNE5RVFlXRzVlT2wxUlNoYWRTQkVkekNiOXBmNnRFbzBBSFVMWHk4RzQydEZCYkpodlVtZWFVRzZYVXU5M1JTYThKMDBOdVhn?oc=5)
-
----
-
-### [[이엠디] 고혈압 위험과도 연관된 잇몸병 예방하려면 - eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [eMD Medical News](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lVU9TVXR2RjM0dnFwLU9MRU9ISEdEeEYwemlyWkwtSXVzSGJVTVFia2E2d0dpcGIxTElvQmNBMHc4QWJWVHoxZm53Ul93UVRVbjlGMHdtWGJsVEFkVVE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "소화불량 (dyspepsia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "소화불량 (dyspepsia) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 6개."
+description: "소화불량 (dyspepsia) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 6개."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 소화불량 (dyspepsia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="소화불량 (dyspepsia) 관련 뉴스는 무엇인가요?">
-<strong>소화불량 (dyspepsia)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 6개입니다.
+<strong>소화불량 (dyspepsia)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,31 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (5건)
+
+### [소화불량 이후 당뇨병도 진단받았다?](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
+
+2026-12-23
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
+
+---
+
+### [40대 되니 소화불량이 시작되었다는 모녀?!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rdjZ5bzdVS2hkNGc1cnU2ZWNULTFFWDVTX0RvRG0yaVZDMlRZNnJGQkl6SkIxci1wRUpzbVRFNEJzS0dYQ2l5clBvbnRVd2g5c2wtM2ZIMXlpbExxVnBF?oc=5)
+
+2026-12-19
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rdjZ5bzdVS2hkNGc1cnU2ZWNULTFFWDVTX0RvRG0yaVZDMlRZNnJGQkl6SkIxci1wRUpzbVRFNEJzS0dYQ2l5clBvbnRVd2g5c2wtM2ZIMXlpbExxVnBF?oc=5)
+
+---
+
+### [[예고] 소화불량이 심해지면 몸무게도 늘어난다? 소화불량 극복하고 체중 감량 성공한 비법은?](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOU3pxYzZ0aHNhVFVMNVVTYnhyMEVIQkctTmpZcl9peFBJa19CX09MeGRhLVYyN2daQ1hiX0F5SmR2VU54V040dWhOYVBNM2JiaVpfeWg0U3k1dk9GelZj?oc=5)
+
+2026-12-18
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOU3pxYzZ0aHNhVFVMNVVTYnhyMEVIQkctTmpZcl9peFBJa19CX09MeGRhLVYyN2daQ1hiX0F5SmR2VU54V040dWhOYVBNM2JiaVpfeWg0U3k1dk9GelZj?oc=5)
+
+---
 
 ### [연말 과식·과음에 소화불량… 증상 따라 소화제도 다르다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1taXJIVGY5dFg4NVpzdEtacXBQT0tpMTdZeng2cC0tbDNZZDEyYnZ1VW9maWlQa25ob1BUcEk5Q3RSRExzR0g5eHFOZGQ0clNTZjFkbnVGMkxSM3RGU2ZyMEQyemttejRpVGc?oc=5)
 
