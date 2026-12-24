@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sotatercept 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Sotatercept 관련 뉴스
@@ -191,6 +191,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “요로상피암” → 예측 적응증 ‘transitional cell carcinoma’ (L5)</span>
 
 출처: [서울Pn](https://news.google.com/rss/articles/CBMie0FVX3lxTE93NzVjVTRzQzdSTnlENURsaXlCakMtNXNQbXNJeTNJQTJPY0FjU2dPN0FMaE9EVGo4ekE3bDNCTlltWjREQjM4YWFVOEZuYkJ2SzBZM0RpaXEzTWFKZFl6b0ZmT1FZU0F3UHpnLVJGdlEtanpQbXQwSzZFcw?oc=5)
+
+---
+
+### [‘파프리카서 추출했으니 안심?’ 천연 색소도 혈압 높인다](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
+
+2026-12-18 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalNLX3IwWXVlODlnMmVZQnVublhKZmF4ZkM2RGhpNDdjdlR1enhtNGE5MVRNbWFHbHFGd1BNNXFnT2dhRk1ubzFWRjN6Nkp5UjJkNEhILThlZ25hZHJjNlM4OUNhYUEyZlc00gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
----
-
-### [양치할 때 피 나는 잇몸, 그냥 넘기면 안되는 뜻밖의 이유…‘고혈압’ 위험도 커진다](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbHJWTjllakxqWVdseFFYLTJzUmxMTlgydHNNVFFlMUFjX3M0VGR4dkNLb1JlVmlySVVoME5BUDZxUHhxdkpZRWFVV1M2dkFmRVhWRldQNmQzZFhTTWlBa0drSEtkWGNKcm9QYm1PRk1UYmdkakhVdTZhMA?oc=5)
 
 ---
 

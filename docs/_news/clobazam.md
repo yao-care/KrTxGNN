@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clobazam 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Clobazam 관련 뉴스
@@ -47,13 +47,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+### ["괜한 걱정인 줄 알면서도"…멈출 수 없는 불안, 왜? [김효경의 데일리 헬스]](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tVF85UC03LXZhbTc4SEhWMFJzYTh1QzhvZnZXOE52YTVlMm80dy15VkxDS3VidFhSeFo2S0hBRVNGaWc4YU9nUVdDdEVURmhDS1I5aA?oc=5)
 
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
+2026-12-21 <span class="news-indication-tag">불안</span>
 
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
-출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
+출처: [데일리안](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tVF85UC03LXZhbTc4SEhWMFJzYTh1QzhvZnZXOE52YTVlMm80dy15VkxDS3VidFhSeFo2S0hBRVNGaWc4YU9nUVdDdEVURmhDS1I5aA?oc=5)
 
 ---
 

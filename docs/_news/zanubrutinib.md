@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Zanubrutinib 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Zanubrutinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Zanubrutinib 관련 뉴스는 무엇인가요?">
-<strong>Zanubrutinib</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Zanubrutinib</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [머리에타·메니피도 유잉육종 조사 촉구…시와 교육구가 공동 성명](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44WlRBQk1HSDdqRFFDYWlfTGg1WUJRRHNxVE4wYXNHRDU5QUloNjlTLTNVRy15Rk9KN2poQVplTmI0bFdnTURZRnZxLUVFVDY5aEd3TnNXLXVTVDJaTDRkc0FtaXY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">유잉육종</span>
+
+<span class="news-basis">연결 근거: “유잉육종” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L5)</span>
+
+출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44WlRBQk1HSDdqRFFDYWlfTGg1WUJRRHNxVE4wYXNHRDU5QUloNjlTLTNVRy15Rk9KN2poQVplTmI0bFdnTURZRnZxLUVFVDY5aEd3TnNXLXVTVDJaTDRkc0FtaXY?oc=5)
+
+---
 
 ### [오렌지카운티 라데라 랜치서 희귀암 ‘유잉육종’ 집단발병 확인…기대치의 7.5배 - Radio Seoul](https://news.google.com/rss/articles/CBMiWkFVX3lxTE00clFsWVNzWUNMQXJPSVM4MnBReFN3ZnFCWWV6M1NPcHBqVjZwR0xCWXJEeUxuc3ZvSXNvX0Exbk1UblBvVklIS2VnX3pKU1lnbE5lTDJlZ1NaUQ?oc=5)
 

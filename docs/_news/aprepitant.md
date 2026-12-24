@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Aprepitant 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-24
 ---
 
 # Aprepitant 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Aprepitant 관련 뉴스는 무엇인가요?">
-<strong>Aprepitant</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Aprepitant</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
+
+### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">폐고혈압</span>
+
+<span class="news-basis">연결 근거: “폐고혈압” → 예측 적응증 ‘폐고혈압 (pulmonary hypertension)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+---
 
 ### [“남자인 줄”… 20년간 수염 자란 ‘다모증 여성’, 결국 제모 택했다](https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMy1EY1ZHRkJvcWNtcERLNUN3elZieE9JUGVLaVJ5TG55RnRzRDFiUkVtVEl5cTBuSHZRc2UyWnZvZl9VRW9hSmlfdnpwZEt6SUZ3SXBIbzFzX290NWJ3dkxrbmxjWmh5UTZ5cEFtcHdIdDdsaXZpcDUtc01DdUE?oc=5)
 

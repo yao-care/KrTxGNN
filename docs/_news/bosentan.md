@@ -202,6 +202,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [‘파프리카서 추출했으니 안심?’ 천연 색소도 혈압 높인다](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
+
+2026-12-18 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
+
+---
+
 ### [만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">혈압</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
-
----
-
-### [일하며 움직이는 신체활동은 오히려 스트레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
-
-2026-12-07 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [문화투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
 
 ---
 

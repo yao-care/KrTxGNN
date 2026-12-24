@@ -3,9 +3,9 @@ layout: default
 title: "공황장애 (anxiety disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공황장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 5개."
+description: "공황장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 5개."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # 공황장애 (anxiety disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="공황장애 (anxiety disorder) 관련 뉴스는 무엇인가요?">
-<strong>공황장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 5개입니다.
+<strong>공황장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,39 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (22건)
+
+### [공황장애·미주신경성실신·강박증…유사 증상 구분해 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE5leGFlUDJFOUhBc2s5bW44RE5iODB3SlMtZ1g5d1dRTjFGbW5EV3hPNE5EelR4SXZkdzlJVDdLckt4d1BJSWhVZTc1UzVpVU95YXZRSzlsUlVLWnFZN3NkOHN5UlVRdWxoa2EyXw?oc=5)
+
+2026-12-24
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5leGFlUDJFOUhBc2s5bW44RE5iODB3SlMtZ1g5d1dRTjFGbW5EV3hPNE5EelR4SXZkdzlJVDdLckt4d1BJSWhVZTc1UzVpVU95YXZRSzlsUlVLWnFZN3NkOHN5UlVRdWxoa2EyXw?oc=5)
+
+---
+
+### [27살에 사채 빚 6억 8천…이재한, 공황장애까지 딛고 참치액 1억 병 판매 신화 (백만장자)](https://news.google.com/rss/articles/CBMiekFVX3lxTFA3dGQ1ZVp6RkstNnFrUlJTcnJIaEZUWUQ2aVUyWDZ5NzRod1ZIZC1xR3Rpc2pEZE5QNTY4U0ZyZ1V5QzkyRk1QM0hHUVZOX0FWMWdIZlROVUJEaWluRnpkM1YtNEFSWWFOUTJHMGViQWIyQXBjQzJmQ213?oc=5)
+
+2026-12-23
+
+출처: [픽콘](https://news.google.com/rss/articles/CBMiekFVX3lxTFA3dGQ1ZVp6RkstNnFrUlJTcnJIaEZUWUQ2aVUyWDZ5NzRod1ZIZC1xR3Rpc2pEZE5QNTY4U0ZyZ1V5QzkyRk1QM0hHUVZOX0FWMWdIZlROVUJEaWluRnpkM1YtNEFSWWFOUTJHMGViQWIyQXBjQzJmQ213?oc=5)
+
+---
+
+### [집 세 채 잃고 공황장애까지…한기범 아내 안미애, 이혼 고민 고백 [헬스톡]](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzVjFkeTR1YnFOMWRDeWp5UnpGaF9EVk13cVU0U0NQdnp6bzRfUk83SDhDRkFFUnIxYmpGV0g4MHpiSmc0QlRTeWMwUXI4MFc1dEVZSFUzRE14dw?oc=5)
+
+2026-12-22
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzVjFkeTR1YnFOMWRDeWp5UnpGaF9EVk13cVU0U0NQdnp6bzRfUk83SDhDRkFFUnIxYmpGV0g4MHpiSmc0QlRTeWMwUXI4MFc1dEVZSFUzRE14dw?oc=5)
+
+---
+
+### [집 세 채 날리고 공황장애까지…한기범 아내, 이혼 결심 “이제 그만 살려고” (‘동치미’)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IbEZ3am5MY3I5Q2dDTl85U2QwN2xOMFJpRUhKSkt6eWNpanZoX3ZfZjcyUExudTVKQTk5RU9TZEtSY0F3eTlMOVZNejI5WGJsRndobmlKOUgtZl96UVh3OUNlWdIBaEFVX3lxTFBzNDEyaUxhSVhqYXVvTVg5VEVVQzQxb2U5aUJwT05udUlKelFCN0gzR20tSTVISjNWOXF2SzBCLUxRanQxNVBmdk5VVXV0VWotazJHTk1PVmFTLTgyajBVRERycnptWk1j?oc=5)
+
+2026-12-21
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IbEZ3am5MY3I5Q2dDTl85U2QwN2xOMFJpRUhKSkt6eWNpanZoX3ZfZjcyUExudTVKQTk5RU9TZEtSY0F3eTlMOVZNejI5WGJsRndobmlKOUgtZl96UVh3OUNlWdIBaEFVX3lxTFBzNDEyaUxhSVhqYXVvTVg5VEVVQzQxb2U5aUJwT05udUlKelFCN0gzR20tSTVISjNWOXF2SzBCLUxRanQxNVBmdk5VVXV0VWotazJHTk1PVmFTLTgyajBVRERycnptWk1j?oc=5)
+
+---
 
 ### [권민아, 잇단 사건·사고 속 우울증·공황장애 치료…”무기력하고 지쳐 힘들다” [RE:스타]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWGdtT1ZDc3QyeUVoWWhEcnE1M2tKQXZReXZtUGFDd3hTbEhJMW51ME9OdjNXT3FQV2RITTNBSDZMay1LbGg4YWp4elVPLVhTbWhxVWtRcVZFSzMyblZ0NnF3UdIBaEFVX3lxTE5VeEIzcmdXWGVpTWJibHlBekNoYlJyZWxaMnk3b3o2bERGeC03VVY2MUNwdkJ2bU1VNHhZcnpEOWd6Q0FEUGp2MVVpX0w1eURpMWZrZHNERkg2NjZzZTFkcXVFdXM0Sk9u?oc=5)
 

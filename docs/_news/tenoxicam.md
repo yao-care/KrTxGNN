@@ -42,6 +42,16 @@ last_modified_at: 2026-12-24
 
 ## 관련 뉴스 (50건)
 
+### [탈모약 복용 초기 머리카락 더 빠진다면? ‘쉐딩 현상’ 원리와 대처법](https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTmc2Z28wNm8yYkgweG9aTmV4a05hdXk2cWNKbG5qV1JFbHZmQ2ktTUp2RHZ0S3dKRTVLamUzUE1HSThLYUNuT2NZSmM2d3dQWHBXX2NwYkhGeUhuUkZLWF9HNU5BTEpLNmN6cA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTmc2Z28wNm8yYkgweG9aTmV4a05hdXk2cWNKbG5qV1JFbHZmQ2ktTUp2RHZ0S3dKRTVLamUzUE1HSThLYUNuT2NZSmM2d3dQWHBXX2NwYkhGeUhuUkZLWF9HNU5BTEpLNmN6cA?oc=5)
+
+---
+
 ### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUk1uMDQ4Sl91bk83MEpXYnJRM215NWpJMm9EX2pqSzU1aWZ0Q0ZHaTh1ay10VEVtWDFwQmxROEhPR09lTmN6M3ZUQU9aaHdIMzRRY3lwOWVycnU5T1hrMG94eXEwWXdOS1FGMQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">골다공증</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TWxtdnVoZ2h4RWRObjJ3SGJhRnE2WXBhR2lITXFnOXVLenhLT0lnTnpTV3QxRmJGZThud1o5M2FIVE5IVHAtUnhqVWpIS25iRWp1NXZlcHNNdw?oc=5)
-
----
-
-### [무릎 퇴행성 관절염, 반복되는 통증 방치 말고 조기 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">퇴행성 관절염</span>
-
-<span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE81VmZxWFlXTVJLemxpQ1I0blc4eG1hck9DUXVjZ2M1Rlh6bTBONjlDcEJEVTNtVDlrRUtlR0pENzBCVzdQd0pMTFg0Ul9CZFVJZjhYYS1PNWhyblNPcnltZ0JPRlI4cUljbkdCZA?oc=5)
 
 ---
 

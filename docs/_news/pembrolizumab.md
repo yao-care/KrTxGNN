@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pembrolizumab 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Pembrolizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Pembrolizumab 관련 뉴스는 무엇인가요?">
-<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
 
 ### [MSD·모더나 항암백신, 흑색종 넘어 방광암까지 '전진'](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
 
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
 
 출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtVDhlUXZWdnF4amdUOVJPaXJCc2gzNDNCbXVmQUV3MUxQQnZsSDlaNGJMeDREU1ZXaXZCMlI5ZExtTjcxS3ZWQkhRcWE4SFlfQnU3ZG5uQ0k2TFlF?oc=5)
+
+---
+
+### [흑색종 넘어 방광암까지…항암백신 거침없는 영역 확장](https://news.google.com/rss/articles/CBMic0FVX3lxTFB5UW1sYTJMUkNiV3NEVVlqV0lKVEpXb1g5WW1FS1FaYVV2Z2UwY1lwbWtqN2VxNEh1c09QWUNqem1TQ29XSS1zU0dzVkx3c0xNYkNURmRJTEVxQ3hrRnVlY2FfQ19haUJ4ZHhyellnSzZTVVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">흑색종</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTFB5UW1sYTJMUkNiV3NEVVlqV0lKVEpXb1g5WW1FS1FaYVV2Z2UwY1lwbWtqN2VxNEh1c09QWUNqem1TQ29XSS1zU0dzVkx3c0xNYkNURmRJTEVxQ3hrRnVlY2FfQ19haUJ4ZHhyellnSzZTVVE?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Etoposide 관련 뉴스는 무엇인가요?">
-<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (37건)
 
 ### [임핀지, 소세포폐암 급여기준 설정…삼중음성 유방암 항암요법도 포함](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcEx2bEZPNXlJazB5MEtzU09KdHB0emNQdURqVWpZYnJfeUxKZFlyUVc5Ny00cmFHbzVycnJ5dkpvelBlaTItaGhhTzJLZjdhaEdaQlphZm5qVkdXbkxIUFgtSV9MMTd0?oc=5)
 
@@ -104,6 +104,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [머리에타·메니피도 유잉육종 조사 촉구…시와 교육구가 공동 성명](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44WlRBQk1HSDdqRFFDYWlfTGg1WUJRRHNxVE4wYXNHRDU5QUloNjlTLTNVRy15Rk9KN2poQVplTmI0bFdnTURZRnZxLUVFVDY5aEd3TnNXLXVTVDJaTDRkc0FtaXY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">유잉육종</span>
+
+<span class="news-basis">연결 근거: “유잉육종” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L5)</span>
+
+출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44WlRBQk1HSDdqRFFDYWlfTGg1WUJRRHNxVE4wYXNHRDU5QUloNjlTLTNVRy15Rk9KN2poQVplTmI0bFdnTURZRnZxLUVFVDY5aEd3TnNXLXVTVDJaTDRkc0FtaXY?oc=5)
+
+---
+
 ### [MSD·모더나 항암백신, 흑색종 넘어 방광암까지 '전진'](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">흑색종</span> <span class="news-indication-tag">방광암</span>
@@ -161,6 +171,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
 
 출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtVDhlUXZWdnF4amdUOVJPaXJCc2gzNDNCbXVmQUV3MUxQQnZsSDlaNGJMeDREU1ZXaXZCMlI5ZExtTjcxS3ZWQkhRcWE4SFlfQnU3ZG5uQ0k2TFlF?oc=5)
+
+---
+
+### [흑색종 넘어 방광암까지…항암백신 거침없는 영역 확장](https://news.google.com/rss/articles/CBMic0FVX3lxTFB5UW1sYTJMUkNiV3NEVVlqV0lKVEpXb1g5WW1FS1FaYVV2Z2UwY1lwbWtqN2VxNEh1c09QWUNqem1TQ29XSS1zU0dzVkx3c0xNYkNURmRJTEVxQ3hrRnVlY2FfQ19haUJ4ZHhyellnSzZTVVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">흑색종</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTFB5UW1sYTJMUkNiV3NEVVlqV0lKVEpXb1g5WW1FS1FaYVV2Z2UwY1lwbWtqN2VxNEh1c09QWUNqem1TQ29XSS1zU0dzVkx3c0xNYkNURmRJTEVxQ3hrRnVlY2FfQ19haUJ4ZHhyellnSzZTVVE?oc=5)
 
 ---
 

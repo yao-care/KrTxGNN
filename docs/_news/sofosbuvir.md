@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sofosbuvir 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Sofosbuvir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Sofosbuvir 관련 뉴스는 무엇인가요?">
-<strong>Sofosbuvir</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Sofosbuvir</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (36건)
+## 관련 뉴스 (38건)
+
+### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">폐고혈압</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+---
+
+### [B형간염 치료 기준 '간수치→바이러스 수치'…약제비 부담 해소 과제](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
+
+---
 
 ### [HIV 또는 B형 간염에 감염된 산모에게서 태어난 아이들을 보호하는 것.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9IanMzam5NNWpKNkExaFIwWTJLajRpb3JmeDlLc3hhS1ZTck9KMmtTUXYydy1OS0pHQXM4OWNYYjZ4c2U3bHlLQzVIcXk5X2JMU1Bqd25nbzZXbjVyWEFyOGg4ZG53c1FSVjJ1YWpicjdhTmZ0Y3RxZUwwYw?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Varenicline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Varenicline 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Varenicline 관련 뉴스는 무엇인가요?">
-<strong>Varenicline</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Varenicline</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (49건)
+## 관련 뉴스 (50건)
+
+### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">폐고혈압</span>
+
+<span class="news-basis">연결 근거: “폐고혈압” → 예측 적응증 ‘폐고혈압 (pulmonary hypertension)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+---
+
+### [탈모약 복용 초기 머리카락 더 빠진다면? ‘쉐딩 현상’ 원리와 대처법](https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTmc2Z28wNm8yYkgweG9aTmV4a05hdXk2cWNKbG5qV1JFbHZmQ2ktTUp2RHZ0S3dKRTVLamUzUE1HSThLYUNuT2NZSmM2d3dQWHBXX2NwYkhGeUhuUkZLWF9HNU5BTEpLNmN6cA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTmc2Z28wNm8yYkgweG9aTmV4a05hdXk2cWNKbG5qV1JFbHZmQ2ktTUp2RHZ0S3dKRTVLamUzUE1HSThLYUNuT2NZSmM2d3dQWHBXX2NwYkhGeUhuUkZLWF9HNU5BTEpLNmN6cA?oc=5)
+
+---
 
 ### [비대면 초진서 먹는 여드름약 처방 '제한'…탈모약·인공눈물은 '허용' - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mcHhQR05ycTBUMFNzcHhkVVU1WGtMeFYzZXMxdUdqb0tWTlNiZmNKLW1FbHFPVEVtbjFmV3Fsbmp6VVotZTFza1FXcGhEQ05ySmg0aUo1NA?oc=5)
 
@@ -521,16 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
-
----
-
-### [“다들 잘못 알고 있다”…의사가 말하는 탈모 예방하는 데 가장 중요한 습관](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
 
 ---
 

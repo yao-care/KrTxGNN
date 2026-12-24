@@ -3,9 +3,9 @@ layout: default
 title: "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "루게릭병 (amyotrophic lateral sclerosis) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 6개."
+description: "루게릭병 (amyotrophic lateral sclerosis) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 6개."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스는 무엇인가요?">
-<strong>루게릭병 (amyotrophic lateral sclerosis)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 6개입니다.
+<strong>루게릭병 (amyotrophic lateral sclerosis)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,31 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (12건)
+
+### [알츠하이머병·루게릭병·전두측두엽치매, 공통 원인 단백질 찾았다](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
+
+2026-12-24
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
+
+---
+
+### [금으로 루게릭병 치료제 만든다고?⋯美 FDA, 내년 6월 허가 여부 결정](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RS21keUk2LUVEV051U3NMbXBzdE0wcHhUa0NORm9ER0NSTlJHbHlhWlVRVVctcmFxTlZ1OU5HWG1vQQ?oc=5)
+
+2026-12-24
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RS21keUk2LUVEV051U3NMbXBzdE0wcHhUa0NORm9ER0NSTlJHbHlhWlVRVVctcmFxTlZ1OU5HWG1vQQ?oc=5)
+
+---
+
+### ['mRNA 치료제', 알츠하이머병에도 효과 입증](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
+
+2026-12-24
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
+
+---
 
 ### [[광학 생검의 시대 ③] 아미디스 AMDX-8050, 루게릭병 임상 2상 진입 예고하며 신약 개발 판도 바꾼다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
 

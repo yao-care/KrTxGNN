@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Digoxin 관련 뉴스
@@ -338,6 +338,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [‘파프리카서 추출했으니 안심?’ 천연 색소도 혈압 높인다](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
+
+2026-12-18 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
+
+---
+
 ### [만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">혈압</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmxLbjc0bVdNZUtWN3JmblNrTDVxTUQ4OTREOElLZnFMYS1uZVJGVHRNN1lxNEdmakJDU0lFbVM4a0NMSFFoc0J2Q0xiaWpJcnFBWE82WEZMMG1IcG16azZwelV2MnI4T1cxWmotSDdqZGw1bFZHY2xoR21Yb1Jhc1lZVjJQZkUtWkpOTHVsMGNHWEZoblpLNHUxSzFiY2UwZXViXzVR?oc=5)
-
----
-
-### [아기 코 점막 검사로 천식·알레르기 위험 조기에 발견 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vX1hseWM1cGVLcURVUXJlbGp0a1dvelIzS0tqaWZpQkozbHBDdDlzeFF6c0pjRFdpRGZLajlFQWJMSVloSmQ3S01RekozTkFtOEVwbWQ3WE1mRlBBX0cwV0RJRTU0dWRMSHpNWg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vX1hseWM1cGVLcURVUXJlbGp0a1dvelIzS0tqaWZpQkozbHBDdDlzeFF6c0pjRFdpRGZLajlFQWJMSVloSmQ3S01RekozTkFtOEVwbWQ3WE1mRlBBX0cwV0RJRTU0dWRMSHpNWg?oc=5)
 
 ---
 

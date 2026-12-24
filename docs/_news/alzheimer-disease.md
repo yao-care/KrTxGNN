@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "치매 (alzheimer disease) 관련 뉴스"
+title: "알츠하이머병 (alzheimer disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
+description: "알츠하이머병 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# 치매 (alzheimer disease) 관련 뉴스
+# 알츠하이머병 (alzheimer disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="치매 (alzheimer disease) 관련 뉴스는 무엇인가요?">
-<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 3개입니다.
+<p class="key-answer" data-question="알츠하이머병 (alzheimer disease) 관련 뉴스는 무엇인가요?">
+<strong>알츠하이머병 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘치매’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘알츠하이머병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -34,11 +34,59 @@ last_modified_at: 2026-12-23
 
 ## 관련 뉴스 (50건)
 
+### [알츠하이머병·루게릭병·전두측두엽치매, 공통 원인 단백질 찾았다](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
+
+2026-12-24
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
+
+---
+
+### [뇌도 ‘운동’이 필요하다 [신간]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NHc2NTNSNnFQT3Nxejl3RFRXbU54NU0xVjdSeldOSlg2eWc2WnBoQkg5Ukd1WDBoMnN2SmpUVmlIaXk1X3RpNzNuZ29vVzJVcGNrSjN3?oc=5)
+
+2026-12-24
+
+출처: [매일경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NHc2NTNSNnFQT3Nxejl3RFRXbU54NU0xVjdSeldOSlg2eWc2WnBoQkg5Ukd1WDBoMnN2SmpUVmlIaXk1X3RpNzNuZ29vVzJVcGNrSjN3?oc=5)
+
+---
+
+### [치매 위험 낮추려면…무엇을 먹고, 무엇을 줄여야 할까?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GNmptcHZXV29Fc3dYRTVBSm4zVlIycmpkcHgteGpXb0tNN2N1RlFDRkJDdzVFemU1MW1qUFp2U29HUQ?oc=5)
+
+2026-12-24
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GNmptcHZXV29Fc3dYRTVBSm4zVlIycmpkcHgteGpXb0tNN2N1RlFDRkJDdzVFemU1MW1qUFp2U29HUQ?oc=5)
+
+---
+
+### ['mRNA 치료제', 알츠하이머병에도 효과 입증](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
+
+2026-12-24
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
+
+---
+
+### [[건강포커스] "혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYjE3Rl9XN1ZBRmE3UTJqSUxkZWhyVzNtOEFxUEQ1bTJjTERHSWJpdUNVdFhXNFBybzVFM01WU3pnRTlrVWlSRUN3dzlNYkhKdU9JM1VGWWlzaW_SAWBBVV95cUxNRUpyTFRRLTM0bWpfN0lwR3VGd1R1bm9ydTI5b0NlbmJ2TWNnSGFDNkRYVGxoT2R6cFptNktaU0ZBcnI1Z2xsd29HUXRKZERvb0hPSVBsYk9XY2ptaWt1bGo?oc=5)
+
+2026-12-23
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYjE3Rl9XN1ZBRmE3UTJqSUxkZWhyVzNtOEFxUEQ1bTJjTERHSWJpdUNVdFhXNFBybzVFM01WU3pnRTlrVWlSRUN3dzlNYkhKdU9JM1VGWWlzaW_SAWBBVV95cUxNRUpyTFRRLTM0bWpfN0lwR3VGd1R1bm9ydTI5b0NlbmJ2TWNnSGFDNkRYVGxoT2R6cFptNktaU0ZBcnI1Z2xsd29HUXRKZERvb0hPSVBsYk9XY2ptaWt1bGo?oc=5)
+
+---
+
 ### [50대 치매 위험 높으면...20년 뒤 뇌혈류 조절 기능 낮아](https://news.google.com/rss/articles/CBMickFVX3lxTE1zbkRPOHh4cTBka0pWNjhvSGlrbzk0UnM2dm9Jc2Y0VUthVzZEQk9RZU9TRUhkT0RPaURkSmJWVGRyR3gyQ3BQd290T1pDVWZ1bHVoWGdhdmR4RkdSdGxDVnRMR2JQUzVJeGI3SDU0ZDNhZw?oc=5)
 
 2026-12-23
 
 출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE1zbkRPOHh4cTBka0pWNjhvSGlrbzk0UnM2dm9Jc2Y0VUthVzZEQk9RZU9TRUhkT0RPaURkSmJWVGRyR3gyQ3BQd290T1pDVWZ1bHVoWGdhdmR4RkdSdGxDVnRMR2JQUzVJeGI3SDU0ZDNhZw?oc=5)
+
+---
+
+### [50대부터 살피는 근감소증…저속노화의 기준은 혼자 걷는 힘 [한국인의 건강 트렌드④]](https://news.google.com/rss/articles/CBMicEFVX3lxTFBjWDEzTm1WaWdLWm5yOWRYalN5M3lJYWthRzRXQUhsSWRyNEtuamtXMUFnSUV6U3p3Ml9XWFl3SllXcGRUUzA0eWJBR2JTeDN1RVJ5MGpqRXFzX0hsclJVa2hreklKaXd6TzgzVFZEWlo?oc=5)
+
+2026-12-23
+
+출처: [케이트렌디뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTFBjWDEzTm1WaWdLWm5yOWRYalN5M3lJYWthRzRXQUhsSWRyNEtuamtXMUFnSUV6U3p3Ml9XWFl3SllXcGRUUzA0eWJBR2JTeDN1RVJ5MGpqRXFzX0hsclJVa2hreklKaXd6TzgzVFZEWlo?oc=5)
 
 ---
 
@@ -55,6 +103,14 @@ last_modified_at: 2026-12-23
 2026-12-22
 
 출처: [조세일보](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
+
+---
+
+### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xR3Vqc0JQUVhoX2xWYV9rRXJKNGp3UUxHUUUyVVF0YzVkaXpzdUtTclVfelk5aGppVUVjWTk0SE1rY0xhalBUaGpMczFRVjg?oc=5)
+
+2026-12-22
+
+출처: [DongA Science](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xR3Vqc0JQUVhoX2xWYV9rRXJKNGp3UUxHUUUyVVF0YzVkaXpzdUtTclVfelk5aGppVUVjWTk0SE1rY0xhalBUaGpMczFRVjg?oc=5)
 
 ---
 
@@ -375,62 +431,6 @@ last_modified_at: 2026-12-23
 2026-12-16
 
 출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzlsbnNpR0lyTjN5RlVuTkEya09WZ3lia1dBdFlvTzZWZVpqV0FNQzZPT3k0MkZ1MF9iZDVMbDh2M2hIcnFaWjF6S09Fd2pwcm1PMFdIbHd4cjFwZm5HSlF0YWdGZDBtclMwVVBkekxBQQ?oc=5)
-
----
-
-### [“치매까지…변비가 이렇게 무섭다니” 이런데도 생선·채소 안 먹어? [식탐]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iaFl5MEoyOHBHNXdLU1ZHRGFzSXpxRlR6cEktZlZrbTBTcXZDa2FTcnc5d01hLWRIdG9tT3preTJoWUdTLS1LWF9jTUFaUWJ6d0o0Njd3?oc=5)
-
-2026-12-16
-
-출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iaFl5MEoyOHBHNXdLU1ZHRGFzSXpxRlR6cEktZlZrbTBTcXZDa2FTcnc5d01hLWRIdG9tT3preTJoWUdTLS1LWF9jTUFaUWJ6d0o0Njd3?oc=5)
-
----
-
-### [[허프 US] 노년층 잦은 낮잠, 치매 위험 '신호'일 수 있다 : 의사 권장 '적정 낮잠 시간'은 45분](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5)
-
-2026-12-16
-
-출처: [허프포스트코리아](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbmtyZ01PNzhuWk9oU3JOVTJkb1ZPODBMVExscmxIcUV3YXlxNTFMV0h1Q1JRZ0xjejJiYTBsTFRxWmQ2TGh1YkF2WnFSU29JdkxVamVMNA?oc=5)
-
----
-
-### [[싱귤래리티헙] 이렇게 조작된 면역 세포는 쥐에서 독성 알츠하이머 플라크를 제거했다. CAR T 세포가 뇌에서 지속적인 활성을 유지하도록 하는 것은 알츠하이머병 및 기타 신경 질환 치료에 새로운 길을 열어줄 수 있](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tcFMxd1YycDlfVE1sNkdwejdOMV8zd256VzFyaFB2X3pSWDRwT2FZRXJJMmI2OERkQ2lkdjNFbTI?oc=5)
-
-2026-12-16
-
-출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tcFMxd1YycDlfVE1sNkdwejdOMV8zd256VzFyaFB2X3pSWDRwT2FZRXJJMmI2OERkQ2lkdjNFbTI?oc=5)
-
----
-
-### [대기 중 극초미세입자, 1㎤당 1만개 많을수록 치매 사망 위험 22% 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE5fQkFmM3dVYXh3dWdCTzdKV1hZMC1KZlFqbzUxcWp1a0ExLVNhcm9VT3QxVnpkTGpTYVBKVWtVVzJjaFBSc3ZCcUt5VG1rSWRDbW9NM3Ewb214Tm0xTlBPWm5Jc1cxTURNWmx5RA?oc=5)
-
-2026-12-15
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5fQkFmM3dVYXh3dWdCTzdKV1hZMC1KZlFqbzUxcWp1a0ExLVNhcm9VT3QxVnpkTGpTYVBKVWtVVzJjaFBSc3ZCcUt5VG1rSWRDbW9NM3Ewb214Tm0xTlBPWm5Jc1cxTURNWmx5RA?oc=5)
-
----
-
-### [뚝배기 달걀찜 바닥까지 긁어 먹었는데…의사가 꼽은 최악의 조리법](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
-
-2026-12-15
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pbXdMeFlGNi1waWMxcVh3WV95YjNHU0J5ZW5NWXhNQzY0cTBJRjIzWUhNZHkxRE8zalJld0lWQnJ3UGROeFg2c0FXSUJFWWlfLXVxdEo1M0I?oc=5)
-
----
-
-### [따로 운동 안 해도…하루 2분 ‘숨찬 움직임’에 치매 위험 28% 낮았다](https://news.google.com/rss/articles/CBMicEFVX3lxTE9vRE9RRWhSM1Q4b0lHTGRYU0hVWFVWQkRqdy0wdF8xQU9ZVEpXYlFkSGdHcjNhQndwYlJQbHVyMUNtci1PdHp0YUM1VFprYzdTNk5FUXF3aEJjWlJvcXNFaXVpcU92VkRLaUJISXh4dXHSAXNBVV95cUxNMUpwdGtYZEVxc05mRTVRV01ROGRZYkZEWl9aUjFEdGpqNlJtMWthVko4Y1hWSlhXcGM4RnBVYmVMZHZvWTlCdkpUNVFmTkhsNWlsM0dZRU9aaHBZN25rTlpmOE9GTEVOVFZDWXNReEdrSnU4?oc=5)
-
-2026-12-15
-
-출처: [시애틀코리안데일리](https://news.google.com/rss/articles/CBMicEFVX3lxTE9vRE9RRWhSM1Q4b0lHTGRYU0hVWFVWQkRqdy0wdF8xQU9ZVEpXYlFkSGdHcjNhQndwYlJQbHVyMUNtci1PdHp0YUM1VFprYzdTNk5FUXF3aEJjWlJvcXNFaXVpcU92VkRLaUJISXh4dXHSAXNBVV95cUxNMUpwdGtYZEVxc05mRTVRV01ROGRZYkZEWl9aUjFEdGpqNlJtMWthVko4Y1hWSlhXcGM4RnBVYmVMZHZvWTlCdkpUNVFmTkhsNWlsM0dZRU9aaHBZN25rTlpmOE9GTEVOVFZDWXNReEdrSnU4?oc=5)
-
----
-
-### [“치매 위험 낮추는 과일 따로 있다”…전문가가 권장한 일주일 섭취량](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IM2R1SmMwTTNFMDVRV3FGVXVoVXVvb3EySGlHLWc0YzhUc2MtXzdUQlo1VW1pWTRVSk0wN1h2YmJjUkxCWmhBYzVBUFhXZWoxZUR3QU54REJPMWtwaWxWTFJXdko?oc=5)
-
-2026-12-15
-
-출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IM2R1SmMwTTNFMDVRV3FGVXVoVXVvb3EySGlHLWc0YzhUc2MtXzdUQlo1VW1pWTRVSk0wN1h2YmJjUkxCWmhBYzVBUFhXZWoxZUR3QU54REJPMWtwaWxWTFJXdko?oc=5)
 
 ---
 

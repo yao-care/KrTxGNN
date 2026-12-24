@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desvenlafaxine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Desvenlafaxine 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [공황장애·미주신경성실신·강박증…유사 증상 구분해 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE5leGFlUDJFOUhBc2s5bW44RE5iODB3SlMtZ1g5d1dRTjFGbW5EV3hPNE5EelR4SXZkdzlJVDdLckt4d1BJSWhVZTc1UzVpVU95YXZRSzlsUlVLWnFZN3NkOHN5UlVRdWxoa2EyXw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">공황장애</span> <span class="news-indication-tag">강박증</span>
+
+<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L4)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5leGFlUDJFOUhBc2s5bW44RE5iODB3SlMtZ1g5d1dRTjFGbW5EV3hPNE5EelR4SXZkdzlJVDdLckt4d1BJSWhVZTc1UzVpVU95YXZRSzlsUlVLWnFZN3NkOHN5UlVRdWxoa2EyXw?oc=5)
+
+---
 
 ### [코오롱제약, 전자약 시장 진출…리솔과 우울증 치료기기 국내 판촉 계약](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ELTk3WlJjQTBERWdkaHdLY295RzJDaDcyd2dRSlVydHYtQlpNeTFtLU9kQmVqNWh0OHhtNk1xZUFMLUFJZG8xeGFwS01UdVZqTlA3cnNWX0lHal9KZkV0UHBFMFp0dG9BQzR1TXBmOTd0Qjh1a0xZ?oc=5)
 
@@ -394,7 +404,7 @@ last_modified_at: 2026-12-23
 
 ### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
+2026-12-17 <span class="news-indication-tag">우울증</span>
 
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk5EREkycnZXV21Ma0lidHNWUGRGTTdtai0tdEN0dHZVMG8xc3pCMFN6WW5heFNiRmViMVNGbFpXYjdEQVZDb05GU2ttcTdRV0JqeXp3dm5ZcVdYc01uWVowdzFSY0trd1ZLaG1Ndm54QmtVWTA4bkxHTkJJcjBHb3Uzc0g?oc=5)
-
----
-
-### [파킨슨병·우울증 '뇌 회로 조절'로 치료… 뇌심부자극술 영문 교과서 출간](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [뉴스프리존](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
 
 ---
 

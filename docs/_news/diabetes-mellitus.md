@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "당뇨 (diabetes mellitus) 관련 뉴스"
+title: "당뇨병 (diabetes mellitus) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "당뇨 (diabetes mellitus) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 19개."
+description: "당뇨병 (diabetes mellitus) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 19개."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-24
 ---
 
-# 당뇨 (diabetes mellitus) 관련 뉴스
+# 당뇨병 (diabetes mellitus) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="당뇨 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
-<strong>당뇨 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 19개입니다.
+<p class="key-answer" data-question="당뇨병 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
+<strong>당뇨병 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 19개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘당뇨’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘당뇨병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -43,6 +43,14 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [서울대병원, 당뇨병콩팥병 환자별 차이 반영한 4단계 정밀의료 모델 제시](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
+
+2026-12-24
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
+
+---
 
 ### [지중해식 식단에 열량 제한·운동을 더했더니 당뇨 발생 위험 31% 낮아졌다](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzNWlPaVpNVGVuck50eHJwbG5PajNUVlVHX0VoZFd6N1JtYzltUkROa2lnaUdra2YtSndDMEx5VktaTjQ?oc=5)
 
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-24
 2026-12-14
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeUZGeE1jQTliU3FMRGh3WUZaQ01OT0diR3VnTFFzb3NmUVhFZVhLQV96LXJ6Yk9wcUE5SzlxalVNTnhreDJHUnJnYUw1YWdUUEZUcFducw?oc=5)
-
----
-
-### [혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZUphcUlXbDJrd0Zvc3VXdjBKekpUem1zb0YyT2JUS1pxUmR6Ym9lTzBCYzRMMGE2TVdKcjdXOWtwSmJ4dEFPVmdQZk05X1dvdHY1c0V0Ukw5R1hPcGFTN2szNTVGekpCSGdqVHZTM0E1cWhHVUs5SGNn?oc=5)
-
-2026-12-14
-
-출처: [www.twig24.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZUphcUlXbDJrd0Zvc3VXdjBKekpUem1zb0YyT2JUS1pxUmR6Ym9lTzBCYzRMMGE2TVdKcjdXOWtwSmJ4dEFPVmdQZk05X1dvdHY1c0V0Ukw5R1hPcGFTN2szNTVGekpCSGdqVHZTM0E1cWhHVUs5SGNn?oc=5)
 
 ---
 

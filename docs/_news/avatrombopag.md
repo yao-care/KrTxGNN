@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Avatrombopag 관련 뉴스는 무엇인가요?">
-<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (37건)
+## 관련 뉴스 (42건)
+
+### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">폐고혈압</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+---
+
+### [알츠하이머병·루게릭병·전두측두엽치매, 공통 원인 단백질 찾았다](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
+
+---
+
+### [금으로 루게릭병 치료제 만든다고?⋯美 FDA, 내년 6월 허가 여부 결정](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RS21keUk2LUVEV051U3NMbXBzdE0wcHhUa0NORm9ER0NSTlJHbHlhWlVRVVctcmFxTlZ1OU5HWG1vQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RS21keUk2LUVEV051U3NMbXBzdE0wcHhUa0NORm9ER0NSTlJHbHlhWlVRVVctcmFxTlZ1OU5HWG1vQQ?oc=5)
+
+---
+
+### ['mRNA 치료제', 알츠하이머병에도 효과 입증](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
+
+2026-12-24 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
+
+---
+
+### [B형간염 치료 기준 '간수치→바이러스 수치'…약제비 부담 해소 과제](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
+
+---
 
 ### [노바티스 ‘이아날루맙’, 혈소판 감소증 임상 실패](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRzVUUG5XeDI5Y19lTU5kU3k5TTVPWl8xSFZfbGlZU0IwNVlMSUhZV3o5NmRGdUxnMnctNTJFcklkSk1VNDU5aXVGQ0s0NmNMVkhtcThmNjJPdmdiZ0pTUlVuUkhuMFoxNWFIcjFmZHItMV9vU2hQYVVIX2M3RTg?oc=5)
 

@@ -44,6 +44,16 @@ last_modified_at: 2026-12-24
 
 ## 관련 뉴스 (50건)
 
+### [탈모약 복용 초기 머리카락 더 빠진다면? ‘쉐딩 현상’ 원리와 대처법](https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTmc2Z28wNm8yYkgweG9aTmV4a05hdXk2cWNKbG5qV1JFbHZmQ2ktTUp2RHZ0S3dKRTVLamUzUE1HSThLYUNuT2NZSmM2d3dQWHBXX2NwYkhGeUhuUkZLWF9HNU5BTEpLNmN6cA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTmc2Z28wNm8yYkgweG9aTmV4a05hdXk2cWNKbG5qV1JFbHZmQ2ktTUp2RHZ0S3dKRTVLamUzUE1HSThLYUNuT2NZSmM2d3dQWHBXX2NwYkhGeUhuUkZLWF9HNU5BTEpLNmN6cA?oc=5)
+
+---
+
 ### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdEdvcHhSVnZhbnlDU2JVSmE3TDZtNFNDVW82Y0FnTzZXSXU2Y3p2MmlfWmw5MHJwRUxlWEtaM1dHRmowQXB2WHdRQXZCM2dOM3F0a0psc3BsazVweGRBSGprU0FXQVIwc1BOVmxn?oc=5)
-
----
-
-### [풍성한 줄 알았는데…이윤석·하하, 가발부터 탈모약까지 '웃픈 고백' [엑's 이슈]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnajgtVXVXNmJvUFlNSXVubXpVckE2MUI2WlhEQ2RDZnR5V1pYZ0tUZGQ0dkR5NnpJTGU2dWo1aGNxcFVqVlN2WUhmQjJvQzRBX3RMUw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [엑스포츠뉴스](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnajgtVXVXNmJvUFlNSXVubXpVckE2MUI2WlhEQ2RDZnR5V1pYZ0tUZGQ0dkR5NnpJTGU2dWo1aGNxcFVqVlN2WUhmQjJvQzRBX3RMUw?oc=5)
 
 ---
 

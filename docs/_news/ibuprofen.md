@@ -41,6 +41,16 @@ last_modified_at: 2026-12-24
 
 ## 관련 뉴스 (50건)
 
+### [송년회 잦은 연말, 호흡기 감염 피하려면?… “콧속 방어력 높여야”](https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQS1zRmJRaU9vQVVOOXNnVU0yc0c1SkkxWE8wVUlvN21zZFk1Q3A1Vm10YmZpR2hGcVhpNnE2MUVlcUd2ZDVwaWZOaXhyRDRWMFdfXzlmVEdLTkNjTUozVWVnb2dxVEhfMlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQS1zRmJRaU9vQVVOOXNnVU0yc0c1SkkxWE8wVUlvN21zZFk1Q3A1Vm10YmZpR2hGcVhpNnE2MUVlcUd2ZDVwaWZOaXhyRDRWMFdfXzlmVEdLTkNjTUozVWVnb2dxVEhfMlE?oc=5)
+
+---
+
 ### [[건강 돋보기] 감기와 비슷한 RSV…어린 자녀 호흡 곤란·수유량 변화 살펴야](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5)
 
 2026-12-23 <span class="news-indication-tag">감기</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
 
 출처: [뉴스1](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZV0F5SDNlVTlKVU0xck9FeWxEUHp1RXU5OFVyUmdneW1DTGc5N0YtbDYtMHg4c3o2cURKaHBrNTZyNlNoLVNMRXRHd2oybEpzM1E?oc=5)
-
----
-
-### [건선 환자 발가락 전체 부종, 관절염도 살펴야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
-
-2026-12-17 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
 
 ---
 

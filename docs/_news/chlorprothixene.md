@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Chlorprothixene 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/chlorprothixene/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Chlorprothixene 관련 뉴스
@@ -74,6 +74,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### ["괜한 걱정인 줄 알면서도"…멈출 수 없는 불안, 왜? [김효경의 데일리 헬스]](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tVF85UC03LXZhbTc4SEhWMFJzYTh1QzhvZnZXOE52YTVlMm80dy15VkxDS3VidFhSeFo2S0hBRVNGaWc4YU9nUVdDdEVURmhDS1I5aA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [데일리안](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tVF85UC03LXZhbTc4SEhWMFJzYTh1QzhvZnZXOE52YTVlMm80dy15VkxDS3VidFhSeFo2S0hBRVNGaWc4YU9nUVdDdEVURmhDS1I5aA?oc=5)
+
+---
+
 ### [시끄럽다고 이웃 살해 30대男, 체포…"조현병 있어"](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yRXQ2SEFzc1Y0Tm94RFdwZWE1SDR2cUM2Q2pFdmJPdU94M1o3enNndGZ0c1Q3Z0Mxb01PRkNleEV5NDNoNkVLVVhqaw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">조현병</span>
@@ -111,16 +121,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
 
 출처: [이로운넷](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZazM2dElQS2JtWF81Sm40V29fRS1yWDJRYjN5djl2Zmd3Qlh5SkpYTmZoTnVGSlVsaUU5aGtIMHVLR3d5d3R0QmtNUEpSRDVuTmkwZVB4N1NkbjYyekJCdDQ0Qk1rUQ?oc=5)
-
----
-
-### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 
 ---
 

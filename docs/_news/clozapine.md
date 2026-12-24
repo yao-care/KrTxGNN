@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clozapine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Clozapine 관련 뉴스
@@ -434,7 +434,7 @@ last_modified_at: 2026-12-23
 
 ### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
+2026-12-17 <span class="news-indication-tag">우울증</span>
 
 <span class="news-basis">연결 근거: “우울증” → 예측 적응증 ‘양극성 장애 (bipolar disorder)’ (L5)</span>
 

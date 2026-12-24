@@ -3,9 +3,9 @@ layout: default
 title: "폐고혈압 (pulmonary hypertension) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "폐고혈압 (pulmonary hypertension) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 21개."
+description: "폐고혈압 (pulmonary hypertension) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 21개."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 폐고혈압 (pulmonary hypertension) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="폐고혈압 (pulmonary hypertension) 관련 뉴스는 무엇인가요?">
-<strong>폐고혈압 (pulmonary hypertension)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 21개입니다.
+<strong>폐고혈압 (pulmonary hypertension)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 21개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+2026-12-24
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+---
 
 ### [[대한폐고혈압학회-메디컬월드뉴스⑦]소아 폐고혈압 ‘삼중 사각지대’](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNUZ1dE03Rjdxd2NVWF9UUXlFZ1FGRzFKbS03MFBnUlJ1a2RrS3pmS0d0eGdXQzAtUFMtdGFJNXFtb3FCcGk0RTZCRmdBV0JvZmRKQXVVWlR1TzNMNHpkN25GTUhxNGpBejdIampPRTY?oc=5)
 

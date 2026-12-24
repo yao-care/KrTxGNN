@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluoxetine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Fluoxetine 관련 뉴스
@@ -41,6 +41,36 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [버지니아 가드너, ‘폴: 600미터’ 찍고 고소공포증 생긴 배우 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMinwJBVV95cUxNT3lhZ29BbWpqSS1EWGpya0Rvek1YX1YxTC1BamNvaGJ5QXhGWW0wVHh1bFpuUXRLZ0x2OEpJM1NCV3lWWVlqdkd3RWJBTC1DQlQydVByX19UUzNnODJndVlYSkVlMmN5dnN5aGdfRzI2SGhnbE5xWWZaU3VGQlM0UE9DcWVjZ3lxOUpON0t6TEdqSDlVdjFWX3ZkWEUwUjltcEY0SVoyU3Ywbi11Y3BIb3hGeWZyQ3dISjdqNUhtSFBxMTQwNWpZTEpocmhMVDdnOGljQUFZelhvNGdkZGQ3SDBHM0FjQnlnb19nSVBFWmJUdEwxTm50a2pEejc5dXA3XzZoQzNvNHlPZElSZ2U2NFprTVlfS3hING5TcXNVWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMinwJBVV95cUxNT3lhZ29BbWpqSS1EWGpya0Rvek1YX1YxTC1BamNvaGJ5QXhGWW0wVHh1bFpuUXRLZ0x2OEpJM1NCV3lWWVlqdkd3RWJBTC1DQlQydVByX19UUzNnODJndVlYSkVlMmN5dnN5aGdfRzI2SGhnbE5xWWZaU3VGQlM0UE9DcWVjZ3lxOUpON0t6TEdqSDlVdjFWX3ZkWEUwUjltcEY0SVoyU3Ywbi11Y3BIb3hGeWZyQ3dISjdqNUhtSFBxMTQwNWpZTEpocmhMVDdnOGljQUFZelhvNGdkZGQ3SDBHM0FjQnlnb19nSVBFWmJUdEwxTm50a2pEejc5dXA3XzZoQzNvNHlPZElSZ2U2NFprTVlfS3hING5TcXNVWQ?oc=5)
+
+---
+
+### [與 ‘퍼펙트 스톰’ 공포증… “이러다 내년 정국 급변 사태 온다”](https://news.google.com/rss/articles/CBMiekFVX3lxTFBMMGVjNWdvMXZqVnBfMmJCT1NVWjl4Tzd3Vk51WUxtU2FMU2Z1RFVoZm1xZHc2YXNYVHhZUmJLMEdKWjJQVm1UaFNsNWhHTXdzSkpvTUJod3dfcGtVNnVOVEJUOGJSSlZ2c0R5Ui03ZkF2cHJuRzEwOXd3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMiekFVX3lxTFBMMGVjNWdvMXZqVnBfMmJCT1NVWjl4Tzd3Vk51WUxtU2FMU2Z1RFVoZm1xZHc2YXNYVHhZUmJLMEdKWjJQVm1UaFNsNWhHTXdzSkpvTUJod3dfcGtVNnVOVEJUOGJSSlZ2c0R5Ui03ZkF2cHJuRzEwOXd3?oc=5)
+
+---
+
+### [대니 라미레즈, 비행 공포증을 딛고 마블의 날개를 단 배우 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMimwJBVV95cUxQZEF6bzZUVGh3Xy10SUNHbWFBakFXTlNQOEhQOUlPeHlkOFFfbjVGZEotLVI1SXYwaHkxYVJ2R1QxYmR6X19QOHE2emR5UXpZbWdCV3ZkU1N5RGdIMTJnMG1VTGVNN19oVE9sREJTcGFObDBudGprUkpfVENvNml1Q3Q3aUlNbDJKbkQ3cVJ3ZTNtdWt1YlpPWWtla2ppWHFydVNwRWtMTzVUSGl6d3YyU1ZoYmdsZVoxeDhYaVdmZVZMc0J0ejh0c0lzdHF2TjFHYm9qWndxT0FubG5OMlNWZ2U5UUw4YndUV2M2aWIwbDMxcWVIOFVHSGplRTBVU3lVNFZPODBxMXBSM0xpWlg2bWNYaWxRVDQzdXFn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMimwJBVV95cUxQZEF6bzZUVGh3Xy10SUNHbWFBakFXTlNQOEhQOUlPeHlkOFFfbjVGZEotLVI1SXYwaHkxYVJ2R1QxYmR6X19QOHE2emR5UXpZbWdCV3ZkU1N5RGdIMTJnMG1VTGVNN19oVE9sREJTcGFObDBudGprUkpfVENvNml1Q3Q3aUlNbDJKbkQ3cVJ3ZTNtdWt1YlpPWWtla2ppWHFydVNwRWtMTzVUSGl6d3YyU1ZoYmdsZVoxeDhYaVdmZVZMc0J0ejh0c0lzdHF2TjFHYm9qWndxT0FubG5OMlNWZ2U5UUw4YndUV2M2aWIwbDMxcWVIOFVHSGplRTBVU3lVNFZPODBxMXBSM0xpWlg2bWNYaWxRVDQzdXFn?oc=5)
+
+---
 
 ### [코오롱제약, 전자약 시장 진출…리솔과 우울증 치료기기 국내 판촉 계약](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ELTk3WlJjQTBERWdkaHdLY295RzJDaDcyd2dRSlVydHYtQlpNeTFtLU9kQmVqNWh0OHhtNk1xZUFMLUFJZG8xeGFwS01UdVZqTlA3cnNWX0lHal9KZkV0UHBFMFp0dG9BQzR1TXBmOTd0Qjh1a0xZ?oc=5)
 
@@ -394,7 +424,7 @@ last_modified_at: 2026-12-23
 
 ### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
+2026-12-17 <span class="news-indication-tag">우울증</span>
 
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk5EREkycnZXV21Ma0lidHNWUGRGTTdtai0tdEN0dHZVMG8xc3pCMFN6WW5heFNiRmViMVNGbFpXYjdEQVZDb05GU2ttcTdRV0JqeXp3dm5ZcVdYc01uWVowdzFSY0trd1ZLaG1Ndm54QmtVWTA4bkxHTkJJcjBHb3Uzc0g?oc=5)
-
----
-
-### [파킨슨병·우울증 '뇌 회로 조절'로 치료… 뇌심부자극술 영문 교과서 출간](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [뉴스프리존](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
-
----
-
-### [주요우울장애 환자, MRI로 추정한 ‘뇌 나이 격차’ 대조군보다 평균 2년 커](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkLXEwQlo2d3c0TTFPYlJMUVVLT05TNl9FWU5zVUV0OWFzcS1FUHVfZ3RkRHo1Yk5jQVg0dzk5bmw2TDkwTzJnb0wxajBFcERvUHpaZkpzQm1jVkhua1M3eDM1Skc5R19kNjJXQg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울장애</span>
-
-<span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkLXEwQlo2d3c0TTFPYlJMUVVLT05TNl9FWU5zVUV0OWFzcS1FUHVfZ3RkRHo1Yk5jQVg0dzk5bmw2TDkwTzJnb0wxajBFcERvUHpaZkpzQm1jVkhua1M3eDM1Skc5R19kNjJXQg?oc=5)
-
----
-
-### [[미국 특징주] 제논, 우울증 신약 3상 1차 평가지표 충족...25% 급등](https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eFhFemN6LXhUMTBPUnRMd3ZzQXRJMGFxN3QyOWlET2cyZnNDYmgwYWdlYXpGM1hCdzA1SmtQSkcyZmtwU2cxZ3dmU2RHZzZBQmg4bG5Wdi1hSWdo?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eFhFemN6LXhUMTBPUnRMd3ZzQXRJMGFxN3QyOWlET2cyZnNDYmgwYWdlYXpGM1hCdzA1SmtQSkcyZmtwU2cxZ3dmU2RHZzZBQmg4bG5Wdi1hSWdo?oc=5)
 
 ---
 

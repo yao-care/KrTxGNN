@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 13개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [송년회 잦은 연말, 호흡기 감염 피하려면?… “콧속 방어력 높여야”](https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQS1zRmJRaU9vQVVOOXNnVU0yc0c1SkkxWE8wVUlvN21zZFk1Q3A1Vm10YmZpR2hGcVhpNnE2MUVlcUd2ZDVwaWZOaXhyRDRWMFdfXzlmVEdLTkNjTUozVWVnb2dxVEhfMlE?oc=5)
+
+2026-12-24
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQS1zRmJRaU9vQVVOOXNnVU0yc0c1SkkxWE8wVUlvN21zZFk1Q3A1Vm10YmZpR2hGcVhpNnE2MUVlcUd2ZDVwaWZOaXhyRDRWMFdfXzlmVEdLTkNjTUozVWVnb2dxVEhfMlE?oc=5)
+
+---
 
 ### [[건강 돋보기] 감기와 비슷한 RSV…어린 자녀 호흡 곤란·수유량 변화 살펴야](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5)
 
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-23
 2026-12-04
 
 출처: [디지털데일리](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdGNwaDFScjJDdl9Xa3B1dk42WGtqZnB2aGZqRFo5aFBnNWdmWU9lSks0Tl9fUUdmUXhvZlJXRUJZNEh3YWtQS2VxV1VDWlNGckY4eUNUTVdwM1lIYU9UZEVrVVc?oc=5)
-
----
-
-### [키보드로 더 착착 감기는 태그 전투, '아스트라에 오라티오'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQ1RVZEdUZmJwZWY2NWJGd1BCNUtyNGlFckR6S3pacDB4RERmT19VMVVRS1JweXNYTXl1cUlYU0ZrTXNuRGJhSUpZOGU0MkNkVGJwdU1kTTg2TUtwanc?oc=5)
-
-2026-12-04
-
-출처: [인벤](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQ1RVZEdUZmJwZWY2NWJGd1BCNUtyNGlFckR6S3pacDB4RERmT19VMVVRS1JweXNYTXl1cUlYU0ZrTXNuRGJhSUpZOGU0MkNkVGJwdU1kTTg2TUtwanc?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "혈관 질환 (vascular disease) 관련 뉴스"
+title: "혈관질환 (vascular disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈관 질환 (vascular disease) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 8개."
+description: "혈관질환 (vascular disease) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 8개."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# 혈관 질환 (vascular disease) 관련 뉴스
+# 혈관질환 (vascular disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="혈관 질환 (vascular disease) 관련 뉴스는 무엇인가요?">
-<strong>혈관 질환 (vascular disease)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 8개입니다.
+<p class="key-answer" data-question="혈관질환 (vascular disease) 관련 뉴스는 무엇인가요?">
+<strong>혈관질환 (vascular disease)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘혈관 질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘혈관질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [망막으로 혈관질환 예측 가능성 살핀 양지명 교수, 학술상](https://news.google.com/rss/articles/CBMibkFVX3lxTFBTS0hEbXI5aGJOZm9IWnNGSzRiTHAycUQxZXhxSTFGdngzdV9YRWpDQjROdEt3c2JIaXZLR3g5NEMyNFZqcmJUd2FzOEhFS2pSaUw5OERmV0R4a1p1UG5qNEdBWF9Tc3QtZXNqam1B?oc=5)
+
+2026-12-24
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTFBTS0hEbXI5aGJOZm9IWnNGSzRiTHAycUQxZXhxSTFGdngzdV9YRWpDQjROdEt3c2JIaXZLR3g5NEMyNFZqcmJUd2FzOEhFS2pSaUw5OERmV0R4a1p1UG5qNEdBWF9Tc3QtZXNqam1B?oc=5)
+
+---
 
 ### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BX1NkWmlUcnNTNDZ1c3BncGNwa0tJbm15eUlfeFE3RVk5NGhPYXJJVHVFUzlvNkdTYjQtcDRMazRGdzR0enlDbHBSZjU0S3BsbHFuLVRPRjY0eXBtNHpiRGtZaw?oc=5)
 

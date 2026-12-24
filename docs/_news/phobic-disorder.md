@@ -3,9 +3,9 @@ layout: default
 title: "공포증 (phobic disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 2개."
+description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 2개."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 공포증 (phobic disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="공포증 (phobic disorder) 관련 뉴스는 무엇인가요?">
-<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 2개입니다.
+<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (15건)
+
+### [버지니아 가드너, ‘폴: 600미터’ 찍고 고소공포증 생긴 배우 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMinwJBVV95cUxNT3lhZ29BbWpqSS1EWGpya0Rvek1YX1YxTC1BamNvaGJ5QXhGWW0wVHh1bFpuUXRLZ0x2OEpJM1NCV3lWWVlqdkd3RWJBTC1DQlQydVByX19UUzNnODJndVlYSkVlMmN5dnN5aGdfRzI2SGhnbE5xWWZaU3VGQlM0UE9DcWVjZ3lxOUpON0t6TEdqSDlVdjFWX3ZkWEUwUjltcEY0SVoyU3Ywbi11Y3BIb3hGeWZyQ3dISjdqNUhtSFBxMTQwNWpZTEpocmhMVDdnOGljQUFZelhvNGdkZGQ3SDBHM0FjQnlnb19nSVBFWmJUdEwxTm50a2pEejc5dXA3XzZoQzNvNHlPZElSZ2U2NFprTVlfS3hING5TcXNVWQ?oc=5)
+
+2026-12-24
+
+출처: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMinwJBVV95cUxNT3lhZ29BbWpqSS1EWGpya0Rvek1YX1YxTC1BamNvaGJ5QXhGWW0wVHh1bFpuUXRLZ0x2OEpJM1NCV3lWWVlqdkd3RWJBTC1DQlQydVByX19UUzNnODJndVlYSkVlMmN5dnN5aGdfRzI2SGhnbE5xWWZaU3VGQlM0UE9DcWVjZ3lxOUpON0t6TEdqSDlVdjFWX3ZkWEUwUjltcEY0SVoyU3Ywbi11Y3BIb3hGeWZyQ3dISjdqNUhtSFBxMTQwNWpZTEpocmhMVDdnOGljQUFZelhvNGdkZGQ3SDBHM0FjQnlnb19nSVBFWmJUdEwxTm50a2pEejc5dXA3XzZoQzNvNHlPZElSZ2U2NFprTVlfS3hING5TcXNVWQ?oc=5)
+
+---
+
+### [與 ‘퍼펙트 스톰’ 공포증… “이러다 내년 정국 급변 사태 온다”](https://news.google.com/rss/articles/CBMiekFVX3lxTFBMMGVjNWdvMXZqVnBfMmJCT1NVWjl4Tzd3Vk51WUxtU2FMU2Z1RFVoZm1xZHc2YXNYVHhZUmJLMEdKWjJQVm1UaFNsNWhHTXdzSkpvTUJod3dfcGtVNnVOVEJUOGJSSlZ2c0R5Ui03ZkF2cHJuRzEwOXd3?oc=5)
+
+2026-12-24
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMiekFVX3lxTFBMMGVjNWdvMXZqVnBfMmJCT1NVWjl4Tzd3Vk51WUxtU2FMU2Z1RFVoZm1xZHc2YXNYVHhZUmJLMEdKWjJQVm1UaFNsNWhHTXdzSkpvTUJod3dfcGtVNnVOVEJUOGJSSlZ2c0R5Ui03ZkF2cHJuRzEwOXd3?oc=5)
+
+---
+
+### [대니 라미레즈, 비행 공포증을 딛고 마블의 날개를 단 배우 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMimwJBVV95cUxQZEF6bzZUVGh3Xy10SUNHbWFBakFXTlNQOEhQOUlPeHlkOFFfbjVGZEotLVI1SXYwaHkxYVJ2R1QxYmR6X19QOHE2emR5UXpZbWdCV3ZkU1N5RGdIMTJnMG1VTGVNN19oVE9sREJTcGFObDBudGprUkpfVENvNml1Q3Q3aUlNbDJKbkQ3cVJ3ZTNtdWt1YlpPWWtla2ppWHFydVNwRWtMTzVUSGl6d3YyU1ZoYmdsZVoxeDhYaVdmZVZMc0J0ejh0c0lzdHF2TjFHYm9qWndxT0FubG5OMlNWZ2U5UUw4YndUV2M2aWIwbDMxcWVIOFVHSGplRTBVU3lVNFZPODBxMXBSM0xpWlg2bWNYaWxRVDQzdXFn?oc=5)
+
+2026-12-23
+
+출처: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMimwJBVV95cUxQZEF6bzZUVGh3Xy10SUNHbWFBakFXTlNQOEhQOUlPeHlkOFFfbjVGZEotLVI1SXYwaHkxYVJ2R1QxYmR6X19QOHE2emR5UXpZbWdCV3ZkU1N5RGdIMTJnMG1VTGVNN19oVE9sREJTcGFObDBudGprUkpfVENvNml1Q3Q3aUlNbDJKbkQ3cVJ3ZTNtdWt1YlpPWWtla2ppWHFydVNwRWtMTzVUSGl6d3YyU1ZoYmdsZVoxeDhYaVdmZVZMc0J0ejh0c0lzdHF2TjFHYm9qWndxT0FubG5OMlNWZ2U5UUw4YndUV2M2aWIwbDMxcWVIOFVHSGplRTBVU3lVNFZPODBxMXBSM0xpWlg2bWNYaWxRVDQzdXFn?oc=5)
+
+---
 
 ### [14세 청소년, 광공포증·금단 증상으로 흡연 애원](https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xOEVJTUVSa3BKcHVXR2RPUlluMUZfUWFJcW1JRGdqYkVxbF9NM1RpOXJrQlp4cEJqQzFqNlpnUmF4a3dfYXJFVw?oc=5)
 

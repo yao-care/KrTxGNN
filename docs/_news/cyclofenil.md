@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cyclofenil 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/cyclofenil/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Cyclofenil 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Cyclofenil 관련 뉴스는 무엇인가요?">
-<strong>Cyclofenil</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Cyclofenil</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/cyclofenil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [공황장애·미주신경성실신·강박증…유사 증상 구분해 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE5leGFlUDJFOUhBc2s5bW44RE5iODB3SlMtZ1g5d1dRTjFGbW5EV3hPNE5EelR4SXZkdzlJVDdLckt4d1BJSWhVZTc1UzVpVU95YXZRSzlsUlVLWnFZN3NkOHN5UlVRdWxoa2EyXw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">공황장애</span> <span class="news-indication-tag">강박증</span>
+
+<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5leGFlUDJFOUhBc2s5bW44RE5iODB3SlMtZ1g5d1dRTjFGbW5EV3hPNE5EelR4SXZkdzlJVDdLckt4d1BJSWhVZTc1UzVpVU95YXZRSzlsUlVLWnFZN3NkOHN5UlVRdWxoa2EyXw?oc=5)
+
+---
 
 ### [하루 20시간 샤워 영국 결벽증 여성, 세균 강박장애로 끝내 사망](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16MHdraGZCNllYWHB1cFhYcmZkcmhnQ3FYcHdTeS1yVVBVbFRoMzdSZGU2MmFMbjdxY1hsSGx2bkhzY1hMQVN3ZUNWWUhubHNnSG5ZODd1VkF6b2RhM19EZDM5U2k?oc=5)
 
