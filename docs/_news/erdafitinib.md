@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Erdafitinib 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Erdafitinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Erdafitinib 관련 뉴스는 무엇인가요?">
-<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (20건)
+
+### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+---
 
 ### [류마티스관절염, 치료 전문성 강화 및 산정특례 제도 개선 시급](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Simvastatin 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Simvastatin 관련 뉴스
@@ -66,6 +66,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5)
+
+---
+
+### [소화불량 이후 당뇨병도 진단받았다?](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
 
 ---
 
@@ -206,6 +216,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE45WHIybnV1U19SR3BvRDd1NFNnZkt4YVJKMWtiUF9XSXlPZHlSV2xhb2hJTWtDMTVPOWd1UlNwTjgzUlBOdE1DTndDOXVGWkNiZ1lmcWw3c1Q2TDJwN3UydF9LaHdhc2wyZnVyTjl5RTg1dklyeEVjMnVaTEotU3c?oc=5)
+
+---
+
+### [가톨릭대 김혜령 교수, 온라인 게시글 분석해 당뇨병 아동 돌봄 어려움 조명](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Zb1FvUTdFVzdiVURBbWZTZlliT0tBb3hYd3pHenRvbS1RQ0UzZlFNSGk0NW1GZ09tSTRvN2g1LXgteXJWaU4tX2RLYUwxRk43RDNBVERObXREYTdmYXBNZW9hQVRVeXM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Zb1FvUTdFVzdiVURBbWZTZlliT0tBb3hYd3pHenRvbS1RQ0UzZlFNSGk0NW1GZ09tSTRvN2g1LXgteXJWaU4tX2RLYUwxRk43RDNBVERObXREYTdmYXBNZW9hQVRVeXM?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeUZGeE1jQTliU3FMRGh3WUZaQ01OT0diR3VnTFFzb3NmUVhFZVhLQV96LXJ6Yk9wcUE5SzlxalVNTnhreDJHUnJnYUw1YWdUUEZUcFducw?oc=5)
-
----
-
-### [혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZUphcUlXbDJrd0Zvc3VXdjBKekpUem1zb0YyT2JUS1pxUmR6Ym9lTzBCYzRMMGE2TVdKcjdXOWtwSmJ4dEFPVmdQZk05X1dvdHY1c0V0Ukw5R1hPcGFTN2szNTVGekpCSGdqVHZTM0E1cWhHVUs5SGNn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [www.twig24.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZUphcUlXbDJrd0Zvc3VXdjBKekpUem1zb0YyT2JUS1pxUmR6Ym9lTzBCYzRMMGE2TVdKcjdXOWtwSmJ4dEFPVmdQZk05X1dvdHY1c0V0Ukw5R1hPcGFTN2szNTVGekpCSGdqVHZTM0E1cWhHVUs5SGNn?oc=5)
-
----
-
-### [혈당만 잡으면 끝(?)...심장·신장까지 지키는 당뇨병 치료](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pMHdSVlZMVXBTdUU4R283SGxyRUlRcmlTMXJZdlAxcW56T0JqbjhpMUJVZ3dzZm95dXp0YzM5aU1hcWN1UGJ3bzlzRVY2cTN5bE5wMUNhM09IeW5ERUYtb0xZeXhnNFROY2pTRTV3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [데일리메디팜](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pMHdSVlZMVXBTdUU4R283SGxyRUlRcmlTMXJZdlAxcW56T0JqbjhpMUJVZ3dzZm95dXp0YzM5aU1hcWN1UGJ3bzlzRVY2cTN5bE5wMUNhM09IeW5ERUYtb0xZeXhnNFROY2pTRTV3?oc=5)
 
 ---
 

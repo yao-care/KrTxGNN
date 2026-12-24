@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Talc 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/talc/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Talc 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Talc 관련 뉴스는 무엇인가요?">
-<strong>Talc</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Talc</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/talc/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+---
 
 ### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
 

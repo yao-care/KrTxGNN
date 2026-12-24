@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Ibuprofen 관련 뉴스
@@ -118,6 +118,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSC1Za3l3ZDQ1d2lFa2xkSDlqT0JjV0VCTkpnbC1jLU91WjllOFY1ODRHdnBXNjFQcjMtcFliMXZhT3hEYzVjNF9ickdILUkydjRsSjhDT2x4SHN0eDZLTThsQ0MwQQ?oc=5)
+
+---
+
+### [거위 빠부 관절염 진단, 신혼 첫날부터 다리 저린 이유 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GWDRUeVQ2ZUFmYmJwbjIxZzFZRUtzcHZjYVpvdDVhdmdLc1Q4NXV1T1hYelBVYXQ4cmwtRXE1a2ZtbFdqOGFPTVFRNzR1SU10cE91cTdIdGhqTE94TW1jY2tFZUtMdi1wenJPQm1B?oc=5)
+
+2026-12-22 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GWDRUeVQ2ZUFmYmJwbjIxZzFZRUtzcHZjYVpvdDVhdmdLc1Q4NXV1T1hYelBVYXQ4cmwtRXE1a2ZtbFdqOGFPTVFRNzR1SU10cE91cTdIdGhqTE94TW1jY2tFZUtMdi1wenJPQm1B?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMmVWQXA5V1Jqam1mVFZDcVlyT2xvS0ZyeEFwUkRkeS1ZbFBKbUp6aUwzSy1MS2JmYVFzaE9TUkU2SEJpVUpzcGxaVzhqUlBnY0hNeWpRV1RuTDBxWHFmRFVKaEI?oc=5)
-
----
-
-### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">경련</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
 
 ---
 

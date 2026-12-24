@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Phenytoin 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Phenytoin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Phenytoin 관련 뉴스는 무엇인가요?">
-<strong>Phenytoin</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Phenytoin</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [환인제약, 뇌전증치료제 ‘프리렙톨캡슐 50mg’ 출시](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
+
+2026-12-18 <span class="news-indication-tag">뇌전증</span>
+
+<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
+
+---
 
 ### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Daunorubicin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Daunorubicin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Daunorubicin 관련 뉴스는 무엇인가요?">
-<strong>Daunorubicin</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Daunorubicin</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (20건)
+
+### [임핀지, 소세포폐암 급여기준 설정…삼중음성 유방암 항암요법도 포함](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcEx2bEZPNXlJazB5MEtzU09KdHB0emNQdURqVWpZYnJfeUxKZFlyUVc5Ny00cmFHbzVycnJ5dkpvelBlaTItaGhhTzJLZjdhaEdaQlphZm5qVkdXbkxIUFgtSV9MMTd0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 예측 적응증 ‘소세포폐암 (small cell lung carcinoma)’ (L5)</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcEx2bEZPNXlJazB5MEtzU09KdHB0emNQdURqVWpZYnJfeUxKZFlyUVc5Ny00cmFHbzVycnJ5dkpvelBlaTItaGhhTzJLZjdhaEdaQlphZm5qVkdXbkxIUFgtSV9MMTd0?oc=5)
+
+---
+
+### [임핀지, 소세포폐암 급여 확대 첫 관문 통과…플루빅토·다잘렉스 고배](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 예측 적응증 ‘소세포폐암 (small cell lung carcinoma)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5)
+
+---
+
+### [임핀지 소세포폐암 급여 확대 청신호, 플루빅토는 고배](https://news.google.com/rss/articles/CBMibEFVX3lxTE1TTFh2ajhDQV81VmFXRDVyaHBuLW1XSTA0amN2Q3Vic3RvS19NeFBIY1NEQW5PWFRCUldaVlZPVXVNcDNpb2NRTVpGcUxRZzdpQngtYmpJMUMxaVRyRHNTX0FkSW5UNVFNVHhTOdIBb0FVX3lxTE9ZcEZFVnEwMlE5WGN2bnFUYTU5TmhUemZJTXFreGRNVTFKVXI5M0U2N1dHSVJkazFzMkNBeFNJeDRiSmtXeDFUb1hVNEpENFA3b3g5TjFzRm9pLWJsWUtMY0FRMUpJbGRhYkszQXlUZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 예측 적응증 ‘소세포폐암 (small cell lung carcinoma)’ (L5)</span>
+
+출처: [e-의료정보](https://news.google.com/rss/articles/CBMibEFVX3lxTE1TTFh2ajhDQV81VmFXRDVyaHBuLW1XSTA0amN2Q3Vic3RvS19NeFBIY1NEQW5PWFRCUldaVlZPVXVNcDNpb2NRTVpGcUxRZzdpQngtYmpJMUMxaVRyRHNTX0FkSW5UNVFNVHhTOdIBb0FVX3lxTE9ZcEZFVnEwMlE5WGN2bnFUYTU5TmhUemZJTXFreGRNVTFKVXI5M0U2N1dHSVJkazFzMkNBeFNJeDRiSmtXeDFUb1hVNEpENFA3b3g5TjFzRm9pLWJsWUtMY0FRMUpJbGRhYkszQXlUZw?oc=5)
+
+---
+
+### [임핀지, 소세포폐암 급여 확대 문턱 넘어…플루빅토는 미설정](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUHBIVlVEeTlpdTZucFE1MU1DV0NmRTJoNzFkREJLb3V3YUd2aWdkQ1l2QVg0NW5oRy1kZU94RWZoeVVTdldkTnBHU3FqYk1QYUdkWnJwUUZhRldIMm5wcg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 예측 적응증 ‘소세포폐암 (small cell lung carcinoma)’ (L5)</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUHBIVlVEeTlpdTZucFE1MU1DV0NmRTJoNzFkREJLb3V3YUd2aWdkQ1l2QVg0NW5oRy1kZU94RWZoeVVTdldkTnBHU3FqYk1QYUdkWnJwUUZhRldIMm5wcg?oc=5)
+
+---
+
+### [임핀지, 소세포폐암 급여기준 설정...플루빅토·다잘렉스는 미설정](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3lWckx1dWJuNXFJZlIzMGhmVWJhQm8yWFo5dUtCdUljRmJpRVlzOTJ6eGx5c2NUVVZWY2hlMDhCVk9hM21CUnRtVXRiOEtnSnVJTnJqaXA2U19PanJXdG1lY0plOVVhbW0yOGM4Mi1hYkJkTXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 예측 적응증 ‘소세포폐암 (small cell lung carcinoma)’ (L5)</span>
+
+출처: [메디칼트리뷴](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3lWckx1dWJuNXFJZlIzMGhmVWJhQm8yWFo5dUtCdUljRmJpRVlzOTJ6eGx5c2NUVVZWY2hlMDhCVk9hM21CUnRtVXRiOEtnSnVJTnJqaXA2U19PanJXdG1lY0plOVVhbW0yOGM4Mi1hYkJkTXc?oc=5)
+
+---
+
+### [AZ ‘임핀지’, 소세포폐암 급여 확대 암질심 통과…노바티스 ‘플루빅토’ 불발](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GVHA5UWpJZFlXS2V2eVM1c1oyYUluNE8yc3EzOGFWYUdRYVViZVJoNVhJNkRrUmU0R3FHUHhreUdtdGYtdlktbXhzZ2lfTy1fMjlZNXpzd0h2RGJ6ZlM3a2h1dnY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 예측 적응증 ‘소세포폐암 (small cell lung carcinoma)’ (L5)</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GVHA5UWpJZFlXS2V2eVM1c1oyYUluNE8yc3EzOGFWYUdRYVViZVJoNVhJNkRrUmU0R3FHUHhreUdtdGYtdlktbXhzZ2lfTy1fMjlZNXpzd0h2RGJ6ZlM3a2h1dnY?oc=5)
+
+---
 
 ### [한미약품 급성골수성백혈병 신약 임상 1·2상서 '10명 중 8명' 치료 반응](https://news.google.com/rss/articles/CBMic0FVX3lxTFBaby10Vlo1MVVITnpiZG9ScHNIb2VGX010cUI3YzJvU05INmZuQzRFMjgxXzZIOGU3M2E2TGZlaE5VdDFMbDlGdmUtbGh5WTNoSFpuelVzbS1rTDNfdldmLUl1R2FDbDYxUEdRYjg5OU9zcjA?oc=5)
 

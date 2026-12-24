@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetazolamide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Acetazolamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Acetazolamide 관련 뉴스는 무엇인가요?">
-<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (38건)
+## 관련 뉴스 (39건)
 
 ### [Bausch + Lomb, 녹내장 치료기기 ELIOS System FDA 허가 획득 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “심근병증” → 예측 적응증 ‘cardiomyopathy’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBsS3hXNGNiVnBUSldQUlAzUUZpcXI0VXZrenlTSExualhFZjZzOFZWUDZHUFdaVjR5X0NXMGd0YlA2Y2huYnNKU1VhR0R0clJWT0JhejJOOEtsR3hRS1hwUmVyYUlndUxJR09GWQ?oc=5)
+
+---
+
+### [환인제약, 뇌전증치료제 ‘프리렙톨캡슐 50mg’ 출시](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
+
+2026-12-18 <span class="news-indication-tag">뇌전증</span>
+
+<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
 
 ---
 

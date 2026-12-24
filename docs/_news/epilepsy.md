@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "경련 (epilepsy) 관련 뉴스"
+title: "뇌전증 (epilepsy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "경련 (epilepsy) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 24개."
+description: "뇌전증 (epilepsy) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 24개."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# 경련 (epilepsy) 관련 뉴스
+# 뇌전증 (epilepsy) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="경련 (epilepsy) 관련 뉴스는 무엇인가요?">
-<strong>경련 (epilepsy)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 24개입니다.
+<p class="key-answer" data-question="뇌전증 (epilepsy) 관련 뉴스는 무엇인가요?">
+<strong>뇌전증 (epilepsy)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 24개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘경련’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘뇌전증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [환인제약, 뇌전증치료제 ‘프리렙톨캡슐 50mg’ 출시](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
+
+2026-12-18
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
+
+---
 
 ### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
 

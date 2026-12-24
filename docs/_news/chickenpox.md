@@ -3,9 +3,9 @@ layout: default
 title: "수두 (chickenpox) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 1개."
+description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 1개."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 수두 (chickenpox) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="수두 (chickenpox) 관련 뉴스는 무엇인가요?">
-<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 1개입니다.
+<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (18건)
 
 ### [제주 수두 발생률 전국 2배·SFTS 3.5배…감염병 10종 집중관리 나선다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14eFltaDFod3ZYN1V6SzFFWWFYV1FkVURfN0xmNWc3YnNBMFF3S0FZTWtrOEZfR3BRR2ZTdGl5QXpQTC1yc3cxeXgtLU96N1pLX2ZXdnYyLTBEZVBCNHRPS3hRQmlqY28?oc=5)
 
@@ -40,11 +40,43 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [정수장 모래여과지, 손실수두로 역세척 시점 판단](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tVldDUmhleWxRR3dHbEpEemtxeG1XTkw0VWMxMHNQV3hUQzhJc1l3cUhIeEREMXpRMm8zSkwwU1BuX2EtVURQMG9yV3I1dGptSk9JREtrZy10UWlvd2lWVFY1eDYxdw?oc=5)
+
+2026-12-22
+
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tVldDUmhleWxRR3dHbEpEemtxeG1XTkw0VWMxMHNQV3hUQzhJc1l3cUhIeEREMXpRMm8zSkwwU1BuX2EtVURQMG9yV3I1dGptSk9JREtrZy10UWlvd2lWVFY1eDYxdw?oc=5)
+
+---
+
 ### [제주도, 2027년 집중관리 감염병 10종 선정](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85TnNoRGtkVUlhdUFxVGItbWg1OUlkdER1MllmYUFabnpIYi1tX0RQcXUtWk1NSEJfU05LQy1TUlgwWGc4VU44Um01emlWSzI0VVhTZUh0cUZLLWF0?oc=5)
 
 2026-12-22
 
 출처: [누리일보](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85TnNoRGtkVUlhdUFxVGItbWg1OUlkdER1MllmYUFabnpIYi1tX0RQcXUtWk1NSEJfU05LQy1TUlgwWGc4VU44Um01emlWSzI0VVhTZUh0cUZLLWF0?oc=5)
+
+---
+
+### [제주 수두·SFTS 발생률 높아…감염병 10종 중점 관리](https://news.google.com/rss/articles/CBMibEFVX3lxTE00amxEVUZRZzdENVJfcy1lSnRVd0hUZ1MzSlZKUzM2Y2p1UVowbDRobzZWQ2hpR0VPVUppQWRFcFE5ZFlPS1hCWkFLbFJXUmRERGdJcmFaMHg3dXNRUlUwckR1TUlfQXZLSngzeQ?oc=5)
+
+2026-12-22
+
+출처: [제주매일](https://news.google.com/rss/articles/CBMibEFVX3lxTE00amxEVUZRZzdENVJfcy1lSnRVd0hUZ1MzSlZKUzM2Y2p1UVowbDRobzZWQ2hpR0VPVUppQWRFcFE5ZFlPS1hCWkFLbFJXUmRERGdJcmFaMHg3dXNRUlUwckR1TUlfQXZLSngzeQ?oc=5)
+
+---
+
+### [제주서 기승 부리는 수두 집중관리 들아간다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rTm90QjZnNHQxQTVDZGkzMDcxVDlKbmo2ZW5ldloxMDcwMFdoLWJnQnFZNjVvZ1I0eHBCejhBMkh5ZjJfT2d2T0ZLcVVxZldBbFJlVWtDYUtwY1lMbGJjNjRBNmpGbXM?oc=5)
+
+2026-12-22
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rTm90QjZnNHQxQTVDZGkzMDcxVDlKbmo2ZW5ldloxMDcwMFdoLWJnQnFZNjVvZ1I0eHBCejhBMkh5ZjJfT2d2T0ZLcVVxZldBbFJlVWtDYUtwY1lMbGJjNjRBNmpGbXM?oc=5)
+
+---
+
+### [전국서 2% 줄어든 수두, 제주선 54% 늘었다… 1년 만에 다시 집중관리](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42UElOUlE2cTNfVjRWUDlXNTdrS2lhUXRwZFc1V2FlbWE4aV9aYVpmTkRuS09tbEhCMndHc0hoMXc1dnJ3Z2xwWG9jZFVKOFhlbFNkOXZBblA4Zw?oc=5)
+
+2026-12-22
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42UElOUlE2cTNfVjRWUDlXNTdrS2lhUXRwZFc1V2FlbWE4aV9aYVpmTkRuS09tbEhCMndHc0hoMXc1dnJ3Z2xwWG9jZFVKOFhlbFNkOXZBblA4Zw?oc=5)
 
 ---
 
