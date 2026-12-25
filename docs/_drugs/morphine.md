@@ -115,6 +115,28 @@ TxGNN 모델은 여러 질환 중 **근막통증증후군(Myofascial Pain Syndro
 
 <!-- review:end kr-lic-20261124b-morphine-1 -->
 
+<!-- review:begin kr-lf-20261225-morphine-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Morphine의 자료에는 허가 20건이 있고, 그중 20건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M223034]모르핀황산염수화물 | 18 |
+| 주성분 (MFDS 원문) | [M230907]모르핀염산염수화물 | 2 |
+| 업체 | 하나제약(주) | 6 |
+| 업체 | (주)비씨월드제약 | 5 |
+| 업체 | 명문제약(주) | 3 |
+| 업체 | 주\|비씨월드제약 | 3 |
+| 업체 | 한림제약(주) | 1 |
+| 업체 | 그 밖에 2종 | 2 |
+| 제형 구성 | 단일제 | 20 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 20건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-morphine-1 -->
+
 ## 안전성 고려사항
 
 - **약물 상호작용**: 총 721건이 확인되었습니다. 주요(Major) 등급은 fentanyl, codeine, dihydrocodeine, tramadol, butalbital, alprazolam, ethanol, dichloralphenazone 등입니다. 대부분 중추신경계 및 호흡 억제가 겹치는 병용입니다.
@@ -148,6 +170,7 @@ TxGNN 모델은 여러 질환 중 **근막통증증후군(Myofascial Pain Syndro
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
 | 2026-11-24 | 허가 건수와 단일·복합 표기: “전체 18건이 모두 단일제이며 유효 상태입니다.” → 고정된 단일·복합 표기 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

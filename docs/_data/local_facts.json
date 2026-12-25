@@ -21,14 +21,15 @@
   "items_current": 2809
  },
  "reviews": {
-  "records": 1246,
-  "pages": 796,
-  "public_pages_with_records": 695,
+  "records": 2151,
+  "pages": 1009,
+  "public_pages_with_records": 908,
   "by_action": {
    "correct": 549,
    "mechanism": 695,
    "rereview": 1,
-   "rereview_result": 1
+   "rereview_result": 1,
+   "section": 905
   }
  },
  "fhir": {
@@ -42,7 +43,7 @@
    "l": "L2",
    "lt": 20,
    "lv": 20,
-   "r": 3,
+   "r": 4,
    "i": "chronic hepatitis B virus infection"
   },
   {
@@ -51,7 +52,7 @@
    "l": "L4",
    "lt": 20,
    "lv": 19,
-   "r": 1,
+   "r": 2,
    "i": "migraine disorder"
   },
   {
@@ -60,7 +61,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 2,
+   "r": 3,
    "i": "단지증-합지증 증후군"
   },
   {
@@ -69,7 +70,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 3,
+   "r": 4,
    "i": "renal hypodysplasia/aplasia"
   },
   {
@@ -78,7 +79,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 19,
-   "r": 2,
+   "r": 3,
    "i": "흉막 선양종양"
   },
   {
@@ -87,7 +88,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 2,
+   "r": 3,
    "i": "베타-케토티올라제 결핍증"
   },
   {
@@ -96,7 +97,7 @@
    "l": "L2",
    "lt": 20,
    "lv": 19,
-   "r": 1,
+   "r": 2,
    "i": "migraine disorder"
   },
   {
@@ -105,7 +106,7 @@
    "l": "L1",
    "lt": 18,
    "lv": 18,
-   "r": 1,
+   "r": 2,
    "i": "eye disease"
   }
  ],
@@ -146,7 +147,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 5,
+   "r": 6,
    "i": "glaucoma"
   },
   {
@@ -155,7 +156,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 4,
+   "r": 5,
    "i": "비강 질환"
   },
   {
@@ -164,7 +165,7 @@
    "l": "L5",
    "lt": 4,
    "lv": 4,
-   "r": 4,
+   "r": 5,
    "i": "Hodgkins lymphoma"
   },
   {
@@ -173,7 +174,7 @@
    "l": "L5",
    "lt": 12,
    "lv": 6,
-   "r": 4,
+   "r": 5,
    "i": "migraine disorder"
   },
   {
@@ -182,7 +183,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 4,
+   "r": 5,
    "i": "primary cutaneous T-cell lymphoma"
   },
   {
@@ -191,7 +192,7 @@
    "l": "L4",
    "lt": 0,
    "lv": 20,
-   "r": 4,
+   "r": 5,
    "i": "nasal cavity disease"
   }
  ],
@@ -201,203 +202,167 @@
   "l": "L1",
   "lt": 18,
   "lv": 18,
-  "r": 1,
+  "r": 2,
   "i": "eye disease"
  },
  "recent_reviews": [
   {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "호지킨 림프종 재검토 결과",
-   "d": "2026-12-22"
-  },
-  {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "description: «육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감» → «국내 허가 자료에 적응증 기재 없음»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Inositol",
-   "u": "/drugs/inositol/",
-   "s": "description: «1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), » → «국내 허가 자료에 적응증 기재 없음»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glycyrrhizic Acid",
-   "u": "/drugs/glycyrrhizic-acid/",
-   "s": "description: «감기의 여러 증상(콧물, 코막힘, 재채기, 인후통, 오한, 발열, 두통,» → «국내 허가 자료에 적응증 기재 없음»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Teriparatide",
-   "u": "/drugs/teriparatide/",
-   "s": "description 기존 적응증: 허가 효능·효과로 정정",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Etoricoxib",
-   "u": "/drugs/etoricoxib/",
-   "s": "description 기존 적응증: 국내 허가 효능·효과로 정정",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
-   "s": "„허가·시판되고 있음“ → 표 안내",
-   "d": "2026-12-01"
+   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zolpidem Tartrate",
+   "u": "/drugs/zolpidem-tartrate/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zolmitriptan",
+   "u": "/drugs/zolmitriptan/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zinc Oxide",
+   "u": "/drugs/zinc-oxide/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 5건 기준)",
+   "d": "2026-12-25"
   },
   {
    "t": "Zanubrutinib",
    "u": "/drugs/zanubrutinib/",
-   "s": "„허가되어 시판 중“ → 표 안내",
-   "d": "2026-12-01"
+   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zaltoprofen",
+   "u": "/drugs/zaltoprofen/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Xylometazoline Hydrochloride",
+   "u": "/drugs/xylometazoline-hydrochloride/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 19건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Warfarin Sodium",
+   "u": "/drugs/warfarin-sodium/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 5건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vortioxetine Hydrobromide",
+   "u": "/drugs/vortioxetine-hydrobromide/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 14건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vonoprazan Fumarate",
+   "u": "/drugs/vonoprazan-fumarate/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Voglibose",
+   "u": "/drugs/voglibose/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 12건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 2건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vincristine Sulfate",
+   "u": "/drugs/vincristine-sulfate/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 4건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinblastine Sulfate",
+   "u": "/drugs/vinblastine-sulfate/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
+   "d": "2026-12-25"
   },
   {
    "t": "Verteporfin",
    "u": "/drugs/verteporfin/",
-   "s": "„허가·시판되고 있음“ → 허가 자료의 제품",
-   "d": "2026-12-01"
+   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verapamil Hydrochloride",
+   "u": "/drugs/verapamil-hydrochloride/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 5건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 3건 기준)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vecuronium",
+   "u": "/drugs/vecuronium/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 5건 기준)",
+   "d": "2026-12-25"
   },
   {
    "t": "Vasopressin",
    "u": "/drugs/vasopressin/",
-   "s": "„허가·시판 중인 약물“ → 허가 자료상 제품",
-   "d": "2026-12-01"
+   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Ustekinumab",
-   "u": "/drugs/ustekinumab/",
-   "s": "„3개 제품, 총 8건 유효“ → 에피즈텍 제품도 있음",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tropicamide",
-   "u": "/drugs/tropicamide/",
-   "s": "„단일 성분제로 유효한 허가 상태“ → 단일 성분제 + 표 안내",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trimethoprim",
-   "u": "/drugs/trimethoprim/",
-   "s": "„한국 허가 제형은 경구 정제뿐“ → 위 표 참조",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trastuzumab Deruxtecan",
-   "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "„엔허투주로 시판“ → 허가 자료의 제품명",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trabectedin",
-   "u": "/drugs/trabectedin/",
-   "s": "„허가·시판 중“ → 허가 자료의 제품",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tolfenamic Acid",
-   "u": "/drugs/tolfenamic-acid/",
-   "s": "„수출용 캡슐 1건이 허가“ → 허가 자료의 제품",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tiemonium Iodide",
-   "u": "/drugs/tiemonium-iodide/",
-   "s": "„수출용 앰플제로 허가되어 있음“ → 허가 자료의 제품",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tenecteplase",
-   "u": "/drugs/tenecteplase/",
-   "s": "„주사제로 허가되어 있음“ → 허가 자료에 있음",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Temsirolimus",
-   "u": "/drugs/temsirolimus/",
-   "s": "„허가·시판 중인 약물“ → 허가 자료상 제품",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sulprostone",
-   "u": "/drugs/sulprostone/",
-   "s": "„주사제로 허가된 약물“ → 허가 자료에 있음",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Siltuximab",
-   "u": "/drugs/siltuximab/",
-   "s": "„두 허가 모두 유효“ → 삭제, 표 안내",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Silodosin",
-   "u": "/drugs/silodosin/",
-   "s": "„유효 허가가 7건 더“ → 품목명만",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sennosides",
-   "u": "/drugs/sennosides/",
-   "s": "„단일제로 유효 상태“ → 단일제 + 표 안내",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Selinexor",
-   "u": "/drugs/selinexor/",
-   "s": "„국내에서는 단일제로 허가되어 있음“ → 국내 허가 자료의 제품은 단일제",
-   "d": "2026-12-01"
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 2건 기준)",
+   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "description: «육체피로 및 체력 저하 시 비타민 A·D·E·B군·C 보급, 눈의 건조감» → «국내 허가 자료에 적응증 기재 없음»",
+   "t": "Cemiplimab",
+   "u": "/drugs/cemiplimab/",
+   "s": "„국내 허가가 취소 상태“ → 전제 삭제, 빠른 개요 안내",
    "d": "2026-12-01"
   },
   {
-   "t": "Inositol",
-   "u": "/drugs/inositol/",
-   "s": "description: «1. 다음 증상의 완화 : 신경통, 근육통, 관절통(요통, 견통 등), » → «국내 허가 자료에 적응증 기재 없음»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glycyrrhizic Acid",
-   "u": "/drugs/glycyrrhizic-acid/",
-   "s": "description: «감기의 여러 증상(콧물, 코막힘, 재채기, 인후통, 오한, 발열, 두통,» → «국내 허가 자료에 적응증 기재 없음»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Teriparatide",
-   "u": "/drugs/teriparatide/",
-   "s": "description 기존 적응증: 허가 효능·효과로 정정",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Etoricoxib",
-   "u": "/drugs/etoricoxib/",
-   "s": "description 기존 적응증: 국내 허가 효능·효과로 정정",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "„허가·시판되고 있음“ → 표 안내",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zanubrutinib",
-   "u": "/drugs/zanubrutinib/",
-   "s": "„허가되어 시판 중“ → 표 안내",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Verteporfin",
-   "u": "/drugs/verteporfin/",
-   "s": "„허가·시판되고 있음“ → 허가 자료의 제품",
-   "d": "2026-12-01"
+   "t": "Ranolazine",
+   "u": "/drugs/ranolazine/",
+   "s": "삭제: “3건 모두 한국메나리니(주)의 유효한 단일 성분 허가입니다”",
+   "d": "2026-11-24"
   }
  ],
  "files": {

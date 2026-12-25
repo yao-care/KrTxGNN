@@ -88,6 +88,22 @@ ChEMBL(EMBL-EBI)에 등록된 Hydrocortisone Probutate의 작용 기전(비공�
 
 <!-- review:end kr-lic-20261124c-hydrocortisone_probutate-1 -->
 
+<!-- review:begin kr-lf-20261225-hydrocortisone_probutate-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Hydrocortisone Probutate의 자료에는 허가 1건이 있고, 그중 1건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M261154]히드로코르티손프로부테이트 | 1 |
+| 업체 | (주)유유제약 | 1 |
+| 제형 구성 | 단일제 | 1 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 1건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-hydrocortisone_probutate-1 -->
+
 ## 안전성 고려사항
 
 안전성 정보는 허가사항을 참조하세요.
@@ -117,6 +133,7 @@ ChEMBL(EMBL-EBI)에 등록된 Hydrocortisone Probutate의 작용 기전(비공�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL1200953 (hydrocortisone probutate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200953) |
 | 2026-11-24 | 단일·복합 표기: “- 허가 유형: 단일제, 유효 상태” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | „크림제로 시판“ → 허가 자료의 제품 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

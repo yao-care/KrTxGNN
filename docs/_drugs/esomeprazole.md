@@ -84,6 +84,34 @@ TxGNN 모델은 **십이지장 폐쇄(duodenal obstruction)**에 효과가 있�
 
 <!-- review:end kr-lic-20261124b-esomeprazole-1 -->
 
+<!-- review:begin kr-lf-20261225-esomeprazole-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Esomeprazole의 자료에는 허가 20건이 있고, 그중 20건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M092321]에스오메프라졸마그네슘삼수화물 | 9 |
+| 주성분 (MFDS 원문) | [M249554]에스오메프라졸\|[M050116]나프록센 | 4 |
+| 주성분 (MFDS 원문) | [M100498]에스오메프라졸나트륨 | 2 |
+| 주성분 (MFDS 원문) | [M259375]에스오메프라졸마그네슘이수화물 | 2 |
+| 주성분 (MFDS 원문) | [M249554]에스오메프라졸 | 1 |
+| 주성분 (MFDS 원문) | [M092321]에스오메프라졸마그네슘삼수화물\|[M050116]나프록센 | 1 |
+| 주성분 (MFDS 원문) | 그 밖에 1종 | 1 |
+| 업체 | (주)종근당 | 4 |
+| 업체 | 한국아스트라제네카(주) | 2 |
+| 업체 | 대원제약(주) | 2 |
+| 업체 | 삼진제약(주) | 2 |
+| 업체 | 신풍제약(주) | 2 |
+| 업체 | 그 밖에 8종 | 8 |
+| 제형 구성 | 단일제 | 14 |
+| 제형 구성 | 복합제 | 6 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 20건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-esomeprazole-1 -->
+
 ## 안전성 고려사항
 
 - **약물 상호작용**: 총 100건이 조회되었으며, 그중 주요(Major) 등급으로는 acalabrutinib, atazanavir 등이 있습니다. 중등도(Moderate) 등급으로는 hydrochlorothiazide, amphotericin B, amikacin, amphetamine, fenofibrate, apalutamide, armodafinil, atorvastatin, bendamustine, bosutinib, bumetanide 등이 있습니다. 경미(Minor) 등급으로는 acetylsalicylic acid, axitinib, bortezomib, brivaracetam, cyanocobalamin 등이 있습니다.
@@ -113,6 +141,7 @@ TxGNN 모델은 **십이지장 폐쇄(duodenal obstruction)**에 효과가 있�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
 | 2026-11-24 | 허가 건수: “전체 허가증은 8건입니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

@@ -92,6 +92,26 @@ TxGNN 딥러닝 모델이 Midazolam에 대해 제시한 후보 중 출처를 추
 
 <!-- licenses:end -->
 
+<!-- review:begin kr-lf-20261225-midazolam-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Midazolam의 자료에는 허가 13건이 있고, 그중 13건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M222760]미다졸람 | 9 |
+| 주성분 (MFDS 원문) | [M088434]미다졸람 | 4 |
+| 업체 | 부광약품(주) | 4 |
+| 업체 | 명문제약(주) | 4 |
+| 업체 | 하나제약(주) | 3 |
+| 업체 | (주)휴온스 | 2 |
+| 제형 구성 | 단일제 | 13 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 13건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-midazolam-1 -->
+
 ## 안전성 고려사항
 
 - **주요 경고·금기**: 허가사항의 경고 및 금기 정보는 이번 데이터에 포함되어 있지 않으므로 허가사항을 참조하세요.
@@ -100,6 +120,18 @@ TxGNN 딥러닝 모델이 Midazolam에 대해 제시한 후보 중 출처를 추
   - 중등도: ranitidine, bupropion, aprepitant, morphine, omeprazole, cimetidine, clarithromycin, dronabinol, eluxadoline, teduglutide, nabilone, metoclopramide, miconazole, clotrimazole, glycerol phenylbutyrate
   - 경미: dexamethasone, betamethasone, magnesium oxide, aluminum hydroxide, calcium carbonate
 - **벤조디아제핀 계열 일반 위험**: 내성, 의존성, 다음 날 기능 저하, 호흡억제. 수면제로 장기 사용할 경우 특히 고려해야 합니다.
+
+<!-- review:begin log -->
+
+## 검토 기록
+
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다.
+
+| 검토일 | 항목 | 처리 | 근거 |
+|------|------|------|------|
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 13건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+
+<!-- review:end log -->
 
 ## 면책 조항
 

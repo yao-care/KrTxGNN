@@ -102,6 +102,22 @@ TxGNN 모델은 **전배중심 CLL/SLL(pregerminal center CLL/SLL, IGHV 비돌�
 | 모니터링 항목 | CBC(혈구 수치), 신기능, 전해질·요산 등 종양융해증후군 관련 검사 |
 | 취급 방호 | 허가사항의 경고 및 주의사항을 참조하세요 |
 
+<!-- review:begin kr-lf-20261225-venetoclax-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Venetoclax의 자료에는 허가 3건이 있고, 그중 3건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M266370]베네토클락스 | 3 |
+| 업체 | 한국애브비(주) | 3 |
+| 제형 구성 | 단일제 | 3 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 3건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-venetoclax-1 -->
+
 ## 안전성 고려사항
 
 - **약물 상호작용**: 총 100건의 상호작용이 확인되었으며, 이 중 주요(Major) 등급으로 확인된 항목은 다음과 같습니다.
@@ -158,6 +174,7 @@ TxGNN 모델은 **전배중심 CLL/SLL(pregerminal center CLL/SLL, IGHV 비돌�
 | 2026-11-24 | 단일·복합 표기: “Venetoclax는 BCL-2를 선택적으로 억제하는 경구 항종양제로, …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-22 | 호지킨 림프종 등급 재검토 | 재검토 표시 → 재검토 완료(재검토 결과 참조) | [KrTxGNN – 방법론: 근거 수준 L1–L5](https://krtxgnn.yao.care/methodology/); [PubMed: Venetoclax combined with chidamide and decitabine in relapsed/refractory classical Hodgkin lymphoma (증례 보고, 2026)](https://pubmed.ncbi.nlm.nih.gov/42220531/); [PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (전임상, 2021)](https://pubmed.ncbi.nlm.nih.gov/33421528/) |
 | 2026-12-22 | 호지킨 림프종 재검토 결과 | 재검토: 하향, 근거 수준 L3 → L5; 근거 수준: “호지킨 림프종, 전이성 종양 / L3 / Research Question / 직접 근거가 없고 다른 질환 시험이 넓은 분류로 매칭된 결과입니다.” → “호지킨 림프종, 전이성 종양 / L5 / Research Question / 직접 근거가 없고 다른 질환 시험이 넓은 분류로 매칭된 결과입니다.” | [KrTxGNN – 방법론: 근거 수준 L1–L5](https://krtxgnn.yao.care/methodology/); [PubMed: Venetoclax combined with chidamide and decitabine in relapsed/refractory classical Hodgkin lymphoma (증례 보고, 2026)](https://pubmed.ncbi.nlm.nih.gov/42220531/); [PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (전임상, 2021)](https://pubmed.ncbi.nlm.nih.gov/33421528/) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

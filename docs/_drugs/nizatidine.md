@@ -84,6 +84,28 @@ Nizatidine은 위산 분비를 억제하는 H2 수용체 길항제 계열의 약
 
 <!-- review:end kr-lic-20261125c-nizatidine-1 -->
 
+<!-- review:begin kr-lf-20261225-nizatidine-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Nizatidine의 자료에는 허가 20건이 있고, 그중 19건이 유효하며 1건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M089764]니자티딘 | 13 |
+| 주성분 (MFDS 원문) | [M261381]니자티딘 | 6 |
+| 업체 | (주)화이트생명과학 | 2 |
+| 업체 | (주)마더스제약 | 1 |
+| 업체 | (주)한국피엠지제약 | 1 |
+| 업체 | 에이치엘비제약(주) | 1 |
+| 업체 | (주)휴온스생명과학 | 1 |
+| 업체 | 그 밖에 13종 | 13 |
+| 제형 구성 | 단일제 | 19 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 19건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-nizatidine-1 -->
+
 ## 안전성 고려사항
 
 - **약물 상호작용**: 총 100건이 조회되었으며, 주요 등급 상호작용으로 atazanavir, dasatinib이 확인되었습니다. 중등도 상호작용에는 acalabrutinib, bosutinib, brigatinib, ceritinib, dabrafenib, dacomitinib 등이 있습니다. 일부 cephalosporin계(cefditoren, cefpodoxime, cefuroxime)와 chlorpropamide도 중등도입니다.
@@ -113,6 +135,7 @@ Nizatidine은 위산 분비를 억제하는 H2 수용체 길항제 계열의 약
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: nizatidine prescribing information, Epic Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9957997-8b85-48a0-9bb3-b878cb223236) |
 | 2026-11-25 | 허가 건수: “전체 20건 중 주요 5건만 나열했으며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

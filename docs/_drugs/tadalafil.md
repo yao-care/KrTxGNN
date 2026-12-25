@@ -92,6 +92,28 @@ Ambras형 선천성 전신 다모증은 TRPS1 조절에 영향을 주는 유전�
 
 <!-- licenses:end -->
 
+<!-- review:begin kr-lf-20261225-tadalafil-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Tadalafil의 자료에는 허가 20건이 있고, 그중 19건이 유효하며 1건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M095435]타다라필 | 10 |
+| 주성분 (MFDS 원문) | [M254919]타다라필 | 9 |
+| 업체 | 코오롱제약(주) | 3 |
+| 업체 | 코스맥스파마(주) | 2 |
+| 업체 | 하나제약(주) | 2 |
+| 업체 | 한미약품(주) | 2 |
+| 업체 | 제이더블유신약(주) | 1 |
+| 업체 | 그 밖에 9종 | 9 |
+| 제형 구성 | 단일제 | 19 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 19건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-tadalafil-1 -->
+
 ## 안전성 고려사항
 
 - **약물 상호작용**: 총 100건이 조회되었으며, 상위 항목은 대부분 중등도(Moderate)입니다. 주요 항목은 Aprepitant, Dexamethasone, Clarithromycin, Cimetidine, Miconazole, Clotrimazole, Lorcaserin 및 SGLT2 억제제(Canagliflozin, Dapagliflozin, Empagliflozin, Ertugliflozin) 등입니다. Papaverine은 경미(Minor)로 분류되었습니다.
@@ -125,6 +147,7 @@ Ambras형 선천성 전신 다모증에 대한 임상시험과 문헌이 없고,
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Cialis (tadalafil) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) |
 | 2026-11-24 | 단일·복합 표기: “Tadalafil은 PDE5 억제제로, 한국에서 20건의 단일제 허가증이…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “허가증 20건 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

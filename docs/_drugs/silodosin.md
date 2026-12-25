@@ -92,6 +92,27 @@ Ambras 증후군은 모낭 발달에 영향을 주는 유전적·염색질 구�
 
 <!-- review:end kr-lic-20261201s-silodosin-1 -->
 
+<!-- review:begin kr-lf-20261225-silodosin-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Silodosin의 자료에는 허가 16건이 있고, 그중 12건이 유효하며 4건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M230909]실로도신 | 12 |
+| 업체 | 제이더블유중외제약(주) | 2 |
+| 업체 | 한미약품(주) | 2 |
+| 업체 | (주)종근당 | 2 |
+| 업체 | 위더스제약(주) | 1 |
+| 업체 | (주)메디카코리아 | 1 |
+| 업체 | 그 밖에 4종 | 4 |
+| 제형 구성 | 단일제 | 12 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 12건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-silodosin-1 -->
+
 ## 안전성 고려사항
 
 - **약물 상호작용**: 총 99건이 확인되었습니다. 주요(Major) 등급으로는 **Clarithromycin**이 있습니다. 보통(Moderate) 등급으로는 Bupropion, Aprepitant, Morphine, Dexamethasone, Cimetidine, Miconazole, Clotrimazole, SGLT2 억제제(Canagliflozin, Dapagliflozin, Empagliflozin, Ertugliflozin) 등이 있습니다.
@@ -123,6 +144,7 @@ Ambras 증후군은 모낭 발달에 영향을 주는 유전적·염색질 구�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: silodosin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94bca72c-c74a-4181-8b6a-a0a2f654a0a7) |
 | 2026-12-01 | „유효 허가가 7건 더“ → 품목명만 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 12건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

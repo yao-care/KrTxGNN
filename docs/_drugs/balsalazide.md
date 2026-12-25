@@ -84,6 +84,22 @@ Balsalazide는 대장 내 세균에 의해 메살라민(5-ASA)으로 전환되�
 
 <!-- licenses:end -->
 
+<!-- review:begin kr-lf-20261225-balsalazide-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Balsalazide의 자료에는 허가 1건이 있고, 그중 1건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M102338]발살라지드이나트륨이수화물 | 1 |
+| 업체 | (주)종근당 | 1 |
+| 제형 구성 | 단일제 | 1 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 1건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-balsalazide-1 -->
+
 ## 안전성 고려사항
 
 - **지식그래프 기반 금기 질환**: 신장 질환(kidney disease), 요관 농증(pyoureter), 유문 협착증(pyloric stenosis). 이는 허가 문서가 아닌 지식그래프 정보이므로 허가사항에서 확인이 필요합니다.
@@ -119,6 +135,7 @@ Balsalazide는 대장 내 세균에 의해 메살라민(5-ASA)으로 전환되�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: balsalazide disodium prescribing information, Zydus Pharmaceuticals (USA) Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ed73067-e2ca-4184-a93a-5a2141bb4898) |
 | 2026-12-01 | „허가를 받아 시판 중“ → 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

@@ -90,6 +90,30 @@ TxGNN 모델은 **알로페시아 뮤시노사(Alopecia Mucinosa, 모낭 점액�
 
 <!-- licenses:end -->
 
+<!-- review:begin kr-lf-20261225-triamcinolone-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Triamcinolone의 자료에는 허가 20건이 있고, 그중 19건이 유효하며 1건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M040662]트리암시놀론아세토니드 | 12 |
+| 주성분 (MFDS 원문) | [M040661]트리암시놀론 | 5 |
+| 주성분 (MFDS 원문) | [M040662]트리암시놀론아세토니드\|[M246643]에코나졸질산염 | 2 |
+| 업체 | 태극제약(주) | 3 |
+| 업체 | 초당약품공업(주) | 3 |
+| 업체 | 오펠라헬스케어코리아(주) | 1 |
+| 업체 | 에스케이케미칼(주) | 1 |
+| 업체 | 한미약품(주) | 1 |
+| 업체 | 그 밖에 10종 | 10 |
+| 제형 구성 | 단일제 | 17 |
+| 제형 구성 | 복합제 | 2 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 19건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-triamcinolone-1 -->
+
 ## 안전성 고려사항
 
 - **약물 상호작용**: 데이터에 100건의 상호작용이 보고되어 있으며, 확인된 목록에서 중대(Major) 등급은 **Adalimumab**입니다. 중등도(Moderate) 등급에는 Zidovudine, Isotretinoin, Acarbose, Acebutolol, Acetazolamide, Ketorolac, Nifedipine, Ibuprofen, Ethinylestradiol, Aldesleukin, Alemtuzumab, Aliskiren 등이 있습니다. 경미(Minor) 등급에는 Formoterol, Salbutamol이 있습니다.
@@ -113,11 +137,12 @@ TxGNN 모델은 **알로페시아 뮤시노사(Alopecia Mucinosa, 모낭 점액�
 
 ## 검토 기록
 
-아래는 이 페이지의 검토 기록입니다. 작용 기전 자료가 없다는 문장을 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다. 모델 예측, 근거 수준, 결론은 다시 쓰지 않았습니다.
+이 페이지의 검토 기록입니다. 식품의약품안전처 의약품안전나라(nedrug) 허가 자료와 대조했습니다. 정정은 기본적인 사실 진술에 한정되며, 모델 예측·근거 수준·결론은 고쳐 쓰지 않았습니다. 작용 기전 자료가 없다는 문장은 인용한 공식 처방 정보 또는 데이터베이스의 발췌문(비공식 번역 포함)으로 교체했습니다.
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

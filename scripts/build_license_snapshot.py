@@ -35,6 +35,13 @@ def _slt():
     return m if hasattr(m, "program_rows") else None
 
 
+
+# 2026-12-25：在地事實表（scripts/build_local_facts_table.py）要用的分布也存進快照的 drugs[<頁>].local，
+# 這樣建表與 gate 都不需要 data/。要數哪些欄、狀態怎麼判（照事實層）都在那支薄殼的 local_from()。
+_lfs = importlib.util.spec_from_file_location("blft", ROOT / "scripts" / "build_local_facts_table.py")
+BLFT = importlib.util.module_from_spec(_lfs)
+_lfs.loader.exec_module(BLFT)
+
 def bundle_for(stem):
     for key in (stem, stem.replace("-", "_"), stem.replace("_", "-")):
         f = ROOT / "data/bundles" / key / "drug_bundle.json"
@@ -60,6 +67,7 @@ def build(ws, tag=""):
         tf = b.get(C.BUNDLE_KEY) or {}
         fc = fs.get(key) or fs.get(page.stem) or fs.get(page.stem.replace("-", "_"))
         e = {"bundle": key, "facts": fc, "own": C.own_ids(tf)}
+        e["local"] = BLFT.local_from(tf, fc)
         if S is not None:
             # 2026-11-24：程式許可證表（scripts/sync_license_tables.py）最多可列的 20 列、全部可列的列數、證據包是否只收部分紀錄；
             # gate 比頁面程式表的前 N 列（狀態欄除外），sync_license_tables.py --from-snapshot 依這些列重排
@@ -105,3 +113,5 @@ if __name__ == "__main__":
     if "--no-rewrite" not in a:  # license_rebuild_run 轉紀錄前建快照時不改寫正文（不然改寫會被當成刪改轉成紀錄）
         import subprocess
         subprocess.run([sys.executable, str(ROOT / "scripts" / "rewrite_license_counts.py")], check=True)
+        # 2026-12-25：快照的 local 區塊一變，在地事實表要跟著重算（之後由排程的 apply_drug_reviews.py 套回頁面）
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_local_facts_table.py"), "--refresh"], check=True)

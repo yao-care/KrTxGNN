@@ -89,6 +89,26 @@ TxGNN 예측은 항콜린제 계열의 공통된 약물군 연관성에서 비�
 
 <!-- review:end kr-lic-20261201s-tropicamide-1 -->
 
+<!-- review:begin kr-lf-20261225-tropicamide-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Tropicamide의 자료에는 허가 4건이 있고, 그중 3건이 유효하며 1건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M222724]페닐레프린염산염\|[M040657]트로픽아미드 | 2 |
+| 주성분 (MFDS 원문) | [M040657]트로픽아미드 | 1 |
+| 업체 | 한국알콘(주) | 1 |
+| 업체 | 한미약품(주) | 1 |
+| 업체 | 한국산텐제약(주) | 1 |
+| 제형 구성 | 복합제 | 2 |
+| 제형 구성 | 단일제 | 1 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 3건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-tropicamide-1 -->
+
 ## 안전성 고려사항
 
 - **약물 상호작용**: 14건이 조회되었습니다. 그중 10건은 위험 등급이 정해지지 않은 상호작용으로, Atropine, Potassium chloride, Vancomycin, Simvastatin, Prednisolone, Famotidine, Warfarin, Lidocaine, Fluconazole, Brimonidine이 해당합니다. 나머지 4건은 무스카린 수용체(M2, M3, M4, M5) 결합 정보이며 약물 간 상호작용이 아닌 약리 표적 정보입니다.
@@ -129,6 +149,7 @@ TxGNN 예측은 항콜린제 계열의 공통된 약물군 연관성에서 비�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Mydriacyl (tropicamide) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4f4a2e-eb00-4c65-b3fa-baf5738d468d) |
 | 2026-12-01 | „단일 성분제로 유효한 허가 상태“ → 단일 성분제 + 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

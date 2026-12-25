@@ -92,6 +92,27 @@ Teriparatide는 PTH1 수용체(PTH1R)와 PTH2 수용체(PTH2R)에 결합하는 �
 
 <!-- licenses:end -->
 
+<!-- review:begin kr-lf-20261225-teriparatide-1 -->
+
+## 국내 품목허가 사실 요약
+
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Teriparatide의 자료에는 허가 6건이 있고, 그중 5건이 유효하며 1건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+
+| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
+|------|------|------|
+| 주성분 (MFDS 원문) | [M270366]테리파라타이드(유전자재조합) | 3 |
+| 주성분 (MFDS 원문) | [M263083]테리파라타이드아세트산염 | 1 |
+| 주성분 (MFDS 원문) | [M255493]테리파라타이드(유전자재조합)(숙주:E.coli K12RQ228, 벡터:pHMM193) | 1 |
+| 업체 | 대원제약(주) | 2 |
+| 업체 | 동아에스티(주) | 1 |
+| 업체 | (주)파마리서치 | 1 |
+| 업체 | 한국릴리(유) | 1 |
+| 제형 구성 | 단일제 | 5 |
+
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 5건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lf-20261225-teriparatide-1 -->
+
 ## 안전성 고려사항
 
 허가사항의 경고 및 금기 정보는 이번 데이터에 포함되어 있지 않으므로 허가사항을 직접 확인해야 합니다.
@@ -124,6 +145,7 @@ Teriparatide는 PTH1 수용체(PTH1R)와 PTH2 수용체(PTH2R)에 결합하는 �
 | 2026-11-20 | "다만 허가 정보에 기재된 상세 작용 기전은 이번 데이터에 없습니다. 위 내용은 수용체 표적 정보에 근거한 것입니다" replaced with a sourced mechanism-of-action statement | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
 | 2026-12-01 | 기존 적응증: 요약 → 허가 효능·효과 원문 | 정정 | [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201907542](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 200209623](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200209623/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201507697](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201507697/EE) |
 | 2026-12-01 | description 기존 적응증: 허가 효능·효과로 정정 | 정정 | [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201907542](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 
