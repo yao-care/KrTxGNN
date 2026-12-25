@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Glimepiride 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Glimepiride 관련 뉴스
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [‘1234공식’ 기억하면 혈당이 점점 안정된다!--건강](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib1NLY01uUFpYUW5IMEM0ZU9mVEpuVGE0X3NUUU1BYmV0cjZKWHFmZlNtZFNSZXFvTzFYUTJTX3hlZFJJS1RWVzFQOEpRT1RjRC1JbVpxNTY1ZmlabHR6aWxDbFJhVkk2MkhXVXhR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [인민넷](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib1NLY01uUFpYUW5IMEM0ZU9mVEpuVGE0X3NUUU1BYmV0cjZKWHFmZlNtZFNSZXFvTzFYUTJTX3hlZFJJS1RWVzFQOEpRT1RjRC1JbVpxNTY1ZmlabHR6aWxDbFJhVkk2MkhXVXhR?oc=5)
+
+---
+
+### [“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hNjJJNldhOVpIa21hWG9mUEVoem1ubkdvZjRvai1vWFFPanljX3JISEs0Q3NqbHlHMzh2MVZFcnJGRGh2Um9BN0ZyTEZEZWNhd0d6ZjlpUWEwMXpzSnB6bW9jZEJoM091RG16VEtMc0JXMExWNjRqT1p4RE5Wc1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hNjJJNldhOVpIa21hWG9mUEVoem1ubkdvZjRvai1vWFFPanljX3JISEs0Q3NqbHlHMzh2MVZFcnJGRGh2Um9BN0ZyTEZEZWNhd0d6ZjlpUWEwMXpzSnB6bW9jZEJoM091RG16VEtMc0JXMExWNjRqT1p4RE5Wc1E?oc=5)
+
+---
 
 ### [서울대병원, 당뇨병콩팥병 환자별 차이 반영한 4단계 정밀의료 모델 제시](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
 
@@ -323,6 +343,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [추운 날 찜질방·뜨거운 반신욕… 고혈압·당뇨 환자가 지켜야 할 온도·시간](https://news.google.com/rss/articles/CBMiT0FVX3lxTE12d21UZFN0VHc2eG90WFFMMnNyWURqM2YxVXZBX3RPbEZzV0hfalZWV2FpY21GM0t2U2c4RGNxeWRTV21vVklBbmhPT2ZMbTA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE12d21UZFN0VHc2eG90WFFMMnNyWURqM2YxVXZBX3RPbEZzV0hfalZWV2FpY21GM0t2U2c4RGNxeWRTV21vVklBbmhPT2ZMbTA?oc=5)
+
+---
+
 ### [“나트륨·당류 범벅, 혈당 치솟게 한다”… 내과 의사가 말리는 ‘국민 반찬’](https://news.google.com/rss/articles/CBMif0FVX3lxTE5faEZoc1drQWFRYzQ1Rl9XbUxXSVFZTTkxMUJuTUFuYldKeXhzcmNNTVRzay1JQjYxWVNHYmhPQWlRVHdyeWtsd3VrX2pDZWVpWFVRVVBKNEdJcnJaNzhNbjR1S3c3Qkw2bnhUSUw5cFI1akhRcmhUS3dQU3lwNDQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">혈당</span>
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [용인신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GX1JpT1lWcjlkLWRqQm9kNElGckxTeENFZmRuV3ZoWmFrc1RTNUpDT2tuZkM3dE52MTJpSjcyQnB6T3Rpd2dITDNlaXY1VXFHbWEwWnFaMXFzSFpua3pDN0RMZmk?oc=5)
-
----
-
-### [걸음 느려지고 팔 흔들림 줄어…파킨슨병이 보내는 신호일 수도](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oYk83NXktOG5YNU9mRHE4b2ViaGdQNXRQWmplNE9Sc0EwY3h5YzUwTHBTNjg5aWVkWGY5UVhXYnZRX0FiVFlidHpHZ0FUcWNSNzQtdjlJSjA?oc=5)
-
----
-
-### [당뇨병 환자, ‘마음 건강’도 함께 살펴야… 정신질환 있으면 사망 위험 47% 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5)
-
-2026-12-14 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZeTZmeFhfSG1ZWEdrRXFmMXVnUEZadXpKS0p6OTQwUGF6ZndqM2M4clp4aWlXRW11Z0tnQ2xMblZ3RjdoZFZMb2Y2Tkc2cUpDQXAwV2ZHRmE3SWdNQ1NVclRIUzNNeDk4d2c?oc=5)
-
----
-
-### [혈당만 낮추는 당뇨병 치료는 옛말…심장·신장까지 지킨다](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeUZGeE1jQTliU3FMRGh3WUZaQ01OT0diR3VnTFFzb3NmUVhFZVhLQV96LXJ6Yk9wcUE5SzlxalVNTnhreDJHUnJnYUw1YWdUUEZUcFducw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeUZGeE1jQTliU3FMRGh3WUZaQ01OT0diR3VnTFFzb3NmUVhFZVhLQV96LXJ6Yk9wcUE5SzlxalVNTnhreDJHUnJnYUw1YWdUUEZUcFducw?oc=5)
 
 ---
 

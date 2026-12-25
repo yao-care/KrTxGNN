@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "우울증 (depression) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[100세 과학] 우울증 환자에 총 추천한 의료 AI, 아첨하다 사람 잡을라](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5)
+
+2026-12-24
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5)
+
+---
 
 ### [코오롱제약, 전자약 시장 진출…리솔과 우울증 치료기기 국내 판촉 계약](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ELTk3WlJjQTBERWdkaHdLY295RzJDaDcyd2dRSlVydHYtQlpNeTFtLU9kQmVqNWh0OHhtNk1xZUFMLUFJZG8xeGFwS01UdVZqTlA3cnNWX0lHal9KZkV0UHBFMFp0dG9BQzR1TXBmOTd0Qjh1a0xZ?oc=5)
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-23
 2026-12-16
 
 출처: [VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
-
----
-
-### [제논 우울증 치료제, 후기 임상시험 성공…주가 급등](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
-
-2026-12-16
-
-출처: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ud09EWlVaRGdoaVg2NlBkbmJCT2ZsMjA5S0xyY3VDOEtOUWpIMVIyZE1rbVo4QmFiYnd3OWIyU3pZOVNubnVWeEc5ZGNsMUpNWU9QaV9mcXo1RnFnU2Rya0FJVlJSYzcxUXprUjdmREY4Nno2aVpZWQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Inclisiran 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
 # Inclisiran 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Inclisiran 관련 뉴스는 무엇인가요?">
-<strong>Inclisiran</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Inclisiran</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
+
+### [수족냉증인 줄 알았는데…손끝 하얗게 변한다면 ‘레이노 현상’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EYkg2ejdjR0NHdmJoVUZMSUxXdjZtY0J5RElFR1FpaXZDZE9OM2Y1M0tob19qSVRqSkNvVVpVYllPbkpSb1NXNW5TSU9VQjA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">레이노 현상</span>
+
+<span class="news-basis">연결 근거: “레이노 현상” → 예측 적응증 ‘Raynaud disease’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EYkg2ejdjR0NHdmJoVUZMSUxXdjZtY0J5RElFR1FpaXZDZE9OM2Y1M0tob19qSVRqSkNvVVpVYllPbkpSb1NXNW5TSU9VQjA?oc=5)
+
+---
 
 ### [한독테바, 소아·청소년 편두통 인포그래픽 공개…학교생활 영향 안내](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNzdYVlBySE51am5xTHg5aEVEUXI0N1FyUFd4YzZUNjF5eThMMXlfOWR0eFA1MWhKWTdpSGtzZkV3NlNseWxPWG5DSkl3V3JaTFl4R2tFbTRnajdRaDJidEl5c2tXcHc2cmfSAW5BVV95cUxNbjRjWl9Sdzk3RXNWRDJWUW5VN2RLQkF4WklFS2M1R2kxaXp3M1Q4aHNqb2U0ZTNHV1I1U3pmOG56RzM3dmF1c1U5Q1NweEpiaFdRdGE1UnJQeUVzcTh3NEZKMDNMMFBZV001WUhOdw?oc=5)
 

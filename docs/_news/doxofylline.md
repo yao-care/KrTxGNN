@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Doxofylline 관련 뉴스
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [유방암 생존자 심장병 예측 8.3%, 실제는 16.4%… 1만 2,000명 분석](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SU1pwNHlVbzAtMVlsNG5ONHl6Q0I2eVBzWVYyN0ZWSEViQ3ZmSHQ4TlhoenpFelJJS2dOdGlleTRReXBWRVlJYWVOYUd5Nms?oc=5)
+
+2026-12-25 <span class="news-indication-tag">암</span> <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SU1pwNHlVbzAtMVlsNG5ONHl6Q0I2eVBzWVYyN0ZWSEViQ3ZmSHQ4TlhoenpFelJJS2dOdGlleTRReXBWRVlJYWVOYUd5Nms?oc=5)
+
+---
+
+### [(해외환경뉴스) 초가공식품 포함 건강한 식단, 심장병 위험 감소와 연관 있다.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTjlhOHhNNGZ6T3A4MlNHdDN1V1hVcElyT2s2SFRxckx6Q1o1M0RvZzkwUmZZYW00UzZHeHczekszZy1UWWlkVjdaSTdSeEpTSkwxeUNPbzRvVzN1T2tEYzRPVUFsLXQw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [제주환경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTjlhOHhNNGZ6T3A4MlNHdDN1V1hVcElyT2s2SFRxckx6Q1o1M0RvZzkwUmZZYW00UzZHeHczekszZy1UWWlkVjdaSTdSeEpTSkwxeUNPbzRvVzN1T2tEYzRPVUFsLXQw?oc=5)
+
+---
 
 ### [심장질환 유전자 검사도 소득 따라 정확도 달라…저소득층 위험 과소평가](https://news.google.com/rss/articles/CBMibEFVX3lxTE15dGZQNVU4NENrXzg0TWxmeWpHdmh5YXFpOEMxeWNUOHlFMUhNdGRjaGJIWTgwMFdRNXI3eHVZM1JWNGVKUThSUGo4RE9BNWZyWV9DYk94UFNPdm5vTVNidUlNR0FsVGcteW1ybg?oc=5)
 
@@ -221,6 +241,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [뉴스N연합](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95b0daRHpzZmhnMzdIZlQ4djhhRmxuNFhRVnh6anJMVXR5YUVhdmhPLVROSThscWVXTG95TWg4WVhGVWJwckVVTmkwMnBXZU0?oc=5)
+
+---
+
+### [젊을 때 운동하면 20년 뒤 심장이 기억… 중년 심혈관 질환 줄이는 활동량](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YcS1IZWxicE5JNXR6elYzSnY0R1RnekRSUFlBanpWcER3N3EyVkktVU1CZHp3SEtCQkFLWUVkcF9VTXBuRjdtb1lWRmk2ZFU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">심장 질환</span>
+
+<span class="news-basis">연결 근거: “심장 질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YcS1IZWxicE5JNXR6elYzSnY0R1RnekRSUFlBanpWcER3N3EyVkktVU1CZHp3SEtCQkFLWUVkcF9VTXBuRjdtb1lWRmk2ZFU?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUZ0R3BPeHBxYjVKNEVnSUY0S241VmZFS09hMTUwbUZjV01Vc3VqR3ZWclozUkFLMmJLdHdaRXEweFFKbVZCcmVwUWE1T3g5b3QydmY0NVhsdHFjVk5VMEt3MTE0aEVWUWF3Vk5Xbjl1UmRSX2FuUnJqZWFsbU8tVkVQWHVKWEoyVTVIYjI1cjM2QnpydUVSMVVJQjZJc0JmdFd3b2lJNDVPWDJWRkowaThwV0dSclFrVUNTNVR6bFpjRE03ZXJfcA?oc=5)
-
----
-
-### [나이 들수록 혈액도 늙는다… 클론성 조혈, 혈액암·심혈관질환 위험 높이는 이유](https://news.google.com/rss/articles/CBMickFVX3lxTE5ESFVzbXJEQ3ZvdEpYZWJyQ0sxTnJMV0M5LThGcmFkNWtUMXIwWm5Ga1kwNl9QdHhfQnRqNGs4NUN2ZDc0djNfdWtleFlIeEZRSzlfN1BiOFhUbUpVV2M3LXNuZ0poVXYwY2h4NF9SdGZVUQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">혈액암</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5ESFVzbXJEQ3ZvdEpYZWJyQ0sxTnJMV0M5LThGcmFkNWtUMXIwWm5Ga1kwNl9QdHhfQnRqNGs4NUN2ZDc0djNfdWtleFlIeEZRSzlfN1BiOFhUbUpVV2M3LXNuZ0poVXYwY2h4NF9SdGZVUQ?oc=5)
-
----
-
-### [[경기도 소식] 아토피·천식 안심학교 982개교로 확대 건강 안전망 강화 등](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QYk5FZWxoWk4waXJhRGItZmxpRFpmMU4tYzFQYWUxd2pwNXV6Y0dOUWYxWFVmQlZUMGdCbkVRR1c5dEhmM2ZIWlp4OGQ1TTRjcFJWNkJqUGRGN1JRV0JoVWRiWHAwT2lC0gFrQVVfeXFMTTJLb255c2p2Y3VDbVhTdms1azJLN1hFRFptV0xBWXJ2X1hMUnF3SENXY0R0UWdHVndma1o3SG1FTW95cjM0c0Z6NnBva25NQUp3Y3cyOURMcXhjdDVrQmVJWkppQ0lDX1doeVU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [민주신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QYk5FZWxoWk4waXJhRGItZmxpRFpmMU4tYzFQYWUxd2pwNXV6Y0dOUWYxWFVmQlZUMGdCbkVRR1c5dEhmM2ZIWlp4OGQ1TTRjcFJWNkJqUGRGN1JRV0JoVWRiWHAwT2lC0gFrQVVfeXFMTTJLb255c2p2Y3VDbVhTdms1azJLN1hFRFptV0xBWXJ2X1hMUnF3SENXY0R0UWdHVndma1o3SG1FTW95cjM0c0Z6NnBva25NQUp3Y3cyOURMcXhjdDVrQmVJWkppQ0lDX1doeVU?oc=5)
-
----
-
-### [경기도, 아토피·천식 안심학교 982개교로 확대…전국 최다 규모·보건교사 1,655명 교육](https://news.google.com/rss/articles/CBMidkFVX3lxTE00MzZsamptdXdOWk9aOXRYbHl5b2pUUGVSMGppN0dDQ3hjR25FQmQ3UE1LQTRoR0t4S3VsMTNYUVNkTUpPX0IxRjlDQTJaQTJvdUR5TmNSaTFsUHkzdjVXZDZnWjZ1eHo5SzdEQnRQMkhWWjl4LVHSAXZBVV95cUxNNDM2bGpqbXV3TlpPWjl0WGx5eW9qVFBlUjBqaTdHQ0N4Y0duRUJkN1BNS0E0aEdLeEt1bDEzWFFTZE1KT19CMUY5Q0EyWkEyb3VEeU5jUmkxbFB5M3Y1V2Q2Z1o2dXh6OUs3REJ0UDJIVlo5eC1R?oc=5)
-
-2026-12-11 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [발리볼코리아닷컴](https://news.google.com/rss/articles/CBMidkFVX3lxTE00MzZsamptdXdOWk9aOXRYbHl5b2pUUGVSMGppN0dDQ3hjR25FQmQ3UE1LQTRoR0t4S3VsMTNYUVNkTUpPX0IxRjlDQTJaQTJvdUR5TmNSaTFsUHkzdjVXZDZnWjZ1eHo5SzdEQnRQMkhWWjl4LVHSAXZBVV95cUxNNDM2bGpqbXV3TlpPWjl0WGx5eW9qVFBlUjBqaTdHQ0N4Y0duRUJkN1BNS0E0aEdLeEt1bDEzWFFTZE1KT19CMUY5Q0EyWkEyb3VEeU5jUmkxbFB5M3Y1V2Q2Z1o2dXh6OUs3REJ0UDJIVlo5eC1R?oc=5)
 
 ---
 

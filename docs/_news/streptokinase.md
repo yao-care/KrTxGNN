@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Streptokinase 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Streptokinase 관련 뉴스
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [심초음파학회, 정맥혈전색전증 미리 예방하세요](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnRvSnJzUUV3Uk5xeVFHSjlLbUtFOExXOUY1WUFTeEl3LVRPSlo2RG9RU1lWNm5CbFZxbGJmMF82TTBnQTRicF92WndDSGJnRGVpd2FSZkN3VG9qN0FPLUZkLXNtSEUzZDNPZ0NQR3dUek1USkNCSjdfSEtSQUhVSWJqSExoQk5pNlJSbWRYTTdEWnpTMUJhMk41RXY4SDlMdW1jdVlHNFNqQzVhWjlSWk5sV0dCLWxqNWd3d0Qzd1plcUNp?oc=5)
+
+2026-12-23 <span class="news-indication-tag">정맥혈전색전증</span>
+
+<span class="news-basis">연결 근거: “정맥혈전색전증” → 기존 적응증</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnRvSnJzUUV3Uk5xeVFHSjlLbUtFOExXOUY1WUFTeEl3LVRPSlo2RG9RU1lWNm5CbFZxbGJmMF82TTBnQTRicF92WndDSGJnRGVpd2FSZkN3VG9qN0FPLUZkLXNtSEUzZDNPZ0NQR3dUek1USkNCSjdfSEtSQUhVSWJqSExoQk5pNlJSbWRYTTdEWnpTMUJhMk41RXY4SDlMdW1jdVlHNFNqQzVhWjlSWk5sV0dCLWxqNWd3d0Qzd1plcUNp?oc=5)
+
+---
 
 ### [심장마비와 뇌졸중 위험을 줄이기 위해 매일 실천할 수 있는 세 가지 작은 변화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxV9IBYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxVw?oc=5)
-
----
-
-### [[오릭스] 육성 선수 모토 켄타가 100만 엔 삭감된 900만 엔에 계약 완료 "불안이 거의 없는 상태로 임하고 있다" 우측 쇄골 하정맥 혈전증으로부터의 완전한 부활을 향해 | 퍼시픽 리그.com | 프로야구](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">혈전증</span> <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “혈전증” → 기존 적응증</span>
-
-출처: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Ramipril 관련 뉴스
@@ -219,6 +219,26 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
+
+---
+
+### [전국 기온 뚝 영하권 추위 ‘혈압’ 비상…고혈압부터 기립성 저혈압까지](https://news.google.com/rss/articles/CBMickFVX3lxTFBtMjVxRGQ0SXJXbk1TSGxLN1paazlIZUlMMkxqMUl6bVlmVjVzZVJwOGlrOE4teEpEN0xxaTZCS1hudHM1bG83X0R5cUtLQXlObkFWcTQyWldZcFNJa091YUszQTlDM29RVGlJWTdCVnEwUdIBdkFVX3lxTFBHSE8wS2FPSW9CVzR3cExxam5vc0lRbkNTUk0xdXpsVEtPVHozUS0xcHBTYzJ1aGVCSHZ0VlRhSFNTT2dfVm9PV09Ua3UxcDFDX1hTX3Y3eTlkMEVwQXdZUGlFX0t2Y3lJbXRoOTRDdFJieVFHMFE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">저혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTFBtMjVxRGQ0SXJXbk1TSGxLN1paazlIZUlMMkxqMUl6bVlmVjVzZVJwOGlrOE4teEpEN0xxaTZCS1hudHM1bG83X0R5cUtLQXlObkFWcTQyWldZcFNJa091YUszQTlDM29RVGlJWTdCVnEwUdIBdkFVX3lxTFBHSE8wS2FPSW9CVzR3cExxam5vc0lRbkNTUk0xdXpsVEtPVHozUS0xcHBTYzJ1aGVCSHZ0VlRhSFNTT2dfVm9PV09Ua3UxcDFDX1hTX3Y3eTlkMEVwQXdZUGlFX0t2Y3lJbXRoOTRDdFJieVFHMFE?oc=5)
+
+---
+
+### [추운 날 찜질방·뜨거운 반신욕… 고혈압·당뇨 환자가 지켜야 할 온도·시간](https://news.google.com/rss/articles/CBMiT0FVX3lxTE12d21UZFN0VHc2eG90WFFMMnNyWURqM2YxVXZBX3RPbEZzV0hfalZWV2FpY21GM0t2U2c4RGNxeWRTV21vVklBbmhPT2ZMbTA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE12d21UZFN0VHc2eG90WFFMMnNyWURqM2YxVXZBX3RPbEZzV0hfalZWV2FpY21GM0t2U2c4RGNxeWRTV21vVklBbmhPT2ZMbTA?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [메디팜스투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vZHdpRVpYQTJSSW9Lam1iOXAwTVFnWlplQUdXSFJtTEYyY3hnaEZ0ZG9MZlVyQndjb3ViY01SQWVSVjJzUjNKS1lQR2VKeUh1WWUxNGp4Vmh3SUZSTGdqQXpTc1JPRlhR?oc=5)
-
----
-
-### [껀터 지역의 고혈압 및 당뇨병 환자는 지역 보건소에서 관리받게 됩니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
----
-
-### [겨울철 가슴 조이고 답답하다면…‘협심증·심근경색’ 응급 신호 주의](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbkotZ1BvakVNZEZIUFIxRUpaanR0Ty1MYk82Q1RWYzR6eGJ6a0xUY05vRExKZnVleVpkdDRIYWVGcXl0UUhlZEpqTWJLQUdNRlZob0o1dS1rOC01dkJPODlSU2U?oc=5)
-
-2026-12-16 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbkotZ1BvakVNZEZIUFIxRUpaanR0Ty1MYk82Q1RWYzR6eGJ6a0xUY05vRExKZnVleVpkdDRIYWVGcXl0UUhlZEpqTWJLQUdNRlZob0o1dS1rOC01dkJPODlSU2U?oc=5)
 
 ---
 

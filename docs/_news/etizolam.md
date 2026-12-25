@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etizolam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/etizolam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Etizolam 관련 뉴스
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[100세 과학] 우울증 환자에 총 추천한 의료 AI, 아첨하다 사람 잡을라](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5)
+
+---
 
 ### [코오롱제약, 전자약 시장 진출…리솔과 우울증 치료기기 국내 판촉 계약](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ELTk3WlJjQTBERWdkaHdLY295RzJDaDcyd2dRSlVydHYtQlpNeTFtLU9kQmVqNWh0OHhtNk1xZUFMLUFJZG8xeGFwS01UdVZqTlA3cnNWX0lHal9KZkV0UHBFMFp0dG9BQzR1TXBmOTd0Qjh1a0xZ?oc=5)
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkLXEwQlo2d3c0TTFPYlJMUVVLT05TNl9FWU5zVUV0OWFzcS1FUHVfZ3RkRHo1Yk5jQVg0dzk5bmw2TDkwTzJnb0wxajBFcERvUHpaZkpzQm1jVkhua1M3eDM1Skc5R19kNjJXQg?oc=5)
-
----
-
-### [[미국 특징주] 제논, 우울증 신약 3상 1차 평가지표 충족...25% 급등](https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eFhFemN6LXhUMTBPUnRMd3ZzQXRJMGFxN3QyOWlET2cyZnNDYmgwYWdlYXpGM1hCdzA1SmtQSkcyZmtwU2cxZ3dmU2RHZzZBQmg4bG5Wdi1hSWdo?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eFhFemN6LXhUMTBPUnRMd3ZzQXRJMGFxN3QyOWlET2cyZnNDYmgwYWdlYXpGM1hCdzA1SmtQSkcyZmtwU2cxZ3dmU2RHZzZBQmg4bG5Wdi1hSWdo?oc=5)
 
 ---
 

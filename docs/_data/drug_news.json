@@ -39,7 +39,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -349,16 +349,16 @@
     {
       "url": "/news/amikacin/",
       "title": "Amikacin 관련 뉴스",
+      "count": 3
+    },
+    {
+      "url": "/news/diffuse-scleroderma/",
+      "title": "전신경화증 (diffuse scleroderma) 관련 뉴스",
       "count": 2
     },
     {
       "url": "/news/mycetoma/",
       "title": "균종 (mycetoma) 관련 뉴스",
-      "count": 1
-    },
-    {
-      "url": "/news/diffuse-scleroderma/",
-      "title": "전신경화증 (diffuse scleroderma) 관련 뉴스",
       "count": 1
     }
   ],
@@ -426,7 +426,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -434,12 +434,17 @@
     {
       "url": "/news/apixaban/",
       "title": "Apixaban 관련 뉴스",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "편두통 (migraine disorder) 관련 뉴스",
       "count": 10
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "정맥혈전색전증 (venous thromboembolism) 관련 뉴스",
+      "count": 1
     }
   ],
   "/drugs/aprepitant/": [
@@ -885,7 +890,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -1097,7 +1102,7 @@
     {
       "url": "/news/camphor/",
       "title": "Camphor 관련 뉴스",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1108,6 +1113,11 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "폐고혈압 (pulmonary hypertension) 관련 뉴스",
       "count": 3
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "레이노 현상 (raynaud disease) 관련 뉴스",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1160,7 +1170,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -1401,16 +1411,16 @@
     {
       "url": "/news/chloramphenicol/",
       "title": "Chloramphenicol 관련 뉴스",
+      "count": 3
+    },
+    {
+      "url": "/news/diffuse-scleroderma/",
+      "title": "전신경화증 (diffuse scleroderma) 관련 뉴스",
       "count": 2
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "결막염 (conjunctivitis) 관련 뉴스",
-      "count": 1
-    },
-    {
-      "url": "/news/diffuse-scleroderma/",
-      "title": "전신경화증 (diffuse scleroderma) 관련 뉴스",
       "count": 1
     }
   ],
@@ -1418,7 +1428,7 @@
     {
       "url": "/news/chlorprothixene/",
       "title": "Chlorprothixene 관련 뉴스",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/anxiety/",
@@ -1429,6 +1439,11 @@
       "url": "/news/schizophrenia/",
       "title": "조현병 (schizophrenia) 관련 뉴스",
       "count": 8
+    },
+    {
+      "url": "/news/psychotic-disorder/",
+      "title": "정신병 (psychotic disorder) 관련 뉴스",
+      "count": 3
     }
   ],
   "/drugs/chlorthalidone/": [
@@ -1508,7 +1523,7 @@
     {
       "url": "/news/cilastatin/",
       "title": "Cilastatin 관련 뉴스",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/sinusitis/",
@@ -1521,13 +1536,13 @@
       "count": 3
     },
     {
-      "url": "/news/mycetoma/",
-      "title": "균종 (mycetoma) 관련 뉴스",
-      "count": 1
-    },
-    {
       "url": "/news/diffuse-scleroderma/",
       "title": "전신경화증 (diffuse scleroderma) 관련 뉴스",
+      "count": 2
+    },
+    {
+      "url": "/news/mycetoma/",
+      "title": "균종 (mycetoma) 관련 뉴스",
       "count": 1
     }
   ],
@@ -1559,12 +1574,12 @@
     {
       "url": "/news/ciprofloxacin/",
       "title": "Ciprofloxacin 관련 뉴스",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diffuse-scleroderma/",
       "title": "전신경화증 (diffuse scleroderma) 관련 뉴스",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cladribine/": [
@@ -2449,7 +2464,7 @@
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "알츠하이머병 (alzheimer disease) 관련 뉴스",
+      "title": "치매 (alzheimer disease) 관련 뉴스",
       "count": 50
     }
   ],
@@ -2461,7 +2476,7 @@
     },
     {
       "url": "/news/heart-disease/",
-      "title": "심장질환 (heart disease) 관련 뉴스",
+      "title": "심장병 (heart disease) 관련 뉴스",
       "count": 50
     },
     {
@@ -2609,7 +2624,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -3339,7 +3354,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -3442,7 +3457,7 @@
     {
       "url": "/news/haloperidol/",
       "title": "Haloperidol 관련 뉴스",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/schizophrenia/",
@@ -3453,6 +3468,11 @@
       "url": "/news/bipolar-disorder/",
       "title": "양극성장애 (bipolar disorder) 관련 뉴스",
       "count": 5
+    },
+    {
+      "url": "/news/psychotic-disorder/",
+      "title": "정신병 (psychotic disorder) 관련 뉴스",
+      "count": 3
     }
   ],
   "/drugs/hemin/": [
@@ -3631,7 +3651,7 @@
     {
       "url": "/news/imipenem/",
       "title": "Imipenem 관련 뉴스",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/sinusitis/",
@@ -3644,13 +3664,13 @@
       "count": 3
     },
     {
-      "url": "/news/mycetoma/",
-      "title": "균종 (mycetoma) 관련 뉴스",
-      "count": 1
-    },
-    {
       "url": "/news/diffuse-scleroderma/",
       "title": "전신경화증 (diffuse scleroderma) 관련 뉴스",
+      "count": 2
+    },
+    {
+      "url": "/news/mycetoma/",
+      "title": "균종 (mycetoma) 관련 뉴스",
       "count": 1
     }
   ],
@@ -3670,12 +3690,17 @@
     {
       "url": "/news/inclisiran/",
       "title": "Inclisiran 관련 뉴스",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "편두통 (migraine disorder) 관련 뉴스",
       "count": 10
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "레이노 현상 (raynaud disease) 관련 뉴스",
+      "count": 1
     },
     {
       "url": "/news/esophageal-disease/",
@@ -4265,7 +4290,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -4610,7 +4635,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -4698,12 +4723,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin 관련 뉴스",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/mycetoma/",
@@ -4970,22 +4995,27 @@
       "url": "/news/myocardial-infarction/",
       "title": "심근경색 (myocardial infarction) 관련 뉴스",
       "count": 50
+    },
+    {
+      "url": "/news/hypotensive-disorder/",
+      "title": "저혈압 (hypotensive disorder) 관련 뉴스",
+      "count": 2
     }
   ],
   "/drugs/norfloxacin/": [
     {
       "url": "/news/norfloxacin/",
       "title": "Norfloxacin 관련 뉴스",
+      "count": 3
+    },
+    {
+      "url": "/news/diffuse-scleroderma/",
+      "title": "전신경화증 (diffuse scleroderma) 관련 뉴스",
       "count": 2
     },
     {
       "url": "/news/mycetoma/",
       "title": "균종 (mycetoma) 관련 뉴스",
-      "count": 1
-    },
-    {
-      "url": "/news/diffuse-scleroderma/",
-      "title": "전신경화증 (diffuse scleroderma) 관련 뉴스",
       "count": 1
     }
   ],
@@ -5097,7 +5127,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -5267,12 +5297,22 @@
     {
       "url": "/news/papaverine/",
       "title": "Papaverine 관련 뉴스",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/epilepsy/",
       "title": "뇌전증 (epilepsy) 관련 뉴스",
       "count": 8
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "정맥혈전색전증 (venous thromboembolism) 관련 뉴스",
+      "count": 1
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "레이노 현상 (raynaud disease) 관련 뉴스",
+      "count": 1
     }
   ],
   "/drugs/pefloxacin/": [
@@ -5329,7 +5369,7 @@
     },
     {
       "url": "/news/heart-disease/",
-      "title": "심장질환 (heart disease) 관련 뉴스",
+      "title": "심장병 (heart disease) 관련 뉴스",
       "count": 50
     }
   ],
@@ -5780,7 +5820,7 @@
     },
     {
       "url": "/news/heart-disease/",
-      "title": "심장질환 (heart disease) 관련 뉴스",
+      "title": "심장병 (heart disease) 관련 뉴스",
       "count": 50
     }
   ],
@@ -5848,7 +5888,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -6042,20 +6082,25 @@
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "알츠하이머병 (alzheimer disease) 관련 뉴스",
+      "title": "치매 (alzheimer disease) 관련 뉴스",
       "count": 50
     },
     {
       "url": "/news/schizophrenia/",
       "title": "조현병 (schizophrenia) 관련 뉴스",
       "count": 8
+    },
+    {
+      "url": "/news/psychotic-disorder/",
+      "title": "정신병 (psychotic disorder) 관련 뉴스",
+      "count": 3
     }
   ],
   "/drugs/rivaroxaban/": [
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban 관련 뉴스",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -6076,6 +6121,11 @@
       "url": "/news/thrombotic-disease/",
       "title": "혈전증 (thrombotic disease) 관련 뉴스",
       "count": 3
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "정맥혈전색전증 (venous thromboembolism) 관련 뉴스",
+      "count": 1
     }
   ],
   "/drugs/rivastigmine/": [
@@ -6086,7 +6136,7 @@
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "알츠하이머병 (alzheimer disease) 관련 뉴스",
+      "title": "치매 (alzheimer disease) 관련 뉴스",
       "count": 50
     },
     {
@@ -6270,7 +6320,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -6394,6 +6444,11 @@
       "url": "/news/thrombotic-disease/",
       "title": "혈전증 (thrombotic disease) 관련 뉴스",
       "count": 3
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "정맥혈전색전증 (venous thromboembolism) 관련 뉴스",
+      "count": 1
     }
   ],
   "/drugs/streptomycin/": [
@@ -6820,7 +6875,7 @@
     },
     {
       "url": "/news/heart-disease/",
-      "title": "심장질환 (heart disease) 관련 뉴스",
+      "title": "심장병 (heart disease) 관련 뉴스",
       "count": 50
     },
     {
@@ -6981,12 +7036,17 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Trihexyphenidyl 관련 뉴스",
-      "count": 20
+      "count": 23
     },
     {
       "url": "/news/parkinson-disease/",
       "title": "파킨슨병 (parkinson disease) 관련 뉴스",
       "count": 16
+    },
+    {
+      "url": "/news/psychotic-disorder/",
+      "title": "정신병 (psychotic disorder) 관련 뉴스",
+      "count": 3
     },
     {
       "url": "/news/myelitis/",
@@ -7174,7 +7234,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -7208,7 +7268,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "title": "혈당 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Camphor 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/camphor/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Camphor 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Camphor 관련 뉴스는 무엇인가요?">
-<strong>Camphor</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Camphor</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (15건)
 
 ### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “폐고혈압” → 예측 적응증 ‘폐고혈압 (pulmonary hypertension)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+---
+
+### [수족냉증인 줄 알았는데…손끝 하얗게 변한다면 ‘레이노 현상’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EYkg2ejdjR0NHdmJoVUZMSUxXdjZtY0J5RElFR1FpaXZDZE9OM2Y1M0tob19qSVRqSkNvVVpVYllPbkpSb1NXNW5TSU9VQjA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">레이노 현상</span>
+
+<span class="news-basis">연결 근거: “레이노 현상” → 예측 적응증 ‘Raynaud disease’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EYkg2ejdjR0NHdmJoVUZMSUxXdjZtY0J5RElFR1FpaXZDZE9OM2Y1M0tob19qSVRqSkNvVVpVYllPbkpSb1NXNW5TSU9VQjA?oc=5)
 
 ---
 

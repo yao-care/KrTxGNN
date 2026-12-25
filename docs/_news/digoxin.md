@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Digoxin 관련 뉴스
@@ -175,6 +175,26 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [YTN](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zZ2VBLVBEbS1zMWNKTE9LcFZFUW0ya1F3dFMwbEMzMERMNk5XanEzTDd0Y3ZVaHZWWUJNVjJRVDNTemNhNEtnamJGWHFRTGNVOG96M0NxYnY2WW9lX3c?oc=5)
+
+---
+
+### [전국 기온 뚝 영하권 추위 ‘혈압’ 비상…고혈압부터 기립성 저혈압까지](https://news.google.com/rss/articles/CBMickFVX3lxTFBtMjVxRGQ0SXJXbk1TSGxLN1paazlIZUlMMkxqMUl6bVlmVjVzZVJwOGlrOE4teEpEN0xxaTZCS1hudHM1bG83X0R5cUtLQXlObkFWcTQyWldZcFNJa091YUszQTlDM29RVGlJWTdCVnEwUdIBdkFVX3lxTFBHSE8wS2FPSW9CVzR3cExxam5vc0lRbkNTUk0xdXpsVEtPVHozUS0xcHBTYzJ1aGVCSHZ0VlRhSFNTT2dfVm9PV09Ua3UxcDFDX1hTX3Y3eTlkMEVwQXdZUGlFX0t2Y3lJbXRoOTRDdFJieVFHMFE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">저혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTFBtMjVxRGQ0SXJXbk1TSGxLN1paazlIZUlMMkxqMUl6bVlmVjVzZVJwOGlrOE4teEpEN0xxaTZCS1hudHM1bG83X0R5cUtLQXlObkFWcTQyWldZcFNJa091YUszQTlDM29RVGlJWTdCVnEwUdIBdkFVX3lxTFBHSE8wS2FPSW9CVzR3cExxam5vc0lRbkNTUk0xdXpsVEtPVHozUS0xcHBTYzJ1aGVCSHZ0VlRhSFNTT2dfVm9PV09Ua3UxcDFDX1hTX3Y3eTlkMEVwQXdZUGlFX0t2Y3lJbXRoOTRDdFJieVFHMFE?oc=5)
+
+---
+
+### [추운 날 찜질방·뜨거운 반신욕… 고혈압·당뇨 환자가 지켜야 할 온도·시간](https://news.google.com/rss/articles/CBMiT0FVX3lxTE12d21UZFN0VHc2eG90WFFMMnNyWURqM2YxVXZBX3RPbEZzV0hfalZWV2FpY21GM0t2U2c4RGNxeWRTV21vVklBbmhPT2ZMbTA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE12d21UZFN0VHc2eG90WFFMMnNyWURqM2YxVXZBX3RPbEZzV0hfalZWV2FpY21GM0t2U2c4RGNxeWRTV21vVklBbmhPT2ZMbTA?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “심장판막질환” → 기존 적응증</span>
 
 출처: [약업닷컴](https://news.google.com/rss/articles/CBMic0FVX3lxTE5sbktYX2M0M21uck1Ud29JSWdtbS1OSkJiV1FxSXRIc3UtcXprS0V1ak05UzE5cFhQZFVhZjM3WjByaFZTRFhNQ3YybHFCdUNxTER3U3BWZDRyZ2FuT3JrbDFYMi1pS2h4SEpMdUFBTU5tR00?oc=5)
-
----
-
-### [심근경색 및 뇌졸중 수일 전 예측: PREDICT-HS, 비포 헬스 인텔리전스의 AI 기술 평가](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWDc3OTMtNHJxX3VyWFQ2U2ZSZmkzUVp2T0YwRS03MXRnNjF0bWRCaVdKMzFDZ0ctcUc3d3VnQ1JoRmM2WkdsUmFnTm5HVnJxUmozWjhGUUdmeGwtaGxxdEtycEhuLXFnUl9RdDM5OUg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [굿모닝베트남미디어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWDc3OTMtNHJxX3VyWFQ2U2ZSZmkzUVp2T0YwRS03MXRnNjF0bWRCaVdKMzFDZ0ctcUc3d3VnQ1JoRmM2WkdsUmFnTm5HVnJxUmozWjhGUUdmeGwtaGxxdEtycEhuLXFnUl9RdDM5OUg?oc=5)
-
----
-
-### [급성 심근경색과 99% 관상동맥 협착으로 위독한 상태였던 95세 여성이 스텐트 삽입술로 목숨을 건졌습니다.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmxLbjc0bVdNZUtWN3JmblNrTDVxTUQ4OTREOElLZnFMYS1uZVJGVHRNN1lxNEdmakJDU0lFbVM4a0NMSFFoc0J2Q0xiaWpJcnFBWE82WEZMMG1IcG16azZwelV2MnI4T1cxWmotSDdqZGw1bFZHY2xoR21Yb1Jhc1lZVjJQZkUtWkpOTHVsMGNHWEZoblpLNHUxSzFiY2UwZXViXzVR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">관상동맥 협착</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmxLbjc0bVdNZUtWN3JmblNrTDVxTUQ4OTREOElLZnFMYS1uZVJGVHRNN1lxNEdmakJDU0lFbVM4a0NMSFFoc0J2Q0xiaWpJcnFBWE82WEZMMG1IcG16azZwelV2MnI4T1cxWmotSDdqZGw1bFZHY2xoR21Yb1Jhc1lZVjJQZkUtWkpOTHVsMGNHWEZoblpLNHUxSzFiY2UwZXViXzVR?oc=5)
 
 ---
 

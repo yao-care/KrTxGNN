@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Papaverine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Papaverine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Papaverine 관련 뉴스는 무엇인가요?">
-<strong>Papaverine</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Papaverine</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-24
 <li>두개내 동맥경화증 (intracranial arteriosclerosis)</li>
 <li>non-inflammatory vasculopathy</li>
 <li>vascular ectasia</li>
-<li>venous thromboembolism</li>
+<li class="indication-matched">venous thromboembolism<span class="indication-tag">📰 정맥혈전색전증</span></li>
 <li>fibrocartilaginous embolism</li>
 <li>vascular insufficiency disorder</li>
 <li>angiodysplasia</li>
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (10건)
+
+### [심초음파학회, 정맥혈전색전증 미리 예방하세요](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnRvSnJzUUV3Uk5xeVFHSjlLbUtFOExXOUY1WUFTeEl3LVRPSlo2RG9RU1lWNm5CbFZxbGJmMF82TTBnQTRicF92WndDSGJnRGVpd2FSZkN3VG9qN0FPLUZkLXNtSEUzZDNPZ0NQR3dUek1USkNCSjdfSEtSQUhVSWJqSExoQk5pNlJSbWRYTTdEWnpTMUJhMk41RXY4SDlMdW1jdVlHNFNqQzVhWjlSWk5sV0dCLWxqNWd3d0Qzd1plcUNp?oc=5)
+
+2026-12-23 <span class="news-indication-tag">정맥혈전색전증</span>
+
+<span class="news-basis">연결 근거: “정맥혈전색전증” → 예측 적응증 ‘venous thromboembolism’ (L5)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnRvSnJzUUV3Uk5xeVFHSjlLbUtFOExXOUY1WUFTeEl3LVRPSlo2RG9RU1lWNm5CbFZxbGJmMF82TTBnQTRicF92WndDSGJnRGVpd2FSZkN3VG9qN0FPLUZkLXNtSEUzZDNPZ0NQR3dUek1USkNCSjdfSEtSQUhVSWJqSExoQk5pNlJSbWRYTTdEWnpTMUJhMk41RXY4SDlMdW1jdVlHNFNqQzVhWjlSWk5sV0dCLWxqNWd3d0Qzd1plcUNp?oc=5)
+
+---
+
+### [수족냉증인 줄 알았는데…손끝 하얗게 변한다면 ‘레이노 현상’](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EYkg2ejdjR0NHdmJoVUZMSUxXdjZtY0J5RElFR1FpaXZDZE9OM2Y1M0tob19qSVRqSkNvVVpVYllPbkpSb1NXNW5TSU9VQjA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">레이노 현상</span>
+
+<span class="news-basis">연결 근거: “레이노 현상” → 예측 적응증 ‘Raynaud disease’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EYkg2ejdjR0NHdmJoVUZMSUxXdjZtY0J5RElFR1FpaXZDZE9OM2Y1M0tob19qSVRqSkNvVVpVYllPbkpSb1NXNW5TSU9VQjA?oc=5)
+
+---
 
 ### [환인제약, 뇌전증치료제 ‘프리렙톨캡슐 50mg’ 출시](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
 

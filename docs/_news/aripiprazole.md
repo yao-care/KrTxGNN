@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Aripiprazole 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/aripiprazole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Aripiprazole 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[100세 과학] 우울증 환자에 총 추천한 의료 AI, 아첨하다 사람 잡을라](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5)
+
+---
 
 ### [코오롱제약, 전자약 시장 진출…리솔과 우울증 치료기기 국내 판촉 계약](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ELTk3WlJjQTBERWdkaHdLY295RzJDaDcyd2dRSlVydHYtQlpNeTFtLU9kQmVqNWh0OHhtNk1xZUFMLUFJZG8xeGFwS01UdVZqTlA3cnNWX0lHal9KZkV0UHBFMFp0dG9BQzR1TXBmOTd0Qjh1a0xZ?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
-
----
-
-### [김경아 "10개월 무직 ♥권재관 바빠지자 더 힘들었다"…산후우울증 속 벚꽃 내던진 사연](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk5EREkycnZXV21Ma0lidHNWUGRGTTdtai0tdEN0dHZVMG8xc3pCMFN6WW5heFNiRmViMVNGbFpXYjdEQVZDb05GU2ttcTdRV0JqeXp3dm5ZcVdYc01uWVowdzFSY0trd1ZLaG1Ndm54QmtVWTA4bkxHTkJJcjBHb3Uzc0g?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk5EREkycnZXV21Ma0lidHNWUGRGTTdtai0tdEN0dHZVMG8xc3pCMFN6WW5heFNiRmViMVNGbFpXYjdEQVZDb05GU2ttcTdRV0JqeXp3dm5ZcVdYc01uWVowdzFSY0trd1ZLaG1Ndm54QmtVWTA4bkxHTkJJcjBHb3Uzc0g?oc=5)
 
 ---
 

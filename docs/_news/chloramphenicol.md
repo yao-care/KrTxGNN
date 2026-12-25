@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Chloramphenicol 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/chloramphenicol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # Chloramphenicol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Chloramphenicol 관련 뉴스는 무엇인가요?">
-<strong>Chloramphenicol</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Chloramphenicol</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/chloramphenicol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [GT801, 전신경화증 치료제로 FDA 희귀의약품 지정 획득](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTHRHcEpNcVZ2aEN0SVhUWDk4WGNMUXFzYkI5MV8yTXNMTVE3cTZMVl9MaUVLT1VLZnRxa3hGZHNVNjY2akNWRkxoc3gzelFXRFJqSkZVakQ1cm5JY2Z4clhSeTZ6WUZLYWR0NnBsVkRFeFhRZzVUMlUxR0pkRGNULXg5UWFuM3k5Z1VaV01sMWNCR1gtQ0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">전신경화증</span>
+
+<span class="news-basis">연결 근거: “전신경화증” → 예측 적응증 ‘전신 피부경화증 (diffuse scleroderma)’ (L5)</span>
+
+출처: [Securities.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTHRHcEpNcVZ2aEN0SVhUWDk4WGNMUXFzYkI5MV8yTXNMTVE3cTZMVl9MaUVLT1VLZnRxa3hGZHNVNjY2akNWRkxoc3gzelFXRFJqSkZVakQ1cm5JY2Z4clhSeTZ6WUZLYWR0NnBsVkRFeFhRZzVUMlUxR0pkRGNULXg5UWFuM3k5Z1VaV01sMWNCR1gtQ0E?oc=5)
+
+---
 
 ### [변기보다 세균 많은 스마트폰 액정… 피부 트러블·결막염 막는 소독법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
 

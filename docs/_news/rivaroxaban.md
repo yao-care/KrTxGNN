@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rivaroxaban 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Rivaroxaban 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Rivaroxaban 관련 뉴스는 무엇인가요?">
-<strong>Rivaroxaban</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Rivaroxaban</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (29건)
 
 ### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
 
@@ -45,6 +45,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+---
+
+### [심초음파학회, 정맥혈전색전증 미리 예방하세요](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnRvSnJzUUV3Uk5xeVFHSjlLbUtFOExXOUY1WUFTeEl3LVRPSlo2RG9RU1lWNm5CbFZxbGJmMF82TTBnQTRicF92WndDSGJnRGVpd2FSZkN3VG9qN0FPLUZkLXNtSEUzZDNPZ0NQR3dUek1USkNCSjdfSEtSQUhVSWJqSExoQk5pNlJSbWRYTTdEWnpTMUJhMk41RXY4SDlMdW1jdVlHNFNqQzVhWjlSWk5sV0dCLWxqNWd3d0Qzd1plcUNp?oc=5)
+
+2026-12-23 <span class="news-indication-tag">정맥혈전색전증</span>
+
+<span class="news-basis">연결 근거: “정맥혈전색전증” → 기존 적응증</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnRvSnJzUUV3Uk5xeVFHSjlLbUtFOExXOUY1WUFTeEl3LVRPSlo2RG9RU1lWNm5CbFZxbGJmMF82TTBnQTRicF92WndDSGJnRGVpd2FSZkN3VG9qN0FPLUZkLXNtSEUzZDNPZ0NQR3dUek1USkNCSjdfSEtSQUhVSWJqSExoQk5pNlJSbWRYTTdEWnpTMUJhMk41RXY4SDlMdW1jdVlHNFNqQzVhWjlSWk5sV0dCLWxqNWd3d0Qzd1plcUNp?oc=5)
 
 ---
 

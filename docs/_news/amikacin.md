@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Amikacin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Amikacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Amikacin 관련 뉴스는 무엇인가요?">
-<strong>Amikacin</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Amikacin</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [GT801, 전신경화증 치료제로 FDA 희귀의약품 지정 획득](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTHRHcEpNcVZ2aEN0SVhUWDk4WGNMUXFzYkI5MV8yTXNMTVE3cTZMVl9MaUVLT1VLZnRxa3hGZHNVNjY2akNWRkxoc3gzelFXRFJqSkZVakQ1cm5JY2Z4clhSeTZ6WUZLYWR0NnBsVkRFeFhRZzVUMlUxR0pkRGNULXg5UWFuM3k5Z1VaV01sMWNCR1gtQ0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">전신경화증</span>
+
+<span class="news-basis">연결 근거: “전신경화증” → 예측 적응증 ‘전신 피부경화증 (diffuse scleroderma)’ (L5)</span>
+
+출처: [Securities.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTHRHcEpNcVZ2aEN0SVhUWDk4WGNMUXFzYkI5MV8yTXNMTVE3cTZMVl9MaUVLT1VLZnRxa3hGZHNVNjY2akNWRkxoc3gzelFXRFJqSkZVakQ1cm5JY2Z4clhSeTZ6WUZLYWR0NnBsVkRFeFhRZzVUMlUxR0pkRGNULXg5UWFuM3k5Z1VaV01sMWNCR1gtQ0E?oc=5)
+
+---
 
 ### [병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
 

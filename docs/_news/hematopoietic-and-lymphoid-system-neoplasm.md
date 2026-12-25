@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 43건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 44건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (43건)
+## 관련 뉴스 (44건)
+
+### [진성, 혈액암 이겨냈는데 성대에 또…이번엔 '물혹'](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NRklobGhYWGRhcjdJbV9zbXZRNDRYSkcyQ1dEN3EzeXk3ZTZYNS1wd2k3ckV1VHVFLTJSVU1USGp3Q1VTVjBHNDFIU1h5RmZZYzJJcGd3YjF2dw?oc=5)
+
+2026-12-21
+
+출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NRklobGhYWGRhcjdJbV9zbXZRNDRYSkcyQ1dEN3EzeXk3ZTZYNS1wd2k3ckV1VHVFLTJSVU1USGp3Q1VTVjBHNDFIU1h5RmZZYzJJcGd3YjF2dw?oc=5)
+
+---
 
 ### [혈액암 환자들이 질병을 발견하는 데 도움이 된 증상에 대해 이야기합니다.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS21KSW9EVmQxakM0RjBXY25hQ1VmdnJNSnpwQ3NhYmt1Q1RWSXdhQXVjZ3BFR2VLYmZ6NlNMSGlZdVFlenZDQ2RHUjdvcmhOOWh6cUFISnp2WkVwU0x6YmdpRzBJRTQwbzJ1Q1pKbEoxeUVZcXJzc2pYaGZRSlo3aWxaXzRSdHhtc1NhRlV0QUdkV1E?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Trihexyphenidyl 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Trihexyphenidyl 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 관련 뉴스는 무엇인가요?">
-<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (23건)
+
+### [[유머] 종합 정신병 치료제](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wWGlRSEh4NVpQVTNzVXBYcHRRR1ZQeVVTV2VEU2tHTHdHeXVJX24yc2dMRk82YUZBYXBOXzVOY1RKRFV6TTVmaDhfZ3NRcG9ZSkhmNFZwSDg0SlBaQU04?oc=5)
+
+2026-12-24 <span class="news-indication-tag">정신병</span>
+
+<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
+
+출처: [인벤](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wWGlRSEh4NVpQVTNzVXBYcHRRR1ZQeVVTV2VEU2tHTHdHeXVJX24yc2dMRk82YUZBYXBOXzVOY1RKRFV6TTVmaDhfZ3NRcG9ZSkhmNFZwSDg0SlBaQU04?oc=5)
+
+---
+
+### [알쯔하이머 정신병증 치료제 FDA ‘패스트 트랙’](https://news.google.com/rss/articles/CBMingFBVV95cUxNaWRPd3QxemJPekk4Z2txMlJPWl9YWEpTcXp5TlpVNWRtdngtbmMyZnB4Wmc2T0dIQUJLVzRnWlFibkgzSHlBTGdRME10Wmt0TkxvaXY0WGhqVUt6QXNQai1qaWlBbUJrNWEzV2VhVC1RSGc4dzFTSktuQUxrckd1QlYwempuOVM5b1lucUdIMDlnR1hDWi1VZUV6MjM4dw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">정신병</span>
+
+<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMingFBVV95cUxNaWRPd3QxemJPekk4Z2txMlJPWl9YWEpTcXp5TlpVNWRtdngtbmMyZnB4Wmc2T0dIQUJLVzRnWlFibkgzSHlBTGdRME10Wmt0TkxvaXY0WGhqVUt6QXNQai1qaWlBbUJrNWEzV2VhVC1RSGc4dzFTSktuQUxrckd1QlYwempuOVM5b1lucUdIMDlnR1hDWi1VZUV6MjM4dw?oc=5)
+
+---
+
+### [대학생들 멱살 잡는 ’386‘이라는 정신병 / 김유나 학부모, 김문희 학부모 [정치하는 엄마들]](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Val9xR1MydTBfdXNzVTFzeHU5T1MxLVdGZWFlczZrUzdsQUtGNFJVQVVLamNLazFvM0E4YTVpNWxmek9KV0xicnY1UjRwTmstV1ZQWTJ6WnMtVjVPLWtONkROMDk3a1k1ZXlJ0gFvQVVfeXFMTW5iNnNGZVR5Mjl1aDFaUjdxNFJacWphdXF6UlJSWHdoeGtlZWlRamQyM0lwd3F2ZmlOZzJ1SGZwTVVLUzk1dTFIT3pfY0Zac25OQWNvOU4yVS1SdVY0eFZrelA1S1JuV1ZrS0tTUG80?oc=5)
+
+2026-12-24 <span class="news-indication-tag">정신병</span>
+
+<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
+
+출처: [펜앤마이크](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Val9xR1MydTBfdXNzVTFzeHU5T1MxLVdGZWFlczZrUzdsQUtGNFJVQVVLamNLazFvM0E4YTVpNWxmek9KV0xicnY1UjRwTmstV1ZQWTJ6WnMtVjVPLWtONkROMDk3a1k1ZXlJ0gFvQVVfeXFMTW5iNnNGZVR5Mjl1aDFaUjdxNFJacWphdXF6UlJSWHdoeGtlZWlRamQyM0lwd3F2ZmlOZzJ1SGZwTVVLUzk1dTFIT3pfY0Zac25OQWNvOU4yVS1SdVY0eFZrelA1S1JuV1ZrS0tTUG80?oc=5)
+
+---
 
 ### [들쭉날쭉한 잠, 파킨슨병 위험 81% 높였다… 6만 5,552명 7.8년 추적 결과](https://news.google.com/rss/articles/CBMiT0FVX3lxTE54cFpZTS1nRG5ZWF85R3lORW5WaVZYNy1oWmNDVmkxeFBFdDZUOUdpVVVFM0VwdzhYMTZaNGxQbWttMmtudDlKUTVwYU81THM?oc=5)
 
