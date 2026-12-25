@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Gemfibrozil 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/gemfibrozil/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Gemfibrozil 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Gemfibrozil 관련 뉴스는 무엇인가요?">
-<strong>Gemfibrozil</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Gemfibrozil</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (20건)
+
+### [HIV 감염 환자들을 조용히 지원하고 있습니다.](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZTU9lNElkU1dvUXF1b3Y0TzNVU1dsd204SC1hZ0NpOFc5cVpPbjdXYTUzR0pWNm1lRkRTM09hVXdQRWx6Q09fck9tSFZhdnUweGdFX2dQUU5aaVRDN09VaElNQ3R1aURoX1MyYVRsTWxBSEwtLUhn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L3)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZTU9lNElkU1dvUXF1b3Y0TzNVU1dsd204SC1hZ0NpOFc5cVpPbjdXYTUzR0pWNm1lRkRTM09hVXdQRWx6Q09fck9tSFZhdnUweGdFX2dQUU5aaVRDN09VaElNQ3R1aURoX1MyYVRsTWxBSEwtLUhn?oc=5)
+
+---
 
 ### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
 

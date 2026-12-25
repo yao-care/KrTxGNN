@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lorazepam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/lorazepam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Lorazepam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Lorazepam 관련 뉴스는 무엇인가요?">
-<strong>Lorazepam</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Lorazepam</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,117 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/lorazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (28건)
+
+### ["혹시 나쁜 일이 생기면 어쩌지?"… 불안 키우는 습관 5가지](https://news.google.com/rss/articles/CBMiakFVX3lxTFBxY2RPWHFqWDQwZmNmUE9YbXhXbUswNm1YTjZfZUx4VFlCbTJ4dU1GbWlaclNXY1FPOHlQbmVtSTk4MTVOUVV5OWcwZGpUbWtFSnR5TDVNV2lBT3VHYnBTLVlXa1ZxTUlXN1E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBxY2RPWHFqWDQwZmNmUE9YbXhXbUswNm1YTjZfZUx4VFlCbTJ4dU1GbWlaclNXY1FPOHlQbmVtSTk4MTVOUVV5OWcwZGpUbWtFSnR5TDVNV2lBT3VHYnBTLVlXa1ZxTUlXN1E?oc=5)
+
+---
+
+### [불안이 일상을 흔들면 불안장애 의심…치료와 정확한 진단 중요](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9QZElYSHU2THRZWWl3VGtYOV9QYnFNcUwyRGd6MjZWUmRzcGN5eFZndU1YMzBremlkRlVGUng2aEF2dXZHMHZNLWdlZlpIZTVfVFZZSTRQWFoxd19GSGFyZEdYRFRSSXdMNHU5M3pESVRRT09iS3g0cW54a3VXQg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9QZElYSHU2THRZWWl3VGtYOV9QYnFNcUwyRGd6MjZWUmRzcGN5eFZndU1YMzBremlkRlVGUng2aEF2dXZHMHZNLWdlZlpIZTVfVFZZSTRQWFoxd19GSGFyZEdYRFRSSXdMNHU5M3pESVRRT09iS3g0cW54a3VXQg?oc=5)
+
+---
+
+### [[경제와 세상] 미래의 불안이 오늘을 힘들게 한다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YMzVNRXVQYTV1WXVaZGJsNmE0X3c1aFQ4LXZzelc0NWsxYlJfSnRKRnplczMyUUgySFBaaThfeFVSOGFVY3JxUXB6VXpjRHNPRmF2VGwtZlNOTmk3QzJvTU9SWU82Ungya3BZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [영남일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YMzVNRXVQYTV1WXVaZGJsNmE0X3c1aFQ4LXZzelc0NWsxYlJfSnRKRnplczMyUUgySFBaaThfeFVSOGFVY3JxUXB6VXpjRHNPRmF2VGwtZlNOTmk3QzJvTU9SWU82Ungya3BZ?oc=5)
+
+---
+
+### [설탕, 그 불편한 동거에 대하여…](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUy0yYUw4V2t4MHh1N1ZYbWtxTTFnbFkzQnlKSWNuRmYwQ2xBNjRfVGU3ckRxczI3eFd4d1BTZkdJSDVBR2hxcGltZ0NKak4xR3czQWVsVzdIWmh3cEN2TndiX3BaMEZvTk5jZVhQQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [독서신문](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUy0yYUw4V2t4MHh1N1ZYbWtxTTFnbFkzQnlKSWNuRmYwQ2xBNjRfVGU3ckRxczI3eFd4d1BTZkdJSDVBR2hxcGltZ0NKak4xR3czQWVsVzdIWmh3cEN2TndiX3BaMEZvTk5jZVhQQQ?oc=5)
+
+---
+
+### [[2027정시] '역대급 불안 보험심리' 이공특 경쟁률 얼마나 오르나.. '마지막 정시에 경쟁률 깜깜이까지'](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xa3ZUQU1HWGRPRnhXemVoR1ZlY2ZVYVplc1I2dFA3V1VnTnBXbVZjWHJ0aGZTMERpbmIxMC0tM3RMUTFOdWg2M1JQNEVPaWRiRFd0T21HcjlPeXFQa3V4RzJ3cFBKRXVRWWY3SA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [베리타스알파](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xa3ZUQU1HWGRPRnhXemVoR1ZlY2ZVYVplc1I2dFA3V1VnTnBXbVZjWHJ0aGZTMERpbmIxMC0tM3RMUTFOdWg2M1JQNEVPaWRiRFd0T21HcjlPeXFQa3V4RzJ3cFBKRXVRWWY3SA?oc=5)
+
+---
+
+### [중독·불안 치료제 개발 새 단서…뇌 수용체 작동 원리 원자 수준서 규명](https://news.google.com/rss/articles/CBMibEFVX3lxTE8temFRanJ1bnZ2d205eHlkaFlaYTZ1NVBNNjhubmJ4ZHlJLXdZNW1fVWlKN2VKdjBtalcxU2tFZWN0Z29RcUpyLVVURUlhODhNaUZ2eFNOZDZKSUhHRi1zc0JPbDVTV3JhLW92eQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE8temFRanJ1bnZ2d205eHlkaFlaYTZ1NVBNNjhubmJ4ZHlJLXdZNW1fVWlKN2VKdjBtalcxU2tFZWN0Z29RcUpyLVVURUlhODhNaUZ2eFNOZDZKSUhHRi1zc0JPbDVTV3JhLW92eQ?oc=5)
+
+---
+
+### [내년 LNG 공급 늘어도 아시아·유럽 확보 경쟁에 수급 불안 지속](https://news.google.com/rss/articles/CBMibEFVX3lxTFA0eEtaQzZvdFRuQTE0MFByMEd5a2otTTROekw3TzJTU1V4QTZtNzIxY0lPbXhrbm41SkY1VXlqS2N2YmFMUzg0cmFlM0puR1NobEtLTTN1cXh0dXU0Qm1MQV9sc2Q0Mm02OU9wb9IBcEFVX3lxTE1RTGxDbThxR0F5TllKV2o4WXFEZkVucEtNT2kxT05IaENBQkYyZEdnWVFnSDNsZmRLWVBENW4zcFpNaEZJQ1FIZVN4Y2FfMlhOMko0RWliOWgzRDNaNVFubjV1UjJxMzZQX1YyZ0VCZGo?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [에너지플랫폼뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTFA0eEtaQzZvdFRuQTE0MFByMEd5a2otTTROekw3TzJTU1V4QTZtNzIxY0lPbXhrbm41SkY1VXlqS2N2YmFMUzg0cmFlM0puR1NobEtLTTN1cXh0dXU0Qm1MQV9sc2Q0Mm02OU9wb9IBcEFVX3lxTE1RTGxDbThxR0F5TllKV2o4WXFEZkVucEtNT2kxT05IaENBQkYyZEdnWVFnSDNsZmRLWVBENW4zcFpNaEZJQ1FIZVN4Y2FfMlhOMko0RWliOWgzRDNaNVFubjV1UjJxMzZQX1YyZ0VCZGo?oc=5)
+
+---
+
+### [서천 한밤 3.6 지진… 불안에 떤 시민들, 긴긴 동지밤 ‘반토막’](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56cEE3TlBIRDdKOEs2SlJNY1dwSDdKWWR1cDVfM2hIZFlia0Rja2dPYnY3OFVsQTFRb0RLNy1PVTR0RGV2dlBYU1d6cWRyeUxEbXhvamtBdDFhUFlu?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [한국안전뉴스](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56cEE3TlBIRDdKOEs2SlJNY1dwSDdKWWR1cDVfM2hIZFlia0Rja2dPYnY3OFVsQTFRb0RLNy1PVTR0RGV2dlBYU1d6cWRyeUxEbXhvamtBdDFhUFlu?oc=5)
+
+---
+
+### [[2026 10대 뉴스 ②] 불안·혼란 키운 농지조사, 특별조치법으로 수습 나서](https://news.google.com/rss/articles/CBMibEFVX3lxTE9wcHlPdEtuVmRiVy14YVlPcGdodkIyM09WQUlMenkxQ2RESDRNbHAzM0VWZVhNY3BBTDd4NTVjckxQcXlnM2VlUUU4bVR3dkxEYkk0aXpWYWplSVduNmxlVVZ4bWV4TjhxNXhNZQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [한국농어민신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9wcHlPdEtuVmRiVy14YVlPcGdodkIyM09WQUlMenkxQ2RESDRNbHAzM0VWZVhNY3BBTDd4NTVjckxQcXlnM2VlUUU4bVR3dkxEYkk0aXpWYWplSVduNmxlVVZ4bWV4TjhxNXhNZQ?oc=5)
+
+---
+
+### [평당 1억 '반포124'…4인 만점도 불안? - SBS Biz](https://news.google.com/rss/articles/CBMiU0FVX3lxTE13RFo2VVpHdTRzTV95RURxRy1tZmhWNUhNWk9vXzdGS1BhOGF0ZlVhQjl4LTNTaU9qVi15WjcyOGlvd1NEbXhCaEJiOTlLYW11QjBB0gFYQVVfeXFMUGRRcHJycldIUy1kanNiS3Y1ZlFXOWlVUWNPQkZjdEVXckt6TEdEZTdhaGplX0Nqb3k2YVRRMVNKNGtnc1hjOEptUXZRaTBsQ0VQdXlqX3V1Uw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [SBS Biz](https://news.google.com/rss/articles/CBMiU0FVX3lxTE13RFo2VVpHdTRzTV95RURxRy1tZmhWNUhNWk9vXzdGS1BhOGF0ZlVhQjl4LTNTaU9qVi15WjcyOGlvd1NEbXhCaEJiOTlLYW11QjBB0gFYQVVfeXFMUGRRcHJycldIUy1kanNiS3Y1ZlFXOWlVUWNPQkZjdEVXckt6TEdEZTdhaGplX0Nqb3k2YVRRMVNKNGtnc1hjOEptUXZRaTBsQ0VQdXlqX3V1Uw?oc=5)
+
+---
+
+### [“지금은 만족, 20년 뒤는 불안”…대한민국 의료의 미래에 경고등](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFJReU9fdVVVQWplTmJzU0c0a1gzMGF0SFBKY25fTHE5NFRoV1ZKLXNMMkN4endsTW5JejJ4dGEyRW5seV9fUV9SNDVaQXV6UEVURTRMd3djUkExaGdsWnRZUU5VOUJZeXViTmdXMDJMVHZHVERfY0JiVG5JWWFhdA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFJReU9fdVVVQWplTmJzU0c0a1gzMGF0SFBKY25fTHE5NFRoV1ZKLXNMMkN4endsTW5JejJ4dGEyRW5seV9fUV9SNDVaQXV6UEVURTRMd3djUkExaGdsWnRZUU5VOUJZeXViTmdXMDJMVHZHVERfY0JiVG5JWWFhdA?oc=5)
+
+---
 
 ### [CT는 검사 건수의 3.8%지만 피폭선량은 67.1%…의료방사선 검사, 불안보다 상담이 먼저](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
 

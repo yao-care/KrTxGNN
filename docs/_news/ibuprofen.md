@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Ibuprofen 관련 뉴스
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+---
 
 ### [송년회 잦은 연말, 호흡기 감염 피하려면?… “콧속 방어력 높여야”](https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQS1zRmJRaU9vQVVOOXNnVU0yc0c1SkkxWE8wVUlvN21zZFk1Q3A1Vm10YmZpR2hGcVhpNnE2MUVlcUd2ZDVwaWZOaXhyRDRWMFdfXzlmVEdLTkNjTUozVWVnb2dxVEhfMlE?oc=5)
 
@@ -118,6 +128,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [메디팜스투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTlRINjZORy1FcHVUNkZtbXltajlpS2ZXbW1zVWJXYlFBLVRsTGtnNENBU0tjcUhVdmxjeDhEdkV5LXlpaFBjVnRQeFR0UW9wOGNKR2o3VDNPRXo0NFpMcHZjR2NWbk1n?oc=5)
+
+---
+
+### [겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의심해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVRubjhscGFpYS1WVWZEdWpQNm1KcS1WZ3ExdnBYZWZvcXRjNFlvN1Zpcm85c1NVbGJUNnplclJUM0VDbTAwcUpwb1VrM1BHSDVOTF9Xa0xaaWtMOElpbkZsZmpxemJldU5DTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">비염</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVRubjhscGFpYS1WVWZEdWpQNm1KcS1WZ3ExdnBYZWZvcXRjNFlvN1Zpcm85c1NVbGJUNnplclJUM0VDbTAwcUpwb1VrM1BHSDVOTF9Xa0xaaWtMOElpbkZsZmpxemJldU5DTg?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
-
----
-
-### [연골세포의 단백질 분해 기능 되살리자 생쥐 골관절염 진행 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Qc1RfSFZxY2VPQnVfRjdIU002TEF4ejJWbmotMzlfS3hDTnJTcHFOaWREUjhtUFlqcHdmTGlrVnZBalY4NUlUd215OWxzRVFjZXBZaEwwN0Q5SDkwZktmN3pPVUw5Rkp0NUw1Yg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">골관절염</span>
-
-<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Qc1RfSFZxY2VPQnVfRjdIU002TEF4ejJWbmotMzlfS3hDTnJTcHFOaWREUjhtUFlqcHdmTGlrVnZBalY4NUlUd215OWxzRVFjZXBZaEwwN0Q5SDkwZktmN3pPVUw5Rkp0NUw1Yg?oc=5)
-
----
-
-### [무릎골관절염 줄기세포 임상연구 점검..."안전성·유효성 검증"](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZV0F5SDNlVTlKVU0xck9FeWxEUHp1RXU5OFVyUmdneW1DTGc5N0YtbDYtMHg4c3o2cURKaHBrNTZyNlNoLVNMRXRHd2oybEpzM1E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">골관절염</span>
-
-<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
-
-출처: [뉴스1](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZV0F5SDNlVTlKVU0xck9FeWxEUHp1RXU5OFVyUmdneW1DTGc5N0YtbDYtMHg4c3o2cURKaHBrNTZyNlNoLVNMRXRHd2oybEpzM1E?oc=5)
 
 ---
 

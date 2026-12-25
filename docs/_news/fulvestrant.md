@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fulvestrant 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Fulvestrant 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [HIV 감염 환자들을 조용히 지원하고 있습니다.](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZTU9lNElkU1dvUXF1b3Y0TzNVU1dsd204SC1hZ0NpOFc5cVpPbjdXYTUzR0pWNm1lRkRTM09hVXdQRWx6Q09fck9tSFZhdnUweGdFX2dQUU5aaVRDN09VaElNQ3R1aURoX1MyYVRsTWxBSEwtLUhn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZTU9lNElkU1dvUXF1b3Y0TzNVU1dsd204SC1hZ0NpOFc5cVpPbjdXYTUzR0pWNm1lRkRTM09hVXdQRWx6Q09fck9tSFZhdnUweGdFX2dQUU5aaVRDN09VaElNQ3R1aURoX1MyYVRsTWxBSEwtLUhn?oc=5)
+
+---
 
 ### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [뉴스H](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycFZPTHF0SzZHU1FZSjVfdmF5SDRYNUtFMXJOdEljbzZWQ3owaGtNRVJwcGM5eFNPZGtRbFp0eFhjN3ExVjdHMjQwS3FTelk0OXlvWDZLRldROFZJVUtuN012SHJKVWRJV3c?oc=5)
-
----
-
-### ['후천성면역결핍증 예방법→HIV 감염·관리 및 지원법' 변경 추진](https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGlvS0xJVzZLVURvYU9tOUFLVHRfZGh5YktKemM1NUVzSktsLTR5OXpmT1NCa1dVaFZhSkppanpibV9uTGZxUmlpNTBRRlhaN0NiSzNRNDNyZDNHek5yemRRcXVsSld0b1Roek1wa1NxUdIBdkFVX3lxTE1CUk9yenUzRHNqNlZLSWp0a2QzRk9kVUg3V3hIMzhkZzkzaHZkaWhWQ2puWjVhVnp1R2ppSUlZQ1BjOUc3WUswRkxXdnJwNFRJdG5hbkpDTTduRnVzS1A1VGVNWU1lcUktSkJTaWlSWjloTzRwRWc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">후천성면역결핍증</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGlvS0xJVzZLVURvYU9tOUFLVHRfZGh5YktKemM1NUVzSktsLTR5OXpmT1NCa1dVaFZhSkppanpibV9uTGZxUmlpNTBRRlhaN0NiSzNRNDNyZDNHek5yemRRcXVsSld0b1Roek1wa1NxUdIBdkFVX3lxTE1CUk9yenUzRHNqNlZLSWp0a2QzRk9kVUg3V3hIMzhkZzkzaHZkaWhWQ2puWjVhVnp1R2ppSUlZQ1BjOUc3WUswRkxXdnJwNFRJdG5hbkpDTTduRnVzS1A1VGVNWU1lcUktSkJTaWlSWjloTzRwRWc?oc=5)
 
 ---
 

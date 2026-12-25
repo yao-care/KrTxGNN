@@ -35,6 +35,16 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
+
+---
+
 ### [뱃살만 신경 썼는데…나이 들면서 `이것` 줄면 치매 위험 42% ↑ [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fWTY0R1JsNWwtbUNjYWV0a0djUkhZSm42VUVyR1N5OVMyaGFkeGJHTThwZHF3Y3VVeC1HVTlXd0EzSlBlTHJxd284TnU0MjhmRzJEaWstYXFiSEVVUWY2UzVR?oc=5)
 
 2026-12-25 <span class="news-indication-tag">치매</span>
@@ -42,6 +52,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fWTY0R1JsNWwtbUNjYWV0a0djUkhZSm42VUVyR1N5OVMyaGFkeGJHTThwZHF3Y3VVeC1HVTlXd0EzSlBlTHJxd284TnU0MjhmRzJEaWstYXFiSEVVUWY2UzVR?oc=5)
+
+---
+
+### [식물성보다 해양성 오메가3… 24만 8,316명 14년 추적서 치매 위험 갈렸다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lQzE1SFhMQmFxRlZFY3JveF9GN195OU9oZFlqRGZ5X0c2TExGVkFpQVpWY0lwWFF5cFNFb1BleXN2b2ptdTdZbU1ucllFb0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lQzE1SFhMQmFxRlZFY3JveF9GN195OU9oZFlqRGZ5X0c2TExGVkFpQVpWY0lwWFF5cFNFb1BleXN2b2ptdTdZbU1ucllFb0E?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXVSMGF5bGNZU0MzbTZ4SktuNlZ4VlRUYjNnMmpqRlBVcmtreXZLNmc0LV9FTlNBNWdUUW51VDR4dlJxeTJPbDc2VFNuTXdSZ1dnR0l1NFlBbU1FbVMybFdkVjhxa3hWUGV6b2JLZVFxZw?oc=5)
-
----
-
-### [27만 명 혈액 분석…치매 발병 위험 예측 새로운 단서 발견](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYUNIeUJsZXdJYk5BOU5vc09GYW56U09FV3VXYmtPV3ppbnhkVlJhS0JWX2lFVGsxTjlJTU9YcnQxTlc2NVlNa0xTcFBkSVUyVHlUSkNqRTBaV2Z0UE9WdjUxVXlHelk?oc=5)
-
----
-
-### [[유명인의 치매] ⑱ 알츠하이머병 진단 후 151회 무대에 선 가수, 글렌 캠벨이 남긴 유산](https://news.google.com/rss/articles/CBMickFVX3lxTE5YMHZ1QWY4em1yNVV6NmZsd242U0ZMWGI0elJvSXA4bTZDZEViT3VyQ0NxalRfcjBpbWtWMkNxdDkzZ2tWZ1JXR0NqYXdhbVNzSHlleFVlTGpUSjZqMzlqTmJ0Mkx3dW9uZGh3czZTZUdxdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5YMHZ1QWY4em1yNVV6NmZsd242U0ZMWGI0elJvSXA4bTZDZEViT3VyQ0NxalRfcjBpbWtWMkNxdDkzZ2tWZ1JXR0NqYXdhbVNzSHlleFVlTGpUSjZqMzlqTmJ0Mkx3dW9uZGh3czZTZUdxdw?oc=5)
 
 ---
 

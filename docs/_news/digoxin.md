@@ -38,6 +38,16 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+---
+
 ### [“혈당·혈압만 잘 관리하면 될까?”… 만성질환자가 놓치기 쉬운 예방접종](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
-
----
-
-### [[기고]추워질수록 심장 부담 커진다… 심장판막질환, 수술 필요한 시기 놓치지 말아야](https://news.google.com/rss/articles/CBMic0FVX3lxTE5sbktYX2M0M21uck1Ud29JSWdtbS1OSkJiV1FxSXRIc3UtcXprS0V1ak05UzE5cFhQZFVhZjM3WjByaFZTRFhNQ3YybHFCdUNxTER3U3BWZDRyZ2FuT3JrbDFYMi1pS2h4SEpMdUFBTU5tR00?oc=5)
-
-2026-12-16 <span class="news-indication-tag">심장판막질환</span>
-
-<span class="news-basis">연결 근거: “심장판막질환” → 기존 적응증</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMic0FVX3lxTE5sbktYX2M0M21uck1Ud29JSWdtbS1OSkJiV1FxSXRIc3UtcXprS0V1ak05UzE5cFhQZFVhZjM3WjByaFZTRFhNQ3YybHFCdUNxTER3U3BWZDRyZ2FuT3JrbDFYMi1pS2h4SEpMdUFBTU5tR00?oc=5)
 
 ---
 

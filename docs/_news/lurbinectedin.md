@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lurbinectedin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Lurbinectedin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Lurbinectedin 관련 뉴스는 무엇인가요?">
-<strong>Lurbinectedin</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Lurbinectedin</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (41건)
+## 관련 뉴스 (45건)
+
+### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
+
+---
+
+### [HIV 감염 환자들을 조용히 지원하고 있습니다.](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZTU9lNElkU1dvUXF1b3Y0TzNVU1dsd204SC1hZ0NpOFc5cVpPbjdXYTUzR0pWNm1lRkRTM09hVXdQRWx6Q09fck9tSFZhdnUweGdFX2dQUU5aaVRDN09VaElNQ3R1aURoX1MyYVRsTWxBSEwtLUhn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZTU9lNElkU1dvUXF1b3Y0TzNVU1dsd204SC1hZ0NpOFc5cVpPbjdXYTUzR0pWNm1lRkRTM09hVXdQRWx6Q09fck9tSFZhdnUweGdFX2dQUU5aaVRDN09VaElNQ3R1aURoX1MyYVRsTWxBSEwtLUhn?oc=5)
+
+---
 
 ### [알츠하이머병·루게릭병·전두측두엽치매, 공통 원인 단백질 찾았다](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
 
@@ -94,16 +114,6 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [임핀지, 소세포폐암 급여 확대 첫 관문 통과…플루빅토·다잘렉스 고배](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">소세포폐암</span>
-
-<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5)
-
----
-
 ### [임핀지 소세포폐암 급여 확대 청신호, 플루빅토는 고배](https://news.google.com/rss/articles/CBMibEFVX3lxTE1TTFh2ajhDQV81VmFXRDVyaHBuLW1XSTA0amN2Q3Vic3RvS19NeFBIY1NEQW5PWFRCUldaVlZPVXVNcDNpb2NRTVpGcUxRZzdpQngtYmpJMUMxaVRyRHNTX0FkSW5UNVFNVHhTOdIBb0FVX3lxTE9ZcEZFVnEwMlE5WGN2bnFUYTU5TmhUemZJTXFreGRNVTFKVXI5M0U2N1dHSVJkazFzMkNBeFNJeDRiSmtXeDFUb1hVNEpENFA3b3g5TjFzRm9pLWJsWUtMY0FRMUpJbGRhYkszQXlUZw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">소세포폐암</span>
@@ -141,6 +151,36 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
 
 출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GVHA5UWpJZFlXS2V2eVM1c1oyYUluNE8yc3EzOGFWYUdRYVViZVJoNVhJNkRrUmU0R3FHUHhreUdtdGYtdlktbXhzZ2lfTy1fMjlZNXpzd0h2RGJ6ZlM3a2h1dnY?oc=5)
+
+---
+
+### [임핀지, 소세포폐암 급여 확대 첫 관문 통과…플루빅토·다잘렉스 고배](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5) · [메디팜스투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE43QUV1aldTd2xBOU45UFV1a1AtZ3MxMmFOc2MzdU5PQ1dwQTZEdTJEaEpoaHRmWjRmZkRYNGZkTjF2SHdCOHNOVlM2QXNCbk9vcmIxSWloVDJPelEzWHMyZGlzTGgydGxN?oc=5)
+
+---
+
+### [‘임핀지’ 제한 병기 소세포폐암 급여 확대 첫 관문 통과 … ‘플루빅토’ 신규 등재 불발](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PbDhjLVE3MkJiRS1PNzA5Rmp6VTQ1UW81UVZaZ3RwZTRqbDc4MTB0NHNXVnRScnNJajJrRzhRS3RrS0RubUNQNTYzM3NKS2IwM0pLQVFR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [헬스오](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PbDhjLVE3MkJiRS1PNzA5Rmp6VTQ1UW81UVZaZ3RwZTRqbDc4MTB0NHNXVnRScnNJajJrRzhRS3RrS0RubUNQNTYzM3NKS2IwM0pLQVFR?oc=5)
+
+---
+
+### [소세포폐암 생존기간 22.5개월 연장한 ‘임핀지’…급여 확대 첫 관문 통과](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lampLXzl4UXNQWXM5Vk9wNlVZTEhUWmpEbnA4TS1EaWNFdVRrLUxMLVhib05MNDZZNTVLOTJ5WFpBMDVOMk0xWXBPckZMUTRHRjJPQUtfaUNWSTlEdWpJb0NVMkIwRkk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lampLXzl4UXNQWXM5Vk9wNlVZTEhUWmpEbnA4TS1EaWNFdVRrLUxMLVhib05MNDZZNTVLOTJ5WFpBMDVOMk0xWXBPckZMUTRHRjJPQUtfaUNWSTlEdWpJb0NVMkIwRkk?oc=5)
 
 ---
 

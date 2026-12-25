@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetylcysteine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Acetylcysteine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Acetylcysteine 관련 뉴스는 무엇인가요?">
-<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetylcysteine</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (42건)
+## 관련 뉴스 (44건)
+
+### [일산백병원 최익수 교수 “축농증 수술 후에도 꾸준한 관리 중요”](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nd1BaVFM1ZVljd3FxeVU4SlROTFB6alJ5eW9BWm5FMmRzZERQdmdTdDY4NndDVFZVVHZ5cXpybnNPUmZBdW40dmswdlpyVkVBSExDM0hyanBrOHZVRVRXd3JONGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nd1BaVFM1ZVljd3FxeVU4SlROTFB6alJ5eW9BWm5FMmRzZERQdmdTdDY4NndDVFZVVHZ5cXpybnNPUmZBdW40dmswdlpyVkVBSExDM0hyanBrOHZVRVRXd3JONGc?oc=5)
+
+---
+
+### [[건강정보] ‘축농증’ 완치 좌우하는 두 가지 조건](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTDk5VlVlVDZXMVNONE42d3NNZjlwd1h2ZjdhUHFzSWxDdy1mOHZIQ3BVbUNna0hyTy1aeWJEYlFKZFJFV2ZpZmR0YjJiMlhLcF9jaDVMemIxZWNXNXVZZzM1V3dmeFBvZXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">축농증</span>
+
+<span class="news-basis">연결 근거: “축농증” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTDk5VlVlVDZXMVNONE42d3NNZjlwd1h2ZjdhUHFzSWxDdy1mOHZIQ3BVbUNna0hyTy1aeWJEYlFKZFJFV2ZpZmR0YjJiMlhLcF9jaDVMemIxZWNXNXVZZzM1V3dmeFBvZXc?oc=5)
+
+---
 
 ### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
 

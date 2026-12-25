@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tranilast 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/tranilast/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Tranilast 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Tranilast 관련 뉴스는 무엇인가요?">
-<strong>Tranilast</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Tranilast</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/tranilast/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (47건)
+## 관련 뉴스 (50건)
+
+### [경동제약, 복합 비염약 '코투루텐정' 출시…졸음 부담 낮췄다](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelgxWnhKRGdvZVJ5Nk9WdUhfRnRXS2dYdUdXQWtrWnZLZUF6R0VtS0VRTXBtbzM2b0lyNjFtU0JzeVN3UnE0WWVyN0lsSGktRDZTNUNVVVUwTGRwcTRwVGJZXzhTWHV6VkllNURUTXhWTHY4MjNGcmtyM2dnNndGbk9Mc2lzemhkeXpoLVUwd1ZrUnlOaXlsSjduSnBNUkJjSFVTd3dPYTE0LW9fMjVFcVJTN2szT2V1?oc=5)
+
+2026-12-24 <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelgxWnhKRGdvZVJ5Nk9WdUhfRnRXS2dYdUdXQWtrWnZLZUF6R0VtS0VRTXBtbzM2b0lyNjFtU0JzeVN3UnE0WWVyN0lsSGktRDZTNUNVVVUwTGRwcTRwVGJZXzhTWHV6VkllNURUTXhWTHY4MjNGcmtyM2dnNndGbk9Mc2lzemhkeXpoLVUwd1ZrUnlOaXlsSjduSnBNUkJjSFVTd3dPYTE0LW9fMjVFcVJTN2szT2V1?oc=5)
+
+---
+
+### [좋은아침 7397회 다시보기 : 비염이 흔드는 일상](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYVVpSmJQUTNZR25DTzdjcjk2S0Z2YVBfQl9Bb2hHYlBmUXhCcnhWdDF4RVRuSkVWNFJpRzJPYnpfVEtfVTRnb01TZGpad2ptamYtdWg1aWpSaDAyRXpucEdEQmRFcm5IYVlpTVQxUnZudGl6MFdqczMwTll1a2hrVlFmSUhrNEo4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [programs.sbs.co.kr](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYVVpSmJQUTNZR25DTzdjcjk2S0Z2YVBfQl9Bb2hHYlBmUXhCcnhWdDF4RVRuSkVWNFJpRzJPYnpfVEtfVTRnb01TZGpad2ptamYtdWg1aWpSaDAyRXpucEdEQmRFcm5IYVlpTVQxUnZudGl6MFdqczMwTll1a2hrVlFmSUhrNEo4?oc=5)
+
+---
+
+### [가을철 급증 알레르기 비염…“한의약으로 관리하세요∼” > 뉴스](https://news.google.com/rss/articles/CBMirgJBVV95cUxOS291X3E2bkR1V1hiUWFSZzR5dzFCUzNCNFo2RU5LZ1VHc2JqMXRBaFVVOVRTeGpLRTRLY2hZLXY3Ql9mTTlIWTFtSFAzRy1uTkpITW52UVltZGpONHdpLVF1SGNXMEM1TTBZZ3JTZ3BLZ1dqRExPR2lsSjY5QUdkaW1WeWVURGNOSUVJWnIzZnhWbUpyQnpRZnlJVEpTa19hWFFieTRobnJCRk43RURnZXBwN2RETDZwdEVVSWRQbUFJeUp1VjFTX1Ytcy1YbGpsQTRuVGdwLU91RzQ4SzkzdWVjSkVmTUZ3WFNyOVhPeHB0SHgzLWRSd3RlSWE0UHB1c0VNc3VUNm1BOVV6WGpkakxjMGp1TUNQQXVCY0lTRDV1eGUtdkpobVpPV3hGUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [한의신문](https://news.google.com/rss/articles/CBMirgJBVV95cUxOS291X3E2bkR1V1hiUWFSZzR5dzFCUzNCNFo2RU5LZ1VHc2JqMXRBaFVVOVRTeGpLRTRLY2hZLXY3Ql9mTTlIWTFtSFAzRy1uTkpITW52UVltZGpONHdpLVF1SGNXMEM1TTBZZ3JTZ3BLZ1dqRExPR2lsSjY5QUdkaW1WeWVURGNOSUVJWnIzZnhWbUpyQnpRZnlJVEpTa19hWFFieTRobnJCRk43RURnZXBwN2RETDZwdEVVSWRQbUFJeUp1VjFTX1Ytcy1YbGpsQTRuVGdwLU91RzQ4SzkzdWVjSkVmTUZ3WFNyOVhPeHB0SHgzLWRSd3RlSWE0UHB1c0VNc3VUNm1BOVV6WGpkakxjMGp1TUNQQXVCY0lTRDV1eGUtdkpobVpPV3hGUQ?oc=5)
+
+---
+
+### [비염으로 따가운 눈총에 시달린다?](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYnVCZDhOTDVrM0NqTGF0UVJfRFJER3ByZjdCN0Fod0duNTA0di16MTB6c0NjY0ZCWEJteHJhSlhlNXJrbG11WTFFa1J2eEpHQUZBLTctci0wSENWLTdZYkNxcEo?oc=5)
+
+2026-12-23 <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [bnt뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYnVCZDhOTDVrM0NqTGF0UVJfRFJER3ByZjdCN0Fod0duNTA0di16MTB6c0NjY0ZCWEJteHJhSlhlNXJrbG11WTFFa1J2eEpHQUZBLTctci0wSENWLTdZYkNxcEo?oc=5)
+
+---
 
 ### [“재발할수록 더 심해져”… 이정재가 털어놓은 지독한 피부염](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
 
@@ -51,6 +91,46 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+---
+
+### [겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의심해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVRubjhscGFpYS1WVWZEdWpQNm1KcS1WZ3ExdnBYZWZvcXRjNFlvN1Zpcm85c1NVbGJUNnplclJUM0VDbTAwcUpwb1VrM1BHSDVOTF9Xa0xaaWtMOElpbkZsZmpxemJldU5DTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">비염</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVRubjhscGFpYS1WVWZEdWpQNm1KcS1WZ3ExdnBYZWZvcXRjNFlvN1Zpcm85c1NVbGJUNnplclJUM0VDbTAwcUpwb1VrM1BHSDVOTF9Xa0xaaWtMOElpbkZsZmpxemJldU5DTg?oc=5)
+
+---
+
+### [‘비염 예방’ 영양제·반입차단 직구식품…온라인 위반 334건 적발](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sS0NEY2JzQUh4UmlhREpzRk5odm54d3hOaHVtdHBqeHdpWU11M3MxZGZ0TVZUbGdTQmN1TDdFYWJfNGgtSW8yZzlhQVNIa2oxRUxzSXl2clFEUzl2Um1zUTVLMXA5WDlxQzdtMFRmWm8?oc=5)
+
+2026-12-22 <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sS0NEY2JzQUh4UmlhREpzRk5odm54d3hOaHVtdHBqeHdpWU11M3MxZGZ0TVZUbGdTQmN1TDdFYWJfNGgtSW8yZzlhQVNIa2oxRUxzSXl2clFEUzl2Um1zUTVLMXA5WDlxQzdtMFRmWm8?oc=5)
+
+---
+
+### ['비염 예방·집중력 향상' 부당광고…식약처, 온라인 불법 식품 게시물 334건 적발](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPUWMyOE45M3hZZGM0Tkhaem1UdXlHZzZvdWZQVWZocmhHRlpvajhEcU12TUczQWJhU1RmdElWNzhJaGhqTDdOdXhNTEFnZXNZZlVBWnRpeUgzaE94TkpHaWJvbkNNNUpYSDZwenZn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [이슈밸리](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPUWMyOE45M3hZZGM0Tkhaem1UdXlHZzZvdWZQVWZocmhHRlpvajhEcU12TUczQWJhU1RmdElWNzhJaGhqTDdOdXhNTEFnZXNZZlVBWnRpeUgzaE94TkpHaWJvbkNNNUpYSDZwenZn?oc=5)
+
+---
+
+### [‘비염 예방·집중력 향상’…식품 부당광고·불법 유통 334건 적발](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxUmNUclpscUZoOUxGUzBaX0dIeXN1czlpTThwN21Fakl4bzE3R2tkUGI0MWZlODN2R2JvaGdMS0VORzZ2UFgwMF94enNMSlI0REJJZDlvV0JjRDY2UmhvX2Y2eU9KbGUtZFlj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [애드뉴스인천](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxUmNUclpscUZoOUxGUzBaX0dIeXN1czlpTThwN21Fakl4bzE3R2tkUGI0MWZlODN2R2JvaGdMS0VORzZ2UFgwMF94enNMSlI0REJJZDlvV0JjRDY2UmhvX2Y2eU9KbGUtZFlj?oc=5)
 
 ---
 
@@ -64,13 +144,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [비염으로 따가운 눈총에 시달린다?](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYnVCZDhOTDVrM0NqTGF0UVJfRFJER3ByZjdCN0Fod0duNTA0di16MTB6c0NjY0ZCWEJteHJhSlhlNXJrbG11WTFFa1J2eEpHQUZBLTctci0wSENWLTdZYkNxcEo?oc=5)
+### [‘환절기 비염 예방약’ 샀더니 ‘일반식품’…불법 광고·판매 334건 적발](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wVEt0cGF5X0YwTlYwczBxRXJDQkNPZEN5VnNrZTJOTE5WdEhkczVKWmFXQW9ZQVFaR0t4TlNHMTk4V0RfX1VteGY3X2pVbUZvWEFael9KRndPYlVjeXRVZkVkWEVJUQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">비염</span>
 
 <span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
 
-출처: [bnt뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYnVCZDhOTDVrM0NqTGF0UVJfRFJER3ByZjdCN0Fod0duNTA0di16MTB6c0NjY0ZCWEJteHJhSlhlNXJrbG11WTFFa1J2eEpHQUZBLTctci0wSENWLTdZYkNxcEo?oc=5)
+출처: [한겨레](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wVEt0cGF5X0YwTlYwczBxRXJDQkNPZEN5VnNrZTJOTE5WdEhkczVKWmFXQW9ZQVFaR0t4TlNHMTk4V0RfX1VteGY3X2pVbUZvWEFael9KRndPYlVjeXRVZkVkWEVJUQ?oc=5)
 
 ---
 
@@ -461,56 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [www.hidomin.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVUxpSWRiNGJIUVNTc1oxdGxveWt6bGRQWTVqaXRVUW40X0hOSl80eWtsY1c0UUdkRmQ0SjFjT1UwMmd4S3FzVklqOEhlYnVyZmE2OUZOdnVya0VQWUZGcl9KQkgtZDlzR2c?oc=5)
-
----
-
-### [겨울철 알레르기 비염, 전자담배 병행 흡연도 위험…진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">비염</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
-
-출처: [금융경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
-
----
-
-### [J&J, 아토피 피부염 이중항체 ‘JNJ-7528’ 임상2b상 성공…임상3상 추진](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
-
----
-
-### [지성 피부염과 건선을 구별하는 몇 가지 방법을 알려드립니다. 간과해서는 안 됩니다](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
-
-2026-12-01 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
-
----
-
-### [존슨앤존슨 JNJ-7528, 아토피 피부염 임상 2b상 1차 평가변수 충족 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tYzlGNnE2al9kWmdVYkU5VHI4R2Vlc3ZJV0RxTnV5b2dxUk90MzY1TjZqLTdkOHZLUm1Dd09BdFRRdXJwMnBYUi1NMEo1bnBMMkxlMkV6OHFESHFXajhwWlZTQzhINTRkRVItWU43REE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tYzlGNnE2al9kWmdVYkU5VHI4R2Vlc3ZJV0RxTnV5b2dxUk90MzY1TjZqLTdkOHZLUm1Dd09BdFRRdXJwMnBYUi1NMEo1bnBMMkxlMkV6OHFESHFXajhwWlZTQzhINTRkRVItWU43REE?oc=5)
-
----
-
-### [80대 백발 할머니 된 김유정, AI 아닌 특수분장..주름→검버섯까지 표현](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WanhSOHdud1p3SnB2NkotZHRtVHZtdVN0NkhGYUk3dVhZb0JQeHJPTDVOWHk0akFhcjdXa2pPdGdfWkxMSkgwams3NHNwd29pUERwOTZ0dnU3Q2J2c0Y3NDBOdGpITVFWYXc1d0lFc1B4blk?oc=5)
-
-2026-11-30 <span class="news-indication-tag">검버섯</span>
-
-<span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
-
-출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WanhSOHdud1p3SnB2NkotZHRtVHZtdVN0NkhGYUk3dVhZb0JQeHJPTDVOWHk0akFhcjdXa2pPdGdfWkxMSkgwams3NHNwd29pUERwOTZ0dnU3Q2J2c0Y3NDBOdGpITVFWYXc1d0lFc1B4blk?oc=5)
 
 ---
 

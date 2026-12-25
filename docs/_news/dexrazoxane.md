@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Dexrazoxane 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-23
 <li>파라티푸스 (paratyphoid fever)</li>
 <li>결막염 (conjunctivitis)</li>
 <li>후두개염 (epiglottitis)</li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 복막염</span></li>
 <li>후두염 (laryngitis)</li>
 <li>요로감염 (urinary tract infection (disease))</li>
 <li>신우신염 (pyelonephritis)</li>
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (17건)
+
+### [포항 A병원 내시경 50대, 장 천공·복막염 재입원 등 고통 호소](https://news.google.com/rss/articles/CBMiUkFVX3lxTE03MVROcXRLeU93cVBnM3NGOFdCeWh0NVRMamhPaHhGUW9IcXoxN016NS1adE9veWhwclNyVVdXakdKdERzTWpMNml0MXU2WWV2Umc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">복막염</span>
+
+<span class="news-basis">연결 근거: “복막염” → 예측 적응증 ‘peritonitis’ (L5)</span>
+
+출처: [노컷뉴스](https://news.google.com/rss/articles/CBMiUkFVX3lxTE03MVROcXRLeU93cVBnM3NGOFdCeWh0NVRMamhPaHhGUW9IcXoxN016NS1adE9veWhwclNyVVdXakdKdERzTWpMNml0MXU2WWV2Umc?oc=5)
+
+---
 
 ### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
 

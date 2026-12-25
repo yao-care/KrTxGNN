@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "혈당 (diabetes mellitus) 관련 뉴스"
+title: "당뇨병 (diabetes mellitus) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈당 (diabetes mellitus) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 19개."
+description: "당뇨병 (diabetes mellitus) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 19개."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-25
 ---
 
-# 혈당 (diabetes mellitus) 관련 뉴스
+# 당뇨병 (diabetes mellitus) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="혈당 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
-<strong>혈당 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 19개입니다.
+<p class="key-answer" data-question="당뇨병 (diabetes mellitus) 관련 뉴스는 무엇인가요?">
+<strong>당뇨병 (diabetes mellitus)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 19개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘혈당’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘당뇨병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -44,11 +44,51 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
+
+2026-12-25
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
+
+---
+
+### [이 `장수 식단`에 두가지 더했더니…당뇨병 위험 31% `뚝` [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S0hZU3RVQWJvLWVCc2xuX2JYM1NvXzh1elhtVTVHM09tZUdaYUhVcFV2ZHFibnFqdWt3SDhfUUJwUXVyX1pmbWdfZEVIVWQ2S3YydGxQczM0Y1lCWHlVMnBR?oc=5)
+
+2026-12-25
+
+출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S0hZU3RVQWJvLWVCc2xuX2JYM1NvXzh1elhtVTVHM09tZUdaYUhVcFV2ZHFibnFqdWt3SDhfUUJwUXVyX1pmbWdfZEVIVWQ2S3YydGxQczM0Y1lCWHlVMnBR?oc=5)
+
+---
+
 ### [‘1234공식’ 기억하면 혈당이 점점 안정된다!--건강](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib1NLY01uUFpYUW5IMEM0ZU9mVEpuVGE0X3NUUU1BYmV0cjZKWHFmZlNtZFNSZXFvTzFYUTJTX3hlZFJJS1RWVzFQOEpRT1RjRC1JbVpxNTY1ZmlabHR6aWxDbFJhVkk2MkhXVXhR?oc=5)
 
 2026-12-25
 
 출처: [인민넷](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib1NLY01uUFpYUW5IMEM0ZU9mVEpuVGE0X3NUUU1BYmV0cjZKWHFmZlNtZFNSZXFvTzFYUTJTX3hlZFJJS1RWVzFQOEpRT1RjRC1JbVpxNTY1ZmlabHR6aWxDbFJhVkk2MkhXVXhR?oc=5)
+
+---
+
+### [[의사들의 건강습관85] 발바닥이 화끈거리는 이유](https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdnJ4VzB5TC0wR1EwcXFvUW1ySWU3UXp3VEMzTFY4RVRwYVRXa1JTTGRMMVltSWVaQXl5RXFETENnc2JKdExSZnJxREFoRUFTUTRoRklsRDRrektjeVZoVXA0MlZncXgybF9kZl9sMDQ?oc=5)
+
+2026-12-25
+
+출처: [전국뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdnJ4VzB5TC0wR1EwcXFvUW1ySWU3UXp3VEMzTFY4RVRwYVRXa1JTTGRMMVltSWVaQXl5RXFETENnc2JKdExSZnJxREFoRUFTUTRoRklsRDRrektjeVZoVXA0MlZncXgybF9kZl9sMDQ?oc=5)
+
+---
+
+### [루푸스 환자, 중성지방·혈당 지수 높을수록 우울증·불안장애 동반 가능성 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
+
+2026-12-25
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
+
+---
+
+### [설탕, 그 불편한 동거에 대하여…](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUy0yYUw4V2t4MHh1N1ZYbWtxTTFnbFkzQnlKSWNuRmYwQ2xBNjRfVGU3ckRxczI3eFd4d1BTZkdJSDVBR2hxcGltZ0NKak4xR3czQWVsVzdIWmh3cEN2TndiX3BaMEZvTk5jZVhQQQ?oc=5)
+
+2026-12-24
+
+출처: [독서신문](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUy0yYUw4V2t4MHh1N1ZYbWtxTTFnbFkzQnlKSWNuRmYwQ2xBNjRfVGU3ckRxczI3eFd4d1BTZkdJSDVBR2hxcGltZ0NKak4xR3czQWVsVzdIWmh3cEN2TndiX3BaMEZvTk5jZVhQQQ?oc=5)
 
 ---
 
@@ -401,46 +441,6 @@ last_modified_at: 2026-12-25
 2026-12-16
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6X2l3TS1VX091X05sSU5iMHhlWUtxeUJFQ2lGRVNyTG1fOE9GdnlHVGdlMFViRzJKeXUwcUVSQm1FdXhTbkJPSUx6VTRJek0?oc=5)
-
----
-
-### [체중은 정상인데 혈당이 높다면… 당뇨 위험 10배 키우는 내장지방의 실체](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zUTlsOURiZ1lEUkM3M290TGZES09DaW9pYTVFZlNTb3VTYlQwSktRMmRiMnlTUFZOZDVUSDVzaUVnb1p3d3lfRTJnTmJUM0xiTE9n?oc=5)
-
-2026-12-15
-
-출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zUTlsOURiZ1lEUkM3M290TGZES09DaW9pYTVFZlNTb3VTYlQwSktRMmRiMnlTUFZOZDVUSDVzaUVnb1p3d3lfRTJnTmJUM0xiTE9n?oc=5)
-
----
-
-### [“혈당 관리, 체중보다 내장지방이 관건”... 당뇨병 위험 최대 10배까지 차이](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
-
-2026-12-15
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE56c3BhbWhZMUw4TndXek1FNkQ0WVVjRHB6TGo1Z3g2SWUtU3NUVmpBbThXRW1qM21aaFBGT2VXSEVVTXl3LXlOTGtvOF9hSjJybldCUk5IREZGLXB3WWQ4NTBsV0FFdXpZS0E?oc=5)
-
----
-
-### [이 닦았을 뿐인데 혈당 오를 수도…매일 쓰는 칫솔에 이런 '비밀'이?](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMV95QXhUUzJETjJrOTZLM1Q4ZmtSSVJoemswcVhmUFNIUkYwNmZuUDc0bzIwUUpaTWpFRnJFNEo2ZTZLXzdYcEl1a3BHSFc4aHdnVTVRMS1KUV8xVVo0Zg?oc=5)
-
-2026-12-15
-
-출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMV95QXhUUzJETjJrOTZLM1Q4ZmtSSVJoemswcVhmUFNIUkYwNmZuUDc0bzIwUUpaTWpFRnJFNEo2ZTZLXzdYcEl1a3BHSFc4aHdnVTVRMS1KUV8xVVo0Zg?oc=5)
-
----
-
-### [키토제닉 식단 섭취 후 혈액에서 염증 관련 면역세포 유전자 발현 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
-
-2026-12-15
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMFVLR2hBMEZUcDRpZ2dRcXUySjJuOHR3Z0RQbk9oNGd2UlI0cXExOWlnY3NXdWt0dnljT3JrcVFnX1B1S1ZQRjRHdzJwdlZWSEZfWi1aVEJKSzFRLU5ZQ21BTlN0c0JocEdPNQ?oc=5)
-
----
-
-### [반복유산 여성, 자궁과 배아만 살펴서는 안 되는 이유…갑상선·당뇨병도 확인해야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GX1JpT1lWcjlkLWRqQm9kNElGckxTeENFZmRuV3ZoWmFrc1RTNUpDT2tuZkM3dE52MTJpSjcyQnB6T3Rpd2dITDNlaXY1VXFHbWEwWnFaMXFzSFpua3pDN0RMZmk?oc=5)
-
-2026-12-15
-
-출처: [용인신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GX1JpT1lWcjlkLWRqQm9kNElGckxTeENFZmRuV3ZoWmFrc1RTNUpDT2tuZkM3dE52MTJpSjcyQnB6T3Rpd2dITDNlaXY1VXFHbWEwWnFaMXFzSFpua3pDN0RMZmk?oc=5)
 
 ---
 

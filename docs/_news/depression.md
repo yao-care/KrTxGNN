@@ -45,6 +45,22 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
+
+2026-12-25
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
+
+---
+
+### [루푸스 환자, 중성지방·혈당 지수 높을수록 우울증·불안장애 동반 가능성 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
+
+2026-12-25
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
+
+---
+
 ### [[100세 과학] 우울증 환자에 총 추천한 의료 AI, 아첨하다 사람 잡을라](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5)
 
 2026-12-24
@@ -98,6 +114,14 @@ last_modified_at: 2026-12-25
 2026-12-21
 
 출처: [피플투데이](https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rk5LdXo5NmpuRllpZmktbklRLXpXYm5WWHB5ZmQ2dWwzb0VUQnpEeTZ5M2lzeHE0SXRlUEp1enZkRVVwRThPNGQ4dVBTdkxmNzM0aWVXajhWV0dhNnhpLVZ0RE9NT1ZfS21tU01WMA?oc=5)
+
+---
+
+### ["우울증에 약물치료받아" 오늘(21일) 충격 근황 공개한 걸그룹 출신 가수](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hd1ZKU29GaFV0eTg0Z2NDQWF6aHRyNXpGLWlzYkZPaVREbnFiZTBldzdPdXdyZmQ0ZXFqTDRiMEZjck5XN0tNS2JqZUp1ZVh4eWN3Rkx3?oc=5)
+
+2026-12-21
+
+출처: [위키트리](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hd1ZKU29GaFV0eTg0Z2NDQWF6aHRyNXpGLWlzYkZPaVREbnFiZTBldzdPdXdyZmQ0ZXFqTDRiMEZjck5XN0tNS2JqZUp1ZVh4eWN3Rkx3?oc=5)
 
 ---
 
@@ -418,30 +442,6 @@ last_modified_at: 2026-12-25
 2026-12-17
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkLXEwQlo2d3c0TTFPYlJMUVVLT05TNl9FWU5zVUV0OWFzcS1FUHVfZ3RkRHo1Yk5jQVg0dzk5bmw2TDkwTzJnb0wxajBFcERvUHpaZkpzQm1jVkhua1M3eDM1Skc5R19kNjJXQg?oc=5)
-
----
-
-### [[미국 특징주] 제논, 우울증 신약 3상 1차 평가지표 충족...25% 급등](https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eFhFemN6LXhUMTBPUnRMd3ZzQXRJMGFxN3QyOWlET2cyZnNDYmgwYWdlYXpGM1hCdzA1SmtQSkcyZmtwU2cxZ3dmU2RHZzZBQmg4bG5Wdi1hSWdo?oc=5)
-
-2026-12-17
-
-출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eFhFemN6LXhUMTBPUnRMd3ZzQXRJMGFxN3QyOWlET2cyZnNDYmgwYWdlYXpGM1hCdzA1SmtQSkcyZmtwU2cxZ3dmU2RHZzZBQmg4bG5Wdi1hSWdo?oc=5)
-
----
-
-### [제논 우울증 신약 후보, 투약 1주부터 증상 개선…이상반응으로 5명 중 1명 중단](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWF9KRy1rRHg4Mmo1c2pNU08tXzdpenVBUGVzT0liUDluZFhJOGdfclVxRmstSjdycDdkRzN3VU5qRzRxZ2hxZGx1YWtueXlaa0xMNXJxQ0VTdWZfc09SSGdFNm41Ti1LZVVkQw?oc=5)
-
-2026-12-16
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWF9KRy1rRHg4Mmo1c2pNU08tXzdpenVBUGVzT0liUDluZFhJOGdfclVxRmstSjdycDdkRzN3VU5qRzRxZ2hxZGx1YWtueXlaa0xMNXJxQ0VTdWZfc09SSGdFNm41Ti1LZVVkQw?oc=5)
-
----
-
-### [“생선 많이 먹는 사람, 우울증 위험 17% 낮아” - VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
-
-2026-12-16
-
-출처: [VOA 한국어 홈페이지](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Nlg3UEhySlRWSGtvTnVzSnRMZ3BFRHBrNHQyV1NmYWl1NXU2dlphQVQ0RVctWkdnckU5dFVVRm9ZSW5BOE1GTWhxQXFRTVZG0gFTQVVfeXFMTjBNNF82SUp1SzRKVXROQ1g5UHliTUo4MzBEZEtjSHYtZTE3cC1yQWdPTTlPSjZiaUFNZjBvNmw4QV9fM1NkSzRfcGZkOWFCczhhOFU?oc=5)
 
 ---
 

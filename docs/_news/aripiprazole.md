@@ -42,6 +42,26 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
+
+---
+
+### [루푸스 환자, 중성지방·혈당 지수 높을수록 우울증·불안장애 동반 가능성 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
+
+---
+
 ### [[100세 과학] 우울증 환자에 총 추천한 의료 AI, 아첨하다 사람 잡을라](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">우울증</span>
@@ -139,6 +159,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [피플투데이](https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rk5LdXo5NmpuRllpZmktbklRLXpXYm5WWHB5ZmQ2dWwzb0VUQnpEeTZ5M2lzeHE0SXRlUEp1enZkRVVwRThPNGQ4dVBTdkxmNzM0aWVXajhWV0dhNnhpLVZ0RE9NT1ZfS21tU01WMA?oc=5)
+
+---
+
+### ["우울증에 약물치료받아" 오늘(21일) 충격 근황 공개한 걸그룹 출신 가수](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hd1ZKU29GaFV0eTg0Z2NDQWF6aHRyNXpGLWlzYkZPaVREbnFiZTBldzdPdXdyZmQ0ZXFqTDRiMEZjck5XN0tNS2JqZUp1ZVh4eWN3Rkx3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [위키트리](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hd1ZKU29GaFV0eTg0Z2NDQWF6aHRyNXpGLWlzYkZPaVREbnFiZTBldzdPdXdyZmQ0ZXFqTDRiMEZjck5XN0tNS2JqZUp1ZVh4eWN3Rkx3?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [인포스탁데일리](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCamFncW1oV1I3YjVPM3cyajNRb0hoQTh1T29OMGgzaldqYlh3YWNzaE9hVFpyeG41dTJpYmsyc0dtYk9KQ0dsTTZDY2VPcGgzNUxMOEdrMHZnVjZBdEp2Q3VVaHZad2hnXzZ0NXFYQnJ5MmNteFE?oc=5)
-
----
-
-### [임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
-
----
-
-### [제논 '아제투칼너', 우울증 3상서 1차 지표 충족…투여 중단 19.8%](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVh0OUFxZTRTMkdjaktjRk9JMHBzX3YyTWRvNHJNUWc1TWxsb1liUEpVNXdTLTlXLWVXMW00R0s3VGVHbDdMYURVaXNyRUtNRUNHU0NkVXMtdnhYbDNYVENjR2pfWTdYUWU3TUl6NUpOOUE4c18tRHRwNG9VY2s0REVuYXFqN09MSkJZaVc1VlpKVVRfS3lVYkxMMTBrWklCMzl6Z3FGTEVwd3hI?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [더파마뉴스](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVh0OUFxZTRTMkdjaktjRk9JMHBzX3YyTWRvNHJNUWc1TWxsb1liUEpVNXdTLTlXLWVXMW00R0s3VGVHbDdMYURVaXNyRUtNRUNHU0NkVXMtdnhYbDNYVENjR2pfWTdYUWU3TUl6NUpOOUE4c18tRHRwNG9VY2s0REVuYXFqN09MSkJZaVc1VlpKVVRfS3lVYkxMMTBrWklCMzl6Z3FGTEVwd3hI?oc=5)
-
----
-
-### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">경련</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
 
 ---
 

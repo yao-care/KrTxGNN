@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 13개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+2026-12-25
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+---
 
 ### [송년회 잦은 연말, 호흡기 감염 피하려면?… “콧속 방어력 높여야”](https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQS1zRmJRaU9vQVVOOXNnVU0yc0c1SkkxWE8wVUlvN21zZFk1Q3A1Vm10YmZpR2hGcVhpNnE2MUVlcUd2ZDVwaWZOaXhyRDRWMFdfXzlmVEdLTkNjTUozVWVnb2dxVEhfMlE?oc=5)
 
@@ -85,6 +93,14 @@ last_modified_at: 2026-12-24
 2026-12-23
 
 출처: [메디팜스투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTlRINjZORy1FcHVUNkZtbXltajlpS2ZXbW1zVWJXYlFBLVRsTGtnNENBU0tjcUhVdmxjeDhEdkV5LXlpaFBjVnRQeFR0UW9wOGNKR2o3VDNPRXo0NFpMcHZjR2NWbk1n?oc=5)
+
+---
+
+### [겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의심해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVRubjhscGFpYS1WVWZEdWpQNm1KcS1WZ3ExdnBYZWZvcXRjNFlvN1Zpcm85c1NVbGJUNnplclJUM0VDbTAwcUpwb1VrM1BHSDVOTF9Xa0xaaWtMOElpbkZsZmpxemJldU5DTg?oc=5)
+
+2026-12-23
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVRubjhscGFpYS1WVWZEdWpQNm1KcS1WZ3ExdnBYZWZvcXRjNFlvN1Zpcm85c1NVbGJUNnplclJUM0VDbTAwcUpwb1VrM1BHSDVOTF9Xa0xaaWtMOElpbkZsZmpxemJldU5DTg?oc=5)
 
 ---
 
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-24
 2026-12-05
 
 출처: [라디오코리아](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzlUVVllbmhQemdicEZnQnZqUC1LV1lCY2d2bHp0Ukx0SUtkczBxYlg0UXJtS0FYckNpQlpocGt5WGRCRGpJekJ1VXpId18tOF90a0xuWHdWSkxvc1RV?oc=5)
-
----
-
-### [소아 리노바이러스 검출 절반, 15개 유형에 집중…감기 백신 연구 단서](https://news.google.com/rss/articles/CBMibEFVX3lxTE00QUZwUmQ0SVo2RmhnUFVXc0U1V19jZkVUcl9mcDJadUFKcDMzUWpTRUdnazZ3RGU2UG9iSjhBdUFCam94Rm5sbjVBNnc5V1RlWWl5MXFGVkVKQVFJMlNrdkhWSjZROW5aNGg3dw?oc=5)
-
-2026-12-05
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE00QUZwUmQ0SVo2RmhnUFVXc0U1V19jZkVUcl9mcDJadUFKcDMzUWpTRUdnazZ3RGU2UG9iSjhBdUFCam94Rm5sbjVBNnc5V1RlWWl5MXFGVkVKQVFJMlNrdkhWSjZROW5aNGg3dw?oc=5)
-
----
-
-### [[헬스&라이프] “부모에겐 감기, 아이에겐 폐렴”…겨울철 RSV 감염 주의보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdGNwaDFScjJDdl9Xa3B1dk42WGtqZnB2aGZqRFo5aFBnNWdmWU9lSks0Tl9fUUdmUXhvZlJXRUJZNEh3YWtQS2VxV1VDWlNGckY4eUNUTVdwM1lIYU9UZEVrVVc?oc=5)
-
-2026-12-04
-
-출처: [디지털데일리](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdGNwaDFScjJDdl9Xa3B1dk42WGtqZnB2aGZqRFo5aFBnNWdmWU9lSks0Tl9fUUdmUXhvZlJXRUJZNEh3YWtQS2VxV1VDWlNGckY4eUNUTVdwM1lIYU9UZEVrVVc?oc=5)
 
 ---
 

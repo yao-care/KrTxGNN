@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "공황장애 (anxiety disorder) 관련 뉴스"
+title: "불안장애 (anxiety disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공황장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 5개."
+description: "불안장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 5개."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# 공황장애 (anxiety disorder) 관련 뉴스
+# 불안장애 (anxiety disorder) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="공황장애 (anxiety disorder) 관련 뉴스는 무엇인가요?">
-<strong>공황장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 5개입니다.
+<p class="key-answer" data-question="불안장애 (anxiety disorder) 관련 뉴스는 무엇인가요?">
+<strong>불안장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘공황장애’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘불안장애’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (24건)
+
+### [루푸스 환자, 중성지방·혈당 지수 높을수록 우울증·불안장애 동반 가능성 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
+
+2026-12-25
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
+
+---
+
+### [불안이 일상을 흔들면 불안장애 의심…치료와 정확한 진단 중요](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9QZElYSHU2THRZWWl3VGtYOV9QYnFNcUwyRGd6MjZWUmRzcGN5eFZndU1YMzBremlkRlVGUng2aEF2dXZHMHZNLWdlZlpIZTVfVFZZSTRQWFoxd19GSGFyZEdYRFRSSXdMNHU5M3pESVRRT09iS3g0cW54a3VXQg?oc=5)
+
+2026-12-25
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9QZElYSHU2THRZWWl3VGtYOV9QYnFNcUwyRGd6MjZWUmRzcGN5eFZndU1YMzBremlkRlVGUng2aEF2dXZHMHZNLWdlZlpIZTVfVFZZSTRQWFoxd19GSGFyZEdYRFRSSXdMNHU5M3pESVRRT09iS3g0cW54a3VXQg?oc=5)
+
+---
 
 ### [공황장애·미주신경성실신·강박증…유사 증상 구분해 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE5leGFlUDJFOUhBc2s5bW44RE5iODB3SlMtZ1g5d1dRTjFGbW5EV3hPNE5EelR4SXZkdzlJVDdLckt4d1BJSWhVZTc1UzVpVU95YXZRSzlsUlVLWnFZN3NkOHN5UlVRdWxoa2EyXw?oc=5)
 

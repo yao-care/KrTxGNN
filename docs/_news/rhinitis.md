@@ -3,9 +3,9 @@ layout: default
 title: "비염 (rhinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비염 (rhinitis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 14개."
+description: "비염 (rhinitis) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 14개."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # 비염 (rhinitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="비염 (rhinitis) 관련 뉴스는 무엇인가요?">
-<strong>비염 (rhinitis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 14개입니다.
+<strong>비염 (rhinitis)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 14개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,77 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (14건)
+
+### [경동제약, 복합 비염약 '코투루텐정' 출시…졸음 부담 낮췄다](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelgxWnhKRGdvZVJ5Nk9WdUhfRnRXS2dYdUdXQWtrWnZLZUF6R0VtS0VRTXBtbzM2b0lyNjFtU0JzeVN3UnE0WWVyN0lsSGktRDZTNUNVVVUwTGRwcTRwVGJZXzhTWHV6VkllNURUTXhWTHY4MjNGcmtyM2dnNndGbk9Mc2lzemhkeXpoLVUwd1ZrUnlOaXlsSjduSnBNUkJjSFVTd3dPYTE0LW9fMjVFcVJTN2szT2V1?oc=5)
+
+2026-12-24
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelgxWnhKRGdvZVJ5Nk9WdUhfRnRXS2dYdUdXQWtrWnZLZUF6R0VtS0VRTXBtbzM2b0lyNjFtU0JzeVN3UnE0WWVyN0lsSGktRDZTNUNVVVUwTGRwcTRwVGJZXzhTWHV6VkllNURUTXhWTHY4MjNGcmtyM2dnNndGbk9Mc2lzemhkeXpoLVUwd1ZrUnlOaXlsSjduSnBNUkJjSFVTd3dPYTE0LW9fMjVFcVJTN2szT2V1?oc=5)
+
+---
+
+### [좋은아침 7397회 다시보기 : 비염이 흔드는 일상](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYVVpSmJQUTNZR25DTzdjcjk2S0Z2YVBfQl9Bb2hHYlBmUXhCcnhWdDF4RVRuSkVWNFJpRzJPYnpfVEtfVTRnb01TZGpad2ptamYtdWg1aWpSaDAyRXpucEdEQmRFcm5IYVlpTVQxUnZudGl6MFdqczMwTll1a2hrVlFmSUhrNEo4?oc=5)
+
+2026-12-24
+
+출처: [programs.sbs.co.kr](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYVVpSmJQUTNZR25DTzdjcjk2S0Z2YVBfQl9Bb2hHYlBmUXhCcnhWdDF4RVRuSkVWNFJpRzJPYnpfVEtfVTRnb01TZGpad2ptamYtdWg1aWpSaDAyRXpucEdEQmRFcm5IYVlpTVQxUnZudGl6MFdqczMwTll1a2hrVlFmSUhrNEo4?oc=5)
+
+---
+
+### [가을철 급증 알레르기 비염…“한의약으로 관리하세요∼” > 뉴스](https://news.google.com/rss/articles/CBMirgJBVV95cUxOS291X3E2bkR1V1hiUWFSZzR5dzFCUzNCNFo2RU5LZ1VHc2JqMXRBaFVVOVRTeGpLRTRLY2hZLXY3Ql9mTTlIWTFtSFAzRy1uTkpITW52UVltZGpONHdpLVF1SGNXMEM1TTBZZ3JTZ3BLZ1dqRExPR2lsSjY5QUdkaW1WeWVURGNOSUVJWnIzZnhWbUpyQnpRZnlJVEpTa19hWFFieTRobnJCRk43RURnZXBwN2RETDZwdEVVSWRQbUFJeUp1VjFTX1Ytcy1YbGpsQTRuVGdwLU91RzQ4SzkzdWVjSkVmTUZ3WFNyOVhPeHB0SHgzLWRSd3RlSWE0UHB1c0VNc3VUNm1BOVV6WGpkakxjMGp1TUNQQXVCY0lTRDV1eGUtdkpobVpPV3hGUQ?oc=5)
+
+2026-12-24
+
+출처: [한의신문](https://news.google.com/rss/articles/CBMirgJBVV95cUxOS291X3E2bkR1V1hiUWFSZzR5dzFCUzNCNFo2RU5LZ1VHc2JqMXRBaFVVOVRTeGpLRTRLY2hZLXY3Ql9mTTlIWTFtSFAzRy1uTkpITW52UVltZGpONHdpLVF1SGNXMEM1TTBZZ3JTZ3BLZ1dqRExPR2lsSjY5QUdkaW1WeWVURGNOSUVJWnIzZnhWbUpyQnpRZnlJVEpTa19hWFFieTRobnJCRk43RURnZXBwN2RETDZwdEVVSWRQbUFJeUp1VjFTX1Ytcy1YbGpsQTRuVGdwLU91RzQ4SzkzdWVjSkVmTUZ3WFNyOVhPeHB0SHgzLWRSd3RlSWE0UHB1c0VNc3VUNm1BOVV6WGpkakxjMGp1TUNQQXVCY0lTRDV1eGUtdkpobVpPV3hGUQ?oc=5)
+
+---
 
 ### [비염으로 따가운 눈총에 시달린다?](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYnVCZDhOTDVrM0NqTGF0UVJfRFJER3ByZjdCN0Fod0duNTA0di16MTB6c0NjY0ZCWEJteHJhSlhlNXJrbG11WTFFa1J2eEpHQUZBLTctci0wSENWLTdZYkNxcEo?oc=5)
 
-2026-12-22
+2026-12-23
 
 출처: [bnt뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYnVCZDhOTDVrM0NqTGF0UVJfRFJER3ByZjdCN0Fod0duNTA0di16MTB6c0NjY0ZCWEJteHJhSlhlNXJrbG11WTFFa1J2eEpHQUZBLTctci0wSENWLTdZYkNxcEo?oc=5)
+
+---
+
+### [겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의심해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVRubjhscGFpYS1WVWZEdWpQNm1KcS1WZ3ExdnBYZWZvcXRjNFlvN1Zpcm85c1NVbGJUNnplclJUM0VDbTAwcUpwb1VrM1BHSDVOTF9Xa0xaaWtMOElpbkZsZmpxemJldU5DTg?oc=5)
+
+2026-12-23
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVRubjhscGFpYS1WVWZEdWpQNm1KcS1WZ3ExdnBYZWZvcXRjNFlvN1Zpcm85c1NVbGJUNnplclJUM0VDbTAwcUpwb1VrM1BHSDVOTF9Xa0xaaWtMOElpbkZsZmpxemJldU5DTg?oc=5)
+
+---
+
+### [‘비염 예방’ 영양제·반입차단 직구식품…온라인 위반 334건 적발](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sS0NEY2JzQUh4UmlhREpzRk5odm54d3hOaHVtdHBqeHdpWU11M3MxZGZ0TVZUbGdTQmN1TDdFYWJfNGgtSW8yZzlhQVNIa2oxRUxzSXl2clFEUzl2Um1zUTVLMXA5WDlxQzdtMFRmWm8?oc=5)
+
+2026-12-22
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sS0NEY2JzQUh4UmlhREpzRk5odm54d3hOaHVtdHBqeHdpWU11M3MxZGZ0TVZUbGdTQmN1TDdFYWJfNGgtSW8yZzlhQVNIa2oxRUxzSXl2clFEUzl2Um1zUTVLMXA5WDlxQzdtMFRmWm8?oc=5)
+
+---
+
+### ['비염 예방·집중력 향상' 부당광고…식약처, 온라인 불법 식품 게시물 334건 적발](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPUWMyOE45M3hZZGM0Tkhaem1UdXlHZzZvdWZQVWZocmhHRlpvajhEcU12TUczQWJhU1RmdElWNzhJaGhqTDdOdXhNTEFnZXNZZlVBWnRpeUgzaE94TkpHaWJvbkNNNUpYSDZwenZn?oc=5)
+
+2026-12-22
+
+출처: [이슈밸리](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPUWMyOE45M3hZZGM0Tkhaem1UdXlHZzZvdWZQVWZocmhHRlpvajhEcU12TUczQWJhU1RmdElWNzhJaGhqTDdOdXhNTEFnZXNZZlVBWnRpeUgzaE94TkpHaWJvbkNNNUpYSDZwenZn?oc=5)
+
+---
+
+### [‘비염 예방·집중력 향상’…식품 부당광고·불법 유통 334건 적발](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxUmNUclpscUZoOUxGUzBaX0dIeXN1czlpTThwN21Fakl4bzE3R2tkUGI0MWZlODN2R2JvaGdMS0VORzZ2UFgwMF94enNMSlI0REJJZDlvV0JjRDY2UmhvX2Y2eU9KbGUtZFlj?oc=5)
+
+2026-12-22
+
+출처: [애드뉴스인천](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxUmNUclpscUZoOUxGUzBaX0dIeXN1czlpTThwN21Fakl4bzE3R2tkUGI0MWZlODN2R2JvaGdMS0VORzZ2UFgwMF94enNMSlI0REJJZDlvV0JjRDY2UmhvX2Y2eU9KbGUtZFlj?oc=5)
+
+---
+
+### [‘환절기 비염 예방약’ 샀더니 ‘일반식품’…불법 광고·판매 334건 적발](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wVEt0cGF5X0YwTlYwczBxRXJDQkNPZEN5VnNrZTJOTE5WdEhkczVKWmFXQW9ZQVFaR0t4TlNHMTk4V0RfX1VteGY3X2pVbUZvWEFael9KRndPYlVjeXRVZkVkWEVJUQ?oc=5)
+
+2026-12-22
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wVEt0cGF5X0YwTlYwczBxRXJDQkNPZEN5VnNrZTJOTE5WdEhkczVKWmFXQW9ZQVFaR0t4TlNHMTk4V0RfX1VteGY3X2pVbUZvWEFael9KRndPYlVjeXRVZkVkWEVJUQ?oc=5)
 
 ---
 

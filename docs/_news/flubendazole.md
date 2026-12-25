@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flubendazole 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/flubendazole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Flubendazole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Flubendazole 관련 뉴스는 무엇인가요?">
-<strong>Flubendazole</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Flubendazole</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/flubendazole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (28건)
+
+### [2030 통풍 환자, 신장·방광암 위험 높아](https://news.google.com/rss/articles/CBMieEFVX3lxTE96UjJYSlNsMVp0Z0FMWWhyWHF1ZWxFaEtJX2hsMEZHcmpOSEE1UXN0UlBJaUZrdV9iVGpyc2cwcVNPS0tRTWotVTFOOUNWMF9fX2ZhdnF5RjFtM3dTZVh5Q1RiUWppeUh6c3ktMnhpU3JvcWtqYUdSMQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">통풍</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 예측 적응증 ‘방광 암종 (urinary bladder carcinoma)’ (L5)</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTE96UjJYSlNsMVp0Z0FMWWhyWHF1ZWxFaEtJX2hsMEZHcmpOSEE1UXN0UlBJaUZrdV9iVGpyc2cwcVNPS0tRTWotVTFOOUNWMF9fX2ZhdnF5RjFtM3dTZVh5Q1RiUWppeUh6c3ktMnhpU3JvcWtqYUdSMQ?oc=5)
+
+---
+
+### [Relmada, 방광암 치료제 IND 제출에 시간외 거래서 10.5% 상승 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5UVnI1Ri1JQ2JXeWVuTnVkTTNSaVhXYjdqQ3JkZFR5NFN0WGFyaWhIR3JaRy1tZlNkSmpqQnRjR21UUm45REpxYnZ4aFV1LTFHdWpQOTd3eDhPNlctWng5ak9CenFua2VNTjZqSnVVQ3k?oc=5)
+
+2026-12-23 <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 예측 적응증 ‘방광 암종 (urinary bladder carcinoma)’ (L5)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5UVnI1Ri1JQ2JXeWVuTnVkTTNSaVhXYjdqQ3JkZFR5NFN0WGFyaWhIR3JaRy1tZlNkSmpqQnRjR21UUm45REpxYnZ4aFV1LTFHdWpQOTd3eDhPNlctWng5ak9CenFua2VNTjZqSnVVQ3k?oc=5)
+
+---
+
+### [Relmada, 방광암 치료제 NDV-01의 FDA 임상시험계획 제출 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5QVJJZ3B5RFk2UnlTRHZyZ1lFNXpKRkFWcWdwWlZmenZFZW53bjhqZU1fTkZCVzBEZWdYT2Yxd3RpZWNLRnB2NlRQSk1DdnNUWTBlTWdNZlZQSm9WaTVhWFFDSktIY1F5Z3MtUjA2MjQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 예측 적응증 ‘방광 암종 (urinary bladder carcinoma)’ (L5)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5QVJJZ3B5RFk2UnlTRHZyZ1lFNXpKRkFWcWdwWlZmenZFZW53bjhqZU1fTkZCVzBEZWdYT2Yxd3RpZWNLRnB2NlRQSk1DdnNUWTBlTWdNZlZQSm9WaTVhWFFDSktIY1F5Z3MtUjA2MjQ?oc=5)
+
+---
+
+### [임핀지, LS-SCLC 급여확대 암질심 통과…위암·방광암은 '자료보완'](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrV3hhaGlBVWxzNS1uMjlGTl8wNW9SN3pVWXN2cGZHWHdWZTFtSjlvOWFyaDBTNWZoRms2djBBQUkwZG5VRWI5NThnYkEwUkVoUGVDdzFkNHJLdGl1Y3U0YTlVWExNU1c4Y1RlTw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 예측 적응증 ‘방광 암종 (urinary bladder carcinoma)’ (L5)</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrV3hhaGlBVWxzNS1uMjlGTl8wNW9SN3pVWXN2cGZHWHdWZTFtSjlvOWFyaDBTNWZoRms2djBBQUkwZG5VRWI5NThnYkEwUkVoUGVDdzFkNHJLdGl1Y3U0YTlVWExNU1c4Y1RlTw?oc=5)
+
+---
 
 ### [MSD·모더나 항암백신, 흑색종 넘어 방광암까지 '전진'](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
 

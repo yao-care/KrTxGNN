@@ -56,7 +56,7 @@ last_modified_at: 2026-12-25
 
 ### [(해외환경뉴스) 초가공식품 포함 건강한 식단, 심장병 위험 감소와 연관 있다.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTjlhOHhNNGZ6T3A4MlNHdDN1V1hVcElyT2s2SFRxckx6Q1o1M0RvZzkwUmZZYW00UzZHeHczekszZy1UWWlkVjdaSTdSeEpTSkwxeUNPbzRvVzN1T2tEYzRPVUFsLXQw?oc=5)
 
-2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">심장병</span>
+2026-12-24 <span class="news-indication-tag">심장병</span>
 
 <span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 

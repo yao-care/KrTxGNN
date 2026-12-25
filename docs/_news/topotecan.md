@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Topotecan 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Topotecan 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Topotecan 관련 뉴스는 무엇인가요?">
-<strong>Topotecan</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Topotecan</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (22건)
 
 ### [임핀지, 소세포폐암 급여기준 설정…삼중음성 유방암 항암요법도 포함](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcEx2bEZPNXlJazB5MEtzU09KdHB0emNQdURqVWpZYnJfeUxKZFlyUVc5Ny00cmFHbzVycnJ5dkpvelBlaTItaGhhTzJLZjdhaEdaQlphZm5qVkdXbkxIUFgtSV9MMTd0?oc=5)
 
@@ -43,16 +43,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcEx2bEZPNXlJazB5MEtzU09KdHB0emNQdURqVWpZYnJfeUxKZFlyUVc5Ny00cmFHbzVycnJ5dkpvelBlaTItaGhhTzJLZjdhaEdaQlphZm5qVkdXbkxIUFgtSV9MMTd0?oc=5)
-
----
-
-### [임핀지, 소세포폐암 급여 확대 첫 관문 통과…플루빅토·다잘렉스 고배](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">소세포폐암</span>
-
-<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5)
 
 ---
 
@@ -93,6 +83,36 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
 
 출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GVHA5UWpJZFlXS2V2eVM1c1oyYUluNE8yc3EzOGFWYUdRYVViZVJoNVhJNkRrUmU0R3FHUHhreUdtdGYtdlktbXhzZ2lfTy1fMjlZNXpzd0h2RGJ6ZlM3a2h1dnY?oc=5)
+
+---
+
+### [임핀지, 소세포폐암 급여 확대 첫 관문 통과…플루빅토·다잘렉스 고배](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5) · [메디팜스투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE43QUV1aldTd2xBOU45UFV1a1AtZ3MxMmFOc2MzdU5PQ1dwQTZEdTJEaEpoaHRmWjRmZkRYNGZkTjF2SHdCOHNOVlM2QXNCbk9vcmIxSWloVDJPelEzWHMyZGlzTGgydGxN?oc=5)
+
+---
+
+### [‘임핀지’ 제한 병기 소세포폐암 급여 확대 첫 관문 통과 … ‘플루빅토’ 신규 등재 불발](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PbDhjLVE3MkJiRS1PNzA5Rmp6VTQ1UW81UVZaZ3RwZTRqbDc4MTB0NHNXVnRScnNJajJrRzhRS3RrS0RubUNQNTYzM3NKS2IwM0pLQVFR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [헬스오](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PbDhjLVE3MkJiRS1PNzA5Rmp6VTQ1UW81UVZaZ3RwZTRqbDc4MTB0NHNXVnRScnNJajJrRzhRS3RrS0RubUNQNTYzM3NKS2IwM0pLQVFR?oc=5)
+
+---
+
+### [소세포폐암 생존기간 22.5개월 연장한 ‘임핀지’…급여 확대 첫 관문 통과](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lampLXzl4UXNQWXM5Vk9wNlVZTEhUWmpEbnA4TS1EaWNFdVRrLUxMLVhib05MNDZZNTVLOTJ5WFpBMDVOMk0xWXBPckZMUTRHRjJPQUtfaUNWSTlEdWpJb0NVMkIwRkk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lampLXzl4UXNQWXM5Vk9wNlVZTEhUWmpEbnA4TS1EaWNFdVRrLUxMLVhib05MNDZZNTVLOTJ5WFpBMDVOMk0xWXBPckZMUTRHRjJPQUtfaUNWSTlEdWpJb0NVMkIwRkk?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "암 (cancer) 관련 뉴스"
+title: "항암 (cancer) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "암 (cancer) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 20개."
+description: "항암 (cancer) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 20개."
 permalink: /news/cancer/
 last_modified_at: 2026-12-25
 ---
 
-# 암 (cancer) 관련 뉴스
+# 항암 (cancer) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="암 (cancer) 관련 뉴스는 무엇인가요?">
-<strong>암 (cancer)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 20개입니다.
+<p class="key-answer" data-question="항암 (cancer) 관련 뉴스는 무엇인가요?">
+<strong>항암 (cancer)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 20개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘암’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘항암’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -47,6 +47,14 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
+
+2026-12-25
+
+출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
+
+---
+
 ### [유방암 생존자 심장병 예측 8.3%, 실제는 16.4%… 1만 2,000명 분석](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SU1pwNHlVbzAtMVlsNG5ONHl6Q0I2eVBzWVYyN0ZWSEViQ3ZmSHQ4TlhoenpFelJJS2dOdGlleTRReXBWRVlJYWVOYUd5Nms?oc=5)
 
 2026-12-25
@@ -71,6 +79,14 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [“췌장암 사망 위험 낮춘다”… 일주일에 세 번 먹으면 좋은 ‘달달한 간식’](https://news.google.com/rss/articles/CBMif0FVX3lxTFBGMjN2NGlJcnlNSE9LUHNIZTNfZkRBNV9tS2ZNU0R0enJLVWdibU1ld1M1NHBqUmY5eWdDaXY1djJPeXdRVDdNRHZ5ZG42UGVWb3hiSEpTWHdiVnFiTkRxekZVVXpZa2dBZ1ZiOURJOHVBNWNZVlNadWtza1JWdlU?oc=5)
+
+2026-12-24
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBGMjN2NGlJcnlNSE9LUHNIZTNfZkRBNV9tS2ZNU0R0enJLVWdibU1ld1M1NHBqUmY5eWdDaXY1djJPeXdRVDdNRHZ5ZG42UGVWb3hiSEpTWHdiVnFiTkRxekZVVXpZa2dBZ1ZiOURJOHVBNWNZVlNadWtza1JWdlU?oc=5)
+
+---
+
 ### [‘침묵의 살인자’ 췌장암 의심 신호… 50세 넘었다면 특히 주의](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDVU5GY1RrTzlKVDhGcHdYdUtiblh4QWFZekdCYzk4ZWdETVZGc0ppdTRBNC1aMUZHNExKVGxLOF9Sb21SRGR3cUFLQ3N1cDV0ZlMydWRHNlZZM1Y2SGdROE42MGkyUEpXQ3ROMFFNbU5qeGNpVi1idXBrUGNqaFE?oc=5)
 
 2026-12-24
@@ -84,14 +100,6 @@ last_modified_at: 2026-12-25
 2026-12-24
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBhQ3llaGV4U0oxRUxWVi1vcWk3ZzEwWlU2U1I1cWszdWdWS2NOS09odVZyZ05XeGdnME9mb08zN1h2dk5ZaHZ2dGpVcFlPZVhCRU1FQ1NDNmxvaFFheDRsYlBKT2tVSVVDR3hZTg?oc=5)
-
----
-
-### [(해외환경뉴스) 초가공식품 포함 건강한 식단, 심장병 위험 감소와 연관 있다.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTjlhOHhNNGZ6T3A4MlNHdDN1V1hVcElyT2s2SFRxckx6Q1o1M0RvZzkwUmZZYW00UzZHeHczekszZy1UWWlkVjdaSTdSeEpTSkwxeUNPbzRvVzN1T2tEYzRPVUFsLXQw?oc=5)
-
-2026-12-24
-
-출처: [제주환경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTjlhOHhNNGZ6T3A4MlNHdDN1V1hVcElyT2s2SFRxckx6Q1o1M0RvZzkwUmZZYW00UzZHeHczekszZy1UWWlkVjdaSTdSeEpTSkwxeUNPbzRvVzN1T2tEYzRPVUFsLXQw?oc=5)
 
 ---
 
@@ -223,6 +231,14 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [암환자 신약 건강보험 급여 문턱…일부 항암제 기준 설정·보완 결정](https://news.google.com/rss/articles/CBMiaEFVX3lxTE05SGdPdFdxLUxEc2VsUUZ5Y09zVHRzaHdWTENoTjVHODJsZ1dXcUFqWDBMbktTcG5HYkRCS3Fhd2JwNEM3VnlyaTlNdnAwMFBjUk4wTU5DZ053WW5xVmREOGFmejhVYmRJ?oc=5)
+
+2026-12-23
+
+출처: [강원신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE05SGdPdFdxLUxEc2VsUUZ5Y09zVHRzaHdWTENoTjVHODJsZ1dXcUFqWDBMbktTcG5HYkRCS3Fhd2JwNEM3VnlyaTlNdnAwMFBjUk4wTU5DZ053WW5xVmREOGFmejhVYmRJ?oc=5)
+
+---
+
 ### [염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tWDlJN1BXbDFic2Y4TkstT3FWdzdDMXp1dVIzcEl1cjZ5d1FjdUpocGh2YXdoaHk4QjUzM1lTQ0xaYmJTOHNfYUg4QnlaTHM3WUYzN3h3NHJGOWR0b2FkcVJMTUZOTlJtalE?oc=5)
 
 2026-12-23
@@ -236,6 +252,14 @@ last_modified_at: 2026-12-25
 2026-12-23
 
 출처: [PANews](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRWhIZmZxc05MaW1OYkxfeW1xRl9xa0dpdjVBamItMU5tVGtiODZOX2NjTEpHSFZwSEVScTdxZUNZRThQZ3g3d1pEeEo0VVlkSkNWTTlabU5TMnpTVFIxd2hxblNkQmNNcUxKYkxSbXNDVVFsMXJXdmowc01LbVE?oc=5)
+
+---
+
+### [임핀지, LS-SCLC 급여확대 암질심 통과…위암·방광암은 '자료보완'](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrV3hhaGlBVWxzNS1uMjlGTl8wNW9SN3pVWXN2cGZHWHdWZTFtSjlvOWFyaDBTNWZoRms2djBBQUkwZG5VRWI5NThnYkEwUkVoUGVDdzFkNHJLdGl1Y3U0YTlVWExNU1c4Y1RlTw?oc=5)
+
+2026-12-23
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrV3hhaGlBVWxzNS1uMjlGTl8wNW9SN3pVWXN2cGZHWHdWZTFtSjlvOWFyaDBTNWZoRms2djBBQUkwZG5VRWI5NThnYkEwUkVoUGVDdzFkNHJLdGl1Y3U0YTlVWExNU1c4Y1RlTw?oc=5)
 
 ---
 
@@ -420,30 +444,6 @@ last_modified_at: 2026-12-25
 2026-12-22
 
 출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94RWpmclBFR0JBbkpyZHM2RUxVVEdxcThGZzFEa1N3LWJKbVNFOWNBeWp2bjVsaGwwWElRSkRISkxtVVNieFVkendaT3FpbGtPUmJyTnRmRkMwaDFOd0JSZzRabFRWTnM?oc=5)
-
----
-
-### [[산부인과 제대로 알기]뚜렷한 초기 증상 없는 ‘여성암’ 정기검진 통한 조기 발견 중요](https://news.google.com/rss/articles/CBMicEFVX3lxTE9VeUN2SzZTRnJPaGdLeFpsU3JsNmxQM240VVctQlluVDZKSnVpMmdNYjhybVlqa2lSQ3RqVjRRRVQxNEVxRTc3clo5N2dYaHN5NUFITWRYSUZWRS1sMEZ4eTdGd0t1LVUzb3pqRWxESE0?oc=5)
-
-2026-12-22
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE9VeUN2SzZTRnJPaGdLeFpsU3JsNmxQM240VVctQlluVDZKSnVpMmdNYjhybVlqa2lSQ3RqVjRRRVQxNEVxRTc3clo5N2dYaHN5NUFITWRYSUZWRS1sMEZ4eTdGd0t1LVUzb3pqRWxESE0?oc=5)
-
----
-
-### [호치민시에서 젊은 여성의 주요 사망 원인은 암입니다.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDZBWDVFNERMSTJPVlJHczNBcjdPN09LR1ZSbHJaSzFfOElLLVItUWJvYWpxUkhKMWtkeVRMR2VCYWRqQl9hNndKemxtbmhLd3FEcndkWmt0cHV4UFBETTdIRFlFNFU3QWRZM1pUWjlTNlIwQmNEZWJsZWloclB0WjljdUxlTG1FUlpQSTN0d2FvRXRh?oc=5)
-
-2026-12-22
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDZBWDVFNERMSTJPVlJHczNBcjdPN09LR1ZSbHJaSzFfOElLLVItUWJvYWpxUkhKMWtkeVRMR2VCYWRqQl9hNndKemxtbmhLd3FEcndkWmt0cHV4UFBETTdIRFlFNFU3QWRZM1pUWjlTNlIwQmNEZWJsZWloclB0WjljdUxlTG1FUlpQSTN0d2FvRXRh?oc=5)
-
----
-
-### [[건강칼럼-췌장암] 수술 후유증으로 식사 후 반복되는 설사와 체중 감소, 소화효소 부족 살펴야…대구 수성구 대구JK병원](https://news.google.com/rss/articles/CBMiT0FVX3lxTE51cE11STVqd1d0RDFtalo4b3NEd1RBeXpMb18yTDI0bnpTVlQwZDZrdTQ0Y3VGZHdTamlWUkZ1N1lvNzdRQlhsWjFVQjRJdkk?oc=5)
-
-2026-12-22
-
-출처: [CCBS뉴스](https://news.google.com/rss/articles/CBMiT0FVX3lxTE51cE11STVqd1d0RDFtalo4b3NEd1RBeXpMb18yTDI0bnpTVlQwZDZrdTQ0Y3VGZHdTamlWUkZ1N1lvNzdRQlhsWjFVQjRJdkk?oc=5)
 
 ---
 
