@@ -66,6 +66,31 @@ Acetylsalicylic acid(아스피린)는 국내에서 여러 제조사가 허가받
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-acetylsalicylic_acid-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Acetylsalicylic Acid을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02415400](https://clinicaltrials.gov/study/NCT02415400) | A Study of Apixaban in Patients With Atrial Fibrillation, Not Caused by a Heart Valve Problem, Who Are at Risk for Thrombosis (Blood Clots) Due to Hav… | Phase 4 | Completed | 4614 | Local Institution | 2015-06-04 – 2018-11-10 |
+| [NCT02982850](https://clinicaltrials.gov/study/NCT02982850) | Dabigatran Versus Conventional Treatment for Prevention of Silent Cerebral Infarct in Atrial Fibrillation Associated With Valvular Disease | Phase 4 | Completed | 120 | Asan Medical Center | 2016-12 – 2020-10 |
+| [NCT00915733](https://clinicaltrials.gov/study/NCT00915733) | Adjunctive Cilostazol Versus High Maintenance-dose ClopidogrEL in Acute Myocardial Infarction (AMI) Patients According to CYP2C19 Polymorphism | Phase 4 | Completed | 80 | Gyeongsang National University Hospital | 2009-05 – 2009-11 |
+| [NCT04003844](https://clinicaltrials.gov/study/NCT04003844) | Study of Combined Therapy IVIG-SN 10% and Acetylsalicylic Acid in Kawasaki Disease | Phase 4 | Completed | 45 | Hallym University Sacred Heart Hospital · Asan Medical Center · Kyung Hee University Hospital at Gangdong 외 4곳 | 2019-02-01 – 2019-11-22 |
+| [NCT01994720](https://clinicaltrials.gov/study/NCT01994720) | [SOCRATES -Acute Stroke Or Transient IsChaemic Attack TReated With Aspirin or Ticagrelor and Patient OutcomES] | Phase 3 | Completed | 13307 | Research Site | 2014-01-07 – 2016-03-02 |
+| [NCT02313909](https://clinicaltrials.gov/study/NCT02313909) | Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients With Recent Embolic Stroke of Undetermine… | Phase 3 | Terminated | 7213 | Donggu · Anyang-si · Goyang 외 5곳 | 2014-12-23 – 2018-02-15 |
+| [NCT00496769](https://clinicaltrials.gov/study/NCT00496769) | A Phase III Study of Apixaban in Patients With Atrial Fibrillation | Phase 3 | Completed | 6421 | Local Institution | 2007-08-31 – 2017-05-25 |
+| [NCT02556203](https://clinicaltrials.gov/study/NCT02556203) | Global Study Comparing a rivAroxaban-based Antithrombotic Strategy to an antipLatelet-based Strategy After Transcatheter aortIc vaLve rEplacement to O… | Phase 3 | Terminated | 1653 | Seoul | 2015-12-16 – 2018-11-27 |
+| [NCT00565708](https://clinicaltrials.gov/study/NCT00565708) | Aspirin for Dukes C and High Risk Dukes B Colorectal Cancers | Phase 3 | Unknown | 1587 | Hallym University Sacred Heart Hospital · Severance Hospital | 2008-12 – 2024-06 |
+| [NCT01294462](https://clinicaltrials.gov/study/NCT01294462) | Study to Assess Safety and Efficacy of Ticagrelor (AZD6140) Versus Clopidogrel in Asian/Japanese Patients With Non-ST or ST Elevation Acute Coronary S… | Phase 3 | Completed | 801 | Research Site | 2011-02 – 2012-07 |
+| [NCT02293395](https://clinicaltrials.gov/study/NCT02293395) | A Study to Compare the Safety of Rivaroxaban Versus Acetylsalicylic Acid in Addition to Either Clopidogrel or Ticagrelor Therapy in Participants With… | Phase 2 | Completed | 3037 | Gwangju · Incheon · Seongnam 외 2곳 | 2015-04-20 – 2016-10-14 |
+| [NCT02271399](https://clinicaltrials.gov/study/NCT02271399) | Comparative Study of Prophylactic Agent for Venous Thromboembolism After Total Knee Arthroplasty | Phase 2 | Completed | 156 | Department of Orthopaedic Surgery, Hanyang University, College of Medicine | 2014-10 – 2016-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 12건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-acetylsalicylic_acid-1 -->
+
 ## 한국 시판 정보
 
 허가 건수와 상태는 빠른 개요와 아래 표에 있습니다. 아래는 주요 허가 5건입니다.
@@ -152,6 +177,7 @@ Acetylsalicylic acid(아스피린)는 국내에서 여러 제조사가 허가받
 | 2026-11-24 | 단일·복합 표기: “아래는 주요 단일성분 허가 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | 허가 건수: “유효 허가가 20건이며, 취소된 허가는 없습니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 (2026-12-01 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

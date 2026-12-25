@@ -99,6 +99,31 @@ Aripiprazole은 D2/5-HT1A 부분 작용제이자 5-HT2A 길항제로, 한국에�
 
 참고: PMID 38669232(aripiprazole/bupropion 메타분석)는 철회된 논문이므로 근거로 사용하지 않았습니다.
 
+<!-- review:begin kr-lt-20261225-aripiprazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Aripiprazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00926835](https://clinicaltrials.gov/study/NCT00926835) | Effect of Antidepressants on the Treatment for Korean Major Depressive Disorder Patients | Phase 4 | Terminated | 692 | Clinical research center for depression | 2009-05 – 2015-07 |
+| [NCT00304616](https://clinicaltrials.gov/study/NCT00304616) | SWitching to Abilify Trial (SWAT) | Phase 4 | Completed | 500 | Asan Medical Center | 2004-10 – 2007-10 |
+| [NCT00304655](https://clinicaltrials.gov/study/NCT00304655) | Acute Psychosis Treatment in the Long Term, Unitary Group Study (APLUS) | Phase 4 | Completed | 300 | Seoul National University Hospital | 2004-07 – 2007-10 |
+| [NCT00545142](https://clinicaltrials.gov/study/NCT00545142) | Abilify in Bipolar Disorder for 6 Weeks Treatment Effectiveness | Phase 4 | Completed | 280 | St. Mary's hospital | 2007-10 – 2010-06 |
+| [NCT03376763](https://clinicaltrials.gov/study/NCT03376763) | MAintain the Efficacy and Safety in Treatment of Schizophrenia After Switching to Long-acTing Injectable aRipiprazole From Oral Atypical Antipsychotic… | Phase 4 | Completed | 201 | Gongju National Hospital · Hanyang University Guri Hospital · Cha Bundang Medical Center 외 24곳 | 2017-11-21 – 2021-11-19 |
+| [NCT00545675](https://clinicaltrials.gov/study/NCT00545675) | Abilify in Bipolar Disorder for 24 Weeks Treatment Effectiveness | Phase 4 | Completed | 146 | St. Mary's Hospital | 2007-12 – 2010-07 |
+| [NCT00352339](https://clinicaltrials.gov/study/NCT00352339) | The New Strategy for Pharmacological Treatment in People With Schizophrenia | Phase 4 | Unknown | 90 | Dongrae Hospital · Dongseo Hospital | 2006-08 – 2010-12 |
+| [NCT03839251](https://clinicaltrials.gov/study/NCT03839251) | Effectiveness of Aripiprazole Long-acting Injection in Recent Onset and Chronic Schizophrenia Patients | Phase 4 | Completed | 82 | Department of Psychiatry, Inje University Haeundae Paik Hospital · Department of Psychiatry, Kyungpook National University Hospital · Department of Psychiatry, Yeungnam University Medical Center 외 2곳 | 2018-06-01 – 2020-09-30 |
+| [NCT02069977](https://clinicaltrials.gov/study/NCT02069977) | Study to Evaluate the Efficacy and Safety of Aripiprazole | Phase 4 | Unknown | 79 | Inje University Ilsan Paik Hospital · Samsung Medical Center · Asan Medical Center | 2014-02 – 2016-02 |
+| [NCT00328367](https://clinicaltrials.gov/study/NCT00328367) | Aripiprazole Augmentation for Clozapine-Treated Patients With Refractory Schizophrenia | Phase 4 | Completed | 61 | Seoul National University Hospital | 2005-12 – 2008-02 |
+| [NCT01026584](https://clinicaltrials.gov/study/NCT01026584) | Efficacy and Safety of Aripiprazole in First Episode Psychosis | Phase 4 | Completed | 55 | Department of Psychiatry, Kangwon National University College of Medicine · Department of Psychiatry, Kyungpook national University School of Medicine · Department of Psychiatry, Eulji University, School of Medicine 외 10곳 | 2009-10 – 2012-02 |
+| [NCT01696617](https://clinicaltrials.gov/study/NCT01696617) | Aripiprazole (Abilify®) as an Adjunctive Treatment for Inadequate Response in Major Depressive Disorder | Phase 4 | Completed | 46 | Seoul National University Hospital | 2012-02-10 – 2019-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 31건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-aripiprazole-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -181,6 +206,7 @@ Aripiprazole은 D2/5-HT1A 부분 작용제이자 5-HT2A 길항제로, 한국에�
 | 2026-11-25 | 허가 건수: “한국에서 20건의 허가증이 유효하게 시판되고 있는” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “전체 20건 중 주요 허가 5건만 표시했습니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

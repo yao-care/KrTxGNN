@@ -77,6 +77,23 @@ Meropenem은 세균의 세포벽 합성을 억제하는 카바페넴계 광범�
 | [33857030](https://pubmed.ncbi.nlm.nih.gov/33857030/) | 2021 | 실험실 연구 | J Bone Joint Surg Am | meropenem 등 대체 항생제의 골시멘트(PMMA) 내 열안정성과 용출 특성 |
 | [11869242](https://pubmed.ncbi.nlm.nih.gov/11869242/) | 1997 | 리뷰 | Clin Microbiol Infect | 패혈증 치료 개관(간접 근거) |
 
+<!-- review:begin kr-lt-20261225-meropenem-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Meropenem을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01808092](https://clinicaltrials.gov/study/NCT01808092) | A Study Comparing Ceftazidime-Avibactam Versus Meropenem in Hospitalized Adults With Nosocomial Pneumonia | Phase 3 | Completed | 969 | Research Site | 2013-04 – 2016-01 |
+| [NCT02166476](https://clinicaltrials.gov/study/NCT02166476) | Efficacy/Safety of Meropenem-Vaborbactam Compared to Piperacillin-Tazobactam in Adults With cUTI and AP | Phase 3 | Completed | 550 | Gyeonggi-do | 2014-11-20 – 2016-04-28 |
+| [NCT01445678](https://clinicaltrials.gov/study/NCT01445678) | Study Comparing the Safety and Efficacy of Intravenous CXA-201 and Intravenous Meropenem in Complicated Intraabdominal Infections | Phase 3 | Completed | 494 | Wŏnju · Incheon · Suwon 외 1곳 | 2011-12-23 – 2013-10-15 |
+| [NCT01726023](https://clinicaltrials.gov/study/NCT01726023) | Compare Ceftazidime-Avibactam + Metronidazole vs Meropenem for Hospitalized Adults With Complicated Intra-Abd Infections | Phase 3 | Completed | 486 | Research Site | 2013-01 – 2015-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-meropenem-1 -->
+
 ## 한국 시판 정보
 
 한국에서 주사제 허가증이 유효하며(허가 건수와 상태는 빠른 개요 참조), 이 중 일부 기록만 포함되었을 수 있습니다. 허가 적응증은 각 제품의 허가사항 문서에서 확인할 수 있습니다.
@@ -160,6 +177,7 @@ Meropenem은 세균의 세포벽 합성을 억제하는 카바페넴계 광범�
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “한국에서 단일 성분 주사제 허가증 20건이 유효하며, 이 중 일부 기록만…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

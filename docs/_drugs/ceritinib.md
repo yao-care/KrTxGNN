@@ -67,6 +67,30 @@ TxGNN 모델은 **치은 섬유종증(fibromatosis, gingival)**에 효과가 있
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-ceritinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ceritinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02584933](https://clinicaltrials.gov/study/NCT02584933) | Roll-over Study to Allow Access to Certinib (LDK378) for Patients Who Are on Ceritinib Treatment in a Novartis-sponsored Study | Phase 4 | Active Not Recruiting | 233 | Novartis Investigative Site | 2015-12-11 – 2027-06-09 |
+| [NCT01828099](https://clinicaltrials.gov/study/NCT01828099) | LDK378 Versus Chemotherapy in Previously Untreated Patients With ALK Rearranged Non-small Cell Lung Cancer | Phase 3 | Completed | 376 | Novartis Investigative Site | 2013-07-09 – 2024-01-07 |
+| [NCT01828112](https://clinicaltrials.gov/study/NCT01828112) | LDK378 Versus Chemotherapy in ALK Rearranged (ALK Positive) Patients Previously Treated With Chemotherapy (Platinum Doublet) and Crizotinib | Phase 3 | Completed | 231 | Novartis Investigative Site | 2013-06-28 – 2023-11-10 |
+| [NCT02336451](https://clinicaltrials.gov/study/NCT02336451) | A Phase II Study to Evaluate the Efficacy and Safety of Oral Ceritinib in Patients With ALK-positive NSCLC Metastatic to the Brain and/or to Leptomeni… | Phase 2 | Completed | 156 | Novartis Investigative Site | 2015-04-01 – 2019-02-06 |
+| [NCT01685060](https://clinicaltrials.gov/study/NCT01685060) | LDK378 in Adult Patients With ALK-activated NSCLC Previously Treated With Chemotherapy and Crizotinib | Phase 2 | Completed | 140 | Novartis Investigative Site | 2012-11-26 – 2016-03-29 |
+| [NCT01685138](https://clinicaltrials.gov/study/NCT01685138) | LDK378 in Crizotinib naïve Adult Patients With ALK-activated Non-small Cell Lung Cancer | Phase 2 | Completed | 124 | Novartis Investigative Site | 2012-12-20 – 2018-01-22 |
+| [NCT03399487](https://clinicaltrials.gov/study/NCT03399487) | A Study of LDK378 in Patients With Non-small Cell Lung Cancer Harboring ROS1 Rearrangement | Phase 2 | Unknown | 46 | Division of Medical Oncology, Yonsei Cancer Center, Yonsei University College of Medicine | 2018-07-24 – 2020-10 |
+| [NCT02465528](https://clinicaltrials.gov/study/NCT02465528) | Ceritinib Rare Indications Study in ALK+ Tumors | Phase 2 | Terminated | 22 | Novartis Investigative Site | 2016-05-06 – 2018-08-20 |
+| [NCT02299505](https://clinicaltrials.gov/study/NCT02299505) | Pharmacokinetic and Safety Study of Lower Doses of Ceritinib Taken With a Low-fat Meal Versus 750 mg of Ceritinib in the Fasted State in Adult Patient… | Phase 1 | Completed | 306 | Novartis Investigative Site | 2015-04-09 – 2020-03-06 |
+| [NCT01742286](https://clinicaltrials.gov/study/NCT01742286) | Phase I Study of LDK378 in Pediatric, Malignancies With a Genetic Alteration in Anaplastic Lymphoma Kinase (ALK) | Phase 1 | Completed | 83 | Novartis Investigative Site | 2013-08-28 – 2019-04-26 |
+| [NCT02292550](https://clinicaltrials.gov/study/NCT02292550) | Study of Safety and Efficacy of LEE011 and Ceritinib in Patients With ALK-positive Non-small Cell Lung Cancer. | Phase 1 | Completed | 27 | Novartis Investigative Site | 2015-05-14 – 2018-09-26 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 11건이 확인되었고 그중 11건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ceritinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -134,6 +158,7 @@ TxGNN 모델은 **치은 섬유종증(fibromatosis, gingival)**에 효과가 있
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Zykadia (ceritinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fff5d805-4ffd-4e8e-8e63-6f129697563e) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

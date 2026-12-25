@@ -76,6 +76,20 @@ ChEMBL(EMBL-EBI)에 등록된 Desogestrel의 작용 기전(비공식 번역): �
 | [8324604](https://pubmed.ncbi.nlm.nih.gov/8324604/) | 1993 | Review | Br Med Bull | 복합 경구피임제의 수용성과 효과적 사용 |
 | [1436906](https://pubmed.ncbi.nlm.nih.gov/1436906/) | 1992 | Review | Obstet Gynecol Surv | gestodene, norgestimate, desogestrel 신규 프로제스틴 개관 |
 
+<!-- review:begin kr-lt-20261225-desogestrel-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Desogestrel을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01076582](https://clinicaltrials.gov/study/NCT01076582) | Comparative Trial in Hormone Withdrawal Associated Symptoms | Phase 3 | Completed | 592 | Seoul | 2010-04 – 2011-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 1건이 확인되었고 그중 1건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-desogestrel-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -158,6 +172,7 @@ ChEMBL(EMBL-EBI)에 등록된 Desogestrel의 작용 기전(비공식 번역): �
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533) |
 | 2026-11-24 | 허가 건수: “허가증은 총 8건이며, 위에는 주요 5건만 나열했습니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 7건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

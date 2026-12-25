@@ -81,6 +81,31 @@ Rivaroxaban은 경구용 Xa 인자 억제 항응고제로, 한국에서 허가�
 
 위 문헌 중 rivaroxaban의 류마티스 관절염 치료 효과를 직접 검증한 연구는 없습니다.
 
+<!-- review:begin kr-lt-20261225-rivaroxaban-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Rivaroxaban을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07796217](https://clinicaltrials.gov/study/NCT07796217) | Comparison of Clopidogrel-based Antiplatelet Agent Treatment and Aspirin Plus Low Dose Rivaroxaban Therapy | Phase 4 | Recruiting | 2758 | Seoul National Universtiy Bundang Hospital | 2023-11-15 – 2027-12-31 |
+| [NCT04258488](https://clinicaltrials.gov/study/NCT04258488) | Long-term Anticoagulation With Oral Factor Xa Inhibitor Versus Vitamin K Antagonist After Mechanical Aortic Valve Replacement | Phase 4 | Recruiting | 1300 | Buchen Sejong Hospital · Dong-A University Hospital · Keimyung University Dongsan Hospital 외 13곳 | 2022-02-21 – 2028-12-30 |
+| [NCT06187311](https://clinicaltrials.gov/study/NCT06187311) | Clinical Trial to Evaluate Efficacy and Safety of Rivaroxaban 15mg and 20mg in Patients With Non-valvular Atrial Fibrillation | Phase 4 | Recruiting | 940 | Korea University Anam Hospital | 2023-01-12 – 2027-06-30 |
+| [NCT03490994](https://clinicaltrials.gov/study/NCT03490994) | Rivaroxaban Once Daily Versus Dose-adjusted Vitamin K Antagonist on the Biomarkers in Acute Decompensated Heart Failure and Atrial Fibrillation (ROAD… | Phase 4 | Unknown | 150 | Division of Cardiology, Severance Cardiovascular Hospital, Yonsei University College of Medicine | 2018-04-10 – 2020-01 |
+| [NCT01989845](https://clinicaltrials.gov/study/NCT01989845) | Rivaroxaban for the Prevention of Venous Thromboembolism in Asian Patients With Cancer | Phase 4 | Completed | 127 | Seoul National University Bundang Hospital | 2013-10 – 2016-12 |
+| [NCT05797376](https://clinicaltrials.gov/study/NCT05797376) | Effects of aSPIrin Versus Aspirin Plus Low-dose RIvaroxaban on Carotid aTherosclerotic Plaque Inflammation | Phase 4 | Completed | 92 | Asan Medical Center | 2021-08-24 – 2024-12-05 |
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Wŏnju · Goyang-si · Seongnam-si 외 4곳 | 2013-02-28 – 2021-06-15 |
+| [NCT00809965](https://clinicaltrials.gov/study/NCT00809965) | An Efficacy and Safety Study for Rivaroxaban in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 15526 | Daejeon · Gwangju · Seognam-Si, Kyungki-Do 외 2곳 | 2008-11 – 2011-09 |
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Anyang · Daegu · Daejeon 외 6곳 | 2006-12 – 2010-09 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Gyeongi-do · Seoul National University Hospital · Seoul Metropolitan Boramae Hospital 외 3곳 | 2007-12 – 2010-11 |
+| [NCT02313909](https://clinicaltrials.gov/study/NCT02313909) | Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients With Recent Embolic Stroke of Undetermine… | Phase 3 | Terminated | 7213 | Donggu · Anyang-si · Goyang 외 5곳 | 2014-12-23 – 2018-02-15 |
+| [NCT02504216](https://clinicaltrials.gov/study/NCT02504216) | Efficacy and Safety of Rivaroxaban in Reducing the Risk of Major Thrombotic Vascular Events in Subjects With Symptomatic Peripheral Artery Disease Und… | Phase 3 | Completed | 6564 | Goyang-si · Seongnam-si · Incheon 외 5곳 | 2015-08-18 – 2020-01-09 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 29건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-rivaroxaban-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -166,6 +191,7 @@ TxGNN 점수는 매우 높지만 임상시험이 없고 문헌도 치료 효과�
 | 2026-11-24 | 단일·복합 표기: “Rivaroxaban은 경구용 Xa 인자 억제 항응고제로, 한국에서 20…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-24 | 단일·복합 표기: “이 외에도 총 20건의 유효한 단일제 허가증이 있습니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 11건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -68,6 +68,25 @@ Levocetirizine은 히스타민 H1 수용체를 선택적으로 차단하는 약�
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-levocetirizine_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Levocetirizine Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01430260](https://clinicaltrials.gov/study/NCT01430260) | Omnaris Versus Levocetirizine Phase 4 Study | Phase 4 | Completed | 349 | handok pharmaceuticals co. LTD | 2011-01 – 2012-07 |
+| [NCT00375713](https://clinicaltrials.gov/study/NCT00375713) | Randomized Phase III Study to Evaluate the Efficacy and Safety of Xyzal® (Levocetirizine) vs Zyrtec® (Cetirizine) in Subjects With Dermatitis and Ecze… | Phase 3 | Completed | 466 | Gyeunggi-do · Kyeonggi-Do · Seoul | 2005-10 – 2006-05 |
+| [NCT01640535](https://clinicaltrials.gov/study/NCT01640535) | Efficacy and Safety of Concomitant Montelukast Sodium and Levocetirizine Dihydrochloride in Perennial Allergic Rhinitis (PAR) Patients | Phase 3 | Completed | 283 | Soonchunhyang University Bucheon Hospital | 2012-06 – 2013-02 |
+| [NCT01509209](https://clinicaltrials.gov/study/NCT01509209) | Efficacy/Safety of Pseudoephedrine Plus Levocetirizine Versus Placebo in Patients With Vasomotor Rhinitis | Phase 3 | Completed | 137 | ear, nose and throat, Boramae Hospital | 2011-05 – 2013-04 |
+| [NCT01491503](https://clinicaltrials.gov/study/NCT01491503) | A Drug Interaction Study of Montelukast and Levocetirizine | Phase 1 | Completed | 30 | Samsung medical center | 2011-11 – 2012-01 |
+| [NCT03371849](https://clinicaltrials.gov/study/NCT03371849) | PK and Safety Study of HCP1102, HGP0813 and HGP1408 | Phase 1 | Completed | 24 | Chonbuk National University Hospital | 2017-07-19 – 2017-08-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-levocetirizine_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 아래는 이 보고서용으로 정리된 허가 목록 중 주요 5건이며, 전체 목록은 일부만 제시된 것일 수 있습니다. 허가 적응증 텍스트는 허가사항 문서 링크로만 제공되어 있어 본문을 요약하지 않았습니다.
@@ -136,6 +155,7 @@ Levocetirizine은 히스타민 H1 수용체를 선택적으로 차단하는 약�
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Xyzal (levocetirizine dihydrochloride) prescribing information, Chattem, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1673f7ff-0c7c-4403-86cf-c05eb1475222) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,28 @@ TxGNN 모델은 **삼차신경 종양(trigeminal nerve neoplasm)**에 효과가 
 | [17997704](https://pubmed.ncbi.nlm.nih.gov/17997704/) | 2007 | Review | Expert Rev Neurother | 삼차신경통의 내과적·외과적 치료 개관. 종양 치료가 아닌 신경통 관리에 관한 내용 |
 | [30650431](https://pubmed.ncbi.nlm.nih.gov/30650431/) | 2018 | Case report | Stereotact Funct Neurosurg | 해면상 기형에 의한 삼차신경통을 감마나이프로 치료한 증례. 라모트리진·종양과 무관 |
 
+<!-- review:begin kr-lt-20261225-lamotrigine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Lamotrigine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00926835](https://clinicaltrials.gov/study/NCT00926835) | Effect of Antidepressants on the Treatment for Korean Major Depressive Disorder Patients | Phase 4 | Terminated | 692 | Clinical research center for depression | 2009-05 – 2015-07 |
+| [NCT00807989](https://clinicaltrials.gov/study/NCT00807989) | The Efficacy and Safety of Low Dose Combination of LTG and VPA Compared to CBZ Monotherapy | Phase 4 | Completed | 207 | Yonsei Medical Center | 2008-03 – 2012-05 |
+| [NCT00896987](https://clinicaltrials.gov/study/NCT00896987) | Lamotrigine Cognitive Function Study in Adult Untreated Epilepsies | Phase 4 | Completed | 121 | Asan Medical Center | 2006-05 – 2008-12 |
+| [NCT00280059](https://clinicaltrials.gov/study/NCT00280059) | Study Of The Safety And Efficacy Of Lyrica In The Treatment Of Newly Diagnosed Partial Epilepsy | Phase 3 | Completed | 660 | Pfizer Investigational Site | 2006-08 – 2010-04 |
+| [NCT00355082](https://clinicaltrials.gov/study/NCT00355082) | Conversion To Monotherapy With Lamictal Extended Release Tablets For Treatment Of Partial Epilepsy | Phase 3 | Completed | 226 | GSK Investigational Site | 2006-05 – 2008-11 |
+| [NCT00104416](https://clinicaltrials.gov/study/NCT00104416) | Study Evaluating LAMICTAL Extended-Release Therapy Added To Current Seizure Treatments In Patients With Primary Generalized Tonic-Clonic Seizures (PGT… | Phase 3 | Completed | 153 | GSK Investigational Site | 2004-12 – 2008-07 |
+| [NCT01431963](https://clinicaltrials.gov/study/NCT01431963) | Clinical Study of Lamotrigine to Treat Newly Diagnosed Epilepsy | Phase 3 | Completed | 70 | GSK Investigational Site | 2011-09 – 2014-10 |
+| [NCT01431976](https://clinicaltrials.gov/study/NCT01431976) | Clinical Study of Lamotrigine to Treat Newly Diagnosed Typical Absence Seizure in Children and Adolescents | Phase 3 | Completed | 20 | GSK Investigational Site | 2011-09 – 2015-11 |
+| [NCT03220256](https://clinicaltrials.gov/study/NCT03220256) | Protocol Establishment for the Prevention of Lamotrigine-induced Skin Rash in Epilepsy Patients | Phase 2 | Unknown | 30 | Seoul National University Hospital | 2016-08-02 – 2018-08-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 9건이 확인되었고 그중 9건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-lamotrigine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -142,6 +164,7 @@ TxGNN 모델은 **삼차신경 종양(trigeminal nerve neoplasm)**에 효과가 
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 17건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

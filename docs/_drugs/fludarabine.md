@@ -94,6 +94,31 @@ Phase 3 시험은 모두 CAR-T 치료를 평가하는 것이며 fludarabine 자�
 
 이 외 CAR-T 관련 문헌(PMID 39365257, 38659046, 35333600 등)은 fludarabine을 직접 평가한 것이 아니어서 생략했습니다.
 
+<!-- review:begin kr-lt-20261225-fludarabine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Fludarabine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01905943](https://clinicaltrials.gov/study/NCT01905943) | A Safety and Efficacy Study of Obinutuzumab Alone or in Combination With Chemotherapy in Participants With Chronic Lymphocytic Leukemia | Phase 3 | Completed | 979 | Pusan University Hospital · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology · Samsung Medical Centre; Division of Hematology/Oncology | 2013-11-04 – 2018-10-08 |
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT07764978](https://clinicaltrials.gov/study/NCT07764978) | Study of AZD0120 in Newly Diagnosed Multiple Myeloma Ineligible for ASCT | Phase 3 | Recruiting | 750 | Research Site | 2026-06-26 – 2034-05-12 |
+| [NCT04923893](https://clinicaltrials.gov/study/NCT04923893) | A Study of Bortezomib, Lenalidomide and Dexamethasone (VRd) Followed by Cilta-cel, a CAR-T Therapy Directed Against BCMA Versus VRd Followed by Lenali… | Phase 3 | Active Not Recruiting | 743 | Chonnam National University Hwasun Hospital · Seoul National University Hospital · Severance Hospital Yonsei University Health System 외 3곳 | 2021-08-19 – 2036-09-22 |
+| [NCT06615479](https://clinicaltrials.gov/study/NCT06615479) | A Study to Compare the Efficacy and Safety of BMS-986393 Versus Standard Regimens in Adult Participants With Relapsed or Refractory and Lenalidomide-e… | Phase 3 | Recruiting | 440 | Seoul National University Hospital · Asan Medical Center · Samsung Medical Center 외 1곳 | 2025-03-12 – 2032-06-22 |
+| [NCT02421939](https://clinicaltrials.gov/study/NCT02421939) | A Study of ASP2215 Versus Salvage Chemotherapy in Patients With Relapsed or Refractory Acute Myeloid Leukemia (AML) With FMS-like Tyrosine Kinase (FLT… | Phase 3 | Completed | 371 | Site KR82005 · Site KR82010 · Site KR82009 외 7곳 | 2015-10-20 – 2025-02-25 |
+| [NCT01564784](https://clinicaltrials.gov/study/NCT01564784) | A Study Of Inotuzumab Ozogamicin Versus Investigator's Choice Of Chemotherapy In Patients With Relapsed Or Refractory Acute Lymphoblastic Leukemia | Phase 3 | Completed | 326 | Chonnam National University, Hwasun Hospital · Asan Medical Center · Samsung Medical Center | 2012-08-02 – 2017-01-04 |
+| [NCT03504410](https://clinicaltrials.gov/study/NCT03504410) | Efficacy/Safety of CPI-613 in Combination With HD Cyt. and Mito. vs HD Cyt. and Mito. in Older Patients With R/R AML | Phase 3 | Terminated | 200 | Seoul National University Hospital · Severance Hospital · Asan Medical Center 외 1곳 | 2018-11-12 – 2022-01-19 |
+| [NCT00774527](https://clinicaltrials.gov/study/NCT00774527) | Comparison of Cy-Atg Vs Cy-Flu-Atg for the Conditioning Therapy in Allo-HCT | Phase 3 | Completed | 82 | Asan Medical Center | 2003-03 – 2011-01 |
+| [NCT06045806](https://clinicaltrials.gov/study/NCT06045806) | A Study to Compare the Efficacy and Safety of Idecabtagene Vicleucel With Lenalidomide Maintenance Therapy Versus Lenalidomide Maintenance Therapy Alo… | Phase 3 | Active Not Recruiting | 79 | Chonnam National University Hwasun Hospital · Seoul National University Hospital · Local Institution - 0038 외 2곳 | 2023-10-16 – 2029-11-20 |
+| [NCT00562965](https://clinicaltrials.gov/study/NCT00562965) | Study Comparing Inotuzumab Ozogamicin In Combination With Rituximab Versus Defined Investigator's Choice In Follicular Non-Hodgkin's Lymphoma (NHL) | Phase 3 | Terminated | 29 | Yonsei University Health System-Severance Hospital | 2007-11 – 2011-04 |
+| [NCT01020734](https://clinicaltrials.gov/study/NCT01020734) | Donor Stem Cell Transplant or Bone Marrow Transplant in Treating Patients With Acute Myeloid Leukemia in Remission | Phase 2 | Completed | 263 | Inje University - Haeundae Paik Hospital · Asan Medical Center - University of Ulsan College of Medicine | 2011-05 – 2015-07 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 38건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-fludarabine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -178,6 +203,7 @@ Fludarabine은 다발골수종에서 동종이식 전처치와 CAR-T 림프구 �
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

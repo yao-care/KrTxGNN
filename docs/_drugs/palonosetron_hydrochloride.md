@@ -68,6 +68,31 @@ TxGNN 모델은 **편두통(migraine disorder)**에 효과가 있을 수 있다�
 |------|-----|------|------|---------|
 | [21132477](https://pubmed.ncbi.nlm.nih.gov/21132477/) | 2011 | 증례 보고 | Canadian Journal of Anaesthesia | Palonosetron 투여 후 편두통성 두통이 발생한 증례 (이상반응 보고, 치료 효과 아님) |
 
+<!-- review:begin kr-lt-20261225-palonosetron_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Palonosetron Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02480088](https://clinicaltrials.gov/study/NCT02480088) | Comparison of Palonosetron and Ramosetron for Preventing Patient-controlled Analgesia Related Nausea and Vomiting Following Spine Surgery; Association… | Phase 4 | Completed | 300 | Department of Anesthesiology and Pain Medicine and Anesthesia | 2014-09-22 – 2015-03-11 |
+| [NCT02532634](https://clinicaltrials.gov/study/NCT02532634) | Ramosetron, Aprepitant, and Dexamethasone Versus Palonosetron, Aprepitant, and Dexamethasone | Phase 4 | Completed | 292 | St. Vincent'S Hospital · Keimyung University Dongsan Medical Center · Chungnam National University Hospita 외 7곳 | 2015-08-19 – 2018-05-08 |
+| [NCT02809378](https://clinicaltrials.gov/study/NCT02809378) | The Effects of Anesthetic Techniques and Palonosetron Administration on the Incidence of PONV | Phase 4 | Completed | 150 | Ajou universiry hospital | 2016-06 – 2017-04-20 |
+| [NCT01568268](https://clinicaltrials.gov/study/NCT01568268) | Therapeutic Efficacy and Safety of Palonosetron in Treatment of Postoperative Nausea and Vomiting | Phase 3 | Completed | 384 | Samsung Medical Center · Bungdang Seoul National University Hospital · Kangpook Samsung Hospital 외 1곳 | 2012-01 – 2012-06 |
+| [NCT02744508](https://clinicaltrials.gov/study/NCT02744508) | Comparison of Palonosetron Versus Combination of Palonosetron and Dexamethasone for Preventing Postoperative Vomiting in Patients Receiving Fentanyl b… | N/A | Completed | 202 | Department of Anaesthesiology and Pain Medicine, Anaesthesia and Pain Research Institute, Yonsei University College of Medicine | 2015-07-24 – 2017-03-20 |
+| [NCT01482468](https://clinicaltrials.gov/study/NCT01482468) | Continuous Infusion of Palonosetron for Preventing of Postoperative Nausea and Vomiting | N/A | Unknown | 132 | Incheon St Mary's hospital | 2012-03 – 2012-07 |
+| [NCT01169805](https://clinicaltrials.gov/study/NCT01169805) | Prophylactic Effects of Ondansetron, Ramosetron, and Palonosetron on Patient-Controlled Analgesia Related Nausea and Vomiting After Urologic Laparosco… | N/A | Completed | 105 | Severance Hospital, Yonsei University College of Medicine | 2010-08 – 2011-06 |
+| [NCT01476280](https://clinicaltrials.gov/study/NCT01476280) | Palonosetron Versus Ramosetron for the Prevention of Postoperative Nausea and Vomiting | N/A | Completed | 100 | Incheon St. Mary's hospital | 2011-05 – 2011-08 |
+| [NCT01478165](https://clinicaltrials.gov/study/NCT01478165) | Comparison of TIVA (Total Intravenous Anesthesia) and TIVA Plus Palonosetron in Preventing Postoperative Nausea and Vomiting | N/A | Completed | 100 | Incheon St. Mary's hospital | 2011-09 – 2011-11 |
+| [NCT01650961](https://clinicaltrials.gov/study/NCT01650961) | The Effect of Palonosetron on the QTc Interval During Perioperative Period | N/A | Completed | 100 | Seoul National University Hospital | 2012-07 – 2013-02 |
+| [NCT03933605](https://clinicaltrials.gov/study/NCT03933605) | Postoperative Nausea and Vomiting After Laparoscopic Cholecystectomy | N/A | Completed | 88 | Eun kyung Choi | 2017-07-10 – 2019-02-08 |
+| [NCT01952626](https://clinicaltrials.gov/study/NCT01952626) | Prevention of Intrathecal Morphine Induced Pruritus: Comparison of Ondansetron and Palonosetron | N/A | Completed | 80 | Kyungpook National Hospital | 2013-04 – 2014-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 14건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-palonosetron_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 목록은 일부만 포함되었을 수 있으며, 허가 적응증 텍스트는 데이터에 기재되어 있지 않습니다.
@@ -137,6 +162,7 @@ TxGNN 모델은 **편두통(migraine disorder)**에 효과가 있을 수 있다�
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Posfrea (palonosetron) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13a201ba-c86d-48c5-a0e1-a3e0b4e6a2a7) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 15건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

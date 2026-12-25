@@ -60,6 +60,31 @@ Avelumab은 PD-L1을 표적으로 하는 항체 의약품입니다. TxGNN 모델
 
 그러나 이번에 정리한 데이터에는 Avelumab에 대한 임상시험이나 문헌이 없습니다. 높은 TxGNN 점수(0.9997)는 모델 예측일 뿐이며, 실제 효능을 입증하는 근거가 아닙니다.
 
+<!-- review:begin kr-lt-20261225-avelumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Avelumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02576574](https://clinicaltrials.gov/study/NCT02576574) | Avelumab in First-line NSCLC (JAVELIN Lung 100) | Phase 3 | Completed | 1214 | Yonsei University Wonju Severance Christian Hospital · Inje University Haeundae Paik Hospital · National Cancer Center 외 16곳 | 2015-10-29 – 2024-01-29 |
+| [NCT02718417](https://clinicaltrials.gov/study/NCT02718417) | Avelumab in Previously Untreated Patients With Epithelial Ovarian Cancer (JAVELIN OVARIAN 100) | Phase 3 | Terminated | 998 | Center for Uterine Cancer, National Cancer Center · Clinical Trial Pharmacy, National Cancer Center · CHA Bundang Medical Center, CHA University, Clinical Trial Pharmacy 외 12곳 | 2016-05-19 – 2019-05-16 |
+| [NCT02684006](https://clinicaltrials.gov/study/NCT02684006) | A Study of Avelumab With Axitinib Versus Sunitinib In Advanced Renal Cell Cancer (JAVELIN Renal 101) | Phase 3 | Completed | 886 | Clinical Trial Pharmacy, National Cancer Center · National Cancer Center · Seoul National University Bundang Hospital, Clinical Pharmacy 외 12곳 | 2016-03-23 – 2024-06-26 |
+| [NCT02395172](https://clinicaltrials.gov/study/NCT02395172) | Avelumab in Non-Small Cell Lung Cancer (JAVELIN Lung 200) | Phase 3 | Completed | 792 | Chungbuk National University Hospital · Chonnam National University Hwasun Hospital · Gachon University Gil Medical Center 외 7곳 | 2015-03-24 – 2019-12-03 |
+| [NCT02603432](https://clinicaltrials.gov/study/NCT02603432) | A Study Of Avelumab In Patients With Locally Advanced Or Metastatic Urothelial Cancer (JAVELIN Bladder 100) | Phase 3 | Completed | 700 | National Cancer Center - Clinical Trial Pharmacy · National Cancer Center Urology center for Prostate Cancer · Seoul National University Bundang Hospital, Clinical Pharmacy 외 8곳 | 2016-04-25 – 2023-03-28 |
+| [NCT02952586](https://clinicaltrials.gov/study/NCT02952586) | Study To Compare Avelumab In Combination With Standard of Care Chemoradiotherapy (SoC CRT) Versus SoC CRT for Definitive Treatment In Patients With Lo… | Phase 3 | Terminated | 697 | Center for Proton Therapy, National Cancer Center · Center for Specific Organ Cancer, National Cancer Center · Department of Radiation Oncology, CHA Bundang Medical Center, CHA University 외 9곳 | 2016-11-28 – 2020-08-25 |
+| [NCT02580058](https://clinicaltrials.gov/study/NCT02580058) | A Study Of Avelumab Alone Or In Combination With Pegylated Liposomal Doxorubicin Versus Pegylated Liposomal Doxorubicin Alone In Patients With Platinu… | Phase 3 | Completed | 566 | National Cancer Center · Clinical Trial Pharmacy, Keimyung University Dongsan Medical Center · Keimyung University Dongsan Medical Center 외 10곳 | 2015-12-21 – 2022-07-12 |
+| [NCT02625610](https://clinicaltrials.gov/study/NCT02625610) | Avelumab in First-Line Maintenance Gastric Cancer (JAVELIN Gastric 100) | Phase 3 | Completed | 499 | National Cancer Center · Seoul National University Bundang Hospital · Chonnam National University Hwasun Hospital 외 9곳 | 2015-12-24 – 2021-06-03 |
+| [NCT02625623](https://clinicaltrials.gov/study/NCT02625623) | Avelumab in Third-Line Gastric Cancer (JAVELIN Gastric 300) | Phase 3 | Completed | 371 | National Cancer Center · Seoul National University Bundang Hospital · Chonnam National University Hwasun Hospital 외 7곳 | 2015-12-28 – 2019-11-13 |
+| [NCT03815643](https://clinicaltrials.gov/study/NCT03815643) | Avelumab Program Rollover Study | Phase 3 | Active Not Recruiting | 205 | Chungbuk National University Hospital · Chonnam National University Hwasun Hospital · National Cancer Center 외 6곳 | 2019-03-22 – 2027-04-30 |
+| [NCT03642132](https://clinicaltrials.gov/study/NCT03642132) | Avelumab and Talazoparib in Untreated Advanced Ovarian Cancer (JAVELIN OVARIAN PARP 100) | Phase 3 | Terminated | 79 | Korea University Anam Hospital · Severance Hospital, Yonsei University Health System · Asan Medical Center 외 3곳 | 2018-07-19 – 2021-12-22 |
+| [NCT05059522](https://clinicaltrials.gov/study/NCT05059522) | Continued Access Study for Participants Deriving Benefit in Pfizer-Sponsored Avelumab Parent Studies That Are Closing | Phase 3 | Active Not Recruiting | 77 | Gachon University Gil Medical Center · National Cancer Center · Seoul National University Bundang Hospital 외 3곳 | 2021-09-29 – 2026-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 34건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-avelumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -117,6 +142,7 @@ Avelumab은 PD-L1을 표적으로 하는 항체 의약품입니다. TxGNN 모델
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

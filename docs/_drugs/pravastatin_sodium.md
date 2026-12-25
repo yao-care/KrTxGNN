@@ -93,6 +93,31 @@ Pravastatin은 CYP3A4로 대사되지 않아, 리토나비르 등으로 부스�
 | [14727985](https://pubmed.ncbi.nlm.nih.gov/14727985/) | 2002 | 리뷰 | Am J Cardiovasc Drugs | 프로테아제 억제제 관련 고지혈증의 관리 |
 | [12904155](https://pubmed.ncbi.nlm.nih.gov/12904155/) | 2002 | 미분류 | Expert Opin Drug Saf | 프로테아제 억제제 관련 고지혈증에서 스타틴의 위험-이득 평가 |
 
+<!-- review:begin kr-lt-20261225-pravastatin_sodium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Pravastatin Sodium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01557075](https://clinicaltrials.gov/study/NCT01557075) | Aspirin Mono Therapy 12-months After Drug-eluting Stents Implantation | Phase 4 | Unknown | 2000 | Hong Myeong-Ki | 2010-07 – 2015-08 |
+| [NCT01857843](https://clinicaltrials.gov/study/NCT01857843) | Early Effects of Intensive Lipid Lowering Treatment With Ezetimibe/ Simvastatin (Vytorin®) Assessed by Virtual Histology-Intravascular Ultrasound (VH-… | Phase 4 | Completed | 160 | Severance Hospital | 2009-11 – 2014-01 |
+| [NCT01502904](https://clinicaltrials.gov/study/NCT01502904) | Neointimal Coverage After Implantation of Biolimus Eluting Stent With Biodegradable Polymer: Optical Coherence Tomographic Assessment According to the… | Phase 4 | Completed | 120 | Severance Hospital | 2010-07 – 2015-06 |
+| [NCT00701285](https://clinicaltrials.gov/study/NCT00701285) | South Korean Pitavastatin Heart Failure Study | Phase 4 | Completed | 70 | SEOUL St. Mary's Hospital | 2008-07 – 2014-05 |
+| [NCT02305355](https://clinicaltrials.gov/study/NCT02305355) | Efficacy and Safety of Prescription Omega-3 Fatty Acid Added to Stable Statin Therapy in Patients With Type 2 Diabetes and Hypertriglyceridemia | Phase 4 | Completed | 68 | Bucheon St. Mary's Hospital | 2009-02 – 2011-02 |
+| [NCT02992548](https://clinicaltrials.gov/study/NCT02992548) | Effect of Pravastatin on Erythrocyte Membrane Fatty Acid Contents in Patients With Chronic Kidney Disease | Phase 4 | Completed | 62 | Dong-A University · Inje University, Pusan Paik Hospital | 2015-09 – 2018-12-31 |
+| [NCT01856374](https://clinicaltrials.gov/study/NCT01856374) | Serial EValuation of multiplE Coronary Artery Diseases by an Optical Coherence Tomography; Assessment of the Changes of de Novo Lesions and Comparison… | Phase 4 | Completed | 60 | Severance Hospital | 2011-08 – 2014-10 |
+| [NCT01004237](https://clinicaltrials.gov/study/NCT01004237) | Additive Effects of Pravastatin and Valsartan | Phase 4 | Completed | 52 | Gil Medical Center | 2009-11 – 2012-04 |
+| [NCT02754739](https://clinicaltrials.gov/study/NCT02754739) | Effect of Pravastatin in the Subjects With Prediabetes or Early Diabetes | Phase 4 | Completed | 44 | Division of Endocrinology and Metabolism, Department of Internal Medicine, Samsung Medical Center, Sungkyunkwan University School of Medicine | 2014-04-15 – 2017-08-31 |
+| [NCT01872845](https://clinicaltrials.gov/study/NCT01872845) | A Trial Comparing the Effect of Pravastatin and Rosuvastatin on Atherosclerosis Progression Measured by Carotid Intima Media Thickness in Patients Wit… | N/A | Completed | 671 | Severance Hospital | 2013-06-12 – 2017-05-25 |
+| [NCT01857921](https://clinicaltrials.gov/study/NCT01857921) | Combination Effects of High-dose Statin and Trimetazidine on Patients With Aspirin Mono Antiplatelet Therapy 12-months After Coronary Artery Bypass Su… | N/A | Completed | 290 | Severance Hospital | 2010-12 – 2018-04-08 |
+| [NCT02155530](https://clinicaltrials.gov/study/NCT02155530) | COmparison and Modification in Neointimal Pattern Assessed by Optical Coherence Tomography With High Versus Moderate Efficacy Statin Treatment After D… | N/A | Completed | 30 | Severance Hospital | 2014-06 – 2016-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 13건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-pravastatin_sodium-1 -->
+
 ## 한국 시판 정보
 
 단일 성분 제제 중 유효한 허가 18건입니다.
@@ -165,6 +190,7 @@ Pravastatin은 CYP3A4로 대사되지 않아, 리토나비르 등으로 부스�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 18건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

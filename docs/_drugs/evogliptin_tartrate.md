@@ -62,6 +62,31 @@ ChEMBL(EMBL-EBI)에 등록된 Evogliptin Tartrate의 작용 기전(비공식 번
 
 따라서 TxGNN 점수는 모델 기반 예측일 뿐이며, 기전상 근거로 보강되지 않은 상태입니다.
 
+<!-- review:begin kr-lt-20261225-evogliptin_tartrate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Evogliptin Tartrate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04521452](https://clinicaltrials.gov/study/NCT04521452) | Randomized, Open-label Trial of Inhibitory Effect of Evogliptin on Progression of CAVD | Phase 4 | Unknown | 218 | Asan Medical Center | 2020-09 – 2024-09 |
+| [NCT02974504](https://clinicaltrials.gov/study/NCT02974504) | Phase IV Clinical Trial to Investigate the Effect on Blood Glucose of Evogliptin in Patients With Type 2 Diabetes(EVERGREEN) | Phase 4 | Completed | 207 | Division of Endocrinology and Metabolism, Department of Internal Medicine, Samsung Medical Center, Sungkyunkwan University School of Medicine | 2016-09 – 2018-03 |
+| [NCT04706637](https://clinicaltrials.gov/study/NCT04706637) | A Clinical Trial to Evaluate the Bone Metabolism and the Blood Sugar of Evogliptin and Dapagliflozin | Phase 4 | Unknown | 120 | GangNeung Asan Hospital · Inha University Hospital · Kyung Hee University Hospital 외 4곳 | 2021-02-01 – 2023-01-31 |
+| [NCT04653779](https://clinicaltrials.gov/study/NCT04653779) | A Clinical Trial to Evaluate the Preference Regarding Convenience of Medication and Efficacy/Safety of SUGAMET®XR Tablet 5/1000mg | Phase 4 | Unknown | 54 | Suncheonhyang Bucheon Hospital · Se-jong hospital | 2020-12 – 2021-07 |
+| [NCT03910361](https://clinicaltrials.gov/study/NCT03910361) | Efficacy and Safety of Evoglitin in Patients With Type 2 Diabetes and Non-alcoholic Fatty Liver Diseases | Phase 4 | Completed | 51 | Samsung Medical Center · Soonchunhyang University Hospital · Keimyung Dongsan University Medical Center 외 4곳 | 2019-04-12 – 2020-07-02 |
+| [NCT05473806](https://clinicaltrials.gov/study/NCT05473806) | Effects of Pioglitazone and Evogliptin on Hepatic Fibrosis in Patients With Chronic Hepatitis B With Type 2 Diabetes | Phase 4 | Unknown | 28 | Gangnam Severance Hospital · Samsung seoul Hospital · Seoul National University Hospital 외 1곳 | 2020-09-18 – 2023-02-19 |
+| [NCT02587975](https://clinicaltrials.gov/study/NCT02587975) | Effect of Evogliptin on Bone Metabolism in Human | Phase 4 | Unknown | 20 | Dongguk University Ilsan Hospital | 2016-06 – 2017-03 |
+| [NCT04170998](https://clinicaltrials.gov/study/NCT04170998) | Efficacy and Safety of Evogliptin When Added to Ongoing Metformin and Dapagliflozin Combination Therapy in Patients With Type 2 Diabetes Who Have Inad… | Phase 3 | Completed | 283 | Seoul St, Mary's Hospital,The Catholic University of Korea | 2020-01-02 – 2021-12-08 |
+| [NCT02949193](https://clinicaltrials.gov/study/NCT02949193) | Efficacy and Safety of Evogliptin add-on to Metformin in Patients With type2 Diabetes | Phase 3 | Completed | 222 | Kangbuk Samsung Medical Center | 2013-05 – 2015-05 |
+| [NCT04356742](https://clinicaltrials.gov/study/NCT04356742) | Efficacy and Safety of Dapagliflozin When Added to Ongoing Metformin and Evogliptin Combination Therapy in Patients With Type 2 Diabetes Who Have Inad… | Phase 3 | Completed | 198 | The Catholic University of Korea Bucheon St. Mary's Hospital | 2020-05-26 – 2022-02-23 |
+| [NCT02946541](https://clinicaltrials.gov/study/NCT02946541) | A Clinical Trial to Investigate the Efficacy and Safety of Evogliptin | Phase 3 | Completed | 160 | Kangdong Sacred Heart Hospital | 2013-07 – 2015-04 |
+| [NCT03667300](https://clinicaltrials.gov/study/NCT03667300) | Effect of Evogliptin on Albuminuria in Patients With Type 2 Diabetes and Renal Insufficiency | Phase 2 | Completed | 209 | Samsung Medical Center | 2017-03-16 – 2019-05-14 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 17건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-evogliptin_tartrate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -129,6 +154,7 @@ ChEMBL(EMBL-EBI)에 등록된 Evogliptin Tartrate의 작용 기전(비공식 번
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1779710 (evogliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1779710) |
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [ChEMBL CHEMBL1779710 (evogliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1779710) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 10건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -84,6 +84,26 @@ TxGNN 모델은 **원발성 피부 T세포 림프종(Primary Cutaneous T-cell Ly
 | [40821495](https://pubmed.ncbi.nlm.nih.gov/40821495/) | 2025 | 증례 보고 | Proceedings (Baylor Univ. Med. Center) | 피부 가성림프종 환자에서 mometasone과 tacrolimus 치료가 실패한 후 tapinarof로 치료한 사례. 림프종 자체에 대한 mometasone 효능 근거는 아님 |
 | [25442255](https://pubmed.ncbi.nlm.nih.gov/25442255/) | 2015 | 증례 보고 | Journal of Cutaneous Pathology | CD8+CD56+ 세포독성 면역표현형을 보인 소아 균상식육종 사례. 진단 관련 보고이며 mometasone 효능 근거는 아님 |
 
+<!-- review:begin kr-lt-20261225-mometasone-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Mometasone을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02554786](https://clinicaltrials.gov/study/NCT02554786) | A Multicenter Randomized 52 Week Treatment Double-blind, Triple Dummy Parallel Group Study to Assess the Efficacy and Safety of QMF149 Compared to Mom… | Phase 3 | Completed | 2216 | Novartis Investigative Site | 2015-12-29 – 2019-06-28 |
+| [NCT02498509](https://clinicaltrials.gov/study/NCT02498509) | Clinical Trial to Evaluate the Efficacy and Safety of CKD-342 | Phase 3 | Completed | 459 | Samsung Medical Center | 2015-05 – 2016-05 |
+| [NCT01470053](https://clinicaltrials.gov/study/NCT01470053) | Efficacy and Safety of Mometasone Furoate Plus Azelastine HCl Combination Versus Mometasone Furoate Alone or Azelastine Alone in Patients With Perenni… | Phase 3 | Completed | 347 | Seoul National University Hospital | 2011-03 – 2012-11 |
+| [NCT06834347](https://clinicaltrials.gov/study/NCT06834347) | A Phase 3 Study to Assess the Efficacy, Safety, and Tolerability of Itepekimab (Anti-IL-33 mAb) in Participants With Inadequately-controlled Chronic R… | Phase 3 | Active Not Recruiting | 231 | Investigational Site Number : 4100005 · Investigational Site Number : 4100009 · Investigational Site Number : 4100008 외 5곳 | 2025-02-12 – 2027-03-26 |
+| [NCT00941798](https://clinicaltrials.gov/study/NCT00941798) | Safety of QMF149 Twisthaler® in Adolescent and Adult Patients With Asthma | Phase 2 | Completed | 2283 | Novartis Investigative Site · Novartis Investigator Site | 2009-07 – 2011-05 |
+| [NCT01609478](https://clinicaltrials.gov/study/NCT01609478) | Efficacy, Safety and Pharmacokinetics of Indacaterol Acetate in Patients With Persistent Asthma | Phase 2 | Completed | 335 | Novartis Investigative Site | 2012-08 – 2013-07 |
+| [NCT06691113](https://clinicaltrials.gov/study/NCT06691113) | A Proof-of-Concept Study to Assess the Efficacy, Safety and Tolerability of Itepekimab (Anti--IL-33 mAb) in Participants With Chronic Rhinosinusitis W… | Phase 2 | Completed | 66 | Investigational Site Number : 4100005 · Investigational Site Number : 4100003 · Investigational Site Number : 4100004 외 2곳 | 2024-12-16 – 2026-08-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 7건이 확인되었고 그중 7건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-mometasone-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -170,6 +190,7 @@ TxGNN 모델은 **원발성 피부 T세포 림프종(Primary Cutaneous T-cell Ly
 | 2026-12-01 | 제형: 비강분무제 외에 외용제 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | 전제 삭제: 비강분무제만 있다는 전제 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

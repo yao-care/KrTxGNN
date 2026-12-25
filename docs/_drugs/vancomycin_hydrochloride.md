@@ -71,6 +71,29 @@ TxGNN 모델은 **미만성 피부경화증(diffuse scleroderma)**에 효과가 
 |------|-----|------|------|---------|
 | [31541072](https://pubmed.ncbi.nlm.nih.gov/31541072/) | 2019 | 증례 보고 | The American Journal of Case Reports | 패혈증과 호산구증가를 동반한 미만성 박탈성 발진(홍피증 의심) 증례이며, 피부경화증에 대한 vancomycin 효능 근거는 아님 |
 
+<!-- review:begin kr-lt-20261225-vancomycin_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Vancomycin Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00084266](https://clinicaltrials.gov/study/NCT00084266) | Nosocomial Pneumonia With Suspected Or Proven Methicillin-Resistant Staphylococcus Aureus (MRSA) | Phase 4 | Completed | 1225 | Pfizer Investigational Site | 2004-10 – 2010-03 |
+| [NCT01984684](https://clinicaltrials.gov/study/NCT01984684) | Delafloxacin vs Vancomycin and Aztreonam for the Treatment of Acute Bacterial Skin and Skin Structure Infections | Phase 3 | Completed | 850 | Melinta 303 Study Site | 2014-05 – 2016-01 |
+| [NCT01499277](https://clinicaltrials.gov/study/NCT01499277) | Evaluation of Ceftaroline Fosamil Versus Vancomycin Plus Aztreonam in the Treatment of Patients With Skin Infections | Phase 3 | Completed | 802 | Research Site | 2012-05 – 2015-01 |
+| [NCT03595553](https://clinicaltrials.gov/study/NCT03595553) | Comparison of Ridinilazole Versus Vancomycin Treatment for Clostridium Difficile Infection | Phase 3 | Completed | 759 | Hallym University Chuncheon Sacred Heart Hospital · Wonju Severance Christian Hospital · Korea University Ansan Hospital 외 12곳 | 2019-01-28 – 2021-11-17 |
+| [NCT01431339](https://clinicaltrials.gov/study/NCT01431339) | Efficacy and Safety of Dalbavancin for the Treatment of Acute Bacterial Skin and Skin Structure Infections | Phase 3 | Completed | 739 | Durata Clinical Site · Durata Study Site | 2011-07 – 2012-12 |
+| [NCT05225558](https://clinicaltrials.gov/study/NCT05225558) | A Phase 2a Study, Effect of Vancomycin With vs Without Delpazolid (LCB01-0371) in Patients With MRSA Bacteremia | Phase 2 | Terminated | 40 | Chosun University Hospital · Chonnam National University Hospital · Seoul National University Bundang Hospital 외 3곳 | 2022-04-26 – 2024-03-18 |
+| [NCT01925066](https://clinicaltrials.gov/study/NCT01925066) | Aerosolized Vancomycin in Methicillin-Resistant Staphylococcus Aureus Pneumonia Under Mechanical Ventilation | Phase 2 | Completed | 20 | Seoul National University Bundang Hospital | 2013-08 – 2017-12 |
+| [NCT01623817](https://clinicaltrials.gov/study/NCT01623817) | Effectiveness of Vancomycin Loading Therapy | N/A | Completed | 20 | Samsung Medical Center | 2012-06 – 2012-12 |
+| [NCT03809260](https://clinicaltrials.gov/study/NCT03809260) | A Clinical Trial for Analysis of Intestinal Microbiome Affecting PK, PD, and Safety of Metformin | N/A | Completed | 20 | SNUBH Clinical trial centor | 2018-12-01 – 2019-02-28 |
+| [NCT03403972](https://clinicaltrials.gov/study/NCT03403972) | Evaluate the Effects of the Environmental Change in Intestine by Antibiotics on the Pharmacokinetic Characteristics of Simvastatin in Healthy Male Vol… | Phase 1 | Completed | 6 | Seoul National University Hospital Clinical Trial Center | 2017-12-06 – 2018-01-11 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 10건이 확인되었고 그중 10건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-vancomycin_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -136,6 +159,7 @@ TxGNN 모델은 **미만성 피부경화증(diffuse scleroderma)**에 효과가 
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 17건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

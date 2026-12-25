@@ -68,6 +68,25 @@ Hyaluronidase는 히알루론산을 분해하는 효소 약물로, 한국에서 
 |------|-----|------|------|---------|
 | [16934027](https://pubmed.ncbi.nlm.nih.gov/16934027/) | 2006 | 증례 보고/증례 시리즈 | Binocular vision & strabismus quarterly | 구후 국소마취 후 드물게 발생하는 복시·사시 합병증의 임상 특성과 치료를 보고 |
 
+<!-- review:begin kr-lt-20261225-hyaluronidase-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Hyaluronidase을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02715804](https://clinicaltrials.gov/study/NCT02715804) | A Study of PEGylated Recombinant Human Hyaluronidase in Combination With Nab-Paclitaxel Plus Gemcitabine Compared With Placebo Plus Nab-Paclitaxel and… | Phase 3 | Terminated | 492 | Dong-A University Hospital · Keimyung University Dongsan Medical Center · Seoul National University Bundang Hospital 외 8곳 | 2016-03-14 – 2019-11-04 |
+| [NCT05388669](https://clinicaltrials.gov/study/NCT05388669) | A Study of Lazertinib With Subcutaneous Amivantamab Compared With Intravenous Amivantamab in Participants With Epidermal Growth Factor Receptor (EGFR)… | Phase 3 | Active Not Recruiting | 418 | National Cancer Center · CHA Bundang Medical Center, CHA University · GyeongSang National University Hospital 외 6곳 | 2022-08-05 – 2027-06-30 |
+| [NCT05256225](https://clinicaltrials.gov/study/NCT05256225) | Testing the Addition of Herceptin Hylecta or Phesgo to the Usual Chemotherapy for HER2 Positive Endometrial Serous Carcinoma or Carcinosarcoma | Phase 3 | Active Not Recruiting | 360 | Keimyung University-Dongsan Medical Center · Samsung Changwon Hospital · Seoul National University Bundang Hospital 외 1곳 | 2022-11-16 – 2027-10-31 |
+| [NCT04347733](https://clinicaltrials.gov/study/NCT04347733) | Hyaluronidase in Intra-articular Steroid Injection Treating the Adhesive Capsulitis for Shoulder | Phase 3 | Completed | 30 | Veterans Health Service Medical Center | 2017-05-02 – 2019-07-16 |
+| [NCT03281369](https://clinicaltrials.gov/study/NCT03281369) | A Study of Multiple Immunotherapy-Based Treatment Combinations in Patients With Locally Advanced Unresectable or Metastatic Gastric or Gastroesophagea… | Phase 1/2 | Terminated | 219 | Seoul National University Bundang Hospital · Korea University Anam Hospital · Seoul National University Hospital 외 4곳 | 2017-10-13 – 2025-10-09 |
+| [NCT07161414](https://clinicaltrials.gov/study/NCT07161414) | A Study to Investigate the Pharmacokinetics and Safety of Subcutaneous Rilvegostomig in Adult Participants With Advanced Solid Tumors Previously Treat… | Phase 1 | Recruiting | 40 | Research Site | 2025-11-25 – 2029-07-24 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-hyaluronidase-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -136,6 +155,7 @@ Hyaluronidase는 히알루론산을 분해하는 효소 약물로, 한국에서 
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Hylenex Recombinant (hyaluronidase) prescribing information, Antares Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3023cc56-ed4b-4e87-b3a1-81b20943f658) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

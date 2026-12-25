@@ -69,6 +69,31 @@ TxGNN 모델은 **고전형 전신 경직 증후군(Classic Stiff Person Syndrom
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-glimepiride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Glimepiride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00949442](https://clinicaltrials.gov/study/NCT00949442) | Lantus Versus NPH: Comparison in Insulin Naive People Not Adequately Controlled With at Least One Oral Anti Diabetics (OAD) Treatment | Phase 4 | Completed | 708 | Investigational Site Number 410005 · Investigational Site Number 410002 · Investigational Site Number 410006 외 3곳 | 2009-07 – 2012-07 |
+| [NCT07365358](https://clinicaltrials.gov/study/NCT07365358) | Evaluate the Efficacy and Safety of Empagliflozin or Glimepiride Combination Therapy in Type 2 Diabetes Mellitus Patients | Phase 4 | Not Yet Recruiting | 200 | Kyung Hee University Hospital at Gangdong | 2026-03 – 2027-08 |
+| [NCT00612144](https://clinicaltrials.gov/study/NCT00612144) | Study Comparing Efficacy and Safety of Amaryl M and Metformin Uptitraion to Type 2 DM | Phase 4 | Completed | 192 | Handok Pharmaceuticals, Co., LTD | 2007-12 – 2009-05 |
+| [NCT01444248](https://clinicaltrials.gov/study/NCT01444248) | Compare the Compliance of Patients Treated With Once-daily (od) or Twice-daily (Bid) Glimepiride and Metformin Fixed Combination Therapy | Phase 4 | Completed | 168 | Handok Pharmaceuticals | 2010-08 – 2012-05 |
+| [NCT02426294](https://clinicaltrials.gov/study/NCT02426294) | Comparison of Pioglitazone Versus Glimepiride in Type 2 Diabetes Inadequately Controlled With Metformin Plus Alogliptin | Phase 4 | Unknown | 154 | Pusan National University Hospital | 2015-02 – 2016-05 |
+| [NCT02564926](https://clinicaltrials.gov/study/NCT02564926) | Foxiga Korea Local Phase 4 Study | Phase 4 | Completed | 125 | Research Site | 2016-01-05 – 2018-01-15 |
+| [NCT00474838](https://clinicaltrials.gov/study/NCT00474838) | Study To Evaluate Beta Cell Function and Glycemic Outcome by Intensive Insulin Therapy | Phase 4 | Completed | 112 | Hanyang University Medical Center · The Catholic University of Korea Bucheon St.Mary's Hospital · Inha University Hospital 외 5곳 | 2007-04 – 2012-12 |
+| [NCT00913367](https://clinicaltrials.gov/study/NCT00913367) | Efficacy/Safety Study of Amaryl®M 1/500 mg Twice Daily Versus Amaryl® 4 mg Both in Combination With Lantus® in Type 2 Diabetes Mellitus | Phase 4 | Completed | 110 | HeeYoung Lee | 2009-05 – 2010-11 |
+| [NCT00708578](https://clinicaltrials.gov/study/NCT00708578) | Optimal Oral Hypoglycaemic Agents (OHA) for Combination With Insulin Glargine (Sulfonylurea vs. Metformin) | Phase 4 | Completed | 99 | Sanofi-Aventis Administrative Office | 2008-05 – 2009-12 |
+| [NCT05975528](https://clinicaltrials.gov/study/NCT05975528) | Effect of Sodium-glucose Cotransporter-2 Inhibitor in Cellular Senescence in Patients With Cardiovascular Diseases or Type 2 Diabetes | Phase 4 | Unknown | 92 | Yonsei University College of Medicine | 2023-06-01 – 2025-12-31 |
+| [NCT00858013](https://clinicaltrials.gov/study/NCT00858013) | Study of the Durability of Glycemic Control With Nateglinide | Phase 4 | Completed | 88 | Hanyang University Medical Center · Myongji Hospital · Inha University Hospital 외 4곳 | 2009-04-24 – 2014-06-25 |
+| [NCT05663736](https://clinicaltrials.gov/study/NCT05663736) | Effect of Gemigliptin Versus Glimepiride on Cardiac Diastolic Function in Patients With Type 2 Diabetes | Phase 4 | Unknown | 80 | Seoul National University Bundang Hospital | 2020-01-01 – 2023-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 35건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-glimepiride-1 -->
+
 ## 한국 시판 정보
 
 아래는 자료에 포함된 허가 중 일부이며, 전체 목록이 아닐 수 있습니다. 허가 건수와 상태는 빠른 개요와 아래 표에 있습니다. 허가 적응증 칸에는 본문 대신 허가 문서 링크만 제공되어 있어 내용을 기재하지 못했습니다.
@@ -149,6 +174,7 @@ TxGNN 모델은 **고전형 전신 경직 증후군(Classic Stiff Person Syndrom
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Glimepiride 3 Mg (glimepiride) prescribing information, Lifsa Drugs LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51157849-7990-4a8b-ae50-eda1baf93cfa) |
 | 2026-11-24 | 단일·복합 표기: “모두 단일 성분 제제로 분류되어 있습니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

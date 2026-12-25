@@ -65,6 +65,28 @@ Hunter-Thompson형 말단중간부 이형성증은 CDMP1/GDF5 유전자 변이�
 
 같은 방식으로 예측된 다른 질환(brachyolmia-amelogenesis imperfecta 증후군, myosclerosis, brachyolmia, pseudoachondroplasia, 소아 특발성 관절염, LACC1 결핍 소아 관절염, 류마티스 결절증, 류마티스인자 양성 다관절 소아 특발성 관절염)도 모두 질환 개선 기전은 확인되지 않았고, 통증 완화라는 간접적 근거만 이론상 가능합니다.
 
+<!-- review:begin kr-lt-20261225-tramadol-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Tramadol을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01019265](https://clinicaltrials.gov/study/NCT01019265) | A Study Comparing Norspan Patch and Oral Tramadol | Phase 4 | Completed | 170 | Asan Medical Center · Hanyang University Medical Center · National Medical Center 외 2곳 | 2008-03 – 2009-05 |
+| [NCT01983111](https://clinicaltrials.gov/study/NCT01983111) | Compare the Efficacy and Safety of Norspan to Tramadol/Acetaminophen With Prolonged Postoperative Pain (PASSION) | Phase 4 | Completed | 136 | Sanggye Paik Hospital, Dept. of Orthopedic Surgery | 2013-10 – 2014-11 |
+| [NCT02416804](https://clinicaltrials.gov/study/NCT02416804) | Postoperative Analgesia With Buprenorphine for Postoperative Pain Control and Quality of Life After Spinal Surgery | Phase 4 | Completed | 69 | Seoul National University Bundang Hospital | 2015-01 – 2017-02 |
+| [NCT02528253](https://clinicaltrials.gov/study/NCT02528253) | A Phase 3 Study of Tanezumab for Chronic Low Back Pain | Phase 3 | Completed | 1832 | CTC Pharmacy, Seoul National University Hospital · Seoul National University Hospital · CTC Pharmacy, Severance Hospital 외 3곳 | 2015-08-18 – 2018-12-20 |
+| [NCT03850587](https://clinicaltrials.gov/study/NCT03850587) | Clinical Trial of YYC301 for Treatment of Osteoarthritis of the Knee | Phase 2 | Completed | 261 | Dong-A University Hospital. · Bundang Seoul University Hospital · Gachon University Gil Medical Center 외 7곳 | 2018-08-30 – 2020-09-07 |
+| [NCT02307305](https://clinicaltrials.gov/study/NCT02307305) | Does Duloxetine Reduce Chronic Pain After Total Knee Arthroplasty? | Phase 2 | Unknown | 168 | Department of Orthopaedic Surgery, Hanyang University, College of Medicine | 2014-08 – 2016-12 |
+| [NCT02883569](https://clinicaltrials.gov/study/NCT02883569) | Comparative Effectiveness Study for Surgery vs. Non-Surgery in Patients With Low Back Pain | N/A | Completed | 1102 | Seoul National University Hospital | 2016-09 – 2021-12 |
+| [NCT01778075](https://clinicaltrials.gov/study/NCT01778075) | A Study to Assess the Bioequivalence of a New ULTRACET Extended Release (ER) Tablet With Respect to a Marketed ULTRACET ER Tablet Under Fasted Conditi… | Phase 1 | Completed | 56 | Seoul | 2012-12 – 2013-02 |
+| [NCT03775629](https://clinicaltrials.gov/study/NCT03775629) | Drug-Drug Interaction Study of "CG100650" in Healthy Volunteers | Phase 1 | Completed | 41 | Seoul National University Hospital | 2018-12-01 – 2019-04-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 9건이 확인되었고 그중 9건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-tramadol-1 -->
+
 ## 한국 시판 정보
 
 허가 목록은 일부일 수 있으며, 아래는 그중 주요 5건입니다. 허가 적응증 본문은 정리된 데이터에 포함되어 있지 않아 허가 문서 링크로만 확인됩니다.
@@ -141,6 +163,7 @@ Hunter-Thompson형 말단중간부 이형성증은 CDMP1/GDF5 유전자 변이�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -67,6 +67,28 @@ TxGNN 모델은 **다발성 내분비 종양(multiple endocrine neoplasia)**에 
 
 참고로 TxGNN 상위 예측에는 HIV 감염, 류마티스 관절염, 근위축성 측삭경화증, 거대세포바이러스 감염 등 기전적 근거가 약한 질환과 수의학 질환이 다수 포함되어 있습니다. 이 점수는 TxGNN 모델(딥러닝)이 산출한 것으로 관련 질환 간에 모델이 학습한 유사성을 반영할 수 있을 뿐 생물학적 근거는 아니므로, 해석에 주의가 필요합니다.
 
+<!-- review:begin kr-lt-20261225-lurbinectedin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Lurbinectedin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05153239](https://clinicaltrials.gov/study/NCT05153239) | Clinical Trial of Lurbinectedin as Single-agent or in Combination With Irinotecan Versus Topotecan or Irinotecan in Patients With Relapsed Small-cell… | Phase 3 | Completed | 705 | Chungbuk National University Hospital · CHA Bundang Medical Center, CHA University · The Catholic University of Korea, St.Vincents Hospital 외 6곳 | 2022-07-22 – 2026-04-10 |
+| [NCT06801834](https://clinicaltrials.gov/study/NCT06801834) | Study of Sacituzumab Govitecan Versus Standard of Care in Participants With Previously Treated Extensive Stage Small Cell Lung Cancer | Phase 3 | Recruiting | 695 | Samsung Changwon Hospital · Chonnam National University Hwasun Hospital · Korea University Anam Hospital 외 9곳 | 2025-04-04 – 2029-10 |
+| [NCT05091567](https://clinicaltrials.gov/study/NCT05091567) | A Phase III, Open-Label Study of Maintenance Lurbinectedin in Combination With Atezolizumab Compared With Atezolizumab in Participants With Extensive-… | Phase 3 | Active Not Recruiting | 660 | Chungbuk National University Hospital · Chilgok Kyungpook National University Medical Center · Samsung Changwon Hospital 외 5곳 | 2021-11-18 – 2028-02-28 |
+| [NCT07625644](https://clinicaltrials.gov/study/NCT07625644) | BL-M14D1 Plus Atezolizumab vs Standard of Care in First-Line Extensive-Stage Small Cell Lung Cancer (BrenDeLL-Lung01) | Phase 3 | Recruiting | 550 | National Cancer Center · Cha University Bundang Medical Center · Chonnam National University Hwasun Hospital 외 4곳 | 2026-08-04 – 2031-06 |
+| [NCT06203210](https://clinicaltrials.gov/study/NCT06203210) | A Study of Ifinatamab Deruxtecan Versus Treatment of Physician's Choice in Subjects With Relapsed Small Cell Lung Cancer | Phase 3 | Recruiting | 540 | Chungbuk National University Hospital · Kyungpook National University Chilgok Hospital · Seoul National University Bundang Hospital 외 6곳 | 2024-05-21 – 2029-12-01 |
+| [NCT05740566](https://clinicaltrials.gov/study/NCT05740566) | Study Comparing Tarlatamab With Standard of Care Chemotherapy in Relapsed Small Cell Lung Cancer | Phase 3 | Active Not Recruiting | 509 | Chungbuk National University Hospital · National Cancer Center · Gachon University Gil Hospital 외 7곳 | 2023-05-31 – 2028-11-30 |
+| [NCT07155174](https://clinicaltrials.gov/study/NCT07155174) | A Study to Evaluate the Optimal Dose, Adverse Events and Change in Disease Activity of Intravenous ABBV-706 in Combination With Atezolizumab Versus St… | Phase 2 | Recruiting | 180 | National Cancer Center /ID# 277434 · Chungbuk National University Hospital /ID# 277429 · Seoul National University Hospital /ID# 277271 외 3곳 | 2025-11-25 – 2031-09 |
+| [NCT07640932](https://clinicaltrials.gov/study/NCT07640932) | Lurbinectedin Plus Paclitaxel Versus Paclitaxel in Patients With Previously Treated Small Cell Lung Cancer | Phase 2 | Recruiting | 69 | Yonsei University Health System, Severance Hospital | 2026-11 – 2029-02 |
+| [NCT07121478](https://clinicaltrials.gov/study/NCT07121478) | Patients With High-grade Pancreatic Neuroendocrine Tumors | Phase 2 | Enrolling By Invitation | 46 | National Cancer Center | 2025-09-23 – 2029-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 9건이 확인되었고 그중 9건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-lurbinectedin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -141,6 +163,7 @@ TxGNN 모델은 **다발성 내분비 종양(multiple endocrine neoplasia)**에 
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Zepzelca (lurbinectedin) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=632bb50c-3bcb-4c85-9056-fc33410550ae) |
 | 2026-12-01 | „허가된 단일 성분 주사제“ → 허가 자료의 제품 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

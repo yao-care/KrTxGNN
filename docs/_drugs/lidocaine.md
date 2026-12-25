@@ -67,6 +67,31 @@ Lidocaine은 나트륨 채널 차단 작용을 가진 국소마취제로, 한국
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-lidocaine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Lidocaine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02770690](https://clinicaltrials.gov/study/NCT02770690) | the Effect of Spray on Propofol Injection Pain | Phase 4 | Completed | 90 | Youngeun Moon | 2016-04 – 2016-11 |
+| [NCT01608373](https://clinicaltrials.gov/study/NCT01608373) | The Effect of Intravenous Lidocaine and Intraperitoneal Lidocaine Irrigation on Pain After Laparoscopic Cholecystectomy | Phase 4 | Unknown | 83 | Hyun Kang | 2011-07 – 2014-07 |
+| [NCT01485939](https://clinicaltrials.gov/study/NCT01485939) | Lidocaine Patch for Postoperative Analgesia After Laparoscopic Cholecystectomy | Phase 4 | Unknown | 80 | Seoul national university Bundang hospital | 2011-11 – 2012-05 |
+| [NCT06710405](https://clinicaltrials.gov/study/NCT06710405) | The Effect of Intraoperative Intravenous Lidocaine Infusion on Postoperative Pain and Recovery in Children (< 7 Years Old) Undergoing Thoracoscopic Su… | Phase 4 | Recruiting | 80 | Seoul National University Hospital | 2024-12-09 – 2026-12-31 |
+| [NCT02696369](https://clinicaltrials.gov/study/NCT02696369) | Trial to Evaluate the Efficacy on Local Anesthesia and Safety of 2% Lidocaine HCl With Different Epinephrine Concentration in Patients Undergoing Surg… | Phase 4 | Completed | 65 | Huons | 2014-12 – 2015-08 |
+| [NCT01291979](https://clinicaltrials.gov/study/NCT01291979) | The Effect of Intravenous Lidocaine on Pain After Tonsillectomy | Phase 4 | Unknown | 62 | ChungAng University | 2011-02 – 2012-01 |
+| [NCT02205502](https://clinicaltrials.gov/study/NCT02205502) | Lidocaine as Local Anesthetics in Children Under Ketamine Sedation | Phase 4 | Unknown | 58 | Seoul National University Bundang Hospital | 2013-12 – 2018-10 |
+| [NCT01608360](https://clinicaltrials.gov/study/NCT01608360) | The Effect of Intravenous Lidocaine on Pain After Thyroidectomy | Phase 4 | Unknown | 56 | ChungAng University | 2011-07 – 2014-12 |
+| [NCT01319682](https://clinicaltrials.gov/study/NCT01319682) | The Effect of Intravenous Lidocaine on Pain After Lumbar Spinal Fusion | Phase 4 | Completed | 54 | ChungAng University | 2011-03 – 2013-02 |
+| [NCT03731988](https://clinicaltrials.gov/study/NCT03731988) | Efficacy of Ablative Fractional Laser-assisted Photodynamic Therapy According to the Laser Density for Actinic Keratosis | Phase 4 | Completed | 47 | Dong-A University | 2017-02-01 – 2018-10-24 |
+| [NCT02597140](https://clinicaltrials.gov/study/NCT02597140) | Pilot Study of Effect of Intravenous Lidocaine on Propofol Requirement in Facial Plastic Surgery | Phase 4 | Completed | 40 | Chung-Ang University Hospital | 2015-08 – 2016-05 |
+| [NCT03170050](https://clinicaltrials.gov/study/NCT03170050) | Clinical Trial of YYD701-2 for Treatment of Nasolabial Folds | Phase 3 | Completed | 107 | Chung-Ang Univ. Medical Center · Konkuk University Medical Center | 2017-03-01 – 2017-11-21 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 55건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-lidocaine-1 -->
+
 ## 한국 시판 정보
 
 확인된 허가는 최소 20건이며 전체 목록이 아닐 수 있습니다. 아래는 적응증 텍스트가 확인되는 주요 허가입니다. 확인된 목록에는 안과용 제형이 없습니다.
@@ -147,6 +172,7 @@ Lidocaine은 나트륨 채널 차단 작용을 가진 국소마취제로, 한국
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 18건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

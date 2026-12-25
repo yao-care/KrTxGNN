@@ -77,6 +77,31 @@ Metronidazole은 혐기성 세균과 원충 감염 치료에 널리 쓰이는 �
 | [16496064](https://pubmed.ncbi.nlm.nih.gov/16496064/) | 2005 | 증례보고 | J Formos Med Assoc | AIDS 환자의 CMV·아메바성 대장염에 의한 천공. 폐포자충증 근거 아님 |
 | [42178576](https://pubmed.ncbi.nlm.nih.gov/42178576/) | 2026 | 증례보고 | J Med Case Rep | 사코이드증에서 첫 증상으로 나타난 소뇌 농양. 폐포자충증 근거 아님 |
 
+<!-- review:begin kr-lt-20261225-metronidazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Metronidazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01792700](https://clinicaltrials.gov/study/NCT01792700) | Long-term Follow up Helicobacter Pylori Reinfection Rate After Second-Line Treatment: Bismuth-Containing Quadruple Therapy Versus Moxifloxacin-Based T… | Phase 4 | Completed | 648 | Seoul National University Bundang Hospital | 2003-01 – 2010-12 |
+| [NCT01922765](https://clinicaltrials.gov/study/NCT01922765) | Concomitant Therapy of H. Pylori | Phase 4 | Unknown | 540 | Yeouido St. Mary's Hospital | 2013-08 – 2014-02 |
+| [NCT03130452](https://clinicaltrials.gov/study/NCT03130452) | Helicobacter Pylori Eradication Study | Phase 4 | Completed | 423 | Inje University Busan Paik hosipital | 2016-12-17 – 2019-05-31 |
+| [NCT01887249](https://clinicaltrials.gov/study/NCT01887249) | 15-day Sequential Therapy for Helicobacter Pylori Infection in Korea | Phase 4 | Completed | 287 | Seoul National University Bundang Hospital | 2010-05 – 2013-07 |
+| [NCT00841854](https://clinicaltrials.gov/study/NCT00841854) | Comparison of 7-day and 14-day Bismuth Based Quadruple Therapy for Secondary Helicobacter Pylori Eradication | Phase 4 | Completed | 199 | Asan Medical Center | 2008-06 – 2010-11 |
+| [NCT01445678](https://clinicaltrials.gov/study/NCT01445678) | Study Comparing the Safety and Efficacy of Intravenous CXA-201 and Intravenous Meropenem in Complicated Intraabdominal Infections | Phase 3 | Completed | 494 | Wŏnju · Incheon · Suwon 외 1곳 | 2011-12-23 – 2013-10-15 |
+| [NCT01726023](https://clinicaltrials.gov/study/NCT01726023) | Compare Ceftazidime-Avibactam + Metronidazole vs Meropenem for Hospitalized Adults With Complicated Intra-Abd Infections | Phase 3 | Completed | 486 | Research Site | 2013-01 – 2015-03 |
+| [NCT00453349](https://clinicaltrials.gov/study/NCT00453349) | A Trial Comparing Moxifloxacin Versus Levofloxacin Plus Metronidazole In Uncomplicated Pelvic Inflammatory Disease | Phase 3 | Completed | 460 | Seoul | 2007-01 – 2008-05 |
+| [NCT00769171](https://clinicaltrials.gov/study/NCT00769171) | Dragon Study (the Safety and Efficacy for Treatment of Patients With Complicated Intra Abdominal Infections) | Phase 3 | Completed | 364 | Uijeongbu-si · Incheon · Seoul | 2005-10 – 2007-01 |
+| [NCT01644643](https://clinicaltrials.gov/study/NCT01644643) | Ceftazidime-Avibactam for the Treatment of Infections Due to Ceftazidime Resistant Pathogens | Phase 3 | Completed | 345 | Research Site | 2013-01 – 2014-09 |
+| [NCT00425113](https://clinicaltrials.gov/study/NCT00425113) | Metronidazole for Pulmonary Tuberculosis (South Korea) | Phase 2 | Completed | 35 | National Masan Tuberculosis Hospital · Yonsei University College of Medicine | 2006-12 – 2013-02 |
+| [NCT02373280](https://clinicaltrials.gov/study/NCT02373280) | The Efficacy of the 7 Days Tailored Therapy as the 1st Eradication of H. Pylori Infection | N/A | Recruiting | 600 | Seoul National University Bundang Hospital | 2014-08 – 2027-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 16건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-metronidazole-1 -->
+
 ## 한국 시판 정보
 
 한국 허가 자료의 제품 중 다수는 수출용입니다(허가 건수와 상태는 빠른 개요와 아래 표 참조). 허가 적응증 본문은 허가사항 PDF 링크로만 제공되어 요약하지 못했습니다. 주요 5건은 다음과 같습니다.
@@ -157,6 +182,7 @@ Metronidazole은 혐기성 세균과 원충 감염 치료에 널리 쓰이는 �
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
 | 2026-12-01 | „17건의 유효 허가“ → 다수가 수출용 + 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 17건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

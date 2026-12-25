@@ -75,6 +75,31 @@ TxGNN 모델은 **폐고혈압(pulmonary hypertension)**에 효과가 있을 수
 |------|-----|------|------|---------|
 | [35730191](https://pubmed.ncbi.nlm.nih.gov/35730191/) | 2023 | 증례 보고 (이상반응) | Journal of Oncology Pharmacy Practice | 진행성 유방암 환자에서 alpelisib 유발 간질성 폐질환 사례. 치료 효과가 아닌 이상반응 보고 |
 
+<!-- review:begin kr-lt-20261225-alpelisib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Alpelisib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05501886](https://clinicaltrials.gov/study/NCT05501886) | Gedatolisib Plus Fulvestrant With or Without Palbociclib vs Standard-of-Care for the Treatment of Patients With Advanced or Metastatic HR+/HER2- Breas… | Phase 3 | Active Not Recruiting | 701 | Asan Medical Center · Gangnam Severance Hospital · Korea University Anam Hospital 외 3곳 | 2022-12-08 – 2026-12-31 |
+| [NCT02437318](https://clinicaltrials.gov/study/NCT02437318) | Study Assessing the Efficacy and Safety of Alpelisib Plus Fulvestrant in Men and Postmenopausal Women With Advanced Breast Cancer Which Progressed on… | Phase 3 | Completed | 572 | Novartis Investigative Site | 2015-07-23 – 2023-06-09 |
+| [NCT05646862](https://clinicaltrials.gov/study/NCT05646862) | A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, H… | Phase 3 | Recruiting | 420 | Kyungpook National University Chilgok Hospital · National Cancer Center · CHA Bundang Medical Center 외 9곳 | 2023-06-07 – 2029-03-30 |
+| [NCT04729387](https://clinicaltrials.gov/study/NCT04729387) | Alpelisib Plus Olaparib in Platinum-resistant/Refractory, High-grade Serous Ovarian Cancer, With no Germline BRCA Mutation Detected | Phase 3 | Terminated | 358 | Novartis Investigative Site | 2021-07-22 – 2026-01-19 |
+| [NCT04251533](https://clinicaltrials.gov/study/NCT04251533) | Study Assessing the Efficacy and Safety of Alpelisib + Nab-paclitaxel in Subjects With Advanced TNBC Who Carry Either a PIK3CA Mutation or Have PTEN L… | Phase 3 | Terminated | 137 | Novartis Investigative Site | 2020-06-08 – 2026-02-05 |
+| [NCT03056755](https://clinicaltrials.gov/study/NCT03056755) | Study Assessing the Efficacy and Safety of Alpelisib Plus Fulvestrant or Letrozole, Based on Prior Endocrine Therapy, in Patients With PIK3CA Mutant,… | Phase 2 | Completed | 383 | Novartis Investigative Site | 2017-08-29 – 2024-11-12 |
+| [NCT05563220](https://clinicaltrials.gov/study/NCT05563220) | Open-Label Umbrella Study To Evaluate Safety And Efficacy Of Elacestrant In Various Combination In Participants With Metastatic Breast Cancer | Phase 1/2 | Recruiting | 370 | Seoul National University Bundang Hospital · Asan Medical Center · Gangnam Severance Hospital 외 3곳 | 2023-01-24 – 2028-12-28 |
+| [NCT01602315](https://clinicaltrials.gov/study/NCT01602315) | A Phase Ib/II Study of BYL719 and Cetuximab in Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma | Phase 1/2 | Terminated | 179 | Novartis Investigative Site | 2012-11-12 – 2016-09-16 |
+| [NCT04753203](https://clinicaltrials.gov/study/NCT04753203) | Alpelisib and Capecitabine in Patients With PIK3CA Mutant mCRC Patients | Phase 1/2 | Unknown | 65 | Korea University Anam Hospital | 2021-02-28 – 2025-02-28 |
+| [NCT04526470](https://clinicaltrials.gov/study/NCT04526470) | Alpelisib and Paclitaxel in PIK3CA-altered Gastric Cancer | Phase 1/2 | Unknown | 55 | Seoul National University Bundang Hospital · Asan Medical Center | 2020-09-01 – 2024-12 |
+| [NCT04188548](https://clinicaltrials.gov/study/NCT04188548) | A Study of LY3484356 in Participants With Advanced or Metastatic Breast Cancer or Endometrial Cancer | Phase 1 | Active Not Recruiting | 379 | Severance Hospital, Yonsei University Health System · Seoul National University Hospital · Asan Medical Center 외 1곳 | 2019-12-10 – 2027-12 |
+| [NCT02058381](https://clinicaltrials.gov/study/NCT02058381) | A Phase Ib Dose De-escalation Study With BYL719 in Premenopausal Patients With Locally Advanced or Metastatic Breast Cancer | Phase 1 | Completed | 40 | Novartis Investigative Site | 2014-05-06 – 2018-06-19 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 12건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-alpelisib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -142,6 +167,7 @@ TxGNN 모델은 **폐고혈압(pulmonary hypertension)**에 효과가 있을 수
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Piqray (alpelisib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b) |
 | 2026-12-01 | „허가되어 있음“ → 허가 자료의 제품 + 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

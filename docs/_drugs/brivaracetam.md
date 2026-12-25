@@ -67,6 +67,23 @@ TxGNN 모델은 **베타-케토티올라제 결핍증(beta-ketothiolase deficien
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-brivaracetam-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Brivaracetam을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00175916](https://clinicaltrials.gov/study/NCT00175916) | Follow-up Trial to Evaluate Long-term Safety and Efficacy of Brivaracetam in Subjects Suffering From Epilepsy | Phase 3 | Completed | 853 | 655 · 652 · 653 외 2곳 | 2005-09 – 2019-05 |
+| [NCT01261325](https://clinicaltrials.gov/study/NCT01261325) | Brivaracetam Efficacy and Safety Study in Subjects With Partial Onset Seizures | Phase 3 | Completed | 768 | 753 · 752 · 750 외 2곳 | 2010-12 – 2014-05 |
+| [NCT01339559](https://clinicaltrials.gov/study/NCT01339559) | Brivaracetam Safety and Efficacy Follow-up Study in Subjects With Epilepsy | Phase 3 | Completed | 767 | 753 · 750 · 751 외 1곳 | 2011-05-11 – 2019-04-18 |
+| [NCT00504881](https://clinicaltrials.gov/study/NCT00504881) | Brivaracetam as add-on Treatment in Adolescents and Adults Suffering From Epilepsy | Phase 3 | Completed | 480 | Gwangju · Seoul | 2007-10 – 2008-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-brivaracetam-1 -->
+
 ## 한국 시판 정보
 
 허가 건수와 상태는 빠른 개요에 있으며, 아래는 주요 5건입니다. 허가 적응증은 PDF 링크로만 제공되어 본문을 확인할 수 없습니다. 목록은 일부일 수 있습니다.
@@ -145,6 +162,7 @@ TxGNN 모델은 **베타-케토티올라제 결핍증(beta-ketothiolase deficien
 | 2026-11-20 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [DailyMed: Briviact (brivaracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c) |
 | 2026-11-24 | 단일·복합 표기: “총 20건의 단일 성분 허가가 유효 상태로 기록되어 있으며, 아래는 주요…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 16건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

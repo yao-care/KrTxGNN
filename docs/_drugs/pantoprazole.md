@@ -67,6 +67,31 @@ TxGNN 모델은 **십이지장 폐색(duodenal obstruction)**에 효과가 있�
 
 관련 임상시험 등록은 없습니다.
 
+<!-- review:begin kr-lt-20261225-pantoprazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Pantoprazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00841854](https://clinicaltrials.gov/study/NCT00841854) | Comparison of 7-day and 14-day Bismuth Based Quadruple Therapy for Secondary Helicobacter Pylori Eradication | Phase 4 | Completed | 199 | Asan Medical Center | 2008-06 – 2010-11 |
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Wŏnju · Goyang-si · Seongnam-si 외 4곳 | 2013-02-28 – 2021-06-15 |
+| [NCT00312806](https://clinicaltrials.gov/study/NCT00312806) | Effect of Pantoprazole on the Symptoms of Acid Reflux Disease in Adult Patients (BY1023/M3-341) | Phase 3 | Completed | 2000 | Altana Pharma/Nycomed | 2006-05 – 2007-07 |
+| [NCT02084420](https://clinicaltrials.gov/study/NCT02084420) | Efficacy/Safety Study as H. Pylori Eradication of Triple Therapy for 7 Days Treatment | Phase 3 | Completed | 323 | Soonchunhang University Hospital · Inje Busan Paik Hospital · Pusan National University Hospital 외 15곳 | 2012-12 – 2014-01 |
+| [NCT02533349](https://clinicaltrials.gov/study/NCT02533349) | Trial of Proton Pump Inhibitor With Prokinetics or Placebo in Patients With Laryngopharyngeal Reflux Disease | Phase 3 | Unknown | 200 | Samsung Medical Center | 2016-05 – 2017-01 |
+| [NCT02274961](https://clinicaltrials.gov/study/NCT02274961) | S-pantoprazole 10mg Phase III Clinical Study | Phase 3 | Unknown | 174 | Yeungnam University Medical Center · Soon Chun Hyang University Hospital Bucheon · Bundang CHA Medical Center 외 7곳 | 2014-10 |
+| [NCT01400945](https://clinicaltrials.gov/study/NCT01400945) | Efficacy Study of AGSPT201 Tablet to Treat Gastroesophageal Reflux Disease | Phase 3 | Completed | 154 | The Catholic University of Korea St. Mary's Hospital | 2009-12 – 2011-09 |
+| [NCT03998969](https://clinicaltrials.gov/study/NCT03998969) | Efficacy of DA-5204 on Gastroesophageal Reflux Disease | Phase 3 | Completed | 70 | Seoul National University Bungdang Hospital | 2016-06-01 – 2018-12-11 |
+| [NCT02159976](https://clinicaltrials.gov/study/NCT02159976) | Compare Sequential and Quadruple Therapy for the Eradication of Helicobacter Pylori in Korea | N/A | Completed | 390 | Seoul National University Bundang Hospital | 2014-07 – 2016-04 |
+| [NCT01167101](https://clinicaltrials.gov/study/NCT01167101) | Is Rebamipide Effective on the Healing of Iatrogenic Gastric Ulcer After Endoscopic Mucosal Resection? | N/A | Completed | 290 | Kangdong Sacred Heart Hospital | 2009-05 – 2010-12 |
+| [NCT03011996](https://clinicaltrials.gov/study/NCT03011996) | To Investigate PK and PD of CJ-12420, Clarithromycin, Amoxicillin After Multiple Dose Administration | Phase 1 | Completed | 60 | Inje University Busan Baik Hospital | 2016-05 – 2017-02 |
+| [NCT02733640](https://clinicaltrials.gov/study/NCT02733640) | Does Pantoprazole Reduce the Anti-platelet Effect of Clopidogrel? | N/A | Completed | 42 | Seoul National University Bundang Hospital | 2012-10 – 2015-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 13건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-pantoprazole-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -135,6 +160,7 @@ TxGNN 모델은 **십이지장 폐색(duodenal obstruction)**에 효과가 있�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

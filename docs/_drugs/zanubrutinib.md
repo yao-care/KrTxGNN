@@ -87,6 +87,30 @@ TxGNN 모델(딥러닝)의 높은 점수는 CLL 같은 림프구성 백혈병에
 
 위 문헌은 대부분 CLL/SLL 등 림프구성 질환에 관한 것으로, 골수성 백혈병에 대한 직접적 근거는 확인되지 않았습니다.
 
+<!-- review:begin kr-lt-20261225-zanubrutinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Zanubrutinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04170283](https://clinicaltrials.gov/study/NCT04170283) | A Study to Evaluate Long-term Safety of Zanubrutinib Regimens in Participants With B-Cell Malignancies Who Participated in BeiGene Parent Studies of Z… | Phase 3 | Active Not Recruiting | 955 | Inje University Busan Paik Hospital · Dong A University Hospital · National Cancer Center 외 2곳 | 2020-01-16 – 2026-12-31 |
+| [NCT05100862](https://clinicaltrials.gov/study/NCT05100862) | A Study of Zanubrutinib Plus Anti-CD20 Versus Lenalidomide Plus Rituximab in Participants With Relapsed/Refractory Follicular or Marginal Zone Lymphom… | Phase 3 | Active Not Recruiting | 799 | Inje University Busan Paik Hospital · Dong A University Hospital · Pusan National University Hospital 외 10곳 | 2022-03-10 – 2030-06 |
+| [NCT06073821](https://clinicaltrials.gov/study/NCT06073821) | Study of Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Obinutuzumab in Participants With Chronic Lymphocytic Leuk… | Phase 3 | Active Not Recruiting | 652 | National Cancer Center (Korea) · Seoul National University Bundang Hospital · The Catholic University of Korea, Seoul St Marys Hospital 외 3곳 | 2023-11-11 – 2032-12 |
+| [NCT04662255](https://clinicaltrials.gov/study/NCT04662255) | Study of BTK Inhibitor LOXO-305 Versus Approved BTK Inhibitor Drugs in Patients With Mantle Cell Lymphoma (MCL) | Phase 3 | Active Not Recruiting | 500 | Gachon University Gil Medical Center · Seoul National University Hospital · Kosin University Gospel Hospital 외 2곳 | 2021-04-08 – 2030-06 |
+| [NCT07277231](https://clinicaltrials.gov/study/NCT07277231) | A Study to Investigate Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Acalabrutinib in Adults With Previously Untr… | Phase 3 | Recruiting | 500 | The Catholic University of Korea, Seoul St Marys Hospital · Seoul National University Hospital · Asan Medical Center | 2026-01-22 – 2031-11 |
+| [NCT06742996](https://clinicaltrials.gov/study/NCT06742996) | A Study to Investigate the Efficacy and Safety of Sonrotoclax Plus Zanubrutinib Compared With Placebo Plus Zanubrutinib in Adults With Relapsed/Refrac… | Phase 3 | Recruiting | 300 | Pusan National University Hospital · Samsung Medical Center · The Catholic University of Korea, Seoul St Marys Hospital 외 3곳 | 2025-03-05 – 2032-03-30 |
+| [NCT02343120](https://clinicaltrials.gov/study/NCT02343120) | Study of the Safety and Pharmacokinetics of BGB-3111 in Subjects With B-Cell Lymphoid Malignancies | Phase 1/2 | Completed | 385 | Dong-A University Medical Centre · Inje University Busan Paik Hospital · National Cancer Center 외 1곳 | 2014-09-04 – 2021-03-31 |
+| [NCT03332017](https://clinicaltrials.gov/study/NCT03332017) | A Study Comparing Obinutuzumab and BGB-3111 Versus Obinutuzumab Alone in Treating R/R Follicular Lymphoma | Phase 2 | Completed | 217 | Kyungpook National University Hospital · Seoul National University Bundang Hospital · Samsung Medical Center 외 1곳 | 2017-11-14 – 2024-12-27 |
+| [NCT03846427](https://clinicaltrials.gov/study/NCT03846427) | Study of Zanubrutinib (BGB-3111) in Participants With Marginal Zone Lymphoma | Phase 2 | Completed | 68 | Severance Hospital Yonsei University Health System | 2019-02-19 – 2022-05-04 |
+| [NCT02569476](https://clinicaltrials.gov/study/NCT02569476) | BGB 3111 in Combination With Obinutuzumab in Participants With B-Cell Lymphoid Malignancies | Phase 1 | Completed | 119 | Asan Medical Center · Gangnam Severance Hospital, Yonsei University Health System · Samsung Medical Center | 2016-01-13 – 2020-09-02 |
+| [NCT05665530](https://clinicaltrials.gov/study/NCT05665530) | A Study of PRT2527 as Monotherapy and in Combination With Zanubrutinib or Venetoclax in Participants With R/R Hematologic Malignancies | Phase 1 | Completed | 86 | lnje University Busan Paik Hospital · Keimyung_University Dongsan Hospital · Samsung Medical Center | 2023-09-12 – 2026-01-21 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 11건이 확인되었고 그중 11건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-zanubrutinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -157,6 +181,7 @@ TxGNN 모델(딥러닝)의 높은 점수는 CLL 같은 림프구성 백혈병에
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
 | 2026-12-01 | „허가되어 시판 중“ → 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

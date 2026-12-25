@@ -88,6 +88,28 @@ TxGNN 모델(딥러닝)의 높은 점수(0.9929)는 치료 효과보다는 모�
 
 그 외 수집된 문헌(sumatriptan 약동학, carisbamate 임상시험, pizotifen 경피 제형, menthol 외용 RCT, palmitoylethanolamide 연구 등)은 다른 약물·화합물에 관한 것이어서 Ethanol의 근거로 인정되지 않습니다. 특히 PMID 30177906은 이름에 'ethanol'이 들어 있을 뿐 다른 화합물입니다.
 
+<!-- review:begin kr-lt-20261225-ethanol-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ethanol을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04255589](https://clinicaltrials.gov/study/NCT04255589) | A Clinical Trial to Evaluate the Efficacy and Safety of CKD-495 | Phase 3 | Completed | 242 | Chonnam National University Hospital · Kyoungpook National University Hospital · Busan National University Hospital 외 14곳 | 2020-01-06 – 2021-05-20 |
+| [NCT00689715](https://clinicaltrials.gov/study/NCT00689715) | Long Term Outcomes After EUS-guided Ablation for Cystic Tumors of the Pancreas | Phase 2/3 | Unknown | 50 | Asan Medical Center, University of Ulsan College of Medicine | 2006-06 – 2016-08 |
+| [NCT00357474](https://clinicaltrials.gov/study/NCT00357474) | Comparison Study of Transarterial Chemoembolization and Percutaneous Ethanol Injection for Multiple, Small HCCs | Phase 3 | Completed | 22 | Seoul NUH | 2005-10 – 2012-02 |
+| [NCT03437785](https://clinicaltrials.gov/study/NCT03437785) | Clinical Trial to Evaluate the Efficacy and Safety of CKD-495 Tablet | Phase 2 | Completed | 250 | Chonnam National University Hospital · Keimyung University Dongsan Medical Center · Kyungpook National University Hospital 외 13곳 | 2018-01-16 – 2018-10-12 |
+| [NCT04017988](https://clinicaltrials.gov/study/NCT04017988) | Efficacy and Safety of Ethanol Extracts of Porphyra Tenera(PTE10) on Promotion of Immunity | N/A | Unknown | 120 | Clinical Trial Center for Functional Foods Chonbuk National University Hospital | 2019-06-13 – 2020-04-30 |
+| [NCT01778400](https://clinicaltrials.gov/study/NCT01778400) | RFA (Radiofrequency Ablation) Versus EA (Ethanol Ablation) for Predominantly Cystic Thyroid Nodules | N/A | Unknown | 50 | Asan Medical Center | 2013-02 – 2014-01 |
+| [NCT02213419](https://clinicaltrials.gov/study/NCT02213419) | Endoscopic Ultrasonography-guided Double Ethanol Lavage for Pancreatic Cysts: a Prospective Cohort Study | Phase 1 | Unknown | 40 | Samsung Medical Cencer | 2014-10 – 2016-08 |
+| [NCT00357422](https://clinicaltrials.gov/study/NCT00357422) | Comparison Study of Operation and PEIT for Small, Solitary Hepatocellular Carcinoma (HCC) | N/A | Completed | 36 | Seoul NUH | 2005-10 – 2011-07 |
+| [NCT01902238](https://clinicaltrials.gov/study/NCT01902238) | EUS-guided Ethanol-lipiodol Ablation of Pancreatic Neuroendocrine Tumor: a Prospective Study | N/A | Unknown | 34 | Asan Medical Center | 2013-07 – 2017-08 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 9건이 확인되었고 그중 9건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ethanol-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -153,6 +175,7 @@ TxGNN 점수는 매우 높지만 임상시험이 없고, 문헌은 Ethanol을 �
 |------|------|------|------|
 | 2026-11-25 | 허가 정보: “알려진 정보에 따르면 Ethanol은 외용 소독제로 허가된 단일 성분 제…” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

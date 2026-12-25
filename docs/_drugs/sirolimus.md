@@ -79,6 +79,31 @@ Sirolimus는 mTOR 억제제 계열의 약물입니다. TxGNN 모델은 **지방�
 | [16434506](https://pubmed.ncbi.nlm.nih.gov/16434506/) | 2006 | RCT | JASN | 신장이식 환자에서 cyclosporine 조기 중단 후 sirolimus 사용 시 암 발생 위험 감소 (육종 직접 근거 아님) |
 | [20497911](https://pubmed.ncbi.nlm.nih.gov/20497911/) | 2010 | Review | Bulletin du Cancer | 희귀 결합조직 종양과 육종의 표적치료 종설 |
 
+<!-- review:begin kr-lt-20261225-sirolimus-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Sirolimus을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00698607](https://clinicaltrials.gov/study/NCT00698607) | Efficacy of Xience/Promus Versus Cypher in rEducing Late Loss After stENTing | Phase 4 | Completed | 1466 | Seoul National University Hospital | 2008-06 – 2014-04 |
+| [NCT01145079](https://clinicaltrials.gov/study/NCT01145079) | A New Strategy Regarding Discontinuation of Dual Antiplatelet | Phase 4 | Completed | 982 | Severance Cardiovascular Hospital, Yonsei University College of Medicine | 2009-05 – 2012-01 |
+| [NCT01363752](https://clinicaltrials.gov/study/NCT01363752) | A Study Looking at Kidney Function in Kidney Transplant Recipients Who Are Taking Anti-rejection Medication Including Tacrolimus and With or Without S… | Phase 4 | Completed | 853 | 5245 · 5243 · 5242 외 2곳 | 2011-03-08 – 2013-09-18 |
+| [NCT05193565](https://clinicaltrials.gov/study/NCT05193565) | Study to Compare the Efficacy and Safety After Conversion to RaparoBell® or My-Rept® in Kidney Transplant Patients | Phase 4 | Active Not Recruiting | 206 | Samsung Medical Center, Sungkyunkwan University School of Medicine, 81 Irwon-ro, Gangnam-gu, Seoul 06351, South Korea | 2021-11-19 – 2026-11 |
+| [NCT04700709](https://clinicaltrials.gov/study/NCT04700709) | Efficacy and Safety of Sirolimus Plus CNI Compared With MMF Plus CNI in ABO-i Kidney Transplant Recipients. | Phase 4 | Unknown | 158 | Severance Hospital | 2021-01 – 2025-01 |
+| [NCT01502904](https://clinicaltrials.gov/study/NCT01502904) | Neointimal Coverage After Implantation of Biolimus Eluting Stent With Biodegradable Polymer: Optical Coherence Tomographic Assessment According to the… | Phase 4 | Completed | 120 | Severance Hospital | 2010-07 – 2015-06 |
+| [NCT01180049](https://clinicaltrials.gov/study/NCT01180049) | Comparison Of 2 Doses Of Temsirolimus (Torisel) In Patients With Mantle Cell Lymphoma | Phase 4 | Completed | 101 | Severance Hospital, Yonsei University · Samsung Medical Center | 2011-03 – 2018-06 |
+| [NCT00485004](https://clinicaltrials.gov/study/NCT00485004) | Focal In-stent Restenosis After Drug-Eluting Stent | Phase 4 | Completed | 100 | Soonchunhyang University Bucheon Hospital · Choeng Ju St.Mary's Hospital · Kangwon National University Hospital 외 11곳 | 2007-03 – 2011-03 |
+| [NCT01856374](https://clinicaltrials.gov/study/NCT01856374) | Serial EValuation of multiplE Coronary Artery Diseases by an Optical Coherence Tomography; Assessment of the Changes of de Novo Lesions and Comparison… | Phase 4 | Completed | 60 | Severance Hospital | 2011-08 – 2014-10 |
+| [NCT02688881](https://clinicaltrials.gov/study/NCT02688881) | Study to Evaluate the Safety and Efficacy of Sirolimus, in Subject With Refractory Solid Tumors | Phase 4 | Completed | 6 | Samsung Medical Center | 2017-02-05 – 2021-02-24 |
+| [NCT00631371](https://clinicaltrials.gov/study/NCT00631371) | Study Comparing Bevacizumab + Temsirolimus vs. Bevacizumab + Interferon-Alfa In Advanced Renal Cell Carcinoma Subjects | Phase 3 | Completed | 791 | Samsung Medical Center · Yonsei University Health System-Severance Hospital | 2008-04 – 2015-04 |
+| [NCT00474786](https://clinicaltrials.gov/study/NCT00474786) | Temsirolimus Versus Sorafenib As Second-Line Therapy In Patients With Advanced RCC Who Have Failed First-Line Sunitinib | Phase 3 | Completed | 512 | Pfizer Investigational Site | 2007-09 – 2013-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 28건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-sirolimus-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -142,6 +167,7 @@ Sirolimus는 mTOR 억제제 계열의 약물입니다. TxGNN 모델은 **지방�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

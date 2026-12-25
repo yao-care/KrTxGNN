@@ -77,6 +77,31 @@ Pregabalin은 전압 의존성 칼슘 채널의 alpha2-delta 소단위에 결합
 | [41017607](https://pubmed.ncbi.nlm.nih.gov/41017607/) | 2025 | 증례/리뷰 | Praxis | 시프로플록사신 복용 후 불릿 장애(건병증 포함) 1례. 건염의 원인(약물 부작용)에 관한 보고 |
 | [39703364](https://pubmed.ncbi.nlm.nih.gov/39703364/) | 2024 | 전임상(동물) | Adv Pharmacol Pharm Sci | 식물 추출물이 쥐의 빈크리스틴 유발 말초신경병증을 완화한 연구. pregabalin 및 건염과 직접 관련 없음 |
 
+<!-- review:begin kr-lt-20261225-pregabalin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Pregabalin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00156078](https://clinicaltrials.gov/study/NCT00156078) | A Study To Evaluate Pregabalin In Patients With Painful Diabetic Peripheral Neuropathy (DPN) | Phase 4 | Completed | 450 | Pfizer Investigational Site | 2005-01 – 2007-05 |
+| [NCT00313820](https://clinicaltrials.gov/study/NCT00313820) | Efficacy Of Pregabalin In Subjects With Post-Stroke Central Neuropathic Pain | Phase 4 | Completed | 220 | Pfizer Investigational Site | 2006-08 – 2008-09 |
+| [NCT07990515](https://clinicaltrials.gov/study/NCT07990515) | Preoperative Pregabalin Strategies for Pain Control After Arthroscopic Rotator Cuff Repair | Phase 4 | Not Yet Recruiting | 198 | Korea University Anam Hospital | 2027-02-01 – 2029-01-31 |
+| [NCT00351611](https://clinicaltrials.gov/study/NCT00351611) | Vision Testing in Patients With Partial Seizures Receiving Either Lyrica or Placebo | Phase 4 | Completed | 187 | Keimyung University Dongsan Hospital · Seoul National University Hospital · Yonsei University Health System Severance Hospital 외 2곳 | 2006-07-26 – 2020-02-04 |
+| [NCT01888536](https://clinicaltrials.gov/study/NCT01888536) | A Study to Evaluate Efficacy of 『Opast Tablet』for Neurologic Claudication in Patients With Lumbar Spinal Stenosis | Phase 4 | Completed | 182 | Hallym University Sacred Heart Hospital · Hanyang University Guri Hospital · Seoul National University Bundang Hospital 외 4곳 | 2013-02 – 2014-02 |
+| [NCT00381095](https://clinicaltrials.gov/study/NCT00381095) | A Study To Evaluate Pregabalin In The Treatment Of Moderate To Severe Chronic Bone Pain Related To Metastatic Cancer | Phase 4 | Terminated | 152 | Pfizer Investigational Site | 2006-12 – 2010-10 |
+| [NCT04846673](https://clinicaltrials.gov/study/NCT04846673) | Pregabalin and Alpha-lipoic Acid Combination Versus Each Monotherapy in Patients With Diabetic Peripheral Neuropathy | Phase 4 | Completed | 151 | Pusan National University Hospital · Chosun University Hospital, School of Medicine, Chosun University · Dongtan Sacred Heart Hospital, Hallym University College of Medicine 외 11곳 | 2021-05-14 – 2022-11-30 |
+| [NCT03512574](https://clinicaltrials.gov/study/NCT03512574) | Combination Effects of Pregabalin and Dexmedetomidine on Postoperative Pain | Phase 4 | Completed | 150 | WonwangUH | 2018-01-02 – 2018-03-30 |
+| [NCT05624853](https://clinicaltrials.gov/study/NCT05624853) | A Randomized, Active-controlled, Parallel, Open-label, Multicenter, Phase 4 Study to Compare the Efficacy and Safety of Pregabalin Sustained Release T… | Phase 4 | Completed | 130 | Dankook University Hospital · Catholic University of Korea's Bucheon St. Mary's Hospital · Chungbuk National University Hospital 외 5곳 | 2020-05-12 – 2022-12-20 |
+| [NCT00905580](https://clinicaltrials.gov/study/NCT00905580) | Perioperative Administration of Pregabalin for Pain After Robot-assisted Endoscopic Thyroidectomy | Phase 4 | Completed | 99 | Department of Anesthesiology and Pain Medicine and Anesthesia and Pain Research Institute, Yonsei University College of Medicine | 2009-05 – 2009-09 |
+| [NCT00938548](https://clinicaltrials.gov/study/NCT00938548) | Perioperative Administration of Pregabalin for Pain After Mastectomy | Phase 4 | Completed | 70 | Department of Anesthesiology and Pain Medicine and Anesthesia | 2009-06 – 2010-01 |
+| [NCT00380874](https://clinicaltrials.gov/study/NCT00380874) | Prevention And Treatment Of Chemotherapy-Induced Peripheral Neuropathy In Subjects With Advanced Colorectal Cancer | Phase 4 | Terminated | 64 | Pfizer Investigational Site | 2007-01 – 2008-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 48건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-pregabalin-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증은 각 허가번호의 허가사항 링크로만 제공되어 있어 텍스트로 요약하지 못했습니다. 주요 5건입니다(허가 건수와 상태는 빠른 개요 참조).
@@ -168,6 +193,7 @@ Pregabalin은 전압 의존성 칼슘 채널의 alpha2-delta 소단위에 결합
 |------|------|------|------|
 | 2026-11-25 | 허가 건수: “전체 20건 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

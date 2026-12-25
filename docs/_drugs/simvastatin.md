@@ -90,6 +90,31 @@ Simvastatin은 HMG-CoA 환원효소를 억제하는 스타틴 계열 약물로, 
 | [28437620](https://pubmed.ncbi.nlm.nih.gov/28437620/) | 2017 | 가이드라인 | Endocr Pract | AACE/ACE 이상지질혈증 관리 가이드라인 |
 | [35629051](https://pubmed.ncbi.nlm.nih.gov/35629051/) | 2022 | 단면연구 | J Clin Med | simvastatin 치료 FH 소아의 선천·획득 세포면역 평가 |
 
+<!-- review:begin kr-lt-20261225-simvastatin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Simvastatin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00259441](https://clinicaltrials.gov/study/NCT00259441) | PROMISS: Simvastatin Prevents the Contrast Induced Acute Renal Failure in Patients With Renal Insufficiency Undergoing Coronary Angiography | Phase 4 | Completed | 320 | Seoul National University Hospital , Cardiovascular Center | 2005-02 – 2006-03 |
+| [NCT01666067](https://clinicaltrials.gov/study/NCT01666067) | Vascular and Metabolic Effects of Vytorin vs Simvastatin | Phase 4 | Completed | 204 | Gil Medical Center | 2011-11 – 2012-11 |
+| [NCT01857843](https://clinicaltrials.gov/study/NCT01857843) | Early Effects of Intensive Lipid Lowering Treatment With Ezetimibe/ Simvastatin (Vytorin®) Assessed by Virtual Histology-Intravascular Ultrasound (VH-… | Phase 4 | Completed | 160 | Severance Hospital | 2009-11 – 2014-01 |
+| [NCT01185236](https://clinicaltrials.gov/study/NCT01185236) | Study to Compare the Effect of Vytorin (Simvastatin/Ezetimibe) 10/20mg Versus Atorvastatin 20mg on ApoB/ApoA1 Ratio in Subjects With Diabetes | Phase 4 | Unknown | 132 | Seoul national university hospital | 2010-09 – 2011-08 |
+| [NCT02305355](https://clinicaltrials.gov/study/NCT02305355) | Efficacy and Safety of Prescription Omega-3 Fatty Acid Added to Stable Statin Therapy in Patients With Type 2 Diabetes and Hypertriglyceridemia | Phase 4 | Completed | 68 | Bucheon St. Mary's Hospital | 2009-02 – 2011-02 |
+| [NCT01763866](https://clinicaltrials.gov/study/NCT01763866) | LDL-C Assessment With PCSK9 Monoclonal Antibody Inhibition Combined With Statin Therapy-2 | Phase 3 | Completed | 2067 | Research Site | 2013-01-15 – 2013-12-04 |
+| [NCT00316095](https://clinicaltrials.gov/study/NCT00316095) | Combination of Telmisartan and Simvastatin in the Treatment of Hypertension and Hypercholesterolemia | Phase 3 | Completed | 1695 | Chonnam National University Hospital · Hallym University Sacred Heart Hospital · Seoul National University Hospital 외 3곳 | 2006-04 – 2007-08 |
+| [NCT01238094](https://clinicaltrials.gov/study/NCT01238094) | Trial of XELIRI/FOLFIRI + Simvastatin Followed by Simvastatin Maintenance in Metastatic Colorectal Cancer | Phase 3 | Unknown | 258 | Samsung Medical Center | 2010-04 – 2014-05 |
+| [NCT01099085](https://clinicaltrials.gov/study/NCT01099085) | Trial of XP (Capecitabine/CDDP) Simvastatin in Advanced Gastric Cancer Patients | Phase 3 | Completed | 207 | Samsung Cancer Center | 2009-02 – 2015-01 |
+| [NCT00973115](https://clinicaltrials.gov/study/NCT00973115) | Efficacy and Safety of Morning Versus Evening Intake of Simvast Controlled Release (CR) Tablet in Patients With Hyperlipidemia | Phase 3 | Completed | 132 | 8 Sites | 2007-11 – 2009-08 |
+| [NCT01441349](https://clinicaltrials.gov/study/NCT01441349) | Irinotecan/Cisplatin With or Without Simvastatin in Chemo-naive Patients With Extensive Disease-small Cell Lung Cancer | Phase 2 | Unknown | 192 | National Cancer Center , Korea | 2011-08 – 2022-12-31 |
+| [NCT00452244](https://clinicaltrials.gov/study/NCT00452244) | Gefitinib With or Without Simvastatin in Non-Small Cell Lung Cancer (NSCLC) | Phase 2 | Completed | 110 | National Cancer Center, Korea | 2006-05 – 2011-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 27건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-simvastatin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -172,6 +197,7 @@ Simvastatin은 HMG-CoA 환원효소를 억제하는 스타틴 계열 약물로, 
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “위 표는 전체 20건 중 5건만 표시한 것이며, 모두 단일 성분 제제로 …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

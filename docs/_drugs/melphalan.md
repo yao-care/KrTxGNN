@@ -76,6 +76,31 @@ TxGNN 모델은 **직장 점액성 선암(rectum mucinous adenocarcinoma)**에 �
 | 4 | 자궁경부 점액성 선암 | 0.9927 |
 | 5 | 자궁내막 점액성 선암 | 0.9926 |
 
+<!-- review:begin kr-lt-20261225-melphalan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Melphalan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00689936](https://clinicaltrials.gov/study/NCT00689936) | Study to Determine Efficacy and Safety of Lenalidomide Plus Low-dose Dexamethasone Versus Melphalan, Prednisone, Thalidomide in Patients With Previous… | Phase 3 | Completed | 1623 | Hallym University Sacred Heart Hospital · Inje University Busan Paik Hospital · Daegu Catholic University Medical Center 3056-6 외 12곳 | 2008-08-21 – 2016-07-14 |
+| [NCT01818752](https://clinicaltrials.gov/study/NCT01818752) | Phase 3 Study of Carfilzomib, Melphalan, Prednisone vs Bortezomib, Melphalan, Prednisone in Newly Diagnosed Multiple Myeloma | Phase 3 | Completed | 955 | National Cancer Center · Seoul National University Bundang Hospital · Chonnam National University Hwasun Hospital 외 9곳 | 2013-07-08 – 2016-11-04 |
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT02195479](https://clinicaltrials.gov/study/NCT02195479) | A Study of Combination of Daratumumab and Velcade (Bortezomib) Melphalan-Prednisone (DVMP) Compared to Velcade Melphalan-Prednisone (VMP) in Participa… | Phase 3 | Completed | 706 | Busan · Gyeonggi-do · Hwasun 외 3곳 | 2014-12-09 – 2024-08-07 |
+| [NCT03217812](https://clinicaltrials.gov/study/NCT03217812) | A Study of VELCADE (Bortezomib) Melphalan-Prednisone (VMP) Compared to Daratumumab in Combination With VMP (D-VMP), in Participants With Previously Un… | Phase 3 | Completed | 220 | Inje University Busan Paik Hospital · Gachon University Gil Medical Center · Chonnam National University Hwasun Hospital 외 4곳 | 2017-11-23 – 2024-03-08 |
+| [NCT01659658](https://clinicaltrials.gov/study/NCT01659658) | Study of Dexamethasone Plus IXAZOMIB (MLN9708) or Physicians Choice of Treatment in Relapsed or Refractory Systemic Light Chain (AL) Amyloidosis | Phase 3 | Terminated | 177 | Gachon University Gil Medical Center · Seoul National University Hospital · Severance Hospital at Yonsei University Health System - PPDS 외 2곳 | 2012-12-26 – 2022-07-11 |
+| [NCT00911859](https://clinicaltrials.gov/study/NCT00911859) | A Study to Compare CNTO 328 (Anti-IL-6 Monoclonal Antibody) and VELCADE-Melphalan-Prednisone (VMP) With VMP Alone in Previously Untreated Multiple Mye… | Phase 2 | Completed | 118 | Seoul | 2009-06 – 2013-04 |
+| [NCT01923935](https://clinicaltrials.gov/study/NCT01923935) | Busulfan and Melphalan Conditioning in Multiple Myeloma | Phase 2 | Unknown | 105 | National Cancer Center · Gachon University Gil Hospital · Chonnam National University Hwasun Hospital 외 5곳 | 2013-01 – 2015-12 |
+| [NCT03794167](https://clinicaltrials.gov/study/NCT03794167) | BuCE Versus BuME as Conditioning Therapy in Non-Hodgkin's Lymphoma | Phase 2 | Completed | 75 | Jong-Ho Won | 2012-06-01 – 2018-11-30 |
+| [NCT03792815](https://clinicaltrials.gov/study/NCT03792815) | Busulfan, Melphalan and Etoposide as Conditioning for Autologous Transplantation for Non-Hodgkin's Lymphoma (NHL) | Phase 2 | Completed | 51 | Soonchunhyang University Hospital | 2009-10 – 2013-09 |
+| [NCT01063439](https://clinicaltrials.gov/study/NCT01063439) | BuEAM Conditioning for Autologous Stem Cell Transplantation (ASCT) to Treat Diffuse Large B Cell Lymphoma (DLCBL) | Phase 2 | Unknown | 42 | Inje University Busan Paik Hospital · Asan Medical Center, University of Ulsan · Seoul National University Hospital 외 2곳 | 2010-01 – 2015-02 |
+| [NCT01178645](https://clinicaltrials.gov/study/NCT01178645) | Study of Busulfan, Etoposide, Cytarabine, and Melphalan (BuEAM) Conditioning for Autologous Stem Cell Transplantation (ASCT) to Treat B Cell Lymphoma… | Phase 2 | Unknown | 42 | Inje University Busan Paik Hospital, Inje University College of Medicine · Seoul National University Hospital, Seoul National University College of Medicine · Severance Hospital, Yonsei University College of Medicine 외 2곳 | 2010-07 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 18건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-melphalan-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -150,6 +175,7 @@ TxGNN 모델은 **직장 점액성 선암(rectum mucinous adenocarcinoma)**에 �
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
 | 2026-11-24 | 단일·복합 표기: “Melphalan은 한국에서 3건의 단일 성분 허가(주사제 2건, 정제 …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

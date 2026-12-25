@@ -81,6 +81,31 @@ TxGNN 모델은 **미성숙 백내장(Immature Cataract)**에 효과가 있을 �
 | [38476863](https://pubmed.ncbi.nlm.nih.gov/38476863/) | 2024 | 증례 보고 | Case Rep Ophthalmol | ranibizumab 유리체강내 주사 후 수정체낭 차단 증후군 발생(이상반응 보고) |
 | [30606142](https://pubmed.ncbi.nlm.nih.gov/30606142/) | 2019 | 증례 보고 | BMC Ophthalmology | 덱사메타손 임플란트 주사 후 백내장이 성숙 단계로 빠르게 진행(ranibizumab과 무관) |
 
+<!-- review:begin kr-lt-20261225-ranibizumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ranibizumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01846273](https://clinicaltrials.gov/study/NCT01846273) | Visual Outcome in Patients With Symptomatic Macular Polypoidal Choroidal Vasculopathy (PCV) Treated With Either Ranibizumab as Monotherapy or Combined… | Phase 4 | Completed | 321 | Novartis Investigative Site | 2013-08-07 – 2017-03-02 |
+| [NCT00674323](https://clinicaltrials.gov/study/NCT00674323) | Efficacy and Safety of Verteporfin Added to Ranibizumab in the Treatment of Symptomatic Macular Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 61 | Novartis Investigative Site | 2008-04 |
+| [NCT01810042](https://clinicaltrials.gov/study/NCT01810042) | Indocyanine Angiographic Changes of Choroidal Neovascularization by Ranibizumab | Phase 4 | Completed | 49 | Pusan National University Hospital · Haeundae Baik Hospital | 2010-10 – 2013-02 |
+| [NCT02976194](https://clinicaltrials.gov/study/NCT02976194) | Intraocular Cytokine in Recurrence of Polypoidal Choroidal Vasculopathy | Phase 4 | Unknown | 28 | Pusan National University Yangsan Hospital · Pusan National University Hospital | 2016-11-22 – 2020-01 |
+| [NCT02944227](https://clinicaltrials.gov/study/NCT02944227) | Efficacy of Fixed Monthly Dosing of Ranibizumab in Neovascular Age-related Macular Degeneration | Phase 4 | Completed | 20 | Seoul National University Hospital | 2016-03-03 – 2017-08-21 |
+| [NCT01795209](https://clinicaltrials.gov/study/NCT01795209) | Ranibizumab for Macular Edema Secondary to Branch Retinal Vein Occlusion in Patients With Fair Vision | Phase 4 | Terminated | 19 | Seoul National University Bundang Hospital · Samsung Medical Center | 2013-01 – 2017-12 |
+| [NCT03759860](https://clinicaltrials.gov/study/NCT03759860) | Laser (Selective Retina Therapy) and Drug Combined Intervention in Clinically Significant Diabetic Macular Edema | Phase 4 | Unknown | 12 | Hallym University Kangnam Sacred Heart Hospital | 2018-01-08 – 2020-07-30 |
+| [NCT00637377](https://clinicaltrials.gov/study/NCT00637377) | Vascular Endothelial Growth Factor (VEGF) Trap-Eye: Investigation of Efficacy and Safety in Wet Age-Related Macular Degeneration (AMD) | Phase 3 | Completed | 1240 | Seongnam · Incheon · Seoul | 2008-04 – 2011-08 |
+| [NCT04757610](https://clinicaltrials.gov/study/NCT04757610) | OPT-302 With Ranibizumab in Neovascular Age-related Macular Degeneration (nAMD) | Phase 3 | Terminated | 986 | ShORe Investigational Site | 2021-03-12 – 2025-03-31 |
+| [NCT02462928](https://clinicaltrials.gov/study/NCT02462928) | A Safety and Efficacy Study of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration | Phase 3 | Completed | 939 | Seoul National University Bundang Hospital · The Catholic Univ. Of Seoul St. Mary's Hospital · Asan Medical Center 외 2곳 | 2015-06-25 – 2019-06-19 |
+| [NCT03150589](https://clinicaltrials.gov/study/NCT03150589) | A Study to Compare SB11 (Proposed Ranibizumab Biosimilar) to Lucentis in Subjects With Neovascular Age-related Macular Degeneration (AMD) | Phase 3 | Completed | 705 | Pusan National University Hospital · Yeungnam University Hospital · Seoul National University Bundang Hospital 외 4곳 | 2018-03-14 – 2019-12-09 |
+| [NCT01948830](https://clinicaltrials.gov/study/NCT01948830) | Randomized Study for Efficacy and Safety of Ranibizumab 0.5mg in Treat-extend and Monthly Regimens in Patients With nAMD | Phase 3 | Completed | 650 | Novartis Investigative Site | 2013-12-17 – 2015-11-19 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 33건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ranibizumab-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 본문은 이번 데이터에 텍스트로 포함되지 않고 허가 문서 링크만 제공되어 표에서는 생략했습니다.
@@ -148,6 +173,7 @@ TxGNN 모델은 **미성숙 백내장(Immature Cataract)**에 효과가 있을 �
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

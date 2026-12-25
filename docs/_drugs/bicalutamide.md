@@ -68,6 +68,21 @@ Bicalutamide는 비스테로이드성 안드로겐 수용체 길항제로, 한�
 |------|-----|------|------|---------|
 | [35304167](https://pubmed.ncbi.nlm.nih.gov/35304167/) | 2022 | 논평/서신 | J Am Acad Dermatol | 여성형 탈모에서 Bicalutamide가 미노독시딜 유발 털과다증을 개선했다는 후향적 연구(35명)에 대한 논평. 초록 없음 |
 
+<!-- review:begin kr-lt-20261225-bicalutamide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Bicalutamide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04248621](https://clinicaltrials.gov/study/NCT04248621) | Androgen Deprivation Therapy on Bone Mineral Density Change in Prostate Cancer Patients | Phase 4 | Unknown | 164 | Department of Urology, Chungbuk National University, College of Medicine · Department of Urology, Kyungpook National University, School of Medicine · Department of Urology, Yeungnam University, College of Medicine 외 7곳 | 2020-01-23 – 2022-12-31 |
+| [NCT02531516](https://clinicaltrials.gov/study/NCT02531516) | An Efficacy and Safety Study of JNJ-56021927 (Apalutamide) in High-risk Prostate Cancer Subjects Receiving Primary Radiation Therapy: ATLAS | Phase 3 | Active Not Recruiting | 1503 | Buk Gu · Gyeonggi-do · Jeollanam-do 외 2곳 | 2015-11-19 – 2028-12-29 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 2건이 확인되었고 그중 2건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-bicalutamide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -150,6 +165,7 @@ Bicalutamide는 비스테로이드성 안드로겐 수용체 길항제로, 한�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 13건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

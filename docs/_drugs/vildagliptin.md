@@ -69,6 +69,28 @@ Vildagliptin은 DPP-4 억제제로, 원래 제2형 당뇨병 치료에 사용되
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-vildagliptin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Vildagliptin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT01099137](https://clinicaltrials.gov/study/NCT01099137) | Effect of Vildagliptin in Type 2 Diabetes Treated With Sulphonylurea and Metformin | Phase 4 | Completed | 344 | Seoul National University Bundang Hospital | 2010-01 – 2013-05 |
+| [NCT01882907](https://clinicaltrials.gov/study/NCT01882907) | Safety and Efficacy Study to Compare Vildagliptin to Pioglitazone as Adding on Metformin in Type 2 Diabetes | Phase 4 | Completed | 287 | Busan Saint Mary's Medical Center · Dong-AUniversity Medical Center · Inje University Baik Hospital 외 12곳 | 2009-12 – 2013-03 |
+| [NCT00975065](https://clinicaltrials.gov/study/NCT00975065) | Galvus on Met Phase 4 Study : Study to Evaluate the Efficacy and Safety of Early Combination of Vildagliptin and Metformin in Patients With Type 2 Dia… | Phase 4 | Completed | 266 | Handok Pharmaceuticals | 2009-08 – 2012-04 |
+| [NCT01339143](https://clinicaltrials.gov/study/NCT01339143) | Compare the Effect of DPP-IV Inhibitor or TZD on Glycemic Variability and Oxidative Stress in Patient With 2 Diabetes | Phase 4 | Unknown | 80 | Korea University Anam Hospital | 2010-04 – 2013-05 |
+| [NCT01404676](https://clinicaltrials.gov/study/NCT01404676) | The Effect of Vildagliptin Based Treatment Versus Sulfonylurea on Glycemic Variability, Oxidative Stress, GLP-1, and Endothelial Function in Patients… | Phase 4 | Completed | 34 | Division of Endocrinology and Metabolism, Department of Internal Medicine, Samsung Medical Center, Sungkyunkwan University School of Medicine | 2010-06 – 2012-05 |
+| [NCT01812122](https://clinicaltrials.gov/study/NCT01812122) | Effects of Vildagliptine and Glimepiride on Glucose Variability | Phase 4 | Completed | 16 | Seoul National University Hospital | 2013-03 – 2015-10 |
+| [NCT00860288](https://clinicaltrials.gov/study/NCT00860288) | Efficacy and Long-Term Safety of Vildagliptin as Add-on Therapy to Metformin in Patients With Type 2 Diabetes | Phase 2/3 | Completed | 1988 | Eulji General Hospital · Kangbuk Samsung Medical center · Korea University Guro Hospital 외 2곳 | 2009-02 – 2011-03 |
+| [NCT01233622](https://clinicaltrials.gov/study/NCT01233622) | Safety and Efficacy of Galvus as add-on Therapy to Metformin Plus Glimepiride | Phase 3 | Completed | 317 | Novartis Investigative Site · Novartis Investigative Site #1 · Novartis Investigative Site #2 외 1곳 | 2010-10 – 2011-11 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 9건이 확인되었고 그중 9건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-vildagliptin-1 -->
+
 ## 한국 시판 정보
 
 한국의 허가 건수와 상태는 빠른 개요와 아래 표에 있으며, 아래는 주요 5건입니다. 허가 적응증은 본문이 아닌 허가 문서 링크로만 제공됩니다.
@@ -147,6 +169,7 @@ Vildagliptin은 DPP-4 억제제로, 원래 제2형 당뇨병 치료에 사용되
 |------|------|------|------|
 | 2026-12-01 | 허가 건수: “한국에서 총 20건의 허가증이 유효하며(취소 0건),” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 (2026-12-01 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,27 @@ TxGNN 모델은 **편두통(migraine disorder)**에 효과가 있을 수 있다�
 |------|-----|------|------|---------|
 | [19585710](https://pubmed.ncbi.nlm.nih.gov/19585710/) | 2009 | 증례 보고 | Therapie | Varenicline 투여 중 심정지 증례. 효능 근거가 아닌 안전성 신호 |
 
+<!-- review:begin kr-lt-20261225-varenicline-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Varenicline을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00691483](https://clinicaltrials.gov/study/NCT00691483) | Randomized Study Comparing the Efficacy and Safety of Varenicline Tartrate to Placebo in Smoking Cessation When Subjects Are Allowed to Set Their Own… | Phase 4 | Completed | 659 | Pfizer Investigational Site | 2008-09 – 2009-12 |
+| [NCT01312909](https://clinicaltrials.gov/study/NCT01312909) | Smoking Cessation Study In Healthy Adolescent Smokers | Phase 4 | Completed | 312 | Hallym University Sacred Heart Hospital · Seoul National University Bundang Hospital · The Catholic University of Korea St. Vincent Hospital 외 1곳 | 2011-04 – 2018-01 |
+| [NCT00282984](https://clinicaltrials.gov/study/NCT00282984) | Efficacy and Safety of Varenicline in Smokers With Cardiovascular Disease Who Wish to Quit Smoking | Phase 3 | Completed | 714 | Pfizer Investigational Site | 2006-02 – 2008-08 |
+| [NCT00141167](https://clinicaltrials.gov/study/NCT00141167) | A Twelve-Week Study of Varenicline for Safety and Efficacy in Comparison With Placebo for Smoking Cessation | Phase 3 | Completed | 250 | Pfizer Investigational Site | 2005-02 – 2006-01 |
+| [NCT00523445](https://clinicaltrials.gov/study/NCT00523445) | The Effects of Varenicline on Cognitive Function in Patients With Schizophrenia | Phase 3 | Completed | 120 | Dongrae Hospital · Jamyeong · Busan Paik Hospital 외 2곳 | 2007-09 – 2009-07 |
+| [NCT00744978](https://clinicaltrials.gov/study/NCT00744978) | Evaluation of the Efficacy of Varenicline on Cognition, Safety, Tolerability and Pharmacokinetics in Subjects With Mild-to-Moderate Alzheimer's Diseas… | Phase 2 | Completed | 66 | Pfizer Investigational Site | 2009-07 – 2010-11 |
+| [NCT04631874](https://clinicaltrials.gov/study/NCT04631874) | A Clinical Trial to Compare Pharmacokinetics of the "CDFF0318" and "Champix Tab. 1mg" | Phase 1 | Completed | 32 | Chungbuk National University Hospital | 2019-07-24 – 2020-05-01 |
+| [NCT04018378](https://clinicaltrials.gov/study/NCT04018378) | A Clinical Study to Evaluate the Pharmacokinetics, Safety and Tolerability of HIP1502 | Phase 1 | Completed | 30 | Dept. of Clinical Pharmacology & Toxicology, Anam Hospital, Korea University College of Medicine | 2017-01-06 – 2018-09-17 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-varenicline-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -131,6 +152,7 @@ TxGNN 모델은 **편두통(migraine disorder)**에 효과가 있을 수 있다�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

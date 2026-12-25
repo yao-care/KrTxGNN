@@ -67,6 +67,31 @@ TxGNN 모델은 **자가면역 난소염(autoimmune oophoritis)**에 효과가 �
 
 ---
 
+<!-- review:begin kr-lt-20261225-insulin_degludec-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Insulin Degludec을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01959529](https://clinicaltrials.gov/study/NCT01959529) | A Trial Comparing Cardiovascular Safety of Insulin Degludec Versus Insulin Glargine in Subjects With Type 2 Diabetes at High Risk of Cardiovascular Ev… | Phase 3 | Completed | 7637 | Novo Nordisk Investigational Site | 2013-10-29 – 2016-10-16 |
+| [NCT03882970](https://clinicaltrials.gov/study/NCT03882970) | A Study of Tirzepatide (LY3298176) Versus Insulin Degludec in Participants With Type 2 Diabetes | Phase 3 | Completed | 1444 | Bucheon St. Mary's Hospital · Seoul National University Bundang Hospital · Hanyang University Guri Hospital 외 7곳 | 2019-04-01 – 2021-01-04 |
+| [NCT03268005](https://clinicaltrials.gov/study/NCT03268005) | Research Study Comparing a New Medicine "Fast-acting Insulin Aspart" to Another Already Available Medicine "NovoRapid"/"NovoLog" in People With Type 2… | Phase 3 | Completed | 1264 | Novo Nordisk Investigational Site | 2017-09-19 – 2019-01-29 |
+| [NCT05275400](https://clinicaltrials.gov/study/NCT05275400) | A Study of Insulin Efsitora Alfa (LY3209590) Compared With Insulin Degludec in Participants With Type 2 Diabetes Currently Treated With Basal Insulin | Phase 3 | Completed | 986 | Kangwon National University Hospital · Yonsei University-Wonju Severance Christian Hospital · Korea University Ansan Hospital 외 9곳 | 2022-03-08 – 2024-05-15 |
+| [NCT03214380](https://clinicaltrials.gov/study/NCT03214380) | A Study of LY900014 Compared to Insulin Lispro in Participants With Type 2 Diabetes | Phase 3 | Completed | 933 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2017-07-14 – 2019-03-13 |
+| [NCT05362058](https://clinicaltrials.gov/study/NCT05362058) | A Study of Insulin Efsitora Alfa (LY3209590) Compared to Degludec in Adults With Type 2 Diabetes Who Are Starting Basal Insulin for the First Time | Phase 3 | Completed | 928 | Kangwon National University Hospital · Hanyang University Guri Hospital · Severance Hospital, Yonsei University Health System | 2022-06-03 – 2024-04-10 |
+| [NCT01045707](https://clinicaltrials.gov/study/NCT01045707) | Comparison of NN5401 Versus Insulin Glargine, Both Combined With Metformin Treatment, in Subjects With Type 2 Diabetes | Phase 3 | Completed | 530 | Novo Nordisk Investigational Site | 2010-01 – 2010-10 |
+| [NCT04770532](https://clinicaltrials.gov/study/NCT04770532) | A Research Study to Compare Two Types of Insulin, a New Weekly Insulin, Insulin Icodec and an Available Daily Insulin, Insulin Degludec, in People Wit… | Phase 3 | Completed | 526 | The Catholic University of Korea, ST. Vincent's Hospital · Seoul National University Bundang Hospital · Korea University Anam Hospital 외 4곳 | 2021-03-05 – 2022-03-01 |
+| [NCT01045447](https://clinicaltrials.gov/study/NCT01045447) | Comparison of NN5401 With Insulin Glargine, Both in Combination With Oral Antidiabetic Drugs, in Subjects With Type 2 Diabetes | Phase 3 | Completed | 465 | Novo Nordisk Investigational Site | 2010-01 – 2010-10 |
+| [NCT01059799](https://clinicaltrials.gov/study/NCT01059799) | Comparison of NN1250 Versus Insulin Glargine in Subjects With Type 2 Diabetes | Phase 3 | Completed | 435 | Novo Nordisk Investigational Site | 2010-02-01 – 2010-12-16 |
+| [NCT01059812](https://clinicaltrials.gov/study/NCT01059812) | A Pan Asian Trial Comparing Efficacy and Safety of NN5401 and Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 3 | Completed | 424 | Novo Nordisk Investigational Site | 2010-02-01 – 2010-12-23 |
+| [NCT01365507](https://clinicaltrials.gov/study/NCT01365507) | Efficacy and Safety of Insulin Degludec/Insulin Aspart in Insulin-naïve Subjects With Type 2 Diabetes Using Two Dosing Regimens | Phase 3 | Completed | 276 | Novo Nordisk Investigational Site | 2011-06 – 2012-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 12건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-insulin_degludec-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -140,6 +165,7 @@ TxGNN 모델은 **자가면역 난소염(autoimmune oophoritis)**에 효과가 �
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
 | 2026-11-20 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

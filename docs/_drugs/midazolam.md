@@ -70,6 +70,31 @@ TxGNN 딥러닝 모델이 Midazolam에 대해 제시한 후보 중 출처를 추
 |------|
 | 없음 |
 
+<!-- review:begin kr-lt-20261225-midazolam-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Midazolam을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07265128](https://clinicaltrials.gov/study/NCT07265128) | Remimazolam vs Midazolam to Reduce Delirium in Adults ≥65 Undergoing CPB Valve Surgery | Phase 4 | Not Yet Recruiting | 300 | Department of Anaesthesiology and Pain Medicine, Yonsei University College of Medicine | 2025-12 – 2027-09 |
+| [NCT02475824](https://clinicaltrials.gov/study/NCT02475824) | Midazolam With Meperidine and Dexmedetomidine vs. Midazolam With Meperidine and Propofol for Sedation During ERCP | Phase 4 | Completed | 258 | Dankook University College of Medicine | 2015-05 – 2017-01-30 |
+| [NCT05994547](https://clinicaltrials.gov/study/NCT05994547) | Efficacy and Safety of Remimazolam Compared With Midazolam During Bronchoscopy:Randomised Controlled Trial | Phase 4 | Completed | 100 | Chungbuk National University Hospital | 2022-04-14 – 2023-06-15 |
+| [NCT01527903](https://clinicaltrials.gov/study/NCT01527903) | A Comparison Between Propofol-Remifentanil and Midazolam-Remifentanil Sedation in the Intensive Care Unit | Phase 4 | Completed | 77 | Severance Hospital | 2009-09 – 2010-06 |
+| [NCT05553678](https://clinicaltrials.gov/study/NCT05553678) | The Effect of MDZ on Movement During UIA Clipping | Phase 4 | Unknown | 64 | Seoul National University Bundang Hospital | 2022-09-29 – 2023-12-31 |
+| [NCT02027311](https://clinicaltrials.gov/study/NCT02027311) | Etomidate vs. Midazolam for Sedation During ERCP | Phase 4 | Completed | 63 | 1Digestive Disease Center and Department of Internal Medicine, Cheju Halla General Hospital | 2013-04 – 2013-08 |
+| [NCT01693185](https://clinicaltrials.gov/study/NCT01693185) | Remifentanil Only vs. Midazolam and Meperidine During Elective Colonoscopy | Phase 4 | Completed | 60 | Konkuk University Medical Center | 2012-12 – 2013-08 |
+| [NCT02634021](https://clinicaltrials.gov/study/NCT02634021) | Effect of Loading of Midazolam or Dexmedetomidine on Hemodynamics | Phase 4 | Withdrawn | 0 | Konkuk University Medical Center | 2015-07 – 2018-07 |
+| [NCT05208047](https://clinicaltrials.gov/study/NCT05208047) | (Peak) A Phase 3 Randomized Trial of Bezuclastinib (CGT9486)+Sunitinib vs. Sunitinib in Participants With Gastrointestinal Stromal Tumors | Phase 3 | Recruiting | 482 | National Cancer Center · Seoul National University Hospital · Asan Medical Center 외 2곳 | 2022-04-14 – 2030-01 |
+| [NCT05646862](https://clinicaltrials.gov/study/NCT05646862) | A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, H… | Phase 3 | Recruiting | 420 | Kyungpook National University Chilgok Hospital · National Cancer Center · CHA Bundang Medical Center 외 9곳 | 2023-06-07 – 2029-03-30 |
+| [NCT05836545](https://clinicaltrials.gov/study/NCT05836545) | Remimazolam Versus Midaszolam for Sedation in Diagnostic Upper Gastrointestinal Endoscopy | Phase 3 | Completed | 132 | Samsung Medical Center | 2023-04-05 – 2024-01-06 |
+| [NCT05384626](https://clinicaltrials.gov/study/NCT05384626) | A Study of Neladalkib (NVL-655) in Patients With Advanced NSCLC and Other Solid Tumors Harboring ALK Rearrangement or Activating ALK Mutation (ALKOVE-… | Phase 1/2 | Recruiting | 840 | National Cancer Center · Seoul National University Hospital · Severance Hospital Yonsei University Health System 외 1곳 | 2022-06-09 – 2028-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 48건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-midazolam-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -130,6 +155,7 @@ TxGNN 딥러닝 모델이 Midazolam에 대해 제시한 후보 중 출처를 추
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 13건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

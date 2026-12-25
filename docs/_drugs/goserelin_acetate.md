@@ -83,6 +83,29 @@ TxGNN 모델은 **무월경(amenorrhea (disease))**에 효과가 있을 수 있�
 | [26951320](https://pubmed.ncbi.nlm.nih.gov/26951320/) | 2016 | Review/Observational | J Clin Oncol | 유방암에서 난소 억제 중 에스트라디올 모니터링의 필요성을 논의했습니다. |
 | [25187267](https://pubmed.ncbi.nlm.nih.gov/25187267/) | 2015 | 불명 | Cancer Res Treat | 화학요법 유발 무월경이 없는 II/III기 호르몬수용체 양성 유방암에서 goserelin 난소 절제가 생존을 개선하는지 평가했습니다. |
 
+<!-- review:begin kr-lt-20261225-goserelin_acetate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Goserelin Acetate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04248621](https://clinicaltrials.gov/study/NCT04248621) | Androgen Deprivation Therapy on Bone Mineral Density Change in Prostate Cancer Patients | Phase 4 | Unknown | 164 | Department of Urology, Chungbuk National University, College of Medicine · Department of Urology, Kyungpook National University, School of Medicine · Department of Urology, Yeungnam University, College of Medicine 외 7곳 | 2020-01-23 – 2022-12-31 |
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT05827081](https://clinicaltrials.gov/study/NCT05827081) | Phase IIIb Study of Ribociclib + ET in Early Breast Cancer | Phase 3 | Active Not Recruiting | 1466 | Novartis Investigative Site | 2024-02-28 – 2030-09-20 |
+| [NCT00912548](https://clinicaltrials.gov/study/NCT00912548) | Evaluating the Role of the Addition of Ovarian Function Suppression (OFS) to Tamoxifen in Young Women | Phase 3 | Unknown | 1234 | Department of Surgery, Korea Cancer Center Hospital | 2009-05 – 2015-12 |
+| [NCT04478266](https://clinicaltrials.gov/study/NCT04478266) | Amcenestrant (SAR439859) Plus Palbociclib as First Line Therapy for Patients With ER (+) HER2(-) Advanced Breast Cancer | Phase 3 | Terminated | 1068 | Investigational Site Number :4100006 · Investigational Site Number :4100005 · Investigational Site Number :4100007 외 6곳 | 2020-10-14 – 2023-05-26 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT03423199](https://clinicaltrials.gov/study/NCT03423199) | PAlbociclib Plus Tamoxifen for the Treatment of Hormone Receptor-positive, HER2-negative Advanced Breast Cancer Women - Asian studY | Phase 3 | Unknown | 180 | National Cancer Center · Ajou University Hospital · Seoul National University Bundang Hospital 외 3곳 | 2018-02-09 – 2025-09 |
+| [NCT03056755](https://clinicaltrials.gov/study/NCT03056755) | Study Assessing the Efficacy and Safety of Alpelisib Plus Fulvestrant or Letrozole, Based on Prior Endocrine Therapy, in Patients With PIK3CA Mutant,… | Phase 2 | Completed | 383 | Novartis Investigative Site | 2017-08-29 – 2024-11-12 |
+| [NCT01266213](https://clinicaltrials.gov/study/NCT01266213) | Fulvestrant (F)/Goserelin (G) vs Anastrozole (A)/G vs G for Premenopausal Women | Phase 2 | Unknown | 147 | Samsung Medical Center | 2010-12 – 2019-12 |
+| [NCT00532272](https://clinicaltrials.gov/study/NCT00532272) | Goserelin/Letrozole in Premenopausal Patients vs Letrozole Alone in Postmenopausal Patients With MBC | Phase 2 | Completed | 78 | National Cancer Center | 2005-10 – 2010-08 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 10건이 확인되었고 그중 10건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-goserelin_acetate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -136,6 +159,7 @@ TxGNN 모델은 **무월경(amenorrhea (disease))**에 효과가 있을 수 있�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

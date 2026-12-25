@@ -72,6 +72,31 @@ Olmesartan은 안지오텐신 II 수용체 차단제(ARB)로, 한국에서는 �
 
 현재 프린츠메탈 협심증과 관련된 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-olmesartan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Olmesartan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02495324](https://clinicaltrials.gov/study/NCT02495324) | Fimasartan Achieving SBP Target (FAST) Study | Phase 4 | Completed | 369 | The Catholic University of Korea, Seoul St.Mary's Hospital · The Catholic University of Korea, Incheon St.Mary's Hospital · The Catholic University of Korea, St. Paul's Hospital 외 5곳 | 2015-06 – 2017-05 |
+| [NCT04061824](https://clinicaltrials.gov/study/NCT04061824) | Clinical Study to Evaluate Adherence Improvement Fixed-dose Combination of Olostar Tab. in Patients With Hypertension and Dyslipidemia | Phase 4 | Completed | 150 | Division of Cardiology, Severance Cardiovascular Hospital, Yonsei University Health System, 50 Yonsei-ro, Seodaemun-gu | 2016-05-24 – 2018-12-20 |
+| [NCT04120753](https://clinicaltrials.gov/study/NCT04120753) | Clinical Trial to Evaluate the Efficacy and Safety of OLOMAX Tab | Phase 4 | Completed | 106 | Daewoong pharmatceutical | 2019-08-26 – 2021-07-06 |
+| [NCT05189015](https://clinicaltrials.gov/study/NCT05189015) | Effect of Olmesartan on Angiotensin(1-7) Levels and Vascular Functions in Diabetes and Hypertension | Phase 4 | Completed | 80 | Seoul National University Bundang Hospital | 2021-01-01 – 2023-06-30 |
+| [NCT02373462](https://clinicaltrials.gov/study/NCT02373462) | Effect of olmesaRtan on Walking distancE and quaLIty of lifE in Peripheral Artery Disease Patients With Hypertension Treated For Intermittent Claudica… | Phase 4 | Terminated | 1 | Division of Cardiology, Department of Internal Medicine, Severance Hospital | 2015-08-25 – 2015-11-17 |
+| [NCT01785472](https://clinicaltrials.gov/study/NCT01785472) | Efficacy and Safety of LCZ696 in Comparison to Olmesartan in Asian Patients With Essential Hypertension | Phase 3 | Completed | 1438 | Novartis Investigative Site | 2013-04 – 2014-08 |
+| [NCT01615198](https://clinicaltrials.gov/study/NCT01615198) | Efficacy and Safety of LCZ696 in Comparison to Olmesartan in Elderly Patients With Essential Hypertension | Phase 3 | Completed | 588 | Novartis Investigative Site | 2012-08 – 2013-07 |
+| [NCT03009487](https://clinicaltrials.gov/study/NCT03009487) | A Clinical Trial to Evaluate the Efficacy and Safety of Olmesartan/Amlodipine/Rosuvastatin Combination Treatment in Patients With Concomitant Hyperten… | Phase 3 | Completed | 265 | Seoul national university bundang hospital | 2017-01 – 2018-04 |
+| [NCT04161001](https://clinicaltrials.gov/study/NCT04161001) | Clinical Trail to Evaluate the Efficacy and Safety of DWJ1451 | Phase 3 | Unknown | 237 | Yonsei University Health System, Severance Hospital | 2019-11-20 – 2022-02-02 |
+| [NCT01764295](https://clinicaltrials.gov/study/NCT01764295) | Clinical Study for Patients With Hypertension Associated With Dyslipidemia | Phase 3 | Completed | 150 | Seoul National University Hospital | 2012-09 – 2013-07 |
+| [NCT02516826](https://clinicaltrials.gov/study/NCT02516826) | The Effect of Rosuvastatin and Olmesartan on the Progression of Coronary Atherosclerotic Disease | Phase 2 | Unknown | 504 | Cardiac and Vascular Center; Samsung Medical Center | 2015-08 – 2018-08 |
+| [NCT01692301](https://clinicaltrials.gov/study/NCT01692301) | Study of the Safety and Efficacy of LCZ696 on Arterial Stiffness in Elderly Patients With Hypertension | Phase 2 | Completed | 454 | Novartis Investigative Site | 2012-12 – 2015-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 17건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-olmesartan-1 -->
+
 ## 한국 시판 정보
 
 주요 허가 5건입니다. 허가 적응증은 문서 링크로만 제공되어 구체적 문구를 표기하지 못했습니다.
@@ -152,6 +177,7 @@ Olmesartan은 안지오텐신 II 수용체 차단제(ARB)로, 한국에서는 �
 |------|------|------|------|
 | 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

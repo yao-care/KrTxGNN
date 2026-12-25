@@ -68,6 +68,30 @@ TxGNN 모델은 **비증후군성 식도 기형(non-syndromic esophageal malform
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-ascorbic_acid-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ascorbic Acid을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03228238](https://clinicaltrials.gov/study/NCT03228238) | ANti-Oxidant in Variant Angina (ANOVA) Trial | Phase 4 | Terminated | 320 | Seoul National University Hospital | 2014-09-01 – 2024-06-01 |
+| [NCT00356954](https://clinicaltrials.gov/study/NCT00356954) | NASPI: N-Acetylcysteine vs. Ascorbic Acid for Prevention of Contrast Induced Nephropathy in Renal Insufficiency Undergoing Coronary Catheterization | Phase 4 | Completed | 250 | Seoul National University Hospital , Cardiovascular Center | 2005-02 – 2006-04 |
+| [NCT01926132](https://clinicaltrials.gov/study/NCT01926132) | High-dose Ascorbic Acid Intravenous Injection Decreases Mitochondrial DNA Damage in Chronic Fatigue Patients: Randomized-controlled Study | Phase 4 | Unknown | 60 | Gangnam Severance Hospital | 2013-08 – 2013-10 |
+| [NCT00633581](https://clinicaltrials.gov/study/NCT00633581) | Efficacy of Vitamin C Injection on Fatigue in Workers After Work | Phase 2/3 | Completed | 150 | DongGuk University International Hospital | 2008-03 – 2008-05 |
+| [NCT01715597](https://clinicaltrials.gov/study/NCT01715597) | Study on the Effect of Intravenous Ascorbic Acid on Intraoperative Blood Loss in Women With Uterine Myoma | Phase 3 | Completed | 50 | Seoul National University Bundang Hospital | 2012-12 – 2017-10 |
+| [NCT04921189](https://clinicaltrials.gov/study/NCT04921189) | Steroid, Thiamine and Ascorbic Acid for Comatose Out-of-hospital Cardiac Arrest Survivors | Phase 2 | Completed | 160 | Asan Medical Center | 2021-12-31 – 2025-06-09 |
+| [NCT02979223](https://clinicaltrials.gov/study/NCT02979223) | Combination Method Using Sodium Picosulfate and Magnesium Citrate and PEG With Ascorbic Acid for Bowel Preparation | Phase 2 | Completed | 142 | Bun Kim | 2016-11 – 2017-06 |
+| [NCT03756220](https://clinicaltrials.gov/study/NCT03756220) | Ascorbic Acid and Thiamine Effect in Septic Shock | Phase 2 | Completed | 116 | Department of Emergency Medicine, Seoul National University Bundang Hospital, · Department of Emergency Medicine, Borame Medical Center, Seoul National University, College of Medicine · Department of Emergency Medicine, Samsung Medical Center, Sungkyunkwan University School of Medicine, 외 3곳 | 2018-12-01 – 2020-04-14 |
+| [NCT00329498](https://clinicaltrials.gov/study/NCT00329498) | L-Ascorbic Acid Depletion to Treat Acute Myeloid Leukemia and Myelodysplastic Syndromes | Phase 2 | Suspended | 25 | Samsung Medical Center | 1998-05 – 2005-08 |
+| [NCT07566091](https://clinicaltrials.gov/study/NCT07566091) | Noninferiority Trial Of Sirolimus With Ascorbic Acid Versus Everolimus in All-comers | N/A | Recruiting | 2034 | Bucheon Sejong Hospital · Soonchunhyang University Bucheon Hospital · Dong-A University Hospital 외 20곳 | 2026-10-06 – 2028-06-15 |
+| [NCT01929668](https://clinicaltrials.gov/study/NCT01929668) | Comparison of 4L Polyethylene Glycol and 2L Polyethylene Glycol With Ascorbic Acid in Inactive UC Patients | N/A | Completed | 114 | Keimyung University Dongsan Medical Center | 2013-08 – 2014-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 11건이 확인되었고 그중 11건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ascorbic_acid-1 -->
+
 ## 한국 시판 정보
 
 국내 허가 건수와 상태(유효·취소)는 빠른 개요와 아래 표에 있습니다. 아래는 주요 허가 5건입니다.
@@ -156,6 +180,7 @@ Paclitaxel, Cisplatin, Doxorubicin, Ethinylestradiol, Pseudoephedrine, Ephedrine
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: ascorbic acid prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0b683f8-189b-4a3f-9ffe-f91df6d798b6) |
 | 2026-11-24 | 허가 건수: “국내에는 단일 성분 제제 20건이 허가되어 있으며, 이 중 19건이 유효합니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 17건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

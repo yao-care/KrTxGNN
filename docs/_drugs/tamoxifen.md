@@ -83,6 +83,31 @@ Tamoxifen은 에스트로겐 수용체(ER)를 차단하는 항에스트로겐제
 | [12924421](https://pubmed.ncbi.nlm.nih.gov/12924421/) | 2003 | 증례 보고 | Surgery Today | 파제트병과 침윤성 유관암이 동시에 있는 양측성 유방암 1례 |
 | [18288984](https://pubmed.ncbi.nlm.nih.gov/18288984/) | 2008 | 리뷰 | Current Medicinal Chemistry | 골소실 질환의 약물치료 리뷰 (파제트병과의 직접 관련성은 낮음) |
 
+<!-- review:begin kr-lt-20261225-tamoxifen-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Tamoxifen을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Dongnam Institute of Radiological and Medical Sciences · Soon Chun Hyang University Cheonan Hospital · Chungbuk National University Hospital 외 18곳 | 2022-10-04 – 2032-03 |
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT01272037](https://clinicaltrials.gov/study/NCT01272037) | Tamoxifen Citrate, Letrozole, Anastrozole, or Exemestane With or Without Chemotherapy in Treating Patients With Invasive RxPONDER Breast Cancer | Phase 3 | Active Not Recruiting | 5018 | National Cancer Center-Korea · Seoul National University Bundang Hospital · Asan Medical Center | 2011-02-28 – 2027-01-08 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | Chungbuk National University Hospital · CHA Bundang Medical Center, CHA University · Gachon University Gil Medical Center 외 13곳 | 2024-09-27 – 2032-10 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT00912548](https://clinicaltrials.gov/study/NCT00912548) | Evaluating the Role of the Addition of Ovarian Function Suppression (OFS) to Tamoxifen in Young Women | Phase 3 | Unknown | 1234 | Department of Surgery, Korea Cancer Center Hospital | 2009-05 – 2015-12 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT05306340](https://clinicaltrials.gov/study/NCT05306340) | A Study Evaluating the Efficacy and Safety of Giredestrant Plus Everolimus Compared With the Physician's Choice of Endocrine Therapy Plus Everolimus i… | Phase 3 | Active Not Recruiting | 373 | Chungbuk National University Hospital · Soon Chun Hyang University Cheonan Hospital · National Cancer Center 외 4곳 | 2022-08-03 – 2027-06-15 |
+| [NCT01622361](https://clinicaltrials.gov/study/NCT01622361) | Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer | Phase 3 | Unknown | 290 | Asan Medical Center | 2012-06 – 2016-02 |
+| [NCT03423199](https://clinicaltrials.gov/study/NCT03423199) | PAlbociclib Plus Tamoxifen for the Treatment of Hormone Receptor-positive, HER2-negative Advanced Breast Cancer Women - Asian studY | Phase 3 | Unknown | 180 | National Cancer Center · Ajou University Hospital · Seoul National University Bundang Hospital 외 3곳 | 2018-02-09 – 2025-09 |
+| [NCT04059484](https://clinicaltrials.gov/study/NCT04059484) | Phase 2 Study of Amcenestrant (SAR439859) Versus Physician's Choice in Locally Advanced or Metastatic ER-positive Breast Cancer | Phase 2 | Terminated | 367 | Investigational Site Number : 4100001 · Investigational Site Number : 4100004 · Investigational Site Number : 4100003 외 1곳 | 2019-10-22 – 2025-01-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 15건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-tamoxifen-1 -->
+
 ## 한국 시판 정보
 
 한국에는 유효한 허가증이 있으며 일부는 수출용입니다(허가 건수와 상태는 빠른 개요 참조). 허가 적응증은 본문이 아니라 허가 문서 링크로만 제공되어, 아래 표에는 내수용 주요 허가 5건과 문서 링크를 기재했습니다.
@@ -177,6 +202,7 @@ Tamoxifen은 일반적인 세포독성 화학요법제가 아니라 내분비 �
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
 | 2026-11-24 | 단일·복합 표기: “한국에는 총 11건의 단일제 허가증이 유효하며, 이 중 4건은 수출용입니…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 11건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

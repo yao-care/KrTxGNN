@@ -68,6 +68,23 @@ TxGNN 모델은 희귀 골격 이형성증인 **오프시스모디스플라시�
 
 K-ATP 채널 차단과 SHIP2 결핍 또는 성장판 병리 사이에 직접적인 기전적 연결고리는 확립되어 있지 않습니다. 높은 TxGNN 점수는 인슐린/PI3K 신호를 매개한 간접적 네트워크 연관성을 반영했을 가능성이 있는 모델 예측일 뿐입니다. 또한 이 질환은 단일 유전자 이상에 의한 구조적 골격 질환이므로, 증상 완화 목적의 인슐린 분비촉진제가 질환 경과를 바꿀 가능성은 낮습니다.
 
+<!-- review:begin kr-lt-20261225-mitiglinide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Mitiglinide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00663884](https://clinicaltrials.gov/study/NCT00663884) | Glufast On Insulin Glargine Trial in Type 2 DM | Phase 4 | Completed | 167 | The Catholic Univ. of Korea, Kangnam ST. Mary's Hospital | 2008-02 – 2009-09 |
+| [NCT01037842](https://clinicaltrials.gov/study/NCT01037842) | Effect of Combination of Mitiglinide and Metformin on Glycemic Control in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 145 | Pusan National University College of Medicine · Kyungpook National University School of Medicine · Chungnam National University College of Medicine 외 10곳 | 2006-08 – 2008-05 |
+| [NCT01422590](https://clinicaltrials.gov/study/NCT01422590) | Pharmacodynamics of Mitiglinide/Sitagliptin Compared to Mitiglinide and Sitagliptin | Phase 1 | Completed | 26 | Samsung Medical Center | 2010-05 – 2011-04 |
+| [NCT01443221](https://clinicaltrials.gov/study/NCT01443221) | Pharmacokinetics of Mitiglinide and Metformin in Free Combination and Fixed-dose Combination in Healthy Male Subjects. | Phase 1 | Completed | 24 | Samsung Medical Center | 2010-12 – 2011-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-mitiglinide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -122,6 +139,7 @@ K-ATP 채널 차단과 SHIP2 결핍 또는 성장판 병리 사이에 직접적�
 |------|------|------|------|
 | 2026-12-01 | „허가되어 시판 중“ → 허가 자료의 제품명 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -78,6 +78,23 @@ TxGNN 점수(0.9997, 전체 순위 1,095위)는 TxGNN 모델(딥러닝)이 산�
 
 이들은 대부분 유전적·발달성 구조 이상이어서, 소마토스타틴 유사체로 교정되리라 기대하기 어렵습니다.
 
+<!-- review:begin kr-lt-20261225-lanreotide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Lanreotide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00701363](https://clinicaltrials.gov/study/NCT00701363) | Study to Assess the Efficacy of an Extended Injection Interval Schedule of Lanreotide Autogel in Acromegalic Subjects | Phase 4 | Completed | 124 | Seoul National University hospital, 28 Yongon-dong Chongno-gu · Yonsei University Severance Hospital - Department of Endocrinology and Metabolism · Sungkyunkwan University Samsung Medical Center | 2008-10 – 2013-05 |
+| [NCT03083210](https://clinicaltrials.gov/study/NCT03083210) | Study of Lanreotide in Metastatic or Recurrent Grade I-II Hindgut NET | Phase 4 | Unknown | 28 | Youngsuk Park | 2017-07-05 – 2020-02 |
+| [NCT05477576](https://clinicaltrials.gov/study/NCT05477576) | Study of RYZ101 Compared With SOC in Pts w Inoperable SSTR+ Well-differentiated GEP-NET That Has Progressed Following 177Lu-SSA Therapy | Phase 3 | Active Not Recruiting | 343 | Research Facility | 2022-03-24 – 2030-12 |
+| [NCT03439709](https://clinicaltrials.gov/study/NCT03439709) | Multicenter Evaluation of the Effect of Upfront Radiosurgery on Residual Growth Hormone-secreting Pituitary Adenoma | Phase 3 | Unknown | 90 | Samsung Medical Center | 2018-03-01 – 2022-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-lanreotide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -152,6 +169,7 @@ TxGNN 점수(0.9997, 전체 순위 1,095위)는 TxGNN 모델(딥러닝)이 산�
 | 2026-11-24 | 단일·복합 표기: “3건 모두 입센코리아(주)의 단일 성분 제제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | „3개 허가증이 유효하게 시판 중“ → 허가 자료의 제품 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

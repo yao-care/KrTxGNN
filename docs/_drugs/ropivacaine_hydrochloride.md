@@ -77,6 +77,31 @@ Ropivacaine은 전압 의존성 나트륨 채널을 차단하여 신경 전도�
 | [17244105](https://pubmed.ncbi.nlm.nih.gov/17244105/) | 2007 | 코호트(관찰 연구) | Pain Medicine | 중증 편두통 환자에서 ropivacaine 통증 유발점 불활성화의 12주간 예방 효과 평가 |
 | [24284858](https://pubmed.ncbi.nlm.nih.gov/24284858/) | 2013 | 코호트(관찰 연구) | Pain Physician | 두통 및 안면통 치료를 위한 경비강 접형구개신경절 차단법의 개선된 방식 소개 |
 
+<!-- review:begin kr-lt-20261225-ropivacaine_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ropivacaine Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01559285](https://clinicaltrials.gov/study/NCT01559285) | Effects of Epidurally Administered Ropivacaine Concentration on the Hemodynamic Parameters | Phase 4 | Completed | 120 | Pusan National University Yangsan Hospital | 2011-11-16 – 2013-04-19 |
+| [NCT00901628](https://clinicaltrials.gov/study/NCT00901628) | Periarticular Multimodal Drug Injections in Total Knee Arthroplasty | Phase 4 | Completed | 101 | Joint Reconstruction Center, Seoul National University Bundang Hospital | 2008-04 – 2009-04 |
+| [NCT02751268](https://clinicaltrials.gov/study/NCT02751268) | Effect of Infraorbital and Infratrochlear Nerve Block on Emergence Agitation in Patients Undergoing Septorhinoplasty | Phase 4 | Unknown | 66 | Armed Forces Hampyeong Hospital | 2016-04 – 2017-03 |
+| [NCT01117610](https://clinicaltrials.gov/study/NCT01117610) | A Preemptive Epidural Ropivacaine for Postoperative Pain Relief in Degenerative Lumbar Spine Surgery | Phase 4 | Unknown | 60 | ChungAng University | 2010-05 – 2011-04 |
+| [NCT01234272](https://clinicaltrials.gov/study/NCT01234272) | Comparison of the Analgesic Effect Between Intrathecal Morphine and IV-fentanyl Patient Controlled Analgesia (ITM-IVPCA) and Epidural PCA (PCEA) in Pa… | Phase 4 | Completed | 59 | Severance Hospital | 2010-08 – 2011-06 |
+| [NCT01547416](https://clinicaltrials.gov/study/NCT01547416) | The Effect of Combined General/Epidural Anesthesia Versus General Anesthesia on Diaphragmatic Function | Phase 4 | Completed | 50 | Severence Hospital, Yonsei University Health System | 2011-11 – 2012-05 |
+| [NCT03679897](https://clinicaltrials.gov/study/NCT03679897) | Comparison of 0.375% Ropivacaine and 0.25% Levobupivacaine for Infraclavicular Brachial Plexus Block | Phase 4 | Completed | 46 | Asan Medical Center | 2018-09-18 – 2018-12-08 |
+| [NCT02428283](https://clinicaltrials.gov/study/NCT02428283) | Scalp Nerve Block on Emergence Agitation | Phase 4 | Completed | 44 | Ajou University Hospital | 2015-05 – 2016-11 |
+| [NCT02848157](https://clinicaltrials.gov/study/NCT02848157) | Effects of Dexmedetomidine as Adjunct to Pudendal Block for Pediatric Penile Surgery | Phase 4 | Completed | 40 | Department of Anaesthesiology and Pain Medicine, Anaesthesia and Pain Research Institute, Yonsei University College of Medicine | 2016-06-17 – 2017-03-24 |
+| [NCT03995563](https://clinicaltrials.gov/study/NCT03995563) | The Effect of Epidural Steroid Use in Patients With Continous Epidural Block in PHN Patients. | Phase 4 | Unknown | 40 | Kangnam sacred heart hospital | 2019-05-15 – 2020-11-30 |
+| [NCT02112370](https://clinicaltrials.gov/study/NCT02112370) | Efficacy of Ropivacaine (With Epinephrine) in BABA Endoscopic and Robotic Thyroidectomy | Phase 3 | Completed | 148 | Seoul National University Bundang Hospital · Seoul National University Hospital | 2014-05 – 2016-06 |
+| [NCT02444897](https://clinicaltrials.gov/study/NCT02444897) | The Comparison Between Epidural and Intravenous Patient-controlled Analgesia for Laparoscopic Gastrectomy | Phase 3 | Completed | 60 | Keimyung University Dongsan Medical Center | 2013-09 – 2014-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 38건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ropivacaine_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -144,6 +169,7 @@ Ropivacaine은 전압 의존성 나트륨 채널을 차단하여 신경 전도�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 11건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

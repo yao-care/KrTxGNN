@@ -62,6 +62,31 @@ TxGNN 모델은 **상염색체 열성 단백질 C 결핍에 의한 혈전성향�
 
 TxGNN 점수는 매우 높지만 모델 예측값일 뿐 임상 근거가 아닙니다. 이 예측을 검토하려면 중증 선천성 단백질 C 결핍에서의 항응고 치료에 관한 증례 보고와 가이드라인 등 문헌을 먼저 확인해야 합니다.
 
+<!-- review:begin kr-lt-20261225-enoxaparin_sodium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Enoxaparin Sodium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00622648](https://clinicaltrials.gov/study/NCT00622648) | Study to Evaluate the Mortality Reduction of Enoxaparin in Hospitalized Acutely Ill Medical Receiving Enoxaparin | Phase 4 | Completed | 8329 | Sanofi-Aventis Administrative Office | 2008-01 – 2010-12 |
+| [NCT01021488](https://clinicaltrials.gov/study/NCT01021488) | Rosuvastatin for Preventing Deep Vein Thrombosis | Phase 4 | Unknown | 180 | Hallym University Sacred Heart Hospital, Department of Cardiology and Orthopedic Surgery | 2009-10 – 2012-03 |
+| [NCT01063426](https://clinicaltrials.gov/study/NCT01063426) | Re-STOP DVT: Reload of High Dose Atorvastatin for Preventing Deep Vein Thrombosis in Statin Users | Phase 4 | Unknown | 180 | Hallym University Sacred Heart Hospital, Department of Cardiology and Orthopedic Surgery | 2009-11 – 2012-03 |
+| [NCT00077805](https://clinicaltrials.gov/study/NCT00077805) | PREVAIL: PREvention of VTE After Acute Ischemic Stroke With LMWH Enoxaparin ( - VTE: Venous Thromboembolism - LMWH: Low Molecular Weight Heparin) | Phase 4 | Completed | – | Sanofi-Aventis | 2003-08 |
+| [NCT00077792](https://clinicaltrials.gov/study/NCT00077792) | Enoxaparin and Thrombolysis Reperfusion for Acute Myocardial Infarction Treatment Thrombolysis in Myocardial Infarction - Study 25 (ExTRACT-TIMI25) | Phase 3 | Completed | 20506 | Sanofi-Aventis Administrative Office | 2002-10 – 2006-12 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Gyeongi-do · Seoul National University Hospital · Seoul Metropolitan Boramae Hospital 외 3곳 | 2007-12 – 2010-11 |
+| [NCT00457002](https://clinicaltrials.gov/study/NCT00457002) | Study of Apixaban for the Prevention of Thrombosis-related Events in Patients With Acute Medical Illness | Phase 3 | Completed | 6758 | Local Institution | 2007-06 – 2011-05 |
+| [NCT00643201](https://clinicaltrials.gov/study/NCT00643201) | Efficacy and Safety Study of Apixaban for the Treatment of Deep Vein Thrombosis or Pulmonary Embolism | Phase 3 | Completed | 5614 | Local Institution | 2008-07 – 2013-03 |
+| [NCT00439777](https://clinicaltrials.gov/study/NCT00439777) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Pulmonary Embolism - The EINSTEIN PE Study | Phase 3 | Completed | 4833 | Seoul · Daegu · Taegu | 2007-03 – 2011-12 |
+| [NCT00679588](https://clinicaltrials.gov/study/NCT00679588) | Evaluation of AVE5026 as Compared to Enoxaparin for the Prevention of Venous Thromboembolism in Patients Undergoing Major Abdominal Surgery | Phase 3 | Completed | 4413 | Investigational Site Number 410007 · Investigational Site Number 410006 · Investigational Site Number 410001 외 7곳 | 2008-04 – 2010-08 |
+| [NCT00440193](https://clinicaltrials.gov/study/NCT00440193) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Deep Vein Thrombosis - The EINSTEIN DVT Study | Phase 3 | Completed | 3449 | Daegu · Seoul · Taegu | 2007-03 – 2010-04 |
+| [NCT00452530](https://clinicaltrials.gov/study/NCT00452530) | Study of an Investigational Drug for the Prevention of Thrombosis-related Events Following Knee Replacement Surgery | Phase 3 | Completed | 3221 | Local Institution | 2007-06 – 2009-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 17건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-enoxaparin_sodium-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -120,6 +145,7 @@ TxGNN 점수는 매우 높지만 모델 예측값일 뿐 임상 근거가 아닙
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

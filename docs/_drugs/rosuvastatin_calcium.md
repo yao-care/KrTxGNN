@@ -68,6 +68,31 @@ TxGNN 모델은 **콜레스테롤 에스테르 전달 단백질 결핍증(choles
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-rosuvastatin_calcium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Rosuvastatin Calcium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06186037](https://clinicaltrials.gov/study/NCT06186037) | Clinical Comparison of Low-dose Rosuvastatin Plus Ezetimibe Combination Therapy and High-dose Rosuvastatin Monotherapy in Patients With Minimal to Int… | Phase 4 | Recruiting | 6356 | St. Vincent's Hospital | 2024-02-01 – 2029-02-28 |
+| [NCT04499859](https://clinicaltrials.gov/study/NCT04499859) | Low Dose Rosuvastatin Plus Ezetimibe Versus High-dose Rosuvastatin in AMI | Phase 4 | Recruiting | 3548 | Bucheon St.Mary Hospital · St.Vincent's Hospital · Uijeongbu St.Mary's Hospital 외 4곳 | 2020-10-01 – 2027-08-30 |
+| [NCT03993236](https://clinicaltrials.gov/study/NCT03993236) | Study on Rosuvastatin+Ezetimibe and Rosuvastatin for LDL-C Goal in Patients With Recent Ischemic Stroke | Phase 4 | Completed | 584 | Korea University Ansan Hospital · Hallym University Medical Center · Myongji Hospital 외 9곳 | 2019-09-09 – 2021-09-27 |
+| [NCT04826354](https://clinicaltrials.gov/study/NCT04826354) | Effects of Statin for Elderly Patients With Atherosclerotic Cardiovascular Disease | Phase 4 | Completed | 582 | Kangbuk Samsung Hospital · Korea University Anam Hospital | 2021-08-11 – 2023-06-28 |
+| [NCT06767345](https://clinicaltrials.gov/study/NCT06767345) | Comparison of Moderate-Intensity Statin Plus Ezetimibe vs. High-Intensity Statin for Coronary Plaque Stabilization | Phase 4 | Active Not Recruiting | 410 | Korea University Anam Hospital · Inje University Ilsan Paik Hospital · Kyung Hee University Hospital 외 4곳 | 2025-05-12 – 2028-06-25 |
+| [NCT03550859](https://clinicaltrials.gov/study/NCT03550859) | HMG-CoA Reductase add-on in Chronic Kidney Disease Patients With Proteinuria | Phase 4 | Unknown | 374 | Wonju Severance Christian Hospital · Hallym University Sacred Heart Hospital · Seoul National University Bundang Hospital 외 13곳 | 2018-06-05 – 2021-12 |
+| [NCT00335699](https://clinicaltrials.gov/study/NCT00335699) | Korean Rosuvastatin Effectiveness Study in Nondiabetic Metabolic Syndrome | Phase 4 | Completed | 370 | Research Site | 2005-08 – 2007-01 |
+| [NCT05884502](https://clinicaltrials.gov/study/NCT05884502) | A Multicenter Study to Evaluate the Effect of High Dose Rosuvastatin Versus Rosuvastatin and Ezetimibe in Stroke | Phase 4 | Unknown | 330 | Korea University Ansan Hospital · Korea University Anam Hospital · Koera University Guro Hospital | 2022-09-01 – 2024-12-31 |
+| [NCT00997880](https://clinicaltrials.gov/study/NCT00997880) | Statin and Atheroma Vulnerability Evaluation | Phase 4 | Completed | 312 | Asan Medical Center | 2010-04 – 2014-12 |
+| [NCT02859480](https://clinicaltrials.gov/study/NCT02859480) | Dose-dependent Effect of Rosuvastatin on Long-term Clinical Outcomes After PCI | Phase 4 | Unknown | 300 | Korea University Anam Hospital | 2015-09 – 2019-12 |
+| [NCT07799779](https://clinicaltrials.gov/study/NCT07799779) | Early Intensive Lipid-Lowering With Inclisiran for Plaque Stabilization in Acute Coronary Syndrome | Phase 4 | Not Yet Recruiting | 294 | Seoul National University Bundang Hospital | 2026-11-30 – 2029-09 |
+| [NCT03169985](https://clinicaltrials.gov/study/NCT03169985) | Randomized Controlled Trial of Moderate-Intensity Rosuvastatin With Ezetimibe Combination Therapy Versus High-Intensity Rosuvastatin on Progression of… | Phase 4 | Active Not Recruiting | 280 | Samsung Medical Center | 2017-07-12 – 2027-01-28 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 124건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-rosuvastatin_calcium-1 -->
+
 ## 한국 시판 정보
 
 주요 허가 5건입니다. 허가 목록은 일부만 포함되었을 수 있습니다.
@@ -145,6 +170,7 @@ TxGNN 모델은 **콜레스테롤 에스테르 전달 단백질 결핍증(choles
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee) |
 | 2026-11-24 | 단일·복합 표기: “단일 성분 제제 중 주요 허가 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

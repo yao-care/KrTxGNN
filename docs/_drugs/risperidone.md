@@ -80,6 +80,31 @@ TxGNN 모델은 **가족성 수평 시선마비 및 진행성 척추측만증(ga
 
 이 보고서가 다루는 1순위 질환과는 별개의 평가 대상입니다.
 
+<!-- review:begin kr-lt-20261225-risperidone-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Risperidone을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00304616](https://clinicaltrials.gov/study/NCT00304616) | SWitching to Abilify Trial (SWAT) | Phase 4 | Completed | 500 | Asan Medical Center | 2004-10 – 2007-10 |
+| [NCT00946985](https://clinicaltrials.gov/study/NCT00946985) | 28-30 Month Study Comparing Paliperidone Palmitate With Oral Risperidone for Treating Adults Diagnosed With Schizophrenia Within the Past 5 Years | Phase 4 | Terminated | 163 | Gwangju · Gyeonggi-do · Jeonju 외 1곳 | 2009-06 – 2010-03 |
+| [NCT00498004](https://clinicaltrials.gov/study/NCT00498004) | Quality of Life (QOL) in Female Patient With Schizophrenia | Phase 4 | Terminated | 100 | Busan Paik Hospital | 2007-08 – 2008-09 |
+| [NCT00992407](https://clinicaltrials.gov/study/NCT00992407) | An Efficacy and Safety Study of Long Acting Injectable Risperidone and Oral Risperidone in Participants With Schizophrenia or Schizoaffective Disorder | Phase 4 | Completed | 75 | Ansan | 2007-12 – 2010-12 |
+| [NCT00827840](https://clinicaltrials.gov/study/NCT00827840) | Paliperidone Extended-Release (ER) Versus Risperidone for Neurocognitive Function in Patients With Schizophrenia | Phase 4 | Completed | 58 | Dept. of Psychiatry, Chonnam National Univeristy Hospital | 2008-11 – 2011-02 |
+| [NCT00269919](https://clinicaltrials.gov/study/NCT00269919) | An Efficacy and Safety Study of Long-Term Risperidone Microspheres in Participants With Schizophrenia | Phase 4 | Completed | 40 | Seoul | 2005-08 – 2008-08 |
+| [NCT01284959](https://clinicaltrials.gov/study/NCT01284959) | Different Safety Profile of Risperidone and Paliperidone Extended-release | Phase 4 | Completed | 34 | Chonbuk national university hospital | 2010-06 – 2010-12 |
+| [NCT01592201](https://clinicaltrials.gov/study/NCT01592201) | A Comparative Study of Patient Satisfaction Between Continued Administration of Previous Antipsychotics Versus Switched Administration to Paliperidone… | Phase 4 | Terminated | 13 | Busan · Cheonan · Chuncheon 외 6곳 | 2012-07 – 2013-06 |
+| [NCT01129674](https://clinicaltrials.gov/study/NCT01129674) | A Long-Term, Open-Label, Study on Schizophrenia | Phase 2/3 | Terminated | 560 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-06 – 2012-10 |
+| [NCT01625000](https://clinicaltrials.gov/study/NCT01625000) | Safety and Efficacy of MP-214 in Patients With Schizophrenia | Phase 2/3 | Completed | 512 | Seoul | 2012-05 – 2015-10 |
+| [NCT00711269](https://clinicaltrials.gov/study/NCT00711269) | Study of SM-13496 (Lurasidone HCl) in Patients With Schizophrenia | Phase 3 | Completed | 460 | Korea: 14 sites | 2008-06-27 – 2010-04-27 |
+| [NCT01626872](https://clinicaltrials.gov/study/NCT01626872) | Long-Term Study of MP-214 in Patients With Schizophrenia | Phase 2/3 | Completed | 254 | Seoul | 2012-09 – 2016-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 13건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-risperidone-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -155,6 +180,7 @@ TxGNN 모델은 **가족성 수평 시선마비 및 진행성 척추측만증(ga
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
 | 2026-11-25 | 허가 건수: “전체 20건 중 5건만 표시했습니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

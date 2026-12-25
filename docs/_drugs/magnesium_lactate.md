@@ -62,6 +62,20 @@ TxGNN 모델은 **무통성 전신 비만세포증(Smouldering Systemic Mastocyt
 
 참고로 같은 약물에 대해 예측된 다른 후보(전신 비만세포증, 림프절병증성 비만세포증, 세균성 관절염, 강직성 척추염, 통풍 등)도 모두 근거 수준 L5입니다. 그중 소화성 식도염과 가스트린 분비 이상은 제산 작용을 통한 약한 가설적 연관성만 있습니다.
 
+<!-- review:begin kr-lt-20261225-magnesium_lactate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Magnesium Lactate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07774520](https://clinicaltrials.gov/study/NCT07774520) | A Randomized Study to Evaluate the Efficacy of a Reduced Starting Dose of Lazertinib (Leclaza) and Preemtive Magnesium Supplementation to Prevent Laze… | Phase 2 | Recruiting | 1173 | Samsung Medical Center | 2026-05-26 – 2029-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 1건이 확인되었고 그중 1건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-magnesium_lactate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -130,6 +144,7 @@ TxGNN 모델은 **무통성 전신 비만세포증(Smouldering Systemic Mastocyt
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 16건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,31 @@ TxGNN 모델은 **앰브라스형 범발성 선천성 다모증(Ambras type hype
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-tamsulosin_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Tamsulosin Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02656173](https://clinicaltrials.gov/study/NCT02656173) | A Phase 4 Study to Evaluate the Efficacy, Safety, and Tolerability of Mirabegron in Male Subjects With Overactive Bladder (OAB) Symptoms, While Taking… | Phase 4 | Completed | 568 | Site KR00001 · Site KR00002 · Site KR00003 외 2곳 | 2016-01-25 – 2017-07-21 |
+| [NCT01736033](https://clinicaltrials.gov/study/NCT01736033) | Advanced Benefits of Alpha-blocker Monotherapy on Lower Urinary Tracts Symptoms(LUTS) Patients | Phase 4 | Unknown | 545 | Soon Chun Hyang University Hospital Cheonan · Hallym University Sacred Heart Hospital · Bucheon St. Mary's Hospital 외 8곳 | 2012-02 – 2017-06 |
+| [NCT02034604](https://clinicaltrials.gov/study/NCT02034604) | Efficacy and Safety of Naftopidil in Patient With Neurogenic Lower Urinary Tract Dysfunction Not Caused by Benign Prostatic Hyperplasia | Phase 4 | Completed | 194 | Samsung Medical Center | 2013-12 – 2017-08 |
+| [NCT01533597](https://clinicaltrials.gov/study/NCT01533597) | The Efficacy of Solifenacin With or Without Tamsulosin in Adult Women With Overactive Bladder (OAB) | Phase 4 | Completed | 70 | Soonchunhyang University Bucheon Hospital | 2010-12 – 2014-02 |
+| [NCT00090103](https://clinicaltrials.gov/study/NCT00090103) | Benign Prostatic Hyperplasia Trial With Dutasteride And Tamsulosin Combination Treatment | Phase 3 | Completed | 4844 | GSK Investigational Site | 2003-11 – 2009-04 |
+| [NCT02972268](https://clinicaltrials.gov/study/NCT02972268) | Clinical Trial to Compare the Solifenacin/Tamsulosin Combination Therapy With Tamsulosin Monotherapy for LUTS Due to BPH | Phase 3 | Completed | 780 | Asan Medical Center | 2016-02-01 – 2018-08-14 |
+| [NCT02058368](https://clinicaltrials.gov/study/NCT02058368) | Study to Compare the Efficacy and Safety of Combination Treatment With Dutasteride and Tamsulosin With Tamsulosin Monotherapy, in Men With Moderate to… | Phase 3 | Completed | 607 | GSK Investigational Site | 2014-02-10 – 2017-03-03 |
+| [NCT02827578](https://clinicaltrials.gov/study/NCT02827578) | Efficacy and Safety of Tamsulosin/Solifenacin Combination Therapy in Patients With Voiding Symptoms and Moderate to Severe Storage Symptoms Due to Ben… | Phase 3 | Unknown | 588 | Samsung medical center | 2016-01 – 2017-12 |
+| [NCT03246880](https://clinicaltrials.gov/study/NCT03246880) | Clinical Trial To Evaluate the Efficacy and Safety of CKD-397 in Benign Prostatic Hyperplasia Patients | Phase 3 | Completed | 455 | Asan Medical Center | 2015-09 – 2016-05 |
+| [NCT02862483](https://clinicaltrials.gov/study/NCT02862483) | The Efficacy and Safety of the Combination of Tamsulosin and Tadalafil in Men With Lower Urinary Tract Symptoms Due to Benign Prostatic Hyperplasia an… | Phase 3 | Unknown | 330 | Catholic university of korea, Seoul ST. Mary's Hospital. | 2016-03 – 2017-03 |
+| [NCT02303769](https://clinicaltrials.gov/study/NCT02303769) | Study to Investigate the Efficacy and Safety of GL2702 GLARS-NF1tablet and Harnal-D - Tablet in BPH Patients With LUTS | Phase 3 | Completed | 309 | Eulji general hospital | 2014-03 – 2015-10 |
+| [NCT00796614](https://clinicaltrials.gov/study/NCT00796614) | Study to Evaluate the Efficacy and Safety of Tamsulosin in Children With Neurogenic Bladder | Phase 2/3 | Completed | 231 | Gwangju · Incheon · Pusan 외 1곳 | 2008-01 – 2009-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 24건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-tamsulosin_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 아래는 확인된 허가 중 주요 5건입니다. 허가 적응증 텍스트는 자료에 기재되어 있지 않고 허가사항 문서 링크만 제공됩니다.
@@ -133,6 +158,7 @@ TxGNN 모델은 **앰브라스형 범발성 선천성 다모증(Ambras type hype
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: tamsulosin hydrochloride prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14db58df-7584-410b-8cf4-4b928dada859) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

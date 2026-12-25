@@ -59,6 +59,22 @@ TxGNN 모델은 **위십이지장염(gastroduodenitis)**에 효과가 있을 수
 
 위와 십이지장의 염증은 위산과 관련될 수 있으므로, 위산 억제가 증상 완화에 도움이 될 가능성은 기전상 있습니다. 그러나 이 예측을 뒷받침하는 임상시험이나 문헌이 연결되어 있지 않으며, 현재 근거는 TxGNN 모델 점수뿐입니다. 약물과 질환 간 유사성 분석도 아직 완료되지 않았습니다.
 
+<!-- review:begin kr-lt-20261225-dexlansoprazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Dexlansoprazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02351960](https://clinicaltrials.gov/study/NCT02351960) | Dexlansoprazole in Asian Participants With Gastroesophageal Reflux Disease | Phase 4 | Completed | 296 | Gyeonggi-do · Seoul | 2015-03-19 – 2016-07-13 |
+| [NCT02490449](https://clinicaltrials.gov/study/NCT02490449) | Dexlansoprazole MR in Nonerosive Reflux Disease | N/A | Unknown | 356 | Digestive Disease Center, Department of Internal Medicine, Soonchunhyang University College of Medicine | 2014-12 |
+| [NCT03043521](https://clinicaltrials.gov/study/NCT03043521) | Pharmacodynamic Properties of CJ-12420 on Evening Dosing | Phase 1 | Completed | 24 | Asan Medical Center | 2015-05-13 – 2015-08-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 3건이 확인되었고 그중 3건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-dexlansoprazole-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -121,6 +137,7 @@ TxGNN 모델은 **위십이지장염(gastroduodenitis)**에 효과가 있을 수
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Dexlansoprazole Delayed Release (dexlansoprazole) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=55c550b4-eb8b-4e69-9c09-fa5125a52e65) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

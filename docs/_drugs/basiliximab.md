@@ -71,6 +71,23 @@ TxGNN 딥러닝 모델은 Basiliximab에 대해 점수 0.99 이상인 후보 적
 |------|
 | 없음 |
 
+<!-- review:begin kr-lt-20261225-basiliximab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Basiliximab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01304836](https://clinicaltrials.gov/study/NCT01304836) | A Study Looking at Diabetes in Kidney Transplant Recipients Receiving Immunosuppressive Regimen With or Without Steroids | Phase 4 | Completed | 1166 | Seoul | 2011-01-22 – 2013-05-22 |
+| [NCT03794492](https://clinicaltrials.gov/study/NCT03794492) | Impact of Lymphocyte Anti-metabolite Immunosuppressions on Donor-Specific Anti-HLA Antibody and Kidney Graft Outcome | Phase 4 | Completed | 169 | Ajou University Hospital | 2018-03-31 – 2023-04-27 |
+| [NCT03663335](https://clinicaltrials.gov/study/NCT03663335) | Study of Efficacy, Safety, Tolerability, Pharmacokinetic (PK) and Pharmacodynamic (PD) of an Anti-CD40 Monoclonal Antibody, CFZ533, in Kidney Transpla… | Phase 2 | Completed | 418 | Novartis Investigative Site | 2018-11-28 – 2021-10-29 |
+| [NCT02459977](https://clinicaltrials.gov/study/NCT02459977) | The Usefulness of Tacrolimus Without Basiliximab in Well Matched Living Renal Transplantation in Korea | N/A | Unknown | 40 | Asan Medical Center | 2012-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-basiliximab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -119,6 +136,7 @@ TxGNN 딥러닝 모델은 Basiliximab에 대해 점수 0.99 이상인 후보 적
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

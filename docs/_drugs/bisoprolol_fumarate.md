@@ -70,6 +70,26 @@ TxGNN 점수는 매우 높지만 이를 뒷받침하는 임상시험이나 문�
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-bisoprolol_fumarate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Bisoprolol Fumarate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01079962](https://clinicaltrials.gov/study/NCT01079962) | An Active-controlled, Clinical Trial to Assess Central Hemodynamic Effects of Bisoprolol in Hypertensive Patients (Central Hemodynamic Assessment Meas… | Phase 4 | Completed | 209 | Severance Hosptial, 250, Seongsanno, Seodaemungu | 2009-12 – 2011-10 |
+| [NCT01066039](https://clinicaltrials.gov/study/NCT01066039) | Phase 4 Study to Assess the Effect of Bisoprolol on Glycemic Level in Type II Diabetic Subjects With Suboptimal Blood Pressure Control | Phase 4 | Completed | 202 | Seoul St. Mary´s Hospital | 2010-04 – 2013-04 |
+| [NCT01074307](https://clinicaltrials.gov/study/NCT01074307) | A Prospective, Open-labeled, Multi-centric Trial in Subjects With Systolic Heart Failure to Evaluate Bisoprolol Treatment for the Effects on Surrogate… | Phase 4 | Completed | 180 | Konkuk University Medical Center | 2009-10 – 2012-08 |
+| [NCT01162902](https://clinicaltrials.gov/study/NCT01162902) | Comparison of Vascular Remodeling Between Different Antianginal Medication Evaluated by Noninvasive ECG-gated Fundus Photographic Evaluation | Phase 4 | Unknown | 150 | Seoul National University Hospital | 2013-09 – 2015-12 |
+| [NCT02171988](https://clinicaltrials.gov/study/NCT02171988) | Effect of Medical Treatment and Prognosis of Postural Orthostatic Tachycardia Syndrome (POTS) | Phase 4 | Completed | 150 | Seoul National University Hospital | 2014-03 – 2016-12 |
+| [NCT01104558](https://clinicaltrials.gov/study/NCT01104558) | Association Between Genetic Polymorphism of Beta-adrenergic Receptor and Effects of Bisoprolol in Korean Heart Failure Patients. | Phase 4 | Completed | 100 | The Catholic University of Korea Seoul St. Mary's Hospital, 505, Banpodong, SeoChoGu | 2008-12 – 2010-07 |
+| [NCT01579058](https://clinicaltrials.gov/study/NCT01579058) | Effect of Bisoprolol on Progression of Aortic Stenosis | Phase 4 | Terminated | 20 | Samsung Medical Center · Asan Medical Center · Seoul National University Hospital | 2012-07 – 2014-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 7건이 확인되었고 그중 7건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-bisoprolol_fumarate-1 -->
+
 ## 한국 시판 정보
 
 허가 목록은 일부만 제시되었을 수 있으며, 허가 적응증 텍스트는 허가사항 문서 링크로만 제공되어 요약하지 않았습니다.
@@ -138,6 +158,7 @@ TxGNN 점수는 매우 높지만 이를 뒷받침하는 임상시험이나 문�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

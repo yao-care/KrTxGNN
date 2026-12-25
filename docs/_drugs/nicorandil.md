@@ -75,6 +75,24 @@ TxGNN 모델은 **양성 전립선 비대증(Benign Prostatic Hyperplasia)**에 
 | [26165338](https://pubmed.ncbi.nlm.nih.gov/26165338/) | 2015 | Review | Nihon Yakurigaku Zasshi | LUTS를 혈관 기능 이상으로 보고 혈관 확장제인 Nicorandil의 효과를 논의 (초록 없음) |
 | [24448152](https://pubmed.ncbi.nlm.nih.gov/24448152/) | 2014 | 전임상 (동물 모델) | Scientific Reports | 고혈압 쥐에서 전립선 허혈이 복측 전립선 비대를 유발하며, Nicorandil을 6주간 투여하여 전립선 혈류와 비대의 관계를 평가 |
 
+<!-- review:begin kr-lt-20261225-nicorandil-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Nicorandil을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05427786](https://clinicaltrials.gov/study/NCT05427786) | A Study to Evaluate the Impact of Pre-procedural Intracoronary Nicorandil Injection to PREVENT reductioN Of decREased TIMI FLOW in Patients Who Underg… | Phase 4 | Recruiting | 458 | Korea University Anam Hospital | 2022-12-14 – 2028-05 |
+| [NCT01331902](https://clinicaltrials.gov/study/NCT01331902) | Comparison of Hyperemic Efficacy Between Nicorandil and Adenosine for Fractional Flow Reserve (FFR) Measurement | Phase 4 | Unknown | 200 | Cardiovascular Center, Seoul National University Hospital | 2011-03 – 2011-09 |
+| [NCT01103336](https://clinicaltrials.gov/study/NCT01103336) | Preventive Effect of the PRetreatment With Intravenous Nicorandil on Contrast-Induced Nephropathy in Patients With RenaL Dysfunction UndEergoing Coron… | Phase 4 | Completed | 173 | Severance Hospital | 2010-03 – 2011-06 |
+| [NCT02449070](https://clinicaltrials.gov/study/NCT02449070) | Effects of Nicorandil on Cardiac Infarct Size in Patients With ST-segment Elevation Acute Myocardial Infarction | Phase 3 | Unknown | 86 | Pusan National University Hospital | 2015-05 – 2018-10 |
+| [NCT03235700](https://clinicaltrials.gov/study/NCT03235700) | Hyperemic Efficacy of IV Adenosine in HFrEF | N/A | Unknown | 125 | Sejong general hospital, 91-121 Sosa 2-Dong, Sosa-Gu | 2017-03-01 – 2020-02-28 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-nicorandil-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -136,6 +154,7 @@ TxGNN 점수는 높지만(0.9971) 등록된 임상시험이 없고, 문헌도 �
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,20 @@ TxGNN 모델은 **소화성 궤양 천공(peptic ulcer perforation)**에 효과�
 | [8781800](https://pubmed.ncbi.nlm.nih.gov/8781800/) | 1996 | 증례 보고 | Endoscopy | 위궤양이 심장으로 천공된 매우 드문 사례 |
 | [8165479](https://pubmed.ncbi.nlm.nih.gov/8165479/) | 1994 | 증례 보고 | Surg Endosc | 위장문합술 후 거대 변연 궤양과 천공 등의 합병증 |
 
+<!-- review:begin kr-lt-20261225-ranitidine_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ranitidine Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02733640](https://clinicaltrials.gov/study/NCT02733640) | Does Pantoprazole Reduce the Anti-platelet Effect of Clopidogrel? | N/A | Completed | 42 | Seoul National University Bundang Hospital | 2012-10 – 2015-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 1건이 확인되었고 그중 1건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ranitidine_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -151,6 +165,7 @@ TxGNN 모델은 **소화성 궤양 천공(peptic ulcer perforation)**에 효과�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 16건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

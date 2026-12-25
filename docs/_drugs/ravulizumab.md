@@ -68,6 +68,31 @@ TxGNN 모델은 **G6PC3 결핍에 의한 상염색체 열성 중증 선천성 �
 
 참고로 같은 모델이 예측한 상위 10개 질환(중증 선천성 호중구감소증, 주기성 조혈, 원발성 고옥살산뇨증, 가성 폰빌레브란트병, 거대적아구성 빈혈 등) 모두 근거 수준이 L5이며 결정은 Hold입니다. 기전적으로 보체 억제와 연결되는 질환은 확인되지 않았습니다. 특히 p14 결핍 원발성 면역결핍의 경우, 보체 억제가 수막구균 감염 위험을 더 높일 수 있습니다.
 
+<!-- review:begin kr-lt-20261225-ravulizumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ravulizumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06291376](https://clinicaltrials.gov/study/NCT06291376) | Study of Ravulizumab in Immunoglobulin A Nephropathy (IgAN) | Phase 3 | Active Not Recruiting | 584 | Research Site | 2024-03-29 – 2030-07-18 |
+| [NCT05746559](https://clinicaltrials.gov/study/NCT05746559) | ARTEMIS: Ravulizumab to Protect Patients With CKD From CSA-AKI and MAKE | Phase 3 | Terminated | 555 | Research Site | 2023-04-06 – 2026-05-07 |
+| [NCT06830798](https://clinicaltrials.gov/study/NCT06830798) | Double-blind, Randomized, Placebo-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab Administered Intravenously in Adult… | Phase 3 | Terminated | 279 | Research Site | 2025-05-19 – 2026-10-30 |
+| [NCT02946463](https://clinicaltrials.gov/study/NCT02946463) | ALXN1210 (Ravulizumab) Versus Eculizumab in Complement Inhibitor Treatment-Naïve Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) | Phase 3 | Completed | 272 | Research Site | 2016-12-12 – 2023-02-28 |
+| [NCT03056040](https://clinicaltrials.gov/study/NCT03056040) | ALXN1210 Versus Eculizumab in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Eculizumab | Phase 3 | Completed | 202 | Research Site | 2017-05-17 – 2022-02-21 |
+| [NCT05133531](https://clinicaltrials.gov/study/NCT05133531) | A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobi… | Phase 3 | Completed | 202 | St. Vincent Hospital · Ajou University Medical Center · Gachon University Gil Medical Center 외 6곳 | 2022-08-01 – 2026-10-29 |
+| [NCT03920293](https://clinicaltrials.gov/study/NCT03920293) | Safety and Efficacy Study of Ravulizumab in Adults With Generalized Myasthenia Gravis | Phase 3 | Completed | 175 | Research Site | 2019-03-12 – 2023-05-25 |
+| [NCT04543591](https://clinicaltrials.gov/study/NCT04543591) | Ravulizumab in Thrombotic Microangiopathy After Hematopoietic Stem Cell Transplant | Phase 3 | Completed | 148 | Research Site | 2020-12-10 – 2026-03-20 |
+| [NCT04558918](https://clinicaltrials.gov/study/NCT04558918) | Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment | Phase 3 | Completed | 97 | Novartis Investigative Site | 2021-01-25 – 2023-03-06 |
+| [NCT02949128](https://clinicaltrials.gov/study/NCT02949128) | Study of ALXN1210 in Complement Inhibitor Treatment-Naïve Adult and Adolescent Participants With Atypical Hemolytic Uremic Syndrome (aHUS) | Phase 3 | Completed | 58 | Clinical Trial Site | 2017-01-11 – 2023-01-24 |
+| [NCT04201262](https://clinicaltrials.gov/study/NCT04201262) | An Efficacy and Safety Study of Ravulizumab in Adult Participants With NMOSD | Phase 3 | Completed | 58 | Research Site | 2019-12-09 – 2024-10-31 |
+| [NCT04557735](https://clinicaltrials.gov/study/NCT04557735) | Study of Ravulizumab in Pediatric Participants With HSCT-TMA | Phase 3 | Completed | 41 | Research Site | 2020-12-07 – 2025-05-27 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 19건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ravulizumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -128,6 +153,7 @@ G6PC3 결핍 호중구감소증에 대한 예측은 모델 점수(0.9996)에만 
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
 | 2026-12-01 | „허가되어 시판 중“ → 허가 자료의 제품명 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

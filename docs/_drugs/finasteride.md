@@ -85,6 +85,23 @@ TxGNN 모델은 **Ambras형 전신 선천성 다모증(Ambras type hypertrichosi
 
 이 문헌들은 모두 독일어 서술형 종설 또는 기법 논문으로, finasteride가 다모증(hypertrichosis)을 치료한다는 직접적 근거는 제공하지 않습니다.
 
+<!-- review:begin kr-lt-20261225-finasteride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Finasteride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01736033](https://clinicaltrials.gov/study/NCT01736033) | Advanced Benefits of Alpha-blocker Monotherapy on Lower Urinary Tracts Symptoms(LUTS) Patients | Phase 4 | Unknown | 545 | Soon Chun Hyang University Hospital Cheonan · Hallym University Sacred Heart Hospital · Bucheon St. Mary's Hospital 외 8곳 | 2012-02 – 2017-06 |
+| [NCT04032067](https://clinicaltrials.gov/study/NCT04032067) | Evaluate the Efficacy and Safety of GV1001 in Patients With Benign Prostatic Hyperplasia (BPH) | Phase 3 | Completed | 423 | Hanyang University Guri Hospital · Seoul National University Bundang Hospital · Dongguk University Gyeongju Hospital 외 20곳 | 2019-10-30 – 2022-03-17 |
+| [NCT07322991](https://clinicaltrials.gov/study/NCT07322991) | Study to Evaluate the Drug-drug Interaction Between IY001 and IY002 in Healthy Adult Male Subjects. | Phase 1 | Completed | 43 | H plus Yangji Hospital | 2025-10-14 – 2025-12-01 |
+| [NCT01829893](https://clinicaltrials.gov/study/NCT01829893) | PK Comparison of GL2701 With Finasteride and Tamsulosin in Combination | Phase 1 | Completed | 26 | Clinical trial center of Anam Hospital | 2012-01 – 2012-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-finasteride-1 -->
+
 ## 한국 시판 정보
 
 허가증 건수와 상태는 빠른 개요와 아래 표에 있습니다. 이 중 주요 5건은 다음과 같습니다. 허가 적응증은 허가증에 원문 대신 링크만 수록되어 있어 요약할 수 없으므로 허가사항을 참조하세요.
@@ -163,6 +180,7 @@ TxGNN 모델은 **Ambras형 전신 선천성 다모증(Ambras type hypertrichosi
 | 2026-11-24 | 단일·복합 표기: “Finasteride는 제2형 5-알파 환원효소를 억제하여 DHT(디하이…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-24 | 단일·복합 표기: “허가증 20건 모두 유효하며 모두 단일제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

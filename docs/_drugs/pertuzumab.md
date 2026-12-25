@@ -59,6 +59,31 @@ TxGNN 모델은 **외배엽간엽종(ectomesenchymoma)**에 효과가 있을 수
 
 외배엽간엽종은 신경외배엽성 성분과 간엽성 성분이 섞인 희귀 종양입니다. 이 종양이 HER2 신호에 의존한다는 근거는 확립되어 있지 않습니다. 따라서 기전상의 연결고리는 현재 뒷받침되지 않으며, 이 예측은 모델 점수에만 근거합니다.
 
+<!-- review:begin kr-lt-20261225-pertuzumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Pertuzumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Seoul National University Bundang Hospital · Seoul National Uni Hospital · Yonsei University Severance Hospital 외 3곳 | 2011-11-08 – 2024-11-28 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | National Cancer Center; Medical Oncology · Ajou Uni Hospital; Medical Oncology · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology 외 2곳 | 2014-01-31 – 2021-06-04 |
+| [NCT04784715](https://clinicaltrials.gov/study/NCT04784715) | Trastuzumab Deruxtecan (T-DXd) With or Without Pertuzumab Versus Taxane, Trastuzumab and Pertuzumab in HER2-positive Metastatic Breast Cancer (DESTINY… | Phase 3 | Active Not Recruiting | 1157 | Research Site | 2021-04-26 – 2029-12-31 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Seoul National University Bundang Hospital; Hematology Medical Oncology · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology · Samsung Medical Centre; Division of Hematology/Oncology 외 2곳 | 2010-07-31 – 2016-09-16 |
+| [NCT05113251](https://clinicaltrials.gov/study/NCT05113251) | Trastuzumab Deruxtecan (T-DXd) Alone or in Sequence With THP, Versus Standard Treatment (ddAC-THP), in HER2-positive Early Breast Cancer | Phase 3 | Active Not Recruiting | 927 | Research Site | 2021-10-25 – 2027-04-30 |
+| [NCT00567190](https://clinicaltrials.gov/study/NCT00567190) | A Study to Evaluate Pertuzumab + Trastuzumab + Docetaxel vs. Placebo + Trastuzumab + Docetaxel in Previously Untreated HER2-Positive Metastatic Breast… | Phase 3 | Completed | 808 | National Cancer Center; Medical Oncology · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology · Yonsei Uni College of Medicine, Severance Hospital; Internal Medicine Dept. 외 2곳 | 2008-02-12 – 2018-11-23 |
+| [NCT01774786](https://clinicaltrials.gov/study/NCT01774786) | A Study of Pertuzumab in Combination With Trastuzumab and Chemotherapy in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive M… | Phase 3 | Completed | 780 | Kyungpook National University Medical Center · Samsung Medical Center · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology 외 3곳 | 2013-06-10 – 2019-12-31 |
+| [NCT05132582](https://clinicaltrials.gov/study/NCT05132582) | A Study of Tucatinib or Placebo With Trastuzumab and Pertuzumab for Metastatic HER2+ Breast Cancer | Phase 3 | Active Not Recruiting | 654 | Yonsei University Wonju Severance Christian Hospital · National Cancer Center · Seoul National University Bundang Hospital 외 12곳 | 2022-03-07 – 2027-09-28 |
+| [NCT03493854](https://clinicaltrials.gov/study/NCT03493854) | A Study to Evaluate the Pharmacokinetics, Efficacy, and Safety of Subcutaneous Administration of the Fixed-Dose Combination of Pertuzumab and Trastuzu… | Phase 3 | Completed | 500 | Seoul National University Bundang Hospital · Seoul National University Hospital · Asan Medical Center 외 1곳 | 2018-06-14 – 2023-06-02 |
+| [NCT03726879](https://clinicaltrials.gov/study/NCT03726879) | A Study To Evaluate the Efficacy and Safety Of Atezolizumab or Placebo in Combination With Neoadjuvant Doxorubicin + Cyclophosphamide Followed By Pacl… | Phase 3 | Completed | 454 | Gachon University Gil Medical Center · Korea University Anam Hospital · Seoul National University Hospital 외 1곳 | 2019-01-11 – 2023-08-24 |
+| [NCT01026142](https://clinicaltrials.gov/study/NCT01026142) | A Study of a Combination of Trastuzumab and Capecitabine With or Without Pertuzumab in Patients With HER2-positive Metastatic Breast Cancer (PHEREXA) | Phase 3 | Completed | 452 | Severance Hospital · Seoul National University Hosp; Dept Internal Med Hem Onc · Asan Medical Center, Uni Ulsan Collegemedicine; Dept.Internal Medicine / Divisionhematology/Oncology 외 1곳 | 2010-01-26 – 2017-08-07 |
+| [NCT02131064](https://clinicaltrials.gov/study/NCT02131064) | A Study Evaluating Trastuzumab Emtansine Plus Pertuzumab Compared With Chemotherapy Plus Trastuzumab and Pertuzumab for Participants With Human Epider… | Phase 3 | Completed | 444 | National Cancer Center · Seoul National University Bundang Hospital · Seoul National University Hospital 외 3곳 | 2014-06-25 – 2018-05-29 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 28건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-pertuzumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -127,6 +152,7 @@ TxGNN 모델은 **외배엽간엽종(ectomesenchymoma)**에 효과가 있을 수
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

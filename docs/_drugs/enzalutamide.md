@@ -60,6 +60,31 @@ TxGNN 모델은 **전립선 평활근종(prostate leiomyoma)**에 효과가 있�
 
 전립선 평활근종은 전립선의 양성 중간엽 종양입니다. AR 억제와의 연결은 어디까지나 추측 수준이며, 이 예측은 전립선암과의 근접성 때문에 높은 점수를 받았을 가능성이 큽니다. 이를 지지하는 임상시험이나 문헌은 확인되지 않았습니다.
 
+<!-- review:begin kr-lt-20261225-enzalutamide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Enzalutamide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01977651](https://clinicaltrials.gov/study/NCT01977651) | A Study to Evaluate the Potential Increased Risk of Seizures Among Metastatic Castration-Resistant Prostate Cancer (mCRPC) Patients Treated With Enzal… | Phase 4 | Completed | 424 | Site KR82006 · Site KR82007 · Site KR82003 외 2곳 | 2013-09-25 – 2019-01-11 |
+| [NCT06120491](https://clinicaltrials.gov/study/NCT06120491) | Saruparib (AZD5305) vs Placebo in Men With Metastatic Castration-Sensitive Prostate Cancer Receiving Physician's Choice New Hormonal Agents | Phase 3 | Active Not Recruiting | 1898 | Research Site | 2023-11-21 – 2031-04-30 |
+| [NCT01212991](https://clinicaltrials.gov/study/NCT01212991) | A Safety and Efficacy Study of Oral MDV3100 in Chemotherapy-Naive Patients With Progressive Metastatic Prostate Cancer | Phase 3 | Completed | 1717 | National Cancer Center · Seoul National University Bundang Hospital · Chonnam National University Hwasun Hospital 외 4곳 | 2010-09-16 – 2019-02-14 |
+| [NCT02003924](https://clinicaltrials.gov/study/NCT02003924) | Safety and Efficacy Study of Enzalutamide in Patients With Nonmetastatic Castration-Resistant Prostate Cancer | Phase 3 | Completed | 1401 | National Cancer Center · Chonnam National University Hwasun Hospital · Gachon University Gil Medical Center 외 5곳 | 2013-10-31 – 2025-11-28 |
+| [NCT07711002](https://clinicaltrials.gov/study/NCT07711002) | Saruparib in Combination With Physician's Choice of ARPI in Patients With mHSPC Previously Treated With Docetaxel or 177Lu-PSMA Therapy Without Diseas… | Phase 3 | Recruiting | 1330 | Research Site | 2026-09-15 – 2033-05-27 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | National Cancer Center-Center for Urologic Cancer ( Site 1254) · Seoul National University Bundang Hospital-Urology ( Site 1253) · Kyungpook National University Chilgok Hospital-Urology ( Site 1252) 외 3곳 | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Asan Medical Center-Oncology ( Site 1402) · Seoul National University Hospital-Oncology ( Site 1401) · Severance Hospital, Yonsei University Health System-Medical oncology ( Site 1404) 외 1곳 | 2023-12-31 – 2030-03-29 |
+| [NCT04191096](https://clinicaltrials.gov/study/NCT04191096) | Efficacy and Safety of Pembrolizumab (MK-3475) Plus Enzalutamide Plus Androgen Deprivation Therapy (ADT) Versus Placebo Plus Enzalutamide Plus ADT in… | Phase 3 | Terminated | 1251 | Chonnam National University Hwasun Hospital ( Site 0406) · National Cancer Center ( Site 0400) · Seoul National University Bundang Hospital ( Site 0401) 외 4곳 | 2020-02-12 – 2026-04-08 |
+| [NCT03834493](https://clinicaltrials.gov/study/NCT03834493) | Study of Pembrolizumab (MK-3475) Plus Enzalutamide Versus Placebo Plus Enzalutamide in Participants With Metastatic Castration-resistant Prostate Canc… | Phase 3 | Terminated | 1244 | National Cancer Center ( Site 0174) · Seoul National University Bundang Hospital ( Site 0175) · Asan Medical Center ( Site 0176) 외 2곳 | 2019-07-28 – 2026-06-08 |
+| [NCT02677896](https://clinicaltrials.gov/study/NCT02677896) | A Study of Enzalutamide Plus Androgen Deprivation Therapy (ADT) Versus Placebo Plus ADT in Patients With Metastatic Hormone Sensitive Prostate Cancer… | Phase 3 | Completed | 1150 | Site KR82008 · Site KR82007 · Site KR82004 외 3곳 | 2016-03-09 – 2024-07-31 |
+| [NCT02319837](https://clinicaltrials.gov/study/NCT02319837) | Safety and Efficacy Study of Enzalutamide Plus Leuprolide in Patients With Nonmetastatic Prostate Cancer (EMBARK) | Phase 3 | Active Not Recruiting | 1068 | Seoul National University Bundang Hospital · Pusan National University Yangsan Hospital · Chonnam National University Hwasun Hospital 외 5곳 | 2014-12-17 – 2027-07-30 |
+| [NCT03395197](https://clinicaltrials.gov/study/NCT03395197) | Talazoparib + Enzalutamide vs. Enzalutamide Monotherapy in mCRPC | Phase 3 | Active Not Recruiting | 1054 | Clinical Trial Pharmacy, National Cancer Center · National Cancer Center · Pusan National University Hospital 외 10곳 | 2017-12-18 – 2027-06-30 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 42건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-enzalutamide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -141,6 +166,7 @@ TxGNN 모델은 **전립선 평활근종(prostate leiomyoma)**에 효과가 있�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Xtandi (enzalutamide) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 13건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

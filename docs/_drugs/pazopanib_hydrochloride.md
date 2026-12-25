@@ -87,6 +87,31 @@ TxGNN 모델은 **지방육종(liposarcoma)**에 효과가 있을 수 있다고 
 | [27434055](https://pubmed.ncbi.nlm.nih.gov/27434055/) | 2016 | Review | Cancer | 연조직육종 화학요법 개관 |
 | [24555529](https://pubmed.ncbi.nlm.nih.gov/24555529/) | 2014 | Review | Expert Rev Anticancer Ther | 성인 연조직육종의 새로운 치료법 |
 
+<!-- review:begin kr-lt-20261225-pazopanib_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Pazopanib Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01235962](https://clinicaltrials.gov/study/NCT01235962) | A Study to Evaluate Pazopanib as an Adjuvant Treatment for Localized Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 1538 | Novartis Investigative Site | 2010-11-30 – 2019-04-15 |
+| [NCT00720941](https://clinicaltrials.gov/study/NCT00720941) | Pazopanib Versus Sunitinib in the Treatment of Locally Advanced and/or Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 1110 | Novartis Investigative Site | 2008-08-14 – 2021-03-24 |
+| [NCT00866697](https://clinicaltrials.gov/study/NCT00866697) | Efficacy and Safety of Pazopanib Monotherapy After First Line Chemotherapy in Ovarian, Fallopian Tube, or Primary Peritoneal Cancer | Phase 3 | Completed | 940 | Novartis Investigative Site | 2009-05-26 – 2017-08-24 |
+| [NCT00334282](https://clinicaltrials.gov/study/NCT00334282) | Safety and Efficacy of GW786034 (Pazopanib) In Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 435 | GSK Investigational Site | 2006-04 – 2014-12 |
+| [NCT03592472](https://clinicaltrials.gov/study/NCT03592472) | A Study of Pazopanib With or Without Abexinostat in Patients With Locally Advanced or Metastatic Renal Cell Carcinoma (RENAVIV) | Phase 3 | Recruiting | 413 | National Cancer Center - Center For Prostate Cancer · CHA Bundang Medical Center, CHA University · Severance Hospital, Yonsei University Health System - Medical Oncology 외 2곳 | 2018-07-17 – 2028-06-30 |
+| [NCT00753688](https://clinicaltrials.gov/study/NCT00753688) | Pazopanib Versus Placebo in Patients With Soft Tissue Sarcoma Whose Disease Has Progressed During or Following Prior Therapy | Phase 3 | Completed | 369 | GSK Investigational Site | 2008-10 – 2012-12 |
+| [NCT03260894](https://clinicaltrials.gov/study/NCT03260894) | Pembrolizumab (MK-3475) Plus Epacadostat vs Standard of Care in mRCC (KEYNOTE-679/ECHO-302) | Phase 3 | Completed | 129 | Chonnam National University Hwasun Hospital · Severance Hospital Yonsei University Health System · Asan Medical Center 외 1곳 | 2017-12-07 – 2025-06-04 |
+| [NCT00387764](https://clinicaltrials.gov/study/NCT00387764) | Extension Study to VEG105192 to Assess Pazopanib in Patients With Advanced/Metastatic Renal Cell Cancer | Phase 3 | Completed | 80 | GSK Investigational Site | 2006-09 – 2012-10 |
+| [NCT01147822](https://clinicaltrials.gov/study/NCT01147822) | Pazopanib Versus Sunitinib in the Treatment of Asian Subjects With Locally Advanced and/or Metastatic Renal Cell Carcinoma | Phase 2 | Completed | 367 | Novartis Investigative Site | 2010-05-19 – 2021-09-03 |
+| [NCT00347919](https://clinicaltrials.gov/study/NCT00347919) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Advanced Or Metastatic Breast Cancer | Phase 2 | Completed | 189 | GSK Investigational Site | 2006-07 – 2015-03 |
+| [NCT00558103](https://clinicaltrials.gov/study/NCT00558103) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Inflammatory Breast Cancer | Phase 2 | Completed | 163 | GSK Investigational Site | 2007-12 – 2011-12 |
+| [NCT01227928](https://clinicaltrials.gov/study/NCT01227928) | Efficacy and Safety of Pazopanib Monotherapy After First-line Chemotherapy in Ovarian, Fallopian Tube, or Primary Peritoneal Cancer in Asian Women | Phase 2 | Completed | 145 | GSK Investigational Site | 2010-09 – 2014-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 25건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-pazopanib_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -152,6 +177,7 @@ TxGNN 모델은 **지방육종(liposarcoma)**에 효과가 있을 수 있다고 
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

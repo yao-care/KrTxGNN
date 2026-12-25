@@ -81,6 +81,31 @@ HIV와의 연관성은 주로 HIV 관련 면역성 혈소판감소증(ITP 유사
 | [24128106](https://pubmed.ncbi.nlm.nih.gov/24128106/) | 2013 | 증례 보고 | Farm Hosp | 만성 C형 간염 환자의 혈소판감소증에 eltrombopag 사용 (2례) |
 | [28043314](https://pubmed.ncbi.nlm.nih.gov/28043314/) | 2016 | 증례 보고 | J Coll Physicians Surg Pak | B형 간염에 의한 거대적혈모구성 빈혈 및 중증 혈소판감소증 |
 
+<!-- review:begin kr-lt-20261225-eltrombopag-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Eltrombopag을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01098487](https://clinicaltrials.gov/study/NCT01098487) | A Longitudinal 2-year Bone Marrow Study of Eltrombopag in Previously Treated Adults, With Chronic Immune (Idiopathic) Thrombocytopenic Purpura (ITP) | Phase 4 | Completed | 167 | GSK Investigational Site | 2010-05 – 2014-05 |
+| [NCT01957176](https://clinicaltrials.gov/study/NCT01957176) | A Rollover Study to Provide Continued Treatment With Eltrombopag | Phase 4 | Completed | 22 | Novartis Investigative Site | 2013-10-15 – 2022-02-23 |
+| [NCT00529568](https://clinicaltrials.gov/study/NCT00529568) | Eltrombopag To Initiate And Maintain Interferon Antiviral Treatment To Benefit Subjects With Hepatitis C Liver Disease | Phase 3 | Completed | 759 | GSK Investigational Site | 2007-10 – 2011-08 |
+| [NCT00516321](https://clinicaltrials.gov/study/NCT00516321) | Eltrombopag To Initiate And Maintain Interferon Antiviral Treatment To Subjects With Hepatitis C Related Liver Disease | Phase 3 | Completed | 687 | GSK Investigational Site | 2007-10 – 2011-05 |
+| [NCT02158936](https://clinicaltrials.gov/study/NCT02158936) | A Study of Eltrombopag or Placebo in Combination With Azacitidine in Subjects With International Prognostic Scoring System (IPSS) Intermediate-1, Inte… | Phase 3 | Terminated | 356 | Novartis Investigative Site | 2014-06-10 – 2016-04-30 |
+| [NCT00351468](https://clinicaltrials.gov/study/NCT00351468) | EXTEND (Eltrombopag Extended Dosing Study) | Phase 3 | Completed | 302 | Novartis Investigative Site | 2006-06 – 2015-07 |
+| [NCT00678587](https://clinicaltrials.gov/study/NCT00678587) | Eltrombopag To Reduce The Need For Platelet Transfusion In Subjects With Chronic Liver Disease And Thrombocytopenia Undergoing Elective Invasive Proce… | Phase 3 | Terminated | 292 | GSK Investigational Site | 2008-06 – 2009-10 |
+| [NCT05653219](https://clinicaltrials.gov/study/NCT05653219) | A Study of Efficacy and Safety of Ianalumab Versus Placebo in Addition to Eltrombopag in Primary Immune Thrombocytopenia Patients Who Failed Steroids | Phase 3 | Active Not Recruiting | 152 | Novartis Investigative Site | 2023-02-02 – 2028-04-08 |
+| [NCT01440374](https://clinicaltrials.gov/study/NCT01440374) | A Three-part Study of Eltrombopag in Thrombocytopenic Subjects With Myelodysplastic Syndromes or Acute Myeloid Leukemia | Phase 2 | Completed | 162 | Novartis Investigative Site | 2011-09 – 2015-12 |
+| [NCT01890746](https://clinicaltrials.gov/study/NCT01890746) | A Safety and Efficacy Study of Eltrombopag in Subjects With AML | Phase 2 | Completed | 148 | Novartis Investigative Site | 2013-09-05 – 2017-01-25 |
+| [NCT02998645](https://clinicaltrials.gov/study/NCT02998645) | Eltrombopag Combined With Cyclosporine as First Line Therapy in Patients With Severe Acquired Aplastic Anemia | Phase 2 | Completed | 54 | Novartis Investigative Site | 2017-05-11 – 2022-05-30 |
+| [NCT04328727](https://clinicaltrials.gov/study/NCT04328727) | Combination of Eltrombopag With Immunosuppressive Therapy in East-Asian Patients With Severe Aplastic Anemia | Phase 2 | Completed | 36 | Novartis Investigative Site | 2020-11-04 – 2024-12-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 13건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-eltrombopag-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -149,6 +174,7 @@ TxGNN 점수는 높지만, HIV에 대한 직접 근거는 소수의 증례 보�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 7건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

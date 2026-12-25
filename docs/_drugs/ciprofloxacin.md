@@ -77,6 +77,28 @@ TxGNN 점수(0.9987)는 매우 높지만, 이를 뒷받침할 임상 데이터�
 | [20507401](https://pubmed.ncbi.nlm.nih.gov/20507401/) | 2010 | 대조 임상시험 (초록상 이중맹검 무작위, 설계 추가 확인 필요) | J Dermatol | 경구 시프로플록사신이 피부경화증 중증도를 낮추는지 평가한 연구입니다. 제공된 초록에는 결과가 포함되어 있지 않습니다. |
 | [7728404](https://pubmed.ncbi.nlm.nih.gov/7728404/) | 1995 | 진단/관찰 연구 | Br J Rheumatol | 흡수장애 증상이 있는 전신 경화증 환자 24명에서 소장 세균 과증식을 검출한 연구입니다. 시프로플록사신의 효능을 직접 검증한 연구는 아닙니다. |
 
+<!-- review:begin kr-lt-20261225-ciprofloxacin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ciprofloxacin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05199324](https://clinicaltrials.gov/study/NCT05199324) | Early Oral Switch for Uncomplicated Gram-negative Bacteraemia | Phase 4 | Completed | 720 | Seoul National University Bandang Hospital · Samsung Medical Center | 2022-06-03 – 2026-07-23 |
+| [NCT01265173](https://clinicaltrials.gov/study/NCT01265173) | Comparison of Efficacy of Cefotaxime, Ceftriaxone, and Ciprofloxacin for the Treatment of SBP in Patients With LC | Phase 4 | Completed | 261 | Korea University Ansan Hospital · Korea University Anam Hospital | 2007-04 – 2018-06 |
+| [NCT01542801](https://clinicaltrials.gov/study/NCT01542801) | Norfloxacin Versus Ciprofloxacin for Spontaneous Bacterial Peritonitis (SBP) Prevention | Phase 4 | Completed | 124 | Korea University Ansan Hospital · Soonchunhyang University College of Medicine, Bucheon Hospital · Soonchunhyang University College of Medicine, Cheonan Hospital 외 4곳 | 2011-08 – 2016-04 |
+| [NCT01599806](https://clinicaltrials.gov/study/NCT01599806) | Ceftazidime-Avibactam Compared With Doripenem Followed by Oral Therapy for Hospitalized Adults With Complicated UTIs (Urinary Tract Infections) | Phase 3 | Completed | 641 | Research Site | 2012-10 – 2014-08 |
+| [NCT01595438](https://clinicaltrials.gov/study/NCT01595438) | Ceftazidime-Avibactam Compared With Doripenem Followed by Oral Therapy for Hospitalized Adults With Complicated UTIs (Urinary Tract Infections) | Phase 3 | Completed | 598 | Research Site | 2012-10 – 2014-08 |
+| [NCT02106832](https://clinicaltrials.gov/study/NCT02106832) | Ciprofloxacin Dry Powder for Inhalation (DPI) in Non-cystic Fibrosis Bronchiectasis (Non-CF BE) | Phase 3 | Completed | 521 | Daejeon · Bucheon-si · Incheon Gwangyeogsi, 외 3곳 | 2014-04-30 – 2016-10-19 |
+| [NCT02104245](https://clinicaltrials.gov/study/NCT02104245) | Phase 3 Study With Ciprofloxacin Dispersion for Inhalation in Non-CF Bronchiectasis (ORBIT-4) | Phase 3 | Completed | 304 | Suwon · Daegu · Seoul | 2014-05-28 – 2016-10 |
+| [NCT01515007](https://clinicaltrials.gov/study/NCT01515007) | Phase 3 Study With Ciprofloxacin Dispersion for Inhalation in Non-CF Bronchiectasis (ORBIT-3) | Phase 3 | Completed | 278 | Busan · Seoul | 2014-03-31 – 2016-10 |
+| [NCT02011841](https://clinicaltrials.gov/study/NCT02011841) | Rifaximin for the Secondary Prevention of Spontaneous Bacterial Peritonitis Recurrence in Cirrhotic Patients | Phase 3 | Withdrawn | 0 | Seoul National University Hospital | 2014-01 – 2015-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 9건이 확인되었고 그중 9건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ciprofloxacin-1 -->
+
 ## 한국 시판 정보
 
 시프로플록사신 허가증 건수와 상태는 빠른 개요와 아래 표에 있습니다. 주요 허가 5건은 다음과 같습니다.
@@ -163,6 +185,7 @@ TxGNN 점수(0.9987)는 매우 높지만, 이를 뒷받침할 임상 데이터�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
 | 2026-11-24 | 단일·복합 표기: “시프로플록사신 단일제 허가증이 총 20건이며, 모두 유효합니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

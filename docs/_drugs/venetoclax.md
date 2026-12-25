@@ -78,6 +78,31 @@ TxGNN 모델은 **전배중심 CLL/SLL(pregerminal center CLL/SLL, IGHV 비돌�
 |------|-----|------|------|---------|
 | [35158929](https://pubmed.ncbi.nlm.nih.gov/35158929/) | 2022 | Review | Cancers | 종양 B세포 수용체(BCR)의 구조와 기능이 CLL의 생물학과 임상에 주는 시사점을 정리했습니다. IGHV 비돌연변이(U-CLL, 예후 불량)와 돌연변이(M-CLL, 예후 양호) 아형을 구분합니다. venetoclax 시험은 아닙니다. |
 
+<!-- review:begin kr-lt-20261225-venetoclax-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Venetoclax을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07007312](https://clinicaltrials.gov/study/NCT07007312) | Studies to Assess Ziftomenib in Combination With Ven+Aza or 7+3 in Patients With Untreated NPM1-m or KMT2A-r AML | Phase 3 | Recruiting | 1300 | Chungnam National University Daejeon Hospital · Daegu Catholic University Hospital · Pusan National University Hospital 외 7곳 | 2025-09-26 – 2031-11 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Seoul National University Hospital · Severance Hospital · Asan Medical Center, Uni Ulsan Collegemedicine 외 2곳 | 2019-02-28 – 2028-07-05 |
+| [NCT03836261](https://clinicaltrials.gov/study/NCT03836261) | Study of Acalabrutinib (ACP-196) in Combination With Venetoclax (ABT-199), With and Without Obinutuzumab (GA101) Versus Chemoimmunotherapy for Previou… | Phase 3 | Active Not Recruiting | 984 | Research Site | 2019-02-25 – 2027-04-30 |
+| [NCT07581002](https://clinicaltrials.gov/study/NCT07581002) | A Study to Assess Adverse Events and Change in Disease Activity When Intravenous (IV) Pivekimab Sunirine is Given in Combination With Oral Venetoclax… | Phase 2/3 | Recruiting | 660 | Seoul National University Bundang Hospital /ID# 279634 · Seoul National University Hospital /ID# 279396 · Yonsei University Health System - Severance Hospital /ID# 279933 외 2곳 | 2026-06-30 – 2032-06 |
+| [NCT06073821](https://clinicaltrials.gov/study/NCT06073821) | Study of Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Obinutuzumab in Participants With Chronic Lymphocytic Leuk… | Phase 3 | Active Not Recruiting | 652 | National Cancer Center (Korea) · Seoul National University Bundang Hospital · The Catholic University of Korea, Seoul St Marys Hospital 외 3곳 | 2023-11-11 – 2032-12 |
+| [NCT06943872](https://clinicaltrials.gov/study/NCT06943872) | A Study to Investigate Progression-Free Survival With Sonrotoclax Plus Obinutuzumab Or Sonrotoclax Plus Rituximab Compared With Venetoclax Plus Rituxi… | Phase 3 | Recruiting | 630 | Pusan National University Hospital · National Cancer Center (Korea) · Seoul National University Bundang Hospital 외 4곳 | 2025-06-11 – 2031-12 |
+| [NCT04965493](https://clinicaltrials.gov/study/NCT04965493) | A Trial of Pirtobrutinib (LOXO-305) Plus Venetoclax and Rituximab (PVR) Versus Venetoclax and Rituximab (VR) in Previously Treated Chronic Lymphocytic… | Phase 3 | Active Not Recruiting | 600 | Seoul National University Hospital · Samsung Medical Center | 2021-09-20 – 2027-10 |
+| [NCT06852222](https://clinicaltrials.gov/study/NCT06852222) | A Study of Bleximenib, Venetoclax and Azacitidine For Treatment of Participants With Newly Diagnosed Acute Myeloid Leukemia (AML) | Phase 3 | Recruiting | 600 | Chungnam National University Hospital · National Cancer Center · Seoul National University Bundang Hospital 외 4곳 | 2025-06-04 – 2029-08-15 |
+| [NCT04401748](https://clinicaltrials.gov/study/NCT04401748) | Study Of Venetoclax Tablet With Intravenous or Subcutaneous Azacitidine to Assess Change in Disease Activity In Adult Participants With Newly Diagnose… | Phase 3 | Active Not Recruiting | 531 | Duplicate_Pusan National University Hospital /ID# 232353 · Seoul National University Bundang Hospital /ID# 221695 · Seoul National University Hospital /ID# 221226 외 3곳 | 2020-09-10 – 2027-07 |
+| [NCT07277231](https://clinicaltrials.gov/study/NCT07277231) | A Study to Investigate Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Acalabrutinib in Adults With Previously Untr… | Phase 3 | Recruiting | 500 | The Catholic University of Korea, Seoul St Marys Hospital · Seoul National University Hospital · Asan Medical Center | 2026-01-22 – 2031-11 |
+| [NCT04161885](https://clinicaltrials.gov/study/NCT04161885) | A Study Evaluating Safety and Efficacy of Venetoclax in Combination With Azacitidine Versus Standard of Care After Allogeneic Stem Cell Transplantatio… | Phase 3 | Terminated | 465 | Seoul National University Hospital /ID# 214891 · Asan Medical Center /ID# 214893 · Samsung Medical Center /ID# 239087 외 1곳 | 2020-02-26 – 2025-09-23 |
+| [NCT02993523](https://clinicaltrials.gov/study/NCT02993523) | A Study of Venetoclax in Combination With Azacitidine Versus Azacitidine in Treatment Naïve Participants With Acute Myeloid Leukemia Who Are Ineligibl… | Phase 3 | Active Not Recruiting | 443 | Duplicate_Konkuk University Medical Ctr /ID# 153973 · Seoul National University Hospital /ID# 153675 · Samsung Medical Center /ID# 153674 | 2017-02-02 – 2026-06-15 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 34건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-venetoclax-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -175,6 +200,7 @@ TxGNN 모델은 **전배중심 CLL/SLL(pregerminal center CLL/SLL, IGHV 비돌�
 | 2026-12-22 | 호지킨 림프종 등급 재검토 | 재검토 표시 → 재검토 완료(재검토 결과 참조) | [KrTxGNN – 방법론: 근거 수준 L1–L5](https://krtxgnn.yao.care/methodology/); [PubMed: Venetoclax combined with chidamide and decitabine in relapsed/refractory classical Hodgkin lymphoma (증례 보고, 2026)](https://pubmed.ncbi.nlm.nih.gov/42220531/); [PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (전임상, 2021)](https://pubmed.ncbi.nlm.nih.gov/33421528/) |
 | 2026-12-22 | 호지킨 림프종 재검토 결과 | 재검토: 하향, 근거 수준 L3 → L5; 근거 수준: “호지킨 림프종, 전이성 종양 / L3 / Research Question / 직접 근거가 없고 다른 질환 시험이 넓은 분류로 매칭된 결과입니다.” → “호지킨 림프종, 전이성 종양 / L5 / Research Question / 직접 근거가 없고 다른 질환 시험이 넓은 분류로 매칭된 결과입니다.” | [KrTxGNN – 방법론: 근거 수준 L1–L5](https://krtxgnn.yao.care/methodology/); [PubMed: Venetoclax combined with chidamide and decitabine in relapsed/refractory classical Hodgkin lymphoma (증례 보고, 2026)](https://pubmed.ncbi.nlm.nih.gov/42220531/); [PubMed: Apoptotic regulator BCL-2 blockade as a potential therapy in classical Hodgkin Lymphoma (전임상, 2021)](https://pubmed.ncbi.nlm.nih.gov/33421528/) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -88,6 +88,24 @@ TxGNN 모델은 **혈전성 질환(thrombotic disease)**에 효과가 있을 수
 | [36410267](https://pubmed.ncbi.nlm.nih.gov/36410267/) | 2022 | 리뷰 | J Infect Public Health | COVID-19의 혈전 유발 상태와 관련한 NAC 근거 |
 | [40436274](https://pubmed.ncbi.nlm.nih.gov/40436274/) | 2025 | 전임상 | J Thromb Haemost | 내피 NADPH 산화효소 5 과발현과 혈전 형성 (마우스) |
 
+<!-- review:begin kr-lt-20261225-acetylcysteine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Acetylcysteine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01394419](https://clinicaltrials.gov/study/NCT01394419) | Effect of N-acetylcysteine on Prevention of Acute Kidney Injury in High Risk Patients Undergoing Off-pump Coronary Artery Bypass Graft | Phase 4 | Completed | 115 | Severance Hospital | 2010-09 – 2012-04 |
+| [NCT01111422](https://clinicaltrials.gov/study/NCT01111422) | Anti-Oxidant Effect on Peritoneal Membrane in Peritoneal Dialysis (PD) Patients | Phase 4 | Unknown | 66 | Ewha Womans University Mokdong Hospital | 2010-03 – 2011-12 |
+| [NCT01021163](https://clinicaltrials.gov/study/NCT01021163) | Effects of N-acetylcysteine on Pulmonary Function in High-risk Patients Undergoing Off-pump Coronary Bypass Surgery | Phase 4 | Completed | 48 | Severance Hospital | – |
+| [NCT01664260](https://clinicaltrials.gov/study/NCT01664260) | Efficacy Mechanism of N-acetylcysteine in Patients With Posttraumatic Stress Disorder | Phase 2 | Withdrawn | 0 | Ewha Womans University Medical Center | 2012-11-01 – 2016-12-31 |
+| [NCT07470242](https://clinicaltrials.gov/study/NCT07470242) | Povidone-Iodine Nasal Irrigation After Surgery for Chronic Rhinosinusitis | N/A | Completed | 48 | Pusan National University Hospital | 2021-10-13 – 2023-08-07 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-acetylcysteine-1 -->
+
 ## 한국 시판 정보
 
 시판 중이며, 확인된 허가증은 최소 20건입니다(목록은 일부일 수 있음). 허가 건수와 상태는 빠른 개요와 아래 표에 있습니다.
@@ -165,6 +183,7 @@ TxGNN 모델은 **혈전성 질환(thrombotic disease)**에 효과가 있을 수
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “모두 단일 성분 제제이며 유효 상태입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

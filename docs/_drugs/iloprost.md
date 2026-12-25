@@ -59,6 +59,26 @@ TxGNN 모델은 **단순 두피 박모증(hypotrichosis simplex of the scalp)**�
 
 이번에 정리된 자료에서는 이 예측을 뒷받침하는 기전적 연결 고리가 확인되지 않았습니다. TxGNN 점수는 매우 높지만 임상시험과 문헌이 모두 없어, 임상적 검증이 없는 모델 예측 단계입니다.
 
+<!-- review:begin kr-lt-20261225-iloprost-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Iloprost을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00439543](https://clinicaltrials.gov/study/NCT00439543) | Trial of Iloprost in Pulmonary Hypertension Secondary to Pulmonary Fibrosis | Phase 2/3 | Unknown | 15 | Pulmonary Medicine, Asan Medical Center, Ulsan University | 2007-03 – 2007-08 |
+| [NCT04598191](https://clinicaltrials.gov/study/NCT04598191) | Effect of Intraoperative Iloprost Inhalant on Hemodynamic Stability in Patients Undergoing Off-pump Coronary Artery Bypass Graft Surgery | N/A | Unknown | 100 | Yonsei Severance Hospital | 2020-11-04 – 2022-12 |
+| [NCT04583046](https://clinicaltrials.gov/study/NCT04583046) | Effects of Iloprost on Pulmonary Oxygenation in Obese Patients During One-lung Ventilation | N/A | Completed | 78 | Severance Hospital | 2020-11-02 – 2025-09-26 |
+| [NCT03936140](https://clinicaltrials.gov/study/NCT03936140) | The Effect of Iloprost on Oxygenation During One-lung Ventilation for Lung Surgery | N/A | Completed | 72 | Seoul St.Mary's Hospital | 2018-01-04 – 2018-10-24 |
+| [NCT04927039](https://clinicaltrials.gov/study/NCT04927039) | Effects of Iloprost on Oxygenation During One-lung Ventilation in Supine-positioned Patients | N/A | Unknown | 60 | Severance Hospital, Yonsei University Health System | 2021-06-24 – 2023-06 |
+| [NCT02490657](https://clinicaltrials.gov/study/NCT02490657) | Effects of Iloprost on Pulmonary Hemodynamics and Oxygenation in Patients of Chronic Obstructive Pulmonary Disease During One-lung Ventilation | N/A | Completed | 44 | Department of Anesthesiology and Pain Medicine, Anesthesia and Pain Research Institue, Yonsei Universiy College of Medicine | 2015-07 – 2016-05 |
+| [NCT02784899](https://clinicaltrials.gov/study/NCT02784899) | Effect of Iloprost on Pulmonary Oxygenation in Patients With Low Diffusing Capacity During One-lung Ventilation | N/A | Completed | 40 | Department of Anaesthesiology and Pain Medicine, Anaesthesia and Pain Research Institute, Yonsei University College of Medicine | 2015-10-08 – 2017-06-30 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 7건이 확인되었고 그중 7건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-iloprost-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -116,6 +136,7 @@ TxGNN 모델은 **단순 두피 박모증(hypotrichosis simplex of the scalp)**�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Aurlumyn (iloprost) prescribing information, BTG International Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34036fc0-6832-d066-e063-6394a90a18a4) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -74,6 +74,31 @@ TxGNN 모델은 **다클론성 과점도 증후군(Polyclonal Hyperviscosity Syn
 | 4 | 점상 상피성 각결막염 | 0.9911 | L5 | 관찰 연구 1편, 마크로라이드의 안구 표면 염증 적용 가능성 |
 | 5 | 혈액형 부적합 | 0.9907 | L5 | 근거 없음 |
 
+<!-- review:begin kr-lt-20261225-clarithromycin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Clarithromycin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01922765](https://clinicaltrials.gov/study/NCT01922765) | Concomitant Therapy of H. Pylori | Phase 4 | Unknown | 540 | Yeouido St. Mary's Hospital | 2013-08 – 2014-02 |
+| [NCT03130452](https://clinicaltrials.gov/study/NCT03130452) | Helicobacter Pylori Eradication Study | Phase 4 | Completed | 423 | Inje University Busan Paik hosipital | 2016-12-17 – 2019-05-31 |
+| [NCT00990405](https://clinicaltrials.gov/study/NCT00990405) | Clinical Study to Evaluate the Efficacy and the Safety of Eradication Therapy for Helicobacter Pylori in Functional Dyspepsia | Phase 4 | Unknown | 400 | Korean Society of Helicobacter and Upper GI Research | 2009-10 – 2010-12 |
+| [NCT03220542](https://clinicaltrials.gov/study/NCT03220542) | The Effect of Broccoli Sprout Extract and Probiotics for Eradication of Helicobacter Pylori | Phase 4 | Unknown | 360 | Kyung Hee University Hospital | 2016-01 – 2019-12-31 |
+| [NCT01887249](https://clinicaltrials.gov/study/NCT01887249) | 15-day Sequential Therapy for Helicobacter Pylori Infection in Korea | Phase 4 | Completed | 287 | Seoul National University Bundang Hospital | 2010-05 – 2013-07 |
+| [NCT03065868](https://clinicaltrials.gov/study/NCT03065868) | Effect of H. Pylori Eradication on the Fate of H. Pylori-associated Gastric Polyp | Phase 4 | Completed | 32 | Su Youn Nam | 2015-12-09 – 2019-04-30 |
+| [NCT02407119](https://clinicaltrials.gov/study/NCT02407119) | Effects of H. Pylori Eradication on the Gastric Preneoplastic Lesion and Neoplasm After ESD | Phase 3 | Active Not Recruiting | 470 | National Cancer Center, Korea | 2003-06 – 2030-06 |
+| [NCT06751121](https://clinicaltrials.gov/study/NCT06751121) | Study to Evaluate the Efficacy and Safety of DWP14012-based Triple Therapy in Eradication of Helicobacter Pylori | Phase 3 | Completed | 461 | Asan Medical Center | 2024-02-06 – 2025-04-24 |
+| [NCT03317223](https://clinicaltrials.gov/study/NCT03317223) | A Phase 3 Study to Evaluate the Efficacy and Safety of Triple Therapy With CJ-12420 in H. Pylori Positive Patients | Phase 3 | Completed | 350 | Yonsei University Severance Hospital | 2017-10-17 – 2019-01-24 |
+| [NCT03498456](https://clinicaltrials.gov/study/NCT03498456) | Triple Therapy With Tegoprazan in H. Pylori Positive Patients | Phase 3 | Completed | 284 | Asan Medical Center | 2018-06-28 – 2019-12-31 |
+| [NCT01503606](https://clinicaltrials.gov/study/NCT01503606) | Duration of Antibiotics Treatment With Cefazolin and Clarithromycin in Women With Preterm Premature Rupture of Membrane | Phase 3 | Completed | 151 | Samsung Medical center, Sungkyunkwan University School of Medicine | 2011-10 – 2021-12 |
+| [NCT04630145](https://clinicaltrials.gov/study/NCT04630145) | A Study of Bedaquiline Administered as Part of a Treatment Regimen With Clarithromycin and Ethambutol in Adult Patients With Treatment-refractory Myco… | Phase 2/3 | Completed | 129 | Chonnam National University Hospital · The Catholic University of Korea, Incheon St. Mary's Hospital · Asan Medical Center 외 1곳 | 2021-01-08 – 2025-11-14 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 25건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-clarithromycin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -156,6 +181,7 @@ TxGNN 모델은 **다클론성 과점도 증후군(Polyclonal Hyperviscosity Syn
 | 2026-11-24 | 단일·복합 표기: “Clarithromycin은 마크로라이드 계열 항생제로, 한국에서 단일제…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “이 외에도 건조시럽(수출용)을 포함해 총 20건이 유효합니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

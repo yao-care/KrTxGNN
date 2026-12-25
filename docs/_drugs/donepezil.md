@@ -75,6 +75,31 @@ TxGNN 모델은 **심인성 운동장애(Psychogenic Movement Disorders)**에 �
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-donepezil-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Donepezil을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02660983](https://clinicaltrials.gov/study/NCT02660983) | A Study of Donepezil Hydrochloride in Patients With Dementia Associated With Cerebrovascular Disease | Phase 4 | Completed | 302 | Daegu · Seongnam-si · Gwangju 외 12곳 | 2013-08-05 – 2018-12-21 |
+| [NCT00381381](https://clinicaltrials.gov/study/NCT00381381) | The Clinical Response of Choline Acetyltransferase and Apolipoprotein Epsilon Gene Polymorphisms to Donepezil in Alzheimer's Disease | Phase 4 | Completed | 199 | Seoul National University Bundang Hospital · Hallym University Medical Center · Kangwon National University Hospital 외 12곳 | 2006-05-31 – 2008-12-31 |
+| [NCT01849042](https://clinicaltrials.gov/study/NCT01849042) | Effect of Memantine Oral Pump on Language in Patients With Probable Alzheimer's Disease | Phase 4 | Unknown | 188 | Konkuk university medical center | 2013-01 – 2015-08 |
+| [NCT02097056](https://clinicaltrials.gov/study/NCT02097056) | Safety and Efficacy of Donepezil HCl 23 mg in Patients With Moderate to Severe Alzheimer's Disease | Phase 4 | Completed | 171 | Ansan · Buchoen · Seongnam-si 외 10곳 | 2014-02 – 2015-05 |
+| [NCT00165724](https://clinicaltrials.gov/study/NCT00165724) | Alzheimer's Disease Long-term Follow-up Study (ALF Study) | Phase 4 | Completed | 114 | Bobath Memorial Hospital · Bundang Seoul National University Hospital · Changwon Fatima Hospital 외 4곳 | 2004-06-30 – 2006-12-31 |
+| [NCT00165750](https://clinicaltrials.gov/study/NCT00165750) | Correlation Between Regional Brain Volume and Response to Donepezil Treatment in AD Patients | Phase 4 | Terminated | 40 | Cheonnam University Hospital | 2005-03 – 2008-11 |
+| [NCT03011476](https://clinicaltrials.gov/study/NCT03011476) | Effect of Acetylcholinesterase Inhibitors on the Gait of the Patients With Parkinson Disease | Phase 4 | Unknown | 20 | Kyung Hee Universtiy Hospital | 2017-04-11 – 2018-12-30 |
+| [NCT03197740](https://clinicaltrials.gov/study/NCT03197740) | A Multinational, Multi-center, Randomized, Double-blind, Active Comparator, Phase III Clinical Trial to Evaluate the Efficacy and Safety of Donepezil… | Phase 3 | Completed | 399 | 46 Sites including Konkuk University Medical Center | 2017-10-12 – 2020-07-20 |
+| [NCT05811000](https://clinicaltrials.gov/study/NCT05811000) | A Phase 2 Clinical Study to Explore the Optimal Dosage/Administration of PM012 Tablet in Alzheimer's Disease | Phase 2/3 | Unknown | 312 | Mediforum | 2020-11-27 – 2024-08-13 |
+| [NCT01245530](https://clinicaltrials.gov/study/NCT01245530) | An Efficacy and Safety Study of INM-176 for the Treatment of Patients With Alzheimer Type Dementia | Phase 3 | Completed | 280 | Whanin Pharm.Co.,Ltd. | 2008-06 – 2011-03 |
+| [NCT01940952](https://clinicaltrials.gov/study/NCT01940952) | Zydena on Cognitive Function of Alzheimer's Disease Patients | Phase 3 | Unknown | 210 | Samguns Medical Center | 2013-09 |
+| [NCT02550665](https://clinicaltrials.gov/study/NCT02550665) | Optimal Dose Escalation Strategy to Successful Achievement of High Dose Donepezil 23mg | Phase 3 | Completed | 176 | Asan Medical Center | 2014-12 – 2016-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 26건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-donepezil-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -149,6 +174,7 @@ TxGNN 모델은 **심인성 운동장애(Psychogenic Movement Disorders)**에 �
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Aricept (donepezil hydrochloride) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975) |
 | 2026-11-24 | 단일·복합 표기: “Donepezil은 아세틸콜린에스테라제 억제제로, 한국에서 20건의 단일…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

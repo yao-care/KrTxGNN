@@ -72,6 +72,31 @@ TxGNN 모델은 **알로페시아 뮤시노사(Alopecia Mucinosa, 모낭 점액�
 | [23968145](https://pubmed.ncbi.nlm.nih.gov/23968145/) | 2014 | 증례 보고 | Int J Dermatol | 특발성 모낭 점액증에서 bexarotene 겔로 치료에 성공한 증례(Triamcinolone 아님) |
 | [14170262](https://pubmed.ncbi.nlm.nih.gov/14170262/) | 1964 | 증례 보고 | Hifuka kiyo. Acta dermatologica | 알로페시아 뮤시노사(Pinkus) 증례 보고(초록 없음) |
 
+<!-- review:begin kr-lt-20261225-triamcinolone-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Triamcinolone을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01599273](https://clinicaltrials.gov/study/NCT01599273) | Treatment of Upper Eyelid Retraction Related to Thyroid-associated Ophthalmopathy Using Subconjunctival Triamcinolone Injections | Phase 4 | Completed | 50 | Severance hospital | 2012-05 – 2014-08 |
+| [NCT04347733](https://clinicaltrials.gov/study/NCT04347733) | Hyaluronidase in Intra-articular Steroid Injection Treating the Adhesive Capsulitis for Shoulder | Phase 3 | Completed | 30 | Veterans Health Service Medical Center | 2017-05-02 – 2019-07-16 |
+| [NCT00908817](https://clinicaltrials.gov/study/NCT00908817) | Triamcinolone Paste to Reduce the Incidence of Postoperative Sore Throat | N/A | Completed | 150 | Soonchunhyang University, College of medicine Bucheon Hospital | 2008-05 – 2009-05 |
+| [NCT01435707](https://clinicaltrials.gov/study/NCT01435707) | The Effect of Epidural Steroid Injections on Glycemic Control in Diabetic Patients According to the Doses of Steroids | N/A | Completed | 125 | Samsung Medical Center | 2011-09 – 2013-03 |
+| [NCT01961752](https://clinicaltrials.gov/study/NCT01961752) | The Efficacy of Topical Bupivacaine and Triamcinolone Acetonide Injection in the Relief of Pain After Endoscopic Submucosal Dissection for Gastric Neo… | N/A | Completed | 111 | Severnace Hospital, Yonsei University Health System | 2012-07 – 2013-04 |
+| [NCT06051370](https://clinicaltrials.gov/study/NCT06051370) | Glenohumeral Versus Subacromial Steroid Injections for Impingement Syndrome With Mild Shoulder Stiffness | N/A | Completed | 51 | Chuncheon Sacred Heart Hospital | 2013-01-12 – 2014-06-18 |
+| [NCT02461368](https://clinicaltrials.gov/study/NCT02461368) | Ultrasound-Guided Glenohumeral Steroid Injection | N/A | Completed | 50 | Chuncheon Sacred Heart Hospital | 2012-12 – 2014-02 |
+| [NCT06493656](https://clinicaltrials.gov/study/NCT06493656) | Isolated Glenohumeral Corticosteroid Injection Versus Concomitant Capsule Preserving Hydrodilatation | N/A | Completed | 50 | Chuncheon Sacred Heart Hospital | 2013-12-05 – 2015-11-17 |
+| [NCT01614509](https://clinicaltrials.gov/study/NCT01614509) | Combined Therapy of Posterior Subtenon Triamcinolone Acetonide and Intravitreal Bevacizumab for Macular Edema Secondary to Branch Retinal Vein Occlusi… | N/A | Completed | 45 | Yeungnam University College of Medicine | 2012-01 – 2012-08 |
+| [NCT00612261](https://clinicaltrials.gov/study/NCT00612261) | Sheathotomy vs. Intravitreal Triamcinolone for Branch Retinal Vein Occlusion | N/A | Completed | 40 | Yonsei University Health System | 2006-10 – 2007-08 |
+| [NCT04959721](https://clinicaltrials.gov/study/NCT04959721) | Treatment for Whiplash Injury | N/A | Unknown | 32 | Yeungnam University Hospital | 2021-07-15 – 2021-10-15 |
+| [NCT00300014](https://clinicaltrials.gov/study/NCT00300014) | Efficacy and Safety of Intravitreal Triamcinolone Acetonide in Eyes With Post Vitrectomy Diabetic Vitreous Hemorrhage | N/A | Unknown | 30 | Asan Medical Center | 2006-01 – 2007-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 15건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-triamcinolone-1 -->
+
 ## 한국 시판 정보
 
 허가 목록은 일부일 수 있습니다. 아래는 허가 적응증 문구가 확인되는 주요 허가입니다.
@@ -143,6 +168,7 @@ TxGNN 모델은 **알로페시아 뮤시노사(Alopecia Mucinosa, 모낭 점액�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

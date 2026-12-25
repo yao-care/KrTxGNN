@@ -68,6 +68,29 @@ TxGNN 모델은 **꼬리뼈 과가동성(hypermobility of coccyx)**에 효과가
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-golimumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Golimumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00264537](https://clinicaltrials.gov/study/NCT00264537) | A Study of the Safety and Efficacy of Golimumab in Subjects With Rheumatoid Arthritis That Are Methotrexate-naive | Phase 3 | Completed | 637 | Daejeon · Incheon · Seoul 외 1곳 | 2005-12 – 2012-06 |
+| [NCT00973479](https://clinicaltrials.gov/study/NCT00973479) | An Effectiveness and Safety Study of Intravenous Golimumab in Patients With Active Rheumatoid Arthritis Despite Treatment With Methotrexate Therapy | Phase 3 | Completed | 592 | Anyang · Daegu · Daejeon 외 3곳 | 2009-09 – 2013-02 |
+| [NCT00264550](https://clinicaltrials.gov/study/NCT00264550) | An Efficacy and Safety Study of Golimumab in Patients With Active Rheumatoid Arthritis Despite Methotrexate Therapy | Phase 3 | Completed | 444 | Anyang · Daegu · Pusan 외 1곳 | 2005-12 – 2012-05 |
+| [NCT00265083](https://clinicaltrials.gov/study/NCT00265083) | A Study of the Safety and Efficacy of Golimumab in Subjects With Active Ankylosing Spondylitis | Phase 3 | Completed | 356 | Busan · Pusan · Seoul | 2005-12 – 2012-01 |
+| [NCT02437162](https://clinicaltrials.gov/study/NCT02437162) | A Study to Evaluate the Efficacy and Safety of Ustekinumab in the Treatment of Anti-TNFα Naive Participants With Active Radiographic Axial Spondyloart… | Phase 3 | Terminated | 347 | Daegu · Daejeon · Gwangju 외 2곳 | 2015-09-03 – 2017-09-06 |
+| [NCT02438787](https://clinicaltrials.gov/study/NCT02438787) | A Study to Evaluate the Efficacy and Safety of Ustekinumab in the Treatment of Anti-TNF(Alpha) Refractory Participants With Active Radiographic Axial… | Phase 3 | Terminated | 315 | Daegu · Daejeon · Gwangju 외 3곳 | 2015-07-31 – 2017-08-31 |
+| [NCT02186873](https://clinicaltrials.gov/study/NCT02186873) | A Study of Golimumab in Participants With Active Ankylosing Spondylitis | Phase 3 | Completed | 208 | Ansan · Daegu · Gwangju 외 2곳 | 2014-09-03 – 2016-10-11 |
+| [NCT03596645](https://clinicaltrials.gov/study/NCT03596645) | A Study to Assess the Efficacy and Safety of Golimumab in Pediatric Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Completed | 84 | Kyungpook National University Chilgok Hospital · Seoul National University Hospital · Severance Hospital Yonsei University Health System 외 2곳 | 2018-10-29 – 2026-10-01 |
+| [NCT05242471](https://clinicaltrials.gov/study/NCT05242471) | A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2 | Active Not Recruiting | 703 | Inje University Haeundae Paik Hospital · Kosin University Gospel Hospital · Kyungpook National University Hospital 외 14곳 | 2022-07-22 – 2029-11-05 |
+| [NCT05242484](https://clinicaltrials.gov/study/NCT05242484) | A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 2 | Recruiting | 550 | Inje University Haeundae Paik Hospital · Kosin University Gospel Hospital · Yeungnam University Hospital 외 12곳 | 2022-09-19 – 2029-03-27 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 10건이 확인되었고 그중 10건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-golimumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -128,6 +151,7 @@ TxGNN 모델은 **꼬리뼈 과가동성(hypermobility of coccyx)**에 효과가
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Simponi (golimumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f86cb4a7-c358-4136-ae57-b32bda9bba00) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

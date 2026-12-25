@@ -70,6 +70,31 @@ TxGNN 딥러닝 모델(점수 0.99 이상)이 Olaparib에 대해 제시한 후�
 |------|
 | 없음 |
 
+<!-- review:begin kr-lt-20261225-olaparib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Olaparib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03486873](https://clinicaltrials.gov/study/NCT03486873) | Long-term Safety and Efficacy Extension Study for Participants With Advanced Tumors Who Are Currently on Treatment or in Follow-up in a Pembrolizumab… | Phase 3 | Recruiting | 3500 | Gachon University Gil Medical Center ( Site 0967) · Chonnam National University Hwasun Hospital-Hemato-Oncology ( Site 0959) · National Cancer Center ( Site 0955) 외 20곳 | 2018-08-21 – 2043-08-04 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | National Cancer Center ( Site 1800) · Seoul National University Bundang Hospital ( Site 1801) · Kyungpook National University Chilgok Hospital ( Site 1805) 외 5곳 | 2025-06-30 – 2034-12-29 |
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT02032823](https://clinicaltrials.gov/study/NCT02032823) | Olaparib as Adjuvant Treatment in Patients With Germline BRCA Mutated High Risk HER2 Negative Primary Breast Cancer | Phase 3 | Active Not Recruiting | 1837 | Research Site | 2014-04-22 – 2029-05-28 |
+| [NCT03737643](https://clinicaltrials.gov/study/NCT03737643) | Durvalumab Treatment in Combination With Chemotherapy and Bevacizumab, Followed by Maintenance Durvalumab, Bevacizumab and Olaparib Treatment in Advan… | Phase 3 | Active Not Recruiting | 1407 | Research Site | 2019-01-04 – 2026-12-23 |
+| [NCT03740165](https://clinicaltrials.gov/study/NCT03740165) | Study of Chemotherapy With Pembrolizumab (MK-3475) Followed by Maintenance With Olaparib (MK-7339) for the First-Line Treatment of Women With BRCA Non… | Phase 3 | Completed | 1367 | Seoul National University Bundang Hospital ( Site 2404) · Seoul National University Hospital ( Site 2403) · Severance Hospital Yonsei University Health System ( Site 2400) 외 2곳 | 2018-12-18 – 2026-06-16 |
+| [NCT03976323](https://clinicaltrials.gov/study/NCT03976323) | Study of Pembrolizumab With Maintenance Olaparib or Maintenance Pemetrexed in First-line (1L) Metastatic Nonsquamous Non-Small-Cell Lung Cancer (NSCLC… | Phase 3 | Completed | 1003 | National Cancer Center ( Site 1006) · The Catholic University of Korea St. Vincent s Hospital ( Site 1003) · Ajou University Hospital ( Site 1004) 외 5곳 | 2019-06-28 – 2026-01-30 |
+| [NCT03732820](https://clinicaltrials.gov/study/NCT03732820) | Study on Olaparib Plus Abiraterone as First-line Therapy in Men With Metastatic Castration-resistant Prostate Cancer | Phase 3 | Active Not Recruiting | 895 | Research Site | 2018-10-31 – 2027-02-05 |
+| [NCT04380636](https://clinicaltrials.gov/study/NCT04380636) | Study of Pembrolizumab With Concurrent Chemoradiation Therapy Followed by Pembrolizumab With or Without Olaparib in Stage III Non-Small Cell Lung Canc… | Phase 3 | Active Not Recruiting | 870 | National Cancer Center ( Site 2800) · Seoul National University Bundang Hospital ( Site 2801) · The Catholic University of Korea St. Vincent s Hospital ( Site 2805) 외 6곳 | 2020-07-06 – 2029-07-06 |
+| [NCT03976362](https://clinicaltrials.gov/study/NCT03976362) | A Study of Pembrolizumab (MK-3475) With or Without Maintenance Olaparib in First-line Metastatic Squamous Non-small Cell Lung Cancer (NSCLC, MK-7339-0… | Phase 3 | Completed | 851 | National Cancer Center ( Site 1006) · The Catholic University of Korea St. Vincent s Hospital ( Site 1003) · Ajou University Hospital ( Site 1004) 외 6곳 | 2019-06-28 – 2026-01-30 |
+| [NCT04269200](https://clinicaltrials.gov/study/NCT04269200) | Durvalumab With or Without Olaparib as Maintenance Therapy After First-Line Treatment of Advanced and Recurrent Endometrial Cancer | Phase 3 | Active Not Recruiting | 805 | Research Site | 2020-05-05 – 2027-04-01 |
+| [NCT03834519](https://clinicaltrials.gov/study/NCT03834519) | Study of Pembrolizumab (MK-3475) Plus Olaparib Versus Abiraterone Acetate or Enzalutamide in Metastatic Castration-resistant Prostate Cancer (mCRPC) (… | Phase 3 | Completed | 793 | Chonnam National University Hwasun Hospital ( Site 0174) · National Cancer Center ( Site 0176) · Asan Medical Center ( Site 0171) 외 2곳 | 2019-05-02 – 2024-01-27 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 58건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-olaparib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -127,6 +152,7 @@ TxGNN 딥러닝 모델(점수 0.99 이상)이 Olaparib에 대해 제시한 후�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

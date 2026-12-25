@@ -73,6 +73,25 @@ Hydrocortisone Acetate는 항염증·면역억제 작용을 가진 글루코코�
 | [4755919](https://pubmed.ncbi.nlm.nih.gov/4755919/) | 1973 | 증례 시리즈 | Przeglad dermatologiczny | 중증 원형탈모증에서 hydrocortisone acetate 현탁액의 병변 내 피하 주사 치료를 보고했습니다. 초록이 없어 상세 결과는 확인할 수 없습니다. |
 | [153470](https://pubmed.ncbi.nlm.nih.gov/153470/) | 1979 | 리뷰 | MMW, Munchener medizinische Wochenschrift | 피부질환 국소 치료의 발전을 다룬 리뷰입니다. 새 국소 스테로이드 fluocortin butyl ester의 항염증 효과가 hydrocortisone acetate와 대등하다고 기술했으며, 원형탈모증에 대한 직접적 근거는 제한적입니다. |
 
+<!-- review:begin kr-lt-20261225-hydrocortisone_acetate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Hydrocortisone Acetate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | National Cancer Center-Center for Urologic Cancer ( Site 1254) · Seoul National University Bundang Hospital-Urology ( Site 1253) · Kyungpook National University Chilgok Hospital-Urology ( Site 1252) 외 3곳 | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Asan Medical Center-Oncology ( Site 1402) · Seoul National University Hospital-Oncology ( Site 1401) · Severance Hospital, Yonsei University Health System-Medical oncology ( Site 1404) 외 1곳 | 2023-12-31 – 2030-03-29 |
+| [NCT00375713](https://clinicaltrials.gov/study/NCT00375713) | Randomized Phase III Study to Evaluate the Efficacy and Safety of Xyzal® (Levocetirizine) vs Zyrtec® (Cetirizine) in Subjects With Dermatitis and Ecze… | Phase 3 | Completed | 466 | Gyeunggi-do · Kyeonggi-Do · Seoul | 2005-10 – 2006-05 |
+| [NCT00618501](https://clinicaltrials.gov/study/NCT00618501) | Imatinib Mesylate and Combination Chemotherapy With or Without a Donor Stem Cell Transplant in Treating Patients With Newly Diagnosed Acute Lymphoblas… | Phase 2 | Completed | 50 | Asan Medical Center - University of Ulsan College of Medicine | 2005-10 – 2009-01 |
+| [NCT07387926](https://clinicaltrials.gov/study/NCT07387926) | Safety and Efficacy of Asciminib in Pediatrics and Young Adults With Relapse/Refractory (r/r) Philadelphia Positive (Ph+) or ABL-class Ph-like Acute L… | Phase 1/2 | Recruiting | 50 | Novartis Investigative Site | 2026-07-05 – 2036-05-30 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | Seoul National University Hospital · Asan Medical Center · Samsung Medical Center 외 1곳 | 2015-02-16 – 2024-06-28 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-hydrocortisone_acetate-1 -->
+
 ## 한국 시판 정보
 
 주요 허가는 아래와 같습니다. 허가 건수와 상태는 빠른 개요와 아래 표에 있습니다.
@@ -152,6 +171,7 @@ Hydrocortisone Acetate는 항염증·면역억제 작용을 가진 글루코코�
 |------|------|------|------|
 | 2026-11-24 | 허가 건수: “유효 허가 6건 중 주요 5건입니다. 전체 허가는 7건이며 1건은 취소 상태입니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

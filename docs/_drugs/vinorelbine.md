@@ -77,6 +77,31 @@ Ewing 육종은 재발률이 높은 악성 골종양으로, 특히 다발성 전
 | [26260582](https://pubmed.ncbi.nlm.nih.gov/26260582/) | 2016 | 전임상 | Int J Cancer | Ewing 육종 세포에서 PLK1 억제제와 vinorelbine 등 미세소관 방해 약물의 상승적 세포자멸사 유도 |
 | [36451163](https://pubmed.ncbi.nlm.nih.gov/36451163/) | 2022 | Case report | BMC Urol | 신장 골외 Ewing 육종 증례 및 문헌 고찰 (vinorelbine 효능과는 직접 관련 없음) |
 
+<!-- review:begin kr-lt-20261225-vinorelbine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Vinorelbine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00148798](https://clinicaltrials.gov/study/NCT00148798) | Study of Cisplatin/Vinorelbine +/- Cetuximab as First-line Treatment of Advanced Non Small Cell Lung Cancer (FLEX) | Phase 3 | Completed | 1861 | Research Site | 2004-10 – 2012-05 |
+| [NCT02486718](https://clinicaltrials.gov/study/NCT02486718) | Study to Assess Safety and Efficacy of Atezolizumab (MPDL3280A) Compared to Best Supportive Care Following Chemotherapy in Patients With Lung Cancer [… | Phase 3 | Completed | 1280 | Chonnam National University Hwasun Hospital · The Catholic University of Korea St. Vincent's Hospital | 2015-10-31 – 2026-08-26 |
+| [NCT02281708](https://clinicaltrials.gov/study/NCT02281708) | Multicenter Randomized Controlled Trial Adjuvant Chemotherapy vs Observation in pStage Ib Lung Adenocarcinoma | Phase 3 | Unknown | 1012 | Seoul National University Bundang Hospital | 2014-10 – 2020-09 |
+| [NCT05104866](https://clinicaltrials.gov/study/NCT05104866) | A Phase-3, Open-Label, Randomized Study of Dato-DXd Versus Investigator's Choice of Chemotherapy (ICC) in Participants With Inoperable or Metastatic H… | Phase 3 | Active Not Recruiting | 732 | Research Site | 2021-10-18 – 2026-12-31 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | Seoul National University Hospital ( Site 3403) · Severance Hospital, Yonsei University Health System ( Site 3402) · Asan Medical Center-Division of Gynecologic Oncology, Dept. of Obstetrics & Gynecology ( Site 3401) 외 1곳 | 2024-07-24 – 2028-06-15 |
+| [NCT00686959](https://clinicaltrials.gov/study/NCT00686959) | Chemotherapy and Radiation in Treating Participants With Stage 3 Non-Small Cell Lung Cancer | Phase 3 | Completed | 598 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-09 – 2014-11 |
+| [NCT02352948](https://clinicaltrials.gov/study/NCT02352948) | A Global Study to Assess the Effects of MEDI4736 (Durvalumab), Given as Monotherapy or in Combination With Tremelimumab Determined by PD-L1 Expression… | Phase 3 | Completed | 597 | Research Site | 2015-01-13 – 2023-08-30 |
+| [NCT06435429](https://clinicaltrials.gov/study/NCT06435429) | A Study Comparing the Efficacy and Safety of Zanidatamab to Trastuzumab, Each in Combination With Physician's Choice Chemotherapy, for the Treatment o… | Phase 3 | Recruiting | 550 | Soon Chun Hyang University Cheonan Hospital · Gachon University Gil Medical Center · Seoul National University Bundang Hospital 외 5곳 | 2024-08-13 – 2030-10-18 |
+| [NCT01454934](https://clinicaltrials.gov/study/NCT01454934) | A Randomized, Open-label, Multicenter, Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Treatment of Physician's Choice in Subjects W… | Phase 3 | Completed | 540 | Seongnam-si · Suwon · Seoul | 2011-12-09 – 2016-05-02 |
+| [NCT01125566](https://clinicaltrials.gov/study/NCT01125566) | LUX-Breast 1: BIBW 2992 (Afatinib) in HER2-positive Metastatic Breast Cancer Patients After One Prior Herceptin Treatment | Phase 3 | Completed | 508 | National Cancer Center · Korea University Anam Hospital · Seoul National University Hospital 외 3곳 | 2010-06-22 – 2018-07-06 |
+| [NCT02998528](https://clinicaltrials.gov/study/NCT02998528) | A Neoadjuvant Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Versus Chemotherapy Alone in Early Stage Non-Small Cell Lung Cancer (N… | Phase 3 | Completed | 505 | Local Institution - 0097 · Local Institution - 0098 · Local Institution - 0105 | 2017-03-04 – 2024-12-06 |
+| [NCT04697628](https://clinicaltrials.gov/study/NCT04697628) | Tisotumab Vedotin vs Chemotherapy in Recurrent or Metastatic Cervical Cancer | Phase 3 | Completed | 502 | Soon Chun Hyang University Cheonan Hospital · Soon Chun Hyang University Hospital Cheonan · National Cancer Center 외 8곳 | 2021-02-22 – 2026-01-15 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 28건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-vinorelbine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -150,6 +175,7 @@ Ewing 육종은 TxGNN 예측 후보 중 소아 육종에서의 Phase 2 근거(vi
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

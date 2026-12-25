@@ -69,6 +69,24 @@ Tenofovir alafenamide는 한국에서 허가된 뉴클레오타이드 역전사�
 
 TxGNN의 높은 점수는 HIV 관련 질환 노드와의 유사성을 반영했을 가능성이 큽니다. 기전에 근거한 간접 추정일 뿐 직접 근거는 아닙니다.
 
+<!-- review:begin kr-lt-20261225-tenofovir_alafenamide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Tenofovir Alafenamide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03753074](https://clinicaltrials.gov/study/NCT03753074) | Effectiveness of TAF in Reducing Clinical Events in CHB Patients Beyond Treatment Indications by Current Guidelines | Phase 4 | Active Not Recruiting | 780 | Kyungpook National University Hospital · Seoul National University Bundang Hospital · Asan Medical Center 외 7곳 | 2019-02-18 – 2031-12-31 |
+| [NCT03471624](https://clinicaltrials.gov/study/NCT03471624) | Treatment Outcomes in Chronic Hepatitis B Patients on Sequential Therapy With Tenofovir Alafenamide (TAF) | Phase 4 | Completed | 270 | Hanyang University Seoul Hospital · Nowon Eulji Medical Center, Eulji University College of Medicine, · Sanggye Paik Hospital, Inje University College of Medicine | 2018-05-01 – 2022-04-19 |
+| [NCT03241641](https://clinicaltrials.gov/study/NCT03241641) | Switching From TDF to TAF vs. Maintaining TDF in Chronic Hepatitis B With Resistance to Adefovir or Entecavir. | Phase 4 | Completed | 174 | Asan Medical Center | 2017-10-26 – 2021-03-25 |
+| [NCT07202546](https://clinicaltrials.gov/study/NCT07202546) | A Phase 2b Study Evaluating Oral VH4524184 Regimens in Treatment Naïve Persons With HIV-1 (INNOVATE Study) | Phase 2 | Recruiting | 186 | GSK Investigational Site | 2026-02-11 – 2032-07-09 |
+| [NCT04891770](https://clinicaltrials.gov/study/NCT04891770) | Study to Evaluate the Safety and Efficacy of Selgantolimod (SLGN)-Containing Combination Therapies for the Treatment of Chronic Hepatitis B (CHB) | Phase 2 | Completed | 103 | Seoul National University Hospital · Asan Medical Center · Samsung Medical Center 외 4곳 | 2021-08-14 – 2024-07-19 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-tenofovir_alafenamide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -137,6 +155,7 @@ TxGNN의 높은 점수는 HIV 관련 질환 노드와의 유사성을 반영했�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 | 2026-11-24 | 단일·복합 표기: “Tenofovir alafenamide는 한국에서 단일 성분 제제 8건이…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 8건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -75,6 +75,20 @@ TxGNN 모델은 **양성 전립선 비대증(Benign Prostatic Hyperplasia, BPH)*
 |------|-----|------|------|---------|
 | [9223887](https://pubmed.ncbi.nlm.nih.gov/9223887/) | 1997 | Case report | Masui (일본마취과학회지) | 순수 자율신경부전 환자의 치골상부 전립선 절제술 마취 관리 사례. BPH 치료 효과와는 무관 |
 
+<!-- review:begin kr-lt-20261225-nitrous_oxide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Nitrous Oxide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01812356](https://clinicaltrials.gov/study/NCT01812356) | The Concomitant Cryomaze Procedure Using Nitreous Oxide Cryoprobe: Comparison With Argon Based Cryoprobe | N/A | Completed | 60 | Samsung Medical Center | 2013-03 – 2016-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 1건이 확인되었고 그중 1건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-nitrous_oxide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -152,6 +166,7 @@ BPH에 대한 TxGNN 예측 점수는 높지만, 이를 뒷받침하는 직접적
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “위 표는 주요 5건이며, 전체 15건이 모두 단일제로 유효합니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 15건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

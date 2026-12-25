@@ -68,6 +68,30 @@ TxGNN 점수가 매우 높더라도 이는 계산상의 예측일 뿐, 실제 �
 
 임상시험 근거로 제시할 수 있는 등록 시험은 없습니다. 현재 관련 임상시험 등록이 없습니다.
 
+<!-- review:begin kr-lt-20261225-dabigatran_etexilate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Dabigatran Etexilate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02982850](https://clinicaltrials.gov/study/NCT02982850) | Dabigatran Versus Conventional Treatment for Prevention of Silent Cerebral Infarct in Atrial Fibrillation Associated With Valvular Disease | Phase 4 | Completed | 120 | Asan Medical Center | 2016-12 – 2020-10 |
+| [NCT00262600](https://clinicaltrials.gov/study/NCT00262600) | Randomized Evaluation of Long Term Anticoagulant Therapy (RE-LY) With Dabigatran Etexilate | Phase 3 | Completed | 18113 | 1160.26.1585 Boehringer Ingelheim Investigational Site · 1160.26.1586 Boehringer Ingelheim Investigational Site · 1160.26.1584 Boehringer Ingelheim Investigational Site 외 9곳 | 2005-12 |
+| [NCT00808067](https://clinicaltrials.gov/study/NCT00808067) | RELY-ABLE Long Term Multi-center Extension of Dabigatran Treatment in Patients With Atrial Fibrillation Who Completed RE-LY Trial | Phase 3 | Completed | 5897 | 1160.71.1585 Boehringer Ingelheim Investigational Site · 1160.71.1586 Boehringer Ingelheim Investigational Site · 1160.71.1584 Boehringer Ingelheim Investigational Site 외 8곳 | 2008-11 – 2012-12 |
+| [NCT02239120](https://clinicaltrials.gov/study/NCT02239120) | Dabigatran Etexilate for Secondary Stroke Prevention in Patients With Embolic Stroke of Undetermined Source (RE-SPECT ESUS) | Phase 3 | Completed | 5390 | Hallym University Sacred Heart Hospital · Dong-A University Hospital · Kyungpook National Univ. Hosp 외 14곳 | 2014-11-27 – 2018-08-14 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Inje University Haeundae Paik Hospital · Kyungpook National Univ. Hosp · Yeungnam University Medical Center 외 10곳 | 2014-07-22 – 2017-06-05 |
+| [NCT00680186](https://clinicaltrials.gov/study/NCT00680186) | Phase III Study Testing Efficacy & Safety of Oral Dabigatran Etexilate vs Warfarin for 6 m Treatment for Acute Symp Venous Thromboembolism (VTE) | Phase 3 | Completed | 2589 | 1160.46.82007 Boehringer Ingelheim Investigational Site · 1160.46.82003 Boehringer Ingelheim Investigational Site · 1160.46.82008 Boehringer Ingelheim Investigational Site 외 6곳 | 2008-04 |
+| [NCT00558259](https://clinicaltrials.gov/study/NCT00558259) | Twice-daily Oral Direct Thrombin Inhibitor Dabigatran Etexilate in the Long Term Prevention of Recurrent Symptomatic VTE | Phase 3 | Completed | 1353 | 1160.63.82010 Boehringer Ingelheim Investigational Site · 1160.63.82003 Boehringer Ingelheim Investigational Site · 1160.63.82005 Boehringer Ingelheim Investigational Site 외 6곳 | 2007-11 |
+| [NCT02544932](https://clinicaltrials.gov/study/NCT02544932) | Pleotropic Effect of New Oral Anticoagulants | Phase 3 | Unknown | 55 | Kyung Hee University | 2015-10 – 2017-09 |
+| [NCT00621855](https://clinicaltrials.gov/study/NCT00621855) | RE-DEEM Dose Finding Study for Dabigatran Etexilate in Patients With Acute Coronary Syndrome | Phase 2 | Completed | 1878 | 1160.67.82010 Boehringer Ingelheim Investigational Site · 1160.67.82008 Boehringer Ingelheim Investigational Site · 1160.67.82009 Boehringer Ingelheim Investigational Site 외 10곳 | 2008-03 |
+| [NCT03495739](https://clinicaltrials.gov/study/NCT03495739) | Clinical Trial to Assess the Safety and Pharmacokinetics of RDG-17012 Capsule and Pradaxa® Capsule in Healthy Male Volunteers | Phase 1 | Unknown | 64 | Huons | 2018-02-01 – 2018-12-01 |
+| [NCT03728101](https://clinicaltrials.gov/study/NCT03728101) | Drug Interaction Study of Simvastatin and Dabigatran | Phase 1 | Completed | 12 | Korea University Guro Hospital | 2018-11-16 – 2018-12-15 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 11건이 확인되었고 그중 11건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-dabigatran_etexilate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -135,6 +159,7 @@ TxGNN 점수가 매우 높더라도 이는 계산상의 예측일 뿐, 실제 �
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Dabigatran (dabigatran etexilate) prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39ac558a-b375-f3c1-e063-6394a90aa901) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

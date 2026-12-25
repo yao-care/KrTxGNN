@@ -78,6 +78,23 @@ TxGNN 모델은 **원발성 피부 T세포 림프종(primary cutaneous T-cell ly
 
 > 참고: 예측 순위 6위인 "안질환(eye disease)"에는 문헌 20편이 연결되어 있습니다. 이 중 기전상 의미가 있는 것은 망막 변성 모델에서 fludrocortisone의 항염증·신경보호 효과를 보고한 전임상 연구(PMID 34509498, 2021)와 지도모양 위축 환자 대상 1B상 안전성 연구(PMID 36161841, 2022) 정도입니다. 나머지는 부신 기능부전, 자가면역 다선증후군, 자율신경 이상, 신세뇨관 산증 등 기존 용도와 관련된 문헌이거나 녹내장 비-안압 치료 리뷰입니다. 다만 "안질환"은 범위가 너무 넓어 구체적인 임상 질문을 정하기 어렵고, 이 보고서의 주 예측(피부 T세포 림프종)과는 별개입니다.
 
+<!-- review:begin kr-lt-20261225-fludrocortisone-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Fludrocortisone을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | National Cancer Center-Center for Urologic Cancer ( Site 1254) · Seoul National University Bundang Hospital-Urology ( Site 1253) · Kyungpook National University Chilgok Hospital-Urology ( Site 1252) 외 3곳 | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Asan Medical Center-Oncology ( Site 1402) · Seoul National University Hospital-Oncology ( Site 1401) · Severance Hospital, Yonsei University Health System-Medical oncology ( Site 1404) 외 1곳 | 2023-12-31 – 2030-03-29 |
+| [NCT07908524](https://clinicaltrials.gov/study/NCT07908524) | MK-2870-U01 Substudy 1: A Clinical Trial of Sacituzumab Tirumotecan to Treat Prostate Cancer (MK-2870-01A) | Phase 1/2 | Recruiting | 290 | Samsung Medical Center ( Site 1503) | 2026-12-08 – 2032-06-29 |
+| [NCT06353386](https://clinicaltrials.gov/study/NCT06353386) | Substudy 01A: Safety and Efficacy of Opevesostat (MK-5684)-Based Treatment Combinations or Opevesostat Alone in Participants With Metastatic Castratio… | Phase 1/2 | Active Not Recruiting | 220 | Asan Medical Center-Oncology ( Site 1500) · Severance Hospital, Yonsei University Health System-Medical oncology ( Site 1502) · Samsung Medical Center-Division of Hematology/Oncology ( Site 1501) | 2024-05-20 – 2029-01-15 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-fludrocortisone-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -137,6 +154,7 @@ TxGNN 모델은 **원발성 피부 T세포 림프종(primary cutaneous T-cell ly
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: fludrocortisone acetate prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=933e28ef-05e8-419e-a786-21eab67f33a2) |
 | 2026-12-01 | „플로리네프정으로 시판“ → 허가 자료의 제품명 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

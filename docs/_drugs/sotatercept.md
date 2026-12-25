@@ -59,6 +59,24 @@ TxGNN 모델은 **급성 림프모구성 백혈병(acute lymphoblastic leukemia)
 
 다만 이 경로가 급성 림프모구성 백혈병과 직접 연결된다는 기전적 근거는 현재 데이터로 확인되지 않습니다. 기존 적응증과의 연관성도 평가할 수 없어, 이 예측은 계산 모델의 출력에 머물러 있으며 검증이 필요합니다.
 
+<!-- review:begin kr-lt-20261225-sotatercept-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Sotatercept을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07218029](https://clinicaltrials.gov/study/NCT07218029) | A Clinical Study of Sotatercept (MK-7962) in People With Pulmonary Arterial Hypertension (MK-7962-038) | Phase 3 | Active Not Recruiting | 815 | Gachon University Gil Medical Center ( Site 3103) · Severance Hospital, Yonsei University Health System ( Site 3101) · Samsung Medical Center ( Site 3106) | 2021-05-12 – 2028-12-07 |
+| [NCT04576988](https://clinicaltrials.gov/study/NCT04576988) | A Study of Sotatercept for the Treatment of Pulmonary Arterial Hypertension (MK-7962-003/A011-11)(STELLAR) | Phase 3 | Completed | 324 | Gachon University Gil Medical Center (Site 3103) · Seoul National University Hospital (Site 3102) · Severance Hospital Yonsei University Health System - PPDS (Site 3101) | 2021-01-25 – 2022-12-06 |
+| [NCT04811092](https://clinicaltrials.gov/study/NCT04811092) | Study of Sotatercept in Newly Diagnosed Intermediate- and High-Risk PAH Participants (MK-7962-005/A011-13) | Phase 3 | Terminated | 321 | Gachon University Gil Medical Center ( Site 3103) · Chonnam National University Hospital ( Site 3105) · Samsung Medical Center ( Site 3106) 외 3곳 | 2022-03-18 – 2025-04-03 |
+| [NCT06664801](https://clinicaltrials.gov/study/NCT06664801) | A Clinical Study of Sotatercept (MK-7962) in People With Pulmonary Arterial Hypertension (PAH) (MK-7962-024) | Phase 2 | Completed | 164 | Chonnam National University Hospital (CNUH) ( Site 1304) · Pusan National University Hospital ( Site 1305) · Seoul National University Hospital ( Site 1302) 외 3곳 | 2024-11-14 – 2025-11-20 |
+| [NCT06925750](https://clinicaltrials.gov/study/NCT06925750) | A Clinical Study of Sotatercept (MK-7962) in People With Pulmonary Arterial Hypertension (MK-7962-031/LIGHTRAY EXTENSION) | Phase 2 | Active Not Recruiting | 130 | Chonnam National University Hospital ( Site 1304) · Pusan National University Hospital ( Site 1305) · Seoul National University Hospital ( Site 1302) 외 3곳 | 2025-05-12 – 2028-06-16 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-sotatercept-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -133,6 +151,7 @@ TxGNN이 예측한 다른 후보도 모두 임상시험·문헌 근거가 없는
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Winrevair (sotatercept-csrk) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21693ee2-cd23-4137-ac67-066bb3a4a9b7) |
 | 2026-11-24 | 단일·복합 표기: “4건 모두 한국엠에스디(주)의 단일제이며 유효 상태입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

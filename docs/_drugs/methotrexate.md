@@ -72,6 +72,31 @@ predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "wel
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-methotrexate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Methotrexate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02187055](https://clinicaltrials.gov/study/NCT02187055) | An Efficacy And Safety Study Evaluating Tofacitinib With And Without Methotrexate Compared To Adalimumab With Methotrexate | Phase 4 | Completed | 1152 | Inha University Hospital · Kyungpook National University Hospital · Daegu Catholic University Medical Center 외 3곳 | 2014-08 – 2016-12 |
+| [NCT00565409](https://clinicaltrials.gov/study/NCT00565409) | Study Comparing Etanercept in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 834 | Pfizer Investigational Site | 2008-03 – 2011-05 |
+| [NCT02831855](https://clinicaltrials.gov/study/NCT02831855) | Methotrexate Withdrawal Study of Tofacitinib Modified Release Formulation in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 694 | Clinical Trial Pharmacy, KyungHee University Hospital · KyungHee University Hospital · CTC Pharmacy, Seoul National University Hospital 외 4곳 | 2016-09-01 – 2018-12-17 |
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Incheon · Seoul | 2007-06 – 2009-03 |
+| [NCT03505008](https://clinicaltrials.gov/study/NCT03505008) | Evaluation of the Optimal MTX Dose as an Add-on Therapy to Adalimumab for RA Patients in Japan, South Korea and Taiwan | Phase 4 | Completed | 300 | Chungbuk National University Hospital · Chungnam National University Hospital · Gachon University Gil Medical Center 외 3곳 | 2018-04-18 – 2021-05-11 |
+| [NCT02748785](https://clinicaltrials.gov/study/NCT02748785) | MTX Discontinuation and Vaccine Response | Phase 4 | Completed | 277 | Seoul National University Hospital | 2015-09 – 2016-08 |
+| [NCT01746680](https://clinicaltrials.gov/study/NCT01746680) | Efficacy and Safety Study of Tacrobell to Treat Rheumatoid Arthritis | Phase 4 | Completed | 111 | Kyung Hee University Hospital | 2012-08 – 2015-06 |
+| [NCT00462345](https://clinicaltrials.gov/study/NCT00462345) | A Study of MabThera (Rituximab) in Combination With Methotrexate in Patients With Rheumatoid Arthritis Who Have Had an Inadequate Response to Anti-TNF… | Phase 4 | Completed | 40 | Seoul | 2007-06 – 2009-07 |
+| [NCT02660684](https://clinicaltrials.gov/study/NCT02660684) | Study to Assess the Safety and Efficacy of Tacrolimus (Prograf Capsule/Injection) and Methotrexate (MTX) Combination Therapy for Prevention of Graft V… | Phase 4 | Completed | 39 | Daegu · Hwasun-gun · Seoul | 2008-02 – 2010-02 |
+| [NCT02655705](https://clinicaltrials.gov/study/NCT02655705) | Comparison Study of Psoriasis Severity Assessment Tools | Phase 4 | Completed | 34 | Seoul National University Bundang Hospital | 2014-08 – 2016-03 |
+| [NCT03737708](https://clinicaltrials.gov/study/NCT03737708) | A Study Comparing Biologics + Methotrexate With Biologics + Tacrolimus in Patients With Rheumatoid Arthritis (RA) | Phase 4 | Completed | 21 | Site KR82003 · Site KR82007 · Site KR82006 외 7곳 | 2019-02-13 – 2020-06-16 |
+| [NCT01061736](https://clinicaltrials.gov/study/NCT01061736) | Evaluation of Sarilumab (SAR153191/REGN88) on Top of Methotrexate in Rheumatoid Arthritis Patients | Phase 2/3 | Completed | 1675 | Investigational Site Number 410014 · Investigational Site Number 410006 · Investigational Site Number 410004 외 11곳 | 2010-03 – 2013-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 56건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-methotrexate-1 -->
+
 ## 한국 시판 정보
 
 허가증 중 주요 5건입니다(허가 건수와 상태는 빠른 개요 참조). 허가 적응증은 본문이 아닌 식약처 원문 링크로만 확인되며, 수출용 제품도 다수 포함되어 있습니다.
@@ -162,6 +187,7 @@ predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "wel
 | 2026-11-25 | 허가 건수: “한국에서 20건의 허가증으로 시판 중인” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “20건의 허가증 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

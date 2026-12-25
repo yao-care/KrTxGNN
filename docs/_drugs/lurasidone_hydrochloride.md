@@ -61,6 +61,25 @@ TxGNN 모델은 **망막 이영양증(retinal dystrophy with or without extraocu
 
 그러나 이러한 수용체 조절 작용을 유전성 망막 이영양증의 원인 경로와 연결할 수 있는 기전은 확인되지 않았습니다. 망막 이영양증은 유전적, 구조적 원인으로 발생하는 질환이며, 높은 예측 점수(0.9995)는 모델 기반 예측일 뿐 실제 연구로 확인된 것이 아닙니다.
 
+<!-- review:begin kr-lt-20261225-lurasidone_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Lurasidone Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01914393](https://clinicaltrials.gov/study/NCT01914393) | Pediatric Open-Label Extension Study | Phase 3 | Completed | 702 | Seoul National University Hospital · Chonnam National University Hospital · Inha University Hospital 외 1곳 | 2013-09-30 – 2018-10-17 |
+| [NCT00711269](https://clinicaltrials.gov/study/NCT00711269) | Study of SM-13496 (Lurasidone HCl) in Patients With Schizophrenia | Phase 3 | Completed | 460 | Korea: 14 sites | 2008-06-27 – 2010-04-27 |
+| [NCT07781293](https://clinicaltrials.gov/study/NCT07781293) | Study of Lurasidone as Adjunctive Treatment in Patients With Major Depressive Disorder With Inadequate Response to Antidepressant Monotherapy | Phase 3 | Recruiting | 364 | Jeju National University Hospital | 2026-11-16 – 2027-10 |
+| [NCT02046369](https://clinicaltrials.gov/study/NCT02046369) | Lurasidone Pediatric Bipolar Study | Phase 3 | Completed | 350 | Chonbuk National University Hospital · Chonnam National University Hospital · Inha University Hospital 외 3곳 | 2014-03 – 2016-10 |
+| [NCT01911429](https://clinicaltrials.gov/study/NCT01911429) | Pediatric Schizophrenia Efficacy and Safety Study | Phase 3 | Completed | 327 | Inha University Hospital · Chonbuk National University Hospital · Severance Hospital, Yonsei University Health System | 2013-08 – 2015-12 |
+| [NCT03465787](https://clinicaltrials.gov/study/NCT03465787) | A 6-week Study to Evaluate the Efficacy and Safety of Lurasidone HCL in Acutely Psychotic Patients With Schizophrenia | Phase 3 | Completed | 210 | Borame Medical Center | 2018-04-09 – 2022-10-26 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-lurasidone_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -118,6 +137,7 @@ TxGNN 모델은 **망막 이영양증(retinal dystrophy with or without extraocu
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

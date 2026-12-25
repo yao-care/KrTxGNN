@@ -76,6 +76,24 @@ Teriparatide는 PTH1 수용체(PTH1R)와 PTH2 수용체(PTH2R)에 결합하는 �
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-teriparatide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Teriparatide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01473589](https://clinicaltrials.gov/study/NCT01473589) | Effect of Teriparatide on Hip Fracture Healing | Phase 3 | Completed | 122 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-02 – 2013-12 |
+| [NCT00542984](https://clinicaltrials.gov/study/NCT00542984) | Comparison Medications in the Treatment of Postmenopausal Women With Osteoporosis | Phase 3 | Completed | 70 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2003-08 – 2004-11 |
+| [NCT01473602](https://clinicaltrials.gov/study/NCT01473602) | Second Study of the Effect of Teriparatide on Hip Fracture Healing | Phase 3 | Completed | 39 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-01 – 2013-11 |
+| [NCT00471237](https://clinicaltrials.gov/study/NCT00471237) | A Phase II Study Evaluating SB-751689 in Post-Menopausal Women With Osteoporosis. | Phase 2 | Terminated | 564 | GSK Investigational Site | 2007-05-14 – 2008-12-26 |
+| [NCT05018637](https://clinicaltrials.gov/study/NCT05018637) | Efficacy of WJ-derived Mesenchymal Stem Cells in Combination With Parathyroid Hormone for Vertebral Compression Fracture | Phase 2 | Unknown | 30 | CHA University, CHA Bundang Medical Center | 2020-09-01 – 2022-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-teriparatide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -146,6 +164,7 @@ Teriparatide는 PTH1 수용체(PTH1R)와 PTH2 수용체(PTH2R)에 결합하는 �
 | 2026-12-01 | 기존 적응증: 요약 → 허가 효능·효과 원문 | 정정 | [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201907542](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 200209623](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/200209623/EE); [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201507697](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201507697/EE) |
 | 2026-12-01 | description 기존 적응증: 허가 효능·효과로 정정 | 정정 | [식품의약품안전처 의약품안전나라 허가사항(효능·효과) PDF, 품목 201907542](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201907542/EE) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

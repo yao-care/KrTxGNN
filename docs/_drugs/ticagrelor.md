@@ -78,6 +78,31 @@ CAPTIVA는 ticagrelor 단독 비교 시험이 아니므로, 질환과의 관련�
 | [39658130](https://pubmed.ncbi.nlm.nih.gov/39658130/) | 2025 | 코호트 연구 | J Neurointerv Surg | 두개내 스텐트 시술에서 ticagrelor 60 mg 하루 2회 + 아스피린 81 mg 병용을 표준 아스피린 + clopidogrel 요법과 비교한 경험 보고 |
 | [39862061](https://pubmed.ncbi.nlm.nih.gov/39862061/) | 2025 | 시험 설계 논문 | Int J Stroke | 증상성 두개내 동맥 협착에서 clopidogrel + 아스피린보다 우수한 이중 항혈전 조합을 찾는 CAPTIVA 시험의 설계와 초기 진행 상황 |
 
+<!-- review:begin kr-lt-20261225-ticagrelor-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ticagrelor을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01742117](https://clinicaltrials.gov/study/NCT01742117) | Tailored Antiplatelet Therapy Following PCI | Phase 4 | Completed | 5276 | Konyang University College of Medicine · Chonnam National University Hospital · Ajou University Hospital 외 1곳 | 2013-05 – 2020-10-31 |
+| [NCT02494895](https://clinicaltrials.gov/study/NCT02494895) | Ticagrelor Monotherapy After 3 Months in the Patients Treated With New Generation Sirolimus Stent for Acute Coronary Syndrome (TICO Study) | Phase 4 | Unknown | 3056 | Division of Cardiology, Department of Internal Medicine, Yonsei University College of Medicine | 2015-08-01 – 2023-05 |
+| [NCT02018055](https://clinicaltrials.gov/study/NCT02018055) | TicAgrelor Versus CLOpidogrel in Stabilized Patients With Acute Myocardial Infarction: TALOS-AMI | Phase 4 | Completed | 2590 | Seoul St.Mary's Hospital | 2014-02-14 – 2021-01-21 |
+| [NCT04570345](https://clinicaltrials.gov/study/NCT04570345) | 3 Months Versus 12 Months Dual Antiplatelet Therapy After Drug-eluting Stent Implantation in STEMI | Phase 4 | Unknown | 1002 | Department of Internal Medicine,Dong-A University College of Medicine | 2021-01-01 – 2022-08 |
+| [NCT02094963](https://clinicaltrials.gov/study/NCT02094963) | Safety and Efficacy of Ticagrelor Versus Clopidogrel in Asian/KOREAn Patients With Acute Coronary Syndromes Intended for Invasive Management | Phase 4 | Completed | 800 | Asan Medical Center · Keimyung University Dongsan Medical Center · Chungnam National University Hospital 외 7곳 | 2014-07-05 – 2018-11-01 |
+| [NCT04734353](https://clinicaltrials.gov/study/NCT04734353) | Prasugrel 5 mg vs. Ticagrelor 60 mg in CHIP (E5TION) | Phase 4 | Unknown | 492 | Gyeongsang National University Changwon Hospital · Gyeongsang National University Hospita · Pusan National University Yangsan Hospital 외 5곳 | 2020-01-15 – 2022-06-15 |
+| [NCT02224534](https://clinicaltrials.gov/study/NCT02224534) | Ticagrelor Versus Clopidogrel in Left Ventricular Remodeling After ST-segment Elevation Myocardial Infarction | Phase 4 | Unknown | 326 | Chonnam National University Hospital · Seoul National University Bundang Hospital · Changwon Samsung Medical Center 외 7곳 | 2014-10 – 2017-12 |
+| [NCT05166538](https://clinicaltrials.gov/study/NCT05166538) | Dual Antiplatelet Therapy in Patients With Clopidogrel Resistance Following Off-Pump Coronary Artery Bypass | Phase 4 | Unknown | 204 | Severance Hospital, Yonsei University Health System | 2022-02-01 – 2023-12 |
+| [NCT02037412](https://clinicaltrials.gov/study/NCT02037412) | Impact of Ticagrelor on the Endothelial Healing Following Drug-eluting Stent Implantation in the Patients With Acute Coronary Syndrome | Phase 4 | Terminated | 148 | Division of Cardiology, Yonsei Cardiovascular Hospital, Yonsei University College of Medicine | 2014-01 – 2016-09-30 |
+| [NCT05210595](https://clinicaltrials.gov/study/NCT05210595) | Optimal Dosage of Ticagrelor in Korean Patients With AMI | Phase 4 | Unknown | 120 | DongA University Hospital | 2022-01-01 – 2023-12-31 |
+| [NCT02026219](https://clinicaltrials.gov/study/NCT02026219) | Comparison of Clopidogrel and Ticagrelor on Microvascular Dysfunction in ST-Segment Elevation Myocardial Infarction | Phase 4 | Completed | 76 | Inha University Hospital | 2013-10 – 2014-12 |
+| [NCT02487732](https://clinicaltrials.gov/study/NCT02487732) | Comparison of Ticagrelor vs. Prasugrel on Inflammation, Arterial Stiffness, Endothelial Function, and Circulating Endothelial Progenitor Cells in Diab… | Phase 4 | Completed | 60 | Korea University Anam Hospital | 2015-07 – 2017-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 40건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ticagrelor-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -166,6 +191,7 @@ CAPTIVA는 ticagrelor 단독 비교 시험이 아니므로, 질환과의 관련�
 | 2026-11-24 | 단일·복합 표기: “전체 20건은 모두 단일제이며 60 mg과 90 mg 필름코팅정입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “이 중 2건은 수출용입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 18건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

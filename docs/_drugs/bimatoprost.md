@@ -59,6 +59,25 @@ TxGNN 모델은 **치아 및/또는 치주 구성 요소를 가진 기형 증후
 
 이 계열의 작용은 치아·치주 구성 요소를 가진 발달 기형과 알려진 기전적 연관성이 없습니다. 이번 점수는 모델 예측일 뿐이며, 이를 뒷받침하는 임상시험이나 문헌이 없습니다. 따라서 현 단계에서 기전상 타당하다고 보기 어렵습니다.
 
+<!-- review:begin kr-lt-20261225-bimatoprost-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Bimatoprost을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01594970](https://clinicaltrials.gov/study/NCT01594970) | A Safety and Efficacy Study of Bimatoprost 0.01% in Primary Open-Angle Glaucoma (POAG) or Ocular Hypertension (OH) | Phase 4 | Completed | 800 | Seoul | 2012-03 – 2013-01 |
+| [NCT02863705](https://clinicaltrials.gov/study/NCT02863705) | Efficacy and Safety of COMBIGAN® in Korean Patients With Primary Open Angle Glaucoma (POAG) and Normal Tension Glaucoma (NTG) | Phase 4 | Completed | 118 | Pusan National University Hospital, Pusan National University School of Medicine · Yeungnam University Hospital, Yeungnam University College of Medicine · Chungnam National University Hospital, Chungnam National University College of Medicine 외 6곳 | 2016-07-05 – 2018-07-25 |
+| [NCT01229423](https://clinicaltrials.gov/study/NCT01229423) | Safety and Efficacy of LATISSE® in the Augmentation of Eyelashes of Korean Subjects | Phase 4 | Completed | 62 | Seoul | 2009-11 – 2010-10 |
+| [NCT02250651](https://clinicaltrials.gov/study/NCT02250651) | Efficacy and Safety of Bimatoprost Sustained-Release (SR) in Patients With Open-Angle Glaucoma or Ocular Hypertension | Phase 3 | Completed | 528 | Seoul National University Hospital · Samsung Medical Center · Asan Medical Center | 2014-12-15 – 2020-07-22 |
+| [NCT03891446](https://clinicaltrials.gov/study/NCT03891446) | Long-term Safety and Efficacy Extension Trial of Bimatoprost SR | Phase 3 | Completed | 455 | Asan Medical Center /ID# 240286 · Samsung Medical Center /ID# 240335 · Duplicate_Seoul National University Hospital /ID# 240262 | 2019-03-27 – 2026-06-19 |
+| [NCT01426113](https://clinicaltrials.gov/study/NCT01426113) | A Study of the Safety and Efficacy of Bimatoprost Ophthalmic Solution in Paediatric Patients With Glaucoma | Phase 3 | Terminated | 6 | Seoul | 2011-09 – 2014-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-bimatoprost-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -117,6 +136,7 @@ TxGNN 모델은 **치아 및/또는 치주 구성 요소를 가진 기형 증후
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

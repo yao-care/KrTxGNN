@@ -91,6 +91,31 @@ TxGNN 모델은 여러 질환 중 **근막통증증후군(Myofascial Pain Syndro
 
 **근막통증증후군**: 직접 관련된 문헌은 구조화된 스트레칭 코호트 연구([35066974](https://pubmed.ncbi.nlm.nih.gov/35066974/))처럼 오피오이드 사용 감소를 다룬 간접 연구 위주입니다. morphine의 효능을 보여주는 근거는 아닙니다.
 
+<!-- review:begin kr-lt-20261225-morphine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Morphine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00783016](https://clinicaltrials.gov/study/NCT00783016) | Effect of Pain Control on the Diagnosis of Acute Appendicitis on the Diagnostic Accuracy of General Surgeon | Phase 4 | Completed | 234 | Seoul National University Bundang Hospital, Emergency room | 2008-10 – 2011-05 |
+| [NCT01543165](https://clinicaltrials.gov/study/NCT01543165) | Efficacy of Nefopam and Morphine in Balanced Analgesia for Acute Ureteric Colic | Phase 4 | Unknown | 111 | Seoul National University Bundang Hospital | 2012-12 – 2013-12 |
+| [NCT00901628](https://clinicaltrials.gov/study/NCT00901628) | Periarticular Multimodal Drug Injections in Total Knee Arthroplasty | Phase 4 | Completed | 101 | Joint Reconstruction Center, Seoul National University Bundang Hospital | 2008-04 – 2009-04 |
+| [NCT02660229](https://clinicaltrials.gov/study/NCT02660229) | An Interventional Study for Patient With Cancer Pain to Evaluate the Efficacy and Safety of OxyNorm® Compared to Morphine Sulfate Through the IV Conti… | Phase 4 | Completed | 66 | Seoul St. Mary's Hospital, The Catholic University of Korea | 2015-11 – 2016-07 |
+| [NCT01234272](https://clinicaltrials.gov/study/NCT01234272) | Comparison of the Analgesic Effect Between Intrathecal Morphine and IV-fentanyl Patient Controlled Analgesia (ITM-IVPCA) and Epidural PCA (PCEA) in Pa… | Phase 4 | Completed | 59 | Severance Hospital | 2010-08 – 2011-06 |
+| [NCT01738100](https://clinicaltrials.gov/study/NCT01738100) | Ticagrelor and Intracoronary Morphine in Patients Undergoing Primary Percutaneous Coronary Intervention | Phase 2 | Unknown | 100 | Samsung Medical Center | 2012-09 – 2016-12 |
+| [NCT05742438](https://clinicaltrials.gov/study/NCT05742438) | Effects of Dexmedetomidine/Lidocaine/Intrathecal Morphine on Cancer Metastasis Biomarker After Colorectal Surgery | N/A | Completed | 114 | Samsung medical center | 2023-04-12 – 2023-08-05 |
+| [NCT06761989](https://clinicaltrials.gov/study/NCT06761989) | Intrathecal Morphine Injection Versus Continuous Wound Infiltration After Pancreaticoduodenectomy | N/A | Recruiting | 104 | Seoul National University Hospital | 2025-01-15 – 2027-01-07 |
+| [NCT05208801](https://clinicaltrials.gov/study/NCT05208801) | Analgesic Effect of Intrathecal Morphine Combined With Low Dose Local Anesthetics on Postoperative Analgesia After Liver Resection | N/A | Completed | 90 | Yonsei University Health System, Severance Hospital | 2018-11-19 – 2020-04-18 |
+| [NCT04824274](https://clinicaltrials.gov/study/NCT04824274) | TAP Block With Intrathecal Fentanyl vs. Intrathecal Morphine in Cesarean Delivery | N/A | Completed | 80 | Jin-Tae Kim | 2021-04-12 – 2022-02-20 |
+| [NCT01997788](https://clinicaltrials.gov/study/NCT01997788) | The Intrathecal Morphine for Nephrectomy | N/A | Completed | 46 | Seoul National University of Hospital | 2013-08 – 2013-10 |
+| [NCT01991275](https://clinicaltrials.gov/study/NCT01991275) | Intrathecal Morphine in Robot-assisted Prostatectomy | N/A | Completed | 30 | Seoul National University of Hospital | 2013-11 – 2014-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 12건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-morphine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -171,6 +196,7 @@ TxGNN 모델은 여러 질환 중 **근막통증증후군(Myofascial Pain Syndro
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
 | 2026-11-24 | 허가 건수와 단일·복합 표기: “전체 18건이 모두 단일제이며 유효 상태입니다.” → 고정된 단일·복합 표기 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

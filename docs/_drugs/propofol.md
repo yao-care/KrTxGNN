@@ -84,6 +84,31 @@ Propofol은 GABA-A 수용체의 양성 알로스테릭 조절제입니다. GABA 
 | [27454834](https://pubmed.ncbi.nlm.nih.gov/27454834/) | 2016 | 리뷰/증례 시리즈 | Expert Rev Neurother | 난치성 편두통에서 subanesthetic 용량 propofol의 약물 프로파일 정리 |
 | [10759925](https://pubmed.ncbi.nlm.nih.gov/10759925/) | 2000 | 관찰 연구 | Headache | 외래 두통센터에서 난치성 편두통에 대한 정맥 propofol의 효과 보고 |
 
+<!-- review:begin kr-lt-20261225-propofol-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Propofol을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06330038](https://clinicaltrials.gov/study/NCT06330038) | Anesthesia and Non-small Cell Lung Cancer Recurrence | Phase 4 | Recruiting | 5384 | Samsung Medical Center | 2024-08-05 – 2028-12-31 |
+| [NCT02475824](https://clinicaltrials.gov/study/NCT02475824) | Midazolam With Meperidine and Dexmedetomidine vs. Midazolam With Meperidine and Propofol for Sedation During ERCP | Phase 4 | Completed | 258 | Dankook University College of Medicine | 2015-05 – 2017-01-30 |
+| [NCT02809378](https://clinicaltrials.gov/study/NCT02809378) | The Effects of Anesthetic Techniques and Palonosetron Administration on the Incidence of PONV | Phase 4 | Completed | 150 | Ajou universiry hospital | 2016-06 – 2017-04-20 |
+| [NCT02504138](https://clinicaltrials.gov/study/NCT02504138) | A Comparison of Propofol Based Total Intravenous Anesthesia and Desflurane Based Balanced Anesthesia on Hepatic Protection During Living-donor Liver T… | Phase 4 | Completed | 136 | Department of Anesthesiology and Pain Medicine, Yonsei University College of Medicine | 2014-06 – 2017-05 |
+| [NCT07983677](https://clinicaltrials.gov/study/NCT07983677) | Adequacy of Laryngeal Electromyography-Based Intraoperative Nerve Monitoring in Thyroid Surgery: A Randomized Noninferiority Trial of Remimazolam vs P… | Phase 4 | Recruiting | 130 | Seoul National University Hospital | 2026-12 – 2028-12 |
+| [NCT02567916](https://clinicaltrials.gov/study/NCT02567916) | A Comparison of Injection Pain of Propofol During Endoscopy : LCT Propofol vs MCT/LCT Propofol | Phase 4 | Completed | 129 | Keimyung University Dongsan Medical Center | 2015-04 – 2017-02 |
+| [NCT07663877](https://clinicaltrials.gov/study/NCT07663877) | Remimazolam-Flumazenil Versus Sevoflurane for Hysteroscopic Day Surgery | Phase 4 | Not Yet Recruiting | 124 | Chung-Ang University Gwangmyeong Hospital | 2026-06 – 2028-06 |
+| [NCT05688345](https://clinicaltrials.gov/study/NCT05688345) | Comparison of Recovery Profiles Among Propofol, Remimazolam, and Dexmedetomidine After Intraoperative Sedation | Phase 4 | Completed | 120 | Asan Medical Center | 2023-02-23 – 2023-08-13 |
+| [NCT06507202](https://clinicaltrials.gov/study/NCT06507202) | Comparison of Remimazolam and Propofol for Recovery of Ambulatory Upper Airway Surgery | Phase 4 | Unknown | 116 | ChungAng University Gwangmyeong Hospital | 2024-01-22 – 2025-03-22 |
+| [NCT01384643](https://clinicaltrials.gov/study/NCT01384643) | Effect of Propofol on Renal Injury in Patients Undergoing Valvular Heart Surgery | Phase 4 | Completed | 112 | Severance Hospital | 2011-05 – 2012-05 |
+| [NCT02197403](https://clinicaltrials.gov/study/NCT02197403) | Paradoxical Excitement Response During Sedation Between Dexmedetomidine and Propofol in Hazardous Alcohol Drinker | Phase 4 | Unknown | 110 | Chonnam National University Hwasun Hospital | 2013-12 – 2019-05-31 |
+| [NCT02738814](https://clinicaltrials.gov/study/NCT02738814) | Propofol for Treatment on Emergence Agitation | Phase 4 | Unknown | 100 | Korea University Medical Center, Anam hospital | 2016-04 – 2016-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 123건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-propofol-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -173,6 +198,7 @@ Propofol은 GABA-A 수용체의 양성 알로스테릭 조절제입니다. GABA 
 |------|------|------|------|
 | 2026-11-24 | 삭제: “전체 19건이 모두 유효한 단일제 허가이며, 일부는 수출용입니다” | 정정 (2026-11-24 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

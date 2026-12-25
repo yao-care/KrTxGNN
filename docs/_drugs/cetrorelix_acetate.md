@@ -61,6 +61,21 @@ TxGNN 모델은 **다모증(hypertrichosis (disease))**에 효과가 있을 수 
 
 다모증과의 연관성은 안드로겐에 의해 유발되는 모발 성장에 한해서만 생각해 볼 수 있습니다. 그러나 다모증은 대개 비안드로겐성이거나 선천성이어서, GnRH 길항제가 작용할 기전상 경로가 분명하지 않습니다. TxGNN 점수는 매우 높지만 이를 지지하는 임상시험이나 문헌이 없으므로, 이 예측은 모델 내 정보 전파 과정에서 생긴 인위적 결과일 가능성이 큽니다.
 
+<!-- review:begin kr-lt-20261225-cetrorelix_acetate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Cetrorelix Acetate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01402336](https://clinicaltrials.gov/study/NCT01402336) | GnRH Antagonist Versus GnRH Agonist in Polycystic Ovary Syndrome During in Vitro Fertilization - Embryo Transfer | Phase 3 | Completed | 43 | Seoul National University Hospital | 2011-06 – 2016-12-31 |
+| [NCT00571870](https://clinicaltrials.gov/study/NCT00571870) | Gonadotropin-releasing Hormone Antagonist on Triggering Day: A Randomized Controlled Study | N/A | Completed | 80 | Seoul National University Bundang Hospital | 2007-11 – 2009-08 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 2건이 확인되었고 그중 2건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-cetrorelix_acetate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -116,6 +131,7 @@ TxGNN 모델은 **다모증(hypertrichosis (disease))**에 효과가 있을 수 
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Cetrotide (cetrorelix acetate) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aca7768e-28a7-4027-b1d8-e66247665f79) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -73,6 +73,24 @@ TxGNN 모델은 **약물 유발 골다공증(drug-induced osteoporosis)**에 효
 
 또한 Selinexor는 다발골수종에서 보통 덱사메타손과 함께 사용되므로, 골 관련 신호가 관찰되더라도 스테로이드 노출에 의해 교란될 수 있습니다. 현재 유일한 근거는 TxGNN 모델(딥러닝)의 높은 예측 점수이며, 이 점수는 모델이 학습한 관련 질환 간의 유사성을 반영할 수 있을 뿐 생물학적 근거가 아니므로 임상적·실험적 근거가 될 수 없습니다.
 
+<!-- review:begin kr-lt-20261225-selinexor-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Selinexor을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06158841](https://clinicaltrials.gov/study/NCT06158841) | Study Assessing Activity of Intravenous (IV) Etentamig Monotherapy Versus Standard Available Therapies in Adult Participants With Relapsed or Refracto… | Phase 3 | Active Not Recruiting | 421 | Seoul National University Hospital /ID# 245491 · Samsung Medical Center /ID# 245492 · The Catholic University of Korea, Seoul St. Marys Hospital /ID# 245493 외 2곳 | 2024-05-19 – 2027-12 |
+| [NCT04562389](https://clinicaltrials.gov/study/NCT04562389) | Study of Selinexor in Combination With Ruxolitinib in Myelofibrosis | Phase 3 | Active Not Recruiting | 353 | Pusan National University Hospital · Seoul National University Bundang Hospital · Chonnam National University Hwasun Hospital 외 5곳 | 2021-03-11 – 2028-03 |
+| [NCT05611931](https://clinicaltrials.gov/study/NCT05611931) | Selinexor in Maintenance Therapy After Systemic Therapy for Participants With p53 Wild-Type, Advanced or Recurrent Endometrial Carcinoma | Phase 3 | Active Not Recruiting | 257 | CHA University/Bundang CHA General Hospital · Seoul National University Hospital · Korea University Anam Hospital | 2023-04-18 – 2028-01 |
+| [NCT05980806](https://clinicaltrials.gov/study/NCT05980806) | A Study of Selinexor Monotherapy in Subjects With JAK Inhibitor-naïve Myelofibrosis and Moderate Thrombocytopenia | Phase 2 | Active Not Recruiting | 60 | Seoul St. Mary's Hospital, The Catholic University of Korea · Seoul National University Hospital · Severance Hospital 외 1곳 | 2024-04-22 – 2028-10 |
+| [NCT06552559](https://clinicaltrials.gov/study/NCT06552559) | Selinexor With ICE Chemotherapy in Secondary Central Nervous System Involving B-cell Non-Hodgkin Lymphoma | Phase 1/2 | Recruiting | 37 | Samsung Cancer Research Institute · Samsung Medical Center | 2024-05-01 – 2028-12-30 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-selinexor-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -148,6 +166,7 @@ TxGNN 모델은 **약물 유발 골다공증(drug-induced osteoporosis)**에 효
 | 2026-12-01 | „허가·시판 중인 단일제“ → 허가 자료상 제품 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | „국내에서는 단일제로 허가되어 있음“ → 국내 허가 자료의 제품은 단일제 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

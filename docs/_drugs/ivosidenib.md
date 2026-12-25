@@ -74,6 +74,26 @@ TxGNN 모델은 첫 번째 예측으로 **구마비 소아마비(bulbar polio)**
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-ivosidenib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ivosidenib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05876754](https://clinicaltrials.gov/study/NCT05876754) | An Early Access Study of Ivosidenib in Patients With a Pretreated Locally Advanced or Metastatic Cholangiocarcinoma | Phase 3 | Active Not Recruiting | 299 | CHA Bundang Medical Center · Asan Medical Center · Samsung Medical Center 외 2곳 | 2023-05-03 – 2027-12-01 |
+| [NCT02989857](https://clinicaltrials.gov/study/NCT02989857) | Study of AG-120 in Previously Treated Advanced Cholangiocarcinoma With IDH1 Mutations (ClarIDHy) | Phase 3 | Completed | 187 | Seoul National University Hospital · Yonsei University Severance Hospital · Asan Medical Center 외 3곳 | 2017-02-20 – 2021-05-17 |
+| [NCT06127407](https://clinicaltrials.gov/study/NCT06127407) | Ivosidenib in Participants With Locally Advanced or Metastatic Conventional Chondrosarcoma Untreated or Previously Treated With 1 or 2 Systemic Treatm… | Phase 3 | Recruiting | 156 | Seoul National University Hospital · Severance Hospital · Asan Medical Center 외 1곳 | 2024-07-09 – 2030-11-26 |
+| [NCT03173248](https://clinicaltrials.gov/study/NCT03173248) | Study of AG-120 (Ivosidenib) vs. Placebo in Combination With Azacitidine in Participants With Previously Untreated Acute Myeloid Leukemia With an IDH1… | Phase 3 | Active Not Recruiting | 146 | National Cancer Center · Ajou University Hospital · Pusan National University Hospital 외 2곳 | 2017-06-26 – 2027-06-30 |
+| [NCT03498521](https://clinicaltrials.gov/study/NCT03498521) | A Phase II Randomized Study Comparing the Efficacy and Safety of Targeted Therapy or Cancer Immunotherapy Versus Platinum-Based Chemotherapy in Patien… | Phase 2 | Completed | 529 | Seoul National University Hospital · Asan Medical Center · Samsung Medical Center 외 1곳 | 2018-07-10 – 2024-11-07 |
+| [NCT06501625](https://clinicaltrials.gov/study/NCT06501625) | Ivosidenib Plus Durvalumab and Gemcitabine/Cisplatin as First-Line Therapy in Participants With Locally Advanced or Metastatic Cholangiocarcinoma With… | Phase 1/2 | Active Not Recruiting | 55 | Cha Bundang Medical Center · Seoul National University Bundang Hospital · Asan Medical Center 외 4곳 | 2024-12-16 – 2027-09-13 |
+| [NCT07006688](https://clinicaltrials.gov/study/NCT07006688) | A Study of an IDH1m Inhibitor in Participants With IDH1-Mutated Malignancies and Hepatic or Renal Impairment | Phase 1 | Recruiting | 30 | Seoul National University Bundang Hospital · Seoul National University Hospital · Severence Hospital, Yonsei University Health Systems 외 1곳 | 2026-01-14 – 2028-08-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 7건이 확인되었고 그중 7건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ivosidenib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -143,6 +163,7 @@ TxGNN 모델은 첫 번째 예측으로 **구마비 소아마비(bulbar polio)**
 |------|------|------|------|
 | 2026-12-01 | „허가되어 시판 중“ → 허가 자료의 제품 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

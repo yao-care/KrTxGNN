@@ -70,6 +70,31 @@ TxGNN 모델은 **악성 고혈압성 신장질환(malignant hypertensive renal 
 |------|-----|------|------|---------|
 | [24368192](https://pubmed.ncbi.nlm.nih.gov/24368192/) | 2014 | 전임상 (다른 약물: avosentan) | Pharmacological Research | 사람 레닌·안지오텐시노겐 유전자를 과발현하는 형질전환 쥐에서, 엔도텔린 길항제 avosentan이 체액 저류를 일으키지 않는 용량에서 고혈압성 신병증을 보호함. valsartan을 직접 평가한 연구는 아님 |
 
+<!-- review:begin kr-lt-20261225-valsartan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Valsartan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00500604](https://clinicaltrials.gov/study/NCT00500604) | Efficacy of Irbesartan/Hydrochlorothiazide Versus Valsartan/Hydrochlorothiazide in Mild to Moderate Hypertension | Phase 4 | Completed | 1617 | Sanofi-Aventis Administrative Office | 2007-07 – 2010-01 |
+| [NCT00153023](https://clinicaltrials.gov/study/NCT00153023) | 1 Year Trial Telmisartan 80 mg Versus Valsartan 160 mg in Hypertensive Type 2 Diabetic Patients With Overt Nephropathy | Phase 4 | Completed | 885 | Keimyung University Dongsan Medical Center · Yonsei University Medical Center | 2003-04 – 2005-12 |
+| [NCT00239538](https://clinicaltrials.gov/study/NCT00239538) | SMOOTH - Blood Pressure Control in Diabetic/Obese Patients | Phase 4 | Completed | 840 | Inje University Pusan Hospital · Yeungnam University Medical Center · Korea University Medical Center | 2003-01 – 2004-12 |
+| [NCT01340326](https://clinicaltrials.gov/study/NCT01340326) | The Impact of Dose of Angiotensin-receptor Blocker Valsartan and Genetic Polymorphism on the Post-MI Ventricular Remodeling | Phase 4 | Completed | 800 | Department of Internal Medicine,Dong-A University College of Medicine | 2007-11 – 2014-12 |
+| [NCT00874601](https://clinicaltrials.gov/study/NCT00874601) | Valsartan Efficacy on Modest Blood Pressure Reduction in Acute Ischemic Stroke | Phase 4 | Unknown | 578 | Hallym University Sacred Heart Hospital | 2008-10 – 2012-07 |
+| [NCT00858299](https://clinicaltrials.gov/study/NCT00858299) | The Change of Urinary Angiotensinogen Excretion After Valsartan Treatment in Patients With Persistent Proteinuria | Phase 4 | Unknown | 500 | Division of Nephrology, Samsung Medical Center | 2009-03 – 2011-12 |
+| [NCT02495324](https://clinicaltrials.gov/study/NCT02495324) | Fimasartan Achieving SBP Target (FAST) Study | Phase 4 | Completed | 369 | The Catholic University of Korea, Seoul St.Mary's Hospital · The Catholic University of Korea, Incheon St.Mary's Hospital · The Catholic University of Korea, St. Paul's Hospital 외 5곳 | 2015-06 – 2017-05 |
+| [NCT01071122](https://clinicaltrials.gov/study/NCT01071122) | FOCUS (Nifedipine GITS's Effect on Central Pressure Assessed by Applanation Tonometry) | Phase 4 | Completed | 365 | Goyang · Goyang-si · Chungchungbuk-do 외 6곳 | 2010-01 – 2012-02 |
+| [NCT00993109](https://clinicaltrials.gov/study/NCT00993109) | Low-dose Nifedipine-Valsartan Combination Compared to Up-titrated Valsartan Monotherapy in Essential Hypertension | Phase 4 | Completed | 360 | Donggu · Bucheon-si · Yangsan 외 3곳 | 2010-02 – 2011-05 |
+| [NCT00589732](https://clinicaltrials.gov/study/NCT00589732) | Valsartan for Suppression of Plaque Volume and Restenosis After Drug-Eluting Stent | Phase 4 | Completed | 220 | Asan Medical Center · Samsung Medical Center · St. Mary's Catholic Medical Center 외 2곳 | 2006-09 – 2009-12 |
+| [NCT02687932](https://clinicaltrials.gov/study/NCT02687932) | Pharmacological Reduction of Functional, Ischemic Mitral REgurgitation | Phase 4 | Completed | 118 | Inha University Hospital · Asan Medical Center · Samsung Medical Center 외 1곳 | 2016-03 – 2018-01-02 |
+| [NCT02973035](https://clinicaltrials.gov/study/NCT02973035) | Amlodipine Versus Valsartan for Improvement of Diastolic Dysfunction Associated With Hypertension | Phase 4 | Completed | 104 | Busan Baik Hospital · Busan University Hospital · Chungnam University Hospital 외 1곳 | 2016-12 – 2020-01-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 40건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-valsartan-1 -->
+
 ## 한국 시판 정보
 
 한국에는 유효한 허가증이 여러 건 있으며(허가 건수와 상태는 빠른 개요 참조), 현재 시판 중입니다. 아래는 주요 허가입니다. 허가 적응증은 각 허가 문서에서 확인하시기 바랍니다.
@@ -157,6 +182,7 @@ TxGNN 모델은 **악성 고혈압성 신장질환(malignant hypertensive renal 
 | 2026-11-24 | 단일·복합 표기: “아래는 단일 성분 제품 중 주요 허가입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “한국에는 유효한 허가증이 20건 있으며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

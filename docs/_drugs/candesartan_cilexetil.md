@@ -61,6 +61,31 @@ TxGNN 모델은 **악성 고혈압성 신질환(malignant hypertensive renal dis
 
 또한 악성 고혈압은 대개 응급 상황으로, 빠르게 작용하는 주사제로 먼저 치료합니다. 경구 ARB는 급성기의 1차 선택이 되기 어렵습니다. 신장 기능이 저하된 환자에서는 ARB가 급성 신손상 위험을 높일 수 있다는 점도 고려해야 합니다.
 
+<!-- review:begin kr-lt-20261225-candesartan_cilexetil-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Candesartan Cilexetil을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00348686](https://clinicaltrials.gov/study/NCT00348686) | Candesartan Effectiveness Study in Pro-B Type Natriuretic Peptides (BNP) | Phase 4 | Completed | 315 | Research Site | 2006-06 – 2008-06 |
+| [NCT00621153](https://clinicaltrials.gov/study/NCT00621153) | Candesartan Effect in Second Stage Arterial Hypertension | Phase 4 | Completed | 214 | Research Site | 2008-02 – 2009-03 |
+| [NCT01162902](https://clinicaltrials.gov/study/NCT01162902) | Comparison of Vascular Remodeling Between Different Antianginal Medication Evaluated by Noninvasive ECG-gated Fundus Photographic Evaluation | Phase 4 | Unknown | 150 | Seoul National University Hospital | 2013-09 – 2015-12 |
+| [NCT00573430](https://clinicaltrials.gov/study/NCT00573430) | ARIA (Atacand Renoprotection In NephropAthy Pt.) | Phase 4 | Completed | 128 | Research Site | 2007-12 – 2009-08 |
+| [NCT03847506](https://clinicaltrials.gov/study/NCT03847506) | Evaluate Efficacy and Safety of Ezetimibe/Rosuvastatin and Candesartan Cilexetil/Amlodipine Besylate Combination Tablets | Phase 4 | Completed | 127 | Bundang Seoul National University Hospital | 2018-07-05 – 2020-12-02 |
+| [NCT01135212](https://clinicaltrials.gov/study/NCT01135212) | The Clinical Study to Evaluate the Efficacy and Safety of Fimasartan in Patients With Mild to Moderate Essential Hypertension | Phase 3 | Completed | 290 | KyungPook National University Hospital | 2010-04 – 2011-05 |
+| [NCT02368652](https://clinicaltrials.gov/study/NCT02368652) | A Study to Evaluate the Efficacy and Safety of Amlodipine Besylate and Candesartan Cilexetil in Essential Hypertension Patient Who Are Not Adequately… | Phase 3 | Completed | 181 | Hallym University Sungsim Hospital · Inje University Busan Baik Hospital · Inje University Haeundae Baik Hospital 외 16곳 | 2014-12 – 2015-11 |
+| [NCT02368665](https://clinicaltrials.gov/study/NCT02368665) | A Study to Evaluate the Efficacy and Safety of Amlodipine Besylate and Candesartan Cilexetil in Essential Hypertension Patient Who Are Not Adequately… | Phase 3 | Completed | 180 | Hallym University Sungsim Hospital · Inje University Busan Baik Hospital · Inje University Haeundae Baik Hospital 외 16곳 | 2014-12 – 2016-11 |
+| [NCT02651870](https://clinicaltrials.gov/study/NCT02651870) | Trial to Evaluate the Efficacy and Safety of a Combination Therapy of Candesartan and Amlodipine Versus Candesartan Monotherapy in Hypertensive Patien… | Phase 3 | Completed | 135 | Severance Hospital | 2015-04-22 – 2016-02-29 |
+| [NCT06646354](https://clinicaltrials.gov/study/NCT06646354) | To Evaluate the Efficacy and Safety of Co-administrated HODO-2224-1 and HODO-2224-2 in Patients With Essential Hypertension and Primary Hypercholester… | Phase 3 | Enrolling By Invitation | 125 | Hanyang University Hospital | 2025-04-22 – 2028-12-31 |
+| [NCT01303783](https://clinicaltrials.gov/study/NCT01303783) | Study of Nifedipine GITS and Candesartan Combination Compared to Monotherapy in Patients With Essential Hypertension | Phase 2 | Completed | 1381 | Daejeon · Wŏnju · Anyang-si 외 5곳 | 2011-04 – 2012-05 |
+| [NCT02206165](https://clinicaltrials.gov/study/NCT02206165) | A Dose Selection Trial of CKD-330 in Patients With Essential Hypertension | Phase 2 | Unknown | 456 | Seoul National University Bundang Hospital | 2014-03 – 2015-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 24건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-candesartan_cilexetil-1 -->
+
 ## 한국 시판 정보
 
 허가 정보는 아래 대표 5건만 나열하며, 전체 목록은 일부만 기록되었을 수 있습니다. 허가 적응증 텍스트는 문서 링크만 제공되어 내용을 확인할 수 없었습니다.
@@ -137,6 +162,7 @@ TxGNN 모델은 **악성 고혈압성 신질환(malignant hypertensive renal dis
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Atacand (candesartan cilexetil) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

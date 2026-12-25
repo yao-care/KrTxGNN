@@ -88,6 +88,27 @@ Olanzapine은 한국에서 허가된 비정형 항정신병 약물입니다(허�
 | [40946318](https://pubmed.ncbi.nlm.nih.gov/40946318/) | 2026 | 체계적 문헌고찰 | Psychother Psychosom | 치료 저항성 불안장애의 약물·정신요법·신경자극 치료 옵션 종합 검토 |
 | [25012437](https://pubmed.ncbi.nlm.nih.gov/25012437/) | 2014 | 코호트 | J Affect Disord | 동반 불안장애(광장공포증 포함)가 양극성 장애 I형 24개월 임상 경과에 미치는 영향 |
 
+<!-- review:begin kr-lt-20261225-olanzapine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Olanzapine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00304616](https://clinicaltrials.gov/study/NCT00304616) | SWitching to Abilify Trial (SWAT) | Phase 4 | Completed | 500 | Asan Medical Center | 2004-10 – 2007-10 |
+| [NCT00485823](https://clinicaltrials.gov/study/NCT00485823) | Assessment of a Weight Management Program for Weight Gain in Patients With Schizophrenia | Phase 4 | Completed | 48 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2002-12 – 2003-09 |
+| [NCT01592201](https://clinicaltrials.gov/study/NCT01592201) | A Comparative Study of Patient Satisfaction Between Continued Administration of Previous Antipsychotics Versus Switched Administration to Paliperidone… | Phase 4 | Terminated | 13 | Busan · Cheonan · Chuncheon 외 6곳 | 2012-07 – 2013-06 |
+| [NCT01129674](https://clinicaltrials.gov/study/NCT01129674) | A Long-Term, Open-Label, Study on Schizophrenia | Phase 2/3 | Terminated | 560 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-06 – 2012-10 |
+| [NCT00510146](https://clinicaltrials.gov/study/NCT00510146) | Olanzapine Treatment of Patients With Bipolar I Disorder | Phase 3 | Completed | 514 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2007-08 – 2010-07 |
+| [NCT03187769](https://clinicaltrials.gov/study/NCT03187769) | Study to Evaluate the Efficacy of ALKS 3831 on Body Weight in Young Adults Who Have Been Recently Diagnosed With Schizophrenia, Schizophreniform, or B… | Phase 3 | Completed | 426 | Alkermes Investigational Site | 2017-06-08 – 2022-01-03 |
+| [NCT00401973](https://clinicaltrials.gov/study/NCT00401973) | Assessment of Safety and Efficacy of Therapy for the Prevention of Weight Gain Associated With Olanzapine | Phase 3 | Completed | 199 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-11 – 2008-09 |
+| [NCT00728195](https://clinicaltrials.gov/study/NCT00728195) | An Efficacy and Safety Study of 3 Fixed Doses of JNJ-37822681 in Participants With Schizophrenia | Phase 2 | Completed | 498 | Gwangju · Gyeongsangnam-Do · Incheon 외 1곳 | 2008-11 – 2010-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-olanzapine-1 -->
+
 ## 한국 시판 정보
 
 허가증 중 주요 5건입니다(허가 건수와 상태는 빠른 개요 참조). 허가 적응증은 허가 문서 링크만 확인되어 본문은 기재하지 못했습니다.
@@ -171,6 +192,7 @@ Olanzapine은 한국에서 허가된 비정형 항정신병 약물입니다(허�
 | 2026-11-24 | 단일·복합 표기: “Olanzapine은 한국에서 단일 성분제로 20건이 허가된 비정형 항정…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “허가증 20건 중 주요 5건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

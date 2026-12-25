@@ -72,6 +72,31 @@ Ifosfamide는 알킬화 계열 항암제로, 한국 허가 자료의 제품은 �
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-ifosfamide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ifosfamide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00954174](https://clinicaltrials.gov/study/NCT00954174) | Paclitaxel and Carboplatin or Ifosfamide in Treating Patients With Newly Diagnosed, Persistent or Recurrent Uterine, Ovarian, Fallopian Tube, or Perit… | Phase 3 | Unknown | 637 | Keimyung University-Dongsan Medical Center · National Cancer Center-Korea · Asan Medical Center 외 3곳 | 2009-08-17 |
+| [NCT06230224](https://clinicaltrials.gov/study/NCT06230224) | A Trial to Learn How Effective and Safe Odronextamab is Compared to Standard of Care for Adult Participants With Previously Treated Aggressive B-cell… | Phase 3 | Active Not Recruiting | 216 | National Cancer Center · St. Vincent Hospital - The Catholic University of Korea · Pusan National University Yangsan Hospital 외 9곳 | 2024-02-15 – 2028-05-29 |
+| [NCT02703272](https://clinicaltrials.gov/study/NCT02703272) | A Safety and Efficacy Study of Ibrutinib in Pediatric and Young Adult Participants With Relapsed or Refractory Mature B-cell Non-Hodgkin Lymphoma | Phase 3 | Terminated | 72 | Seoul | 2016-07-01 – 2021-06-11 |
+| [NCT05590572](https://clinicaltrials.gov/study/NCT05590572) | A Study of Sulfatinib on Relapsed or Refractory Drug Resistant Osteosarcoma | Phase 1/2 | Not Yet Recruiting | 148 | Department of Orthopedic Surgery Chonnam National University | 2023-01 – 2027-12 |
+| [NCT02638428](https://clinicaltrials.gov/study/NCT02638428) | Genomics-Based Target Therapy for Children With Relapsed or Refractory Malignancy | Phase 2 | Unknown | 90 | Samsung Medical Center | 2015-12 – 2023-12 |
+| [NCT04154189](https://clinicaltrials.gov/study/NCT04154189) | A Study to Compare the Efficacy and Safety of Ifosfamide and Etoposide With or Without Lenvatinib in Children, Adolescents and Young Adults With Relap… | Phase 2 | Completed | 81 | National Cancer Center · Asan Medical Center · Samsung Medical Center 외 2곳 | 2020-03-23 – 2023-08-17 |
+| [NCT05533775](https://clinicaltrials.gov/study/NCT05533775) | A Study to Evaluate Glofitamab Monotherapy and Glofitamab + Chemoimmunotherapy in Pediatric and Young Adult Participants With Relapsed/Refractory Matu… | Phase 1/2 | Recruiting | 65 | Seoul National University Hospital- Pediatric Site · Asan Medical Center | 2022-11-16 – 2032-11-30 |
+| [NCT02771743](https://clinicaltrials.gov/study/NCT02771743) | Response-based Treatment of High-risk Neuroblastoma | Phase 2 | Unknown | 54 | Samsung Medical Center | 2015-04 – 2023-03 |
+| [NCT03628131](https://clinicaltrials.gov/study/NCT03628131) | Combination Chemotherapy With Pazopanib in Children and Adolescents With Relapsed/Refractory Solid Tumors | Phase 1/2 | Unknown | 46 | Samsung Medical Center | 2018-10 – 2025-07 |
+| [NCT01784107](https://clinicaltrials.gov/study/NCT01784107) | A Phase Ib/II Trial of Belotecan and Ifosfamide in Patients With Extensive Disease of Small Cell Lung Cancer | Phase 1/2 | Unknown | 45 | Gachon University Gil Medical Center | 2011-07 |
+| [NCT05455918](https://clinicaltrials.gov/study/NCT05455918) | Paclitaxel/Ifosfamide/Cisplatin Chemotherapy for High Risk Pediatric Germ Cell Tumor | Phase 2 | Recruiting | 42 | Yonsei University Health System, Severance Hospital | 2020-07-26 – 2028-06 |
+| [NCT02784015](https://clinicaltrials.gov/study/NCT02784015) | Response Based Treatment for Children With Unresectable Localized Soft Tissue Sarcoma | Phase 2 | Unknown | 41 | Samsung Medical Center | 2016-05 – 2023-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 14건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ifosfamide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -156,6 +181,7 @@ Ifosfamide는 알킬화 계열 항암제로, 한국 허가 자료의 제품은 �
 | 2026-12-01 | „허가 상태는 유효“ → 빠른 개요와 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | „홀록산주로 허가된“ → 허가 자료의 제품 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

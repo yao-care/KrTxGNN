@@ -72,6 +72,31 @@ TxGNN 모델은 **치은 섬유종증(fibromatosis, gingival)**에 효과가 있
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-crizotinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Crizotinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02075840](https://clinicaltrials.gov/study/NCT02075840) | A Study Comparing Alectinib With Crizotinib in Treatment-Naive Anaplastic Lymphoma Kinase-Positive Advanced Non-Small Cell Lung Cancer Participants | Phase 3 | Completed | 303 | National Cancer Center · Seoul National University Bundang Hospital · Seoul National University Hospital 외 3곳 | 2014-08-19 – 2025-04-28 |
+| [NCT03052608](https://clinicaltrials.gov/study/NCT03052608) | A Study Of Lorlatinib Versus Crizotinib In First Line Treatment Of Patients With ALK-Positive NSCLC | Phase 3 | Active Not Recruiting | 296 | The Catholic University of Korea, St. Vincents Hospital · Seoul National University Hospital · Division of Medical Oncology, Severance Hospital, Yonsei University Health System 외 2곳 | 2017-04-27 – 2028-12-31 |
+| [NCT02767804](https://clinicaltrials.gov/study/NCT02767804) | eXalt3: Study Comparing X-396 (Ensartinib) to Crizotinib in ALK Positive Non-Small Cell Lung Cancer (NSCLC) Patients | Phase 3 | Active Not Recruiting | 290 | Seoul National University Hospital · Asan Medical Center | 2016-06 – 2025-12-31 |
+| [NCT02737501](https://clinicaltrials.gov/study/NCT02737501) | ALTA-1L Study: A Study of Brigatinib Versus Crizotinib in Anaplastic Lymphoma Kinase Positive (ALK+) Advanced Non-small Cell Lung Cancer (NSCLC) Parti… | Phase 3 | Completed | 275 | National Cancer Center · Seoul National University Bundang Hospital · Chungbuk National University Hospital 외 5곳 | 2016-05-26 – 2021-01-29 |
+| [NCT06140836](https://clinicaltrials.gov/study/NCT06140836) | A Study of Repotrectinib Versus Crizotinib in Participants With Locally Advanced or Metastatic Tyrosine Kinase Inhibitor (TKI)-naïve ROS1-positive Non… | Phase 3 | Active Not Recruiting | 190 | Local Institution - 0062 · Seoul National University Bundang Hospital · Severance Hospital, Yonsei University Health System 외 2곳 | 2023-12-21 – 2028-01-03 |
+| [NCT02838420](https://clinicaltrials.gov/study/NCT02838420) | A Study to Evaluate and Compare the Efficacy and Safety of Alectinib Versus Crizotinib and to Evaluate the Pharmacokinetics of Alectinib in Asian Part… | Phase 3 | Completed | 187 | Kangbuk Samsung Hospital · Asan Medical Center · Samsung Medical Center | 2016-08-03 – 2026-05-11 |
+| [NCT03194893](https://clinicaltrials.gov/study/NCT03194893) | A Rollover Study of Alectinib in Patients With Anaplastic Lymphoma Kinase (ALK)-Positive or Rearranged During Transfection (RET)-Positive Cancer | Phase 3 | Completed | 50 | Seoul National University Hospital · Samsung Medical Center | 2017-07-05 – 2025-09-18 |
+| [NCT01970865](https://clinicaltrials.gov/study/NCT01970865) | A Study Of PF-06463922 An ALK/ROS1 Inhibitor In Patients With Advanced Non Small Cell Lung Cancer With Specific Molecular Alterations | Phase 1/2 | Completed | 364 | Seoul National University Hospital / Department of Internal Medicine | 2014-01-08 – 2023-05-24 |
+| [NCT01712217](https://clinicaltrials.gov/study/NCT01712217) | A Study of AT13387 in Patients With Non-Small Cell Lung Cancer (NSCLC) Alone and in Combination With Crizotinib | Phase 1/2 | Completed | 220 | Chungbuk National University Hospital · The Catholic University of Korea, St. Vincent's Hospital · Chonnam National University Hwasun Hospital 외 5곳 | 2012-10 – 2017-05-16 |
+| [NCT01945021](https://clinicaltrials.gov/study/NCT01945021) | Phase II Safety and Efficacy Study of Crizotinib in East Asian Patients With ROS1 Positive, ALK Negative Advanced NSCLC | Phase 2 | Completed | 129 | Asan Medical Center · Samsung Medical Center · Seoul National University Hospital 외 1곳 | 2013-09-30 – 2020-01-22 |
+| [NCT02638428](https://clinicaltrials.gov/study/NCT02638428) | Genomics-Based Target Therapy for Children With Relapsed or Refractory Malignancy | Phase 2 | Unknown | 90 | Samsung Medical Center | 2015-12 – 2023-12 |
+| [NCT02584634](https://clinicaltrials.gov/study/NCT02584634) | Study to Evaluate Safety, Efficacy, Pharmacokinetics And Pharmacodynamics Of Avelumab In Combination With Either Crizotinib Or PF-06463922 In Patients… | Phase 1/2 | Terminated | 43 | National Cancer Center · Asan Medical Center · Samsung Medical Center | 2015-12-18 – 2022-07-13 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 15건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-crizotinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -151,6 +176,7 @@ TxGNN 모델은 **치은 섬유종증(fibromatosis, gingival)**에 효과가 있
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
 | 2026-11-24 | 단일·복합 표기: “두 제품 모두 한국화이자제약(주)이 제조·판매하는 단일제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

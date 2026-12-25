@@ -71,6 +71,28 @@ TxGNN 모델은 **면역 파괴에 의한 혈소판감소증(thrombocytopenia du
 |------|-----|------|------|---------|
 | [28648630](https://pubmed.ncbi.nlm.nih.gov/28648630/) | 2018 | 증례 보고 | Blood Cells Mol Dis | 스테로이드 불응성 호산구증가성 면역 이상이 mepolizumab 투여 후 해소되고 혼합형 혈栓성 미세혈관병증도 호전됨 (병용 치료로 단독 효과 판단 불가) |
 
+<!-- review:begin kr-lt-20261225-mepolizumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Mepolizumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04133909](https://clinicaltrials.gov/study/NCT04133909) | Mepolizumab as Add-on Treatment IN Participants With COPD Characterized by Frequent Exacerbations and Eosinophil Level | Phase 3 | Completed | 806 | GSK Investigational Site | 2019-10-30 – 2024-08-08 |
+| [NCT02105961](https://clinicaltrials.gov/study/NCT02105961) | Efficacy and Safety of Mepolizumab as an Add-on Treatment in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 674 | GSK Investigational Site | 2014-04-24 – 2017-01-16 |
+| [NCT01842607](https://clinicaltrials.gov/study/NCT01842607) | A Study to Determine Long-term Safety of Mepolizumab in Asthmatic Subjects | Phase 3 | Completed | 651 | GSK Investigational Site | 2013-05-27 – 2015-03-13 |
+| [NCT01691521](https://clinicaltrials.gov/study/NCT01691521) | Efficacy and Safety Study of Mepolizumab Adjunctive Therapy in Subjects With Severe Uncontrolled Refractory Asthma | Phase 3 | Completed | 580 | GSK Investigational Site | 2012-10-08 – 2014-01-18 |
+| [NCT01691859](https://clinicaltrials.gov/study/NCT01691859) | MEA112997 Open-label Long Term Extension Safety Study of Mepolizumab in Asthmatic Subjects | Phase 3 | Completed | 347 | GSK Investigational Site | 2012-09-28 – 2017-05-31 |
+| [NCT02135692](https://clinicaltrials.gov/study/NCT02135692) | A Phase 3a, Repeat Dose, Open-label, Long-term Safety Study of Mepolizumab in Asthmatic Subjects | Phase 3 | Completed | 339 | GSK Investigational Site | 2014-05-29 – 2017-10-05 |
+| [NCT02555371](https://clinicaltrials.gov/study/NCT02555371) | Cessation Versus Continuation of Long-term Mepolizumab in Severe Eosinophilic Asthma Patients | Phase 3 | Completed | 306 | GSK Investigational Site | 2016-01-07 – 2019-07-24 |
+| [NCT05263934](https://clinicaltrials.gov/study/NCT05263934) | Efficacy and Safety of Depemokimab Compared With Mepolizumab in Adults With Relapsing or Refractory Eosinophilic Granulomatosis With Polyangiitis (EGP… | Phase 3 | Completed | 163 | GSK Investigational Site | 2022-07-14 – 2026-10-27 |
+| [NCT01000506](https://clinicaltrials.gov/study/NCT01000506) | Dose Ranging Efficacy And Safety With Mepolizumab in Severe Asthma | Phase 2 | Completed | 621 | GSK Investigational Site | 2009-11-01 – 2012-03-23 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 9건이 확인되었고 그중 9건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-mepolizumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -125,6 +147,7 @@ TxGNN 모델은 **면역 파괴에 의한 혈소판감소증(thrombocytopenia du
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Nucala (mepolizumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fefb887c-e4ac-431e-8893-e9d1a5a63fea) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

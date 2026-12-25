@@ -62,6 +62,24 @@ Ambras 증후군은 TRPS1 조절에 영향을 주는 염색체 재배열과 관�
 
 같은 모델이 예측한 다른 후보(다모증 일반, 치아·치주 구성요소를 동반한 기형 증후군, Dandy-Walker 기형 주요 증후군, 선천성 모간 이상)도 모두 근거가 없는 상태입니다. 이 중 다모증 일반은 알파-아드레날린 및 혈관 작용 약물이 모발 성장에 간접적으로 영향을 줄 수 있다는 가설이 있으나, Naftopidil에 특이적인 기전은 확인되지 않았습니다.
 
+<!-- review:begin kr-lt-20261225-naftopidil-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Naftopidil을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01922375](https://clinicaltrials.gov/study/NCT01922375) | Clinical Trial to Evaluate the Efficacy and Safety of Naftopidil in Male Patients With Lower Urinary Tract Symptoms Associated With Benign Prostatic H… | Phase 4 | Completed | 411 | Chonnam national university hospital | 2011-12 – 2012-09 |
+| [NCT02011737](https://clinicaltrials.gov/study/NCT02011737) | Naftopidil 75mg for Improving Clearance of Urinary Stones | Phase 4 | Unknown | 130 | Samsung Medical Center | 2014-02 – 2015-04 |
+| [NCT01952314](https://clinicaltrials.gov/study/NCT01952314) | Medical Expulsive Therapy for Ureter Stone Using Naftopidil | Phase 3 | Completed | 150 | Donguk University Ilsan Hospital · Seoul National University Bundang Hospital · Kangwon National University Hospital 외 3곳 | 2014-05 – 2015-08 |
+| [NCT01959074](https://clinicaltrials.gov/study/NCT01959074) | The Effect of Naftopidil for the Double-J Stent Discomfort | Phase 3 | Completed | 100 | Seoul National University Bundang Hospital · Kangwon National University Hospital · Donguk University Ilsan Hospital 외 3곳 | 2014-05 – 2015-06 |
+| [NCT00967772](https://clinicaltrials.gov/study/NCT00967772) | The Safety/Tolerability and Pharmacokinetics (PKs) of Naftopidil in Korean Healthy Male Volunteers | Phase 1 | Completed | 16 | Clinical Trial center, Clinical Research institute, Seoul National University Hospital | 2009-09 – 2010-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-naftopidil-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 본문은 이번 데이터에 포함되어 있지 않아 표에서는 제외했습니다. 주요 허가 5건은 다음과 같습니다.
@@ -137,6 +155,7 @@ Ambras 증후군은 TRPS1 조절에 영향을 주는 염색체 재배열과 관�
 | 2026-11-05 | 삭제: “이 외에 75mg 제품을 중심으로 총 18건의 유효한 단일제 허가가 있으며, 취소된 허가는 없습니다. 이 중 2건은 수출용입니다” | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL142635 (naftopidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142635) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 18건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

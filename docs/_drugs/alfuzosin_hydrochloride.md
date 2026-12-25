@@ -71,6 +71,23 @@ TxGNN 모델은 **암브라스형 범발성 선천성 다모증(Ambras type hype
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-alfuzosin_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Alfuzosin Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00542165](https://clinicaltrials.gov/study/NCT00542165) | Multicenter Prospective Study on the Changes of Sexual Function Following Treatment With Alfuzosin (Xatral XL®) in Patients With Benign Prostate Hyper… | Phase 4 | Completed | 166 | Sanofi-Aventis | 2004-03 – 2004-12 |
+| [NCT00836823](https://clinicaltrials.gov/study/NCT00836823) | Evaluation of Symptom-specific Goal Achievement | Phase 4 | Completed | 130 | Asan Medical Center, Ulsan College of Medicine · Samsung Medical Center | 2005-12 – 2008-08 |
+| [NCT00427882](https://clinicaltrials.gov/study/NCT00427882) | Male Sexual Health Questionnaire (MSHQ) - Sexual Function Study | Phase 4 | Completed | 125 | Handok | 2006-09 – 2007-05 |
+| [NCT00679315](https://clinicaltrials.gov/study/NCT00679315) | Efficacy and Safety of Alfuzosin for the Treatment of Voiding Dysfunction in Female | Phase 2 | Completed | 190 | Samsung Medical Center · Chungnam National University Hospital · Holy Family Hospital, The Catholic University of Korea 외 6곳 | 2008-06 – 2009-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-alfuzosin_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -148,6 +165,7 @@ TxGNN 점수는 매우 높지만, 이 질환을 직접 연구한 임상시험이
 | 2026-11-05 | 삭제: “현재 한국 내 허가된 제품이 없습니다” | 보고서가 다시 생성되어 이 문장이 없음(2026-11-16: 2026년 11월 16일 보고서가 새 예측(DrugBank ID로 찾은 TxGNN 예측)으로 다시 생성되어 이 문장이 더 이상 없음; 원래: 정정) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-24 | 단일·복합 표기: “- 허가증 총 19건(모두 단일 성분 제제): 유효 16건, 취소 3건” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 16건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -85,6 +85,31 @@ HCV는 NS5B 중합효소로 복제하는 RNA 바이러스입니다. Entecavir는
 | [32173307](https://pubmed.ncbi.nlm.nih.gov/32173307/) | 2020 | 문헌 개관 | Clin Res Hepatol Gastroenterol | 소아 B형·C형 간염의 현재와 향후 관리를 다룸 |
 | [18221137](https://pubmed.ncbi.nlm.nih.gov/18221137/) | 2006 | Review | Recent Pat Anti-Infect Drug Discov | 만성 B형 간염에서 페그인터페론과 다른 항바이러스제를 비교 |
 
+<!-- review:begin kr-lt-20261225-entecavir-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Entecavir을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00823550](https://clinicaltrials.gov/study/NCT00823550) | Antiviral Therapy in Hepatitis B Virus (HBV)-Related Advanced Liver Disease Patients | Phase 4 | Unknown | 462 | Severance Hospital | 2009-01 – 2015-07 |
+| [NCT00531167](https://clinicaltrials.gov/study/NCT00531167) | Adding Adefovir Dipivoxil Versus Switching to Entecavir in Patients With Lamivudine-resistant Chronic Hepatitis B | Phase 4 | Completed | 219 | Korea University Ansan Hospital · Korea University Anam Hospital | 2007-04 – 2012-10 |
+| [NCT01456312](https://clinicaltrials.gov/study/NCT01456312) | HBsAg Related Response Guided Therapy | Phase 4 | Unknown | 200 | Shinchon Severance Hospital | 2012-09 – 2016-08 |
+| [NCT02523547](https://clinicaltrials.gov/study/NCT02523547) | Study to Evaluate the Non-inferiority of Cavir in HBeAg(+)Chronic Hepatitis B Patients Treated With Baraclude | Phase 4 | Unknown | 134 | 15 Sites | 2015-01 – 2017-02 |
+| [NCT00393484](https://clinicaltrials.gov/study/NCT00393484) | A Study in Korea of Entecavir Versus Lamivudine in Adults With Chronic Hepatitis B Infection | Phase 4 | Completed | 122 | Local Institution | 2007-02 – 2013-09 |
+| [NCT02097004](https://clinicaltrials.gov/study/NCT02097004) | Study of Therapeutic Vaccination With Intensified Schedule Plus Pegasys Dual Therapy on Chronic Hepatitis B Infection | Phase 4 | Completed | 111 | Seoul National University | 2014-04 – 2018-03-13 |
+| [NCT01588912](https://clinicaltrials.gov/study/NCT01588912) | Efficacy of Telbivudine With or Without add-on Tenofovir According to Roadmap Strategy Compare With Entecavir | Phase 4 | Unknown | 104 | Byung Chul Yoon · Eun Uk Jung · Hyun Young Woo 외 7곳 | 2012-04 – 2014-12 |
+| [NCT01639066](https://clinicaltrials.gov/study/NCT01639066) | Tenofovir Plus Entecavir vs. Tenofovir in Adefovir-Resistant Chronic Hepatitis B | Phase 4 | Completed | 102 | Asan Medical Center | 2012-09-25 – 2017-09-22 |
+| [NCT01023217](https://clinicaltrials.gov/study/NCT01023217) | Entecavir Plus Adefovir in Lamivudine-Resistant Chronic Hepatitis B Patients Who Fail Lamivudine Plus Adefovir | Phase 4 | Completed | 90 | Asan Medical Center | 2009-11 – 2012-09 |
+| [NCT02482272](https://clinicaltrials.gov/study/NCT02482272) | Compare Continuing Lamivudine Plus Adefovir or Adefovir Versus Switching to Entecavir Plus Adefovir in Patients With LAM-resistant Chronic Hepatitis B | Phase 4 | Unknown | 90 | Asan Medical Center | 2015-05 – 2017-05 |
+| [NCT01639092](https://clinicaltrials.gov/study/NCT01639092) | Tenofovir vs. Tenofovir Plus Entecavir in Entecavir-Resistant Chronic Hepatitis B | Phase 4 | Completed | 88 | Asan Medical Center | 2012-09-28 – 2018-03-29 |
+| [NCT01266005](https://clinicaltrials.gov/study/NCT01266005) | A Study to Compare and Evaluate Intrahepatic cccDNA Reduction After Administrating Clevudine or Entecavir in the Chronic HBV Patients | Phase 4 | Terminated | 75 | 9 Sites | 2009-08 – 2014-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 40건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-entecavir-1 -->
+
 ## 한국 시판 정보
 
 한국의 entecavir 허가증 건수와 상태는 빠른 개요와 아래 표에 있습니다. 허가 적응증은 각 허가증 원문 링크에서 확인할 수 있습니다. 아래는 주요 5건입니다.
@@ -165,6 +190,7 @@ HCV는 NS5B 중합효소로 복제하는 RNA 바이러스입니다. Entecavir는
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
 | 2026-11-24 | 단일·복합 표기: “한국에는 entecavir 단일제 허가증이 **20건**(유효 20건, …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

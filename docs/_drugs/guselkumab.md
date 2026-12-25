@@ -59,6 +59,31 @@ TxGNN 모델은 **약물 유발 골다공증(drug-induced osteoporosis)**에 효
 
 그러나 글루코코르티코이드 등 약물로 인한 골소실에 guselkumab이 효과가 있다는 직접 근거는 제공된 데이터에 없습니다. 이 예측은 현 단계에서 모델 점수에만 의존합니다.
 
+<!-- review:begin kr-lt-20261225-guselkumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Guselkumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03466411](https://clinicaltrials.gov/study/NCT03466411) | A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2/3 | Active Not Recruiting | 1409 | Korea University Ansan Hospital · Inje University Haeundae Paik Hospital · Dong-A University Hospital 외 15곳 | 2018-04-13 – 2028-01-28 |
+| [NCT04033445](https://clinicaltrials.gov/study/NCT04033445) | A Study of Guselkumab in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 2/3 | Active Not Recruiting | 1064 | Inje University Haeundae Paik Hospital · Yeungnam University Hospital · Korea University Ansan Hospital 외 10곳 | 2019-09-26 – 2027-07-16 |
+| [NCT04882098](https://clinicaltrials.gov/study/NCT04882098) | A Study of Guselkumab in Participants With Active Psoriatic Arthritis | Phase 3 | Active Not Recruiting | 1054 | Soonchunhyang University Cheonan Hospital · Chonnam National University Hospital · Hanyang University Hospital 외 4곳 | 2021-06-17 – 2027-10-06 |
+| [NCT02207244](https://clinicaltrials.gov/study/NCT02207244) | A Study of Guselkumab in the Treatment of Participants With Moderate to Severe Plaque-Type Psoriasis With Randomized Withdrawal and Retreatment | Phase 3 | Completed | 992 | Busan · Daejeon · Gwangju 외 4곳 | 2014-11-03 – 2020-07-01 |
+| [NCT02203032](https://clinicaltrials.gov/study/NCT02203032) | A Study of Guselkumab in Participants With Moderate to Severe Plaque-type Psoriasis and an Inadequate Response to Ustekinumab | Phase 3 | Completed | 872 | Anyang · Incheon · Seoul | 2014-10-07 – 2016-05-24 |
+| [NCT02207231](https://clinicaltrials.gov/study/NCT02207231) | A Study of Guselkumab in the Treatment of Participants With Moderate to Severe Plaque-Type Psoriasis | Phase 3 | Completed | 837 | Bundang · Busan · Daejeon 외 2곳 | 2014-11-26 – 2020-06-17 |
+| [NCT07577856](https://clinicaltrials.gov/study/NCT07577856) | A Study of JNJ-78934804 in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Recruiting | 644 | Korea University Ansan Hospital · Inje University Haeundae Paik Hospital · The Catholic University of Korea Daejeon St Mary's Hospital 외 4곳 | 2026-05-23 – 2030-10-16 |
+| [NCT07577843](https://clinicaltrials.gov/study/NCT07577843) | A Study of JNJ-78934804 in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Recruiting | 460 | Inje University Haeundae Paik Hospital · The Catholic University of Korea Daejeon St Mary's Hospital · Samsung Medical Center 외 3곳 | 2026-05-22 – 2030-07-12 |
+| [NCT05528510](https://clinicaltrials.gov/study/NCT05528510) | A Study of Guselkumab Therapy in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Active Not Recruiting | 418 | Inje University Haeundae Paik Hospital · Yeungnam University Hospital · National Cancer Center 외 8곳 | 2022-09-13 – 2028-10-06 |
+| [NCT03162796](https://clinicaltrials.gov/study/NCT03162796) | A Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Participants With Active Psoriatic Arthritis Including Those P… | Phase 3 | Completed | 383 | Seoul National University Bundang Hospital · Hanyang University Hospital for rheumatic Diseases · The Catholic University of Korea Seoul St. Mary's Hospital 외 2곳 | 2017-08-24 – 2019-11-18 |
+| [NCT05197049](https://clinicaltrials.gov/study/NCT05197049) | A Study of Guselkumab Subcutaneous Therapy in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Active Not Recruiting | 350 | Kyungpook National University Chilgok Hospital · Inje University Haeundae Paik Hospital · Kosin University Gospel Hospital 외 15곳 | 2022-01-19 – 2028-03-27 |
+| [NCT05347095](https://clinicaltrials.gov/study/NCT05347095) | A Study of Guselkumab in Participants With Fistulizing, Perianal Crohn's Disease | Phase 3 | Active Not Recruiting | 288 | Inje University Haeundae Paik Hospital · Yeungnam University Hospital · Seoul National University Bundang Hospital 외 2곳 | 2022-09-27 – 2027-03-25 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 16건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-guselkumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -121,6 +146,7 @@ TxGNN 모델은 **약물 유발 골다공증(drug-induced osteoporosis)**에 효
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Tremfya (guselkumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6dc9ae-1c4c-42d9-87aa-c315ecc51b56) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

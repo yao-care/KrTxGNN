@@ -90,6 +90,31 @@ Irinotecan은 SN-38의 전구약물입니다. SN-38은 토포이소머라제 I�
 | [28503956](https://pubmed.ncbi.nlm.nih.gov/28503956/) | 2017 | 종설 | Expert Opin Biol Ther | sacituzumab govitecan 항체-약물 접합체 개관 |
 | [26101915](https://pubmed.ncbi.nlm.nih.gov/26101915/) | 2015 | 전임상 | Oncotarget | Trop-2 표적 SN-38 접합체의 시험관·생체 내 효능 |
 
+<!-- review:begin kr-lt-20261225-irinotecan_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Irinotecan Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01271582](https://clinicaltrials.gov/study/NCT01271582) | Investigation of Association Between UGT1A1 Polymorphisms and Irinotecan Toxicity in Korean Patients | Phase 4 | Unknown | 1500 | Samsung Medical Center · Hwasun Hospital · Korea Cancer Center Hospital 외 2곳 | 2009-01 – 2019-12 |
+| [NCT05203172](https://clinicaltrials.gov/study/NCT05203172) | The FLOTILLA Study: Providing Continued Access to The Study Medicines Encorafenib and Binimetinib for Participants in Prior Clinical Trials | Phase 4 | Recruiting | 210 | Seoul National University Hospital · Severance Hospital, Yonsei University Health System · Samsung Medical Center | 2022-07-05 – 2032-06-30 |
+| [NCT02753127](https://clinicaltrials.gov/study/NCT02753127) | A Study of Napabucasin (BBI-608) in Combination With FOLFIRI in Adult Patients With Previously Treated Metastatic Colorectal Cancer | Phase 3 | Completed | 1253 | Yeungnam University Medical Center · National Cancer Centre · Ajou University Hospital 외 5곳 | 2016-06 – 2021-05-12 |
+| [NCT00561470](https://clinicaltrials.gov/study/NCT00561470) | Aflibercept Versus Placebo in Combination With Irinotecan and 5-FU in the Treatment of Patients With Metastatic Colorectal Cancer After Failure of an… | Phase 3 | Completed | 1226 | Sanofi-Aventis Investigational Site Number 410001 · Sanofi-Aventis Investigational Site Number 410003 · Sanofi-Aventis Investigational Site Number 410005 외 2곳 | 2007-11 – 2012-06 |
+| [NCT00154102](https://clinicaltrials.gov/study/NCT00154102) | Cetuximab Combined With Irinotecan in First-line Therapy for Metastatic Colorectal Cancer (CRYSTAL) | Phase 3 | Completed | 1221 | Research Site | 2004-05 – 2011-03 |
+| [NCT01183780](https://clinicaltrials.gov/study/NCT01183780) | A Study in Second Line Metastatic Colorectal Cancer | Phase 3 | Completed | 1072 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12-02 – 2016-06-20 |
+| [NCT06662786](https://clinicaltrials.gov/study/NCT06662786) | A Study of Amivantamab and mFOLFOX6 or FOLFIRI Versus Cetuximab and mFOLFOX6 or FOLFIRI as First-line Treatment in Participants With KRAS/NRAS and BRA… | Phase 3 | Recruiting | 1000 | Kyungpook National University Chilgok Hospital · Seoul National University Hospital · Severance Hospital Yonsei University Health System 외 3곳 | 2024-10-18 – 2032-01-20 |
+| [NCT07490301](https://clinicaltrials.gov/study/NCT07490301) | A Study to Assess Intravenous (IV) Telisotuzumab Adizutecan in Combination With Fluorouracil, Folinic Acid, and Oxaliplatin (FOLFOX) Compared to Stand… | Phase 2/3 | Recruiting | 900 | Seoul National University Hospital /ID# 280191 | 2026-04-30 – 2031-06 |
+| [NCT04607421](https://clinicaltrials.gov/study/NCT04607421) | A Study of Encorafenib Plus Cetuximab With or Without Chemotherapy in People With Previously Untreated Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 841 | National Cancer Center · Dong-A University Hospital · Kyungpook National University Chilgok Hospital 외 6곳 | 2020-12-21 – 2027-07-29 |
+| [NCT04083235](https://clinicaltrials.gov/study/NCT04083235) | A Study to Assess the Effectiveness and Safety of Irinotecan Liposome Injection, 5-fluorouracil/Leucovorin Plus Oxaliplatin in Patients Not Previously… | Phase 3 | Completed | 770 | Inje University Haeundae Paik Hospital · National Cancer Center · CHA Bundang Medical Center 외 3곳 | 2020-02-11 – 2025-02-18 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT05153239](https://clinicaltrials.gov/study/NCT05153239) | Clinical Trial of Lurbinectedin as Single-agent or in Combination With Irinotecan Versus Topotecan or Irinotecan in Patients With Relapsed Small-cell… | Phase 3 | Completed | 705 | Chungbuk National University Hospital · CHA Bundang Medical Center, CHA University · The Catholic University of Korea, St.Vincents Hospital 외 6곳 | 2022-07-22 – 2026-04-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 100건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-irinotecan_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -165,6 +190,7 @@ Irinotecan은 SN-38의 전구약물입니다. SN-38은 토포이소머라제 I�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 9건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

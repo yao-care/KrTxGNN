@@ -77,6 +77,30 @@ Methylprednisolone은 글루코코르티코이드 계열의 항염증 약물로,
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-methylprednisolone-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Methylprednisolone을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03794492](https://clinicaltrials.gov/study/NCT03794492) | Impact of Lymphocyte Anti-metabolite Immunosuppressions on Donor-Specific Anti-HLA Antibody and Kidney Graft Outcome | Phase 4 | Completed | 169 | Ajou University Hospital | 2018-03-31 – 2023-04-27 |
+| [NCT01941589](https://clinicaltrials.gov/study/NCT01941589) | Corticosteroids+5-aminosalicylic Acid Compared to Corticosteroids in the Treatment of Moderate-severe Ulcerative Colitis | Phase 4 | Completed | 149 | nstitute of Gastroenterology and Department of Internal Medicine, Yonsei University College of Medicine | 2013-09 – 2021-04 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | National Cancer Center- Center for Hemotologic malignancy ( Site 3806) · Pusan National University Hospital ( Site 3804) · Chungnam National University Hospital ( Site 3801) 외 4곳 | 2025-01-27 – 2032-03-29 |
+| [NCT03139604](https://clinicaltrials.gov/study/NCT03139604) | GRAVITAS-301: A Study of Itacitinib or Placebo in Combination With Corticosteroids for Treatment of Acute Graft-Versus-Host Disease | Phase 3 | Completed | 439 | Seoul National University Hospital | 2017-07-19 – 2020-07-13 |
+| [NCT04270409](https://clinicaltrials.gov/study/NCT04270409) | Isatuximab in Combination With Lenalidomide and Dexamethasone in High-risk Smoldering Multiple Myeloma | Phase 3 | Active Not Recruiting | 337 | Investigational Site Number :4100004 · Investigational Site Number :4100003 · Investigational Site Number :4100001 외 1곳 | 2020-06-16 – 2033-10-21 |
+| [NCT01974024](https://clinicaltrials.gov/study/NCT01974024) | Dexamethasone-induced Hiccup in Chemotherapy Patients Treated by Methylprednisolone Rotation | Phase 3 | Completed | 65 | Gyeongsang National University Hospital · Chungang University Hospital | 2013-10-01 – 2016-07-31 |
+| [NCT02098330](https://clinicaltrials.gov/study/NCT02098330) | The Efficacy of Steroid Therapy in Vestibular Neuritis | Phase 3 | Completed | 40 | Asan Medical Center | 2014-03 – 2015-06 |
+| [NCT00290602](https://clinicaltrials.gov/study/NCT00290602) | Early Low Dose Steroid Therapy of Acute Respiratory Distress Syndrome | Phase 2 | Completed | 40 | National Cancer Center | 2004-02 – 2006-12 |
+| [NCT02664493](https://clinicaltrials.gov/study/NCT02664493) | The Effect of Steroid Pulse Therapy for the Reduction of Acute Rejection Episode in Subclinical Borderline Changes | N/A | Unknown | 154 | Samsung medical center | 2016-02 – 2020-07 |
+| [NCT00521430](https://clinicaltrials.gov/study/NCT00521430) | Donor Stem Cell Transplant After Conditioning Therapy in Treating Patients With Hematologic Cancer, Recurrent or Metastatic Solid Tumor, or Other Dise… | N/A | Completed | 30 | Asan Medical Center - University of Ulsan College of Medicine | 2004-04 – 2008-09 |
+| [NCT01277731](https://clinicaltrials.gov/study/NCT01277731) | Methylprednisolone Replacement for Dexamethasone-induced Hiccup | N/A | Withdrawn | 0 | Gyeongsang University Hospital | 2010-07 – 2011-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 11건이 확인되었고 그중 11건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-methylprednisolone-1 -->
+
 ## 한국 시판 정보
 
 확인된 허가증 건수와 상태는 빠른 개요와 아래 표에 있습니다. 아래는 그중 주요 5건입니다.
@@ -158,6 +182,7 @@ Methylprednisolone은 글루코코르티코이드 계열의 항염증 약물로,
 | 2026-11-24 | 단일·복합 표기: “확인된 허가증은 모두 단일 성분 제제이며 유효 상태입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | 제형: 주로 정제, 수출용 주사제도 있음 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

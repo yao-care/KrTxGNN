@@ -75,6 +75,30 @@ TxGNN 모델은 **비강 질환(nasal cavity disease)**에 효과가 있을 수 
 | [37184554](https://pubmed.ncbi.nlm.nih.gov/37184554/) | 2023 | 관찰·진단 연구 | Vestnik otorinolaringologii | 수술 및 국소 항생제 치료 후 만성 비강 질환의 내시경 소견 평가. Phenylephrine 효능 평가는 아님 |
 | [7378007](https://pubmed.ncbi.nlm.nih.gov/7378007/) | 1980 | Case report | Arch Ophthalmol | 누낭비강문합술 전 비강 내 코카인 투여 후 독성 사례. 한 환자는 phenylephrine에도 추가 반응을 보임 |
 
+<!-- review:begin kr-lt-20261225-phenylephrine_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Phenylephrine Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02802683](https://clinicaltrials.gov/study/NCT02802683) | Hemodynamic Impact of Hyperbaric Versus Isobaric for Spinal Anesthesia During Cesarean Delivery | Phase 4 | Completed | 72 | Seoul National University Hospital | 2015-09 – 2016-06 |
+| [NCT02969239](https://clinicaltrials.gov/study/NCT02969239) | Norepinephrine and Phenylephrine for Maternal Cardiac Output During Spinal Anesthesia for Elective Cesarean Delivery | Phase 4 | Unknown | 50 | Jeju National University Hospital | 2016-01 – 2017-07 |
+| [NCT06677970](https://clinicaltrials.gov/study/NCT06677970) | Outcome in Patients Treated With Endovascular Thrombectomy - optIMAL Blood Pressure Control 2 (OPTIMAL-BP 2) | Phase 3 | Recruiting | 176 | Department of Neurology, Yonsei University College of Medicine | 2024-10-01 – 2029-12-03 |
+| [NCT01600235](https://clinicaltrials.gov/study/NCT01600235) | Safety and Efficacy of Therapeutic INduced HYPERTENSION in Acute Non-cardioembolic Ischemic Stroke (SETIN-HYPERTENSION) | Phase 3 | Unknown | 170 | Samsung Medical Center, Sungkyunkwan University School of Medicine | 2012-06 – 2017-12 |
+| [NCT06770426](https://clinicaltrials.gov/study/NCT06770426) | CompARing Between CO2 Phenylephrine and Phenylephrine Only Treatment in Patients With proGrEssing Cerebral infarctioN | Phase 3 | Not Yet Recruiting | 40 | Yonsei University Health System, Severance Hospital | 2025-02 – 2027-12 |
+| [NCT04839224](https://clinicaltrials.gov/study/NCT04839224) | Comparing Between CO2 and Phenylephrine Treatment in Patients With Progressive Lacunar Infarction (CARBOGEN Study) | Phase 3 | Terminated | 3 | Yonsei University Health System, Severance Hospital | 2021-04-05 – 2024-09-12 |
+| [NCT01080625](https://clinicaltrials.gov/study/NCT01080625) | Effect of Epinephrine/ Phenylephrine for Preventing the Postreperfusion Syndrome During Reperfusion in Liver Transplantation | N/A | Completed | 96 | Seoul National University Hospital | 2010-04 – 2011-10 |
+| [NCT04214145](https://clinicaltrials.gov/study/NCT04214145) | The Effect of Vasopressors on Cerebral Oxygentaion During Off Pump CABG | N/A | Completed | 90 | Department of Anesthesiology and Pain Medicine, Seoul National University Hospital | 2020-01-07 – 2021-09-03 |
+| [NCT02585570](https://clinicaltrials.gov/study/NCT02585570) | Effect of Phenylephrine During Shoulder Arthroscopic Surgery | N/A | Completed | 66 | Haeundae paik hospital, inje university | 2015-10 – 2016-09 |
+| [NCT02009007](https://clinicaltrials.gov/study/NCT02009007) | Vasopressors for Cerebral Oxygenation | Phase 1 | Unknown | 50 | Samsung medical center | 2012-12 – 2014-12 |
+| [NCT05049278](https://clinicaltrials.gov/study/NCT05049278) | Effects of Vasopressor on the Graft Blood Flow in TRAM | N/A | Completed | 20 | Seoul National University Hospital | 2021-09-24 – 2023-02-23 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 11건이 확인되었고 그중 11건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-phenylephrine_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -148,6 +172,7 @@ TxGNN 모델은 **비강 질환(nasal cavity disease)**에 효과가 있을 수 
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: phenylephrine hydrochloride prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bb7af81-62ec-4ae7-8055-89453f7a161d) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

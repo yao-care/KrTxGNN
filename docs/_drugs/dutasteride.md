@@ -68,6 +68,28 @@ Ambras 증후군은 *TRPS1* 조절 영역의 재배열로 생기는 유전성 �
 
 현재 이 예측 적응증(Ambras형 다모증)에 대한 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-dutasteride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Dutasteride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00827814](https://clinicaltrials.gov/study/NCT00827814) | Effect of Dutasteride on Bladder Wall Hypertrophy in Patients With Benign Prostatic Obstruction | Phase 4 | Completed | 36 | Samsung Medical Center | 2006-06 – 2009-04 |
+| [NCT00090103](https://clinicaltrials.gov/study/NCT00090103) | Benign Prostatic Hyperplasia Trial With Dutasteride And Tamsulosin Combination Treatment | Phase 3 | Completed | 4844 | GSK Investigational Site | 2003-11 – 2009-04 |
+| [NCT04947631](https://clinicaltrials.gov/study/NCT04947631) | Efficacy and Safety of DKF-313 in Patients With Benign Prostatic Hyperplasia | Phase 3 | Completed | 667 | Ewha Womans University mokdong Hospital | 2021-07-27 – 2023-06-12 |
+| [NCT02058368](https://clinicaltrials.gov/study/NCT02058368) | Study to Compare the Efficacy and Safety of Combination Treatment With Dutasteride and Tamsulosin With Tamsulosin Monotherapy, in Men With Moderate to… | Phase 3 | Completed | 607 | GSK Investigational Site | 2014-02-10 – 2017-03-03 |
+| [NCT06916793](https://clinicaltrials.gov/study/NCT06916793) | A Phase 3 Study to Evaluate the Safety and Efficacy of CKD-843 in Male Patients With Androgenetic Alopecia | Phase 3 | Recruiting | 288 | Seoul National University Hospital | 2025-04-08 – 2028-06-30 |
+| [NCT02014584](https://clinicaltrials.gov/study/NCT02014584) | Sexual Function in Men Receiving Dutasteride for Androgenetic Alopecia | Phase 3 | Completed | 117 | GSK Investigational Site | 2014-07-02 – 2016-03-19 |
+| [NCT02352311](https://clinicaltrials.gov/study/NCT02352311) | Safety and Pharmacokinetic Characteristics of DKF-313 | Phase 1 | Completed | 54 | Chonbuk National University Hospital | 2015-01 – 2015-06 |
+| [NCT01942551](https://clinicaltrials.gov/study/NCT01942551) | Safety and Pharmacokinetic Interaction Study of Tadalafil and Dutasteride | Phase 1 | Completed | 47 | Chungnam National University Hospital | 2013-09 – 2013-12 |
+| [NCT03240939](https://clinicaltrials.gov/study/NCT03240939) | Pharmacokinetics and Safety/Tolerability of YY-201 in Comparison to Dutasteride and Tadalafil | Phase 1 | Completed | 36 | Asan Medical Center | 2017-03-27 – 2017-10-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 9건이 확인되었고 그중 9건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-dutasteride-1 -->
+
 ## 한국 시판 정보
 
 주요 허가 5건입니다. 허가 적응증 원문은 데이터에 포함되어 있지 않고 허가 문서 링크만 제공됩니다.
@@ -154,6 +176,7 @@ Ambras형 다모증은 안드로겐과 무관한 유전성 질환으로 기전�
 |------|------|------|------|
 | 2026-11-25 | 허가 정보: “그 외에도 총 20건의 유효 허가가 있으며, 모두 시판 중입니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

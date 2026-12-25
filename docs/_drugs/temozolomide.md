@@ -82,6 +82,31 @@ TxGNN 모델은 **마미총 종양(Cauda Equina Neoplasm)**에 효과가 있을 
 
 마미총 종양과 직접 관련된 문헌은 첫 번째 증례 보고(척수 점액유두상 상의세포종) 1건뿐이며, 이는 마미총 부위 종양에 대한 간접적 단일 증례 근거입니다. 나머지 두 편은 이 질환과 관련성이 낮습니다.
 
+<!-- review:begin kr-lt-20261225-temozolomide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Temozolomide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00943826](https://clinicaltrials.gov/study/NCT00943826) | A Study of Bevacizumab (Avastin®) in Combination With Temozolomide and Radiotherapy in Participants With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 921 | Pusan National University Hospital; Neuro Sugery · Kyungpook National University Hosital; Neuro Sugery · National Cancer Centre; Neurosurgery Dept 외 5곳 | 2009-06-29 – 2015-09-09 |
+| [NCT00916409](https://clinicaltrials.gov/study/NCT00916409) | Effect of NovoTTF-100A Together With Temozolomide in Newly Diagnosed Glioblastoma Multiforme (GBM) | Phase 3 | Completed | 700 | Asan Medical Center · Yeungnam University Hospital · Chungnam National University Hospital (CNUH) 외 6곳 | 2009-06 – 2017-03 |
+| [NCT02573324](https://clinicaltrials.gov/study/NCT02573324) | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | Phase 3 | Completed | 691 | National Cancer Center /ID# 141845 · Duplicate_Yonsei University Health System, Severance hospital. /ID# 141846 · Seoul National University Hospital /ID# 143886 외 2곳 | 2015-01-04 – 2022-04-04 |
+| [NCT04164199](https://clinicaltrials.gov/study/NCT04164199) | Study of Tislelizumab, Pamiparib, and Other Investigational Agents in Participants With Advanced Malignancies | Phase 3 | Completed | 404 | Cha Bundang Medical Center, Cha University · National Cancer Center (Korea) · The Catholic University of Korea, St Vincents Hospital 외 11곳 | 2019-12-19 – 2026-05-23 |
+| [NCT02414165](https://clinicaltrials.gov/study/NCT02414165) | The Toca 5 Trial: Toca 511 & Toca FC Versus Standard of Care in Patients With Recurrent High Grade Glioma | Phase 2/3 | Terminated | 403 | Seoul National University Hospital · Severance Hospital · Samsung Medical Center 외 1곳 | 2015-11-30 – 2019-12-20 |
+| [NCT02685605](https://clinicaltrials.gov/study/NCT02685605) | Intraoperative Radiotherapy in Newly Diagnosed Glioblastoma Multiforme | Phase 3 | Active Not Recruiting | 314 | Gangnam Severance Hospital, Yonsei University College of Medicine | 2016-12-09 – 2026-06 |
+| [NCT05439278](https://clinicaltrials.gov/study/NCT05439278) | Conventional Versus Hypofractionated Radiotherapy With Temozolomide in Elderly Glioblastoma | Phase 3 | Recruiting | 178 | Severance hospital | 2025-02-01 – 2030-12-31 |
+| [NCT00761280](https://clinicaltrials.gov/study/NCT00761280) | Efficacy and Safety of AP 12009 in Patients With Recurrent or Refractory Anaplastic Astrocytoma or Secondary Glioblastoma | Phase 3 | Terminated | 27 | Severance Hospital, Yonsei University College of Medicine · Kangnam St. Mary's Hospital · Asan Medical Center | 2008-12 – 2012-06 |
+| [NCT03899155](https://clinicaltrials.gov/study/NCT03899155) | Pan Tumor Rollover Study | Phase 2 | Recruiting | 1500 | Local Institution - 0389 · Asan Medical Center · National Cancer Center 외 4곳 | 2019-08-09 – 2029-08-25 |
+| [NCT05417594](https://clinicaltrials.gov/study/NCT05417594) | Study of AZD9574 as Monotherapy and in Combination With Anti-cancer Agents in Participants With Advanced Solid Malignancies | Phase 1/2 | Recruiting | 695 | Research Site | 2022-06-24 – 2028-07-12 |
+| [NCT02343406](https://clinicaltrials.gov/study/NCT02343406) | Adult Study: ABT-414 Alone or ABT-414 Plus Temozolomide vs. Lomustine or Temozolomide for Recurrent Glioblastoma Pediatric Study: Evaluation of ABT-41… | Phase 2 | Completed | 266 | Seoul National Univ Bundang ho /ID# 136841 · Samsung Medical Center /ID# 136842 · Seoul National University Hospital /ID# 136840 | 2015-02-17 – 2019-06-24 |
+| [NCT07492680](https://clinicaltrials.gov/study/NCT07492680) | A Study of Navlimetostat (BMS-986504) Monotherapy and in Combination With Other Agents in Participants With Advanced and/or Metastatic Solid Tumors Wi… | Phase 2 | Recruiting | 254 | Seoul National University Hospital · Severance Hospital, Yonsei University Health System · Asan Medical Center | 2026-07-27 – 2032-05-20 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 23건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-temozolomide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -168,6 +193,7 @@ TxGNN 모델은 **마미총 종양(Cauda Equina Neoplasm)**에 효과가 있을 
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
 | 2026-11-24 | 단일·복합 표기: “Temozolomide는 한국에서 단일성분 제제로 9건의 허가증이 있는 …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

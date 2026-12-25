@@ -86,6 +86,31 @@ Ustekinumab은 IL-12/IL-23의 공통 p40 소단위를 차단하는 단클론항�
 | [32347968](https://pubmed.ncbi.nlm.nih.gov/32347968/) | 2020 | Review | Contact Dermatitis | 알레르기 접촉피부염에서 생물학적 제제 사용 자료 검토 |
 | [32172523](https://pubmed.ncbi.nlm.nih.gov/32172523/) | 2020 | Review | Clin Drug Investig | 임상시험에서 실패한 아토피피부염 치료제의 실패 원인 분석 |
 
+<!-- review:begin kr-lt-20261225-ustekinumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ustekinumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07116967](https://clinicaltrials.gov/study/NCT07116967) | Long-Term Safety Study of Deucravacitinib Versus Ustekinumab in Participants With Psoriasis (PRAGMATYK) | Phase 3 | Recruiting | 3040 | CHA Bundang Medical Center, CHA University · Kyung-Hee University Hospital · Seoul National University Hospital 외 5곳 | 2025-09-22 – 2031-01-16 |
+| [NCT03466411](https://clinicaltrials.gov/study/NCT03466411) | A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2/3 | Active Not Recruiting | 1409 | Korea University Ansan Hospital · Inje University Haeundae Paik Hospital · Dong-A University Hospital 외 15곳 | 2018-04-13 – 2028-01-28 |
+| [NCT01369355](https://clinicaltrials.gov/study/NCT01369355) | A Study to Evaluate the Safety and Efficacy of Ustekinumab Maintenance Therapy in Patients With Moderately to Severely Active Crohn's Disease (IM-UNIT… | Phase 3 | Completed | 1282 | Daegu · Gyeonggi-do · Seoul | 2011-09-13 – 2019-10-01 |
+| [NCT03926130](https://clinicaltrials.gov/study/NCT03926130) | A Study of Mirikizumab (LY3074828) in Participants With Crohn's Disease | Phase 3 | Completed | 1158 | Yonsei University Wonju Severance Christian Hospital · Ajou University Hospital · Hanyang University Guri Hospital 외 16곳 | 2019-07-23 – 2023-10-02 |
+| [NCT02826603](https://clinicaltrials.gov/study/NCT02826603) | Study of Secukinumab Compared to Ustekinumab in Subjects With Plaque Psoriasis | Phase 3 | Completed | 1114 | Novartis Investigative Site | 2016-06-22 – 2018-07-09 |
+| [NCT02407236](https://clinicaltrials.gov/study/NCT02407236) | A Study to Evaluate the Safety and Efficacy of Ustekinumab Induction and Maintenance Therapy in Participants With Moderately to Severely Active Ulcera… | Phase 3 | Completed | 961 | Daegu · Guri-si · Seoul 외 1곳 | 2015-07-10 – 2021-11-30 |
+| [NCT02203032](https://clinicaltrials.gov/study/NCT02203032) | A Study of Guselkumab in Participants With Moderate to Severe Plaque-type Psoriasis and an Inadequate Response to Ustekinumab | Phase 3 | Completed | 872 | Anyang · Incheon · Seoul | 2014-10-07 – 2016-05-24 |
+| [NCT01369329](https://clinicaltrials.gov/study/NCT01369329) | A Study to Evaluate the Safety and Efficacy of Ustekinumab in Patients With Moderately to Severely Active Crohn's Disease Who Have Failed or Are Intol… | Phase 3 | Completed | 769 | Seoul | 2011-07 – 2013-07 |
+| [NCT02074982](https://clinicaltrials.gov/study/NCT02074982) | Efficacy of Secukinumab Compared to Ustekinumab in Patients With Plaque-type Psoriasis | Phase 3 | Completed | 676 | Novartis Investigative Site | 2014-02-26 – 2016-06-29 |
+| [NCT01369342](https://clinicaltrials.gov/study/NCT01369342) | A Study to Evaluate the Safety and Efficacy of Ustekinumab Induction Therapy in Patients With Moderately to Severely Active Crohn's Disease (UNITI-2) | Phase 3 | Completed | 640 | Daegu · Gyeonggi-do · Seoul | 2011-07 – 2014-10 |
+| [NCT04524611](https://clinicaltrials.gov/study/NCT04524611) | Study Comparing Intravenous (IV)/Subcutaneous (SC) Risankizumab to IV/SC Ustekinumab to Assess Change in Crohn's Disease Activity Index (CDAI) in Adul… | Phase 3 | Active Not Recruiting | 527 | Duplicate_The Catholic University of Korea, Daejeon St.Mary's Hospital /ID# 223456 · Duplicate_Dong-A University Hospital /ID# 223455 · Duplicate_Kangbuk Samsung Hospital /ID# 223452 외 1곳 | 2020-09-30 – 2028-02 |
+| [NCT03517722](https://clinicaltrials.gov/study/NCT03517722) | A Study of Ustekinumab in Participants With Active Systemic Lupus Erythematosus | Phase 3 | Terminated | 516 | Daegu Catholic University Medical Center · Chonbuk National Univ Hospital · Seoul National University Hospital 외 2곳 | 2018-04-16 – 2020-11-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 21건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ustekinumab-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 원문은 MFDS 허가 문서 링크로만 제공되어 본문 요약이 불가능합니다. 각 허가번호의 허가 문서를 참조하세요.
@@ -161,6 +186,7 @@ Ustekinumab은 IL-12/IL-23의 공통 p40 소단위를 차단하는 단클론항�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
 | 2026-12-01 | „3개 제품, 총 8건 유효“ → 에피즈텍 제품도 있음 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 8건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

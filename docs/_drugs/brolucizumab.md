@@ -62,6 +62,24 @@ TxGNN 모델은 **핵 DNA 이상에 의한 미토콘드리아 산화적 인산�
 
 핵 DNA 이상에 의한 미토콘드리아 산화적 인산화 장애는 호흡사슬의 조립 또는 기능 결손이 원인이며, VEGF 신호와는 직접적인 관련이 없습니다. 따라서 **현재까지 확립된 기전적 연결고리는 없습니다.** 0.9967이라는 높은 점수는 TxGNN 모델(딥러닝)에서 나온 값으로, 모델이 관련 질환 간에 학습한 유사성을 반영할 수 있으며 생물학적 근거가 아닙니다.
 
+<!-- review:begin kr-lt-20261225-brolucizumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Brolucizumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04005352](https://clinicaltrials.gov/study/NCT04005352) | Study to Assess the Efficacy and Safety of Brolucizumab 6mg Compared to Aflibercept 2 mg in a Treat-to-control Regimen (TALON) | Phase 3 | Completed | 734 | Novartis Investigative Site | 2019-09-25 – 2022-09-09 |
+| [NCT04278417](https://clinicaltrials.gov/study/NCT04278417) | Study of Efficacy and Safety of Brolucizumab Versus Panretinal Photocoagulation Laser in Patients With Proliferative Diabetic Retinopathy | Phase 3 | Completed | 689 | Novartis Investigative Site | 2020-11-19 – 2024-08-19 |
+| [NCT03481660](https://clinicaltrials.gov/study/NCT03481660) | A Study of the Efficacy and Safety of Brolucizumab vs. Aflibercept in Patients With Visual Impairment Due to Diabetic Macular Edema | Phase 3 | Completed | 360 | Novartis Investigative Site | 2018-07-27 – 2021-06-08 |
+| [NCT04597632](https://clinicaltrials.gov/study/NCT04597632) | An Extension Study Assessing the Efficacy and Safety of Brolucizumab in a Treat-to-Control Regimen in Patients With Neovascular Age-related Macular De… | Phase 3 | Completed | 248 | Novartis Investigative Site | 2020-12-16 – 2023-03-28 |
+| [NCT05666804](https://clinicaltrials.gov/study/NCT05666804) | Study Assessing the Efficacy and Safety of a Personalized Monotherapy Regimen of Brolucizumab in Patients With Symptomatic Macular Polypoidal Choroida… | Phase 3 | Completed | 148 | Novartis Investigative Site | 2023-02-06 – 2025-09-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-brolucizumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -120,6 +138,7 @@ TxGNN 모델은 **핵 DNA 이상에 의한 미토콘드리아 산화적 인산�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Beovu (brolucizumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5d1dc1fa-a2d3-46ed-9e9a-c1a036590d3d) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

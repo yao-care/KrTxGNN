@@ -67,6 +67,31 @@ Pitavastatin은 한국에서 다수의 허가증이 확인되는 스타틴 계�
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-pitavastatin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Pitavastatin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06722521](https://clinicaltrials.gov/study/NCT06722521) | GUIDE-CAC: Statin-Ezetimibe Without Aspirin vs. Statin Monotherapy With Aspirin in High Coronary Calcification | Phase 4 | Recruiting | 7435 | Asan Medical Center | 2025-07-09 – 2032-10-31 |
+| [NCT02545231](https://clinicaltrials.gov/study/NCT02545231) | Effect of Low-dose vs. High-dose Pitavastatin on In-stent Restenosis | Phase 4 | Completed | 1000 | Korea University Anam Hospital | 2013-02 – 2020-08 |
+| [NCT02940366](https://clinicaltrials.gov/study/NCT02940366) | Effect of High-dose Pitavastatin on Glucose Control in Patients With Metabolic Syndrome | Phase 4 | Unknown | 500 | Seoul National University Hospital | 2016-12-01 – 2019-11-30 |
+| [NCT01871792](https://clinicaltrials.gov/study/NCT01871792) | Preventive Effect of Pitavastatin on Contrast-Induced Nephropathy in Patients With Renal Dysfunction | Phase 4 | Unknown | 404 | Gachon University Gil Hospital | 2013-06 – 2014-02 |
+| [NCT02056847](https://clinicaltrials.gov/study/NCT02056847) | to Evaluate the Safety and Efficacy of Pitavastatin in Patients With IFG and Hyperlipidemia | Phase 4 | Completed | 313 | JW pharmaceutical | 2013-09 – 2017-05 |
+| [NCT00640276](https://clinicaltrials.gov/study/NCT00640276) | Safety and Efficacy Study of Pitavastatin in Patient With a Metabolic Syndrome | Phase 4 | Completed | 187 | Seoul National University Bundang Hospital · Hanyang Univ. Guri Hospital | 2008-04 – 2011-06 |
+| [NCT01502904](https://clinicaltrials.gov/study/NCT01502904) | Neointimal Coverage After Implantation of Biolimus Eluting Stent With Biodegradable Polymer: Optical Coherence Tomographic Assessment According to the… | Phase 4 | Completed | 120 | Severance Hospital | 2010-07 – 2015-06 |
+| [NCT07442630](https://clinicaltrials.gov/study/NCT07442630) | Long-term Comparison of Pitavastatin/Ezetimibe and Pitavastatin in Patients With Hypercholesterolemia and Elevated Triglycerides | Phase 4 | Active Not Recruiting | 88 | The Catholic University of Korea, Yeouido St. Mary's Hospital | 2023-08-21 – 2026-11-30 |
+| [NCT02144922](https://clinicaltrials.gov/study/NCT02144922) | Effect of Pitavastatin on Coronary Flow Reserve in Hypertensive Patients | Phase 4 | Completed | 85 | Asan Medical Center | 2014-05 – 2016-10 |
+| [NCT00701285](https://clinicaltrials.gov/study/NCT00701285) | South Korean Pitavastatin Heart Failure Study | Phase 4 | Completed | 70 | SEOUL St. Mary's Hospital | 2008-07 – 2014-05 |
+| [NCT06359353](https://clinicaltrials.gov/study/NCT06359353) | Effect of Pitavastatin on Bone | Phase 4 | Completed | 70 | Seoul National University Bundang Hospital | 2019-04-08 – 2023-12-19 |
+| [NCT02863185](https://clinicaltrials.gov/study/NCT02863185) | Effect of Pitavastatin on Erythrocyte Membrane Fatty Acid Contents in Patients With Chronic Kidney Disease | Phase 4 | Completed | 45 | Won Suk An · Dong-A University | 2016-05-01 – 2020-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 21건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-pitavastatin-1 -->
+
 ## 한국 시판 정보
 
 대표 허가 5건입니다. 허가증 목록에는 복합제(Pitavastatin+Fenofibrate 등)와 수출용 제품도 포함되어 있으며, 복합제 허가는 단일 성분 약물의 허가 설명에 사용하지 않았습니다.
@@ -163,6 +188,7 @@ CETP 결핍증은 임상시험과 문헌이 모두 없고 모델 예측만 있�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Livalo (pitavastatin calcium) prescribing information, Kowa Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44dcbf97-99ec-427c-ba50-207e0069d6d2) |
 | 2026-11-24 | 단일·복합 표기: “단일 성분 제품 중 대표 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

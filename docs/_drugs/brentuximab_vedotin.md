@@ -94,6 +94,25 @@ TxGNN 모델은 **여포성 림프종(Follicular Lymphoma)**에 효과가 있을
 | [39644004](https://pubmed.ncbi.nlm.nih.gov/39644004/) | 2024 | Review | Hematology ASH Educ | PTCL 관리에 신약을 통합하는 방법 (BV 포함) |
 | [32476657](https://pubmed.ncbi.nlm.nih.gov/32476657/) | 2020 | Case report | Gulf J Oncol | 여포성 림프종에서 CD30 양성 ALCL로 형질전환된 환자가 BV와 고용량 메토트렉세이트로 완전 관해 |
 
+<!-- review:begin kr-lt-20261225-brentuximab_vedotin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Brentuximab Vedotin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01712490](https://clinicaltrials.gov/study/NCT01712490) | A Frontline Therapy Trial in Participants With Advanced Classical Hodgkin Lymphoma | Phase 3 | Completed | 1334 | Goyang-si · Hwasun-gun · Seocho-gu 외 5곳 | 2012-11-09 – 2026-02-02 |
+| [NCT01777152](https://clinicaltrials.gov/study/NCT01777152) | ECHELON-2: A Comparison of Brentuximab Vedotin and CHP With Standard-of-care CHOP in the Treatment of Patients With CD30-positive Mature T-cell Lympho… | Phase 3 | Completed | 452 | Keimyung University Dongsan Medical Center · Chonnam National University Hwasun Hospital · Seoul National University Bundang Hospital 외 5곳 | 2013-01-31 – 2020-10-02 |
+| [NCT04404283](https://clinicaltrials.gov/study/NCT04404283) | Brentuximab Vedotin Plus Lenalidomide and Rituximab for the Treatment of Relapsed/Refractory DLBCL | Phase 3 | Completed | 240 | National Cancer Center · The Catholic University of Korea · Jeonbuk National University Hospital 외 10곳 | 2020-08-20 – 2026-10-12 |
+| [NCT02280785](https://clinicaltrials.gov/study/NCT02280785) | Brentuximab Vedotin for Relapsed/Refractory CD30-positive Non-Hodgkin Lymphomas | Phase 2 | Completed | 33 | National Cancer Center · Yonsei Severance Hospital · Asan Medical Center 외 1곳 | 2014-11 – 2018-09 |
+| [NCT05243693](https://clinicaltrials.gov/study/NCT05243693) | Brentuximab Vedotin Plus DHAP in Relapsed or Refractory Hodgkin's Lymphoma | Phase 2 | Unknown | 30 | Hyeon-Seok Eom | 2022-03 – 2026-03-31 |
+| [NCT02388490](https://clinicaltrials.gov/study/NCT02388490) | Brentuximab Vedotin in Patients With Relapsed or Refractory EBV-and CD30-positive Lymphomas | Phase 2 | Completed | 25 | Seoul National University Bundang Hospital · Seoul National Unversity Hospital · SMG-SNU Boramae Medical Center | 2016-03-25 – 2019-04-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-brentuximab_vedotin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -164,6 +183,7 @@ TxGNN 모델은 **여포성 림프종(Follicular Lymphoma)**에 효과가 있을
 |------|------|------|------|
 | 2026-12-01 | „애드세트리스주로 시판“ → 허가 자료의 제품명 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

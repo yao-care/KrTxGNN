@@ -61,6 +61,31 @@ TxGNN 모델은 **십이지장 폐쇄(duodenal obstruction)**에 효과가 있�
 
 0.9968이라는 높은 예측 점수는 모델 내부의 예측값일 뿐이며, 십이지장 궤양 관련 적응증과의 근접성을 반영했을 가능성이 있습니다. 실제 임상적 근거를 의미하지는 않습니다.
 
+<!-- review:begin kr-lt-20261225-lansoprazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Lansoprazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03130452](https://clinicaltrials.gov/study/NCT03130452) | Helicobacter Pylori Eradication Study | Phase 4 | Completed | 423 | Inje University Busan Paik hosipital | 2016-12-17 – 2019-05-31 |
+| [NCT07533266](https://clinicaltrials.gov/study/NCT07533266) | Study to Evaluate the Efficacy and Safety of Fexuprazan in Prevention of NSAIDs Induced Peptic Ulcer | Phase 4 | Not Yet Recruiting | 360 | Asan Medical Center | 2026-04 – 2027-12 |
+| [NCT02351960](https://clinicaltrials.gov/study/NCT02351960) | Dexlansoprazole in Asian Participants With Gastroesophageal Reflux Disease | Phase 4 | Completed | 296 | Gyeonggi-do · Seoul | 2015-03-19 – 2016-07-13 |
+| [NCT00926809](https://clinicaltrials.gov/study/NCT00926809) | H. Pylori Eradication on Healing of Iatrogenic Gastric Ulcer by Endoscopic Mucosal Resection | Phase 4 | Unknown | 232 | National Cancer Center Korea · Asan Medical Center · Korea University Hospital 외 3곳 | 2008-09 – 2010-12 |
+| [NCT05267743](https://clinicaltrials.gov/study/NCT05267743) | Study to Confirm the Safety and Efficacy of Tegoprazan in Patients With Healed Erosive Reflux Disease | Phase 4 | Completed | 218 | Wonkwang University Hospital | 2021-02-16 – 2022-05-25 |
+| [NCT02755753](https://clinicaltrials.gov/study/NCT02755753) | A Study to Evaluate REbamiPide as an Adjuvant Regimen to Heal erosIve Reflux Esophagitis | Phase 4 | Completed | 143 | Soonchunhyang University Bucheon Hospital · Kyungpook National University Medical Center · Konyang University Hospital 외 1곳 | 2014-01 – 2016-04 |
+| [NCT05946135](https://clinicaltrials.gov/study/NCT05946135) | Efficacy of Fexuprazan for Prevention or Control of Gastritis Symptoms in Patients on Treatment With Systemic Steroids | Phase 4 | Completed | 42 | Severance Hospital | 2023-11-07 – 2025-09-08 |
+| [NCT02388737](https://clinicaltrials.gov/study/NCT02388737) | Efficacy and Safety of Vonoprazan Compared to Lansoprazole in the Maintenance Treatment of Erosive Esophagitis | Phase 3 | Completed | 703 | Seoul National University Bundang Hospital · Seoul National University Hospital · Kyungpook National University Medical Center 외 9곳 | 2015-04-01 – 2018-12-31 |
+| [NCT03050359](https://clinicaltrials.gov/study/NCT03050359) | Comparison of TAK-438 (Vonoprazan) to Lansoprazole in the Treatment of Duodenal Ulcer Participants With or Without Helicobacter Pylori Infection | Phase 3 | Completed | 533 | Yonsei University Wonju Severance Christian Hospital · Korea University Ansan Hospital · The Catholic University of Korea, Bucheon St. Mary s Hospital 외 14곳 | 2017-04-05 – 2019-07-19 |
+| [NCT02388724](https://clinicaltrials.gov/study/NCT02388724) | Efficacy and Safety of Oral Once-Daily Vonoprazan (TAK-438) in Participants With Erosive Esophagitis | Phase 3 | Completed | 481 | Seoul National University Bundang Hospital · Seoul National University Hospital · Kyungpook National University Medical Center 외 9곳 | 2015-03-24 – 2017-07-27 |
+| [NCT04784910](https://clinicaltrials.gov/study/NCT04784910) | Study to Evaluate the Efficacy and Safety of DWP14012 in Prevention of NSAIDs Induced Peptic Ulcer | Phase 3 | Completed | 423 | Asan Medical Center | 2021-05-21 – 2023-12-11 |
+| [NCT06284876](https://clinicaltrials.gov/study/NCT06284876) | Study to Evaluate the Efficacy and Safety of Ilaprazole 10 mg in Prevention NSAIDs Associated Peptic Ulcer | Phase 3 | Active Not Recruiting | 416 | Chung Ang University Hospital · Chung-Ang University Hospital | 2024-07-23 – 2028-02-28 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 32건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-lansoprazole-1 -->
+
 ## 한국 시판 정보
 
 이 자료에 수록된 허가증에는 란소프라졸 단일제 외에 침강탄산칼슘 복합제(란소앤정, 란스타정, 뉴란소엑스정)도 있으며, 아래는 그중 주요 단일제입니다. 목록은 일부일 수 있습니다.
@@ -141,6 +166,7 @@ TxGNN 모델은 **십이지장 폐쇄(duodenal obstruction)**에 효과가 있�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Prevacid (lansoprazole) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71ba78cb-7e46-43eb-9425-fa130f537f84) |
 | 2026-11-24 | 허가 구성: “모두 단일 성분” → 침강탄산칼슘 복합제 포함 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

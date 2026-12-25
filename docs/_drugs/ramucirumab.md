@@ -82,6 +82,31 @@ TxGNN은 아래와 같은 자궁 및 자궁경부 관련 선암을 상위로 예
 | 9 | 자궁인대 점액성 선암 | 0.9994 |
 | 10 | 장형 자궁경부 점액성 선암 | 0.9994 |
 
+<!-- review:begin kr-lt-20261225-ramucirumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ramucirumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01168973](https://clinicaltrials.gov/study/NCT01168973) | A Study of Chemotherapy and Ramucirumab Versus Chemotherapy Alone in Second Line Non-Small Cell Lung Cancer (NSCLC) Participants Who Received Prior Fi… | Phase 3 | Completed | 1253 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12 – 2016-08 |
+| [NCT00703326](https://clinicaltrials.gov/study/NCT00703326) | Phase III Study of Docetaxel + Ramucirumab or Placebo in Breast Cancer | Phase 3 | Completed | 1144 | ImClone Investigational Site | 2008-08-06 – 2020-11-19 |
+| [NCT01183780](https://clinicaltrials.gov/study/NCT01183780) | A Study in Second Line Metastatic Colorectal Cancer | Phase 3 | Completed | 1072 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12-02 – 2016-06-20 |
+| [NCT01170663](https://clinicaltrials.gov/study/NCT01170663) | A Study of Paclitaxel With or Without Ramucirumab (IMC-1211B) in Metastatic Gastric Adenocarcinoma | Phase 3 | Completed | 665 | ImClone Investigational Site | 2010-12 – 2017-02 |
+| [NCT06346392](https://clinicaltrials.gov/study/NCT06346392) | AZD0901 Compared With Investigator's Choice of Therapy in Participants With Second- or Later-line Advanced or Metastatic Gastric or Gastroesophageal J… | Phase 3 | Active Not Recruiting | 594 | Research Site | 2024-03-04 – 2026-10-14 |
+| [NCT01140347](https://clinicaltrials.gov/study/NCT01140347) | A Study of Ramucirumab (IMC-1121B) Drug Product (DP) and Best Supportive Care (BSC) Versus Placebo and BSC as 2nd-Line Treatment in Participants With… | Phase 3 | Completed | 565 | ImClone Investigational Site | 2010-10 – 2015-03 |
+| [NCT02411448](https://clinicaltrials.gov/study/NCT02411448) | A Study of Ramucirumab (LY3009806) in Combination With Erlotinib in Previously Untreated Participants With EGFR Mutation-Positive Metastatic NSCLC (RE… | Phase 3 | Active Not Recruiting | 545 | Chungbuk National University Hospital · Seoul National University Bundang Hospital · The Catholic University Of Korea St. Vincent's Hospital 외 7곳 | 2015-05-06 – 2026-12 |
+| [NCT02426125](https://clinicaltrials.gov/study/NCT02426125) | A Study of Ramucirumab (LY3009806) Plus Docetaxel in Participants With Urothelial Cancer | Phase 3 | Completed | 530 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. · For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician | 2015-07-13 – 2022-07-26 |
+| [NCT04704934](https://clinicaltrials.gov/study/NCT04704934) | Trastuzumab Deruxtecan for Subjects With HER2-Positive Gastric Cancer or Gastro-Esophageal Junction Adenocarcinoma After Progression on or After a Tra… | Phase 3 | Active Not Recruiting | 490 | Kyungpook Nat Uni Chilgok Hos · Chonnam National University Hwasun Hospital · Seoul Nati Univ Bundang Hosp 외 7곳 | 2021-05-21 – 2026-08-31 |
+| [NCT02435433](https://clinicaltrials.gov/study/NCT02435433) | A Study of Ramucirumab (LY3009806) Versus Placebo in Participants With Hepatocellular Carcinoma and Elevated Baseline Alpha-Fetoprotein | Phase 3 | Completed | 399 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. · For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician | 2015-07-20 – 2021-11-19 |
+| [NCT00917384](https://clinicaltrials.gov/study/NCT00917384) | Study of IMC-1121B (Ramucirumab) With Best Supportive Care in Participants With Gastric Cancer and Adenocarcinoma | Phase 3 | Completed | 355 | ImClone Investigational Site | 2009-08 – 2015-12 |
+| [NCT05002127](https://clinicaltrials.gov/study/NCT05002127) | A Study of Evorpacept (ALX148) in Patients With Advanced HER2+ Gastric Cancer (ASPEN-06) | Phase 2/3 | Completed | 127 | Inje University Haeundae Paik Hospital · Dong-A University Hospital · Pusan National University Hospital 외 16곳 | 2022-01-15 – 2026-06-30 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 38건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ramucirumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -153,6 +178,7 @@ TxGNN은 아래와 같은 자궁 및 자궁경부 관련 선암을 상위로 예
 |------|------|------|------|
 | 2026-12-01 | „허가를 받아 시판 중“ → 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

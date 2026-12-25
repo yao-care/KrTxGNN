@@ -69,6 +69,20 @@ Ipratropium은 무스카린 수용체를 차단하는 항콜린성 약물로, �
 | [39047643](https://pubmed.ncbi.nlm.nih.gov/39047643/) | 2024 | 전임상 | Colloids Surf B Biointerfaces | 알레르기 비염 치료를 위해 활성산소(ROS) 반응성 하이드로겔로 ipratropium을 전달하는 새로운 방식을 제시. 잦은 분무 투여와 비점막 자극 문제를 개선하려는 전임상 연구 |
 | [42524014](https://pubmed.ncbi.nlm.nih.gov/42524014/) | 2026 | 리뷰 | Adv Pharm Bull | 파킨슨병에서의 비강 내 약물 전달 임상 연구 개관. 비강 질환 자체나 ipratropium을 다룬 연구는 아니며 간접 근거에 그침 |
 
+<!-- review:begin kr-lt-20261225-ipratropium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ipratropium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00274040](https://clinicaltrials.gov/study/NCT00274040) | Comparison of Tiotropium and Ipratropium in a Double-Blind, Double-dummy, Efficacy and Safety Study in Adults With COPD | Phase 3 | Completed | 141 | Chungnam National University Hospital · Jeonbuk National University Hospital · Jeonnam National University Hospital 외 15곳 | 2002-07 – 2003-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 1건이 확인되었고 그중 1건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ipratropium-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -130,6 +144,7 @@ Ipratropium은 무스카린 수용체를 차단하는 항콜린성 약물로, �
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

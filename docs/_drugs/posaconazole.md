@@ -81,6 +81,24 @@ Posaconazole은 폐 상피 내벽액(ELF)으로 이행되는 것으로 보고되
 
 이 문헌들은 진균 감염 전반 또는 약동학을 다루며, posaconazole의 폐포자충증 치료 효능을 직접 입증한 연구는 없습니다.
 
+<!-- review:begin kr-lt-20261225-posaconazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Posaconazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04771130](https://clinicaltrials.gov/study/NCT04771130) | A Study of BGB-11417 in Participants With Myeloid Malignancies | Phase 1/2 | Recruiting | 260 | Samsung Medical Center · Severance Hospital Yonsei University Health System | 2021-05-24 – 2028-08-31 |
+| [NCT07155226](https://clinicaltrials.gov/study/NCT07155226) | Study of AZD3632 Monotherapy or in Combination With Anticancer Agents in Participants With Advanced Haematologic Malignancies With KMT2Ar, NPM1m, or O… | Phase 1/2 | Recruiting | 85 | Research Site | 2026-01-09 – 2029-02-15 |
+| [NCT04665037](https://clinicaltrials.gov/study/NCT04665037) | Posaconazole (MK-5592) Intravenous and Oral in Children (<2 Years) With Invasive Fungal Infection (MK-5592-127) | Phase 2 | Recruiting | 40 | Seoul National University Hospital-Pediatrics ( Site 2600) | 2022-02-22 – 2027-04-15 |
+| [NCT04218851](https://clinicaltrials.gov/study/NCT04218851) | Posaconazole (MK-5592) Intravenous and Oral in Children With Invasive Aspergillosis (IA) (MK-5592-104) | Phase 2 | Completed | 31 | Seoul National University Hospital ( Site 1326) · The Catholic University of Korea. Seoul St. Mary s Hospital ( Site 1325) | 2020-07-02 – 2023-12-18 |
+| [NCT03318159](https://clinicaltrials.gov/study/NCT03318159) | Posaconazole Prophylaxis During ATG Treatment for hMDS/AA Patients | Phase 2 | Completed | 20 | Seoul National University Hospital | 2018-04-20 – 2023-07-15 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-posaconazole-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -155,6 +173,7 @@ Posaconazole은 폐 상피 내벽액(ELF)으로 이행되는 것으로 보고되
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84) |
 | 2026-12-01 | „두 제품 모두 유효 상태“ → 업체만, 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

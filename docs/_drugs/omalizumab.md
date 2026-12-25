@@ -76,6 +76,28 @@ Omalizumab은 유리 IgE에 결합하는 항IgE 단클론항체입니다. TxGNN 
 | [21121874](https://pubmed.ncbi.nlm.nih.gov/21121874/) | 2011 | 안전성 분석 | Curr Med Res Opin | 알레르기성 천식 소아에서 omalizumab의 안전성과 내약성을 통합 분석했습니다. |
 | [17663923](https://pubmed.ncbi.nlm.nih.gov/17663923/) | 2007 | Review | Allergol Immunopathol | 소아에서 단클론항체의 예방·치료 활용을 개괄했습니다. 기관지염 특이 근거는 없습니다. |
 
+<!-- review:begin kr-lt-20261225-omalizumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Omalizumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03580369](https://clinicaltrials.gov/study/NCT03580369) | A Phase III Study of Safety and Efficacy of Ligelizumab in the Treatment of CSU in Adolescents and Adults Inadequately Controlled With H1-antihistamin… | Phase 3 | Completed | 1072 | Novartis Investigative Site | 2018-10-17 – 2022-06-14 |
+| [NCT06042478](https://clinicaltrials.gov/study/NCT06042478) | Phase 3b Study to Assess the Efficacy, Safety, and Tolerability of Remibrutinib in Comparison to Placebo, With Omalizumab as Active Control, in Adult… | Phase 3 | Active Not Recruiting | 470 | Novartis Investigative Site | 2023-11-15 – 2027-07-20 |
+| [NCT07816328](https://clinicaltrials.gov/study/NCT07816328) | Investigation of a Remibrutinib- and Omalizumab-based Treatment Algorithm in Adult Patients With Chronic Spontaneous Urticaria Inadequately Controlled… | Phase 3 | Recruiting | 382 | Novartis Investigative Site | 2026-09-21 – 2028-05-24 |
+| [NCT02329223](https://clinicaltrials.gov/study/NCT02329223) | Study of Efficacy and Safety of Omalizumab in Refractory Chronic Spontaneous Urticaria Patients | Phase 3 | Completed | 218 | Novartis Investigative Site | 2014-12 – 2015-12 |
+| [NCT01716754](https://clinicaltrials.gov/study/NCT01716754) | Efficacy and Safety of QGE031versus Placebo and Omalizumab in Patients Aged 18-75 Years With Asthma | Phase 2 | Completed | 471 | Novartis Investigative Site | 2012-12 – 2016-01 |
+| [NCT04833855](https://clinicaltrials.gov/study/NCT04833855) | Study to Evaluate Tezepelumab in Adults With Chronic Spontaneous Urticaria | Phase 2 | Completed | 183 | Hallym University Dongtan Sacred Heart Hospital · Seoul National University Bundang Hospital · Severance Hospital, Yonsei University Health System 외 3곳 | 2021-04-15 – 2023-04-13 |
+| [NCT05061524](https://clinicaltrials.gov/study/NCT05061524) | A FIH Study of YH35324 in Atopic Healthy Subjects or Subjects with Mild Allergic Diseases | Phase 1 | Completed | 68 | Ajou University Hospital · Asan Medical Center · Severance Hospital, Yonsei University Health System 외 1곳 | 2021-09-26 – 2023-01-25 |
+| [NCT05564221](https://clinicaltrials.gov/study/NCT05564221) | A Multiple Ascending Dose, Phase 1b Study of YH35324 in Atopic Healthy Subjects or Subjects With Allergic Diseases | Phase 1 | Completed | 46 | Soonchunhyang University Bucheon Hospital · Seoul National University Bundang Hospital · Ajou University Hospital 외 6곳 | 2022-11-01 – 2024-11-28 |
+| [NCT05960708](https://clinicaltrials.gov/study/NCT05960708) | A Single Dose, Phase 1 Study of YH35324 in Patients with Various Allergic Diseases | Phase 1 | Completed | 30 | Hallym University Sacred Heart Hospital · Hallym University Dongtan Sacred Heart Hospital · CHA Bundang Medical Center 외 6곳 | 2023-08-23 – 2024-09-13 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 9건이 확인되었고 그중 9건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-omalizumab-1 -->
+
 ## 한국 시판 정보
 
 유효한 허가증 5건 중 제품별 정보입니다. 허가 적응증 원문은 텍스트가 아닌 허가정보 링크로만 확인되며, 별도로 취소된 허가증이 1건 있습니다.
@@ -142,6 +164,7 @@ Omalizumab은 유리 IgE에 결합하는 항IgE 단클론항체입니다. TxGNN 
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Omlyclo (omalizumab-igec) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbd8709f-1636-45d9-ba94-5a3bc5f22f84) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

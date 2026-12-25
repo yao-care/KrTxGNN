@@ -67,6 +67,31 @@ Amlodipine Besylate는 칼슘 채널 차단제 계열의 약물로, 국내에서
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-amlodipine_besylate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Amlodipine Besylate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00407537](https://clinicaltrials.gov/study/NCT00407537) | Caduet vs Usual Care in Subjects With Hypertension and Additional Risk Factors | Phase 4 | Completed | 1531 | Pfizer Investigational Site | 2007-03 – 2009-10 |
+| [NCT03951207](https://clinicaltrials.gov/study/NCT03951207) | Rosuvastatin/Amlodipine vs Atorvastatin/Amlodipine in Hypertension Patient With Dyslipidemia | Phase 4 | Completed | 259 | Daegu Catholic Univ. Medical Center | 2019-05-30 – 2021-09-29 |
+| [NCT02294539](https://clinicaltrials.gov/study/NCT02294539) | Comparison of Effects Between Amlodipine and Hydrochlorothiazide in Combination With Losartan on 24-hr Central Blood Pressure in Hypertensive Patients | Phase 4 | Completed | 231 | Kyung Hee University Hospital at Gangdong | 2014-08 – 2016-05-18 |
+| [NCT01120327](https://clinicaltrials.gov/study/NCT01120327) | A Pilot Study Exploring Efficacy and Safety of Amlodipine in the Stented Angina Patients | Phase 4 | Completed | 211 | Seoul National University Hospital | 2011-09 – 2014-12 |
+| [NCT00460915](https://clinicaltrials.gov/study/NCT00460915) | Efficacy and Safety of Lacidipine and Amlodipine on Blood Pressure in Korean ISH Patients Aged 60 to 80 Years | Phase 4 | Completed | 204 | Korea University Guro Hospital | 2007-01 – 2010-02 |
+| [NCT06041529](https://clinicaltrials.gov/study/NCT06041529) | Study to Evaluate the Efficacy and Safety of TEL/AML/CTD in Elderly Patients With Essential Hypertension | Phase 4 | Active Not Recruiting | 198 | Wonju Severance Christian Hospital · The Catholic University of Korea Bucheon St.Mary's Hospital · Pusan National University Yangsan Hospital 외 12곳 | 2023-10-18 – 2026-02-28 |
+| [NCT03226340](https://clinicaltrials.gov/study/NCT03226340) | S-amlodipine+Chlorthalidone vs S-amlodipine+Telmisartan in Hypertension | Phase 4 | Unknown | 170 | Hallym University Medical Center · Kyung Hee University Hospital · Samsung Medical Center 외 6곳 | 2015-12-02 – 2018-03-31 |
+| [NCT01964079](https://clinicaltrials.gov/study/NCT01964079) | Comparision of Blood Pressure Variability Between Amlodipine and Losartan | Phase 4 | Completed | 144 | Wonju Severance Christian Hospital | 2013-04 – 2017-05 |
+| [NCT03666351](https://clinicaltrials.gov/study/NCT03666351) | Study to Evaluate the Effect on Improvement of LVH by the Control of BP in Hypertension Patients With AV Disease | Phase 4 | Completed | 128 | 10 Institutions Including Asan Medical Center | 2018-10-18 – 2022-07-25 |
+| [NCT03847506](https://clinicaltrials.gov/study/NCT03847506) | Evaluate Efficacy and Safety of Ezetimibe/Rosuvastatin and Candesartan Cilexetil/Amlodipine Besylate Combination Tablets | Phase 4 | Completed | 127 | Bundang Seoul National University Hospital | 2018-07-05 – 2020-12-02 |
+| [NCT04120753](https://clinicaltrials.gov/study/NCT04120753) | Clinical Trial to Evaluate the Efficacy and Safety of OLOMAX Tab | Phase 4 | Completed | 106 | Daewoong pharmatceutical | 2019-08-26 – 2021-07-06 |
+| [NCT02973035](https://clinicaltrials.gov/study/NCT02973035) | Amlodipine Versus Valsartan for Improvement of Diastolic Dysfunction Associated With Hypertension | Phase 4 | Completed | 104 | Busan Baik Hospital · Busan University Hospital · Chungnam University Hospital 외 1곳 | 2016-12 – 2020-01-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 108건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-amlodipine_besylate-1 -->
+
 ## 한국 시판 정보
 
 주요 허가 5건입니다. 허가 적응증의 상세 내용은 각 허가사항 문서를 참조하세요.
@@ -147,6 +172,7 @@ Amlodipine Besylate는 칼슘 채널 차단제 계열의 약물로, 국내에서
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
 | 2026-11-24 | 단일·복합 표기: “단일 성분 제품 중 주요 허가 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

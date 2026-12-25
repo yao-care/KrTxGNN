@@ -76,6 +76,26 @@ Rivastigmine은 아세틸콜린에스테라제와 부티릴콜린에스테라제
 
 임상시험 등록은 현재 없습니다.
 
+<!-- review:begin kr-lt-20261225-rivastigmine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Rivastigmine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00731224](https://clinicaltrials.gov/study/NCT00731224) | Compliance and Tolerability of Rivastigmine Transdermal Patch 10 cm² in Patients With Probable Alzheimer's Disease. | Phase 4 | Completed | 380 | Novartis Investigative Site | 2008-07 – 2011-10 |
+| [NCT01025466](https://clinicaltrials.gov/study/NCT01025466) | Exelon Patch and Combination With Memantine Comparative Trial | Phase 4 | Completed | 206 | Soonchunhyang University Hospital · The Catholic University of Korea Hospital · Donga University Hospital 외 23곳 | 2008-12 – 2010-04 |
+| [NCT00099242](https://clinicaltrials.gov/study/NCT00099242) | Efficacy and Safety of the Rivastigmine Transdermal Patch in Patients With Probable Alzheimer's Disease | Phase 3 | Completed | 1040 | Jungbuk · KyungKi-province · Seoul | 2003-11 – 2006-01 |
+| [NCT01677754](https://clinicaltrials.gov/study/NCT01677754) | A Study of RO4602522 in Participants With Moderate Severity Alzheimer Disease on Background Alzheimer Disease Therapy | Phase 2 | Completed | 542 | Dong-A University Hospital · Seoul National University Bundang Hospital · Ajou University Hospital 외 6곳 | 2012-10-24 – 2015-06-12 |
+| [NCT06537076](https://clinicaltrials.gov/study/NCT06537076) | Safety and Efficacy of AR1005 in Patients with Lewy Body Disease | Phase 2 | Unknown | 60 | Severance Hospital | 2024-01-01 – 2025-12 |
+| [NCT01380288](https://clinicaltrials.gov/study/NCT01380288) | Cognitive Changes in Alzheimer's Disease Patients Associated With or Without White Matter Changes After Rivastigmine | N/A | Completed | 300 | Holy Family Hospital, The Catholic Univerisy of Korea, School of Medicine · Busan National University Hospital · Busan Paik Hospital, Inje University College of Medicine 외 13곳 | 2011-06 – 2017-12-31 |
+| [NCT02063269](https://clinicaltrials.gov/study/NCT02063269) | Brain Changes by Rivastigmine According to Butyrylcholinesterase Alleles | N/A | Terminated | 57 | Seoul Metropolitan Government Seoul National University Boramae Medical Center | 2014-02 – 2018-12-14 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 7건이 확인되었고 그중 7건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-rivastigmine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -171,6 +191,7 @@ Rivastigmine은 아세틸콜린에스테라제와 부티릴콜린에스테라제
 | 2026-12-01 | 「모든 제형이 패취제」→ 패취제, 캡슐제도 별도 허가 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | 「모두 경피 패취제」→ 패취제와 캡슐제 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -60,6 +60,23 @@ description: "Digoxin: 예측 신규 적응증 십이지장 폐쇄 (근거 수�
 
 참고로 TxGNN이 제시한 다른 후보(십이지장 궤양 0.9959, 십이지장위 역류 0.9953, 저알파지단백혈증 0.9920)도 모두 L5이며 기전적 연결 근거가 없습니다. 십이지장 궤양에서 검색된 문헌 1편(PMID 14664653)은 프로톤펌프억제제의 약리를 다룬 리뷰로, 디곡신과 무관해 근거로 인정하지 않습니다.
 
+<!-- review:begin kr-lt-20261225-digoxin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Digoxin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01775839](https://clinicaltrials.gov/study/NCT01775839) | Clinical Trial to Evaluate the Influence of Genotype and DDIs of Aspirin on the PK/PD of Clopidogrel and PK of Digoxin | Phase 4 | Completed | 24 | Seoul National University Hospital Clinical Trials Center | 2013-01 – 2014-04 |
+| [NCT05614739](https://clinicaltrials.gov/study/NCT05614739) | FORAGER-1: A Study of Vepugratinib (LY3866288; LOXO-435) in Participants With Cancer With a Change in a Gene Called FGFR3 | Phase 1 | Recruiting | 677 | Seoul National University Hospital · Severance Hospital, Yonsei University Health System · Asan Medical Center 외 1곳 | 2023-01-12 – 2027-06 |
+| [NCT01765569](https://clinicaltrials.gov/study/NCT01765569) | A Pharmacokinetics Study to Investigate the Effect of Vemurafenib on Digoxin in Patients With BRAFV600 Mutation-Positive Metastatic Melanoma | Phase 1 | Completed | 29 | Daegu · Seoul | 2013-07 – 2014-06 |
+| [NCT00650910](https://clinicaltrials.gov/study/NCT00650910) | Study To Examine The Effects Of Lapatinib On The Pharmacokinetics Of Digoxin In Subjects w/ ErbB2 Positive Breast Cancer | Phase 1 | Completed | 17 | GSK Investigational Site | 2008-04-23 – 2009-07-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-digoxin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -125,6 +142,7 @@ description: "Digoxin: 예측 신규 적응증 십이지장 폐쇄 (근거 수�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Lanoxin (digoxin) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

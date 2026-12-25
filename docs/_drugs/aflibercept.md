@@ -70,6 +70,31 @@ TxGNN 모델은 **내사시(Esotropia)**에 효과가 있을 수 있다고 예�
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-aflibercept-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Aflibercept을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02120950](https://clinicaltrials.gov/study/NCT02120950) | Aflibercept in Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 333 | Seongnam-si · Seoul | 2014-05-29 – 2017-07-07 |
+| [NCT04810585](https://clinicaltrials.gov/study/NCT04810585) | Plasma Biomarker for Aflibercept in Advanced Colorectal Cancer | Phase 4 | Unknown | 153 | Yonsei University | 2020-04-20 – 2025-10 |
+| [NCT03405376](https://clinicaltrials.gov/study/NCT03405376) | Prospective Trial of Treat and Extend Aflibercept for Macular Edema Secondary to Branch Retinal Vein Occlusion | Phase 4 | Unknown | 49 | Min Sagong · Dong-A University Hospital · Maryknoll Medical Center 외 2곳 | 2018-01-25 – 2020-09-30 |
+| [NCT01950741](https://clinicaltrials.gov/study/NCT01950741) | Effect of Intravitreal VEGF-Trap Eye on Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 48 | Busan Paik Hospital · Haeundae Paik Hospital · Gospel Hospital 외 5곳 | 2013-09 – 2015-08 |
+| [NCT02788877](https://clinicaltrials.gov/study/NCT02788877) | Treat-and-extend Regimen of Aflibercept in Diabetic Macular Edema (VIBIM Study) | Phase 4 | Unknown | 48 | Gyeongsang National University Hospital · Gospel Hospital · Pusan National University Hospital 외 5곳 | 2016-04-10 – 2019-12 |
+| [NCT02072408](https://clinicaltrials.gov/study/NCT02072408) | Efficacy and Safety of Intravitreal Vascular Endothelial Growth Factor Trap-eye in Patients With Polyploidal Choroidal Vasculopathy | Phase 4 | Completed | 46 | Seoul National University Bundang Hospital · Konyang University Kim's Eye Hospital · Samsung Medical Center | 2014-02 – 2017-11-02 |
+| [NCT06683950](https://clinicaltrials.gov/study/NCT06683950) | Switching to Aflibercept 8mg in Patients Showing Limited Response to Previous Treatment | Phase 4 | Completed | 35 | Kim's Eye Hospital | 2024-10-21 – 2026-07-14 |
+| [NCT04655482](https://clinicaltrials.gov/study/NCT04655482) | Treat-and-extend Using Aflibercept for Type 3 Neovascularization | Phase 4 | Unknown | 30 | Jae Hui Kim | 2021-02-01 – 2024-08-20 |
+| [NCT05662410](https://clinicaltrials.gov/study/NCT05662410) | Choroidal Morphology Changes After Aflibercept Therapy in Pachychoroid Neovasculopathy | Phase 4 | Completed | 30 | Jae Hui Kim | 2022-12-26 – 2024-05-26 |
+| [NCT03169660](https://clinicaltrials.gov/study/NCT03169660) | Intravitreal Aflibercept for Submacular Hemorrhage | Phase 4 | Completed | 29 | Kim's Eye Hospital | 2015-12 – 2019-01-20 |
+| [NCT03780361](https://clinicaltrials.gov/study/NCT03780361) | Changes in Inflammatory Biomarkers Including Soluble CD14 and Hyperreflective Foci in DME Patients Treated With Aflibercept (FORESIGHT) | Phase 4 | Completed | 23 | Konkuk medical center | 2019-05-17 – 2024-02-01 |
+| [NCT06330220](https://clinicaltrials.gov/study/NCT06330220) | Visual Function Change in Wet Age-related Macular Degeneration Patients With Better Baseline Visual Acuity | Phase 4 | Completed | 12 | Seoul National University Hospital | 2021-02-10 – 2022-02-28 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 40건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-aflibercept-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -144,6 +169,7 @@ TxGNN 모델은 **내사시(Esotropia)**에 효과가 있을 수 있다고 예�
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “이 외에도 총 11건의 유효 허가가 있으며, 모두 단일 성분 제제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 12건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

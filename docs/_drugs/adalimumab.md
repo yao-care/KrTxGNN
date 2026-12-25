@@ -68,6 +68,31 @@ TxGNN 모델은 **꼬리뼈 과가동성 (hypermobility of coccyx)**에 효과�
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-adalimumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Adalimumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02187055](https://clinicaltrials.gov/study/NCT02187055) | An Efficacy And Safety Study Evaluating Tofacitinib With And Without Methotrexate Compared To Adalimumab With Methotrexate | Phase 4 | Completed | 1152 | Inha University Hospital · Kyungpook National University Hospital · Daegu Catholic University Medical Center 외 3곳 | 2014-08 – 2016-12 |
+| [NCT03505008](https://clinicaltrials.gov/study/NCT03505008) | Evaluation of the Optimal MTX Dose as an Add-on Therapy to Adalimumab for RA Patients in Japan, South Korea and Taiwan | Phase 4 | Completed | 300 | Chungbuk National University Hospital · Chungnam National University Hospital · Gachon University Gil Medical Center 외 3곳 | 2018-04-18 – 2021-05-11 |
+| [NCT03737708](https://clinicaltrials.gov/study/NCT03737708) | A Study Comparing Biologics + Methotrexate With Biologics + Tacrolimus in Patients With Rheumatoid Arthritis (RA) | Phase 4 | Completed | 21 | Site KR82003 · Site KR82007 · Site KR82006 외 7곳 | 2019-02-13 – 2020-06-16 |
+| [NCT02889796](https://clinicaltrials.gov/study/NCT02889796) | Filgotinib in Combination With Methotrexate in Adults With Moderately to Severely Active Rheumatoid Arthritis Who Have an Inadequate Response to Metho… | Phase 3 | Completed | 1759 | Anyang-si · Busan · Daegu 외 5곳 | 2016-08-30 – 2019-06-20 |
+| [NCT03104400](https://clinicaltrials.gov/study/NCT03104400) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Participants With Psoriatic Arthritis Who Have an Inadequate Response to at L… | Phase 3 | Completed | 1705 | Ajou University Hospital /ID# 163891 · Inha University Hospital /ID# 163890 | 2017-04-27 – 2024-09-09 |
+| [NCT02760407](https://clinicaltrials.gov/study/NCT02760407) | Evaluation of the Efficacy and Safety of Two Dosing Regimens of Olokizumab (OKZ), Compared to Placebo and Adalimumab, in Subjects With Rheumatoid Arth… | Phase 3 | Completed | 1648 | Eulji University Hospital · Chonnam National University Hospital · CHA Bundang Medical Center 외 3곳 | 2016-06-06 – 2019-11-05 |
+| [NCT02629159](https://clinicaltrials.gov/study/NCT02629159) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Adults With Rheumatoid Arthritis Who Are on a Stable Dose of Methotrexate and… | Phase 3 | Active Not Recruiting | 1629 | Kyungpook National Univ Hosp /ID# 162073 · Chungnam National University Hospital /ID# 142977 · Inha University Hospital /ID# 150886 외 6곳 | 2015-12-01 – 2027-09-30 |
+| [NCT01710358](https://clinicaltrials.gov/study/NCT01710358) | A Study in Moderate to Severe Rheumatoid Arthritis | Phase 3 | Completed | 1307 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-10 – 2015-09 |
+| [NCT02207244](https://clinicaltrials.gov/study/NCT02207244) | A Study of Guselkumab in the Treatment of Participants With Moderate to Severe Plaque-Type Psoriasis With Randomized Withdrawal and Retreatment | Phase 3 | Completed | 992 | Busan · Daejeon · Gwangju 외 4곳 | 2014-11-03 – 2020-07-01 |
+| [NCT03259074](https://clinicaltrials.gov/study/NCT03259074) | Effect of Secukinumab on Radiographic Progression in Ankylosing Spondylitis as Compared to GP2017 (Adalimumab Biosimilar) | Phase 3 | Completed | 859 | Novartis Investigative Site | 2017-11-30 – 2021-11-29 |
+| [NCT02745080](https://clinicaltrials.gov/study/NCT02745080) | Efficacy of Secukinumab Compared to Adalimumab in Patients With Psoriatic Arthritis | Phase 3 | Completed | 853 | Novartis Investigative Site | 2017-04-03 – 2019-12-30 |
+| [NCT02207231](https://clinicaltrials.gov/study/NCT02207231) | A Study of Guselkumab in the Treatment of Participants With Moderate to Severe Plaque-Type Psoriasis | Phase 3 | Completed | 837 | Bundang · Busan · Daejeon 외 2곳 | 2014-11-26 – 2020-06-17 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 28건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-adalimumab-1 -->
+
 ## 한국 시판 정보
 
 허가 건수와 상태는 빠른 개요와 아래 표에 있습니다. 아래는 주요 5건입니다. 허가 적응증 텍스트는 식약처 허가 문서 링크로만 제공됩니다.
@@ -144,6 +169,7 @@ TxGNN 모델은 **꼬리뼈 과가동성 (hypermobility of coccyx)**에 효과�
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “19건이 모두 단일 성분 제제이며 유효 상태입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

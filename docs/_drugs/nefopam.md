@@ -59,6 +59,31 @@ TxGNN 모델은 **두개골 유합증 백내장(craniostenosis cataract)**에 �
 
 이러한 작용과 백내장 병태생리를 연결할 만한 타당한 기전은 확인되지 않았습니다. 동일한 점수(0.9998)가 여러 백내장 아형에서 반복되어 나타나므로, 질환 특이적 신호라기보다 모델 구조에서 비롯된 공통 현상일 가능성이 있습니다. 따라서 이 예측은 모델 출력일 뿐 생물학적 근거는 없는 것으로 판단합니다.
 
+<!-- review:begin kr-lt-20261225-nefopam-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Nefopam을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01543165](https://clinicaltrials.gov/study/NCT01543165) | Efficacy of Nefopam and Morphine in Balanced Analgesia for Acute Ureteric Colic | Phase 4 | Unknown | 111 | Seoul National University Bundang Hospital | 2012-12 – 2013-12 |
+| [NCT02493231](https://clinicaltrials.gov/study/NCT02493231) | Effect of Intraoperative Nefopam on Acute Pain After Remifentanil Based Anesthesia | Phase 4 | Unknown | 60 | Hallym University Kangnam Sacred Heart Hospita | 2015-03 |
+| [NCT02444897](https://clinicaltrials.gov/study/NCT02444897) | The Comparison Between Epidural and Intravenous Patient-controlled Analgesia for Laparoscopic Gastrectomy | Phase 3 | Completed | 60 | Keimyung University Dongsan Medical Center | 2013-09 – 2014-12 |
+| [NCT03130010](https://clinicaltrials.gov/study/NCT03130010) | The Effect of Nefopam on Catheter-related Bladder Discomfort | N/A | Completed | 110 | Seoul National Univ. Bundang Hospital | 2017-03-31 – 2017-12-31 |
+| [NCT01622881](https://clinicaltrials.gov/study/NCT01622881) | Analgesic Efficacy of Nefopam in Patients Undergoing Kidney Transplantation | N/A | Completed | 98 | Department of Anesthesiology and Pain Medicine and Anesthesia and Pain Research Institute, Yonsei University College of Medicine | 2012-06 – 2013-07 |
+| [NCT05861791](https://clinicaltrials.gov/study/NCT05861791) | Comparison of Patient-controlled Analgesia Regimenfor Postoperative Pain in Patients Undergoing Total Knee Arthroplasty | N/A | Completed | 98 | ChungAng University Gwangmyeong Hospital | 2023-02-07 – 2024-07-12 |
+| [NCT02561468](https://clinicaltrials.gov/study/NCT02561468) | The Preemptive Analgesic Efficacy of Nefopam | N/A | Completed | 94 | Seoul National University Bundang Hospital | 2015-04 – 2016-01 |
+| [NCT04450355](https://clinicaltrials.gov/study/NCT04450355) | Effects of Continuous Infusion of Intravenous Nefopam on Postoperative Pain and Opioid Consumption After VATS | N/A | Completed | 90 | Seoul National University Hospital | 2020-07-30 – 2021-11-10 |
+| [NCT02949310](https://clinicaltrials.gov/study/NCT02949310) | Effectiveness of Nefopam in Breast Cancer Surgery | N/A | Unknown | 88 | Seoul National University Bundang Hospital | 2016-10 – 2018-12 |
+| [NCT02577068](https://clinicaltrials.gov/study/NCT02577068) | Combination Effect of Nefopam With Propacetamol for Postoperative Pain After Thyroidectomy | N/A | Completed | 84 | Department of Anesthesiology and Pain Medicine, Yonsei University College of Medicine | 2015-11-15 – 2016-08-23 |
+| [NCT02561494](https://clinicaltrials.gov/study/NCT02561494) | Postoperative Analgesic Effect of Nefopam | N/A | Completed | 78 | Seoul National University Bundang Hospital | 2015-06 – 2016-08 |
+| [NCT01808014](https://clinicaltrials.gov/study/NCT01808014) | The Analgesic Effect of Nefopam on the Fentanyl Based PCA (Patient-controlled Analgesia) After Lumbar Spinal Surgery | N/A | Unknown | 54 | Severance Hospital | 2013-02 – 2014-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 16건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-nefopam-1 -->
+
 ## 한국 시판 정보
 
 대부분 주사제(앰플)이며, 캡슐제도 1건 있습니다.
@@ -133,6 +158,7 @@ TxGNN 모델은 **두개골 유합증 백내장(craniostenosis cataract)**에 �
 |------|------|------|------|
 | 2026-11-24 | 삭제: “한국에서는 단일 성분 허가증 18건이 모두 유효합니다” | 정정 (2026-11-24 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 16건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

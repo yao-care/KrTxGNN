@@ -80,6 +80,31 @@ CGD에서의 역할은 제한적입니다. 이 약은 CGD의 근본 결함인 NA
 
 현재 관련 임상시험 등록은 없습니다.
 
+<!-- review:begin kr-lt-20261225-cyclosporine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Cyclosporine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04127851](https://clinicaltrials.gov/study/NCT04127851) | Evaluating HA 0.15% Compared With Cyclosporine 0.05%, and Efficacy of Combination Therapy in Dry Eye Disease Patients | Phase 4 | Completed | 438 | Taejoon Pharmaceutical Co., Ltd. | 2019-11-12 – 2021-10-14 |
+| [NCT04775303](https://clinicaltrials.gov/study/NCT04775303) | A Clinical Trial to Evaluate the Clinical Efficacy of Cyclosporine 0.1% (Ikervis®) for Moderate to Severe Dry Eye Patients. (IKE-03-SWITCHING) | Phase 4 | Unknown | 90 | Severance Hospital | 2020-09-25 – 2022-01 |
+| [NCT07397936](https://clinicaltrials.gov/study/NCT07397936) | Rebamipide Versus Diquafosol and Cyclosporine for Perioperative Dry Eye in Cataract Surgery | Phase 4 | Completed | 56 | Samsung Medical Center | 2025-08-01 – 2026-05-01 |
+| [NCT04426240](https://clinicaltrials.gov/study/NCT04426240) | The Effect of Cyclosporin Before Cataract Surgery | Phase 4 | Completed | 40 | Samsung Medical Center | 2020-08-03 – 2022-04-19 |
+| [NCT02660684](https://clinicaltrials.gov/study/NCT02660684) | Study to Assess the Safety and Efficacy of Tacrolimus (Prograf Capsule/Injection) and Methotrexate (MTX) Combination Therapy for Prevention of Graft V… | Phase 4 | Completed | 39 | Daegu · Hwasun-gun · Seoul | 2008-02 – 2010-02 |
+| [NCT02655705](https://clinicaltrials.gov/study/NCT02655705) | Comparison Study of Psoriasis Severity Assessment Tools | Phase 4 | Completed | 34 | Seoul National University Bundang Hospital | 2014-08 – 2016-03 |
+| [NCT06876116](https://clinicaltrials.gov/study/NCT06876116) | Once-daily Fluorometholone vs Twice-daily Cyclosporine in Dry Eye Disease | Phase 4 | Completed | 32 | Korea University Anam Hospital | 2022-09-01 – 2024-05-24 |
+| [NCT05245604](https://clinicaltrials.gov/study/NCT05245604) | Evaluating the Efficacy and Safety of TJO-087 in Moderate to Severe Dry Eye Disease Patients | Phase 3 | Unknown | 182 | Hyo Myung, Kim | 2020-06-19 – 2023-04 |
+| [NCT02461719](https://clinicaltrials.gov/study/NCT02461719) | Efficacy and Safety Study of TJCS for Treatment of Moderate to Severe Dry Eye Syndromes | Phase 3 | Completed | 158 | The Catholic University of Korea Seoul St. Mary's Hospital | 2014-01 – 2014-10 |
+| [NCT01804361](https://clinicaltrials.gov/study/NCT01804361) | Efficacy and Safety Study of Haporine-S for Treatment of Moderate to Severe Dry Eye Syndromes | Phase 3 | Completed | 90 | Busan National University Hospital · Seoul National University Hospital · Yonsei University Gangnam Severance Hospital 외 3곳 | 2013-03 – 2014-02 |
+| [NCT02229955](https://clinicaltrials.gov/study/NCT02229955) | Study of Tisporin Eye Drops Group and Restasis Eye Drops Group After Treatment, Each Treatment Group Comparisons for Evaluation of Efficacy and Safety… | Phase 3 | Completed | 86 | The catholic university of Korea seoul st. Mary's hospital | 2013-12 – 2014-07 |
+| [NCT01768312](https://clinicaltrials.gov/study/NCT01768312) | Study of Cyclosporine Ophthalmic Soution Group and Cyclosporine Ophthalmic Suspension Group | Phase 3 | Completed | 84 | The catholic university of Korea seoul st. Mary's hospital | 2012-08-23 – 2013-07-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 23건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-cyclosporine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -157,6 +182,7 @@ CGD에 대한 cyclosporine의 직접적인 임상시험이나 치료 근거가 �
 |------|------|------|------|
 | 2026-11-25 | 허가 건수: “이 외에도 연질캡슐, 점안액(1회용), 세립 등 총 20건의 유효 허가가 있습니다…” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

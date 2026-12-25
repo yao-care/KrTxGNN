@@ -66,6 +66,27 @@ Treprostinil은 프로스타사이클린 유사체로, 원래 폐동맥 고혈�
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-treprostinil-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Treprostinil을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04905693](https://clinicaltrials.gov/study/NCT04905693) | Extension Study of Inhaled Treprostinil in Subjects With Fibrotic Lung Disease | Phase 3 | Enrolling By Invitation | 1850 | CHA Bundang Medical Center, CHA University · Seoul National University Bundang Hospital · Gachon University Gil Medical Center 외 4곳 | 2022-09-06 – 2029-12 |
+| [NCT05943535](https://clinicaltrials.gov/study/NCT05943535) | Study of the Efficacy and Safety of Inhaled Treprostinil in Subjects With Progressive Pulmonary Fibrosis (TETON-PPF) | Phase 3 | Recruiting | 698 | Gachon University Gil Medical Center · Seoul National University Bundang Hospital · Korea University Anam Hospital 외 2곳 | 2023-10-30 – 2027-11 |
+| [NCT01560624](https://clinicaltrials.gov/study/NCT01560624) | Phase III Clinical Worsening Study of UT-15C in Subjects With PAH Receiving Background Oral Monotherapy | Phase 3 | Completed | 690 | Gachon University Gil Medical Center · Seoul National University Hospital · Severance Hospital, Yonsei University Health System 외 2곳 | 2012-06-26 – 2018-06-24 |
+| [NCT05255991](https://clinicaltrials.gov/study/NCT05255991) | Multinational Study of Efficacy and Safety of Inhaled Treprostinil in Subjects With Idiopathic Pulmonary Fibrosis | Phase 3 | Completed | 597 | CHA Bundang Medical Center, CHA University · Seoul National University Bundang Hospital · Asan Medical Center 외 5곳 | 2022-09-12 – 2025-06-30 |
+| [NCT01560637](https://clinicaltrials.gov/study/NCT01560637) | An Open-Label, Long-Term Study of Oral Treprostinil in Subjects With Pulmonary Arterial Hypertension | Phase 3 | Completed | 471 | Gachon University Gil Medical Center · Seoul National University Hospital · Severance Hospital, Yonsei University Health System 외 2곳 | 2013-09-11 – 2021-08-12 |
+| [NCT07179380](https://clinicaltrials.gov/study/NCT07179380) | Efficacy and Safety Study of Treprostinil Palmitil Inhalation Powder (TPIP) in Participants With Pulmonary Hypertension Associated With Interstitial L… | Phase 3 | Recruiting | 344 | KOR002 · KOR001 · KOR004 외 3곳 | 2026-01-07 – 2028-12-30 |
+| [NCT07234032](https://clinicaltrials.gov/study/NCT07234032) | An Open-Label Extension Study of Treprostinil Palmitil Inhalation Powder (TPIP) in Participants With Pulmonary Hypertension Associated With Interstiti… | Phase 3 | Recruiting | 344 | KOR001 | 2026-07-20 – 2031-01-22 |
+| [NCT07481981](https://clinicaltrials.gov/study/NCT07481981) | A Study to Evaluate the Efficacy and Safety of Once Daily Treprostinil Palmitil Inhalation Powder (TPIP) in Participants With Pulmonary Arterial Hyper… | Phase 3 | Recruiting | 344 | KOR006 · KOR003 · KOR002 외 2곳 | 2026-07-21 – 2029-01-28 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-treprostinil-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -130,6 +151,7 @@ Treprostinil은 프로스타사이클린 유사체로, 원래 폐동맥 고혈�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

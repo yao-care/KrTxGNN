@@ -75,6 +75,24 @@ RET 억제와 폐혈관 리모델링 사이의 직접적인 기전적 연결고�
 | [34178121](https://pubmed.ncbi.nlm.nih.gov/34178121/) | 2021 | 후향적 코호트 | Therapeutic Advances in Medical Oncology | 접근 프로그램으로 치료받은 RET 융합 양성 비소세포폐암 환자의 실사용 분석 |
 | [41918669](https://pubmed.ncbi.nlm.nih.gov/41918669/) | 2026 | 증례 보고 | Cureus | RET M918T 변이 MEN 2B 동반 전이성 수질성 갑상선암의 장기 관리와 표적치료 |
 
+<!-- review:begin kr-lt-20261225-selpercatinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Selpercatinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04211337](https://clinicaltrials.gov/study/NCT04211337) | A Study of Selpercatinib (LY3527723) in Participants With RET-Mutant Medullary Thyroid Cancer | Phase 3 | Active Not Recruiting | 291 | Chungbuk National University Hospital · National Cancer Center · Seoul National University Bundang Hospital 외 3곳 | 2020-02-11 – 2027-11 |
+| [NCT04194944](https://clinicaltrials.gov/study/NCT04194944) | A Study of Selpercatinib (LY3527723) in Participants With Advanced or Metastatic RET Fusion-Positive Non-Small Cell Lung Cancer | Phase 3 | Active Not Recruiting | 261 | National Cancer Center · Seoul National University Bundang Hospital · Gachon University Gil Medical Center 외 6곳 | 2020-02-17 – 2030-06 |
+| [NCT04819100](https://clinicaltrials.gov/study/NCT04819100) | A Study of Selpercatinib After Surgery or Radiation in Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 3 | Active Not Recruiting | 152 | Chonnam National University Hwasun Hospital · National Cancer Center · Seoul National University Bundang Hospital 외 7곳 | 2021-12-20 – 2028-05 |
+| [NCT03944772](https://clinicaltrials.gov/study/NCT03944772) | Phase 2 Platform Study in Patients With Advanced Non-Small Lung Cancer Who Progressed on First-Line Osimertinib Therapy (ORCHARD) | Phase 2 | Active Not Recruiting | 247 | Research Site | 2019-06-25 – 2025-05-06 |
+| [NCT03899792](https://clinicaltrials.gov/study/NCT03899792) | A Study of Oral LOXO-292 (Selpercatinib) in Pediatric Participants With Advanced Solid or Primary Central Nervous System (CNS) Tumors | Phase 1/2 | Active Not Recruiting | 36 | Seoul National University Hospital | 2019-06-13 – 2029-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-selpercatinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -149,6 +167,7 @@ RET 억제와 폐혈관 리모델링 사이의 직접적인 기전적 연결고�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Retevmo (selpercatinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

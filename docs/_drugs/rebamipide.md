@@ -73,6 +73,31 @@ TxGNN 딥러닝 모델은 이 약물에 대해 점수 0.99 이상인 후보 적�
 | 위염 (gastritis) |
 | 소화성 궤양 질환 (peptic ulcer disease) |
 
+<!-- review:begin kr-lt-20261225-rebamipide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Rebamipide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07970937](https://clinicaltrials.gov/study/NCT07970937) | Efficacy and Safety of Reva K Ophthalmic Drops (Rebamipide) in Patients With Dry Eye Syndrome | Phase 4 | Completed | 193 | Dankook University Hospital · Kyungpook National University Hospital · Chungnam National University Hospital 외 8곳 | 2024-11-05 – 2025-09-11 |
+| [NCT02755753](https://clinicaltrials.gov/study/NCT02755753) | A Study to Evaluate REbamiPide as an Adjuvant Regimen to Heal erosIve Reflux Esophagitis | Phase 4 | Completed | 143 | Soonchunhyang University Bucheon Hospital · Kyungpook National University Medical Center · Konyang University Hospital 외 1곳 | 2014-01 – 2016-04 |
+| [NCT00272467](https://clinicaltrials.gov/study/NCT00272467) | Healing Effects of Rebamipide and Omeprazole in Helicobacter Pylori-positive Gastric Ulcer After Eradication Therapy | Phase 4 | Completed | 132 | Korea University Ansan Hospital · Severance Hospital, Seoul National University | 2005-07 – 2008-04 |
+| [NCT07397949](https://clinicaltrials.gov/study/NCT07397949) | Rebamipide Versus Diquafosol for Perioperative Dry Eye in Cataract Surgery | Phase 4 | Recruiting | 60 | Samsung Mec | 2026-05-11 – 2027-03 |
+| [NCT07397936](https://clinicaltrials.gov/study/NCT07397936) | Rebamipide Versus Diquafosol and Cyclosporine for Perioperative Dry Eye in Cataract Surgery | Phase 4 | Completed | 56 | Samsung Medical Center | 2025-08-01 – 2026-05-01 |
+| [NCT07297316](https://clinicaltrials.gov/study/NCT07297316) | Immediate Therapeutic Effects of Diquafosol and Rebamipide in Dry Eye Disease | Phase 4 | Completed | 30 | Korea University Anam Hospital | 2022-10-03 – 2024-08-30 |
+| [NCT01813812](https://clinicaltrials.gov/study/NCT01813812) | A Study to Evaluate the Efficacy and Safety of DA-6034 and to Demonstrate the Non-inferiority of DA-6034 | Phase 3 | Unknown | 492 | Seoul National University Hospital | 2010-10 |
+| [NCT00576706](https://clinicaltrials.gov/study/NCT00576706) | PReventive Efficacy and Safety of rEbamipide on Nsaid Induced Mucosal Toxicity | Phase 3 | Completed | 396 | Bucheon-si · Daegu · Daejeon 외 7곳 | 2007-12 – 2010-03 |
+| [NCT03437785](https://clinicaltrials.gov/study/NCT03437785) | Clinical Trial to Evaluate the Efficacy and Safety of CKD-495 Tablet | Phase 2 | Completed | 250 | Chonnam National University Hospital · Keimyung University Dongsan Medical Center · Kyungpook National University Hospital 외 13곳 | 2018-01-16 – 2018-10-12 |
+| [NCT01167101](https://clinicaltrials.gov/study/NCT01167101) | Is Rebamipide Effective on the Healing of Iatrogenic Gastric Ulcer After Endoscopic Mucosal Resection? | N/A | Completed | 290 | Kangdong Sacred Heart Hospital | 2009-05 – 2010-12 |
+| [NCT02243618](https://clinicaltrials.gov/study/NCT02243618) | The Effect of Proton Pump Inhibitor and Polaprezinc Combination Therapy for Healing of Endoscopic Submucosal Dissection-induced Ulcer | N/A | Completed | 153 | Sevrance hospital | 2015-01-14 – 2016-04-14 |
+| [NCT02106130](https://clinicaltrials.gov/study/NCT02106130) | A Drug Interaction Study of Mosapride and Rebamipide | Phase 1 | Completed | 40 | Yonsei University Health System, Severance Hospital | 2013-05 – 2013-08 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 15건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-rebamipide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -140,6 +165,7 @@ TxGNN 딥러닝 모델은 이 약물에 대해 점수 0.99 이상인 후보 적�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

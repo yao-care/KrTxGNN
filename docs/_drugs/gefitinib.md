@@ -60,6 +60,31 @@ Gefitinib은 EGFR 티로신 키나제 억제제로, 한국에서 EGFR 변이 양
 
 참고로 예측 순위 상위의 폐 관련 질환(폐 섬유종, 폐 과오종 등)은 gefitinib의 폐암 적응증과 관련된 질환 사이에서 TxGNN 모델(딥러닝)이 학습한 유사성을 반영했을 가능성이 높으며, 생물학적 근거는 아닙니다.
 
+<!-- review:begin kr-lt-20261225-gefitinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Gefitinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00608868](https://clinicaltrials.gov/study/NCT00608868) | SELINE: Second-Line Iressa Phase IV Study in NSCLC Patients | Phase 4 | Completed | 156 | Research Site | 2007-01 – 2009-01 |
+| [NCT02296125](https://clinicaltrials.gov/study/NCT02296125) | AZD9291 Versus Gefitinib or Erlotinib in Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer | Phase 3 | Completed | 674 | Research Site | 2014-12-03 – 2025-11-20 |
+| [NCT02411448](https://clinicaltrials.gov/study/NCT02411448) | A Study of Ramucirumab (LY3009806) in Combination With Erlotinib in Previously Untreated Participants With EGFR Mutation-Positive Metastatic NSCLC (RE… | Phase 3 | Active Not Recruiting | 545 | Chungbuk National University Hospital · Seoul National University Bundang Hospital · The Catholic University Of Korea St. Vincent's Hospital 외 7곳 | 2015-05-06 – 2026-12 |
+| [NCT02588261](https://clinicaltrials.gov/study/NCT02588261) | A Study of ASP8273 vs. Erlotinib or Gefitinib in First-line Treatment of Patients With Stage IIIB/IV Non-small Cell Lung Cancer Tumors With EGFR Activ… | Phase 3 | Terminated | 530 | Site KR82010 · Site KR82004 · Site KR82016 외 13곳 | 2016-02-11 – 2017-12-21 |
+| [NCT03653546](https://clinicaltrials.gov/study/NCT03653546) | First Line Treatment in EGFR Mutation Positive Advanced NSCLC Patients With Central Nervous System (CNS) Metastases | Phase 2/3 | Completed | 492 | Korea site | 2018-10-29 – 2022-07-12 |
+| [NCT01774721](https://clinicaltrials.gov/study/NCT01774721) | ARCHER1050: A Study of Dacomitinib vs. Gefitinib in 1st-Line Treatment Of Advanced NSCLC. | Phase 3 | Completed | 452 | Seoul | 2013-05-09 – 2022-01-27 |
+| [NCT04248829](https://clinicaltrials.gov/study/NCT04248829) | Clinical Trial of YH25448(Lazertinib) as the First-line Treatment in Patients With EGFR Mutation Positive Locally Advanced or Metastatic NSCLC (LASER3… | Phase 3 | Completed | 393 | The Catholic University of Korea, Bucheon St. Mary's Hospital · National Cancer Center · CHA Bundang Medical Center, CHA University 외 19곳 | 2020-02-13 – 2026-04-22 |
+| [NCT00455936](https://clinicaltrials.gov/study/NCT00455936) | First-line Gefitinib Versus Chemotherapy for Lung Adenocarcinoma in Never Smoker | Phase 3 | Completed | 315 | National Cancer Center, Korea · Samsung Medical Center · Asan Medical Center | 2005-10 – 2010-03 |
+| [NCT01544179](https://clinicaltrials.gov/study/NCT01544179) | A Study of IRESSA Treatment Beyond Progression in Addition to Chemotherapy Versus Chemotherapy Alone | Phase 3 | Completed | 265 | Research Site | 2012-03-15 – 2019-11-20 |
+| [NCT01017874](https://clinicaltrials.gov/study/NCT01017874) | A Study of Alimta/Cisplatin/Gefitinib for Asian Non-smoking Participants With Non Small Cell Lung Cancer | Phase 3 | Completed | 236 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-11 – 2014-10 |
+| [NCT03381066](https://clinicaltrials.gov/study/NCT03381066) | A Phase III, Randomized, Multi-center Study to Determine the Efficacy of the Intercalating Combination Treatment of Chemotherapy and Gefitinib or Chem… | Phase 3 | Unknown | 225 | Department of Oncology, Yonsei University College of Medicine | 2018-04-10 – 2022-12 |
+| [NCT00478049](https://clinicaltrials.gov/study/NCT00478049) | Iressa as Second Line Therapy in Advanced NSCLC-Asia | Phase 3 | Completed | 163 | Research Site | 2005-09 – 2009-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 39건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-gefitinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -141,6 +166,7 @@ Gefitinib은 EGFR 티로신 키나제 억제제로, 한국에서 EGFR 변이 양
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -78,6 +78,27 @@ TxGNN 모델은 **중증 비증식성 당뇨망막병증(Severe Nonproliferative
 | [38899553](https://pubmed.ncbi.nlm.nih.gov/38899553/) | 2024 | 코호트 연구 (관찰연구) | Diabetes Obes Metab | 골다공증 환자에서 Denosumab이 비스포스포네이트 대비 제2형 당뇨병 발생, 족부 궤양 위험, 전체 사망률을 낮추는 것으로 보고됨. 제목이 잘려 있어 망막병증 결과는 확인 불가 |
 | [36960265](https://pubmed.ncbi.nlm.nih.gov/36960265/) | 2023 | 관찰/코호트 연구 | Cureus | 제2형 당뇨병 성인의 FRAX 골절 위험 평가 도구 사용 평가. 망막병증 결과와 무관 |
 
+<!-- review:begin kr-lt-20261225-denosumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Denosumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06272227](https://clinicaltrials.gov/study/NCT06272227) | Effect of Alfacalcidol on Muscle Function in Osteoporosis Patients | Phase 4 | Unknown | 340 | Division of Endocrinology, Department of internal Medicine, Yonsei University College of Medicine, Severance Hospital | 2024-02-13 – 2025-09-01 |
+| [NCT07988487](https://clinicaltrials.gov/study/NCT07988487) | Denosumab Followed by Zoledronic Acid in Postmenopausal Women With Advanced Osteopenia | Phase 4 | Not Yet Recruiting | 200 | The Catholic University of Korea, Yeouido St. Mary's Hospital | 2026-12 – 2029-12 |
+| [NCT04241211](https://clinicaltrials.gov/study/NCT04241211) | Comparative Study for Incidence of Proximal Junctional Kyphosis Between Parathyroid Hormone and Denosumab Following Adult Spinal Deformity Surgery : A… | Phase 4 | Unknown | 64 | Ho joong Kim | 2014-01-01 – 2020-12-31 |
+| [NCT01077154](https://clinicaltrials.gov/study/NCT01077154) | Study of Denosumab as Adjuvant Treatment for Women With High Risk Early Breast Cancer Receiving Neoadjuvant or Adjuvant Therapy (D-CARE) | Phase 3 | Terminated | 4509 | Research Site | 2010-06-02 – 2018-03-26 |
+| [NCT01345019](https://clinicaltrials.gov/study/NCT01345019) | Denosumab Compared to Zoledronic Acid in the Treatment of Bone Disease in Patients With Multiple Myeloma | Phase 3 | Completed | 1718 | Research Site | 2012-05-17 – 2019-03-29 |
+| [NCT01575873](https://clinicaltrials.gov/study/NCT01575873) | Efficacy and Safety of Denosumab Compared With Risedronate in Individuals Taking Glucocorticoids | Phase 3 | Completed | 795 | Research Site | 2012-03-28 – 2017-06-29 |
+| [NCT01457950](https://clinicaltrials.gov/study/NCT01457950) | A Study in Korean Postmenopausal Women With Osteoporosis to Evaluate the Efficacy and Safety of Denosumab | Phase 3 | Completed | 135 | GSK Investigational Site | 2011-11 – 2013-06 |
+| [NCT04907539](https://clinicaltrials.gov/study/NCT04907539) | A Study to Assess Efficacy of RXC004 +/- Nivolumab in Ring Finger Protein 43 (RNF43) or R-spondin (RSPO) Aberrated, Metastatic, Microsatellite Stable,… | Phase 2 | Completed | 25 | National Cancer Center · Seoul National University Hospital · Severance Hospital, Yonsei University Health System - Medical Oncology 외 2곳 | 2021-11-08 – 2024-04-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-denosumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -160,6 +181,7 @@ TxGNN 점수는 매우 높지만(0.9963), 중증 비증식성 당뇨망막병증
 | 2026-12-01 | 단일·복합 표기: “이 밖에 5건의 허가(오센벨트주, 엑스브릭주, 메디팁데노수맙프리필드시린지…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-12-01 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 정보: “Denosumab은 한국에서 10건의 허가증으로 시판 중인 RANKL 중…” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 14건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

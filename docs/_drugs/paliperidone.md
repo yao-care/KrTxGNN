@@ -68,6 +68,31 @@ TxGNN 모델은 **유전성 망막이영양증(retinal dystrophy with or without
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-paliperidone-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Paliperidone을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00761189](https://clinicaltrials.gov/study/NCT00761189) | PaliperidoNe Extended-Release [ER] Dosing and Clinical Response in Acute Schizophrenia | Phase 4 | Completed | 491 | Bucheon-Si Gyeonggi-Do · Changnyung · Chunjoo 외 17곳 | 2008-02 – 2010-07 |
+| [NCT00761605](https://clinicaltrials.gov/study/NCT00761605) | Phase 4 Study to Evaluate Efficacy of Paliperidone Extended-Release(ER) in Schizophrenic Participants | Phase 4 | Completed | 387 | Chunchun · Incheon · Inchun 외 5곳 | 2008-04 – 2010-10 |
+| [NCT00784238](https://clinicaltrials.gov/study/NCT00784238) | Efficacy Study of Paliperidone to Evaluate Subjective Change in Well-being and Drug Attitude in Schizophrenic Participants | Phase 4 | Completed | 289 | Busan · Changnyeong · Chungcheongbuk-Do 외 8곳 | 2008-04 – 2011-01 |
+| [NCT01527305](https://clinicaltrials.gov/study/NCT01527305) | A Study to Evaluate the Effectiveness and Safety of Paliperidone Palmitate in Subjects With Acute Schizophrenia | Phase 4 | Completed | 212 | Busan · Goyang · Gyeonggi-do 외 4곳 | 2012-06-22 – 2013-12-31 |
+| [NCT00761579](https://clinicaltrials.gov/study/NCT00761579) | Paliperidone Extended Release(ER) Effectiveness Study to Evaluate the Objective Symptom Change and Symptomatic Remission | Phase 4 | Completed | 190 | Busan · Chunjoo · Daegu 외 5곳 | 2008-04 – 2010-12 |
+| [NCT00946985](https://clinicaltrials.gov/study/NCT00946985) | 28-30 Month Study Comparing Paliperidone Palmitate With Oral Risperidone for Treating Adults Diagnosed With Schizophrenia Within the Past 5 Years | Phase 4 | Terminated | 163 | Gwangju · Gyeonggi-do · Jeonju 외 1곳 | 2009-06 – 2010-03 |
+| [NCT01682161](https://clinicaltrials.gov/study/NCT01682161) | A Comparative Study to Evaluate the Evolution of Medication Satisfaction and Adherence in Patients Unsatisfied With Current Oral Atypical Antipsychoti… | Phase 4 | Completed | 154 | Buchun · Cheonan · Chungcheongbuk-Do 외 6곳 | 2012-01 – 2013-09 |
+| [NCT01157585](https://clinicaltrials.gov/study/NCT01157585) | Efficacy and Safety of Paliperidone ER in First Episode Psychosis | Phase 4 | Completed | 75 | Department of Psychiatry, Korea University College of Medicine, Ansan Hospital · Department of Psychiatry, Kangwon National University College of Medicine · Department of Psychiatry, Kyungpook national University School of Medicine 외 9곳 | 2010-02 – 2013-02 |
+| [NCT00827840](https://clinicaltrials.gov/study/NCT00827840) | Paliperidone Extended-Release (ER) Versus Risperidone for Neurocognitive Function in Patients With Schizophrenia | Phase 4 | Completed | 58 | Dept. of Psychiatry, Chonnam National Univeristy Hospital | 2008-11 – 2011-02 |
+| [NCT01284959](https://clinicaltrials.gov/study/NCT01284959) | Different Safety Profile of Risperidone and Paliperidone Extended-release | Phase 4 | Completed | 34 | Chonbuk national university hospital | 2010-06 – 2010-12 |
+| [NCT01860781](https://clinicaltrials.gov/study/NCT01860781) | The Effect of Paliperidone Palmitate in Schizophrenia | Phase 4 | Completed | 30 | Seoul National University Hospital | 2011-08 – 2015-12 |
+| [NCT01399450](https://clinicaltrials.gov/study/NCT01399450) | Paliperidone ER(Invega®) on Depressive Symptoms of Schizophrenia Patients | Phase 4 | Completed | 11 | Dongguk University International Hospital · Seoul National University Hospital | 2011-08 – 2016-11 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 23건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-paliperidone-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -151,6 +176,7 @@ TxGNN 모델은 **유전성 망막이영양증(retinal dystrophy with or without
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
 | 2026-11-24 | 허가 건수: “이 외에 인베가서방정9밀리그램(허가번호 202000409)이 있어 총 6건입니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 13건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

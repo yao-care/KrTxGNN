@@ -81,6 +81,26 @@ TxGNN 모델은 **삼차신경 신생물**에 효과가 있을 수 있다고 예
 | [33989821](https://pubmed.ncbi.nlm.nih.gov/33989821/) | 2021 | 증례 보고 | World Neurosurg | 추체사대 수막종에 의한 삼차신경통을 수술로 치료 |
 | [3181365](https://pubmed.ncbi.nlm.nih.gov/3181365/) | 1988 | 동물 연구 | Exp Neurol | 실험적 신경종에서 carbamazepine이 자발적 신경 활동을 억제 (종양 치료 효과가 아님) |
 
+<!-- review:begin kr-lt-20261225-carbamazepine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Carbamazepine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00807989](https://clinicaltrials.gov/study/NCT00807989) | The Efficacy and Safety of Low Dose Combination of LTG and VPA Compared to CBZ Monotherapy | Phase 4 | Completed | 207 | Yonsei Medical Center | 2008-03 – 2012-05 |
+| [NCT01127256](https://clinicaltrials.gov/study/NCT01127256) | Comparative Study of Zonisamide and Carbamazepine as an Initial Monotherapy: Efficacy and Safety Evaluation | Phase 4 | Completed | 200 | Seoul National Univ. Bundang Hosp. · Dongguk Univ. Ilsan Hosp. · Inha Univ. Hosp. 외 9곳 | 2006-05-31 – 2009-07-31 |
+| [NCT00896987](https://clinicaltrials.gov/study/NCT00896987) | Lamotrigine Cognitive Function Study in Adult Untreated Epilepsies | Phase 4 | Completed | 121 | Asan Medical Center | 2006-05 – 2008-12 |
+| [NCT01243177](https://clinicaltrials.gov/study/NCT01243177) | Trial Comparing the Efficacy and Safety of Lacosamide (LCM) to Carbamazepine Controlled-Release (CBZ-CR); Initial Monotherapy in Epilepsy; Subjects Ag… | Phase 3 | Completed | 888 | 525 · 521 · 518 외 6곳 | 2011-04 – 2015-08 |
+| [NCT00477295](https://clinicaltrials.gov/study/NCT00477295) | A Double-blind Study to Compare the Efficacy and Safety of Zonisamide and Carbamazepine as Monotherapy, in Newly Diagnosed Partial Epilepsy | Phase 3 | Completed | 583 | Anyang · Seoul · Wŏnju | 2007-05 – 2011-01 |
+| [NCT01465997](https://clinicaltrials.gov/study/NCT01465997) | Evaluating Long Term Safety of Lacosamide (LCM) to Carbamazepine Controlled-release (CBZ-CR); Initial Monotherapy in Epilepsy Subjects 16 Years and Ol… | Phase 3 | Completed | 551 | 525 · 521 · 518 외 5곳 | 2012-05 – 2017-01 |
+| [NCT00848549](https://clinicaltrials.gov/study/NCT00848549) | Assessing The Long-Term Safety And To Explore The Long-Term Efficacy Of Zonisamide As Monotherapy In Newly Diagnosed Partial Seizures | Phase 3 | Completed | 295 | Anyang · Seoul · Wŏnju | 2008-10 – 2011-11 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 7건이 확인되었고 그중 7건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-carbamazepine-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 본문은 데이터에 없고 허가 문서 링크만 제공되어, 적응증 열은 생략했습니다. 허가 건수와 상태는 빠른 개요와 아래 표에 있습니다. 아래는 주요 5건입니다.
@@ -166,6 +186,7 @@ TxGNN 모델은 **삼차신경 신생물**에 효과가 있을 수 있다고 예
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Tegretol (carbamazepine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d409411-aa9f-4f3a-a52c-fbcb0c3ec053) |
 | 2026-11-24 | 단일·복합 표기: “13건 모두 단일 성분 제제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 13건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

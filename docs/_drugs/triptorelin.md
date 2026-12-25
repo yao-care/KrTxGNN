@@ -69,6 +69,21 @@ Triptorelin은 GnRH(성선자극호르몬 분비호르몬) 작용제로, 국내�
 |------|-----|------|------|---------|
 | [41822646](https://pubmed.ncbi.nlm.nih.gov/41822646/) | 2026 | Case report | Cureus | 테스토스테론 차단제(Triptorelin 등)를 쓰던 트랜스젠더 여성에서 사이클로스포린이 전신 다모증을 유발한 증례. 안드로겐 억제 상태에서도 발생했다는 내용이며, Triptorelin의 치료 효과를 보여 주지 않음 |
 
+<!-- review:begin kr-lt-20261225-triptorelin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Triptorelin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04248621](https://clinicaltrials.gov/study/NCT04248621) | Androgen Deprivation Therapy on Bone Mineral Density Change in Prostate Cancer Patients | Phase 4 | Unknown | 164 | Department of Urology, Chungbuk National University, College of Medicine · Department of Urology, Kyungpook National University, School of Medicine · Department of Urology, Yeungnam University, College of Medicine 외 7곳 | 2020-01-23 – 2022-12-31 |
+| [NCT01402336](https://clinicaltrials.gov/study/NCT01402336) | GnRH Antagonist Versus GnRH Agonist in Polycystic Ovary Syndrome During in Vitro Fertilization - Embryo Transfer | Phase 3 | Completed | 43 | Seoul National University Hospital | 2011-06 – 2016-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 2건이 확인되었고 그중 2건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-triptorelin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -153,6 +168,7 @@ Triptorelin은 GnRH(성선자극호르몬 분비호르몬) 작용제로, 국내�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Trelstar (triptorelin pamoate) prescribing information, Verity Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b84d62-a369-a4b7-5c41-dd1f553a18f3) |
 | 2026-11-24 | 단일·복합 표기: “6건 모두 단일제이며 유효 상태입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

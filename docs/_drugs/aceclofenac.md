@@ -60,6 +60,29 @@ Aceclofenac은 한국에서 단일 성분 제제로 다수 허가된 비스테�
 
 따라서 이 예측은 TxGNN 모델(딥러닝)이 계산한 결과이며, 관련 질환 간에 모델이 학습한 유사성을 반영할 수 있을 뿐 생물학적 근거는 아닙니다. 기전상 타당성은 현재 입증되지 않았습니다.
 
+<!-- review:begin kr-lt-20261225-aceclofenac-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Aceclofenac을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01912066](https://clinicaltrials.gov/study/NCT01912066) | A Multicenter, Double Blinded, Randomized, Parallel Assignment Study to Demonstrate the Efficacy of DA9601 | Phase 4 | Completed | 520 | Inje University Busan Paik Hospital | 2012-09 – 2014-03 |
+| [NCT02682524](https://clinicaltrials.gov/study/NCT02682524) | Phase IV Clinical Trial to Evaluate the Efficacy and Safety of PlbCR and Aceclofenac in the Treatment of Patients With Osteoarthritis of the Knee | Phase 4 | Completed | 191 | Inha university hospital | 2015-08 – 2016-03 |
+| [NCT02883569](https://clinicaltrials.gov/study/NCT02883569) | Comparative Effectiveness Study for Surgery vs. Non-Surgery in Patients With Low Back Pain | N/A | Completed | 1102 | Seoul National University Hospital | 2016-09 – 2021-12 |
+| [NCT05181124](https://clinicaltrials.gov/study/NCT05181124) | Compare Pharmacokinetics and Safety of JP-1366 Between Korean and Caucasian | Phase 1 | Completed | 88 | Cha University Bundang Medical Center | 2021-03-05 – 2021-03-23 |
+| [NCT05237297](https://clinicaltrials.gov/study/NCT05237297) | Study to Evaluate Pharmacokinetic Drug Interactions and Safety of Naproxen, Aceclofenac, Celecoxib and Ilaprazole | Phase 1 | Completed | 72 | Severance Hospital | 2022-02-17 – 2022-07-27 |
+| [NCT04639804](https://clinicaltrials.gov/study/NCT04639804) | Pharmacokinetic Interaction Between Tegoprazan and NSAIDs After Multiple Oral Dosing in Healthy Male Volunteers | Phase 1 | Completed | 60 | Chonbuk National University Hospital | 2020-06-06 – 2020-07-29 |
+| [NCT01869985](https://clinicaltrials.gov/study/NCT01869985) | Partial Replicated Crossover Clinical Study to Compare Pharmacokinectic Characteristics of Eperisone Hydrochloride and Aceclofenac With HCP1104 Treatm… | Phase 1 | Completed | 30 | Asan Medical Center | 2013-08 – 2014-01 |
+| [NCT03127046](https://clinicaltrials.gov/study/NCT03127046) | Drug-drug Interaction Between Aceclofenac 200 mg and Esomeprazole 20 mg in Healthy Male Volunteers | Phase 1 | Unknown | 30 | Chonbuk National University Hospital. | 2017-03-31 – 2017-04-23 |
+| [NCT05558150](https://clinicaltrials.gov/study/NCT05558150) | Study to Evaluate Pharmacokinetic Drug Interactions and Safety of Ilaprazole and Aceclofenac | Phase 1 | Completed | 24 | Severance Hospital | 2022-11-10 – 2022-12-22 |
+| [NCT02289274](https://clinicaltrials.gov/study/NCT02289274) | Study to Compare Pharmacokinetic Characteristics of Eperisone and Aceclofenac With NVP-1203 | Phase 1 | Withdrawn | 0 | Navipharm | 2019-11 – 2019-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 10건이 확인되었고 그중 10건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-aceclofenac-1 -->
+
 ## 한국 시판 정보
 
 아래는 현재 확인된 허가 중 주요 5건입니다. 허가 적응증 문구는 링크 형태의 문서 참조만 제공되어 본문을 요약할 수 없었습니다. 전체 목록은 일부일 수 있습니다.
@@ -132,6 +155,7 @@ Aceclofenac은 한국에서 단일 성분 제제로 다수 허가된 비스테�
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “아래는 현재 확인된 단일 성분 허가 중 주요 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 18건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

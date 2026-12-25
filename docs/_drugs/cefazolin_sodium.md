@@ -73,6 +73,22 @@ TxGNN 모델은 **감염성 중이염(infectious otitis media)**에 효과가 �
 | [39567876](https://pubmed.ncbi.nlm.nih.gov/39567876/) | 2025 | 증례 보고 | Annals of Otology, Rhinology, and Laryngology | 급성 중이염의 합병증인 소아 그라데니고 증후군에서 ceftazidime과 cefazolin 병용 경험적 치료를 보고했습니다. 세파졸린 단독 기여도는 분리할 수 없습니다. |
 | [3742953](https://pubmed.ncbi.nlm.nih.gov/3742953/) | 1986 | 고찰 | Clinical Pharmacy | 스티븐스-존슨 증후군 관리에 관한 증례 및 문헌 고찰로, 이 적응증과는 관련이 없습니다. |
 
+<!-- review:begin kr-lt-20261225-cefazolin_sodium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Cefazolin Sodium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05199324](https://clinicaltrials.gov/study/NCT05199324) | Early Oral Switch for Uncomplicated Gram-negative Bacteraemia | Phase 4 | Completed | 720 | Seoul National University Bandang Hospital · Samsung Medical Center | 2022-06-03 – 2026-07-23 |
+| [NCT01503606](https://clinicaltrials.gov/study/NCT01503606) | Duration of Antibiotics Treatment With Cefazolin and Clarithromycin in Women With Preterm Premature Rupture of Membrane | Phase 3 | Completed | 151 | Samsung Medical center, Sungkyunkwan University School of Medicine | 2011-10 – 2021-12 |
+| [NCT01401179](https://clinicaltrials.gov/study/NCT01401179) | Antibiotics Study in Preterm Premature Rupture of the Membranes | Phase 3 | Completed | 101 | Samsung Medical center | 2005-04 – 2010-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 3건이 확인되었고 그중 3건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-cefazolin_sodium-1 -->
+
 ## 한국 시판 정보
 
 허가 목록은 일부만 제시된 것일 수 있습니다. 목록의 허가 적응증 항목에는 문서 링크만 기록되어 있어 적응증 텍스트는 확인되지 않았습니다. 아래는 유효 허가 중 5건입니다.
@@ -136,6 +152,7 @@ TxGNN 모델은 **감염성 중이염(infectious otitis media)**에 효과가 �
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 14건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

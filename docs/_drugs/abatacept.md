@@ -85,6 +85,31 @@ TxGNN 모델은 **강직성 척추염(ankylosing spondylitis)**에 효과가 있
 | [21624184](https://pubmed.ncbi.nlm.nih.gov/21624184/) | 2011 | 리뷰 | Arthritis Res Ther | 류마티스 질환의 새로운 표적 치료제 개관 |
 | [39963138](https://pubmed.ncbi.nlm.nih.gov/39963138/) | 2025 | 리뷰/가이드라인 | Front Immunol | 생물학제제 투여 중인 자가면역 관절염 환자의 결핵 위험 관리 |
 
+<!-- review:begin kr-lt-20261225-abatacept-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Abatacept을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05822583](https://clinicaltrials.gov/study/NCT05822583) | Strategies and Treatments for Respiratory Infections &Amp; Viral Emergencies (STRIVE): Immune Modulation Strategy Trial | Phase 4 | Completed | 285 | Seoul National University Bundang Hospital (612-904) · National Medical Center (612-905) · Asan Medical Center (612-901) 외 2곳 | 2023-07-06 – 2025-08-11 |
+| [NCT03737708](https://clinicaltrials.gov/study/NCT03737708) | A Study Comparing Biologics + Methotrexate With Biologics + Tacrolimus in Patients With Rheumatoid Arthritis (RA) | Phase 4 | Completed | 21 | Site KR82003 · Site KR82007 · Site KR82006 외 7곳 | 2019-02-13 – 2020-06-16 |
+| [NCT00559585](https://clinicaltrials.gov/study/NCT00559585) | Methotrexate-Inadequate Response Study | Phase 3 | Completed | 2492 | Local Institution | 2008-01 – 2014-09 |
+| [NCT00122382](https://clinicaltrials.gov/study/NCT00122382) | Remission and Joint Damage Progression in Early Rheumatoid Arthritis | Phase 3 | Completed | 1052 | Local Institution | 2005-07 – 2009-02 |
+| [NCT02504268](https://clinicaltrials.gov/study/NCT02504268) | Effects of Abatacept in Patients With Early Rheumatoid Arthritis | Phase 3 | Completed | 994 | Local Institution | 2015-09-03 – 2020-03-19 |
+| [NCT01714817](https://clinicaltrials.gov/study/NCT01714817) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 3 | Terminated | 695 | Local Institution | 2013-01-22 – 2018-05-30 |
+| [NCT03086343](https://clinicaltrials.gov/study/NCT03086343) | A Phase 3 Study to Compare Upadacitinib to Abatacept in Subjects With Rheumatoid Arthritis on Stable Dose of Conventional Synthetic Disease- Modifying… | Phase 3 | Completed | 657 | SMG-SNU Boramae Medical Center /ID# 155788 · The Catholic University of Korea, Yeouido St. Mary's Hospital /ID# 155231 · Asan Medical Center /ID# 154639 | 2017-05-09 – 2023-06-06 |
+| [NCT00410410](https://clinicaltrials.gov/study/NCT00410410) | A Study of Abatacept in Patients With Active Ulcerative Colitis | Phase 3 | Completed | 591 | Local Institution | 2006-12 – 2009-11 |
+| [NCT01142726](https://clinicaltrials.gov/study/NCT01142726) | Efficacy and Safety Study of Abatacept Subcutaneous Plus Methotrexate in Inducing Remission in Adults With Very Early Rheumatoid Arthritis | Phase 3 | Completed | 511 | Local Institution | 2010-12 – 2014-10 |
+| [NCT00095147](https://clinicaltrials.gov/study/NCT00095147) | Abatacept and Infliximab in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 3 | Completed | 431 | Local Institution | 2005-02 – 2009-07 |
+| [NCT00430677](https://clinicaltrials.gov/study/NCT00430677) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 2/3 | Terminated | 423 | Local Institution | 2007-06 – 2011-08 |
+| [NCT02915159](https://clinicaltrials.gov/study/NCT02915159) | A Study to Assess the Efficacy and Safety of Abatacept in Adults With Active Primary Sjögrens Syndrome | Phase 3 | Completed | 250 | Local Institution | 2016-12-06 – 2019-07-23 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 15건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-abatacept-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -156,6 +181,7 @@ TxGNN 모델은 **강직성 척추염(ankylosing spondylitis)**에 효과가 있
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
 | 2026-11-24 | 단일·복합 표기: “두 허가증 모두 단일 성분 제품이며 현재 유효합니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

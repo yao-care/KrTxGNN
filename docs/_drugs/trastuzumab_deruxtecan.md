@@ -64,6 +64,31 @@ Trastuzumab deruxtecan은 HER2를 표적으로 하는 항체-약물 접합체(AD
 
 HER2 표적화 또는 topoisomerase I 억제가 약물 유발 골다공증의 예방·치료와 연결되는 생물학적 경로는 확인되지 않습니다. 기존 적응증(종양)과 신규 적응증(골대사 질환) 사이에도 기전상 뚜렷한 연관성을 제시하기 어렵습니다. 오히려 세포독성 payload는 골 회전율에 부정적 영향을 줄 가능성이 있어, 근거 없이 치료 역할을 기대하기는 어렵습니다. TxGNN 점수(0.9931)는 TxGNN 모델(딥러닝)이 산출한 값으로, 모델이 관련 질환 사이에서 학습한 유사성을 반영할 수 있을 뿐 생물학적 근거는 아니며 어떤 시험이나 문헌으로도 뒷받침되지 않습니다.
 
+<!-- review:begin kr-lt-20261225-trastuzumab_deruxtecan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Trastuzumab Deruxtecan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04784715](https://clinicaltrials.gov/study/NCT04784715) | Trastuzumab Deruxtecan (T-DXd) With or Without Pertuzumab Versus Taxane, Trastuzumab and Pertuzumab in HER2-positive Metastatic Breast Cancer (DESTINY… | Phase 3 | Active Not Recruiting | 1157 | Research Site | 2021-04-26 – 2029-12-31 |
+| [NCT07060807](https://clinicaltrials.gov/study/NCT07060807) | A Clinical Study of Patritumab Deruxtecan to Treat Breast Cancer (MK-1022-016) | Phase 3 | Recruiting | 1000 | Seoul National University Bundang Hospital ( Site 2703) · Gangnam Severance Hospital, Yonsei University Health System ( Site 2701) · Samsung Medical Center ( Site 2704) 외 3곳 | 2025-07-21 – 2033-07-14 |
+| [NCT05113251](https://clinicaltrials.gov/study/NCT05113251) | Trastuzumab Deruxtecan (T-DXd) Alone or in Sequence With THP, Versus Standard Treatment (ddAC-THP), in HER2-positive Early Breast Cancer | Phase 3 | Active Not Recruiting | 927 | Research Site | 2021-10-25 – 2027-04-30 |
+| [NCT04494425](https://clinicaltrials.gov/study/NCT04494425) | Study of Trastuzumab Deruxtecan (T-DXd) vs Investigator's Choice Chemotherapy in HER2-low, Hormone Receptor Positive, Metastatic Breast Cancer | Phase 3 | Active Not Recruiting | 866 | Research Site | 2020-07-24 – 2026-06-19 |
+| [NCT06764875](https://clinicaltrials.gov/study/NCT06764875) | A Phase Ⅲ Study of Rilvegostomig in Combination With Fluoropyrimidine and Trastuzumab Deruxtecan as the First-line Treatment for HER2-positive Gastric… | Phase 3 | Recruiting | 840 | Research Site | 2025-03-01 – 2030-12-09 |
+| [NCT06731478](https://clinicaltrials.gov/study/NCT06731478) | Study of TDXd, Chemotherapy, Pembrolizumab, and Trastuzumab in First-Line Metastatic HER2-Positive Gastric or Gastroesophageal Junction Cancer | Phase 3 | Recruiting | 726 | Chungbuk National University Hospital · Kyungpook National University Chilgok Hospital · National Cancer Center 외 11곳 | 2025-02-27 – 2030-02-01 |
+| [NCT07022483](https://clinicaltrials.gov/study/NCT07022483) | A Study of Trastuzumab Deruxtecan Versus Standard of Care Chemotherapy for HER2-Expressing (IHC 3+/2+) Endometrial Cancer in Adjuvant Setting | Phase 3 | Recruiting | 710 | Keimyung University Dongsan Hospital · National Cancer Center · Korea University Anam Hospital 외 5곳 | 2025-09-30 – 2032-03-23 |
+| [NCT06899126](https://clinicaltrials.gov/study/NCT06899126) | Study of Trastuzumab Deruxtecan, Pembrolizumab, and Platinum-based Chemotherapy in First-line HER2 Overexpressing Non-small Cell Lung Cancer | Phase 3 | Recruiting | 686 | Chungbuk National University Hospital · National Cancer Center · Gyeongsang National University Hospital 외 6곳 | 2025-10-24 – 2032-11-24 |
+| [NCT06467357](https://clinicaltrials.gov/study/NCT06467357) | Phase 3 Study of T-DXd and Rilvegostomig Versus SoC in Advanced HER2-expressing Biliary Tract Cancer | Phase 3 | Recruiting | 620 | Research Site | 2024-08-12 – 2029-05-16 |
+| [NCT03523585](https://clinicaltrials.gov/study/NCT03523585) | DS-8201a in Pre-treated HER2 Breast Cancer That Cannot be Surgically Removed or Has Spread [DESTINY-Breast02] | Phase 3 | Completed | 608 | Inha University Hospital · Seoul National University Bundang Hospital · The Catholic University of Korea, St. Vincent's Hospital 외 10곳 | 2018-08-01 – 2025-12-23 |
+| [NCT06989112](https://clinicaltrials.gov/study/NCT06989112) | DESTINY-Endometrial01: A Phase III Study of Trastuzumab Deruxtecan Plus Rilvegostomig or Pembrolizumab as First-Line Treatment of HER2-Expressing (IHC… | Phase 3 | Recruiting | 600 | Research Site | 2025-03-27 – 2031-02-19 |
+| [NCT06819007](https://clinicaltrials.gov/study/NCT06819007) | Study of Trastuzumab Deruxtecan With Bevacizumab Versus Bevacizumab Monotherapy for First-line Maintenance in HER2-Expressing Ovarian Cancer (DESTINY-… | Phase 3 | Recruiting | 582 | Keimyung University Dongsan Hospital · National Cancer Center · CHA Bundang Medical Center, CHA University 외 7곳 | 2025-03-19 – 2032-01-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 35건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-trastuzumab_deruxtecan-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -138,6 +163,7 @@ HER2 표적화 또는 topoisomerase I 억제가 약물 유발 골다공증의 �
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
 | 2026-12-01 | „엔허투주로 시판“ → 허가 자료의 제품명 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

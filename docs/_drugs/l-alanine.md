@@ -69,6 +69,20 @@ L-알라닌은 비필수 아미노산으로, 한국에서는 복합 수액제의
 | [26315331](https://pubmed.ncbi.nlm.nih.gov/26315331/) | 2016 | 리뷰 | Diabetic Medicine | 당뇨병성 간경화가 미세혈관 합병증일 가능성 |
 | [10926110](https://pubmed.ncbi.nlm.nih.gov/10926110/) | 2000 | 리뷰 | Advances in Renal Replacement Therapy | 말기 신부전·신장이식 환자의 위장관 및 간 질환(위마비 빈도 증가 포함) |
 
+<!-- review:begin kr-lt-20261225-l-alanine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 L-Alanine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03341169](https://clinicaltrials.gov/study/NCT03341169) | Impact of Perioperative Treatment With Intravenous Glutamine on Myocardial Protection in Cardiac Surgery Patients With Aortic Stenosis | N/A | Unknown | 108 | Department of Anesthesiology and Pain Medicine, Yonsei University College of Medicine | 2018-03-20 – 2019-09-28 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 1건이 확인되었고 그중 1건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-l-alanine-1 -->
+
 ## 한국 시판 정보
 
 아래 허가는 모두 복합제이며, 이 목록은 일부일 수 있습니다. 허가 적응증 텍스트는 데이터에 기재되어 있지 않고 허가사항 문서 링크만 제공됩니다.
@@ -140,6 +154,7 @@ L-알라닌은 비필수 아미노산으로, 한국에서는 복합 수액제의
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

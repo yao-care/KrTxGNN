@@ -21,7 +21,7 @@
   "items_current": 2809
  },
  "reviews": {
-  "records": 2151,
+  "records": 2747,
   "pages": 1009,
   "public_pages_with_records": 908,
   "by_action": {
@@ -29,7 +29,7 @@
    "mechanism": 695,
    "rereview": 1,
    "rereview_result": 1,
-   "section": 905
+   "section": 1501
   }
  },
  "fhir": {
@@ -43,7 +43,7 @@
    "l": "L2",
    "lt": 20,
    "lv": 20,
-   "r": 4,
+   "r": 5,
    "i": "chronic hepatitis B virus infection"
   },
   {
@@ -52,7 +52,7 @@
    "l": "L4",
    "lt": 20,
    "lv": 19,
-   "r": 2,
+   "r": 3,
    "i": "migraine disorder"
   },
   {
@@ -61,7 +61,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 3,
+   "r": 4,
    "i": "단지증-합지증 증후군"
   },
   {
@@ -70,7 +70,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 4,
+   "r": 5,
    "i": "renal hypodysplasia/aplasia"
   },
   {
@@ -79,7 +79,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 19,
-   "r": 3,
+   "r": 4,
    "i": "흉막 선양종양"
   },
   {
@@ -88,7 +88,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 3,
+   "r": 4,
    "i": "베타-케토티올라제 결핍증"
   },
   {
@@ -97,7 +97,7 @@
    "l": "L2",
    "lt": 20,
    "lv": 19,
-   "r": 2,
+   "r": 3,
    "i": "migraine disorder"
   },
   {
@@ -106,7 +106,7 @@
    "l": "L1",
    "lt": 18,
    "lv": 18,
-   "r": 2,
+   "r": 3,
    "i": "eye disease"
   }
  ],
@@ -117,7 +117,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "담낭 선편평상피암"
   },
   {
@@ -135,7 +135,7 @@
    "l": "L5",
    "lt": 3,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "nephrogenic syndrome of inappropriate antidiuresis"
   }
  ],
@@ -147,7 +147,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 6,
+   "r": 7,
    "i": "glaucoma"
   },
   {
@@ -156,7 +156,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 5,
+   "r": 6,
    "i": "비강 질환"
   },
   {
@@ -165,17 +165,8 @@
    "l": "L5",
    "lt": 4,
    "lv": 4,
-   "r": 5,
+   "r": 6,
    "i": "Hodgkins lymphoma"
-  },
-  {
-   "t": "Etoricoxib",
-   "u": "/drugs/etoricoxib/",
-   "l": "L5",
-   "lt": 12,
-   "lv": 6,
-   "r": 5,
-   "i": "migraine disorder"
   },
   {
    "t": "Mometasone",
@@ -183,17 +174,26 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 5,
+   "r": 6,
    "i": "primary cutaneous T-cell lymphoma"
   },
   {
-   "t": "Potassium Iodide",
-   "u": "/drugs/potassium-iodide/",
-   "l": "L4",
+   "t": "Ropinirole Hydrochloride",
+   "u": "/drugs/ropinirole-hydrochloride/",
+   "l": "L3",
    "lt": 0,
    "lv": 20,
-   "r": 5,
-   "i": "nasal cavity disease"
+   "r": 6,
+   "i": "주의력결핍 과잉행동장애"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "l": "L5",
+   "lt": 3,
+   "lv": 3,
+   "r": 6,
+   "i": "Hodgkins lymphoma"
   }
  ],
  "example": {
@@ -202,169 +202,156 @@
   "l": "L1",
   "lt": 18,
   "lv": 18,
-  "r": 2,
+  "r": 3,
   "i": "eye disease"
  },
  "recent_reviews": [
   {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zolpidem Tartrate",
-   "u": "/drugs/zolpidem-tartrate/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zolmitriptan",
-   "u": "/drugs/zolmitriptan/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zinc Oxide",
-   "u": "/drugs/zinc-oxide/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 5건 기준)",
+   "s": "한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Zanubrutinib",
    "u": "/drugs/zanubrutinib/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "s": "한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Zanamivir",
    "u": "/drugs/zanamivir/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zaltoprofen",
-   "u": "/drugs/zaltoprofen/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Xylometazoline Hydrochloride",
-   "u": "/drugs/xylometazoline-hydrochloride/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 19건 기준)",
+   "s": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Warfarin Sodium",
    "u": "/drugs/warfarin-sodium/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 5건 기준)",
+   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Vortioxetine Hydrobromide",
    "u": "/drugs/vortioxetine-hydrobromide/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 14건 기준)",
+   "s": "한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Vonoprazan Fumarate",
    "u": "/drugs/vonoprazan-fumarate/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+   "s": "한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Voglibose",
    "u": "/drugs/voglibose/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 12건 기준)",
+   "s": "한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Vitamin A",
    "u": "/drugs/vitamin-a/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
+   "s": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Vinorelbine",
    "u": "/drugs/vinorelbine/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 2건 기준)",
+   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Vincristine Sulfate",
    "u": "/drugs/vincristine-sulfate/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 4건 기준)",
+   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Vinblastine Sulfate",
    "u": "/drugs/vinblastine-sulfate/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "s": "한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
+   "s": "한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Verteporfin",
    "u": "/drugs/verteporfin/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "s": "한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Verapamil Hydrochloride",
    "u": "/drugs/verapamil-hydrochloride/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 5건 기준)",
+   "s": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Venetoclax",
    "u": "/drugs/venetoclax/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 3건 기준)",
+   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Vecuronium",
    "u": "/drugs/vecuronium/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 5건 기준)",
+   "s": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Vasopressin",
    "u": "/drugs/vasopressin/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
+   "s": "한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   },
   {
    "t": "Varenicline",
    "u": "/drugs/varenicline/",
-   "s": "한국 품목허가 사실 요약 (유효 허가 2건 기준)",
+   "s": "한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vancomycin Hydrochloride",
+   "u": "/drugs/vancomycin-hydrochloride/",
+   "s": "한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Valproic Acid",
+   "u": "/drugs/valproic-acid/",
+   "s": "한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ursodeoxycholic Acid",
+   "u": "/drugs/ursodeoxycholic-acid/",
+   "s": "한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
   }
  ],
- "recent_licence_reviews": [
-  {
-   "t": "Cemiplimab",
-   "u": "/drugs/cemiplimab/",
-   "s": "„국내 허가가 취소 상태“ → 전제 삭제, 빠른 개요 안내",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ranolazine",
-   "u": "/drugs/ranolazine/",
-   "s": "삭제: “3건 모두 한국메나리니(주)의 유효한 단일 성분 허가입니다”",
-   "d": "2026-11-24"
-  }
- ],
+ "recent_licence_reviews": [],
  "files": {
   "search_index": 908,
   "drugs_json": 908

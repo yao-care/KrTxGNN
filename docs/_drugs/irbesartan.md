@@ -82,6 +82,31 @@ TxGNN 모델은 **악성 고혈압성 신질환(Malignant Hypertensive Renal Dis
 | [17142340](https://pubmed.ncbi.nlm.nih.gov/17142340/) | 2007 | 전임상(동물) | Am J Physiol Heart Circ Physiol | 신생 쥐에서 만성 간헐적 저산소증이 유도하는 관상동맥 신생혈관 형성 억제 |
 | [34626328](https://pubmed.ncbi.nlm.nih.gov/34626328/) | 2022 | 전임상(동물) | Sleep Breath | 수면무호흡 유발 심장 세포자멸사 감소 및 Sirtuin 1 상향 조절 |
 
+<!-- review:begin kr-lt-20261225-irbesartan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Irbesartan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00500604](https://clinicaltrials.gov/study/NCT00500604) | Efficacy of Irbesartan/Hydrochlorothiazide Versus Valsartan/Hydrochlorothiazide in Mild to Moderate Hypertension | Phase 4 | Completed | 1617 | Sanofi-Aventis Administrative Office | 2007-07 – 2010-01 |
+| [NCT00264212](https://clinicaltrials.gov/study/NCT00264212) | AMISH : Aprovel for Management of Isolated Systolic Hypertension | Phase 4 | Completed | 436 | Sanofi-Aventis | 2004-08 |
+| [NCT02842359](https://clinicaltrials.gov/study/NCT02842359) | Evaluation of the Fixed-dose Combination of Irbesartan/Atorvastatin in Type 2 Diabetic Patients Diagnosed With Hyperlipidemia and Hypertension | Phase 4 | Completed | 11 | Korea | 2016-08-23 – 2018-04-19 |
+| [NCT03762850](https://clinicaltrials.gov/study/NCT03762850) | A Study of the Effect and Safety of Sparsentan in the Treatment of Patients With IgA Nephropathy | Phase 3 | Completed | 406 | Travere Investigational Site | 2018-12-11 – 2026-08-19 |
+| [NCT03493685](https://clinicaltrials.gov/study/NCT03493685) | Study of Sparsentan in Patients With Primary Focal Segmental Glomerulosclerosis (FSGS) | Phase 3 | Completed | 371 | Travere Investigational Site | 2018-04-17 – 2026-03-19 |
+| [NCT05476354](https://clinicaltrials.gov/study/NCT05476354) | Clinical Efficacy and Safety Evaluation of Irbesartan and Amlodipine Combined Therapy in Essential Hypertension Patients | Phase 3 | Completed | 271 | Severance Hospital | 2022-07-05 – 2023-06-13 |
+| [NCT01442987](https://clinicaltrials.gov/study/NCT01442987) | Efficacy and Safety of Irbesartan and Atorvastatin in Hypertension and Hyperlipidemia | Phase 3 | Completed | 230 | 16 institutions including Seoul National University Hospital | 2011-05 – 2013-05 |
+| [NCT05475665](https://clinicaltrials.gov/study/NCT05475665) | Clinical Efficacy and Safety Evaluation of Irbesartan High and Amlodipine Combined Therapy in Essential Hypertension Patients | Phase 3 | Completed | 157 | Hanyang University Seoul Hospital | 2022-07-14 – 2023-06-13 |
+| [NCT04488978](https://clinicaltrials.gov/study/NCT04488978) | Phase 2 Study to Evaluate the Efficacy and Safety of Irbesartan and Amlodipine Combined or Alone in Patients With Essential Hypetension | Phase 2 | Completed | 440 | Yonsei University Health System, Severance Hospital | 2020-05-21 – 2021-11-09 |
+| [NCT00950066](https://clinicaltrials.gov/study/NCT00950066) | Irbesartan and Amlodipine Combination in Controlling Blood Pressure | Phase 2 | Completed | 270 | Sanofi-Aventis Administrative Office | 2009-07 – 2010-01 |
+| [NCT01447797](https://clinicaltrials.gov/study/NCT01447797) | A Bioequivalence Study Comparing Irbesartan/Atorvastatin Combination Tablet With Coadministration of Irbesartan and Atorvastatin | Phase 1 | Completed | 52 | Korea University Anam Hospital | 2011-09 – 2011-12 |
+| [NCT05663073](https://clinicaltrials.gov/study/NCT05663073) | Pharmacokinetics of Irbesartan/Amlodipine FDC and Co-administration of Irbesartan and Amlodipine in Healthy Volunteers | Phase 1 | Completed | 46 | H Plus Yangji Hospital | 2022-09-13 – 2023-04-21 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 15건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-irbesartan-1 -->
+
 ## 한국 시판 정보
 
 주요 허가 5건입니다. 허가 적응증은 원문 텍스트가 아닌 허가 문서 링크로만 제공되어 요약할 수 없습니다.
@@ -158,6 +183,7 @@ TxGNN 모델은 **악성 고혈압성 신질환(Malignant Hypertensive Renal Dis
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

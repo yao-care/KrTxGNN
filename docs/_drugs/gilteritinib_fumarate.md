@@ -69,6 +69,25 @@ TxGNN 점수(0.9910)는 계산상의 예측값일 뿐 임상적으로 검증되�
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-gilteritinib_fumarate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Gilteritinib Fumarate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02421939](https://clinicaltrials.gov/study/NCT02421939) | A Study of ASP2215 Versus Salvage Chemotherapy in Patients With Relapsed or Refractory Acute Myeloid Leukemia (AML) With FMS-like Tyrosine Kinase (FLT… | Phase 3 | Completed | 371 | Site KR82005 · Site KR82010 · Site KR82009 외 7곳 | 2015-10-20 – 2025-02-25 |
+| [NCT02997202](https://clinicaltrials.gov/study/NCT02997202) | A Trial of the FMS-like Tyrosine Kinase 3 (FLT3) Inhibitor Gilteritinib Administered as Maintenance Therapy Following Allogeneic Transplant for Patien… | Phase 3 | Completed | 356 | Site KR82001 · Site KR82002 · Site KR82003 외 2곳 | 2017-08-16 – 2023-05-09 |
+| [NCT02752035](https://clinicaltrials.gov/study/NCT02752035) | A Study of ASP2215 (Gilteritinib) by Itself, ASP2215 Combined With Azacitidine or Azacitidine by Itself to Treat Adult Patients Who Have Recently Been… | Phase 3 | Completed | 183 | Site KR82003 · Site KR82013 · Site KR82006 외 6곳 | 2016-08-01 – 2024-12-18 |
+| [NCT04988555](https://clinicaltrials.gov/study/NCT04988555) | A Phase 1/2 Study of Enzomenib (DSP-5336) in Patients With Acute Leukemia (Horizen-1) | Phase 1/2 | Recruiting | 606 | Chonnam National University Hwasun Hospital · Samsung Medical Center · Seoul National University Hospital 외 1곳 | 2022-02-28 – 2027-12-31 |
+| [NCT02927262](https://clinicaltrials.gov/study/NCT02927262) | A Study of ASP2215 (Gilteritinib), Administered as Maintenance Therapy Following Induction/Consolidation Therapy for Subjects With FMS-like Tyrosine K… | Phase 2 | Completed | 98 | Site KR82005 · Site KR82014 · Site KR82013 외 5곳 | 2017-01-10 – 2024-02-19 |
+| [NCT02310321](https://clinicaltrials.gov/study/NCT02310321) | A Study of ASP2215 in Combination With Induction and Consolidation Chemotherapy in Patients With Newly Diagnosed Acute Myeloid Leukemia. | Phase 1/2 | Completed | 97 | Site KR82005 · Site KR82002 · Site KR82001 외 3곳 | 2015-02-26 – 2024-07-09 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-gilteritinib_fumarate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -133,6 +152,7 @@ TxGNN 점수(0.9910)는 계산상의 예측값일 뿐 임상적으로 검증되�
 | 2026-11-05 | 삭제: “한국 시판 허가 이력이 없으며” | 보고서가 다시 생성되어 이 문장이 없음(2026-11-16: 2026년 11월 16일 보고서가 새 예측(DrugBank ID로 찾은 TxGNN 예측)으로 다시 생성되어 이 문장이 더 이상 없음; 원래: 정정) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Xospata (gilteritinib) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

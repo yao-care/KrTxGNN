@@ -62,6 +62,31 @@ TxGNN 모델은 **불면증(insomnia (disease))**에 효과가 있을 수 있다
 
 따라서 기전상으로는 그럴듯하지만 실제 적용 가능성은 불확실합니다.
 
+<!-- review:begin kr-lt-20261225-remimazolam_besylate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Remimazolam Besylate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07265128](https://clinicaltrials.gov/study/NCT07265128) | Remimazolam vs Midazolam to Reduce Delirium in Adults ≥65 Undergoing CPB Valve Surgery | Phase 4 | Not Yet Recruiting | 300 | Department of Anaesthesiology and Pain Medicine, Yonsei University College of Medicine | 2025-12 – 2027-09 |
+| [NCT07740655](https://clinicaltrials.gov/study/NCT07740655) | Low-dose Versus Standard-dose Remimazolam for Prevention of Emergence Agitation After Nasal Surgery | Phase 4 | Not Yet Recruiting | 138 | Jeju National University Hospital | 2026-07-24 – 2027-07-31 |
+| [NCT07983677](https://clinicaltrials.gov/study/NCT07983677) | Adequacy of Laryngeal Electromyography-Based Intraoperative Nerve Monitoring in Thyroid Surgery: A Randomized Noninferiority Trial of Remimazolam vs P… | Phase 4 | Recruiting | 130 | Seoul National University Hospital | 2026-12 – 2028-12 |
+| [NCT07663877](https://clinicaltrials.gov/study/NCT07663877) | Remimazolam-Flumazenil Versus Sevoflurane for Hysteroscopic Day Surgery | Phase 4 | Not Yet Recruiting | 124 | Chung-Ang University Gwangmyeong Hospital | 2026-06 – 2028-06 |
+| [NCT05688345](https://clinicaltrials.gov/study/NCT05688345) | Comparison of Recovery Profiles Among Propofol, Remimazolam, and Dexmedetomidine After Intraoperative Sedation | Phase 4 | Completed | 120 | Asan Medical Center | 2023-02-23 – 2023-08-13 |
+| [NCT06507202](https://clinicaltrials.gov/study/NCT06507202) | Comparison of Remimazolam and Propofol for Recovery of Ambulatory Upper Airway Surgery | Phase 4 | Unknown | 116 | ChungAng University Gwangmyeong Hospital | 2024-01-22 – 2025-03-22 |
+| [NCT05760534](https://clinicaltrials.gov/study/NCT05760534) | Ideal Dosage for Sedation of Obese Patients Undergoing Knee or Hip Arthroplasty Under Spinal Anesthesia | Phase 4 | Completed | 110 | Jin-Tae Kim | 2023-03-06 – 2025-11-25 |
+| [NCT05447507](https://clinicaltrials.gov/study/NCT05447507) | Comparison of Remimazolam and Dexmedetomidine for Intraoperative Sedation | Phase 4 | Completed | 104 | Seoul National University Hospital | 2022-07-08 – 2022-10-26 |
+| [NCT05423080](https://clinicaltrials.gov/study/NCT05423080) | Anesthesia Induction With Intravenous Bolus or Continuous Infusion of Remimazolam | Phase 4 | Completed | 100 | Korea University Guro Hospital | 2022-08-03 – 2022-11-25 |
+| [NCT05486377](https://clinicaltrials.gov/study/NCT05486377) | Remimazolam vs Desflurane for General Anesthesia for Ablation of Arrhythmia | Phase 4 | Completed | 96 | Seoul national university Bundang hospital | 2022-08-02 – 2023-05-19 |
+| [NCT05644483](https://clinicaltrials.gov/study/NCT05644483) | Effect of Remimazolam and Propofol on Hemodynamic Stability in Prone Position | Phase 4 | Completed | 94 | Asan Medical Center | 2022-03-29 – 2023-01-25 |
+| [NCT05856617](https://clinicaltrials.gov/study/NCT05856617) | Remimazolam vs Propofol as an Induction Agent for Morbid Obesity Patients | Phase 4 | Unknown | 88 | Seoul national university Bundang hospital | 2022-10-25 – 2023-09-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 69건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-remimazolam_besylate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -118,6 +143,7 @@ TxGNN 점수는 높지만(0.9991) 이를 뒷받침하는 임상시험이나 문�
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Byfavo (remimazolam besylate) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

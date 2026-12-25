@@ -83,6 +83,23 @@ TxGNN 모델은 **하지불안증후군(Restless Legs Syndrome)**에 효과가 �
 | [20156514](https://pubmed.ncbi.nlm.nih.gov/20156514/) | 2010 | 임상연구 | Prog Neuropsychopharmacol Biol Psychiatry | clonazepam과 pramipexole의 등가 용량 제안 |
 | [17876423](https://pubmed.ncbi.nlm.nih.gov/17876423/) | 2007 | 전문가 합의 | Arq Neuropsiquiatr | 브라질 전문가의 하지불안증후군 진단·치료 의견 |
 
+<!-- review:begin kr-lt-20261225-clonazepam-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Clonazepam을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01083784](https://clinicaltrials.gov/study/NCT01083784) | The Benefit of Prophylactic Anticonvulsant in Post Cardiac Arrest Syndrome With Induced Mild Hypothermia | Phase 4 | Unknown | 60 | Samsung Medical Center | 2010-03 |
+| [NCT02312908](https://clinicaltrials.gov/study/NCT02312908) | Effect of Clonazepam on REM Sleep Behavior Disorder in Patients With Parkinsonism | Phase 2 | Completed | 40 | Seoul National University Hospital | 2015-03 – 2016-03 |
+| [NCT02789592](https://clinicaltrials.gov/study/NCT02789592) | Efficacy and Safety of Melatonin PR and Clonazepam in Patients With REM Sleep Behavior Disorder in Parkinson Disease | Phase 2 | Unknown | 30 | Seoul National University Hospital | 2016-07 – 2019-12 |
+| [NCT03255642](https://clinicaltrials.gov/study/NCT03255642) | Efficacy and Safety of Melatonin and Clonazepam for IRBD | N/A | Completed | 34 | Kyung Hee University Hospital at Gangdong | 2017-11-09 – 2020-12-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-clonazepam-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -147,6 +164,7 @@ TxGNN 모델은 **하지불안증후군(Restless Legs Syndrome)**에 효과가 �
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Klonopin (clonazepam) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

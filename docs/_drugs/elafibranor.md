@@ -64,6 +64,22 @@ Elafibranor(제품명: 아이커보정 80밀리그램)는 PPARα/δ 이중 작�
 
 PPAR 신호는 지질·포도당 대사와 염증에 관여하며, 난소 스테로이드 생성이나 과립막세포 기능에도 영향을 줄 가능성이 있습니다. 무월경은 시상하부, 뇌하수체, 난소(예: 다낭성 난소 증후군), 자궁 등 다양한 원인으로 발생합니다. 그러나 PPARα/δ 이중 작용이 월경 기능 회복으로 이어진다는 구체적 기전은 이번 자료에서 확인되지 않았습니다. 따라서 이 연관성은 가설 수준이며, 높은 TxGNN 점수도 모델 예측일 뿐 임상·문헌 근거로 확인된 것이 아닙니다.
 
+<!-- review:begin kr-lt-20261225-elafibranor-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Elafibranor을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07387549](https://clinicaltrials.gov/study/NCT07387549) | A Study to Assess How Well and Safely Elafibranor Works in Adult Participants With Primary Sclerosing Cholangitis | Phase 3 | Recruiting | 350 | Asan Medical Center (AMC) · Pusan National University Hospital (PNUH) · Samsung Medical Center 외 1곳 | 2026-05-14 – 2031-05-31 |
+| [NCT06016842](https://clinicaltrials.gov/study/NCT06016842) | A Long-Term Study of Elafibranor in Adult Participants With Primary Biliary Cholangitis | Phase 3 | Recruiting | 276 | Soon Chun Hyang University Bucheon Hospital · Pusan National University Hospital (PNUH) · Keimyung University Dongsan Hospital 외 17곳 | 2023-08-31 – 2029-05-31 |
+| [NCT06383403](https://clinicaltrials.gov/study/NCT06383403) | A Study of Elafibranor in Adults With Primary Biliary Cholangitis and Inadequate Response or Intolerance to Ursodeoxycholic Acid. | Phase 3 | Completed | 92 | Korea University Ansan Hospital · Keimyung University Dongsan Hospital · Kyungpook National University Hospital (KNUH) 외 7곳 | 2024-07-09 – 2026-06-16 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 3건이 확인되었고 그중 3건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-elafibranor-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -121,6 +137,7 @@ PPAR 신호는 지질·포도당 대사와 염증에 관여하며, 난소 스테
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Iqirvo (elafibranor) prescribing information, Ipsen Biopharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d78aa14f-6ec1-4b1d-a4ae-e48658137a25) |
 | 2026-12-01 | „허가를 받아 시판 중“ → 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

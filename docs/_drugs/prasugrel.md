@@ -71,6 +71,31 @@ Prasugrel은 한국에서 에피언트정(5mg, 10mg)으로 허가·시판 중인
 | [21241206](https://pubmed.ncbi.nlm.nih.gov/21241206/) | 2011 | 코호트 | Curr Med Res Opin | 경피적 관상동맥 중재술을 받은 급성 관상동맥 증후군 환자에서 clopidogrel 사용·순응도·지속성 관련 요인 분석. 폐고혈압과는 직접 관련 없음 |
 | [34713782](https://pubmed.ncbi.nlm.nih.gov/34713782/) | 2021 | 코호트 | Kardiologiia | COVID-19 이전 동반질환 약물치료가 사망 위험에 미치는 영향을 분석한 레지스트리 연구. 폐고혈압과는 직접 관련 없음 |
 
+<!-- review:begin kr-lt-20261225-prasugrel-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Prasugrel을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02193971](https://clinicaltrials.gov/study/NCT02193971) | Harmonizing Optimal Strategy for Treatment of Coronary Artery Diseases Trial - Comparison of REDUCTION of PrasugrEl Dose & POLYmer TECHnology in ACS P… | Phase 4 | Completed | 3429 | Seoul National University Hospital | 2014-07 – 2024-01 |
+| [NCT04734353](https://clinicaltrials.gov/study/NCT04734353) | Prasugrel 5 mg vs. Ticagrelor 60 mg in CHIP (E5TION) | Phase 4 | Unknown | 492 | Gyeongsang National University Changwon Hospital · Gyeongsang National University Hospita · Pusan National University Yangsan Hospital 외 5곳 | 2020-01-15 – 2022-06-15 |
+| [NCT05359224](https://clinicaltrials.gov/study/NCT05359224) | Low Dose Prasugrel vs Clopidogrel for Stenting or Flow Diverter for Unruptured Aneurysm | Phase 4 | Unknown | 406 | Yongin Severance hospital, Yonsei university college of medicine | 2022-06-13 – 2025-08 |
+| [NCT01951001](https://clinicaltrials.gov/study/NCT01951001) | Fixed-dose vs. Phenotype-based PrAsugrel Dose to MATCH Therapeutic Zone in Asians With Acute Coronary Syndrome | Phase 4 | Completed | 255 | Gyeonsang National University Hospital | 2013-07 – 2018-10 |
+| [NCT03581409](https://clinicaltrials.gov/study/NCT03581409) | Comparison of Two Different Antiplatelet Preparations for an Unruptured Intracranial Aneurysm | Phase 4 | Completed | 198 | Seoul National Univeristy Bundang Hospital | 2018-10-24 – 2021-01-22 |
+| [NCT02487732](https://clinicaltrials.gov/study/NCT02487732) | Comparison of Ticagrelor vs. Prasugrel on Inflammation, Arterial Stiffness, Endothelial Function, and Circulating Endothelial Progenitor Cells in Diab… | Phase 4 | Completed | 60 | Korea University Anam Hospital | 2015-07 – 2017-01 |
+| [NCT00699998](https://clinicaltrials.gov/study/NCT00699998) | A Comparison of Prasugrel and Clopidogrel in Acute Coronary Syndrome Subjects | Phase 3 | Completed | 9326 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-06 – 2012-04 |
+| [NCT01830543](https://clinicaltrials.gov/study/NCT01830543) | A Study Exploring Two Strategies of Rivaroxaban (JNJ39039039; BAY-59-7939) and One of Oral Vitamin K Antagonist in Patients With Atrial Fibrillation W… | Phase 3 | Completed | 2124 | Busan · Daejeon · Gyeonggi-do 외 6곳 | 2013-05-10 – 2016-07-28 |
+| [NCT02866175](https://clinicaltrials.gov/study/NCT02866175) | Edoxaban Treatment Versus Vitamin K Antagonist in Patients With Atrial Fibrillation Undergoing Percutaneous Coronary Intervention | Phase 3 | Completed | 1506 | Pusan National University Hospital · Daegu Catholic University Hospital · Chonnam National University Hospital 외 13곳 | 2017-02-24 – 2019-06-06 |
+| [NCT00830960](https://clinicaltrials.gov/study/NCT00830960) | A Comparison of Antiplatelet Therapies in Asian Subjects With Acute Coronary Syndrome | Phase 3 | Completed | 720 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-02 – 2010-06 |
+| [NCT02944123](https://clinicaltrials.gov/study/NCT02944123) | Half Dose of Prasugrel and Ticagrelor in Acute Coronary Syndrome (HOPE-TAILOR) | Phase 3 | Completed | 120 | Dong-A University Hospital | 2016-09 – 2020-06 |
+| [NCT01609647](https://clinicaltrials.gov/study/NCT01609647) | Reloading Prasugrel or Clopidogrel on High Platelet Reactivity Before Percutaneous Coronary Intervention | Phase 3 | Completed | 76 | DongA University Hospital | 2012-09 – 2014-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 19건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-prasugrel-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -140,6 +165,7 @@ Prasugrel은 한국에서 에피언트정(5mg, 10mg)으로 허가·시판 중인
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Effient (prasugrel hydrochloride) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e) |
 | 2026-11-24 | 단일·복합 표기: “두 제품 모두 한국다이이찌산쿄(주) 제조의 단일제이며 유효한 허가 상태입…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

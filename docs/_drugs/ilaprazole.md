@@ -68,6 +68,30 @@ Ilaprazole은 위산 분비를 억제하는 양성자 펌프 억제제(PPI)입�
 |------|-----|------|------|---------|
 | [19434360](https://pubmed.ncbi.nlm.nih.gov/19434360/) | 2009 | RCT (십이지장 궤양, 간접 근거) | Journal of Gastroenterology | 위궤양 및 십이지장 궤양 치료에서 ilaprazole과 omeprazole의 궤양 치유 효과를 비교한 이중맹검 무작위 시험 |
 
+<!-- review:begin kr-lt-20261225-ilaprazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ilaprazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02638584](https://clinicaltrials.gov/study/NCT02638584) | Effects of Ilaprazole on Ulcer Healing Rate and Prevention of Gastrointestinal Bleeding in the Patients Undergone ESD. | Phase 4 | Completed | 176 | HALLYM UNIVERSITY MEDICAL CENTER, Chuncheon Sacred Heart Hospital | 2015-12 – 2018-03 |
+| [NCT02401477](https://clinicaltrials.gov/study/NCT02401477) | Dual Therapy With High Doses of Ilaprazole and Amoxicillin for Helicobacter Pylori Infection | Phase 4 | Completed | 90 | Dongguk University Ilsan Hospital | 2014-12 – 2015-06 |
+| [NCT02666976](https://clinicaltrials.gov/study/NCT02666976) | The Prospective Study on the Effect of Ilaprazole in Non-erosive Reflux Disease Patients; Focused on Histologic Findings and Inflammatory Biomarker | Phase 4 | Completed | 20 | Severance Hospital | 2014-07 – 2016-01 |
+| [NCT06284876](https://clinicaltrials.gov/study/NCT06284876) | Study to Evaluate the Efficacy and Safety of Ilaprazole 10 mg in Prevention NSAIDs Associated Peptic Ulcer | Phase 3 | Active Not Recruiting | 416 | Chung Ang University Hospital · Chung-Ang University Hospital | 2024-07-23 – 2028-02-28 |
+| [NCT02084420](https://clinicaltrials.gov/study/NCT02084420) | Efficacy/Safety Study as H. Pylori Eradication of Triple Therapy for 7 Days Treatment | Phase 3 | Completed | 323 | Soonchunhang University Hospital · Inje Busan Paik Hospital · Pusan National University Hospital 외 15곳 | 2012-12 – 2014-01 |
+| [NCT01509261](https://clinicaltrials.gov/study/NCT01509261) | Efficacy Study of Ilaprazole to Treat Erosive Esophgitis | Phase 3 | Completed | 292 | Local Institution | 2010-07 – 2011-06 |
+| [NCT03444883](https://clinicaltrials.gov/study/NCT03444883) | Phase III Study to Evaluate Safety and Efficacy of Ilaprazole in Patients With NERD | Phase 3 | Completed | 277 | Seoul National University Bundang Hospital · Inje University Busan Paik Hospital · Seoul Metropolitan Government Seoul National University Boramae Medical Center 외 8곳 | 2018-10-31 – 2020-02-25 |
+| [NCT05237297](https://clinicaltrials.gov/study/NCT05237297) | Study to Evaluate Pharmacokinetic Drug Interactions and Safety of Naproxen, Aceclofenac, Celecoxib and Ilaprazole | Phase 1 | Completed | 72 | Severance Hospital | 2022-02-17 – 2022-07-27 |
+| [NCT02998437](https://clinicaltrials.gov/study/NCT02998437) | Study to Evaluate Pharmacokinetic Drug Interactions and Safety of Clarithromycin, Amoxicillin and Ilaprazole | Phase 1 | Completed | 28 | Severance Hospital | 2016-12 – 2017-01 |
+| [NCT01688544](https://clinicaltrials.gov/study/NCT01688544) | Pharmacokinetic/Pharmacodynamic Study of Ilaprazole to Evaluate the Effect of CYP Genetic Polymorphism | Phase 1 | Completed | 27 | Inje University Busan Paik Hoapital Clinical Trial Center | 2009-01 – 2011-12 |
+| [NCT05558150](https://clinicaltrials.gov/study/NCT05558150) | Study to Evaluate Pharmacokinetic Drug Interactions and Safety of Ilaprazole and Aceclofenac | Phase 1 | Completed | 24 | Severance Hospital | 2022-11-10 – 2022-12-22 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 11건이 확인되었고 그중 11건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ilaprazole-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -131,6 +155,7 @@ Ilaprazole은 위산 분비를 억제하는 양성자 펌프 억제제(PPI)입�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

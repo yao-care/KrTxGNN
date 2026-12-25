@@ -66,6 +66,31 @@ Carvedilol은 알파-1/베타 차단 작용을 가진 약물입니다. TxGNN 모
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-carvedilol-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Carvedilol을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03209180](https://clinicaltrials.gov/study/NCT03209180) | Immediate Release Versus Slow Release Carvedilol in Heart Failure | Phase 4 | Unknown | 320 | Sejong Hospital · Gangdong Sacred Heart Hospital · Korea Univ. Guro Hospital 외 10곳 | 2016-10-27 – 2018-12-31 |
+| [NCT03948685](https://clinicaltrials.gov/study/NCT03948685) | Carvedilol SR Study for Biomarkers From Blood and Urine and Safety of in Patients With Heart Failure With Preserved Ejection Fraction | Phase 4 | Unknown | 300 | Division of Cardiology, Severance Cardiovascular Hospital, Yonsei University College of Medicine | 2019-05 – 2021-01 |
+| [NCT03587558](https://clinicaltrials.gov/study/NCT03587558) | Effects of Carvedilol on Suppressing the Premature Ventricular Complex/Ventricular Tachycardia From Outflow Tract | Phase 4 | Unknown | 104 | Keimyung University Dongsan Medical Center · Division of Cardiology, Department of Internal Medicine, Kyungpook National University Hospital · Division of Cardiology, Department of Internal Medicine, Yeungnam University Hospital 외 8곳 | 2017-09-05 – 2020-12-31 |
+| [NCT02547597](https://clinicaltrials.gov/study/NCT02547597) | Comparison of Carvedilol and Atenolol on Anti-anginal and Metabolic Effects in Patients With Stable Angina Pectoris | Phase 4 | Completed | 99 | Gachon University Gil Medical Center | 2011-04 – 2013-08 |
+| [NCT05553314](https://clinicaltrials.gov/study/NCT05553314) | Carvedilol in HF With Preserved EF | Phase 4 | Completed | 63 | Samsung Medical Center · Wonju Severance Christian Hospital | 2021-11-17 – 2026-01-08 |
+| [NCT03169426](https://clinicaltrials.gov/study/NCT03169426) | Effect of Beta-blocker on Cardioprotective Effect of Remote Ischemic Conditioning | Phase 4 | Completed | 11 | Seoul National University Hospital | 2017-05-17 – 2017-11-10 |
+| [NCT03418961](https://clinicaltrials.gov/study/NCT03418961) | S1501 Dual Observational and Randomized Cohort Study of Patients With Metastatic HER-2+ Breast Cancer at Risk of Cardiac Toxicity | Phase 3 | Recruiting | 491 | National Cancer Center-Korea | 2017-11-01 – 2032-12-28 |
+| [NCT01413048](https://clinicaltrials.gov/study/NCT01413048) | Clinical Trial to Evaluate the Antihypertensive Effect of AGSCT101 in Patient With Hypertension | Phase 3 | Unknown | 260 | The Catholic University of Korea-St. Mary's Hospital | 2011-01 – 2012-09 |
+| [NCT01756430](https://clinicaltrials.gov/study/NCT01756430) | Efficacy and Safety of Carvedilol SR Versus Carvedilol IR in Patients With Essential Hypertension | Phase 3 | Completed | 238 | The Hanyang Universitiy Guri Hospital | 2012-12 – 2013-09 |
+| [NCT04345796](https://clinicaltrials.gov/study/NCT04345796) | Pharmacological Reduction of Right Ventricular Enlargement | Phase 3 | Completed | 56 | Asan Medical Center · Samsung Medical Center · Seoul National University Hospital | 2021-02-15 – 2024-06-03 |
+| [NCT07577518](https://clinicaltrials.gov/study/NCT07577518) | Comparison of the Incidence of Major Cardiovascular Events Between the Combination of Percutaneous Intervention and Optimal Drug Therapy and the Optim… | N/A | Not Yet Recruiting | 2301 | Kangwon National University Hospital · GangNeung Asan Hospital · Hallym University Medical Center 외 16곳 | 2026-06-15 – 2034-03-10 |
+| [NCT02619526](https://clinicaltrials.gov/study/NCT02619526) | Comparative Effects of Nebivolol and Carvedilol on Diastolic Function in the Elderly Heart Failure Patients | N/A | Unknown | 62 | Department of Internal Medicine,Dong-A University College of Medicine | 2016-12 – 2018-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 13건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-carvedilol-1 -->
+
 ## 한국 시판 정보
 
 유효 허가가 여러 건 확인되었으며(허가 건수와 상태는 빠른 개요 참조), 아래는 그중 일부입니다. 허가 적응증은 각 허가사항 문서에서 확인할 수 있습니다.
@@ -145,6 +170,7 @@ Carvedilol은 알파-1/베타 차단 작용을 가진 약물입니다. TxGNN 모
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Coreg (carvedilol) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39) |
 | 2026-11-25 | 허가 건수: “유효 허가가 20건 확인되었으며, 아래는 그중 일부입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -61,6 +61,31 @@ TxGNN 모델은 **주기성 조혈(cyclic hematopoiesis, 주기성 호중구감�
 
 같은 상위 예측 목록(상위 10위)의 다른 질환도 대부분 선천성 호중구감소증 계열입니다. 이들 역시 보체와의 연관성을 뒷받침하는 자료가 없습니다.
 
+<!-- review:begin kr-lt-20261225-eculizumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Eculizumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02946463](https://clinicaltrials.gov/study/NCT02946463) | ALXN1210 (Ravulizumab) Versus Eculizumab in Complement Inhibitor Treatment-Naïve Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) | Phase 3 | Completed | 272 | Research Site | 2016-12-12 – 2023-02-28 |
+| [NCT04434092](https://clinicaltrials.gov/study/NCT04434092) | A Study Evaluating the Efficacy and Safety of Crovalimab Versus Eculizumab in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Not Previous… | Phase 3 | Active Not Recruiting | 210 | Seoul National University Hospital · Severance Hospital, Yonsei University Health System · Asan Medical Center 외 1곳 | 2020-10-08 – 2027-04-18 |
+| [NCT03056040](https://clinicaltrials.gov/study/NCT03056040) | ALXN1210 Versus Eculizumab in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Eculizumab | Phase 3 | Completed | 202 | Research Site | 2017-05-17 – 2022-02-21 |
+| [NCT05133531](https://clinicaltrials.gov/study/NCT05133531) | A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobi… | Phase 3 | Completed | 202 | St. Vincent Hospital · Ajou University Medical Center · Gachon University Gil Medical Center 외 6곳 | 2022-08-01 – 2026-10-29 |
+| [NCT04432584](https://clinicaltrials.gov/study/NCT04432584) | A Study Evaluating the Safety, Pharmacokinetics, and Efficacy of Crovalimab Versus Eculizumab in Participants With Paroxysmal Nocturnal Hemoglobinuria… | Phase 3 | Active Not Recruiting | 190 | Seoul National University Hospital · Severance Hospital · Samsung Medical Center 외 1곳 | 2020-09-30 – 2027-04-18 |
+| [NCT01892345](https://clinicaltrials.gov/study/NCT01892345) | A Randomized Controlled Trial of Eculizumab in AQP4 Antibody-positive Participants With NMO (PREVENT Study) | Phase 3 | Terminated | 143 | National Cancer Center · Korea University Anam Hospital · Seoul University National Hospital 외 2곳 | 2014-04-11 – 2018-07-17 |
+| [NCT01997229](https://clinicaltrials.gov/study/NCT01997229) | Safety and Efficacy of Eculizumab in Refractory Generalized Myasthenia Gravis (REGAIN Study) | Phase 3 | Completed | 125 | Severance Hospital, Yonsei University Health System · Samsung Medical Center · Korea University Anam Hospital 외 1곳 | 2013-12 – 2016-06 |
+| [NCT02003144](https://clinicaltrials.gov/study/NCT02003144) | An Open Label Extension Trial of Eculizumab in Relapsing NMO Patients | Phase 3 | Completed | 119 | National Cancer Center · Seoul University National Hospital · Samsung Medical Center 외 2곳 | 2015-01-12 – 2021-07-12 |
+| [NCT02301624](https://clinicaltrials.gov/study/NCT02301624) | Extension Study of ECU-MG-301 to Evaluate Safety and Efficacy of Eculizumab in Refractory Generalized Myasthenia Gravis | Phase 3 | Completed | 117 | Seoul | 2014-11-12 – 2019-01-15 |
+| [NCT04558918](https://clinicaltrials.gov/study/NCT04558918) | Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment | Phase 3 | Completed | 97 | Novartis Investigative Site | 2021-01-25 – 2023-03-06 |
+| [NCT04058158](https://clinicaltrials.gov/study/NCT04058158) | A Study to Compare SB12 (Proposed Eculizumab Biosimilar) to Soliris in Subjects With Paroxysmal Nocturnal Haemoglobinuria | Phase 3 | Completed | 50 | Samsung Medical Center · Seoul National University Hospital | 2019-08-07 – 2021-10-21 |
+| [NCT04155424](https://clinicaltrials.gov/study/NCT04155424) | A Study of the Safety and Activity of Eculizumab in Pediatric Participants With Relapsing Neuromyelitis Optica Spectrum Disorder | Phase 2/3 | Terminated | 5 | Clinical Trial Site | 2020-01-14 – 2023-07-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 12건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-eculizumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -122,6 +147,7 @@ TxGNN 모델은 **주기성 조혈(cyclic hematopoiesis, 주기성 호중구감�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Soliris (eculizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -71,6 +71,21 @@ Larotrectinib은 선택적 TRK 억제제로, 한국에서 비트락비(Vitrakvi)
 | [31322645](https://pubmed.ncbi.nlm.nih.gov/31322645/) | 2019 | Review | Endocrine Reviews | 진행성 갑상선암에 대한 키나제 억제제 표적치료 개관 |
 | [38438731](https://pubmed.ncbi.nlm.nih.gov/38438731/) | 2024 | 전임상/기전 연구 | NPJ Precision Oncology | RET 유래 암에서 선택적 RET 억제에 대한 내성 기전 (selpercatinib 투여 갑상선 수질암 환자) |
 
+<!-- review:begin kr-lt-20261225-larotrectinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Larotrectinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02576431](https://clinicaltrials.gov/study/NCT02576431) | A Study to Test the Effect of the Drug Larotrectinib in Adults and Children With NTRK-fusion Positive Solid Tumors | Phase 2 | Completed | 215 | Severance Hospital, Yonsei University Health System · Asan Medical Center-Oncology · Seoul National University Hospital 외 1곳 | 2015-09-30 – 2025-09-29 |
+| [NCT02637687](https://clinicaltrials.gov/study/NCT02637687) | A Study to Test the Safety and Efficacy of the Drug Larotrectinib for the Treatment of Tumors With NTRK-fusion in Children | Phase 1/2 | Active Not Recruiting | 154 | Severance Hospital, Yonsei University Health System · Seoul National University Hospital | 2015-12-16 – 2026-09-30 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 2건이 확인되었고 그중 2건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-larotrectinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -155,6 +170,7 @@ TxGNN 점수는 높지만, 다발성 내분비 종양은 RET 구동 질환으로
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “(제조사: 바이엘코리아(주), 3건 모두 유효한 단일제)” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

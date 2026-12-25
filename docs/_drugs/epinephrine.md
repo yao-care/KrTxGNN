@@ -98,6 +98,31 @@ TxGNN 모델은 **폐쇄성 폐질환(Obstructive Lung Disease)**에 효과가 �
 | [20876171](https://pubmed.ncbi.nlm.nih.gov/20876171/) | 2010 | 경제성 평가 | Pediatrics | 세기관지염 소아에서 Epinephrine·덱사메타손의 비용효과 |
 | [11940264](https://pubmed.ncbi.nlm.nih.gov/11940264/) | 2002 | Review | Crit Care | 중증 천식 임상 리뷰 |
 
+<!-- review:begin kr-lt-20261225-epinephrine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Epinephrine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00901628](https://clinicaltrials.gov/study/NCT00901628) | Periarticular Multimodal Drug Injections in Total Knee Arthroplasty | Phase 4 | Completed | 101 | Joint Reconstruction Center, Seoul National University Bundang Hospital | 2008-04 – 2009-04 |
+| [NCT01664507](https://clinicaltrials.gov/study/NCT01664507) | The Effect and Safety of Low Dose Nebulized Epinephrine in Croup | Phase 4 | Unknown | 84 | Seoul National University Hospital | 2016-01 – 2018-08 |
+| [NCT02696369](https://clinicaltrials.gov/study/NCT02696369) | Trial to Evaluate the Efficacy on Local Anesthesia and Safety of 2% Lidocaine HCl With Different Epinephrine Concentration in Patients Undergoing Surg… | Phase 4 | Completed | 65 | Huons | 2014-12 – 2015-08 |
+| [NCT04032119](https://clinicaltrials.gov/study/NCT04032119) | RCT of Gastric ESD With or Without Epineprhine Added Solution | Phase 3 | Completed | 800 | Kosin University Gospel Hospital | 2020-01-10 – 2023-01-31 |
+| [NCT02112370](https://clinicaltrials.gov/study/NCT02112370) | Efficacy of Ropivacaine (With Epinephrine) in BABA Endoscopic and Robotic Thyroidectomy | Phase 3 | Completed | 148 | Seoul National University Bundang Hospital · Seoul National University Hospital | 2014-05 – 2016-06 |
+| [NCT01861015](https://clinicaltrials.gov/study/NCT01861015) | Vasopressin Versus Epinephrine in Myomectomy | Phase 3 | Completed | 60 | CHA Gangnam Medical Center | 2013-05 – 2014-03 |
+| [NCT07785609](https://clinicaltrials.gov/study/NCT07785609) | A Clinical Trial of MK-2010 With Sacituzumab Tirumotecan (Sac-TMT) in Participants With Solid Tumors (MK-2010) | Phase 2 | Recruiting | 200 | Severance Hospital, Yonsei University Health System ( Site 1900) · Asan Medical Center ( Site 1901) | 2026-10-07 – 2031-09-30 |
+| [NCT01264575](https://clinicaltrials.gov/study/NCT01264575) | ED50 and ED95 of Intrathecal Bupivacaine With or Without Epinephrine for Total Knee Replacement Arthroplasty | N/A | Completed | 162 | Seoul Medical Center | 2009-12 – 2011-01 |
+| [NCT02020603](https://clinicaltrials.gov/study/NCT02020603) | Efficacy of Hemostasis by Soft Coagulation Using Endoscopic Hemostatic Forceps for Acute Peptic Ulcer Bleeding | N/A | Completed | 151 | Kyung Hee University Hospital | 2012-01 – 2014-06 |
+| [NCT01080625](https://clinicaltrials.gov/study/NCT01080625) | Effect of Epinephrine/ Phenylephrine for Preventing the Postreperfusion Syndrome During Reperfusion in Liver Transplantation | N/A | Completed | 96 | Seoul National University Hospital | 2010-04 – 2011-10 |
+| [NCT02104778](https://clinicaltrials.gov/study/NCT02104778) | Effect of Dexamethasone and Epinephrine on the Duration of Sciatic Nerve Blocks With Ropivacaine | N/A | Unknown | 90 | Department of Anesthesiology and Pain Medicine, Yeungnam University hospital | 2014-04 – 2016-07 |
+| [NCT02978391](https://clinicaltrials.gov/study/NCT02978391) | UI-EWD for Endoscopic Hemostasis of Bleeding Peptic Ulcers and Bleeding After EMR/ESD | N/A | Completed | 76 | Soonchunhyang University College of Medicine · Inha University Hospital | 2016-05-23 – 2017-09-18 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 16건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-epinephrine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -199,6 +224,7 @@ TxGNN 모델은 **폐쇄성 폐질환(Obstructive Lung Disease)**에 효과가 �
 | 2026-11-24 | 허가 제형: “한국 허가 제품은 모두 주사제이므로” → 자료 기준으로 수정 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | 「주사제 형태로」→ 주로 주사제 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

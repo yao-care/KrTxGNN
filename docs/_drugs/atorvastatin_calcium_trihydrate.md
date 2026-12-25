@@ -93,6 +93,31 @@ HIV 감염인은 항레트로바이러스 치료 후에도 만성 염증과 면�
 | [32028327](https://pubmed.ncbi.nlm.nih.gov/32028327/) | 2020 | 임상시험(코호트) | AIDS | 55세 이상 HIV 감염인에서 atorvastatin 등과 부스팅 darunavir 간 상호작용 크기는 젊은 층과 비슷 |
 | [41774493](https://pubmed.ncbi.nlm.nih.gov/41774493/) | 2026 | 전임상 | JCI Insight | 마우스 모델에서 atorvastatin이 HIV/ART 유발 심장 섬유화와 기능 장애를 혈소판 TGF-β1 신호 차단으로 억제 |
 
+<!-- review:begin kr-lt-20261225-atorvastatin_calcium_trihydrate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Atorvastatin Calcium Trihydrate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01557075](https://clinicaltrials.gov/study/NCT01557075) | Aspirin Mono Therapy 12-months After Drug-eluting Stents Implantation | Phase 4 | Unknown | 2000 | Hong Myeong-Ki | 2010-07 – 2015-08 |
+| [NCT00407537](https://clinicaltrials.gov/study/NCT00407537) | Caduet vs Usual Care in Subjects With Hypertension and Additional Risk Factors | Phase 4 | Completed | 1531 | Pfizer Investigational Site | 2007-03 – 2009-10 |
+| [NCT01239849](https://clinicaltrials.gov/study/NCT01239849) | Korean AMADEUS Study | Phase 4 | Unknown | 500 | Sung Rae Kim | 2009-02 – 2011-02 |
+| [NCT02940366](https://clinicaltrials.gov/study/NCT02940366) | Effect of High-dose Pitavastatin on Glucose Control in Patients With Metabolic Syndrome | Phase 4 | Unknown | 500 | Seoul National University Hospital | 2016-12-01 – 2019-11-30 |
+| [NCT00728988](https://clinicaltrials.gov/study/NCT00728988) | Atorvastatin Pre-Treatment Study In Asian Patients With Acute Coronary Syndrome | Phase 4 | Completed | 499 | Pfizer Investigational Site | 2008-09 – 2010-04 |
+| [NCT00540293](https://clinicaltrials.gov/study/NCT00540293) | Lipitor Korean Atorvastatin Goal Achievement Across Risk Levels Study | Phase 4 | Completed | 425 | Pfizer Investigational Site | 2007-10 – 2008-05 |
+| [NCT01624207](https://clinicaltrials.gov/study/NCT01624207) | The Efficacy and Safety of Atorva® 20mg Versus Lipitor® 20mg | Phase 4 | Completed | 376 | Seoul National University Hospital | 2010-03 – 2011-04 |
+| [NCT07799779](https://clinicaltrials.gov/study/NCT07799779) | Early Intensive Lipid-Lowering With Inclisiran for Plaque Stabilization in Acute Coronary Syndrome | Phase 4 | Not Yet Recruiting | 294 | Seoul National University Bundang Hospital | 2026-11-30 – 2029-09 |
+| [NCT01285544](https://clinicaltrials.gov/study/NCT01285544) | The Efficacy and Tolerability of Two Formulations of Atorvastatin In Korean Adult With Hypercholesterolemia | Phase 4 | Completed | 289 | Seoul National University Hospital | 2008-09 – 2009-07 |
+| [NCT03951207](https://clinicaltrials.gov/study/NCT03951207) | Rosuvastatin/Amlodipine vs Atorvastatin/Amlodipine in Hypertension Patient With Dyslipidemia | Phase 4 | Completed | 259 | Daegu Catholic Univ. Medical Center | 2019-05-30 – 2021-09-29 |
+| [NCT00395486](https://clinicaltrials.gov/study/NCT00395486) | ROMEO (Rosuvastatin in Metabolic syndrOme) | Phase 4 | Completed | 258 | Research Site | 2006-09 – 2008-06 |
+| [NCT04511000](https://clinicaltrials.gov/study/NCT04511000) | Clinical Trial to to Compare of the Efficacy and Safety of Lipilou® 20 mg and Lipilou® 10 mg | Phase 4 | Completed | 250 | Korea University Ansan Hospital · Sejong General Hospital · Dong-A University Hospital 외 7곳 | 2017-10-11 – 2019-05-20 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 83건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-atorvastatin_calcium_trihydrate-1 -->
+
 ## 한국 시판 정보
 
 주요 허가 5건입니다. 허가증은 최소 20건이 확인되었으며 목록은 일부일 수 있습니다.
@@ -177,6 +202,7 @@ HIV 감염인에서 atorvastatin 보조요법을 직접 평가한 완료된 Phas
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Lipitor (atorvastatin calcium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65) |
 | 2026-11-24 | 단일·복합 표기: “단일 성분 제품 중 주요 허가 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

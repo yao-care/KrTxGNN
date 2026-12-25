@@ -94,6 +94,26 @@ TxGNN 모델은 **간 경색(hepatic infarction)**에 효과가 있을 수 있�
 
 경고 및 금기 사항은 허가사항을 참조하세요.
 
+<!-- review:begin kr-lt-20261225-canakinumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Canakinumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01327846](https://clinicaltrials.gov/study/NCT01327846) | Cardiovascular Risk Reduction Study (Reduction in Recurrent Major CV Disease Events) | Phase 3 | Completed | 10066 | Novartis Investigative Site | 2011-04-11 – 2019-04-14 |
+| [NCT03447769](https://clinicaltrials.gov/study/NCT03447769) | Brief Title: Study of Efficacy and Safety of Canakinumab as Adjuvant Therapy in Adult Subjects With Stages AJCC/UICC v. 8 II-IIIA and IIIB (T>5cm N2)… | Phase 3 | Terminated | 1382 | Novartis Investigative Site | 2018-03-16 – 2023-02-07 |
+| [NCT03631199](https://clinicaltrials.gov/study/NCT03631199) | Study of Efficacy and Safety of Pembrolizumab Plus Platinum-based Doublet Chemotherapy With or Without Canakinumab in Previously Untreated Locally Adv… | Phase 3 | Terminated | 673 | Novartis Investigative Site | 2018-12-21 – 2026-01-26 |
+| [NCT00900146](https://clinicaltrials.gov/study/NCT00900146) | Dose Finding, Safety and Efficacy of Monthly Subcutaneous Canakinumab Administration in Metformin Monotherapy Treated Type 2 Diabetic Patients | Phase 2/3 | Terminated | 556 | Novartis Investigative Site | 2009-04 – 2010-11 |
+| [NCT03626545](https://clinicaltrials.gov/study/NCT03626545) | Phase III Study Evaluating Efficacy and Safety of Canakinumab in Combination With Docetaxel in Adult Subjects With Non-small Cell Lung Cancers as a Se… | Phase 3 | Terminated | 245 | Novartis Investigative Site | 2019-01-23 – 2021-12-20 |
+| [NCT03064854](https://clinicaltrials.gov/study/NCT03064854) | PDR001 in Combination With Platinum-doublet Chemotherapy and Other Immunology Agents in PD-L1 Unselected, Metastatic NSCLC Patients | Phase 1 | Terminated | 111 | Novartis Investigative Site | 2017-05-24 – 2021-07-28 |
+| [NCT04810611](https://clinicaltrials.gov/study/NCT04810611) | Phase Ib Study of Select Drug Combinations in Patients With Lower Risk MDS | Phase 1 | Terminated | 33 | Novartis Investigative Site | 2021-06-18 – 2024-04-19 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 7건이 확인되었고 그중 7건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-canakinumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -139,6 +159,7 @@ FMF는 colchicine 불응성 또는 불내성 환자로 제한하고 감염을 �
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Ilaris (canakinumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d271f3b-e4f9-4d80-8dcf-28d49123f80e) |
 | 2026-12-01 | „허가되어 있음“ → 허가 자료의 제품명 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

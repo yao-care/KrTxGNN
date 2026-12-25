@@ -70,6 +70,27 @@ TxGNN 모델은 **소아 불응성 혈구감소증(Refractory Cytopenia of Child
 | [35624441](https://pubmed.ncbi.nlm.nih.gov/35624441/) | 2022 | 코호트 연구 | BMC Pediatrics | 소아 MDS에서 동종 조혈모세포이식 전 가교요법으로 Decitabine과 최소 골수억제 요법을 병용한 단일 기관 10년 경험 보고 |
 | [42125547](https://pubmed.ncbi.nlm.nih.gov/42125547/) | 2026 | 증례 보고 | Experimental and Therapeutic Medicine | 조혈모세포이식이나 면역억제요법을 받을 수 없는 8세 소아 MDS(RCC) 환자에서 Decitabine 단독요법 사례 |
 
+<!-- review:begin kr-lt-20261225-decitabine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Decitabine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02472145](https://clinicaltrials.gov/study/NCT02472145) | An Efficacy and Safety Study of Decitabine (DACOGEN) Plus Talacotuzumab (JNJ-56022473; Anti CD123) Versus Decitabine (DACOGEN) Alone in Participants W… | Phase 2/3 | Completed | 326 | Busan · Daegu · Hwasun Gun 외 1곳 | 2015-08-04 – 2018-01-25 |
+| [NCT02785900](https://clinicaltrials.gov/study/NCT02785900) | Vadastuximab Talirine (SGN-CD33A; 33A) Combined With Azacitidine or Decitabine in Older Patients With Newly Diagnosed Acute Myeloid Leukemia | Phase 3 | Terminated | 240 | Keimyung University Dongsan Medical Center · Yeungnam University Medical Center · Chungnam National University Hospital 외 7곳 | 2016-05 – 2017-10-03 |
+| [NCT02608268](https://clinicaltrials.gov/study/NCT02608268) | Phase I-Ib/II Study of MBG453 as Single Agent and in Combination With PDR001 in Patients With Advanced Malignancies | Phase 1/2 | Terminated | 252 | Novartis Investigative Site | 2015-11-23 – 2022-08-30 |
+| [NCT04113616](https://clinicaltrials.gov/study/NCT04113616) | An Open-Label, Multicenter, Phase 1b/2 Study of the Safety and Efficacy of KRT-232 When Administered Alone and in Combination With Low-Dose Cytarabine… | Phase 1/2 | Terminated | 70 | Inje University Busan Paik Hospital · Seoul National University Hospital · Samsung Medical Center 외 1곳 | 2019-09-25 – 2023-09-27 |
+| [NCT06712121](https://clinicaltrials.gov/study/NCT06712121) | Venetoclax and Decitabine in R/R T-ALL | Phase 2 | Recruiting | 28 | Seoul National University Bundang Hospital · Seoul National University Hospital | 2025-01-30 – 2028-08-31 |
+| [NCT06941688](https://clinicaltrials.gov/study/NCT06941688) | Evaluating the Effectiveness of Decitabine With Gemcitabine, Oxaliplatin for Relapsed/Refractory Peripheral T-cell Lymphoma | Phase 2 | Terminated | 17 | Seoul National University Hospital | 2020-11-13 – 2024-12-30 |
+| [NCT01277484](https://clinicaltrials.gov/study/NCT01277484) | Dose Finding Study of Post-BMT Decitabine Maintenance Treatment in Higher-risk MDS and MDS/AML | Phase 1 | Unknown | 19 | Seoul St. Mary's Hospital | 2011-01 – 2015-12 |
+| [NCT03282825](https://clinicaltrials.gov/study/NCT03282825) | Clinical Study of Decitabine and Paclitaxel Combination Therapy | Phase 1 | Unknown | 18 | Yonsei University Health System, Severance Hospital | 2017-03-28 – 2018-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-decitabine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -143,6 +164,7 @@ TxGNN 점수는 높지만 등록된 임상시험이 없고, 문헌도 소규모 
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: decitabine prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5975fa81-1e29-4d56-e063-6394a90a9cd5) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

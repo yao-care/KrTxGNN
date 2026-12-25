@@ -68,6 +68,24 @@ Ambras 증후군은 모낭 발달에 영향을 주는 유전적·염색질 구�
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-silodosin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Silodosin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01260129](https://clinicaltrials.gov/study/NCT01260129) | Safety and Efficacy of QD Versus BID Silodosin With Lower Urinary Tract Symptoms Suggestive of BPH | Phase 4 | Completed | 424 | The Catholic Univ., Bucheon ST.Mary's Hospital · Busan National Univ. Hospital · Konkuk Univ, Chungju Hospital 외 11곳 | 2010-10 – 2011-10 |
+| [NCT02106182](https://clinicaltrials.gov/study/NCT02106182) | Efficacy and Safety of Silodosin on Nocturia for Patients With Benign Prostatic Hyperplasia | Phase 4 | Completed | 135 | Bucheon St.Mary's Hospital · Ajou University Hospital · Pusan Natonal University Hospital 외 3곳 | 2014-01-02 – 2016-08-01 |
+| [NCT01533389](https://clinicaltrials.gov/study/NCT01533389) | Efficacy and Safety of Silodosin in the Treatment of Natural Expulsion in Patients With Ureteral Stones | Phase 4 | Completed | 114 | NHIC Ilsan Hospital · Myongji Hospital · Kangbuk Samsung Medical Center 외 2곳 | 2011-10 – 2012-08 |
+| [NCT01259531](https://clinicaltrials.gov/study/NCT01259531) | Study of a α1A Adrenoceptor Selective Antagonist Silodosin to Treat Severe Benign Prostatic Hyperplasia(BPH) | Phase 4 | Completed | 100 | Seoul national university hospital | 2010-12 – 2011-09 |
+| [NCT01228370](https://clinicaltrials.gov/study/NCT01228370) | Efficacy and Safety of Silodosin on Voiding Dysfunction Associated With Neurogenic Bladder | Phase 4 | Completed | 95 | Daegu Catholic Univ. Medical Center · Daegu Fatima Hospital · Keimyung Univ. Dongsan Medical Center 외 3곳 | 2011-04 – 2012-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-silodosin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -145,6 +163,7 @@ Ambras 증후군은 모낭 발달에 영향을 주는 유전적·염색질 구�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: silodosin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94bca72c-c74a-4181-8b6a-a0a2f654a0a7) |
 | 2026-12-01 | „유효 허가가 7건 더“ → 품목명만 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 12건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

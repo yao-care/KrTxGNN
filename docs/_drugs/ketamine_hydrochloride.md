@@ -86,6 +86,31 @@ TxGNN 점수(0.9933)는 계산 모델의 예측값이며 임상 근거가 아닙
 | [29508147](https://pubmed.ncbi.nlm.nih.gov/29508147/) | 2018 | 리뷰 | Neurotherapeutics | 편두통의 치료 표적으로서 글루탐산과 그 수용체 |
 | [32308676](https://pubmed.ncbi.nlm.nih.gov/32308676/) | 2020 | 리뷰 | Anesthesiology Research and Practice | ketamine의 비마취 용도 검토 |
 
+<!-- review:begin kr-lt-20261225-ketamine_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ketamine Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04829318](https://clinicaltrials.gov/study/NCT04829318) | A Long-Term Extension Study for Participants With Treatment-resistant Major Depressive Disorder Who Are Continuing Esketamine Nasal Spray Treatment | Phase 4 | Completed | 183 | Severance Hospital Yonsei University Health System · Samsung Medical Center | 2021-04-26 – 2024-07-22 |
+| [NCT03194594](https://clinicaltrials.gov/study/NCT03194594) | Dexamethasone and Ketamine on Change of Postoperative Mood | Phase 4 | Completed | 93 | WonwangUH | 2017-05-02 – 2017-06-12 |
+| [NCT02493231](https://clinicaltrials.gov/study/NCT02493231) | Effect of Intraoperative Nefopam on Acute Pain After Remifentanil Based Anesthesia | Phase 4 | Unknown | 60 | Hallym University Kangnam Sacred Heart Hospita | 2015-03 |
+| [NCT02154438](https://clinicaltrials.gov/study/NCT02154438) | The Effect of Ketamine Infusion on Lumbar Surgery | Phase 4 | Unknown | 56 | Gangnam Severance Hospital | 2014-05 – 2015-04 |
+| [NCT02655380](https://clinicaltrials.gov/study/NCT02655380) | Remifentanil Requirement for Acceptable Intubating Condition | Phase 4 | Completed | 51 | Ajou universitiy school of medicine | 2017-06-19 – 2018-04-16 |
+| [NCT01394406](https://clinicaltrials.gov/study/NCT01394406) | Effect of Ketamine Added to Intravenous Patient-controlled Analgesia on Postoperative Pain, Nausea and Vomiting in Patients Undergoing Lumbar Spinal S… | Phase 4 | Completed | 50 | Severance Hospital | 2010-01 – 2012-04 |
+| [NCT07053345](https://clinicaltrials.gov/study/NCT07053345) | A Study of Esketamine Nasal Spray in Korean Participants With Treatment-resistant Depression | Phase 4 | Completed | 47 | Cha Ilsan Medical Center · Wonkwang University Hospital · Kangbuk Samsung Hospital 외 3곳 | 2025-06-09 – 2026-07-13 |
+| [NCT00834730](https://clinicaltrials.gov/study/NCT00834730) | Comparison of N2O Inhalation and Ketamine in Pediatric PSA | Phase 4 | Completed | 32 | Seoul National University Bundang Hospital | 2009-01 – 2009-12 |
+| [NCT02782104](https://clinicaltrials.gov/study/NCT02782104) | A Long-term Safety Study of Esketamine Nasal Spray in Treatment-resistant Depression | Phase 3 | Completed | 1148 | Gwangju · Seoul | 2016-06-09 – 2022-12-30 |
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Gwangju · Gyeonggi-do · Seoul | 2015-09-30 – 2017-10-28 |
+| [NCT04338321](https://clinicaltrials.gov/study/NCT04338321) | A Long-term Comparison of Esketamine Nasal Spray Versus Quetiapine Extended Release, Both in Combination With a Selective Serotonin Reuptake Inhibitor… | Phase 3 | Completed | 676 | Chonnam National University Hospital · Wonkwang University Hospital · KyungHee University Hospital 외 3곳 | 2020-08-21 – 2022-07-15 |
+| [NCT03039192](https://clinicaltrials.gov/study/NCT03039192) | 54135419SUI3001: A Study to Evaluate the Efficacy and Safety of Intranasal Esketamine in Addition to Comprehensive Standard of Care for the Rapid Redu… | Phase 3 | Completed | 226 | Chonnam National University Hospital · Korea University Ansan Hospital · Kyung Hee University Medical Center 외 2곳 | 2017-06-09 – 2018-12-18 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 23건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ketamine_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -145,6 +170,7 @@ TxGNN 점수(0.9933)는 계산 모델의 예측값이며 임상 근거가 아닙
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

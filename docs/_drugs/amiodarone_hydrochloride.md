@@ -80,6 +80,22 @@ TxGNN 모델은 **카테콜아민성 다형성 심실빈맥 (catecholaminergic p
 | [30116135](https://pubmed.ncbi.nlm.nih.gov/30116135/) | 2018 | 증례 보고 | Turk Pediatri Arsivi | 2세 아동의 돌연 심정지로 발견된 CPVT |
 | [37852665](https://pubmed.ncbi.nlm.nih.gov/37852665/) | 2023 | 증례 보고 | BMJ Case Reports | 반복적 심실빈맥·심실세동을 보인 소아 심정지에서 표준 소생술 지침에서 벗어나야 했던 사례 |
 
+<!-- review:begin kr-lt-20261225-amiodarone_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Amiodarone Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00489736](https://clinicaltrials.gov/study/NCT00489736) | Efficacy & Safety of Dronedarone Versus Amiodarone for the Maintenance of Sinus Rhythm in Patients With Atrial Fibrillation | Phase 3 | Completed | 504 | Sanofi-Aventis Administrative Office | 2007-06 – 2008-10 |
+| [NCT04845607](https://clinicaltrials.gov/study/NCT04845607) | Prophylactic Amiodarone for Shockable Cardiac Arrest | Phase 3 | Unknown | 302 | Asan Medical Center | 2021-04-01 – 2023-02-28 |
+| [NCT05950971](https://clinicaltrials.gov/study/NCT05950971) | Rhythm Control Versus Rate Control for New Onset Atrial Fibrillation | N/A | Terminated | 1 | Seoul National University Hospital | 2021-07-01 – 2022-01-21 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 3건이 확인되었고 그중 3건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-amiodarone_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -138,6 +154,7 @@ TxGNN 모델은 **카테콜아민성 다형성 심실빈맥 (catecholaminergic p
 | 2026-11-05 | 삭제: “한국 내 허가 이력도 없어” | 보고서가 다시 생성되어 이 문장이 없음(2026-11-16: 2026년 11월 16일 보고서가 새 예측(DrugBank ID로 찾은 TxGNN 예측)으로 다시 생성되어 이 문장이 더 이상 없음; 원래: 정정) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

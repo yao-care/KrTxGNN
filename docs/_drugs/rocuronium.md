@@ -75,6 +75,31 @@ Rocuronium은 신경근접합부의 니코틴성 아세틸콜린 수용체를 �
 | [23812022](https://pubmed.ncbi.nlm.nih.gov/23812022/) | 2014 | 임상 연구(마취/ECT) | The journal of ECT | 전기경련요법 후 근육통·두통에 대해 succinylcholine과 rocuronium-sugammadex를 비교. 두통 치료제로서의 평가가 아님 |
 | [24196089](https://pubmed.ncbi.nlm.nih.gov/24196089/) | 2013 | Case report | Pediatric emergency care | 두개내압 상승 소아의 신속 순차 삽관 사례. 두통 치료와 무관 |
 
+<!-- review:begin kr-lt-20261225-rocuronium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Rocuronium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02642367](https://clinicaltrials.gov/study/NCT02642367) | Stylet Use for McGrath Videolaryngoscope | Phase 4 | Completed | 140 | Ajou University Hospital | 2016-01 – 2016-05 |
+| [NCT02036827](https://clinicaltrials.gov/study/NCT02036827) | The Effect of Deep Neuromuscular Blockade on Postoperative Shoulder Tip Pain After Laparoscopic Cholecystectomy | Phase 4 | Completed | 108 | Gangnam severance hospital | 2013-12 – 2015-01 |
+| [NCT03039543](https://clinicaltrials.gov/study/NCT03039543) | Neuromuscular Blockade During Transurethral Resection of Bladder Cancer | Phase 4 | Completed | 108 | Seoul National University Bundang Hospital | 2017-06-01 – 2017-11-10 |
+| [NCT02724111](https://clinicaltrials.gov/study/NCT02724111) | Effect of Neuromuscular Blockade on Operating Conditions and Overall Satisfaction During Spinal Surgery | Phase 4 | Completed | 90 | Korea University Guro Hospital | 2016-05-15 – 2017-02-16 |
+| [NCT03060707](https://clinicaltrials.gov/study/NCT03060707) | Continuous Infusion Versus Intermittent Bolus Injection of Rocuronium | Phase 4 | Unknown | 70 | SNUH | 2017-03-23 – 2018-03 |
+| [NCT02185339](https://clinicaltrials.gov/study/NCT02185339) | Effects of Deep Neuromuscular Blockade on Intraoperative Respiratory Mechanics | Phase 4 | Completed | 61 | Seoul St. Mary's Hospital | 2014-07 – 2015-01 |
+| [NCT02778945](https://clinicaltrials.gov/study/NCT02778945) | Neuromuscular Blockade for Optimising Surgical Conditions During Spinal Surgery | Phase 4 | Unknown | 60 | Yeouido St. Mary's Hospital | 2016-09-01 – 2019-05-01 |
+| [NCT02790164](https://clinicaltrials.gov/study/NCT02790164) | Continuous NMB in PCAS | Phase 2 | Completed | 81 | Seoul St. Mary's Hospital | 2016-05 |
+| [NCT02400931](https://clinicaltrials.gov/study/NCT02400931) | The Necessity of Routine Mask Ventilation in Adults | N/A | Completed | 288 | Department of Anesthesiology and Pain Medicine, Yonsei University College of Medicine | 2015-04-28 – 2015-11-23 |
+| [NCT05453929](https://clinicaltrials.gov/study/NCT05453929) | Deep Neuromuscular Block on Postoperative Delirium in Lumbar Surgery | N/A | Completed | 230 | Seok Kyeong Oh | 2021-09-16 – 2025-01-02 |
+| [NCT03391700](https://clinicaltrials.gov/study/NCT03391700) | Effect of Intraoperative Muscle Relaxation Depth on Postoperative Sore Throat and Hoarseness After General Anesthesia | N/A | Unknown | 206 | Jee-Eun Chang | 2017-08-01 – 2019-08-14 |
+| [NCT01035021](https://clinicaltrials.gov/study/NCT01035021) | Neuromuscular Block in Laryngeal Mask Airway(LMA) Insertion | N/A | Completed | 160 | Seoul National University Bundang Hospital | 2009-06 – 2010-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 32건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-rocuronium-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -144,6 +169,7 @@ Rocuronium은 신경근접합부의 니코틴성 아세틸콜린 수용체를 �
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 11건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

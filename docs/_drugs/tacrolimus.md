@@ -82,6 +82,31 @@ description: "Tacrolimus: 예측 신규 적응증 지루피부염 (seborrheic de
 | [15461548](https://pubmed.ncbi.nlm.nih.gov/15461548/) | 2004 | Review | Expert Opin Pharmacother | 타크로리무스 연고의 아토피피부염 및 기타 염증성 피부질환 치료 |
 | [39219446](https://pubmed.ncbi.nlm.nih.gov/39219446/) | 2024 | 체계적 문헌고찰/네트워크 메타분석 | Clin Exp Allergy | 습진에 대한 외용 항염증 치료 비교(간접 근거) |
 
+<!-- review:begin kr-lt-20261225-tacrolimus-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Tacrolimus을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01159080](https://clinicaltrials.gov/study/NCT01159080) | Treatment of the optImuM Dose of calcineUrin Inhibitor and Mycophenolate Sodium in Kidney Recipients | Phase 4 | Completed | 350 | Asan Medical Center | 2010-04-01 – 2016-11-30 |
+| [NCT02036554](https://clinicaltrials.gov/study/NCT02036554) | Evaluate Efficacy Study of Combination Therapy of Everolimus and Low Dose Tacrolimus in Renal Allograft Recipients | Phase 4 | Unknown | 234 | division of nephrology;Seoul St Mary's Hospital | 2013-03 – 2015-12 |
+| [NCT04224350](https://clinicaltrials.gov/study/NCT04224350) | Study to Evaluate the Efficacy and Safety of Tacrolimus in Kidney Transplant Recipients (BLOSSOM) | Phase 4 | Unknown | 184 | The Catholic University of Korea, Seoul, St.Mary's Hospital. | 2018-12-17 – 2020-11-30 |
+| [NCT02075242](https://clinicaltrials.gov/study/NCT02075242) | TO Compare the Triple Drug Therapy and Dual Therapy . | Phase 4 | Unknown | 170 | Asan Medical Center | 2014-01 – 2016-01 |
+| [NCT03794492](https://clinicaltrials.gov/study/NCT03794492) | Impact of Lymphocyte Anti-metabolite Immunosuppressions on Donor-Specific Anti-HLA Antibody and Kidney Graft Outcome | Phase 4 | Completed | 169 | Ajou University Hospital | 2018-03-31 – 2023-04-27 |
+| [NCT04069065](https://clinicaltrials.gov/study/NCT04069065) | Efficacy and Safety of Once-Daily Tacrolimus in Liver Transplant Recipients (SOUL) | Phase 4 | Unknown | 146 | Samsung Medical Center | 2019-07-31 – 2021-04-08 |
+| [NCT01763580](https://clinicaltrials.gov/study/NCT01763580) | A Study to Evaluate the Effect of Tacrolimus and Corticosteroid Combination Therapy in Patients With Minimal Change Nephrotic Syndrome | Phase 4 | Completed | 144 | Seoul | 2012-07-16 – 2017-08-21 |
+| [NCT01839929](https://clinicaltrials.gov/study/NCT01839929) | A Study to Assess the Safety and Efficacy of ADVAGRAF (Tacrolimus Modified Release Formulation) in Kidney Transplant Patients Who Were Treated With PR… | Phase 4 | Completed | 138 | Busan · Daegu · Daejeon 외 1곳 | 2010-09 – 2013-02 |
+| [NCT01511003](https://clinicaltrials.gov/study/NCT01511003) | A Study is to Assess Efficacy and Safety of Tacrolimus in Active Rheumatoid Arthritis Patients Who Showed Unsuccessful Response to Existing Disease Mo… | Phase 4 | Completed | 128 | Busan · Daejeon · Gyeonggi-do 외 1곳 | 2011-12-05 – 2015-05-11 |
+| [NCT04102943](https://clinicaltrials.gov/study/NCT04102943) | Study to Evaluate the Pharmacokinetics and Tolerability of Tacrolimus in Kidney Transplant Recipients. | Phase 4 | Completed | 128 | Seoul National University Hospital | 2017-11-30 – 2020-09-29 |
+| [NCT01746680](https://clinicaltrials.gov/study/NCT01746680) | Efficacy and Safety Study of Tacrobell to Treat Rheumatoid Arthritis | Phase 4 | Completed | 111 | Kyung Hee University Hospital | 2012-08 – 2015-06 |
+| [NCT03968588](https://clinicaltrials.gov/study/NCT03968588) | Standard- Versus Reduced-dose Tacrolimus Combined With Generic Mycophenolate Mofetil in De Novo Renal Transplantation | Phase 4 | Completed | 108 | Chonbuk National University Hospital · Gangnam Severance Hospital · Samsung Medical Center 외 1곳 | 2014-07-29 – 2017-06-14 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 51건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-tacrolimus-1 -->
+
 ## 한국 시판 정보
 
 타크로리무스의 허가 건수와 상태는 빠른 개요와 아래 표에 있으며, 제형은 경구 캡슐·정제, 주사제, 연고, 점안액이 있습니다. 지루피부염과 관련성이 높은 연고제를 중심으로 주요 5건을 정리했습니다. 허가 적응증은 허가증 원문 링크로만 제공됩니다.
@@ -176,6 +201,7 @@ description: "Tacrolimus: 예측 신규 적응증 지루피부염 (seborrheic de
 | 2026-12-01 | 허가 건수: “타크로리무스는 모두 20건의 허가증이 유효하며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 (2026-12-01 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | 제형 목록에 점안액 추가 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

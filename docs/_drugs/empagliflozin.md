@@ -71,6 +71,31 @@ TxGNN 모델은 **전형적 강직인간증후군(Classic Stiff Person Syndrome)
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-empagliflozin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Empagliflozin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06642623](https://clinicaltrials.gov/study/NCT06642623) | A Prospective Trial of Enavogliflozin to Evaluate Cardio-renal Outcome in Type 2 Diabetes Mellitus Patients | Phase 4 | Recruiting | 2862 | Department of Internal Medicine, Yonsei University College of Medicine, 50-1 Yonsei-ro, Seodaemun-gu, Seoul 03722, Republic of Korea | 2024-01-22 – 2030-12-31 |
+| [NCT03877406](https://clinicaltrials.gov/study/NCT03877406) | Effect of Empagliflozin on Body Composition and Ketones | Phase 4 | Unknown | 200 | Seoul National University Bundang Hospital | 2018-08-01 – 2023-12-31 |
+| [NCT07365358](https://clinicaltrials.gov/study/NCT07365358) | Evaluate the Efficacy and Safety of Empagliflozin or Glimepiride Combination Therapy in Type 2 Diabetes Mellitus Patients | Phase 4 | Not Yet Recruiting | 200 | Kyung Hee University Hospital at Gangdong | 2026-03 – 2027-08 |
+| [NCT07776054](https://clinicaltrials.gov/study/NCT07776054) | Clinical Impact of SGLT2 Inhibitor After DC Cardioversion in Persistent AF With HFpEF | Phase 4 | Recruiting | 200 | Samsung Medical Center | 2024-02-01 – 2027-09-01 |
+| [NCT07442006](https://clinicaltrials.gov/study/NCT07442006) | Glycemic Variability of Combination Therapies in T2DM | Phase 4 | Recruiting | 178 | The Catholic University of Korea, Bucheon St. Mary's Hospital, Principal Investigator | 2025-10-29 – 2027-03-31 |
+| [NCT06989723](https://clinicaltrials.gov/study/NCT06989723) | Pioglitazone and Empagliflozin for Fatty Liver Disease in Type 2 Diabetes | Phase 4 | Recruiting | 120 | Seoul National University Bundang Hospital | 2025-01-01 – 2027-06-30 |
+| [NCT03208465](https://clinicaltrials.gov/study/NCT03208465) | Empagliflozin Versus Sitagliptin Therapy for Improvement of Myocardial Perfusion Reserve in Diabetic Patients With Coronary Artery Disease | Phase 4 | Completed | 100 | Asan Medical Center | 2017-08-07 – 2019-08-01 |
+| [NCT03646292](https://clinicaltrials.gov/study/NCT03646292) | Antidiabetic Drugs for Steatotic Liver Disease | Phase 4 | Completed | 51 | Department of Internal Medicine, Yonsei University College of Medicine, 50-1 Yonsei-ro, Seodaemun-gu, Seoul 03722, Republic of Korea | 2018-12-06 – 2022-06-16 |
+| [NCT06846411](https://clinicaltrials.gov/study/NCT06846411) | The EMPA-FIT Study | Phase 4 | Recruiting | 46 | SNUBH | 2024-01-01 – 2025-12-31 |
+| [NCT07064473](https://clinicaltrials.gov/study/NCT07064473) | EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Card… | Phase 3 | Recruiting | 11800 | Korea University Ansan Hospital · The Catholic University of Korea, Bucheon St.Mary's Hospital · Inje University Busan Paik Hospital 외 14곳 | 2025-07-22 – 2029-12-21 |
+| [NCT06531824](https://clinicaltrials.gov/study/NCT06531824) | EASi-KIDNEY™ (The Studies of Heart & Kidney Protection With BI 690517 in Combination With Empagliflozin) | Phase 3 | Active Not Recruiting | 8371 | Korea University Ansan Hospital · Pusan National University Hospital · Soon Chun Hyang University Hospital Cheonan 외 15곳 | 2024-08-30 – 2026-12-31 |
+| [NCT01131676](https://clinicaltrials.gov/study/NCT01131676) | BI 10773 (Empagliflozin) Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients (EMPA-REG OUTCOME). | Phase 3 | Completed | 7064 | 1245.25.82030 Boehringer Ingelheim Investigational Site · 1245.25.82018 Boehringer Ingelheim Investigational Site · 1245.25.82021 Boehringer Ingelheim Investigational Site 외 14곳 | 2010-07 – 2015-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 42건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-empagliflozin-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 본문은 이번 데이터에 포함되지 않아 허가증 문서에서 확인해야 합니다.
@@ -153,6 +178,7 @@ TxGNN 모델은 **전형적 강직인간증후군(Classic Stiff Person Syndrome)
 | 2026-11-05 | 삭제: “20건이 모두 유효한 허가입니다. 이 중 주요 5건입니다” | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Jardiance (empagliflozin) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -72,6 +72,24 @@ TxGNN 모델은 이 약물에 대해 점수 0.99 이상의 후보를 내지 못�
 |------|
 | 없음 |
 
+<!-- review:begin kr-lt-20261225-mirvetuximab_soravtansine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Mirvetuximab Soravtansine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07218809](https://clinicaltrials.gov/study/NCT07218809) | AZD5335 vs. Mirvetuximab Soravtansine in FRα-high and AZD5335 vs. Chemotherapy in FRα-low Platinum-resistant Ovarian Cancer | Phase 3 | Recruiting | 1100 | Research Site | 2025-12-29 – 2029-12-27 |
+| [NCT05445778](https://clinicaltrials.gov/study/NCT05445778) | Mirvetuximab Soravtansine With Bevacizumab Versus Bevacizumab as Maintenance in Platinum-sensitive Epithelial Ovarian, Fallopian Tube, or Peritoneal C… | Phase 3 | Active Not Recruiting | 520 | National Cancer Center /ID# 269481 · CHA Bundang Medical Center /ID# 269489 · Seoul National University Bundang Hospital /ID# 269482 외 9곳 | 2023-03-15 – 2032-05 |
+| [NCT04209855](https://clinicaltrials.gov/study/NCT04209855) | A Study of Mirvetuximab Soravtansine vs. Investigator's Choice (IC) of Chemotherapy in Platinum-Resistant, Advanced High-Grade Epithelial Ovarian, Pri… | Phase 3 | Completed | 453 | National Cancer Center - Center for Uterine Cancer · Seoul National University Bundang Hospital · Seoul National University Hospital 외 3곳 | 2019-12-31 – 2024-10-29 |
+| [NCT07059845](https://clinicaltrials.gov/study/NCT07059845) | A Study to Assess Adverse Events and Change in Disease Activity of Multiple Treatment Combinations With Intravenous Mirvetuximab Soravtansine in Adult… | Phase 2 | Recruiting | 400 | National Cancer Center /ID# 276283 · Seoul National University Bundang Hospital /ID# 276280 · Seoul National University Hospital /ID# 276182 외 4곳 | 2025-11-13 – 2029-01 |
+| [NCT06682988](https://clinicaltrials.gov/study/NCT06682988) | A Study to Assess Adverse Events and Change in Disease Activity in Participants With Platinum-Resistant Advanced High-Grade Epithelial Ovarian, Primar… | Phase 2 | Recruiting | 110 | National Cancer Center /ID# 272265 · CHA Bundang Medical Center /ID# 271590 · Seoul National University Bundang Hospital /ID# 271594 외 6곳 | 2025-05-28 – 2028-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-mirvetuximab_soravtansine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -124,6 +142,7 @@ TxGNN 모델은 이 약물에 대해 점수 0.99 이상의 후보를 내지 못�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

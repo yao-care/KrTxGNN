@@ -82,6 +82,31 @@ TxGNN 모델은 **호흡기 기형(Respiratory Malformation)**에 효과가 있�
 | [40850565](https://pubmed.ncbi.nlm.nih.gov/40850565/) | 2025 | 전임상/기전 | Chemico-biological Interactions | 유기인계 신경작용제에 노출된 마우스의 환기 기능 장애 기전 |
 | [33787023](https://pubmed.ncbi.nlm.nih.gov/33787023/) | 2021 | Case report | Rev Fac Cienc Med (Córdoba) | 누두흉이 있는 젊은 환자의 COVID-19 감염 |
 
+<!-- review:begin kr-lt-20261225-tiotropium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Tiotropium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01397890](https://clinicaltrials.gov/study/NCT01397890) | Efficacy and Tolerability of Symbicort as an add-on Treatment to Spiriva Compare With Spiriva Alone in Patients With Severe Chronic Obstructive Pulmon… | Phase 4 | Completed | 793 | Research Site | 2011-07 – 2013-06 |
+| [NCT00864812](https://clinicaltrials.gov/study/NCT00864812) | Clinical Outcomes of Tiotropium Plus Fluticasone Propionate/Salmeterol Compared With Tiotropium for Chronic Obstructive Pulmonary Disease (COPD) in Ko… | Phase 4 | Completed | 509 | Soonchunhyang University Bucheon Hospital · Inje university Pusan Paik hospital · Chonbuk national university hospital 외 29곳 | 2009-03 – 2010-03 |
+| [NCT02566031](https://clinicaltrials.gov/study/NCT02566031) | A Randomized, Multicenter, Open-label, Parallel-group, 12-week Study to Assess the Efficacy and Safety of Switching From Tiotropium to QVA149 (Indacat… | Phase 4 | Completed | 379 | Novartis Investigative Site | 2013-03-23 – 2018-06-04 |
+| [NCT01126437](https://clinicaltrials.gov/study/NCT01126437) | Comparison of Tiotropium in the HandiHaler Versus the Respimat in Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 17183 | 205.452.82008 Boehringer Ingelheim Investigational Site · 205.452.82002 Boehringer Ingelheim Investigational Site · 205.452.82012 Boehringer Ingelheim Investigational Site 외 17곳 | 2010-05 – 2013-05 |
+| [NCT02296138](https://clinicaltrials.gov/study/NCT02296138) | Comparing the Efficacy of Tiotropium + Olodaterol (5/5 µg) Fixed Dose Combination (FDC) Over Tiotropium 5µg in Reducing Moderate to Severe Exacerbatio… | Phase 3 | Completed | 7903 | 1237.19.82004 Boehringer Ingelheim Investigational Site · 1237.19.82009 Boehringer Ingelheim Investigational Site · 1237.19.82006 Boehringer Ingelheim Investigational Site 외 7곳 | 2015-01-13 – 2017-03-29 |
+| [NCT00387088](https://clinicaltrials.gov/study/NCT00387088) | Tiotropium / Respimat One Year Study in COPD. | Phase 3 | Completed | 3991 | 205.372.82010 Boehringer Ingelheim Investigational Site · 205.372.82005 Boehringer Ingelheim Investigational Site · 205.372.82009 Boehringer Ingelheim Investigational Site 외 7곳 | 2006-09 |
+| [NCT01431274](https://clinicaltrials.gov/study/NCT01431274) | Tiotropium+Olodaterol Fixed Dose Combination (FDC) Versus Tiotropium and Olodaterol in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 2624 | 1237.5.82004 Boehringer Ingelheim Investigational Site · 1237.5.82008 Boehringer Ingelheim Investigational Site · 1237.5.82001 Boehringer Ingelheim Investigational Site 외 5곳 | 2011-09 – 2013-09 |
+| [NCT00463567](https://clinicaltrials.gov/study/NCT00463567) | 26 Week Efficacy, Safety and Tolerability Study of Indacaterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 2/3 | Completed | 2059 | Novartis Investigator Site · Novartis | 2007-04 – 2008-08 |
+| [NCT01610037](https://clinicaltrials.gov/study/NCT01610037) | Comparison of Long-term Safety of the Combination Product QVA149A Against Placebo and Standard of Care Treatment in Chronic Obstructive Pulmonary Dise… | Phase 3 | Completed | 1215 | Novartis Investigative Site | 2012-10 – 2015-02 |
+| [NCT00929110](https://clinicaltrials.gov/study/NCT00929110) | 1-year Study to Assess the Efficacy, Safety, and Tolerability of Glycopyrronium Bromide (NVA237) in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 1066 | Novartis Investigative Site | 2009-06 – 2011-04 |
+| [NCT02207829](https://clinicaltrials.gov/study/NCT02207829) | A 12-week Study to Evaluate the Efficacy and Safety of Umeclidinium Compared With Tiotropium in Subjects With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 1017 | GSK Investigational Site | 2014-09-01 – 2015-06-15 |
+| [NCT01316913](https://clinicaltrials.gov/study/NCT01316913) | 24-week Trial Comparing GSK573719/GW642444 With GSK573719 and With Tiotropium in Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 872 | GSK Investigational Site | 2011-03 – 2012-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 23건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-tiotropium-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -146,6 +171,7 @@ TxGNN 모델은 **호흡기 기형(Respiratory Malformation)**에 효과가 있�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

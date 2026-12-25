@@ -67,6 +67,22 @@ TxGNN이 함께 제시한 다른 예측들도 같은 한계를 보입니다.
 | 3 | 가성 폰빌레브란트병 | 0.9988 | 혈소판 GPIbα 기능획득 변이가 원인이며 G-CSF의 역할이 알려져 있지 않음 |
 | 4 | 중증 비증식성 당뇨망막병증 | 0.9961 | 골수 유래 전구세포 동원이라는 간접적·추측성 가능성만 있으며, 호중구 매개 염증과 병적 혈관신생을 촉진할 안전성 우려가 있음 |
 
+<!-- review:begin kr-lt-20261225-lenograstim-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Lenograstim을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00379574](https://clinicaltrials.gov/study/NCT00379574) | Bortezomib Plus CHOP Every 2 Weeks for Advanced Stage DLBCL | Phase 1/2 | Completed | 49 | Asan Medical Center, University of Ulsan College of Medicine · Asan Medical Cener | 2006-09 – 2011-01 |
+| [NCT03498248](https://clinicaltrials.gov/study/NCT03498248) | Efficacy of Granulocyte-Colony Stimulating Factor (G-CSF) | N/A | Unknown | 155 | the Catholic university of Korea | 2018-02-19 – 2019-08-31 |
+| [NCT02184897](https://clinicaltrials.gov/study/NCT02184897) | Pharmacokinetic and Pharmacodynamic Study of Lenograstim for Hematopoietic Stem Cell Mobilization | N/A | Unknown | 24 | Asan Medical Center, University of Ulsan College of Medicine · Asan Medical Center | 2014-07 – 2016-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 3건이 확인되었고 그중 3건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-lenograstim-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -127,6 +143,7 @@ TxGNN이 함께 제시한 다른 예측들도 같은 한계를 보입니다.
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL2109128 (lenograstim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109128) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -73,6 +73,25 @@ Ceftriaxone Sodium은 3세대 세팔로스포린계 항생제입니다. TxGNN �
 | [7522351](https://pubmed.ncbi.nlm.nih.gov/7522351/) | 1994 | 코호트 | Southern Medical Journal | 두개내 출혈 환자 38명에서 췌장염 없이 아밀라제·리파제 상승 관찰. Ceftriaxone과 무관 |
 | [36263834](https://pubmed.ncbi.nlm.nih.gov/36263834/) | 2023 | 증례 보고 | Revista Espanola de Enfermedades Digestivas | 상부 위장관 출혈을 동반한 Weil 증후군 증례. Ceftriaxone의 효능 근거로는 부족 |
 
+<!-- review:begin kr-lt-20261225-ceftriaxone_sodium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ceftriaxone Sodium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05199324](https://clinicaltrials.gov/study/NCT05199324) | Early Oral Switch for Uncomplicated Gram-negative Bacteraemia | Phase 4 | Completed | 720 | Seoul National University Bandang Hospital · Samsung Medical Center | 2022-06-03 – 2026-07-23 |
+| [NCT01265173](https://clinicaltrials.gov/study/NCT01265173) | Comparison of Efficacy of Cefotaxime, Ceftriaxone, and Ciprofloxacin for the Treatment of SBP in Patients With LC | Phase 4 | Completed | 261 | Korea University Ansan Hospital · Korea University Anam Hospital | 2007-04 – 2018-06 |
+| [NCT01371838](https://clinicaltrials.gov/study/NCT01371838) | A Study to Evaluate the Efficacy and Safety of Intravenous Ceftaroline Versus Intravenous Ceftriaxone in the Treatment of Adult Hospitalised Patients… | Phase 3 | Completed | 848 | Research Site | 2011-12 – 2013-05 |
+| [NCT00769171](https://clinicaltrials.gov/study/NCT00769171) | Dragon Study (the Safety and Efficacy for Treatment of Patients With Complicated Intra Abdominal Infections) | Phase 3 | Completed | 364 | Uijeongbu-si · Incheon · Seoul | 2005-10 – 2007-01 |
+| [NCT02098486](https://clinicaltrials.gov/study/NCT02098486) | Comparisons of Intravenous Ceftriaxone With Intravenous Moxifloxacin in ERCP | Phase 2 | Completed | 86 | Sungkyunkwan University Kangbuk Samsung Hospital | 2014-03 – 2015-09 |
+| [NCT00797108](https://clinicaltrials.gov/study/NCT00797108) | A Study Of Intravenous Sulopenem And Oral PF-03709270 In Community Acquired Pneumonia That Requires Hospitalization | Phase 2 | Completed | 35 | Asan Medical Center, Division of Infectious Diseases | 2009-01 – 2009-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ceftriaxone_sodium-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -140,6 +159,7 @@ Ceftriaxone Sodium은 3세대 세팔로스포린계 항생제입니다. TxGNN �
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -67,6 +67,31 @@ TxGNN 모델은 **변이형 협심증(Prinzmetal angina)**에 효과가 있을 �
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-telmisartan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Telmisartan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00153101](https://clinicaltrials.gov/study/NCT00153101) | Effectiveness and Safety of Ramipril Alone Compared With Telmisartan Alone and in Combination With Ramipril in Patients at High Risk for Cardiovascula… | Phase 4 | Completed | 31546 | 502.373.0763 Boehringer Ingelheim Investigational Site · 502.373.0764 Boehringer Ingelheim Investigational Site · 502.373.0755 Boehringer Ingelheim Investigational Site 외 7곳 | 2001-11 |
+| [NCT00926289](https://clinicaltrials.gov/study/NCT00926289) | Telmisartan 80mg Plus Hydrochlorothiazide 25mg First Line in Moderate or Severe Hypertension | Phase 4 | Completed | 894 | 502.550.82008 Boehringer Ingelheim Investigational Site · 502.550.82009 Boehringer Ingelheim Investigational Site · 502.550.82001 Boehringer Ingelheim Investigational Site 외 10곳 | 2009-06 |
+| [NCT00153023](https://clinicaltrials.gov/study/NCT00153023) | 1 Year Trial Telmisartan 80 mg Versus Valsartan 160 mg in Hypertensive Type 2 Diabetic Patients With Overt Nephropathy | Phase 4 | Completed | 885 | Keimyung University Dongsan Medical Center · Yonsei University Medical Center | 2003-04 – 2005-12 |
+| [NCT00168857](https://clinicaltrials.gov/study/NCT00168857) | A Prospective, Randomised, Double-blind, Double-dummy, Forced-titration, Multicentre, Parallel Group, One Year Treatment Trial to Compare Telmisartan… | Phase 4 | Completed | 860 | Dongsan Medical Center · National Health Insurance Corporation, Ilsan Hospital · Yongdong Severance Hospital | 2003-07-09 |
+| [NCT00239538](https://clinicaltrials.gov/study/NCT00239538) | SMOOTH - Blood Pressure Control in Diabetic/Obese Patients | Phase 4 | Completed | 840 | Inje University Pusan Hospital · Yeungnam University Medical Center · Korea University Medical Center | 2003-01 – 2004-12 |
+| [NCT00865020](https://clinicaltrials.gov/study/NCT00865020) | Efficacy and Safety of Aliskiren 300 mg Compared to Telmisartan 80 mg After 1 Week of Treatment Withdrawal | Phase 4 | Completed | 822 | Investigative Site | 2009-03 – 2010-06 |
+| [NCT03550859](https://clinicaltrials.gov/study/NCT03550859) | HMG-CoA Reductase add-on in Chronic Kidney Disease Patients With Proteinuria | Phase 4 | Unknown | 374 | Wonju Severance Christian Hospital · Hallym University Sacred Heart Hospital · Seoul National University Bundang Hospital 외 13곳 | 2018-06-05 – 2021-12 |
+| [NCT06041529](https://clinicaltrials.gov/study/NCT06041529) | Study to Evaluate the Efficacy and Safety of TEL/AML/CTD in Elderly Patients With Essential Hypertension | Phase 4 | Active Not Recruiting | 198 | Wonju Severance Christian Hospital · The Catholic University of Korea Bucheon St.Mary's Hospital · Pusan National University Yangsan Hospital 외 12곳 | 2023-10-18 – 2026-02-28 |
+| [NCT03226340](https://clinicaltrials.gov/study/NCT03226340) | S-amlodipine+Chlorthalidone vs S-amlodipine+Telmisartan in Hypertension | Phase 4 | Unknown | 170 | Hallym University Medical Center · Kyung Hee University Hospital · Samsung Medical Center 외 6곳 | 2015-12-02 – 2018-03-31 |
+| [NCT06431477](https://clinicaltrials.gov/study/NCT06431477) | Efficacy and Safety of Telmisartan Compared With Losartan | Phase 4 | Unknown | 98 | Severance Hospital | 2023-04-19 – 2025-10-31 |
+| [NCT03267329](https://clinicaltrials.gov/study/NCT03267329) | Duowell® vs. Telmisartan Monotherapy in Mild Dyslipidemia Patients With Hypertension | Phase 4 | Completed | 80 | Seoul National University Hospital | 2017-09-11 – 2020-09-02 |
+| [NCT00599885](https://clinicaltrials.gov/study/NCT00599885) | Comparison of Effects of Telmisartan and Valsartan on Neointima Volume in Diabetes | Phase 4 | Completed | 72 | Korea University Anam Hospital | 2007-09 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 58건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-telmisartan-1 -->
+
 ## 한국 시판 정보
 
 확인된 허가는 최소 20건이며 목록이 일부일 수 있습니다. 제품명에 암로디핀, 히드로클로로티아지드 등 병용 성분이 드러나는 복합제는 단일 성분 Telmisartan의 허가 근거로 쓰지 않으므로 아래 표에서 제외했습니다. 단일 성분으로 확인되는 제품은 다음과 같습니다.
@@ -142,6 +167,7 @@ TxGNN 모델은 **변이형 협심증(Prinzmetal angina)**에 효과가 있을 �
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

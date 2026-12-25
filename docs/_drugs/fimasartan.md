@@ -71,6 +71,31 @@ TxGNN 모델은 **폐질환 및/또는 저산소증에 의한 폐고혈압(pulmo
 |------|-----|------|------|---------|
 | [23642815](https://pubmed.ncbi.nlm.nih.gov/23642815/) | 2013 | 전임상 (동물 모델) | International Journal of Cardiology | 신규 ARB인 fimasartan의 심근 허혈/재관류 손상에 대한 심장 보호 효과와 미토콘드리아 손상 감소 기전을 탐색. 폐고혈압을 직접 다룬 연구는 아님 |
 
+<!-- review:begin kr-lt-20261225-fimasartan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Fimasartan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02495324](https://clinicaltrials.gov/study/NCT02495324) | Fimasartan Achieving SBP Target (FAST) Study | Phase 4 | Completed | 369 | The Catholic University of Korea, Seoul St.Mary's Hospital · The Catholic University of Korea, Incheon St.Mary's Hospital · The Catholic University of Korea, St. Paul's Hospital 외 5곳 | 2015-06 – 2017-05 |
+| [NCT01384747](https://clinicaltrials.gov/study/NCT01384747) | Effect of Fimasartan for Modification of Atheroma Vulnerability in DEFERred Coronary Disease (FIMA-DEFER) | Phase 4 | Terminated | 186 | Chonnam National University Hospital · Asan Medical Center · Ulsan University Hospital | 2011-07 – 2018-03 |
+| [NCT01589380](https://clinicaltrials.gov/study/NCT01589380) | A Randomized Trial of Angiotensin Receptor bLocker,Fimasartan, in Aortic Stenosis (ALFA Trial) | Phase 4 | Unknown | 100 | Chonnam University Hospital · Seoul National University Bundang Hospital · Seoul National University Hospital 외 4곳 | 2012-04 – 2014-12 |
+| [NCT01691118](https://clinicaltrials.gov/study/NCT01691118) | A Trial of Fimasartan for Early Diastolic Heart Failure | Phase 4 | Completed | 60 | Asan Medical Center | 2012-09 – 2015-08 |
+| [NCT05173025](https://clinicaltrials.gov/study/NCT05173025) | Effect of Fimasartan on Extended RAS and Vascular Functions in Patients With Type 2 Diabetes and Hypertension | Phase 4 | Unknown | 42 | Seoul National University Bundang Hospital | 2018-01-01 – 2023-12-31 |
+| [NCT01736488](https://clinicaltrials.gov/study/NCT01736488) | Clinical Study to Evaluate the Antihypertensive Efficacy and Changes of Neurohormonal Markers of Fimasartan and Atenolol With Exaggerated Blood Pressu… | Phase 4 | Completed | 25 | Hallym University Medical Center · Gachon University Gil Hospital · Severance Hospital 외 1곳 | 2012-10 |
+| [NCT01672476](https://clinicaltrials.gov/study/NCT01672476) | A Multicenter, Phase 3 Study to Evaluate the Antihypertensive Efficacy and Safety of Fimasartan(BR-A-657∙K) 30mg Compared to Placebo in Patients With… | Phase 3 | Completed | 293 | Severance Hospital | 2012-04 – 2013-04 |
+| [NCT01135212](https://clinicaltrials.gov/study/NCT01135212) | The Clinical Study to Evaluate the Efficacy and Safety of Fimasartan in Patients With Mild to Moderate Essential Hypertension | Phase 3 | Completed | 290 | KyungPook National University Hospital | 2010-04 – 2011-05 |
+| [NCT01258673](https://clinicaltrials.gov/study/NCT01258673) | A Clinical Study to Evaluate Efficacy and Safety of Fimasartan/Hydrochlorothiazide Combination-therapy | Phase 3 | Completed | 263 | Seoul National University Hospital, Bundang | 2010-11 |
+| [NCT03991442](https://clinicaltrials.gov/study/NCT03991442) | BR1010 in Patients With Essential Hypertension Patients Who do Not Adequately Respond to Fimasartan/Amlodipine Combination | Phase 3 | Completed | 257 | Boryung Pharmaceutical Co., Ltd | 2019-06-17 – 2021-03-02 |
+| [NCT05878561](https://clinicaltrials.gov/study/NCT05878561) | A Study to Evaluate the Efficacy and Safety of BR1015 Combination Therapy | Phase 3 | Completed | 248 | The Catholic University of Korea, Bucheon St.Mary's Hospital | 2022-11-09 – 2024-12-02 |
+| [NCT03246555](https://clinicaltrials.gov/study/NCT03246555) | Fimasartan in the Senior Subjects | Phase 3 | Completed | 241 | Seoul National University Bundang | 2016-07-15 – 2019-12-09 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 37건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-fimasartan-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -157,6 +182,7 @@ TxGNN 모델은 **폐질환 및/또는 저산소증에 의한 폐고혈압(pulmo
 |------|------|------|------|
 | 2026-11-24 | 허가 구성: “모두 단일 허가 항목” → 피마사르탄 복합제 포함 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

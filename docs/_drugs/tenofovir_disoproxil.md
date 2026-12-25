@@ -90,6 +90,31 @@ SIV와 SHIV는 HIV와 매우 가까운 렌티바이러스로, 동일한 효소�
 | [23633402](https://pubmed.ncbi.nlm.nih.gov/23633402/) | 2013 | 동물 연구 | J Infect Dis | FTC/TDF가 K65R 변이 tenofovir 내성 SHIV에 대해서도 예방 효과를 보임 |
 | [20497048](https://pubmed.ncbi.nlm.nih.gov/20497048/) | 2010 | 전임상 동물 연구 | J Infect Dis | HAART를 받은 SIV 감염 마카크에서 중추신경계 바이러스 복제와 염증은 감소했으나 바이러스 DNA는 잔존 |
 
+<!-- review:begin kr-lt-20261225-tenofovir_disoproxil-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Tenofovir Disoproxil을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03753074](https://clinicaltrials.gov/study/NCT03753074) | Effectiveness of TAF in Reducing Clinical Events in CHB Patients Beyond Treatment Indications by Current Guidelines | Phase 4 | Active Not Recruiting | 780 | Kyungpook National University Hospital · Seoul National University Bundang Hospital · Asan Medical Center 외 7곳 | 2019-02-18 – 2031-12-31 |
+| [NCT03471624](https://clinicaltrials.gov/study/NCT03471624) | Treatment Outcomes in Chronic Hepatitis B Patients on Sequential Therapy With Tenofovir Alafenamide (TAF) | Phase 4 | Completed | 270 | Hanyang University Seoul Hospital · Nowon Eulji Medical Center, Eulji University College of Medicine, · Sanggye Paik Hospital, Inje University College of Medicine | 2018-05-01 – 2022-04-19 |
+| [NCT03485534](https://clinicaltrials.gov/study/NCT03485534) | Evaluate the Efficacy and Safety to Tenofovir Disoproxil in Chronic Hepatitis B Patients | Phase 4 | Completed | 189 | Asan Medical Center | 2018-01-23 – 2019-11-04 |
+| [NCT03241641](https://clinicaltrials.gov/study/NCT03241641) | Switching From TDF to TAF vs. Maintaining TDF in Chronic Hepatitis B With Resistance to Adefovir or Entecavir. | Phase 4 | Completed | 174 | Asan Medical Center | 2017-10-26 – 2021-03-25 |
+| [NCT01732367](https://clinicaltrials.gov/study/NCT01732367) | TDF VS LAM + ADV in LAM + ADV Treated LAM-resistant CHB Patients With Undetectable Hepatitis B Virus DNA | Phase 4 | Completed | 171 | Department of Internal Medicine, Keimyung University Dongsan Medical Center | 2012-11 – 2016-04 |
+| [NCT04202536](https://clinicaltrials.gov/study/NCT04202536) | Switching From Tenofovir Disoproxil Fumarate to Besifovir Dipivoxil Maleate | Phase 4 | Unknown | 152 | Korea University Medical Center | 2019-05-29 – 2021-10 |
+| [NCT01595633](https://clinicaltrials.gov/study/NCT01595633) | Switch From Adefovir to Tenofovir in Chronic Hepatitis B for Suboptimal Response to Adefovir-based Combination Therapy | Phase 4 | Unknown | 124 | Department of Internal Medicine, Yonsei University College of Medicine | 2012-03 – 2014-02 |
+| [NCT05282407](https://clinicaltrials.gov/study/NCT05282407) | A phase4 Clinical Study to Evaluate the Safety and Efficacy of Switching to Tenofovir Disoproxil From Tenofovir Disoproxil Fumarate in Patients With C… | Phase 4 | Completed | 118 | Seoul National University Hospital | 2017-11-20 – 2019-04-17 |
+| [NCT05286346](https://clinicaltrials.gov/study/NCT05286346) | Clinical Study to Evaluate the Safety and Efficacy of Switching to Tenofovir Disoproxil From Tenofovir Disoproxil Fumarate in Patients With Chronic He… | Phase 4 | Completed | 113 | Dong-A University Hospital | 2018-10-12 – 2020-08-10 |
+| [NCT01588912](https://clinicaltrials.gov/study/NCT01588912) | Efficacy of Telbivudine With or Without add-on Tenofovir According to Roadmap Strategy Compare With Entecavir | Phase 4 | Unknown | 104 | Byung Chul Yoon · Eun Uk Jung · Hyun Young Woo 외 7곳 | 2012-04 – 2014-12 |
+| [NCT01639066](https://clinicaltrials.gov/study/NCT01639066) | Tenofovir Plus Entecavir vs. Tenofovir in Adefovir-Resistant Chronic Hepatitis B | Phase 4 | Completed | 102 | Asan Medical Center | 2012-09-25 – 2017-09-22 |
+| [NCT02585947](https://clinicaltrials.gov/study/NCT02585947) | To Compare the Efficacy of a Prophylactic Use of Tenofovir by Duration for the Non-Hodgkin's Lymphoma | Phase 4 | Unknown | 90 | Seoul National University | 2015-11 – 2018-09 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 38건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-tenofovir_disoproxil-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 텍스트는 허가증 PDF 링크로만 제공되어 내용을 확인할 수 없습니다. 아래는 주요 허가 5건입니다.
@@ -165,6 +190,7 @@ SIV와 SHIV는 HIV와 매우 가까운 렌티바이러스로, 동일한 효소�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
 | 2026-11-24 | 단일·복합 표기: “Tenofovir disoproxil은 뉴클레오티드 역전사효소 억제제로,…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -60,6 +60,21 @@ Nizatidine은 위산 분비를 억제하는 H2 수용체 길항제 계열의 약
 
 이 예측을 지지하는 임상시험이나 문헌이 없어, 현재 근거는 모델 예측에 한정됩니다.
 
+<!-- review:begin kr-lt-20261225-nizatidine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Nizatidine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05072938](https://clinicaltrials.gov/study/NCT05072938) | Clinical Trial to Compare Rebamipide/Nizatidine Combination Therapy With Nizatidine Monotherapy in Patients With Gastritis | Phase 4 | Completed | 260 | The Catholic University of Korea c St. Mary's Hospital | 2021-09-30 – 2022-12-15 |
+| [NCT03509831](https://clinicaltrials.gov/study/NCT03509831) | [KJ-INT-002] BE Study | Phase 1 | Unknown | 37 | Kukje Pharm | 2017-11-02 – 2018-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 2건이 확인되었고 그중 2건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-nizatidine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -136,6 +151,7 @@ Nizatidine은 위산 분비를 억제하는 H2 수용체 길항제 계열의 약
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: nizatidine prescribing information, Epic Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9957997-8b85-48a0-9bb3-b878cb223236) |
 | 2026-11-25 | 허가 건수: “전체 20건 중 주요 5건만 나열했으며,” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

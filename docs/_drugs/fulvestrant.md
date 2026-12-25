@@ -72,6 +72,31 @@ TxGNN 모델은 **HIV 감염증(HIV infectious disease)**에 효과가 있을 �
 | [42430506](https://pubmed.ncbi.nlm.nih.gov/42430506/) | 2026 | 전임상/시험관 내 기전 연구 | JCI Insight | CD4+ T세포에서 에스트로겐과 Fulvestrant, HIV 잠복 해제제가 ERα에 미치는 영향 평가. ER이 HIV 전사와 잠복에 관여할 가능성 제시 |
 | [40343334](https://pubmed.ncbi.nlm.nih.gov/40343334/) | 2025 | 다중 코호트 오믹스 분석 | Research Square | HTLV-1 연관 척수병증(HIV와 다른 바이러스)의 질병 기전 분석. 간접적 관련성만 있음 |
 
+<!-- review:begin kr-lt-20261225-fulvestrant-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Fulvestrant을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT02447328](https://clinicaltrials.gov/study/NCT02447328) | A Single Arm, Tolerability and Safety Phase IV Study of Fulvestrant(Faslodex® ) as 2nd Line and Later Therapy in Postmenopausal Women With Locally Adv… | Phase 4 | Completed | 83 | Research Site | 2015-05-29 – 2020-09-16 |
+| [NCT06757634](https://clinicaltrials.gov/study/NCT06757634) | Phase 3 Study of Gedatolisib as First-Line Treatment for Patients With HR-Positive, HER2-Negative Advanced Breast Cancer (VIKTORIA-2) | Phase 3 | Recruiting | 1180 | National Cancer Center - Breast Cancer · Gachon University Gil Medical Center - Oncology · CHA Bundang Medical Center - Oncology 외 10곳 | 2025-07-24 – 2033-07-30 |
+| [NCT01610284](https://clinicaltrials.gov/study/NCT01610284) | Phase III Study of BKM120/Placebo With Fulvestrant in Postmenopausal Patients With Hormone Receptor Positive HER2-negative Locally Advanced or Metasta… | Phase 3 | Completed | 1147 | Novartis Investigative Site | 2012-08-07 – 2019-04-19 |
+| [NCT06065748](https://clinicaltrials.gov/study/NCT06065748) | A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Ne… | Phase 3 | Active Not Recruiting | 1050 | Kyungpook National University Chilgok Hospital · Seoul National University Bundang Hospital · Korea University Anam Hospital 외 7곳 | 2023-12-11 – 2029-02-12 |
+| [NCT04862663](https://clinicaltrials.gov/study/NCT04862663) | Capivasertib + CDK4/6i + Fulvestrant for Advanced/Metastatic HR+/HER2- Breast Cancer (CAPItello-292) | Phase 3 | Active Not Recruiting | 893 | Research Site | 2021-05-10 – 2029-08-14 |
+| [NCT04975308](https://clinicaltrials.gov/study/NCT04975308) | A Study of Imlunestrant, Investigator's Choice of Endocrine Therapy, and Imlunestrant Plus Abemaciclib in Participants With ER+, HER2- Advanced Breast… | Phase 3 | Active Not Recruiting | 874 | Soon Chun Hyang University Cheonan Hospital · Gachon University Gil Medical Center · Ajou University Hospital 외 9곳 | 2021-10-04 – 2027-08 |
+| [NCT04305496](https://clinicaltrials.gov/study/NCT04305496) | Capivasertib+Fulvestrant vs Placebo+Fulvestrant as Treatment for Locally Advanced (Inoperable) or Metastatic HR+/HER2- Breast Cancer | Phase 3 | Active Not Recruiting | 818 | Research Site | 2020-04-16 – 2026-06-22 |
+| [NCT07174336](https://clinicaltrials.gov/study/NCT07174336) | A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA) | Phase 3 | Recruiting | 800 | Soon Chun Hyang University Cheonan Hospital · Kyungpook National University Chilgok Hospital · Gangnam Severance Hospital, Yonsei University Health System 외 7곳 | 2025-12-22 – 2033-05 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT02422615](https://clinicaltrials.gov/study/NCT02422615) | Study of Efficacy and Safety of LEE011 in Men and Postmenopausal Women With Advanced Breast Cancer. | Phase 3 | Completed | 726 | Novartis Investigative Site | 2015-06-09 – 2023-01-11 |
+| [NCT05501886](https://clinicaltrials.gov/study/NCT05501886) | Gedatolisib Plus Fulvestrant With or Without Palbociclib vs Standard-of-Care for the Treatment of Patients With Advanced or Metastatic HR+/HER2- Breas… | Phase 3 | Active Not Recruiting | 701 | Asan Medical Center · Gangnam Severance Hospital · Korea University Anam Hospital 외 3곳 | 2022-12-08 – 2026-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 62건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-fulvestrant-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -145,6 +170,7 @@ HIV 감염증 예측은 TxGNN 점수만 높을 뿐(0.9991) 임상시험이 없�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

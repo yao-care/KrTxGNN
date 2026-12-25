@@ -75,6 +75,21 @@ Triflusal은 항혈소판제로, 한국에서 단일 성분 캡슐제로 허가�
 |------|-----|------|------|---------|
 | [8200721](https://pubmed.ncbi.nlm.nih.gov/8200721/) | 1993 | 약력학 연구 | Int J Clin Pharmacol Res | 혈소판 과응집으로 혈전 위험이 있는 환자 15명에게 Triflusal 300 mg/일(5일), 600 mg/일(5일)을 투여하고 위약과 비교하여 혈소판 기능을 평가했습니다. 혈전성향증 환자나 임상 혈전 결과를 평가한 연구는 아닙니다. |
 
+<!-- review:begin kr-lt-20261225-triflusal-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Triflusal을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01174693](https://clinicaltrials.gov/study/NCT01174693) | Comparison of Triflusal and Clopidogrel in Secondary Prevention of Stroke Based on the Genotyping | Phase 4 | Completed | 795 | Department of Neurology, Wonju Christian Hospital, Yonei University Wonju College of Medicine · Department of Neurology, National Health Insurance Corporation Ilsan Hospital · Department of Neurology, CHA Bundang Medical Center, CHA University School of Medicine 외 15곳 | 2010-03 – 2015-03 |
+| [NCT01612273](https://clinicaltrials.gov/study/NCT01612273) | The Effect of Triflusal on Peripheral Microcirculation Dysfunction | Phase 4 | Completed | 92 | Division of Cardiology, Department of Internal Medicine, severance hospital | 2011-04 – 2013-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 2건이 확인되었고 그중 2건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-triflusal-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -140,6 +155,7 @@ Triflusal은 항혈소판제로, 한국에서 단일 성분 캡슐제로 허가�
 |------|------|------|------|
 | 2026-11-24 | 삭제: “이 외에 티그린캡슐(하나제약), 명인디스그렌캡슐 150mg(명인제약)이 허가되어 있어 총 7건이 모두 유효한 단일 성분 제제입니다” | 정정 (2026-11-24 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 7건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

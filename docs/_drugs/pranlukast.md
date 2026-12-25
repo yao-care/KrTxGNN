@@ -80,6 +80,20 @@ TxGNN 모델은 **기관지염(Bronchitis)**에 효과가 있을 수 있다고 �
 | [12795341](https://pubmed.ncbi.nlm.nih.gov/12795341/) | 2003 | 임상 연구 (간접 근거) | Ann Med | 만성 기관지염의 기침에서 트롬복산 길항 효과를 검토. 표적이 달라 간접 근거에 그침 |
 | [40702225](https://pubmed.ncbi.nlm.nih.gov/40702225/) | 2025 | 기전/전임상 또는 임상 연구 (제목 기반 분류, 미검증) | Lung | 호산구성 기관지염의 기침 과민성에 비만세포가 관여한다는 근거 제시 |
 
+<!-- review:begin kr-lt-20261225-pranlukast-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Pranlukast을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03826485](https://clinicaltrials.gov/study/NCT03826485) | Safety, Pharmacokinetic Study of PRIC in Healthy Adult Subjects | Phase 1 | Unknown | 48 | Asan Medical Center | 2019-04-01 – 2019-07-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 1건이 확인되었고 그중 1건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-pranlukast-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -154,6 +168,7 @@ TxGNN 모델은 **기관지염(Bronchitis)**에 효과가 있을 수 있다고 �
 | 2026-11-24 | 단일·복합 표기: “Pranlukast는 시스테이닐 류코트리엔 수용체 길항제로, 한국에서 단…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-24 | 단일·복합 표기: “이 밖에 건조시럽(씨투스건조시럽) 등을 포함해 총 20건의 단일 성분 제…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

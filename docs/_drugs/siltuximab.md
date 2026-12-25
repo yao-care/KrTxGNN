@@ -68,6 +68,24 @@ TxGNN 모델은 **골외 비만세포종(extracutaneous mastocytoma)**에 효과
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-siltuximab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Siltuximab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01266811](https://clinicaltrials.gov/study/NCT01266811) | A Phase 3 Study of Siltuximab or Placebo in Combination With Velcade and Dexamethasone in Patients With Relapsed or Refractory Multiple Myeloma | Phase 3 | Withdrawn | 0 | Hwasun Gun · Seoul | 2011-07 – 2014-12 |
+| [NCT00911859](https://clinicaltrials.gov/study/NCT00911859) | A Study to Compare CNTO 328 (Anti-IL-6 Monoclonal Antibody) and VELCADE-Melphalan-Prednisone (VMP) With VMP Alone in Previously Untreated Multiple Mye… | Phase 2 | Completed | 118 | Seoul | 2009-06 – 2013-04 |
+| [NCT01484275](https://clinicaltrials.gov/study/NCT01484275) | A Study of Siltuximab (Anti- IL 6 Monoclonal Antibody) in Patients With High-risk Smoldering Multiple Myeloma | Phase 2 | Completed | 85 | Daejeon · Seoul | 2012-03-01 – 2019-08-21 |
+| [NCT01024036](https://clinicaltrials.gov/study/NCT01024036) | A Study to Evaluate the Efficacy and Safety of CNTO328 Plus Best Supportive Care in Multicentric Castleman's Disease | Phase 2 | Completed | 79 | Seoul | 2010-03-18 – 2017-02-24 |
+| [NCT01400503](https://clinicaltrials.gov/study/NCT01400503) | A Study to Evaluate the Safety of Long-term Treatment With Siltuximab in Patients With Multicentric Castleman's Disease | Phase 2 | Completed | 60 | Seoul | 2011-04-01 – 2017-03-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-siltuximab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -153,6 +171,7 @@ TAFRO 증후군은 특발성 MCD의 아형으로, IL-6와 VEGF가 관여하는 �
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Sylvant (siltuximab) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d663642-f52e-49c0-a023-2da083fdfc0b) |
 | 2026-12-01 | „두 허가 모두 유효“ → 삭제, 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -85,6 +85,24 @@ PKD3(GANAB 관련 형태)는 ADPKD와 동일한 낭종 형성 경로를 공유�
 | [40268755](https://pubmed.ncbi.nlm.nih.gov/40268755/) | 2025 | Review | Ren Fail | ADPKD의 최근 유전학적·임상적 발전 개관 |
 | [32392574](https://pubmed.ncbi.nlm.nih.gov/32392574/) | 2021 | 문헌 | Pediatr Res | 빠르게 진행하는 청소년·젊은 성인 ADPKD에서의 Tolvaptan 사용 |
 
+<!-- review:begin kr-lt-20261225-tolvaptan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Tolvaptan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03949894](https://clinicaltrials.gov/study/NCT03949894) | Evaluating the Safety and effectivenesS in Adult KorEaN Patients Treated With Tolvaptan for Management of Autosomal domInAnt poLycystic Kidney Disease | Phase 4 | Completed | 118 | Inje University Busan Paik Hospital · Kosin University Gospel Hospital · Hallym University Chuncheon Sacred Heart Hospital 외 15곳 | 2019-07-01 – 2022-05-25 |
+| [NCT01716611](https://clinicaltrials.gov/study/NCT01716611) | Tolvaptan for Hyponatremia in Cirrhotic Patients With Ascites | Phase 4 | Unknown | 105 | Konkuk University Medical Center | 2012-11 – 2014-02 |
+| [NCT01552590](https://clinicaltrials.gov/study/NCT01552590) | Effect of Samsca on Control of Hyponatremia and Extracellular Fluid in Cirrhotic Patients With Ascites | Phase 4 | Terminated | 74 | Hallym Univ. Chuncheon Sacred Heart Hospital · Soonchunhyang Univ. Bucheon Hospital · Wonju Christian Hospital | 2012-04 – 2012-04 |
+| [NCT02352285](https://clinicaltrials.gov/study/NCT02352285) | Outcome and Treatment Quality Study of Tolvaptan to Treat Hyponatremia in Patients With Heart Failure | Phase 4 | Terminated | 58 | Seoul National University Bundang Hospital | 2012-12 – 2017-01 |
+| [NCT01014416](https://clinicaltrials.gov/study/NCT01014416) | Pharmacokinetics/Pharmacodynamics (PK/PD) Characteristics of Tolvaptan Tablet in Korean Healthy Male | Phase 1 | Completed | 46 | Seoul National University Hospital | 2010-01 – 2010-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-tolvaptan-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -156,6 +174,7 @@ ADPKD에서 Tolvaptan의 효능을 입증한 Phase 3 RCT 2건(TEMPO 3:4, REPRISE
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
 | 2026-11-24 | 단일·복합 표기: “Tolvaptan은 선택적 바소프레신 V2 수용체 길항제로, 한국에서 4…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

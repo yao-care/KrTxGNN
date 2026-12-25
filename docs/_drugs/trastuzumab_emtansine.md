@@ -72,6 +72,31 @@ TxGNN 딥러닝 모델이 이 약물에 대해 제시한 후보(점수 0.99 이�
 |------|
 | 없음 |
 
+<!-- review:begin kr-lt-20261225-trastuzumab_emtansine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Trastuzumab Emtansine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01702571](https://clinicaltrials.gov/study/NCT01702571) | A Study of Trastuzumab Emtansine in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Breast Cancer Who Have Received Prior A… | Phase 3 | Completed | 2185 | Kyungpook National University Medical Center · Gachon Medical School Gil Medical Center; Medical Oncology · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology 외 2곳 | 2012-11-27 – 2020-07-31 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | National Cancer Center; Medical Oncology · Ajou Uni Hospital; Medical Oncology · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology 외 2곳 | 2014-01-31 – 2021-06-04 |
+| [NCT04622319](https://clinicaltrials.gov/study/NCT04622319) | A Study of Trastuzumab Deruxtecan (T-DXd) Versus Trastuzumab Emtansine (T-DM1) in High-risk HER2-positive Participants With Residual Invasive Breast C… | Phase 3 | Active Not Recruiting | 1600 | Kyungpook National University Hospital · National Cancer Center · CHA Bundang Medical Center CHA University 외 8곳 | 2020-12-04 – 2028-06-20 |
+| [NCT04873362](https://clinicaltrials.gov/study/NCT04873362) | A Study Evaluating the Efficacy and Safety of Adjuvant Atezolizumab or Placebo and Trastuzumab Emtansine for Participants With HER2-Positive Breast Ca… | Phase 3 | Active Not Recruiting | 1188 | Kyungpook National University Medical Center · National Cancer Center · Seoul National University Bundang Hospital 외 7곳 | 2021-05-04 – 2034-10-02 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Seoul National University Bundang Hospital; Hematology Medical Oncology · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology · Samsung Medical Centre; Division of Hematology/Oncology 외 2곳 | 2010-07-31 – 2016-09-16 |
+| [NCT00829166](https://clinicaltrials.gov/study/NCT00829166) | A Study of Trastuzumab Emtansine Versus Capecitabine + Lapatinib in Participants With HER2-positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 991 | Kyunggi-do · Seoul | 2009-02 – 2015-09 |
+| [NCT01419197](https://clinicaltrials.gov/study/NCT01419197) | A Study of Trastuzumab Emtansine in Comparison With Treatment of Physician's Choice in Participants With HER2-positive Breast Cancer Who Have Received… | Phase 3 | Completed | 602 | Kyunggi-do · Seoul | 2011-09 – 2015-08 |
+| [NCT03529110](https://clinicaltrials.gov/study/NCT03529110) | DS-8201a Versus T-DM1 for Human Epidermal Growth Factor Receptor 2 (HER2)-Positive, Unresectable and/or Metastatic Breast Cancer Previously Treated Wi… | Phase 3 | Completed | 524 | Seoul National University Bundang Hospital · Seoul National University Hospital · Severance Hospital, Yonsei University 외 2곳 | 2018-08-09 – 2026-08-31 |
+| [NCT03975647](https://clinicaltrials.gov/study/NCT03975647) | A Study of Tucatinib vs. Placebo in Combination With Ado-trastuzumab Emtansine (T-DM1) for Patients With Advanced or Metastatic HER2+ Breast Cancer | Phase 3 | Active Not Recruiting | 466 | National Cancer Center · Seoul National University Bundang Hospital · Seoul National University Hospital 외 3곳 | 2019-10-02 – 2029-03-10 |
+| [NCT03726879](https://clinicaltrials.gov/study/NCT03726879) | A Study To Evaluate the Efficacy and Safety Of Atezolizumab or Placebo in Combination With Neoadjuvant Doxorubicin + Cyclophosphamide Followed By Pacl… | Phase 3 | Completed | 454 | Gachon University Gil Medical Center · Korea University Anam Hospital · Seoul National University Hospital 외 1곳 | 2019-01-11 – 2023-08-24 |
+| [NCT02131064](https://clinicaltrials.gov/study/NCT02131064) | A Study Evaluating Trastuzumab Emtansine Plus Pertuzumab Compared With Chemotherapy Plus Trastuzumab and Pertuzumab for Participants With Human Epider… | Phase 3 | Completed | 444 | National Cancer Center · Seoul National University Bundang Hospital · Seoul National University Hospital 외 3곳 | 2014-06-25 – 2018-05-29 |
+| [NCT01641939](https://clinicaltrials.gov/study/NCT01641939) | A Study of Trastuzumab Emtansine Versus Taxane in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Advanced Gastric Cancer | Phase 2/3 | Terminated | 415 | Seoul National University Hospital · Asan Medical Center; Medical Oncology · Samsung Medical Center 외 3곳 | 2012-09-03 – 2016-04-30 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 26건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-trastuzumab_emtansine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -137,6 +162,7 @@ TxGNN 딥러닝 모델이 이 약물에 대해 제시한 후보(점수 0.99 이�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

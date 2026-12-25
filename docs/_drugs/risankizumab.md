@@ -89,6 +89,31 @@ TxGNN 모델은 **피부염(dermatitis)**에 효과가 있을 수 있다고 예�
 | [41645692](https://pubmed.ncbi.nlm.nih.gov/41645692/) | 2026 | 증례 | Dermatol Rep | IL-23 억제제 유발 역설적 습진에서 upadacitinib 사용 |
 | [36939506](https://pubmed.ncbi.nlm.nih.gov/36939506/) | 2023 | 증례 | Ital J Dermatol Venereol | Risankizumab 치료 중 발생한 습진성 발진 |
 
+<!-- review:begin kr-lt-20261225-risankizumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Risankizumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03047395](https://clinicaltrials.gov/study/NCT03047395) | A Study to Assess the Safety and Efficacy of Risankizumab for Maintenance in Moderate to Severe Plaque Type Psoriasis ( LIMMITLESS ) | Phase 3 | Completed | 2170 | Gachon University Gil Medical Center /ID# 153489 · Seoul National University Bundang Hospital /ID# 153491 · Chonnam National University Hospital /ID# 153488 외 6곳 | 2017-02-27 – 2023-11-29 |
+| [NCT03398148](https://clinicaltrials.gov/study/NCT03398148) | A Multicenter, Randomized, Double-Blind, Placebo Controlled Induction Study to Evaluate the Efficacy and Safety of Risankizumab in Participants With M… | Phase 2/3 | Completed | 1558 | Hanyang University Gurihospital /ID# 158702 · CHA University Bundang Medical Center /ID# 158710 · The Catholic University of Korea, ST. Vincent's Hospital /ID# 158706 외 8곳 | 2018-03-07 – 2023-05-11 |
+| [NCT03105102](https://clinicaltrials.gov/study/NCT03105102) | A Study of the Efficacy and Safety of Risankizumab in Participants With Crohn's Disease | Phase 3 | Active Not Recruiting | 1336 | Inje University Haeundae Hospital /ID# 202518 · Dong-A University Medical Center /ID# 158699 · Pusan National University Hospital /ID# 158695 외 9곳 | 2018-04-09 – 2029-02 |
+| [NCT03398135](https://clinicaltrials.gov/study/NCT03398135) | A Study to Assess the Efficacy and Safety of Risankizumab in Participants With Ulcerative Colitis | Phase 3 | Active Not Recruiting | 1242 | Inje University Haeundae Hospital /ID# 203027 · Dong-A University Medical Center /ID# 158665 · Duplicate_Pusan National University Hospital /ID# 158670 외 8곳 | 2018-08-28 – 2029-02 |
+| [NCT03675308](https://clinicaltrials.gov/study/NCT03675308) | A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis (PsA) Who Have a History of Inadequate Response to or Intole… | Phase 3 | Active Not Recruiting | 964 | Hanyang University Seoul Hospital /ID# 209263 · Duplicate_Konkuk University Medical Ctr /ID# 207509 · Kyungpook National Univ Hosp /ID# 207408 | 2019-03-25 – 2026-09-28 |
+| [NCT03105128](https://clinicaltrials.gov/study/NCT03105128) | A Study of the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Completed | 931 | Hanyang University Guri Hospital /ID# 158673 · Duplicate_CHA bundang medical center CHA University /ID# 158672 · Duplicate_The Catholic University of Korea, ST. Vincent's Hospital /ID# 158681 외 8곳 | 2017-05-10 – 2021-04-14 |
+| [NCT03104413](https://clinicaltrials.gov/study/NCT03104413) | A Study to Assess the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease Who Failed Prior Biologic… | Phase 3 | Completed | 618 | Hanyang University Guri Hospital /ID# 163351 · CHA Bundang Medical center CHA University /ID# 163377 · The Catholic University of Korea, ST. Vincent's Hospital /ID# 163365 외 8곳 | 2017-12-18 – 2021-05-19 |
+| [NCT06880744](https://clinicaltrials.gov/study/NCT06880744) | A Study to Assess the Change in Disease Activity in Adult Participants With Moderate to Severe Ulcerative Colitis Treated With Risankizumab Compared t… | Phase 3 | Active Not Recruiting | 573 | Inje University Haeundae Paik Hospital /ID# 274435 · Kyungpook National University Hospital /ID# 274439 · The Catholic University of Korea, Daejeon St. Mary's Hospital /ID# 274429 외 7곳 | 2025-06-17 – 2027-08 |
+| [NCT04524611](https://clinicaltrials.gov/study/NCT04524611) | Study Comparing Intravenous (IV)/Subcutaneous (SC) Risankizumab to IV/SC Ustekinumab to Assess Change in Crohn's Disease Activity Index (CDAI) in Adul… | Phase 3 | Active Not Recruiting | 527 | Duplicate_The Catholic University of Korea, Daejeon St.Mary's Hospital /ID# 223456 · Duplicate_Dong-A University Hospital /ID# 223455 · Duplicate_Kangbuk Samsung Hospital /ID# 223452 외 1곳 | 2020-09-30 – 2028-02 |
+| [NCT06063967](https://clinicaltrials.gov/study/NCT06063967) | A Study to Assess Adverse Events and Change in Disease Activity of Risankizumab Subcutaneous Induction Treatment for Moderately to Severely Active Cro… | Phase 3 | Active Not Recruiting | 289 | Inje University Haeundae Paik Hospital /ID# 268081 · The Catholic University of Korea, Daejeon St. Mary's Hospital /ID# 259257 · The Catholic University Of Korea St. Vincent's Hospital /ID# 268080 외 6곳 | 2023-11-15 – 2027-03 |
+| [NCT07071519](https://clinicaltrials.gov/study/NCT07071519) | A Study to Learn More About How Risankizumab Works in Young Participants With Ulcerative Colitis | Phase 3 | Recruiting | 120 | Pusan National University Yangsan Hospital /ID# 272769 · Seoul National University Hospital /ID# 272852 · Kangbuk Samsung Hospital /ID# 273333 외 2곳 | 2025-07-28 – 2034-07 |
+| [NCT05995353](https://clinicaltrials.gov/study/NCT05995353) | A Study to Assess Adverse Events, Change in Disease Activity, and How Intravenous and Subcutaneous Risankizumab Moves Through the Body of Pediatric Pa… | Phase 3 | Recruiting | 110 | Seoul National University Hospital /ID# 255318 · Yonsei University Health System - Severance Hospital /ID# 256976 · Samsung Medical Center /ID# 255284 외 1곳 | 2023-12-11 – 2029-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 15건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-risankizumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -154,6 +179,7 @@ TxGNN 모델은 **피부염(dermatitis)**에 효과가 있을 수 있다고 예�
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “Risankizumab은 IL-23 p19 소단위체를 표적으로 하는 인간…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -64,6 +64,27 @@ Erdafitinib은 FGFR(섬유아세포성장인자 수용체) 1~4를 억제하는 �
 
 다만 이 연결은 가설 수준입니다. 이 적응증을 직접 뒷받침하는 임상시험이나 문헌이 없고, 높은 TxGNN 점수(0.9938)는 계산 모델의 예측일 뿐입니다. 또한 FGFR 억제의 계열 독성인 고인산혈증 등이 해당 환자군에서 문제가 될 수 있습니다.
 
+<!-- review:begin kr-lt-20261225-erdafitinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Erdafitinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03390504](https://clinicaltrials.gov/study/NCT03390504) | A Study of Erdafitinib Compared With Vinflunine or Docetaxel or Pembrolizumab in Participants With Advanced Urothelial Cancer and Selected Fibroblast… | Phase 3 | Active Not Recruiting | 629 | Pusan National University Hospital · Chungnam National University Hospital · National Cancer Center 외 9곳 | 2018-03-23 – 2027-12-31 |
+| [NCT04083976](https://clinicaltrials.gov/study/NCT04083976) | A Study of Erdafitinib in Participants With Advanced Solid Tumors and Fibroblast Growth Factor Receptor (FGFR) Gene Alterations | Phase 2 | Completed | 316 | Severance Hospital Yonsei University Health System 1 · Severance Hospital Yonsei University Health System 2 · Severance Hospital Yonsei University Health System 외 9곳 | 2019-11-20 – 2026-02-28 |
+| [NCT02365597](https://clinicaltrials.gov/study/NCT02365597) | An Efficacy and Safety Study of Erdafitinib (JNJ-42756493) in Participants With Urothelial Cancer | Phase 2 | Active Not Recruiting | 239 | Daejeon · Goyang · Incheon 외 1곳 | 2015-04-22 – 2027-12-31 |
+| [NCT05316155](https://clinicaltrials.gov/study/NCT05316155) | Study of Erdafitinib Intravesical Delivery System for Localized Bladder Cancer | Phase 1/2 | Active Not Recruiting | 235 | National Cancer Center · Chonnam National University Hospital · Seoul National University Hospital 외 2곳 | 2022-04-11 – 2029-07-24 |
+| [NCT03473743](https://clinicaltrials.gov/study/NCT03473743) | A Study of Erdafitinib in Participants With Metastatic or Locally Advanced Urothelial Cancer | Phase 1/2 | Active Not Recruiting | 125 | Chungnam National University Hospital · Chonnam National University Hospital · The Catholic university of Korea, St. Vincent's Hospital 외 7곳 | 2018-04-05 – 2026-12-31 |
+| [NCT04172675](https://clinicaltrials.gov/study/NCT04172675) | A Study of Erdafitinib Versus Investigator Choice of Intravesical Chemotherapy in Participants Who Received Bacillus Calmette-Guérin (BCG) and Recurre… | Phase 2 | Completed | 107 | Pusan National University Hospital · Chungbuk National University Hospital · Kyungpook National University Chilgok Hospital 외 7곳 | 2020-02-28 – 2025-02-27 |
+| [NCT02421185](https://clinicaltrials.gov/study/NCT02421185) | Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of JNJ-42756493 (Erdafitinib) in Participants With Advanced Hepatocellular Carcin… | Phase 1/2 | Completed | 53 | Seoul | 2015-05-25 – 2019-05-16 |
+| [NCT02699606](https://clinicaltrials.gov/study/NCT02699606) | A Study to Evaluate the Clinical Efficacy of JNJ-42756493 (Erdafitinib), A Pan-Fibroblast Growth Factor Receptor (FGFR) Tyrosine Kinase Inhibitor, In… | Phase 2 | Completed | 35 | Seoul | 2016-07-08 – 2024-03-15 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-erdafitinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -134,6 +155,7 @@ Erdafitinib은 FGFR(섬유아세포성장인자 수용체) 1~4를 억제하는 �
 | 2026-11-24 | 단일·복합 표기: “Erdafitinib은 FGFR(섬유아세포성장인자 수용체) 1~4를 억제…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-24 | 단일·복합 표기: “세 제품 모두 (주)한국얀센의 단일제이며 현재 유효한 허가입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

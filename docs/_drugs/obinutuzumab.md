@@ -71,6 +71,31 @@ TxGNN 딥러닝 모델이 Obinutuzumab에 대해 제시한 후보(점수 0.99 �
 |------|
 | 해당 없음 |
 
+<!-- review:begin kr-lt-20261225-obinutuzumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Obinutuzumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01287741](https://clinicaltrials.gov/study/NCT01287741) | A Study of Obinutuzumab in Combination With CHOP Chemotherapy Versus Rituximab With CHOP in Participants With CD20-Positive Diffuse Large B-Cell Lymph… | Phase 3 | Terminated | 1418 | National Cancer Center · Chonnam National University Hwasun Hospital · Seoul National University Hospital 외 4곳 | 2011-07-26 – 2018-01-31 |
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | Seoul National University Bundang Hospital /ID# 260009 · Seoul National University Hospital /ID# 260007 · Asan Medical Center /ID# 260010 외 1곳 | 2024-02-05 – 2037-11 |
+| [NCT03836261](https://clinicaltrials.gov/study/NCT03836261) | Study of Acalabrutinib (ACP-196) in Combination With Venetoclax (ABT-199), With and Without Obinutuzumab (GA101) Versus Chemoimmunotherapy for Previou… | Phase 3 | Active Not Recruiting | 984 | Research Site | 2019-02-25 – 2027-04-30 |
+| [NCT01905943](https://clinicaltrials.gov/study/NCT01905943) | A Safety and Efficacy Study of Obinutuzumab Alone or in Combination With Chemotherapy in Participants With Chronic Lymphocytic Leukemia | Phase 3 | Completed | 979 | Pusan University Hospital · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology · Samsung Medical Centre; Division of Hematology/Oncology | 2013-11-04 – 2018-10-08 |
+| [NCT05100862](https://clinicaltrials.gov/study/NCT05100862) | A Study of Zanubrutinib Plus Anti-CD20 Versus Lenalidomide Plus Rituximab in Participants With Relapsed/Refractory Follicular or Marginal Zone Lymphom… | Phase 3 | Active Not Recruiting | 799 | Inje University Busan Paik Hospital · Dong A University Hospital · Pusan National University Hospital 외 10곳 | 2022-03-10 – 2030-06 |
+| [NCT06073821](https://clinicaltrials.gov/study/NCT06073821) | Study of Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Obinutuzumab in Participants With Chronic Lymphocytic Leuk… | Phase 3 | Active Not Recruiting | 652 | National Cancer Center (Korea) · Seoul National University Bundang Hospital · The Catholic University of Korea, Seoul St Marys Hospital 외 3곳 | 2023-11-11 – 2032-12 |
+| [NCT06943872](https://clinicaltrials.gov/study/NCT06943872) | A Study to Investigate Progression-Free Survival With Sonrotoclax Plus Obinutuzumab Or Sonrotoclax Plus Rituximab Compared With Venetoclax Plus Rituxi… | Phase 3 | Recruiting | 630 | Pusan National University Hospital · National Cancer Center (Korea) · Seoul National University Bundang Hospital 외 4곳 | 2025-06-11 – 2031-12 |
+| [NCT04408638](https://clinicaltrials.gov/study/NCT04408638) | A Phase III Study Evaluating Glofitamab in Combination With Gemcitabine + Oxaliplatin vs Rituximab in Combination With Gemcitabine + Oxaliplatin in Pa… | Phase 3 | Active Not Recruiting | 270 | Pusan National University Hospital · National Cancer Center · Seoul National University Bundang Hospital 외 3곳 | 2021-02-23 – 2028-03-31 |
+| [NCT06084936](https://clinicaltrials.gov/study/NCT06084936) | A Study to Evaluate Glofitamab as a Single Agent vs. Investigator's Choice in Participants With Relapsed/Refractory Mantle Cell Lymphoma | Phase 3 | Recruiting | 182 | Chungnam National University Hospital · Severance Hospital, Yonsei University Health System · Seoul National University Hospital 외 2곳 | 2023-10-22 – 2028-12-29 |
+| [NCT06090539](https://clinicaltrials.gov/study/NCT06090539) | A Study to Assess BMS-986458 Alone and in Combination With Anti-lymphoma Agents in Participants With Non-Hodgkin Lymphomas | Phase 1/2 | Recruiting | 580 | Local Institution - 0077 · Local Institution - 0123 · Asan Medical Center | 2023-12-29 – 2028-10-28 |
+| [NCT04077723](https://clinicaltrials.gov/study/NCT04077723) | A Study to Evaluate the Safety, Pharmacokinetics and Preliminary Anti-Tumor Activity of Englumafusp Alfa in Combination With Obinutuzumab and in Combi… | Phase 1/2 | Active Not Recruiting | 498 | Pusan National University Hospital · Seoul National University Hospital · Asan Medical Center 외 1곳 | 2019-08-13 – 2026-12-28 |
+| [NCT03930953](https://clinicaltrials.gov/study/NCT03930953) | A Safety and Preliminary Efficacy Study of CC-99282, Alone and in Combination With Anti-lymphoma Agents in Participants With Relapsed or Refractory No… | Phase 1/2 | Active Not Recruiting | 438 | Local Institution - 553 · Local Institution - 551 · Local Institution - 550 외 1곳 | 2019-05-20 – 2028-02-09 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 22건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-obinutuzumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -132,6 +157,7 @@ TxGNN 딥러닝 모델이 Obinutuzumab에 대해 제시한 후보(점수 0.99 �
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

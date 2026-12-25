@@ -68,6 +68,31 @@ TxGNN 모델은 **약인성 골다공증(drug-induced osteoporosis)**에 효과�
 
 참고로 예측 순위 상위 10개 중에는 당뇨망막병증(중증 비증식성 포함)과 당뇨병성 백내장이 포함되어 있습니다. 이들은 점수가 동일하거나 거의 같아, 독립적인 근거가 아니라 모델이 학습한 유사 질환 간 유사성의 영향일 가능성이 큽니다. 세포독성 ADC가 이런 만성 비종양성 안과 질환에 적합하다고 볼 근거도 없습니다.
 
+<!-- review:begin kr-lt-20261225-sacituzumab_govitecan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Sacituzumab Govitecan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05633654](https://clinicaltrials.gov/study/NCT05633654) | Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have R… | Phase 3 | Recruiting | 1514 | Soonchunhyang University Cheonan Hospital · Kyungpook National University Chilgok Hospital · Seoul National University Bundang Hospital 외 7곳 | 2022-12-12 – 2031-08 |
+| [NCT04527991](https://clinicaltrials.gov/study/NCT04527991) | Study of Sacituzumab Govitecan Versus Physician's Choice of Treatment in Participants With Urothelial Cancer That Cannot Be Removed or Has Spread | Phase 3 | Completed | 711 | Pusan National University Hospital · Chungbuk National University Hospital · Chungnam National University Hospital 외 10곳 | 2021-01-13 – 2025-07-04 |
+| [NCT06801834](https://clinicaltrials.gov/study/NCT06801834) | Study of Sacituzumab Govitecan Versus Standard of Care in Participants With Previously Treated Extensive Stage Small Cell Lung Cancer | Phase 3 | Recruiting | 695 | Samsung Changwon Hospital · Chonnam National University Hwasun Hospital · Korea University Anam Hospital 외 9곳 | 2025-04-04 – 2029-10 |
+| [NCT05840211](https://clinicaltrials.gov/study/NCT05840211) | Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Patients With Hormone Receptor-positive/Human Epidermal Growth Factor Recepto… | Phase 3 | Active Not Recruiting | 654 | Samsung Medical Center · National Cancer Center · Kyungpook National University Chilgok Hospital 외 6곳 | 2023-05-08 – 2028-04 |
+| [NCT06486441](https://clinicaltrials.gov/study/NCT06486441) | Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Participants With Endometrial Cancer After Platinum-Based Chemotherapy and Im… | Phase 3 | Active Not Recruiting | 640 | Keimyung University Dongsan Medical Center · National Cancer Center - Korea · Seoul National University Hospital 외 3곳 | 2024-08-28 – 2029-06 |
+| [NCT05382299](https://clinicaltrials.gov/study/NCT05382299) | Study of Sacituzumab Govitecan-hziy Versus Treatment of Physician's Choice in Patients With Previously Untreated Locally Advanced Inoperable or Metast… | Phase 3 | Active Not Recruiting | 623 | National Cancer Center · Seoul National University Bundang Hospital · Severance Hospital, Yonsei University Health System 외 5곳 | 2022-07-20 – 2028-07 |
+| [NCT05609968](https://clinicaltrials.gov/study/NCT05609968) | Study of Pembrolizumab (MK-3475) Monotherapy Versus Sacituzumab Govitecan in Combination With Pembrolizumab for Participants With Metastatic Non-small… | Phase 3 | Active Not Recruiting | 614 | Chonnam National University Hwasun Hospital-Pulmonology ( Site 0061) · Pusan National University Yangsan Hospital ( Site 0060) · Chungnam national university hospital-Department of Internal Medicine ( Site 0063) 외 2곳 | 2023-02-06 – 2028-08-23 |
+| [NCT05382286](https://clinicaltrials.gov/study/NCT05382286) | Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice and Pembrolizumab in Patients With Previously Untreated,… | Phase 3 | Active Not Recruiting | 443 | National Cancer Center - Korea · Seoul National University Bundang Hospital · Severance Hospital 외 5곳 | 2022-07-25 – 2027-02 |
+| [NCT04639986](https://clinicaltrials.gov/study/NCT04639986) | Asian Study of Sacituzumab Govitecan (IMMU-132) in HR+/HER2- Metastatic Breast Cancer (MBC) | Phase 3 | Active Not Recruiting | 331 | Dong-A University Hospital · Seoul National University Bundang Hospital · Asan Medical Center 외 5곳 | 2020-11-23 – 2026-12 |
+| [NCT03424005](https://clinicaltrials.gov/study/NCT03424005) | A Study Evaluating the Efficacy and Safety of Multiple Treatment Combinations in Patients With Metastatic or Locally Advanced Breast Cancer | Phase 1/2 | Recruiting | 1132 | National Cancer Center Clinical Trials Center / Center for Breast Cancer · Seoul National University Hospital · Severance Hospital 외 2곳 | 2018-03-30 – 2030-09-30 |
+| [NCT03547973](https://clinicaltrials.gov/study/NCT03547973) | Study of Sacituzumab Govitecan in Participants With Urothelial Cancer That Cannot Be Removed or Has Spread | Phase 2 | Active Not Recruiting | 502 | Kyungpook National University Chilgok Hospital · Keimyung University Dongsan Hospital · National Cancer Center 외 11곳 | 2018-08-13 – 2030-04 |
+| [NCT03337698](https://clinicaltrials.gov/study/NCT03337698) | A Study Of Multiple Immunotherapy-Based Treatment Combinations In Participants With Metastatic Non-Small Cell Lung Cancer (Morpheus- Non-Small Cell Lu… | Phase 1/2 | Terminated | 314 | Seoul National University Hospital · Severance Hospital, Yonsei University Health System · Korea University Guro Hospital 외 1곳 | 2017-12-27 – 2025-11-25 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 22건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-sacituzumab_govitecan-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -138,6 +163,7 @@ TxGNN 모델은 **약인성 골다공증(drug-induced osteoporosis)**에 효과�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
 | 2026-12-01 | „허가를 받아 시판 중“ → 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

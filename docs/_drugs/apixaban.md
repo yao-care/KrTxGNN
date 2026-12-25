@@ -74,6 +74,31 @@ Apixaban은 경구 인자 Xa 억제 항응고제 계열의 약물입니다. TxGN
 | [37582651](https://pubmed.ncbi.nlm.nih.gov/37582651/) | 2023 | 증례 보고 | The Neurologist | apixaban 시작 후 전조 편두통이 악화된 사례와 문헌 고찰 |
 | [28960288](https://pubmed.ncbi.nlm.nih.gov/28960288/) | 2017 | 증례 보고 | Headache | 와파린 복용 중 12년간 관해였던 전조 편두통이 apixaban 전환 3주 내 재발, 와파린 재개 후 다시 호전 |
 
+<!-- review:begin kr-lt-20261225-apixaban-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Apixaban을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02415400](https://clinicaltrials.gov/study/NCT02415400) | A Study of Apixaban in Patients With Atrial Fibrillation, Not Caused by a Heart Valve Problem, Who Are at Risk for Thrombosis (Blood Clots) Due to Hav… | Phase 4 | Completed | 4614 | Local Institution | 2015-06-04 – 2018-11-10 |
+| [NCT07753200](https://clinicaltrials.gov/study/NCT07753200) | Net Clinical Benefit of Edoxaban Versus Apixaban in Patients With Atrial Fibrillation and Coronary Artery Disease | Phase 4 | Recruiting | 3000 | Samsung Medical Center | 2026-07-20 – 2031-12-31 |
+| [NCT07852637](https://clinicaltrials.gov/study/NCT07852637) | Edoxaban Versus Apixaban in Cancer-Associated Venous Thromboembolism | Phase 4 | Not Yet Recruiting | 2300 | National Cancer Center · Dong-A University Hospital · Inje University Ilsan Paik Hospital 외 9곳 | 2026-11-01 – 2030-12-31 |
+| [NCT02100228](https://clinicaltrials.gov/study/NCT02100228) | Study Of The Blood Thinner, Apixaban, For Patients Who Have An Abnormal Heart Rhythm (Atrial Fibrillation) And Expected To Have Treatment To Put Them… | Phase 4 | Completed | 1500 | Korea University Guro Hospital · Dong-A Unversity Hospital · Keimyung University Dongsan Medical Center 외 9곳 | 2014-07-14 – 2017-02-08 |
+| [NCT04432220](https://clinicaltrials.gov/study/NCT04432220) | AnticoaguLation ONE Year After Ablation of Atrial Fibrillation in Patients With Atrial Fibrillation (ALONE AF Study) | Phase 4 | Recruiting | 840 | Severance Cardiovascular Hospital Yonsei University | 2020-07-28 – 2028-10 |
+| [NCT07237308](https://clinicaltrials.gov/study/NCT07237308) | BEACON-AA: Apixaban With or Without Clopidogrel in Stroke Patients With Atrial Fibrillation and Cerebral Atherosclerosis | Phase 4 | Recruiting | 586 | Dong-A University Hospital · Pusan National University Hospital · Hallym University Chuncheon Sacred Heart Hospital 외 18곳 | 2026-07-14 – 2029-08-31 |
+| [NCT00412984](https://clinicaltrials.gov/study/NCT00412984) | Apixaban for the Prevention of Stroke in Subjects With Atrial Fibrillation | Phase 3 | Completed | 20976 | Local Institution | 2006-12-31 – 2011-05-25 |
+| [NCT05757869](https://clinicaltrials.gov/study/NCT05757869) | A Study of Milvexian Versus Apixaban in Participants With Atrial Fibrillation | Phase 3 | Active Not Recruiting | 20284 | Hallym University Sacred Heart Hospital · Inje University Busan Paik Hospital · Pusan National University Hospital 외 30곳 | 2023-04-11 – 2026-12-08 |
+| [NCT05643573](https://clinicaltrials.gov/study/NCT05643573) | A Study to Learn How Well the Study Treatment Asundexian Works and How Safe it is Compared to Apixaban to Prevent Stroke or Systemic Embolism in Peopl… | Phase 3 | Terminated | 14830 | Pusan National University Hospital · Kyungpook National University Hospital · Yonsei University Wonju Christian Hospital 외 17곳 | 2022-12-05 – 2024-01-31 |
+| [NCT00831441](https://clinicaltrials.gov/study/NCT00831441) | Phase III Acute Coronary Syndrome | Phase 3 | Terminated | 7484 | Local Institution | 2009-03 – 2011-03 |
+| [NCT00457002](https://clinicaltrials.gov/study/NCT00457002) | Study of Apixaban for the Prevention of Thrombosis-related Events in Patients With Acute Medical Illness | Phase 3 | Completed | 6758 | Local Institution | 2007-06 – 2011-05 |
+| [NCT00496769](https://clinicaltrials.gov/study/NCT00496769) | A Phase III Study of Apixaban in Patients With Atrial Fibrillation | Phase 3 | Completed | 6421 | Local Institution | 2007-08-31 – 2017-05-25 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 24건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-apixaban-1 -->
+
 ## 한국 시판 정보
 
 한국에서 시판 중이며, 유효 허가와 취소된 허가가 함께 있습니다(허가 건수와 상태는 빠른 개요 참조). 목록은 일부일 수 있습니다. 허가 적응증 텍스트는 본문이 아닌 허가 문서 링크로만 기록되어 있습니다.
@@ -150,6 +175,7 @@ Apixaban은 경구 인자 Xa 억제 항응고제 계열의 약물입니다. TxGN
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Eliquis (apixaban) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25) |
 | 2026-11-25 | 허가 건수: “한국에서 시판 중이며, 유효 허가는 18건, 취소는 2건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 18건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

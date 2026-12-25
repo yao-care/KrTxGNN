@@ -84,6 +84,31 @@ TxGNN 모델은 **뇌간 조짐 편두통(migraine with brainstem aura)**에 효
 | [43163069](https://pubmed.ncbi.nlm.nih.gov/43163069/) | 2026 | 리뷰 | Front Neurol | PFO 연관 편두통에서 항혈전 요법의 기전, COMPETE 시험, 폐쇄술 대상 선정을 논의 |
 | [26908949](https://pubmed.ncbi.nlm.nih.gov/26908949/) | 2016 | RCT (약물 아님) | Eur Heart J | 약물 치료에 불응하는 조짐 편두통에서 PFO 경피적 폐쇄술의 효과를 본 PRIMA 시험으로, 약물 근거는 아님 |
 
+<!-- review:begin kr-lt-20261225-clopidogrel_besylate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Clopidogrel Besylate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00153062](https://clinicaltrials.gov/study/NCT00153062) | PRoFESS - Prevention Regimen For Effectively Avoiding Second Strokes | Phase 4 | Completed | 20332 | 9.159.1593 Boehringer Ingelheim Investigational Site · 9.159.1595 Boehringer Ingelheim Investigational Site · 9.159.1592 Boehringer Ingelheim Investigational Site 외 4곳 | 2003-08 |
+| [NCT05845489](https://clinicaltrials.gov/study/NCT05845489) | Harmonizing Optimal Strategy for Treatment of Coronary Artery Stenosis- CloPidogREl for Primary preVENTION (HOST-PREVENTION) | Phase 4 | Recruiting | 11086 | Seoul National University Hospital · Andong Hospital · Dong-A University Hospital 외 51곳 | 2023-03-22 – 2031-12-31 |
+| [NCT02044250](https://clinicaltrials.gov/study/NCT02044250) | Harmonizing Optimal Strategy for Treatment of Coronary Artery Stenosis- EXtended Antiplatelet Monotherapy (HOST-EXAM) | Phase 4 | Completed | 5530 | Seoul National University Hospital | 2014-02 – 2025-10 |
+| [NCT04418479](https://clinicaltrials.gov/study/NCT04418479) | SMart Angioplasty Research Team: CHoice of Optimal Anti-Thrombotic Strategy in Patients Undergoing Implantation of Coronary Drug-Eluting Stents 3 | Phase 4 | Completed | 5506 | Samsung Medical Center | 2020-08-10 – 2024-11-12 |
+| [NCT01742117](https://clinicaltrials.gov/study/NCT01742117) | Tailored Antiplatelet Therapy Following PCI | Phase 4 | Completed | 5276 | Konyang University College of Medicine · Chonnam National University Hospital · Ajou University Hospital 외 1곳 | 2013-05 – 2020-10-31 |
+| [NCT01186146](https://clinicaltrials.gov/study/NCT01186146) | Duration of Clopidogrel Therapy After Drug-Eluting Stent (DES-LATE) | Phase 4 | Completed | 5000 | Soonchunhyang University Bucheon Hospital · Busan Saint Mary's Hospital · Cheongju Saint Mary's Hospital 외 15곳 | 2010-08 – 2013-10 |
+| [NCT01267734](https://clinicaltrials.gov/study/NCT01267734) | Harmonizing Optimal Strategy for Treatment of Coronary Artery Stenosis - SAfety & EffectiveneSS of Drug-ElUting Stents & Anti-platelet REgimen | Phase 4 | Unknown | 3750 | Seoul National University Hospital | 2010-06 – 2015-06 |
+| [NCT03947229](https://clinicaltrials.gov/study/NCT03947229) | A Randomized Comparison of CLOpidogrel Monotherapy Versus Extended Dual-antiplatelet Therapy Beyond 12 Months After Implantation of Drug-eluting StEnt… | Phase 4 | Unknown | 3200 | Division of Cardiology, Severance Cardiovascular Hospital Yonsei University College of Medicine, 250 Seongsanno, Seodaemun-gu 120-752 Seoul, South Korea | 2019-08-14 – 2026-08-16 |
+| [NCT06763744](https://clinicaltrials.gov/study/NCT06763744) | Genotype-Guided Abbreviated DAPT Versus Un-Guided De-escalation Therapy in Patients With ACS and HBR | Phase 4 | Not Yet Recruiting | 3000 | Samsung Medical Center | 2025-06-01 – 2029-12-31 |
+| [NCT07796217](https://clinicaltrials.gov/study/NCT07796217) | Comparison of Clopidogrel-based Antiplatelet Agent Treatment and Aspirin Plus Low Dose Rivaroxaban Therapy | Phase 4 | Recruiting | 2758 | Seoul National Universtiy Bundang Hospital | 2023-11-15 – 2027-12-31 |
+| [NCT02018055](https://clinicaltrials.gov/study/NCT02018055) | TicAgrelor Versus CLOpidogrel in Stabilized Patients With Acute Myocardial Infarction: TALOS-AMI | Phase 4 | Completed | 2590 | Seoul St.Mary's Hospital | 2014-02-14 – 2021-01-21 |
+| [NCT06757764](https://clinicaltrials.gov/study/NCT06757764) | The Effect and Safety of Combined Anti-platelet Treatment in Acute Ischemic Stroke Due to Large Artery Atherosclerosis | Phase 4 | Recruiting | 2340 | Asan Medical Center · Pusan National University Hospital · Chungbuk National University Hospital 외 21곳 | 2025-07-10 – 2028-03-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 99건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-clopidogrel_besylate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -156,6 +181,7 @@ TxGNN 모델은 **뇌간 조짐 편두통(migraine with brainstem aura)**에 효
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

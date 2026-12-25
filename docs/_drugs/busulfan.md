@@ -93,6 +93,31 @@ MDS는 조혈모세포의 클론성 질환이며, 동종 조혈모세포이식�
 | [35296446](https://pubmed.ncbi.nlm.nih.gov/35296446/) | 2022 | 후향 연구 | Transplant Cell Ther | MDS에서 골수제거 vs 감량 강도 Flu/Bu 비교 |
 | [37856098](https://pubmed.ncbi.nlm.nih.gov/37856098/) | 2024 | 위험 평가 | Pediatr Blood Cancer | Busulfan 노출과 이차 악성종양 위험에 대한 근거 기반 평가 |
 
+<!-- review:begin kr-lt-20261225-busulfan-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Busulfan을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06079879](https://clinicaltrials.gov/study/NCT06079879) | A Study of Bomedemstat (IMG-7289/MK-3543) Compared to Best Available Therapy (BAT) in Participants With Essential Thrombocythemia and an Inadequate Re… | Phase 3 | Active Not Recruiting | 340 | Seoul National University Bundang Hospital-Hematology ( Site 0605) · Korea University Anam Hospital ( Site 0604) · Asan Medical Center ( Site 0603) 외 1곳 | 2023-12-31 – 2028-08-18 |
+| [NCT01020734](https://clinicaltrials.gov/study/NCT01020734) | Donor Stem Cell Transplant or Bone Marrow Transplant in Treating Patients With Acute Myeloid Leukemia in Remission | Phase 2 | Completed | 263 | Inje University - Haeundae Paik Hospital · Asan Medical Center - University of Ulsan College of Medicine | 2011-05 – 2015-07 |
+| [NCT00815568](https://clinicaltrials.gov/study/NCT00815568) | Feasibility and Efficacy Study of Conditioning Regimen for Allogeneic Hematopoietic Cell Transplantation (HCT) With Fludarabine, Busulfan, and Total B… | Phase 2 | Unknown | 114 | Dong Hwan Kim | 2008-08 – 2012-12 |
+| [NCT01923935](https://clinicaltrials.gov/study/NCT01923935) | Busulfan and Melphalan Conditioning in Multiple Myeloma | Phase 2 | Unknown | 105 | National Cancer Center · Gachon University Gil Hospital · Chonnam National University Hwasun Hospital 외 5곳 | 2013-01 – 2015-12 |
+| [NCT03794167](https://clinicaltrials.gov/study/NCT03794167) | BuCE Versus BuME as Conditioning Therapy in Non-Hodgkin's Lymphoma | Phase 2 | Completed | 75 | Jong-Ho Won | 2012-06-01 – 2018-11-30 |
+| [NCT00627666](https://clinicaltrials.gov/study/NCT00627666) | Donor Stem Cell Transplant After Busulfan, Fludarabine, and Antithymocyte Globulin in Treating Patients With Hematological Cancer | Phase 2 | Completed | 52 | Asan Medical Center - University of Ulsan College of Medicine | 2003-01 – 2010-06 |
+| [NCT03792815](https://clinicaltrials.gov/study/NCT03792815) | Busulfan, Melphalan and Etoposide as Conditioning for Autologous Transplantation for Non-Hodgkin's Lymphoma (NHL) | Phase 2 | Completed | 51 | Soonchunhyang University Hospital | 2009-10 – 2013-09 |
+| [NCT01063439](https://clinicaltrials.gov/study/NCT01063439) | BuEAM Conditioning for Autologous Stem Cell Transplantation (ASCT) to Treat Diffuse Large B Cell Lymphoma (DLCBL) | Phase 2 | Unknown | 42 | Inje University Busan Paik Hospital · Asan Medical Center, University of Ulsan · Seoul National University Hospital 외 2곳 | 2010-01 – 2015-02 |
+| [NCT01178645](https://clinicaltrials.gov/study/NCT01178645) | Study of Busulfan, Etoposide, Cytarabine, and Melphalan (BuEAM) Conditioning for Autologous Stem Cell Transplantation (ASCT) to Treat B Cell Lymphoma… | Phase 2 | Unknown | 42 | Inje University Busan Paik Hospital, Inje University College of Medicine · Seoul National University Hospital, Seoul National University College of Medicine · Severance Hospital, Yonsei University College of Medicine 외 2곳 | 2010-07 |
+| [NCT01178658](https://clinicaltrials.gov/study/NCT01178658) | Study of Busulfan, Etoposide, Cytarabine, and Melphalan (BuEAM) Conditioning for Autologous Stem Cell Transplantation (ASCT) to Treat T Cell or Natura… | Phase 2 | Unknown | 42 | Inje University Busan Paik Hospital, Inje University College of Medicine · Seoul National University Hospital, Seoul National University College of Medicine · Severance Hospital, Yonsei University College of Medicine 외 2곳 | 2010-07 |
+| [NCT02047578](https://clinicaltrials.gov/study/NCT02047578) | Targeted Busulfan, Fludarabine, Etoposide Conditioning Regimen for HSCT in Childhood and Adolescent ALL. | Phase 2 | Unknown | 38 | Seoul National University Hospital | 2014-02-05 – 2023-12 |
+| [NCT00887042](https://clinicaltrials.gov/study/NCT00887042) | Study of Reduced Toxicity Myeloablative Conditioning Regimen for Cord Blood Transplantation in Pediatric AML | Phase 1/2 | Unknown | 35 | Seoul National University Hospital | 2006-06 – 2012-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 21건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-busulfan-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -186,6 +211,7 @@ MDS 이식 전처치에서 busulfan의 사용을 지지하는 Phase 3 시험이 
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

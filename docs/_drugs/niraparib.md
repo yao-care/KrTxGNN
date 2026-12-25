@@ -66,6 +66,27 @@ predicted_indications: ["epiglottis neoplasm", "cystic neoplasm", "benign neopla
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-niraparib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Niraparib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Seoul National University Hospital · Severance Hospital · Asan Medical Center, Uni Ulsan Collegemedicine 외 2곳 | 2019-02-28 – 2028-07-05 |
+| [NCT03748641](https://clinicaltrials.gov/study/NCT03748641) | A Study of Niraparib in Combination With Abiraterone Acetate and Prednisone Versus Abiraterone Acetate and Prednisone for Treatment of Participants Wi… | Phase 3 | Active Not Recruiting | 765 | Pusan National University Hospital · Kyungpook National University Chilgok Hospital · Keimyung University Dongsan Hospital 외 11곳 | 2019-01-25 – 2027-12-31 |
+| [NCT04497844](https://clinicaltrials.gov/study/NCT04497844) | A Study of Niraparib in Combination With Abiraterone Acetate and Prednisone Versus Abiraterone Acetate and Prednisone for the Treatment of Participant… | Phase 3 | Active Not Recruiting | 696 | Pusan National University Hospital · Kyungpook National University Chilgok Hospital · Keimyung University Dongsan Hospital 외 11곳 | 2020-09-23 – 2027-11-01 |
+| [NCT04475939](https://clinicaltrials.gov/study/NCT04475939) | Placebo-controlled Study Comparing Niraparib Plus Pembrolizumab Versus Placebo Plus Pembrolizumab as Maintenance Therapy in Participants With Advanced… | Phase 3 | Completed | 666 | GSK Investigational Site | 2020-10-26 – 2026-03-23 |
+| [NCT05183984](https://clinicaltrials.gov/study/NCT05183984) | Niraparib With beVAcizumab After Complete cytoreductioN in Patients With ovArian Cancer | Phase 2 | Recruiting | 390 | Samsung Medical Center · National Cancer Center · National University Hospital 외 2곳 | 2022-02-01 – 2032-02-01 |
+| [NCT02854436](https://clinicaltrials.gov/study/NCT02854436) | An Efficacy and Safety Study of Niraparib in Men With Metastatic Castration-Resistant Prostate Cancer and DNA-Repair Anomalies | Phase 2 | Completed | 289 | Seoul | 2016-08-31 – 2023-08-16 |
+| [NCT03869190](https://clinicaltrials.gov/study/NCT03869190) | Study Evaluating the Efficacy and Safety of Multiple Immunotherapy-Based Treatments and Combinations in Patients With Urothelial Carcinoma (MORPHEUS-U… | Phase 1/2 | Terminated | 272 | Seoul National University Hospital · Asan Medical Center · Severance Hospital | 2019-06-01 – 2025-12-22 |
+| [NCT04734665](https://clinicaltrials.gov/study/NCT04734665) | Niraparib and Bevacizumab Maintenance Therapy in Platinum-sensitive Recurrent Ovarian Cancer Patients Previously Treated With a PARP Inhibitor | Phase 2 | Active Not Recruiting | 44 | National Cancer Center · CHA Bundang Medical Center · Yonsei University College of Medicine 외 4곳 | 2021-07-05 – 2027-05-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-niraparib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -142,6 +163,7 @@ predicted_indications: ["epiglottis neoplasm", "cystic neoplasm", "benign neopla
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

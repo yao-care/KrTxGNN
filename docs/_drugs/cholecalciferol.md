@@ -66,6 +66,31 @@ ChEMBL(EMBL-EBI)에 등록된 Cholecalciferol의 작용 기전(비공식 번역)
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-cholecalciferol-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Cholecalciferol을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01675297](https://clinicaltrials.gov/study/NCT01675297) | Efficacy and Safety Study of Risedronate, Cholecalciferol Combination Tablet in Patients With Osteoporosis | Phase 4 | Completed | 1053 | Chung-ang university hospital | 2011-07-04 – 2014-04-15 |
+| [NCT02031692](https://clinicaltrials.gov/study/NCT02031692) | Efficacy of Vitamin D and Calcium Supplementation on the Prevention of Recurrences in BPPV | Phase 4 | Completed | 1050 | Seoul National Universtiy Bundang Hospital | 2013-12 – 2017-06-15 |
+| [NCT01904110](https://clinicaltrials.gov/study/NCT01904110) | To Evaluate the Efficacy and the Safety of Monthly Versus Weekly Oral Risedronate With Vitamin D in Compliance, Improvement of Vitamin D and BMD in Ko… | Phase 4 | Completed | 196 | Samsung Medical Center | 2012-12 – 2016-03-31 |
+| [NCT05386784](https://clinicaltrials.gov/study/NCT05386784) | Effect of Raloxifene Plus Cholecalciferol and Cholecalciferol Alone on the Bone Mineral Density in Postmenopausal Women With Osteopenia | Phase 4 | Completed | 112 | Yonsei University Health System, Severance Hospital | 2020-12-16 – 2022-07-14 |
+| [NCT05216419](https://clinicaltrials.gov/study/NCT05216419) | Prevention of Postoperative Hypocalcemia of Oral Vitamin D Supplementation Before Total Thyroidectomy | Phase 4 | Completed | 108 | Chung-Ang University Hospital · Seoul National University Hospital | 2021-06-07 – 2024-10-16 |
+| [NCT01765010](https://clinicaltrials.gov/study/NCT01765010) | The Effect of Inactive and Active Vitamin D on Serum Sclerostin/dickkopf1 Levels | Phase 4 | Unknown | 88 | Seoul National University Medical School | 2013-01 – 2013-03 |
+| [NCT01596842](https://clinicaltrials.gov/study/NCT01596842) | Effect of Omega-3 Fatty Acid on Vitamin D Activation | Phase 4 | Completed | 17 | Won Suk An | 2012-05 – 2012-12 |
+| [NCT03320915](https://clinicaltrials.gov/study/NCT03320915) | Efficacy and Safety of High Dose Vitamin D Supplementation in Patients Undergoing HSCT | Phase 2 | Unknown | 88 | Seoul National University Hospital | 2017-10-01 – 2019-12 |
+| [NCT03321318](https://clinicaltrials.gov/study/NCT03321318) | AK-R215 Pharmacokinetic Study Phase I | Phase 1 | Unknown | 52 | Dong-A University Hospital | 2017-07-13 – 2018-01-12 |
+| [NCT03824171](https://clinicaltrials.gov/study/NCT03824171) | Evaluating the Pharmacokinetic Characteristics of AD-102 in Healthy Volunteers | Phase 1 | Completed | 52 | Korea University Guro Hosptial | 2019-02-28 – 2019-04-08 |
+| [NCT03382314](https://clinicaltrials.gov/study/NCT03382314) | HDDO-1614 Bio Equivalence Study | Phase 1 | Completed | 38 | Inha University Hospital | 2017-10-16 – 2018-01-05 |
+| [NCT03234244](https://clinicaltrials.gov/study/NCT03234244) | HDDO-1614 Intervention Trial | Phase 1 | Completed | 37 | Inha University Hospital | 2017-04-12 – 2017-08-14 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 14건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-cholecalciferol-1 -->
+
 ## 한국 시판 정보
 
 허가 건수와 상태는 빠른 개요에 있으며, 아래는 그중 5건입니다. 목록은 일부일 수 있습니다.
@@ -144,6 +169,7 @@ TxGNN 점수는 높지만 이 질환을 직접 다룬 임상시험과 문헌이 
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-11-24 | 단일·복합 표기: “단일 성분 허가가 최소 20건 확인되며, 아래는 그중 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 18건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

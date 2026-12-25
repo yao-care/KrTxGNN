@@ -66,6 +66,31 @@ Cemiplimab은 PD-1(PDCD1)에 결합하여 PD-1과 PD-L1의 상호작용을 차�
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-cemiplimab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Cemiplimab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03257267](https://clinicaltrials.gov/study/NCT03257267) | Study of Cemiplimab in Adults With Cervical Cancer | Phase 3 | Completed | 608 | National Cancer Center · Keimyung University Dongsan Medical Center · Seoul National University Hospital 외 3곳 | 2017-09-05 – 2023-04-20 |
+| [NCT05800015](https://clinicaltrials.gov/study/NCT05800015) | A Trial to Learn How the Combination of Fianlimab With Cemiplimab and Chemotherapy Works Compared With Cemiplimab and Chemotherapy for Treating Adult… | Phase 2/3 | Active Not Recruiting | 160 | CHA Bundang Medical Center CHA University · St. Vincents Hospital - The Catholic University of Korea · Ajou University Hospital 외 7곳 | 2023-08-08 – 2031-12-23 |
+| [NCT05785767](https://clinicaltrials.gov/study/NCT05785767) | A Study to Learn if a Combination of Fianlimab and Cemiplimab Versus Cemiplimab Alone is More Effective for Adult Participants With Advanced Non-Small… | Phase 2/3 | Active Not Recruiting | 149 | Gachon University Gil Medical Center · St. Vincents Hospital - The Catholic University of Korea · Ajou University Hospital 외 4곳 | 2023-06-30 – 2027-09-28 |
+| [NCT05317858](https://clinicaltrials.gov/study/NCT05317858) | Blood-brain Barrier (BBB) Opening Using Exablate Focused Ultrasound With Standard of Care Treatment of NSCLC Brain Mets | Phase 3 | Recruiting | 96 | Samsung Medical Center · Seoul National University Hospital · Severance Hospital, Yonsei University Health System | 2022-08-12 – 2031-12-01 |
+| [NCT03564340](https://clinicaltrials.gov/study/NCT03564340) | Study of REGN4018 (Ubamatamab) Administered Alone or in Combination With Cemiplimab in Adult Patients With Recurrent Ovarian Cancer or Other Recurrent… | Phase 1/2 | Recruiting | 890 | Yonsei University Health System · Asan Medical Center, Univ. of Ulsan · Samsung Medical Center 외 2곳 | 2018-05-21 – 2027-05-10 |
+| [NCT06787612](https://clinicaltrials.gov/study/NCT06787612) | Investigation of Ubamatamab Combination Therapy in Adult Participants With Platinum-Resistant Ovarian Cancer | Phase 2 | Recruiting | 397 | National Cancer Center · Seoul National University Bundang Hospital · Gachon University Gil Medical Center 외 7곳 | 2025-05-28 – 2028-06-30 |
+| [NCT03972657](https://clinicaltrials.gov/study/NCT03972657) | A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metasta… | Phase 1/2 | Recruiting | 345 | The Catholic University of Korea - St. Vincent's Hospital - Lung Cancer Center · Yonsei University - Severance Hospital - Colorectal Cancer Clinic · Asan Medical Center 외 1곳 | 2019-08-12 – 2027-11-15 |
+| [NCT06161441](https://clinicaltrials.gov/study/NCT06161441) | A Trial to Learn if the Combination of Fianlimab, Cemiplimab, and Chemotherapy is Safe and Works Better Than the Combination of Cemiplimab and Chemoth… | Phase 2 | Active Not Recruiting | 195 | National Cancer Center · The Catholic University of Korea St Vincents Hospital · Ajou University Hospital 외 6곳 | 2024-07-16 – 2029-11-04 |
+| [NCT04646005](https://clinicaltrials.gov/study/NCT04646005) | Cemiplimab and ISA101b Vaccine in Adult Participants With Recurrent/Metastatic Human Papillomavirus (HPV)16 Cervical Cancer Who Have Experienced Disea… | Phase 2 | Completed | 113 | Seoul National University Hospital · University of Ulsan College of Medicine - Asan Medical Center (AMC) · Gangnam Severance Hospital 외 1곳 | 2021-06-28 – 2024-05-29 |
+| [NCT03294083](https://clinicaltrials.gov/study/NCT03294083) | A Study of Recombinant Vaccinia Virus in Combination With Cemiplimab for Renal Cell Carcinoma | Phase 1/2 | Completed | 95 | Site 2612 Kyungpook National University Chilgok Hospital · Site 2616 Chungnam National University Hospital · Site 2618 Chonnam National University Hwasun Hospital 외 11곳 | 2018-06-19 – 2023-02-16 |
+| [NCT05669989](https://clinicaltrials.gov/study/NCT05669989) | International Treatment-extension Study in Adult Participants With Multiple Myeloma and Who Have Derived Clinical Benefit From Isatuximab | Phase 2 | Enrolling By Invitation | 70 | Investigational Site Number : 4100001 · Investigational Site Number : 4100002 | 2023-04-05 – 2028-11-30 |
+| [NCT05882734](https://clinicaltrials.gov/study/NCT05882734) | Tuvusertib (M1774) in Combination With Cemiplimab in Participants With Non-Squamous NSCLC (DDRiver NSCLC 322) | Phase 1/2 | Completed | 61 | Asan Medical Center · Samsung Medical Center · Severance Hospital, Yonsei University Health System - Division of Infectious Diseases 외 1곳 | 2023-09-13 – 2026-07-15 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 18건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-cemiplimab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -121,6 +146,7 @@ TxGNN 예측 점수는 높지만(0.9999), 이 질환을 직접 연구한 임상�
 | 2026-10-31 | 삭제: “허가되어 시판 중입니다” | 보고서가 다시 생성되어 이 문장이 없음(2026-11-12: 2026년 11월 보고서가 다시 생성되어 이 문장이 더 이상 없음; 원래: 정정) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-24 | 단일·복합 표기: “- 허가 1건은 단일 성분 제제이며 현재 취소 상태입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | „국내 허가가 취소 상태“ → 전제 삭제, 빠른 개요 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

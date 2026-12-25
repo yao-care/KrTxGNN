@@ -72,6 +72,22 @@ TxGNN 모델은 **고양이 후천성 면역결핍 증후군(feline acquired imm
 |------|-----|------|------|---------|
 | [38031646](https://pubmed.ncbi.nlm.nih.gov/38031646/) | 2023 | 생화학·구조 시험관 내 연구 | Journal of Veterinary Science | Nevirapine, efavirenz, rilpivirine을 대상으로 FIV와 HIV 역전사효소에 대한 NNRTI의 효과를 비교하여 FIV 감염 치료 가능성을 탐색 |
 
+<!-- review:begin kr-lt-20261225-rilpivirine_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Rilpivirine Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03299049](https://clinicaltrials.gov/study/NCT03299049) | Efficacy, Safety and Tolerability Study of Long-acting Cabotegravir Plus Long-acting Rilpivirine (CAB LA + RPV LA) in Human-immunodeficiency Virus-1 (… | Phase 3 | Active Not Recruiting | 1049 | GSK Investigational Site | 2017-10-27 – 2029-12-31 |
+| [NCT07682961](https://clinicaltrials.gov/study/NCT07682961) | Study of Lenacapavir, Teropavimab, and Zinlirvimab Versus Cabotegravir and Rilpivirine in Virologically Suppressed Adults With HIV-1 on Oral Daily Ant… | Phase 3 | Recruiting | 850 | Pusan National University Hospital · Kyungpook National University Hospital · Severance Hospital Yonsei University Health system 외 1곳 | 2026-07-14 – 2033-03 |
+| [NCT02951052](https://clinicaltrials.gov/study/NCT02951052) | Study Evaluating the Efficacy, Safety, and Tolerability of Switching to Long-acting Cabotegravir Plus Long-acting Rilpivirine From Current Antiretrovi… | Phase 3 | Active Not Recruiting | 618 | GSK Investigational Site | 2016-10-28 – 2029-12-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 3건이 확인되었고 그중 3건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-rilpivirine_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -126,6 +142,7 @@ TxGNN 모델은 **고양이 후천성 면역결핍 증후군(feline acquired imm
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

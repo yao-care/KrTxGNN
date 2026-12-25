@@ -59,6 +59,26 @@ TxGNN 모델은 **악성 고혈압성 신장질환(malignant hypertensive renal 
 
 그러나 악성 고혈압은 정맥 투여로 빠르게 용량을 조절하는 약물로 관리하는 고혈압 응급 상황입니다. 경구 atenolol은 일반적인 선택지가 아닙니다. 현재 지지 근거는 TxGNN 점수뿐입니다.
 
+<!-- review:begin kr-lt-20261225-atenolol-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Atenolol을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01079962](https://clinicaltrials.gov/study/NCT01079962) | An Active-controlled, Clinical Trial to Assess Central Hemodynamic Effects of Bisoprolol in Hypertensive Patients (Central Hemodynamic Assessment Meas… | Phase 4 | Completed | 209 | Severance Hosptial, 250, Seongsanno, Seodaemungu | 2009-12 – 2011-10 |
+| [NCT02547597](https://clinicaltrials.gov/study/NCT02547597) | Comparison of Carvedilol and Atenolol on Anti-anginal and Metabolic Effects in Patients With Stable Angina Pectoris | Phase 4 | Completed | 99 | Gachon University Gil Medical Center | 2011-04 – 2013-08 |
+| [NCT01736488](https://clinicaltrials.gov/study/NCT01736488) | Clinical Study to Evaluate the Antihypertensive Efficacy and Changes of Neurohormonal Markers of Fimasartan and Atenolol With Exaggerated Blood Pressu… | Phase 4 | Completed | 25 | Hallym University Medical Center · Gachon University Gil Hospital · Severance Hospital 외 1곳 | 2012-10 |
+| [NCT01904981](https://clinicaltrials.gov/study/NCT01904981) | Comparison of Beta-blocker Versus Angiotensin Receptor Blocker for Suppression of Aneurysm Expansion in Patients With Small Abdominal Aortic Aneurysm… | Phase 4 | Completed | 19 | Severance Hospital | 2014-01 – 2017-04-18 |
+| [NCT01445964](https://clinicaltrials.gov/study/NCT01445964) | Effect of SLCO2B1 Genotype and Apple Juice on Pharmacokinetics of Atenolol After Oral Administration in Healthy Male Korean | Phase 4 | Completed | 12 | Seoul National University Hospital | 2011-05 – 2011-12 |
+| [NCT01715207](https://clinicaltrials.gov/study/NCT01715207) | Comparison of Aliskiren vs Negative Controls on Aortic Stiffness in Patients With MFS | Phase 3 | Completed | 30 | Samsung Medical Center | 2010-06 – 2014-12 |
+| [NCT01839253](https://clinicaltrials.gov/study/NCT01839253) | The Effect of Antihypertensive Agents Concerning With Hemodynamics and Reduction of Anaesthetics in Orthognathic Surgery | N/A | Completed | 75 | Department of Anesthesiology and Pain Medicine, Yonsei University College of Medicine | 2012-08 – 2014-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 7건이 확인되었고 그중 7건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-atenolol-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 텍스트는 제공되지 않았고 허가 문서 링크만 있습니다. 아래 목록은 일부이며, 허가증 건수와 상태는 빠른 개요에 있습니다.
@@ -151,6 +171,7 @@ TxGNN 모델은 **악성 고혈압성 신장질환(malignant hypertensive renal 
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Tenormin (atenolol) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a) |
 | 2026-11-24 | 단일·복합 표기: “아래 목록은 일부이며, 전체 허가증은 최소 20건입니다(단일 성분 20건…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

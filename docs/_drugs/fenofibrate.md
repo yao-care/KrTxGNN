@@ -72,6 +72,31 @@ Fenofibrate는 한국에서 단일 성분 및 피타바스타틴과의 복합제
 
 세 편 모두 CETP 결핍증 자체를 직접 다룬 연구가 아니며 간접 근거에 해당합니다.
 
+<!-- review:begin kr-lt-20261225-fenofibrate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Fenofibrate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03874260](https://clinicaltrials.gov/study/NCT03874260) | Cinical Trial to Explore the Efficacy of Statin/Choline Fenofibrate Combination Therapy vs Statin Monotherapy in Patients With Inadequately Controlled… | Phase 4 | Unknown | 180 | Hallym University Dongtan Sacred Heart Hospital | 2018-07-25 – 2020-03-31 |
+| [NCT01003847](https://clinicaltrials.gov/study/NCT01003847) | Differential Metabolic Effects of Fenofibrate and Fatty Acid | Phase 4 | Completed | 150 | Gil Medical Center | 2009-11 – 2010-09 |
+| [NCT01666041](https://clinicaltrials.gov/study/NCT01666041) | Vascular and Metabolic Effects of Fenofibrate/Omega vs Fenofibrate | Phase 4 | Completed | 120 | Gil Medical Center | 2012-01 – 2013-07 |
+| [NCT02232360](https://clinicaltrials.gov/study/NCT02232360) | Effects of Combined Therapy With Statin Plus Fenofibrate on Coronary Atherosclerotic Plaque Compared With Statin Alone | Phase 4 | Unknown | 106 | Konyang University Hospital · Chonnam National University Medical School and Hospital · Inje University ilsanPaik Hospital 외 3곳 | 2014-01 – 2020-12 |
+| [NCT05365425](https://clinicaltrials.gov/study/NCT05365425) | Choline Fenofibrate and Carotid Atherosclerosis in Patients With Type 2 Diabetes and Combined Dyslipidemia | Phase 4 | Recruiting | 56 | SNUBH | 2023-06-01 – 2027-12-31 |
+| [NCT00745407](https://clinicaltrials.gov/study/NCT00745407) | Effects of Fenofibrate on Adipocytokine Levels In Hypertriglyceridemic Patients | Phase 4 | Completed | – | Gil Medical Center | 2005-01 – 2008-08 |
+| [NCT01956201](https://clinicaltrials.gov/study/NCT01956201) | Efficacy and Safety of Fenofibrate Added on to Atorvastatin Compared With Atorvastatin | Phase 3 | Unknown | 476 | Inje University Busan Paik Hospital · Pusan National University Hospital · Kangwon University Hospital 외 27곳 | 2013-12 – 2016-08 |
+| [NCT02262143](https://clinicaltrials.gov/study/NCT02262143) | Phase III Study of Rosuvastatin and Fenofibrate Versus Rosuvastatin in Mixed Dyslipidemia | Phase 3 | Completed | 362 | Ildong Pharm. | 2014-11 – 2017-06 |
+| [NCT06293417](https://clinicaltrials.gov/study/NCT06293417) | To Assess With Ezefeno Tab. in Patients With Dyslipidemia and T2DM | N/A | Recruiting | 3958 | Korea University Anam Hospital | 2024-03-01 – 2027-02-01 |
+| [NCT03346187](https://clinicaltrials.gov/study/NCT03346187) | A Clinical Trial to Compare Safety and Pharmacokinetic Characteristics of CKD-337 | Phase 1 | Completed | 60 | Dong-A University Hospital | 2017-05-19 – 2017-06-13 |
+| [NCT02066207](https://clinicaltrials.gov/study/NCT02066207) | CKD-337 Drug Interaction Study | Phase 1 | Completed | 30 | Samsung Medical Center | 2014-03-18 – 2014-05-29 |
+| [NCT01767610](https://clinicaltrials.gov/study/NCT01767610) | Evaluation of Pharmacokinetic Interaction Between Micronized Fenofibrate and Pitavastatin | Phase 1 | Completed | 24 | Kyungpook National University Hospital | 2013-01 – 2013-07 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 12건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-fenofibrate-1 -->
+
 ## 한국 시판 정보
 
 데이터에 수록된 허가증은 최소 20건이며, 목록이 일부일 수 있습니다. 허가 적응증 칸에는 텍스트 대신 허가 문서 링크만 제공되어 구체적인 적응증을 확인할 수 없습니다. 아래는 주요 허가 5건입니다.
@@ -150,6 +175,7 @@ Fenofibrate는 한국에서 단일 성분 및 피타바스타틴과의 복합제
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Antara (fenofibrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=24790a18-0291-4b88-a724-acac43b616ce) |
 | 2026-11-24 | 단일·복합 표기: “아래는 단일 성분 제제 중 주요 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

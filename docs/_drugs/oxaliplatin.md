@@ -85,6 +85,31 @@ Oxaliplatin은 백금 계열 항암제로, 한국에서 주로 대장암 등 소
 
 문헌 결과는 엇갈립니다. 1차 치료 병용 요법에서는 활성이 보고되었으나, 2차 치료에서는 반응이 없었던 연구도 있습니다.
 
+<!-- review:begin kr-lt-20261225-oxaliplatin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Oxaliplatin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05203172](https://clinicaltrials.gov/study/NCT05203172) | The FLOTILLA Study: Providing Continued Access to The Study Medicines Encorafenib and Binimetinib for Participants in Prior Clinical Trials | Phase 4 | Recruiting | 210 | Seoul National University Hospital · Severance Hospital, Yonsei University Health System · Samsung Medical Center | 2022-07-05 – 2032-06-30 |
+| [NCT00263055](https://clinicaltrials.gov/study/NCT00263055) | MASCOT : Multicenter Asia Study in Adjuvant Treatment of Colon Cancer With OxaliplaTin/5FU-LV | Phase 4 | Completed | – | Sanofi-aventis | 2004-08 |
+| [NCT07431281](https://clinicaltrials.gov/study/NCT07431281) | Sonesitatug Vedotin in Combination With Capecitabine With or Without Rilvegostomig in Participants With Advanced or Metastatic Gastric, Gastroesophage… | Phase 3 | Recruiting | 2130 | Research Site | 2026-02-03 – 2031-10-27 |
+| [NCT00069095](https://clinicaltrials.gov/study/NCT00069095) | A Study of Capecitabine (Xeloda) and Bevacizumab as a First-line Therapy in Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 2035 | Seoul | 2003-07 – 2009-04 |
+| [NCT02872116](https://clinicaltrials.gov/study/NCT02872116) | Efficacy Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Against Chemotherapy in Stomach Cancer or Stomach/Esophagus Junction Cancer | Phase 3 | Completed | 2031 | Local Institution - 0132 · Local Institution - 0131 | 2016-10-12 – 2024-06-06 |
+| [NCT00069121](https://clinicaltrials.gov/study/NCT00069121) | A Study of Xeloda (Capecitabine) Plus Oxaliplatin in Patients With Colon Cancer | Phase 3 | Completed | 1886 | Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology · Yonsei Medical Center; Dept. of Medicine , Division of Hemato-Oncology · Hanyang Uni Hospital; Dept. of Internal Medicine , Section of Hemato-Oncology 외 2곳 | 2003-04-18 – 2011-04-21 |
+| [NCT01092481](https://clinicaltrials.gov/study/NCT01092481) | Study Investigating the Role of Oxaliplatin Duration in Modified FOLFOX-6 or CAPOX Regimen as Adjuvant Colon Cancer Therapy | Phase 3 | Unknown | 1580 | Hallym University Medical Center · Soon Chun Hyang University Hospital Bucheon · National Cancer Center 외 14곳 | 2010-01-26 – 2019-12 |
+| [NCT03675737](https://clinicaltrials.gov/study/NCT03675737) | Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma (… | Phase 3 | Completed | 1579 | Seoul National University Hospital ( Site 2803) · Severance Hospital Yonsei University Health System ( Site 2800) · Asan Medical Center ( Site 2802) 외 1곳 | 2018-11-08 – 2025-03-03 |
+| [NCT00399035](https://clinicaltrials.gov/study/NCT00399035) | Cediranib (AZD2171, RECENTIN™) in Addition to Chemotherapy in Patients With Untreated Metastatic Colorectal Cancer | Phase 3 | Completed | 1254 | Research Site | 2006-11 – 2016-08 |
+| [NCT05568095](https://clinicaltrials.gov/study/NCT05568095) | A Clinical Trial of a New Combination Treatment, Domvanalimab and Zimberelimab, Plus Chemotherapy, for People With an Upper Gastrointestinal Tract Can… | Phase 3 | Completed | 1040 | Research Site | 2022-11-21 – 2026-08-28 |
+| [NCT00411229](https://clinicaltrials.gov/study/NCT00411229) | Capecitabine and Oxaliplatin Adjuvant Study in Stomach Cancer | Phase 3 | Completed | 1035 | Sanofi-Aventis | 2006-06 – 2012-11 |
+| [NCT02560974](https://clinicaltrials.gov/study/NCT02560974) | A Study of Capecitabine (Xeloda) in Combination Chemotherapy Versus Surgery Alone in Participants With Gastric Cancer | Phase 3 | Completed | 1035 | Bundang City · Busan · Daegu 외 6곳 | 2006-06 – 2012-11 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 151건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-oxaliplatin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -173,6 +198,7 @@ Oxaliplatin은 백금 계열 항암제로, 한국에서 주로 대장암 등 소
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “전체 20건이 모두 단일성분 유효 허가이며, 이 중 일부는 수출용입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -80,6 +80,22 @@ TxGNN 모델은 **뇌졸중(stroke disorder)**에 효과가 있을 수 있다고
 | [35114252](https://pubmed.ncbi.nlm.nih.gov/35114252/) | 2022 | 기전 연구 | J Mol Cell Cardiol | 나트륨 채널의 생물물리학적 특성에 따른 flecainide의 심방 선택적 효과 |
 | [41029687](https://pubmed.ncbi.nlm.nih.gov/41029687/) | 2025 | 불명 | BMC Med Genomics | 허혈성 뇌졸중의 지방산 대사와 GPR84 바이오마커 (flecainide와 직접 관련 없음) |
 
+<!-- review:begin kr-lt-20261225-flecainide_acetate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Flecainide Acetate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07270848](https://clinicaltrials.gov/study/NCT07270848) | Dronedarone Rhythm Intervention for Early Atrial Fibrillation | Phase 4 | Not Yet Recruiting | 1898 | Inha University Hospital · Korea University Ansan Hospital · Soonchunhyang University Bucheon Hospital 외 13곳 | 2026-01-01 – 2028-12 |
+| [NCT03587558](https://clinicaltrials.gov/study/NCT03587558) | Effects of Carvedilol on Suppressing the Premature Ventricular Complex/Ventricular Tachycardia From Outflow Tract | Phase 4 | Unknown | 104 | Keimyung University Dongsan Medical Center · Division of Cardiology, Department of Internal Medicine, Kyungpook National University Hospital · Division of Cardiology, Department of Internal Medicine, Yeungnam University Hospital 외 8곳 | 2017-09-05 – 2020-12-31 |
+| [NCT02110537](https://clinicaltrials.gov/study/NCT02110537) | Acupuncture in Persistent Atrial Fibrillation | N/A | Unknown | 80 | Kyung Hee University Medical Center | 2014-03 – 2015-07 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 3건이 확인되었고 그중 3건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-flecainide_acetate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -136,6 +152,7 @@ TxGNN 모델은 **뇌졸중(stroke disorder)**에 효과가 있을 수 있다고
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

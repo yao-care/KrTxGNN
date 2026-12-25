@@ -61,6 +61,31 @@ TxGNN 모델은 **선천성 어린선양 홍피증(Congenital Ichthyosiform Eryt
 
 PEG가 외용 기제나 보습제 기반 성분으로 쓰일 가능성을 추측해 볼 수는 있습니다. 그러나 이는 제공된 근거로 뒷받침되지 않으며, 전신 약물 재창출과는 성격이 다릅니다.
 
+<!-- review:begin kr-lt-20261225-polyethylene_glycol-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Polyethylene Glycol을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00773513](https://clinicaltrials.gov/study/NCT00773513) | A Study to Assess All-Cause Mortality and Cardiovascular Morbidity in Participants With Chronic Kidney Disease (CKD) on Dialysis and Those Not on Rena… | Phase 4 | Completed | 2825 | Seoul National Uni Hospital; Internal Medicine · Samsung Medical Center; Nephrology Department | 2008-12-12 – 2017-07-27 |
+| [NCT00922116](https://clinicaltrials.gov/study/NCT00922116) | A Study of Once Monthly Subcutaneous Mircera in Patients With Chronic Renal Anemia Not on Dialysis | Phase 4 | Completed | 191 | Inje University Busan Paik Hospital; Nephrology · Kyungpook National Uni Hospital; Internal Medicine · Chungnam National Uni Hospital; Nephrology 외 7곳 | 2009-04-30 – 2010-11-30 |
+| [NCT01510977](https://clinicaltrials.gov/study/NCT01510977) | Second Bowel Preparation for Colonoscopy Failure | Phase 4 | Terminated | 150 | Asan Medical Center | 2011-11 – 2013-02 |
+| [NCT01287585](https://clinicaltrials.gov/study/NCT01287585) | Ph 3 ADI-PEG 20 Versus Placebo in Subjects With Advanced Hepatocellular Carcinoma Who Have Failed Prior Systemic Therapy | Phase 3 | Completed | 636 | Asan Medical Center · Korea University Anam Hospital · Samsung Medical Center 외 2곳 | 2011-07 – 2015-07 |
+| [NCT03315949](https://clinicaltrials.gov/study/NCT03315949) | Comparison of Bowel Cleansing Efficacy Between Same-day Dose Versus Split Dose | Phase 3 | Completed | 352 | Incheon St. Mary's Hospital | 2017-05-01 – 2018-02-28 |
+| [NCT00559273](https://clinicaltrials.gov/study/NCT00559273) | A Study of Subcutaneous Mircera Once Monthly in the Treatment of Anemia in Participants With Chronic Kidney Disease Not on Dialysis | Phase 3 | Completed | 307 | Seoul | 2007-12 – 2009-10 |
+| [NCT01229800](https://clinicaltrials.gov/study/NCT01229800) | Efficacy, Safety and Tolerability of Split-dose of PEG Compared With NaP Solution for Colonoscopy Preparation: A Randomized, Controlled Trial | Phase 3 | Completed | 207 | Inje University School of Medicine, Haeundae Paik Hospital | 2010-08 – 2010-10 |
+| [NCT01778192](https://clinicaltrials.gov/study/NCT01778192) | A Randomized Prospective Trial Comparing Polyethylene Glycol and Sodium Picosulphate With Magnesium Citrate | Phase 3 | Completed | 200 | Division of Gastroenterology, Department of Internal Medicine, Korea University College of Medicine | 2012-07 – 2012-12 |
+| [NCT00546481](https://clinicaltrials.gov/study/NCT00546481) | A Study of Intravenous Mircera for the Correction of Anemia in Dialysis Patients. | Phase 3 | Completed | 80 | Gyeonggi-do · Seoul · Sungnam | 2007-11 – 2009-12 |
+| [NCT02979223](https://clinicaltrials.gov/study/NCT02979223) | Combination Method Using Sodium Picosulfate and Magnesium Citrate and PEG With Ascorbic Acid for Bowel Preparation | Phase 2 | Completed | 142 | Bun Kim | 2016-11 – 2017-06 |
+| [NCT01675739](https://clinicaltrials.gov/study/NCT01675739) | Effectiveness of Fixed PC Interval Using SMS for Afternoon Colonoscopy | N/A | Completed | 280 | Department of Internal Medicine, Haeundae Paik Hospital, Inje University, College of Medicine | 2011-10 – 2012-04 |
+| [NCT03112967](https://clinicaltrials.gov/study/NCT03112967) | Safety and Efficacy of Low-volume Preparation in the Elderly: Oral Sulfate Solution | N/A | Completed | 193 | Department of Internal Medicine, Kyung Hee University College of Medicine | 2017-04-20 – 2017-08-13 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 14건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-polyethylene_glycol-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -142,6 +167,7 @@ PEG가 외용 기제나 보습제 기반 성분으로 쓰일 가능성을 추측
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “이 외에 장 세척(대장내시경 전처치)용 A제/B제 분말 제품과 액제 등 …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

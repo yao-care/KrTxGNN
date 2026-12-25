@@ -76,6 +76,31 @@ TxGNN 모델은 **폐의 고분화 태아형 선암(well-differentiated fetal ad
 |------|-----|------|------|---------|
 | [33107372](https://pubmed.ncbi.nlm.nih.gov/33107372/) | 2020 | 증례보고/문헌고찰 | The Journal of International Medical Research | 고전적 이상성(biphasic) 폐모세포종 1례를 보고했습니다. 우상엽 절제 후 nedaplatin과 paclitaxel로 보조 항암요법을 시행했으며, 표준 치료 지침이 없다고 기술합니다. 제공된 초록에는 etoposide에 대한 언급이 없습니다. |
 
+<!-- review:begin kr-lt-20261225-etoposide-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Etoposide을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01450761](https://clinicaltrials.gov/study/NCT01450761) | Trial in Extensive-Disease Small Cell Lung Cancer (ED-SCLC) Subjects Comparing Ipilimumab Plus Etoposide and Platinum Therapy to Etoposide and Platinu… | Phase 3 | Completed | 1351 | Local Institution | 2011-12-13 – 2017-05-17 |
+| [NCT03043872](https://clinicaltrials.gov/study/NCT03043872) | Durvalumab ± Tremelimumab in Combination With Platinum Based Chemotherapy in Untreated Extensive-Stage Small Cell Lung Cancer (CASPIAN) | Phase 3 | Active Not Recruiting | 987 | Research Site | 2017-03-27 – 2027-12-31 |
+| [NCT00363415](https://clinicaltrials.gov/study/NCT00363415) | Study of Pemetrexed and Carboplatin Compared With Etoposide Carboplatin to Treat Extensive-Stage Small Cell Lung Cancer | Phase 3 | Completed | 908 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-08 – 2008-06 |
+| [NCT04380636](https://clinicaltrials.gov/study/NCT04380636) | Study of Pembrolizumab With Concurrent Chemoradiation Therapy Followed by Pembrolizumab With or Without Olaparib in Stage III Non-Small Cell Lung Canc… | Phase 3 | Active Not Recruiting | 870 | National Cancer Center ( Site 2800) · Seoul National University Bundang Hospital ( Site 2801) · The Catholic University of Korea St. Vincent s Hospital ( Site 2805) 외 6곳 | 2020-07-06 – 2029-07-06 |
+| [NCT00043927](https://clinicaltrials.gov/study/NCT00043927) | Extensive Small Cell Lung Cancer Treatment Using An Investigational Drug Plus Chemotherapy In Chemotherapy-Naive Adults | Phase 3 | Completed | 760 | GSK Clinical Trials Call Center | 2001-04 |
+| [NCT00003053](https://clinicaltrials.gov/study/NCT00003053) | Combination Chemotherapy in Treating Patients With Stage I, II, or IIIA Non-small Cell Lung Cancer That Has Been Surgically Removed | Phase 3 | Unknown | 750 | Inha University Hospital | 1994-01 |
+| [NCT00632853](https://clinicaltrials.gov/study/NCT00632853) | Radiation Therapy Regimens in Treating Patients With Limited-Stage Small Cell Lung Cancer Receiving Cisplatin and Etoposide | Phase 3 | Completed | 731 | Yonsei University Health System-Severance Hospital | 2008-03 – 2026-04-15 |
+| [NCT04624204](https://clinicaltrials.gov/study/NCT04624204) | Placebo-controlled, Study of Concurrent Chemoradiation Therapy With Pembrolizumab Followed by Pembrolizumab and Olaparib in Newly Diagnosed Treatment-… | Phase 3 | Active Not Recruiting | 672 | National Cancer Center ( Site 3306) · Seoul National University Bundang Hospital ( Site 3301) · The Catholic University of Korea St. Vincent s Hospital ( Site 3303) 외 5곳 | 2020-12-08 – 2027-11-15 |
+| [NCT07472517](https://clinicaltrials.gov/study/NCT07472517) | DAREON ® -Lung-1: A Study in People With Advanced Small Cell Lung Cancer to Compare Obrixtamig Plus Atezolizumab, Carboplatin, and Etoposide Treatment… | Phase 3 | Recruiting | 670 | Pusan National University Hospital · Chungnam National University Hospital · National Cancer Center 외 7곳 | 2026-04-13 – 2029-07-30 |
+| [NCT05091567](https://clinicaltrials.gov/study/NCT05091567) | A Phase III, Open-Label Study of Maintenance Lurbinectedin in Combination With Atezolizumab Compared With Atezolizumab in Participants With Extensive-… | Phase 3 | Active Not Recruiting | 660 | Chungbuk National University Hospital · Chilgok Kyungpook National University Medical Center · Samsung Changwon Hospital 외 5곳 | 2021-11-18 – 2028-02-28 |
+| [NCT06712355](https://clinicaltrials.gov/study/NCT06712355) | Safety and Efficacy of BNT327, an Investigational Therapy in Combination With Chemotherapy for Patients With Untreated Small-cell Lung Cancer | Phase 3 | Recruiting | 621 | Korea University Guro Hospital · National Cancer Center · The Catholic University Of Korea, St. Vincent's Hospital 외 7곳 | 2025-02-03 – 2029-07 |
+| [NCT05298423](https://clinicaltrials.gov/study/NCT05298423) | Study of Pembrolizumab/Vibostolimab (MK-7684A) in Combination With Concurrent Chemoradiotherapy Followed by Pembrolizumab/Vibostolimab Versus Concurre… | Phase 3 | Completed | 610 | The Catholic University Of Korea St. Vincent's Hospital-Medical Oncology ( Site 2401) · Ajou University Hospital-Hematology-Oncology ( Site 2402) · Chungbuk National University Hospital-Internal medicine ( Site 2400) 외 1곳 | 2022-05-03 – 2026-06-15 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 69건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-etoposide-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -155,6 +180,7 @@ TxGNN 모델은 **폐의 고분화 태아형 선암(well-differentiated fetal ad
 | 2026-11-24 | 삭제: “6건의 허가증이 모두 단일성분 제제이며 유효 상태입니다. 아래는 그중 5건입니다” | 정정 (2026-11-24 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

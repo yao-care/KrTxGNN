@@ -78,6 +78,27 @@ description: "Atomoxetine Hydrochloride: 예측 신규 적응증 특정 발달�
 | [41332541](https://pubmed.ncbi.nlm.nih.gov/41332541/) | 2025 | Cohort (프리프린트) | bioRxiv | 위 연구의 프리프린트 버전 |
 | [39514707](https://pubmed.ncbi.nlm.nih.gov/39514707/) | 2024 | 증례 | J Dev Behav Pediatr | 우울·불안·자살사고가 동반된 ADHD 소아에서 원격 치료와 약물 관리 |
 
+<!-- review:begin kr-lt-20261225-atomoxetine_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Atomoxetine Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02623114](https://clinicaltrials.gov/study/NCT02623114) | Attention-deficit/Hyperactivity Disorder Translational Center for Identifying Biomarkers | Phase 4 | Unknown | 400 | Seoul National University Children's Hospital | 2012-05 – 2017-03 |
+| [NCT00471354](https://clinicaltrials.gov/study/NCT00471354) | A Study for Patients With Attention-Deficit/Hyperactivity Disorder Treated With Atomoxetine | Phase 4 | Completed | 228 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal ph | 2007-04 – 2008-11 |
+| [NCT03350659](https://clinicaltrials.gov/study/NCT03350659) | Efficacy and Safety of Midodrine and Atomoxetine for Neurogenic OH | Phase 4 | Completed | 50 | Seoul National University Hospital | 2018-01-01 – 2019-03-15 |
+| [NCT00962104](https://clinicaltrials.gov/study/NCT00962104) | Atomoxetine to Treat Asian Adult Patients With Attention-Deficit/Hyperactivity Disorder | Phase 3 | Completed | 391 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-08 – 2011-02 |
+| [NCT00486083](https://clinicaltrials.gov/study/NCT00486083) | Comparison Atomoxetine Hydrochloride and Comparator in Pediatric Outpatients With ADHD | Phase 3 | Completed | 330 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2003-12 – 2004-10 |
+| [NCT00568685](https://clinicaltrials.gov/study/NCT00568685) | Atomoxetine to Treat Korean Children and Adolescents With Attention-Deficit/Hyperactivity Disorder (ADHD) | Phase 3 | Completed | 153 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2007-11 – 2008-11 |
+| [NCT00636818](https://clinicaltrials.gov/study/NCT00636818) | Atomoxetine Asian Study in Adult Subjects With Attention-Deficit/Hyperactivity Disorder (ADHD) | Phase 2 | Completed | 45 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-03 – 2008-10 |
+| [NCT02482649](https://clinicaltrials.gov/study/NCT02482649) | EAA/Therapy for Treating Children With ADHD | N/A | Unknown | 46 | Yoo-Sook Joung | 2013-01 – 2015-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-atomoxetine_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 허가증은 최소 20건이며, 아래는 그중 일부입니다. 허가사항 문서는 링크로만 제공되어 적응증 본문은 표에 옮기지 않았습니다.
@@ -141,6 +162,7 @@ description: "Atomoxetine Hydrochloride: 예측 신규 적응증 특정 발달�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Strattera (atomoxetine hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=309de576-c318-404a-bc15-660c2b1876fb) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

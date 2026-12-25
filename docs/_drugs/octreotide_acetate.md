@@ -61,6 +61,27 @@ TxGNN 모델은 **외음부 역전 모낭각화증(vulvar inverted follicular ke
 
 외음부 역전 모낭각화증은 양성 상피성 병변입니다. 소마토스타틴 수용체 신호 전달이 이 병변의 발생이나 치료와 연결된다는 근거는 제공된 데이터에서 확인되지 않습니다. 따라서 높은 예측 점수는 계산상의 예측일 뿐이며, 실제 치료 신호인지 검증할 수 없습니다.
 
+<!-- review:begin kr-lt-20261225-octreotide_acetate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Octreotide Acetate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00966355](https://clinicaltrials.gov/study/NCT00966355) | Comparison of Terlipressin, Somatostatin, and Octreotide for Control of Variceal Bleeding | Phase 4 | Completed | 1034 | Korea University Anam Hospital | 2006-09 – 2010-05 |
+| [NCT02427295](https://clinicaltrials.gov/study/NCT02427295) | Hormonal Outcomes in Acromegalic Patients With Treated Surgery With or Without Long Acting Somatostatin Analogues | Phase 4 | Unknown | 1 | Asan Medical Center | 2014-03 – 2019-12 |
+| [NCT00600886](https://clinicaltrials.gov/study/NCT00600886) | Safety and Efficacy of Pasireotide Long Acting Release (LAR) vs. Octreotide LAR in Patients With Active Acromegaly | Phase 3 | Completed | 358 | Novartis Investigative Site | 2008-02-11 – 2016-03-11 |
+| [NCT05477576](https://clinicaltrials.gov/study/NCT05477576) | Study of RYZ101 Compared With SOC in Pts w Inoperable SSTR+ Well-differentiated GEP-NET That Has Progressed Following 177Lu-SSA Therapy | Phase 3 | Active Not Recruiting | 343 | Research Facility | 2022-03-24 – 2030-12 |
+| [NCT06784752](https://clinicaltrials.gov/study/NCT06784752) | Study to Evaluate the Efficacy and Safety of [177Lu]Lu-DOTA-TATE in Patients With Grade 1 and Grade 2 Advanced GEP-NET | Phase 3 | Recruiting | 240 | Novartis Investigative Site | 2025-05-30 – 2034-01-23 |
+| [NCT03972488](https://clinicaltrials.gov/study/NCT03972488) | Study to Evaluate the Efficacy and Safety of Lutathera in Patients With Grade 2 and Grade 3 Advanced GEP-NET | Phase 3 | Active Not Recruiting | 226 | Seoul National University Bundang Hospital · Asan Medical Center - Oncology · Seoul National University Hospital - Department of Internal Medicine 외 1곳 | 2020-01-08 – 2027-10-29 |
+| [NCT02920567](https://clinicaltrials.gov/study/NCT02920567) | Impact of Prophylactic Octreotide to Pancreatic Exocrine Secretion | N/A | Unknown | 282 | the Catholic University of Korea St. Vincent's Hospital | 2014-01 – 2018-07 |
+| [NCT06753630](https://clinicaltrials.gov/study/NCT06753630) | Polydeoxyribonucleotide for Elbow Lateral Epicondylitis | N/A | Completed | 48 | Chuncheon Sacred Heart Hospital | 2014-11-20 – 2016-11-30 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-octreotide_acetate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -127,6 +148,7 @@ TxGNN 모델은 **외음부 역전 모낭각화증(vulvar inverted follicular ke
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 9건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

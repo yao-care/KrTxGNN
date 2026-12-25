@@ -67,6 +67,31 @@ TxGNN 모델은 **꼬리뼈 과가동성(hypermobility of coccyx)**에 효과가
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-etanercept-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Etanercept을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00565409](https://clinicaltrials.gov/study/NCT00565409) | Study Comparing Etanercept in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 834 | Pfizer Investigational Site | 2008-03 – 2011-05 |
+| [NCT00245960](https://clinicaltrials.gov/study/NCT00245960) | Study Evaluating Etanercept on Skin and Joint Disease in Psoriatic Arthritis | Phase 4 | Completed | 752 | Seoul National University Hospital · Asan Medical Centre | 2005-12-27 – 2008-03-29 |
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Incheon · Seoul | 2007-06 – 2009-03 |
+| [NCT00663052](https://clinicaltrials.gov/study/NCT00663052) | Study Evaluating Etanercept for the Treatment of Moderate to Severe Psoriasis | Phase 4 | Completed | 273 | Pfizer Investigational Site | 2008-06 – 2010-01 |
+| [NCT00936065](https://clinicaltrials.gov/study/NCT00936065) | Study Evaluating the Efficacy and Safety of Etanercept and Acitretin in Korean Patient With Moderate to Severe Psoriasis | Phase 4 | Completed | 60 | Pfizer Investigational Site | 2009-07 – 2011-04 |
+| [NCT01358578](https://clinicaltrials.gov/study/NCT01358578) | Safety and Efficacy of Secukinumab Compared to Etanercept in Subjects With Moderate to Severe, Chronic Plaque-Type Psoriasis | Phase 3 | Completed | 1306 | Novartis Investigative Site | 2011-06 – 2013-07 |
+| [NCT01241591](https://clinicaltrials.gov/study/NCT01241591) | A Phase 3, Multi Site, Randomized, Double Blind, Placebo Controlled Study Of The Efficacy And Safety Comparing CP- 690,550 And Etanercept In Subjects… | Phase 3 | Completed | 1101 | Samsung Medical Center / Department of Dermatology · Severance Hospital, Yonsei University College of Medicine/Department of Dermatology | 2010-11 – 2013-01 |
+| [NCT01764997](https://clinicaltrials.gov/study/NCT01764997) | An Evaluation of Sarilumab Plus Methotrexate Compared to Etanercept Plus Methotrexate in RA Patients Not Responding to Adalimumab Plus Methotrexate | Phase 3 | Terminated | 776 | Investigational Site Number 410020 · Investigational Site Number 410006 · Investigational Site Number 410013 외 8곳 | 2013-04 – 2015-01 |
+| [NCT02308163](https://clinicaltrials.gov/study/NCT02308163) | A Study to Evaluate Safety and Efficacy of ASP015K in Patients With Rheumatoid Arthritis (RA) Who Had an Inadequate Response to DMARDs | Phase 3 | Completed | 509 | KR00504 · KR00510 · KR00505 외 8곳 | 2014-08-08 – 2017-11-22 |
+| [NCT01270997](https://clinicaltrials.gov/study/NCT01270997) | Randomized Double-blind Parallel Trial to Evaluate Equivalence in Efficacy and Safety of HD203 and Enbrel in RA Patients | Phase 3 | Completed | 294 | Hospetal for Rheumatic Diseases Hanyang University Medical Center | 2010-12 – 2012-05 |
+| [NCT01258738](https://clinicaltrials.gov/study/NCT01258738) | Study Comparing Etanercept (ETN) Against a Placebo for Etanercept on a Background Nonsteroidal Anti Inflammatory Drug (NSAIDs) in the Treatment of Ear… | Phase 3 | Completed | 225 | Gachon University Gil Hospital · Chonnam National University Hospital · Hanyang University Hospital | 2011-02 – 2014-10 |
+| [NCT01725620](https://clinicaltrials.gov/study/NCT01725620) | Study to Compare the Safety and Pharmacokinetic Characteristics of LBEC0101 25mg With Those of Enbrel® | Phase 1 | Completed | 48 | Seoul National University Hospital, Clinical Trial Center | 2012-11 – 2014-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 14건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-etanercept-1 -->
+
 ## 한국 시판 정보
 
 아래는 주요 5건입니다. 허가 건수와 상태는 빠른 개요와 아래 표에 있습니다.
@@ -149,6 +174,7 @@ TxGNN 모델은 **꼬리뼈 과가동성(hypermobility of coccyx)**에 효과가
 | 2026-11-24 | 단일·복합 표기: “8건 모두 단일 성분 제제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | „허가 8건이 모두 유효“ → 삭제, 주요 5건 안내만 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 8건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

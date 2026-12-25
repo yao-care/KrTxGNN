@@ -80,6 +80,31 @@ TxGNN 모델은 **호흡기 기형(respiratory malformation)**에 효과가 있�
 | [20703071](https://pubmed.ncbi.nlm.nih.gov/20703071/) | 2010 | Case report | Arerugi | 천식으로 치료받던 원발성 섬모 운동 이상증 1례 |
 | [37327273](https://pubmed.ncbi.nlm.nih.gov/37327273/) | 2023 | Case report | Medicine | 오말리주맙으로 치료된 폐 아스페르길루스 감염 1례 |
 
+<!-- review:begin kr-lt-20261225-salmeterol-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Salmeterol을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00864812](https://clinicaltrials.gov/study/NCT00864812) | Clinical Outcomes of Tiotropium Plus Fluticasone Propionate/Salmeterol Compared With Tiotropium for Chronic Obstructive Pulmonary Disease (COPD) in Ko… | Phase 4 | Completed | 509 | Soonchunhyang University Bucheon Hospital · Inje university Pusan Paik hospital · Chonbuk national university hospital 외 29곳 | 2009-03 – 2010-03 |
+| [NCT00480649](https://clinicaltrials.gov/study/NCT00480649) | Successful Control and Clinical Effectiveness Of SERETIDE(Salmeterol/Fluticasone Propionate) Study In Asthma.(SUCCESS) | Phase 4 | Completed | 424 | GSK Investigational Site | 2004-01 – 2005-09 |
+| [NCT00712335](https://clinicaltrials.gov/study/NCT00712335) | The Effects of Montelukast on Smokers With Asthma | Phase 4 | Completed | 105 | Asthma and Allergy Center, Inje University Sanggye Paik Hospital | 2007-02 – 2011-05 |
+| [NCT02924688](https://clinicaltrials.gov/study/NCT02924688) | A Phase III Parallel Group Study, Comparing the Efficacy, Safety and Tolerability of the Fixed Dose Combination (FDC) of Fluticasone Furoate+Umeclidin… | Phase 3 | Completed | 2436 | GSK Investigational Site | 2016-10-13 – 2019-02-22 |
+| [NCT02554786](https://clinicaltrials.gov/study/NCT02554786) | A Multicenter Randomized 52 Week Treatment Double-blind, Triple Dummy Parallel Group Study to Assess the Efficacy and Safety of QMF149 Compared to Mom… | Phase 3 | Completed | 2216 | Novartis Investigative Site | 2015-12-29 – 2019-06-28 |
+| [NCT02301975](https://clinicaltrials.gov/study/NCT02301975) | An Efficacy and Safety Study of Fluticasone Furoate/Vilanterol 100/25 Microgram (mcg) Inhalation Powder, Fluticasone Propionate/Salmeterol 250/50 mcg… | Phase 3 | Completed | 1526 | GSK Investigational Site | 2015-03-01 – 2016-11-25 |
+| [NCT01147848](https://clinicaltrials.gov/study/NCT01147848) | HZA113091 Efficacy and Safety of Fluticasone Furoate/Vilanterol (GW642444) in Adults and Adolescents | Phase 3 | Completed | 810 | GSK Investigational Site | 2010-06 – 2011-07 |
+| [NCT01772134](https://clinicaltrials.gov/study/NCT01772134) | Efficacy and Safety of the Addition of Fluticanse Propionate/Salmeterol (250/50mcg) Twice-daily to 2 Doses of Umeclidinium Bromide (62.5 or 125mcg) On… | Phase 3 | Completed | 617 | GSK Investigational Site | 2013-01-01 – 2013-07-22 |
+| [NCT01772147](https://clinicaltrials.gov/study/NCT01772147) | Efficacy and Safety of the Addition of Fluticasone Propionate/Salmeterol (250/50mcg) Twice-daily to 2 Doses of Umeclidinium Bromide Inhalation Powder… | Phase 3 | Completed | 608 | GSK Investigational Site | 2013-01 – 2013-08 |
+| [NCT01315249](https://clinicaltrials.gov/study/NCT01315249) | QVA149 Versus Fluticasone/Salmeterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 523 | Novartis Investigative Site | 2011-03 – 2012-03 |
+| [NCT00662740](https://clinicaltrials.gov/study/NCT00662740) | Tiotropium/Salmeterol Inhalation Powder (Spiriva Handihaler and Salmeterol Polyethylene (PE) Capsule) in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Terminated | 220 | 1184.14.82001 Boehringer Ingelheim Investigational Site · 1184.14.82002 Boehringer Ingelheim Investigational Site · 1184.14.82003 Boehringer Ingelheim Investigational Site | 2008-04-15 – 2008-11-21 |
+| [NCT00668772](https://clinicaltrials.gov/study/NCT00668772) | Tiotropium/Salmeterol Inhalation Powder in COPD | Phase 3 | Terminated | 207 | 1184.15.82051 Boehringer Ingelheim Investigational Site · 1184.15.82052 Boehringer Ingelheim Investigational Site · 1184.15.82053 Boehringer Ingelheim Investigational Site | 2008-04-15 – 2008-11-21 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 12건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-salmeterol-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -147,6 +172,7 @@ TxGNN 모델은 **호흡기 기형(respiratory malformation)**에 효과가 있�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 7건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

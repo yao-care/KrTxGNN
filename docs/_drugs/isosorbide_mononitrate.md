@@ -73,6 +73,20 @@ Isosorbide mononitrate는 일산화질소(NO) 공여체 계열의 혈관확장�
 | [16422873](https://pubmed.ncbi.nlm.nih.gov/16422873/) | 2005 | 임상 혈역학 연구 | J Sex Med | 관상동맥질환 및 발기부전 남성에서 sildenafil과 isosorbide mononitrate의 혈역학적 효과 (PAH 환자 대상 아님) |
 | [29705351](https://pubmed.ncbi.nlm.nih.gov/29705351/) | 2018 | 전임상 동물 연구 | Life Sci | monocrotaline 유발 폐고혈압 쥐에서 sGC 자극 효과 (isosorbide mononitrate를 직접 시험하지 않음) |
 
+<!-- review:begin kr-lt-20261225-isosorbide_mononitrate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Isosorbide Mononitrate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02101710](https://clinicaltrials.gov/study/NCT02101710) | Pharmacokinetic Properties of Isosorbide-5-mononitrate Under Fasting and Fed Condition in Healthy Male Subjects | Phase 1 | Completed | 60 | 1 | 2011-06 – 2011-07 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 1건이 확인되었고 그중 1건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-isosorbide_mononitrate-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -132,6 +146,7 @@ Isosorbide mononitrate는 일산화질소(NO) 공여체 계열의 혈관확장�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: isosorbide mononitrate prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=86be0e85-5337-bee4-e053-2a91aa0a8158) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

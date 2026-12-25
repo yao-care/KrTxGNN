@@ -67,6 +67,29 @@ HER2 양성 유방암에서 CD79b는 알려진 표적이 아닙니다. MMAE는 �
 
 또한 HER2 양성 유방암에는 trastuzumab, pertuzumab, T-DM1, trastuzumab deruxtecan 등 효과가 확립된 HER2 표적 치료제가 이미 있어, 이 약이 채울 뚜렷한 미충족 수요도 확인되지 않습니다.
 
+<!-- review:begin kr-lt-20261225-polatuzumab_vedotin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Polatuzumab Vedotin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06047080](https://clinicaltrials.gov/study/NCT06047080) | An Open-Label Study Comparing Glofitamab and Polatuzumab Vedotin + Rituximab, Cyclophosphamide, Doxorubicin, and Prednisone Versus Pola-R-CHP in Previ… | Phase 3 | Active Not Recruiting | 1130 | Inje university Haeundae Paik Hospital · Pusan National University Hospital · Keimyung University Dongsan Medical Center 외 10곳 | 2023-09-18 – 2030-10-30 |
+| [NCT03274492](https://clinicaltrials.gov/study/NCT03274492) | A Study Comparing the Efficacy and Safety of Polatuzumab Vedotin With Rituximab-Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituximab… | Phase 3 | Completed | 1000 | Pusan National University Hospital · National Cancer Center · Seoul National University Hospital 외 4곳 | 2017-11-16 – 2026-04-30 |
+| [NCT04182204](https://clinicaltrials.gov/study/NCT04182204) | A Study to Evaluate the Safety and Efficacy of Polatuzumab Vedotin in Combination With Rituximab, Gemcitabine and Oxaliplatin Compared to Rituximab, G… | Phase 3 | Completed | 270 | Pusan National University Hospital · Chungnam National University Hospital · Gyeongsang National University Hospital 외 2곳 | 2020-02-07 – 2024-11-29 |
+| [NCT05171647](https://clinicaltrials.gov/study/NCT05171647) | A Study Evaluating Efficacy and Safety of Mosunetuzumab in Combination With Polatuzumab Vedotin Compared to Rituximab in Combination With Gemcitabine… | Phase 3 | Active Not Recruiting | 208 | Pusan National University Hospital · Chungnam National University Hospital · Seoul National University Hospital 외 3곳 | 2022-04-25 – 2027-02-28 |
+| [NCT02257567](https://clinicaltrials.gov/study/NCT02257567) | A Study of Polatuzumab Vedotin (DCDS4501A) in Combination With Rituximab or Obinutuzumab Plus Bendamustine in Participants With Relapsed or Refractory… | Phase 1/2 | Completed | 331 | Seoul National University Hospital · Samsung Medical Center | 2014-10-15 – 2021-10-21 |
+| [NCT05283720](https://clinicaltrials.gov/study/NCT05283720) | A Study to Evaluate Adverse Events and Change in Disease Activity of Subcutaneous (SC) Epcoritamab in Combination With Oral and Intravenous Anti-Neopl… | Phase 2 | Active Not Recruiting | 264 | Seoul National University Bundang Hospital /ID# 242404 · Seoul National University Hospital /ID# 242402 · Asan Medical Center /ID# 242400 외 2곳 | 2022-06-14 – 2032-11 |
+| [NCT03677154](https://clinicaltrials.gov/study/NCT03677154) | Trial of Mosunetuzumab (BTCT4465A) as Consolidation Therapy in Participants With Diffuse Large B-Cell Lymphoma Following First-Line Immunochemotherapy… | Phase 1/2 | Completed | 188 | Pusan National University Hospital · Keimyung University Dongsan Hospital · Samsung Medical Center 외 3곳 | 2019-05-23 – 2025-08-07 |
+| [NCT03677141](https://clinicaltrials.gov/study/NCT03677141) | A Phase Ib/II Study Investigating the Safety, Tolerability, Pharmacokinetics, and Efficacy of Mosunetuzumab (BTCT4465A) in Combination With CHOP or CH… | Phase 1/2 | Completed | 117 | Pusan National University Yangsan Hospital · Seoul National University Hospital · Asan Medical Center 외 1곳 | 2019-03-08 – 2023-10-12 |
+| [NCT04882163](https://clinicaltrials.gov/study/NCT04882163) | Study to Evaluate Tolerability of Iberdomide (CC-220) in Combination With Polatuzumab Vedotin Plus Rituximab or Tafasitamab or Rituximab Plus Chemothe… | Phase 1/2 | Withdrawn | 0 | Samsung Medical Center · Asan Medical Center · Seoul National University Hospital | 2021-10-10 – 2029-04-07 |
+| [NCT04884035](https://clinicaltrials.gov/study/NCT04884035) | Study of Safety and Efficacy of Iberdomide (CC-220) and CC-99282 Combined With R-CHOP to Treat Lymphoma | Phase 1 | Active Not Recruiting | 224 | Local Institution - 300 · Local Institution - 302 · Local Institution - 301 | 2021-09-15 – 2028-12-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 10건이 확인되었고 그중 10건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-polatuzumab_vedotin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -127,6 +150,7 @@ HER2 양성 유방암에서 CD79b는 알려진 표적이 아닙니다. MMAE는 �
 |------|------|------|------|
 | 2026-12-01 | „허가를 받아 시판 중“ → 표 안내 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

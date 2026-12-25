@@ -85,6 +85,31 @@ HIV는 활성화된 T세포 안에서 증식하므로, 면역 과활성화와 T�
 | [20840478](https://pubmed.ncbi.nlm.nih.gov/20840478/) | 2010 | 후향 연구 | Am J Transplant | HIV 감염 신장이식 환자 27명(파리). MMF, 스테로이드, 타크로리무스 또는 cyclosporine 병용 면역억제 |
 | [23622672](https://pubmed.ncbi.nlm.nih.gov/23622672/) | 2013 | 코호트/문헌고찰 | Transplant Proc | 스페인 3차 병원의 HIV 감염 신장이식 경험 및 문헌고찰 |
 
+<!-- review:begin kr-lt-20261225-mycophenolate_mofetil-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Mycophenolate Mofetil을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01304836](https://clinicaltrials.gov/study/NCT01304836) | A Study Looking at Diabetes in Kidney Transplant Recipients Receiving Immunosuppressive Regimen With or Without Steroids | Phase 4 | Completed | 1166 | Seoul | 2011-01-22 – 2013-05-22 |
+| [NCT01363752](https://clinicaltrials.gov/study/NCT01363752) | A Study Looking at Kidney Function in Kidney Transplant Recipients Who Are Taking Anti-rejection Medication Including Tacrolimus and With or Without S… | Phase 4 | Completed | 853 | 5245 · 5243 · 5242 외 2곳 | 2011-03-08 – 2013-09-18 |
+| [NCT01159080](https://clinicaltrials.gov/study/NCT01159080) | Treatment of the optImuM Dose of calcineUrin Inhibitor and Mycophenolate Sodium in Kidney Recipients | Phase 4 | Completed | 350 | Asan Medical Center | 2010-04-01 – 2016-11-30 |
+| [NCT05193565](https://clinicaltrials.gov/study/NCT05193565) | Study to Compare the Efficacy and Safety After Conversion to RaparoBell® or My-Rept® in Kidney Transplant Patients | Phase 4 | Active Not Recruiting | 206 | Samsung Medical Center, Sungkyunkwan University School of Medicine, 81 Irwon-ro, Gangnam-gu, Seoul 06351, South Korea | 2021-11-19 – 2026-11 |
+| [NCT00529269](https://clinicaltrials.gov/study/NCT00529269) | Measurement of Patient Reported Outcomes in Korean Renal Transplant Patients With and Without Gastrointestinal (GI) Symptoms | Phase 4 | Completed | 200 | Novartis Investigative Site | 2006-12 |
+| [NCT00537862](https://clinicaltrials.gov/study/NCT00537862) | Efficacy and Safety of Enteric-coated Mycophenolate Sodium (EC-MPS) in a Cyclosporine Microemulsion Based Regimen in de Novo Living Donor Kidney Trans… | Phase 4 | Completed | 200 | Novartis Investigative Site | 2006-05 |
+| [NCT02075242](https://clinicaltrials.gov/study/NCT02075242) | TO Compare the Triple Drug Therapy and Dual Therapy . | Phase 4 | Unknown | 170 | Asan Medical Center | 2014-01 – 2016-01 |
+| [NCT03794492](https://clinicaltrials.gov/study/NCT03794492) | Impact of Lymphocyte Anti-metabolite Immunosuppressions on Donor-Specific Anti-HLA Antibody and Kidney Graft Outcome | Phase 4 | Completed | 169 | Ajou University Hospital | 2018-03-31 – 2023-04-27 |
+| [NCT04700709](https://clinicaltrials.gov/study/NCT04700709) | Efficacy and Safety of Sirolimus Plus CNI Compared With MMF Plus CNI in ABO-i Kidney Transplant Recipients. | Phase 4 | Unknown | 158 | Severance Hospital | 2021-01 – 2025-01 |
+| [NCT06044493](https://clinicaltrials.gov/study/NCT06044493) | MYREPTIC-N® or MY-REPT® in Stable Patients After Kidney Transplant Recipients | Phase 4 | Completed | 158 | Seoul National University Hospital | 2023-11-14 – 2025-10-29 |
+| [NCT01842269](https://clinicaltrials.gov/study/NCT01842269) | Evaluate the Efficacy and Safety of My-Rept® Tablet vs. My-Rept® Capsule in Combination With Tacrolimus in Kidney Transplant Patients | Phase 4 | Completed | 156 | Maryknoll Medical Center · Kyungpook National University Hospital · Yeungnam University Medical Center 외 8곳 | 2013-01 – 2015-04 |
+| [NCT04471441](https://clinicaltrials.gov/study/NCT04471441) | Efficacy and Safety of Everolimus Versus Mycophenolate Mofetil in Liver Transplant Recipients. | Phase 4 | Completed | 150 | Severance Hospital | 2020-06-30 – 2024-07-24 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 33건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-mycophenolate_mofetil-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 원문은 아래 허가증 링크에서만 확인할 수 있습니다. 총 6건 중 주요 5건을 나열합니다.
@@ -165,6 +190,7 @@ HIV는 활성화된 T세포 안에서 증식하므로, 면역 과활성화와 T�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

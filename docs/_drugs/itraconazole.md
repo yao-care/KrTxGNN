@@ -82,6 +82,31 @@ TxGNN 모델은 **폐포자충증(Pneumocystosis)**에 효과가 있을 수 있�
 | [2233233](https://pubmed.ncbi.nlm.nih.gov/2233233/) | 1990 | Case series | Medicine | AIDS에서의 파종성 히스토플라스마증 임상 소견, 진단 및 치료 |
 | [36891307](https://pubmed.ncbi.nlm.nih.gov/36891307/) | 2023 | Case report | Frontiers in Immunology | STAT1 변이 소아의 *T. marneffei*와 *P. jirovecii* 동시 감염 |
 
+<!-- review:begin kr-lt-20261225-itraconazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Itraconazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00336531](https://clinicaltrials.gov/study/NCT00336531) | Efficacy of Prophylactic Itraconazole in High-Dose Chemotherapy and Autologous Hematopoietic Stem Cell Transplantation | Phase 4 | Completed | 100 | Samsung Medical Center | 2006-04 – 2008-10 |
+| [NCT01282879](https://clinicaltrials.gov/study/NCT01282879) | Evaluation of Antifungal Prophylaxis on Graft-versus-host Disease (GVHD) Patients | Phase 4 | Terminated | 36 | Inje University Pusan Paik Hospital · Gachon University Gil Hospital · Inha University Hospital 외 6곳 | 2009-12 – 2010-12 |
+| [NCT05579366](https://clinicaltrials.gov/study/NCT05579366) | Rinatabart Sesutecan (Rina-S, PRO1184, GEN1184) for Advanced Solid Tumors (GCT1184-01/ PRO1184-001) | Phase 1/2 | Recruiting | 952 | Korea Institute of Radiological and Medical Sciences · Korea University Anam Hospital | 2022-12-07 – 2029-03 |
+| [NCT05384626](https://clinicaltrials.gov/study/NCT05384626) | A Study of Neladalkib (NVL-655) in Patients With Advanced NSCLC and Other Solid Tumors Harboring ALK Rearrangement or Activating ALK Mutation (ALKOVE-… | Phase 1/2 | Recruiting | 840 | National Cancer Center · Seoul National University Hospital · Severance Hospital Yonsei University Health System 외 1곳 | 2022-06-09 – 2028-01 |
+| [NCT05150691](https://clinicaltrials.gov/study/NCT05150691) | A Phase 1/2a Study of DB-1303/BNT323 in Advanced/Metastatic Solid Tumors | Phase 1/2 | Recruiting | 796 | Seoul National University Bundang Hospital · Samsung Medical Center · National Cancer Center 외 2곳 | 2022-01-31 – 2027-10 |
+| [NCT01344681](https://clinicaltrials.gov/study/NCT01344681) | Micafungin Versus Intravenous Itraconazole as Empirical Antifungal Therapy for Febrile Neutropenic Patients With Hematological Diseases | Phase 2 | Completed | 153 | Dong-A Medical Center · Severance Hospital · Korea University Guro Hospital 외 4곳 | 2011-06 – 2014-03 |
+| [NCT00585195](https://clinicaltrials.gov/study/NCT00585195) | A Study Of Oral PF-02341066, A C-Met/Hepatocyte Growth Factor Tyrosine Kinase Inhibitor, In Patients With Advanced Cancer | Phase 1 | Completed | 596 | Seoul National University Hospital | 2006-04-19 – 2022-01-19 |
+| [NCT06400472](https://clinicaltrials.gov/study/NCT06400472) | A Study of Sofe-M in Participants With Selected Advanced Solid Tumors | Phase 1 | Recruiting | 575 | National Cancer Center | 2024-05-20 – 2029-06 |
+| [NCT03460977](https://clinicaltrials.gov/study/NCT03460977) | A Study of Mevrometostat for Treatment of Relapsed/Refractory SCLC, Castration Resistant Prostate Cancer, and Follicular Lymphoma | Phase 1 | Recruiting | 453 | Seoul National University Bundang Hospital · Seoul National University Hospital · Severance Hospital, Yonsei University Health System 외 2곳 | 2018-04-17 – 2029-07-07 |
+| [NCT06084481](https://clinicaltrials.gov/study/NCT06084481) | Study to Assess Adverse Events and Change in Disease Activity in Adult Participants With Select Advanced Solid Tumor Indications Receiving Intravenous… | Phase 1 | Recruiting | 325 | Inje University Haeundae Paik Hospital /ID# 260118 · Gyeongsang National University Hospital /ID# 260408 · Chungbuk National University Hospital /ID# 256698 외 3곳 | 2023-11-09 – 2027-09 |
+| [NCT03383692](https://clinicaltrials.gov/study/NCT03383692) | Study of DS-8201a for Participants With Advanced Solid Malignant Tumors | Phase 1 | Completed | 40 | Seoul National University Hospital · Samsung Medical Center | 2018-01-12 – 2023-09-11 |
+| [NCT02157883](https://clinicaltrials.gov/study/NCT02157883) | Study to Assess the Effect of Itraconazole (a CYP3A4 Inhibitor) on the Pharmacokinetics of AZD9291, in Patients With EGFR Positive Non-small Cell Lung… | Phase 1 | Completed | 39 | Research Site | 2014-11-06 – 2023-05-17 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 17건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-itraconazole-1 -->
+
 ## 한국 시판 정보
 
 허가증에는 적응증 원문이 아닌 허가사항 PDF 링크만 수록되어 있어 적응증 요약은 제공할 수 없습니다. 주요 허가 5건은 다음과 같습니다.
@@ -168,6 +193,7 @@ TxGNN 모델은 **폐포자충증(Pneumocystosis)**에 효과가 있을 수 있�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
 | 2026-11-24 | 단일·복합 표기: “전체 20건 모두 유효한 단일제 허가이며, 이 중 일부는 수출용입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

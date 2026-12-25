@@ -61,6 +61,24 @@ TxGNN 모델은 **선천성 어린선증 홍피증(Congenital Ichthyosiform Eryt
 
 기존 허가 적응증(건조한 눈, 콘택트렌즈 착용)은 윤활 작용에 관한 것이어서 피부과적 효능을 입증하지 않습니다. 또한 povidone(PVP)은 povidone-iodine과 다른 물질이므로 혼동해서는 안 됩니다.
 
+<!-- review:begin kr-lt-20261225-povidone-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Povidone을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02245334](https://clinicaltrials.gov/study/NCT02245334) | A Prospective Trial of Povidone-iodine Suppository Before Transrectal Ultrasound Guided Prostate Biopsy | Phase 4 | Unknown | 1578 | Department of Urology, Seoul National University Bundang Hospital | 2014-10 – 2015-12 |
+| [NCT01495117](https://clinicaltrials.gov/study/NCT01495117) | Study of Chlorhexidine Gluconate as a Preoperative Antisepsis | Phase 3 | Completed | 534 | National Cancer Center, Republic of Korea | 2011-10 – 2014-10 |
+| [NCT00845819](https://clinicaltrials.gov/study/NCT00845819) | Study of Epidermal Growth Factor on Oral Mucositis Induced by Intensive Chemotherapy for Hematologic Malignancies | Phase 2 | Completed | 138 | Seoul National University Hospital | 2009-02 – 2014-10 |
+| [NCT07470242](https://clinicaltrials.gov/study/NCT07470242) | Povidone-Iodine Nasal Irrigation After Surgery for Chronic Rhinosinusitis | N/A | Completed | 48 | Pusan National University Hospital | 2021-10-13 – 2023-08-07 |
+| [NCT02863263](https://clinicaltrials.gov/study/NCT02863263) | Efficacy and Safety of MedifoamⓇ and BetafoamⓇ in Pressure Ulcer | N/A | Terminated | 5 | Seoul National University Hospital | 2016-07-29 – 2017-07-26 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-povidone-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -131,6 +149,7 @@ TxGNN 모델은 **선천성 어린선증 홍피증(Congenital Ichthyosiform Eryt
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 8건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

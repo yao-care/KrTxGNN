@@ -71,6 +71,23 @@ ChEMBL(EMBL-EBI)에 등록된 Anagliptin의 작용 기전(비공식 번역): “
 | 7 | 압력 유발 국소 지방위축증 | 0.9908 | 확립된 연관성 없음 |
 | 8 | 특발성 국소 지방이영양증 | 0.9902 | 약한 간접 가설 |
 
+<!-- review:begin kr-lt-20261225-anagliptin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Anagliptin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07442006](https://clinicaltrials.gov/study/NCT07442006) | Glycemic Variability of Combination Therapies in T2DM | Phase 4 | Recruiting | 178 | The Catholic University of Korea, Bucheon St. Mary's Hospital, Principal Investigator | 2025-10-29 – 2027-03-31 |
+| [NCT04810507](https://clinicaltrials.gov/study/NCT04810507) | MAGE of Anagliptin Compared With Sitagliptin With Type 2 Diabetes Mellitus | Phase 4 | Completed | 89 | Kangdong Sacred Heart Hospital | 2018-11-09 – 2021-01-05 |
+| [NCT01529541](https://clinicaltrials.gov/study/NCT01529541) | Efficacy and Safety of CWP-0403 Compared to Sitagliptin in Patients With Type 2 Diabetes Mellitus Insufficiently Controlled With Metformin Alone | Phase 3 | Completed | 200 | Kangbuk Samsung Hospital | 2011-05 – 2013-10 |
+| [NCT01529528](https://clinicaltrials.gov/study/NCT01529528) | A Study to Efficacy and Safety of CWP-0403 in Type 2 Diabetes Mellitus Patients | Phase 3 | Completed | 117 | Kangbuk Samsung Hospital | 2011-05 – 2012-11 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-anagliptin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -142,6 +159,7 @@ ChEMBL(EMBL-EBI)에 등록된 Anagliptin의 작용 기전(비공식 번역): “
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL1929396 (anagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1929396) |
 | 2026-12-01 | 허가 정보: “4건 모두 제이더블유중외제약(주)의 유효한 허가입니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 (2026-12-01 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -60,6 +60,29 @@ Perampanel은 AMPA 수용체를 길항하는 항경련제 계열의 약물입니
 
 이 질환을 직접 다룬 임상시험이나 문헌이 확인되지 않았으므로, 근거 수준은 모델 예측만 있는 L5로 판정했습니다.
 
+<!-- review:begin kr-lt-20261225-perampanel-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Perampanel을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05533814](https://clinicaltrials.gov/study/NCT05533814) | A Study to Evaluate the Efficacy and Safety of Perampanel Monotherapy in Untreated Participants With Focal Onset Seizures With or Without Focal to Bil… | Phase 4 | Completed | 125 | Eisai Site #9 · Eisai Site #4 · Eisai Site #8 외 7곳 | 2022-10-19 – 2025-01-23 |
+| [NCT02726074](https://clinicaltrials.gov/study/NCT02726074) | Trial Evaluating the Efficacy and Safety of Perampanel Added to Monotherapy in Participants With Partial Onset Seizures With or Without Secondary Gene… | Phase 4 | Completed | 106 | Busan · Daegu · Daejeon 외 3곳 | 2016-05-03 – 2018-04-26 |
+| [NCT02900755](https://clinicaltrials.gov/study/NCT02900755) | Effects of Perampanel on Cognition and Electroencephalography in Patients With Epilepsy | Phase 4 | Completed | 30 | Seoul National University Hospital | 2016-12 – 2020-11-20 |
+| [NCT00735397](https://clinicaltrials.gov/study/NCT00735397) | Evaluation of the Efficacy and Safety of E2007 (Perampanel) Given as Adjunctive Therapy in Subjects With Refractory Partial Seizures | Phase 3 | Completed | 1218 | Busan · Daegu · Pusan 외 1곳 | 2008-10 – 2014-09 |
+| [NCT01618695](https://clinicaltrials.gov/study/NCT01618695) | A Study With an Open-label Extension Phase to Evaluate the Efficacy and Safety of Perampanel (E2007) Administered as an Adjunctive Therapy in Subjects… | Phase 3 | Completed | 940 | Facility #1 · Facility #2 · Facility #3 외 5곳 | 2012-05-15 – 2020-05-28 |
+| [NCT00700310](https://clinicaltrials.gov/study/NCT00700310) | Evaluating Efficacy and Safety of E2007 (Perampanel) Given as Adjunctive Therapy in Subjects With Refractory Partial Seizures | Phase 3 | Completed | 712 | Busan · Daegu · Seoul | 2008-08 – 2010-01 |
+| [NCT02849626](https://clinicaltrials.gov/study/NCT02849626) | Perampanel as Adjunctive Therapy in Pediatrics With Partial Onset Seizures or Primary Generalized Tonic Clonic Seizures | Phase 3 | Completed | 180 | Facility #1 · Facility #2 · Facility #3 | 2016-11-16 – 2021-12-06 |
+| [NCT02834793](https://clinicaltrials.gov/study/NCT02834793) | Study of Perampanel as Adjunctive Treatment for Inadequately Controlled Seizures Associated With Lennox-Gastaut Syndrome | Phase 3 | Terminated | 101 | Kyungpook National University Chilgok hospital · Severance Hospital Yonsei University Health System - PPDS · Samsung Medical Center - PPDS 외 1곳 | 2016-12-13 – 2021-07-19 |
+| [NCT01161524](https://clinicaltrials.gov/study/NCT01161524) | A Study With an Open-label Extension Phase to Evaluate the Effect of Perampanel (E2007) on Cognition, Growth, Safety, Tolerability, and Pharmacokineti… | Phase 2 | Completed | 133 | Daegu · Seoul | 2010-09 – 2014-11 |
+| [NCT02020486](https://clinicaltrials.gov/study/NCT02020486) | A Multiple Dose Pharmacokinetic Study of Perampanel in Korean Healthy Subjects | Phase 1 | Completed | 20 | Inje University Busan Paik Hospital | 2013-12 – 2014-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 10건이 확인되었고 그중 10건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-perampanel-1 -->
+
 ## 한국 시판 정보
 
 한국의 Perampanel 허가 건수와 상태는 빠른 개요와 아래 표에 있습니다. 아래는 주요 5건입니다. 허가 적응증 텍스트는 허가 문서 링크로만 기록되어 있어 요약하지 못했습니다.
@@ -139,6 +162,7 @@ Perampanel은 AMPA 수용체를 길항하는 항경련제 계열의 약물입니
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Fycompa (perampanel) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71cf3309-e182-473c-8b0b-280cabd0e122) |
 | 2026-11-24 | 단일·복합 표기: “한국에는 단일 성분 Perampanel 허가가 총 19건 있으며, 모두 …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

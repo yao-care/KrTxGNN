@@ -86,6 +86,25 @@ ADHD 약물치료(자극제, atomoxetine 등)는 같은 카테콜아민 경로�
 | [37405312](https://pubmed.ncbi.nlm.nih.gov/37405312/) | 2023 | 리뷰 | Health Psychol Res | 우울증, ADHD, 금연에서의 bupropion 효과와 기전 |
 | [26601963](https://pubmed.ncbi.nlm.nih.gov/26601963/) | 2016 | 리뷰 | Curr Pharm Des | ADHD 약물(자극제, atomoxetine, bupropion 등)의 효과와 부작용 |
 
+<!-- review:begin kr-lt-20261225-bupropion_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Bupropion Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00926835](https://clinicaltrials.gov/study/NCT00926835) | Effect of Antidepressants on the Treatment for Korean Major Depressive Disorder Patients | Phase 4 | Terminated | 692 | Clinical research center for depression | 2009-05 – 2015-07 |
+| [NCT01541475](https://clinicaltrials.gov/study/NCT01541475) | Neuroimaging Study of Bupropion Treatment in Patients With Major Depressive Disorder | Phase 4 | Completed | 60 | Seoul National University Hospital, Biomedical Research Institute | 2009-03 – 2011-01 |
+| [NCT01477931](https://clinicaltrials.gov/study/NCT01477931) | Interventional Study of Wellbutrin XL in Major Depressive Disorder With Atypical Features | Phase 4 | Completed | 50 | Korea University Ansan Hospital · Bucheon St.Mary's Hospital · The Catholic University of Korea, St.Vincent Hospital 외 3곳 | 2010-11 – 2011-09 |
+| [NCT00846339](https://clinicaltrials.gov/study/NCT00846339) | PET Imaging Study on Occupancy of Dopamine D2 Receptors and Genotypes After Bupropion Administration | Phase 4 | Completed | 12 | Seoul National University Hospital | 2008-11 – 2009-06 |
+| [NCT05646862](https://clinicaltrials.gov/study/NCT05646862) | A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, H… | Phase 3 | Recruiting | 420 | Kyungpook National University Chilgok Hospital · National Cancer Center · CHA Bundang Medical Center 외 9곳 | 2023-06-07 – 2029-03-30 |
+| [NCT03581630](https://clinicaltrials.gov/study/NCT03581630) | Effects of Mediterranean Diet and Naltrexone/Bupropion Treatment in Obese Breast Cancer Patients | N/A | Completed | 72 | GangnamSeverance Hospital | 2017-07-29 – 2018-07-22 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-bupropion_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -160,6 +179,7 @@ ADHD 약물치료(자극제, atomoxetine 등)는 같은 카테콜아민 경로�
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, Radha Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=161637d2-bc9d-4a2b-ad1f-6cc39ffd69ce) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 11건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

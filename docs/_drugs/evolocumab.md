@@ -62,6 +62,31 @@ TxGNN 모델은 **혈우병 여성 보인자의 증상형(symptomatic form of he
 
 참고로 상위 10개 예측 중에서는 가족성 아포단백 C-II 결핍증(점수 0.9950)이 지질 대사 질환이라 상대적으로 연관성이 높습니다. 그러나 Evolocumab은 주로 LDL-C를 낮추고 중성지방에는 제한적 효과만 있어, 리포단백 리파아제 보조인자 결함을 해결하지 못합니다. 이 예측도 이론적 수준에 머뭅니다.
 
+<!-- review:begin kr-lt-20261225-evolocumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Evolocumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05661552](https://clinicaltrials.gov/study/NCT05661552) | Effect of Early Initiation of Evolocumab on Lipid Profiles Changes in Patients With ACS Undergoing PCI | Phase 4 | Completed | 108 | Yongcheol Kim | 2022-12-01 – 2025-02-05 |
+| [NCT04719221](https://clinicaltrials.gov/study/NCT04719221) | Impact of Evolocumab as an Additional Lipid-lowering Therapy to Changes in Lipid Core Burden Index of Non-culprit Vulnerable Plaque in Patients Who Un… | Phase 4 | Unknown | 60 | Korea University Anam Hospital | 2021-03-01 – 2024-12 |
+| [NCT01764633](https://clinicaltrials.gov/study/NCT01764633) | Further Cardiovascular Outcomes Research With PCSK9 Inhibition in Subjects With Elevated Risk | Phase 3 | Completed | 27564 | Research Site | 2013-02-08 – 2016-11-11 |
+| [NCT03872401](https://clinicaltrials.gov/study/NCT03872401) | Effect of Evolocumab in Patients at High Cardiovascular Risk Without Prior Myocardial Infarction or Stroke | Phase 3 | Completed | 12301 | Inje University Busan Paik Hospital · Dong-A University Hospital · Chungbuk National University Hospital 외 16곳 | 2019-06-11 – 2025-07-25 |
+| [NCT01854918](https://clinicaltrials.gov/study/NCT01854918) | Open-label Extension Study of Evolocumab (AMG 145) in Adults With Hyperlipidemia and Mixed Dyslipidemia | Phase 3 | Completed | 3681 | Research Site | 2013-04-23 – 2018-05-31 |
+| [NCT01763866](https://clinicaltrials.gov/study/NCT01763866) | LDL-C Assessment With PCSK9 Monoclonal Antibody Inhibition Combined With Statin Therapy-2 | Phase 3 | Completed | 2067 | Research Site | 2013-01-15 – 2013-12-04 |
+| [NCT02662569](https://clinicaltrials.gov/study/NCT02662569) | Safety and Efficacy of Evolocumab in Combination With Statin Therapy in Adults With Diabetes and Hyperlipidemia or Mixed Dyslipidemia | Phase 3 | Completed | 986 | Research Site | 2016-04-14 – 2017-12-06 |
+| [NCT01813422](https://clinicaltrials.gov/study/NCT01813422) | GLobal Assessment of Plaque reGression With a PCSK9 antibOdy as Measured by intraVascular Ultrasound | Phase 3 | Completed | 970 | Research Site | 2013-04-18 – 2016-07-29 |
+| [NCT02304484](https://clinicaltrials.gov/study/NCT02304484) | Open-label Extension (OLE) Study to Assess Safety and Efficacy of Evolocumab | Phase 3 | Completed | 770 | Research Site | 2014-11-24 – 2018-03-09 |
+| [NCT01763827](https://clinicaltrials.gov/study/NCT01763827) | Monoclonal Antibody Against PCSK9 to Reduce Elevated LDL-C in Subjects Currently Not Receiving Drug Therapy for Easing Lipid Levels-2 | Phase 3 | Completed | 615 | Research Site | 2013-01-21 – 2013-10-29 |
+| [NCT06081803](https://clinicaltrials.gov/study/NCT06081803) | Evolocumab in STEMI | Phase 3 | Active Not Recruiting | 166 | Sejong General Hospital | 2020-12-05 – 2025-12-31 |
+| [NCT03337698](https://clinicaltrials.gov/study/NCT03337698) | A Study Of Multiple Immunotherapy-Based Treatment Combinations In Participants With Metastatic Non-Small Cell Lung Cancer (Morpheus- Non-Small Cell Lu… | Phase 1/2 | Terminated | 314 | Seoul National University Hospital · Severance Hospital, Yonsei University Health System · Korea University Guro Hospital 외 1곳 | 2017-12-27 – 2025-11-25 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 12건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-evolocumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -127,6 +152,7 @@ TxGNN 모델은 **혈우병 여성 보인자의 증상형(symptomatic form of he
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Repatha (evolocumab) prescribing information, Amgen USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e) |
 | 2026-11-24 | 단일·복합 표기: “두 제품 모두 암젠코리아유한회사가 허가받은 단일제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

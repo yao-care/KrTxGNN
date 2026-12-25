@@ -76,6 +76,29 @@ Omeprazole은 위산 분비를 억제하는 양성자펌프 억제제 계열 약
 | [9306611](https://pubmed.ncbi.nlm.nih.gov/9306611/) | 1997 | Case report | Surg Today | 십이지장 크론병으로 지속적인 위출구 폐쇄가 생겨 수술로 치료한 사례 |
 | [8165479](https://pubmed.ncbi.nlm.nih.gov/8165479/) | 1994 | Case report | Surg Endosc | 위장문합술 후 거대 변연 궤양 사례. 폐쇄 등의 합병증이 보고됨 |
 
+<!-- review:begin kr-lt-20261225-omeprazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Omeprazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00141102](https://clinicaltrials.gov/study/NCT00141102) | Study Of Celecoxib Or Diclofenac And Omeprazole For Gastrointestinal (GI) Safety In High GI Risk Patients With Arthritis | Phase 4 | Completed | 4484 | Pfizer Investigational Site | 2005-10 – 2009-05 |
+| [NCT00272467](https://clinicaltrials.gov/study/NCT00272467) | Healing Effects of Rebamipide and Omeprazole in Helicobacter Pylori-positive Gastric Ulcer After Eradication Therapy | Phase 4 | Completed | 132 | Korea University Ansan Hospital · Severance Hospital, Seoul National University | 2005-07 – 2008-04 |
+| [NCT00838682](https://clinicaltrials.gov/study/NCT00838682) | Effect of High-dose Oral Rabeprazole on Recurrent Bleeding After the Endoscopic Treatment of Bleeding Peptic Ulcers | Phase 4 | Terminated | 106 | Bucheon St. Mary's Hospital · Uijeongbu St.Mary's Hospital | 2006-04 – 2009-03 |
+| [NCT02407119](https://clinicaltrials.gov/study/NCT02407119) | Effects of H. Pylori Eradication on the Gastric Preneoplastic Lesion and Neoplasm After ESD | Phase 3 | Active Not Recruiting | 470 | National Cancer Center, Korea | 2003-06 – 2030-06 |
+| [NCT05646862](https://clinicaltrials.gov/study/NCT05646862) | A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, H… | Phase 3 | Recruiting | 420 | Kyungpook National University Chilgok Hospital · National Cancer Center · CHA Bundang Medical Center 외 9곳 | 2023-06-07 – 2029-03-30 |
+| [NCT00964106](https://clinicaltrials.gov/study/NCT00964106) | Validation Study of Multiple Probe Compounds for Drug Interaction Evaluation | Phase 1 | Completed | 87 | GSK Investigational Site | 2009-08-26 – 2011-08-29 |
+| [NCT05487235](https://clinicaltrials.gov/study/NCT05487235) | A Study to Evaluate the Safety, Pharmacokinetics, and Activity of GDC-1971 in Combination With Atezolizumab in Participants With Locally Advanced or M… | Phase 1 | Completed | 57 | Chungbuk National University Hospital · National Cancer Center · Seoul National University Hospital 외 2곳 | 2022-08-17 – 2025-06-23 |
+| [NCT03211143](https://clinicaltrials.gov/study/NCT03211143) | A Study to Compare PK, PD and Safety of CKD-381 in Healthy Subjects | Phase 1 | Completed | 41 | Severance Hospital | 2017-06-20 – 2017-08-28 |
+| [NCT02299687](https://clinicaltrials.gov/study/NCT02299687) | Influence of CYP2C19 Polymorphism on PK/PD of Omeprazole | Phase 1 | Completed | 24 | Seoul National University Hospital | 2014-09 |
+| [NCT01636557](https://clinicaltrials.gov/study/NCT01636557) | A Study to Evaluate the Effect of a Single Dose of CNTO 136 (Sirukumab) on CYP450 Enzyme Activities After Subcutaneous Administration in Patients With… | Phase 1 | Completed | 12 | Seoul | 2012-10-11 – 2013-10-19 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 10건이 확인되었고 그중 10건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-omeprazole-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -154,6 +177,7 @@ Omeprazole은 위산 분비를 억제하는 양성자펌프 억제제 계열 약
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Prilosec (omeprazole magnesium) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179) |
 | 2026-11-25 | 허가 정보: “허가 10건의 목록이며 위에는 주요 5건만 제시했습니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 11건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

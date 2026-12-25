@@ -80,6 +80,25 @@ TxGNN 모델은 **여드름(acne)**에 효과가 있을 수 있다고 예측하�
 
 위 문헌은 대부분 간접 근거이며, 여드름에 대한 Ketoconazole의 효능을 직접 입증한 무작위 대조시험은 없습니다. 이 밖에 다낭성 난소 증후군, 영아 피부 발진 등을 다룬 문헌이 포함되어 있으나 관련성이 낮아 생략했습니다.
 
+<!-- review:begin kr-lt-20261225-ketoconazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ketoconazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00862654](https://clinicaltrials.gov/study/NCT00862654) | Clobetasol Propionate 0.05% Shampoo in Association With Antifungal Shampoo in Scalp Seborrheic Dermatitis | Phase 3 | Completed | 326 | Galderma Investigational Center | 2009-03 – 2010-02 |
+| [NCT00964106](https://clinicaltrials.gov/study/NCT00964106) | Validation Study of Multiple Probe Compounds for Drug Interaction Evaluation | Phase 1 | Completed | 87 | GSK Investigational Site | 2009-08-26 – 2011-08-29 |
+| [NCT01154764](https://clinicaltrials.gov/study/NCT01154764) | Trial for Studying Pharmacokinetic Effects of Ketoconazole on CG100649 | Phase 1 | Completed | 28 | Asan Medical Center | 2009-10 – 2010-12 |
+| [NCT01330563](https://clinicaltrials.gov/study/NCT01330563) | Drug-drug Interaction Study (CKD-501, Ketoconazole) | Phase 1 | Completed | 24 | Severance Hospital | 2011-03 – 2011-06 |
+| [NCT01426906](https://clinicaltrials.gov/study/NCT01426906) | Pharmacokinetic Drug Interaction Study in Healthy Male Subjects | Phase 1 | Completed | 24 | Asan Medical Center | 2011-01 – 2011-03 |
+| [NCT01760642](https://clinicaltrials.gov/study/NCT01760642) | Identification and Evaluation of Endogenous Markers for the Assessment of CYP3A Activity | Phase 1 | Completed | 16 | Seoul National Universtiy Hospital | 2012-12 – 2013-09 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 6건이 확인되었고 그중 6건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ketoconazole-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -166,6 +185,7 @@ TxGNN 모델은 **여드름(acne)**에 효과가 있을 수 있다고 예측하�
 | 2026-11-24 | 단일·복합 표기: “국내 허가 제품은 주로 외용제(크림, 액)이며 모두 단일 성분제입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “이 외에도 수출용 정제·크림·액제 등 다수의 허가가 있으며, 총 20건이 유효합니…” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

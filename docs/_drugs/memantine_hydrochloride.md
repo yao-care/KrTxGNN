@@ -72,6 +72,27 @@ Memantine Hydrochloride는 NMDA 수용체를 차단하는 계열의 약물입니
 | [33500723](https://pubmed.ncbi.nlm.nih.gov/33500723/) | 2021 | 전임상/기전 연구 | Theranostics | 글루타메이트/NMDA 수용체 축이 인슐린 감수성과 지질 대사를 조절함. 폐고혈압은 배경 설명으로만 언급되며 직접 검증되지 않음 |
 | [41739394](https://pubmed.ncbi.nlm.nih.gov/41739394/) | 2026 | 1상 약동학/안전성 | Clinical Drug Investigation | memantine의 질산염 유도체 MN-08(폐동맥고혈압 대상 개발 중)을 건강한 중국인 지원자에게 투여한 약동학·안전성 연구. memantine 자체의 근거는 아님 |
 
+<!-- review:begin kr-lt-20261225-memantine_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Memantine Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01025466](https://clinicaltrials.gov/study/NCT01025466) | Exelon Patch and Combination With Memantine Comparative Trial | Phase 4 | Completed | 206 | Soonchunhyang University Hospital · The Catholic University of Korea Hospital · Donga University Hospital 외 23곳 | 2008-12 – 2010-04 |
+| [NCT01849042](https://clinicaltrials.gov/study/NCT01849042) | Effect of Memantine Oral Pump on Language in Patients With Probable Alzheimer's Disease | Phase 4 | Unknown | 188 | Konkuk university medical center | 2013-01 – 2015-08 |
+| [NCT01592786](https://clinicaltrials.gov/study/NCT01592786) | An Open-Label Safety Study of Memantine in Pediatric Patients With Autism, Asperger's Disorder, or Pervasive Developmental Disorder Not Otherwise Spec… | Phase 2 | Completed | 906 | Forest Investigative Site 704 · Forest Investigative Site 702 · Forest Investigative Site 703 외 1곳 | 2012-06 – 2013-08 |
+| [NCT01592773](https://clinicaltrials.gov/study/NCT01592773) | Safety Study of Memantine in Pediatric Patients With Autism, Asperger's Disorder or Pervasive Developmental Disorder Not Otherwise Specified (PDD-NOS) | Phase 2 | Terminated | 747 | Forest Investigative Site 704 · Forest Investigative Site 702 · Forest Investigative Site 703 외 1곳 | 2012-10 – 2014-03 |
+| [NCT01677754](https://clinicaltrials.gov/study/NCT01677754) | A Study of RO4602522 in Participants With Moderate Severity Alzheimer Disease on Background Alzheimer Disease Therapy | Phase 2 | Completed | 542 | Dong-A University Hospital · Seoul National University Bundang Hospital · Ajou University Hospital 외 6곳 | 2012-10-24 – 2015-06-12 |
+| [NCT01592747](https://clinicaltrials.gov/study/NCT01592747) | Withdrawal Study of Memantine in Pediatric Patients With Autism, Asperger's Disorder, or Pervasive Developmental Disorder Not Otherwise Specified Prev… | Phase 2 | Completed | 479 | Forest Investigative Site 704 · Forest Investigative Site 702 · Forest Investigative Site 703 외 1곳 | 2012-09 – 2013-10 |
+| [NCT03802162](https://clinicaltrials.gov/study/NCT03802162) | A Clinical Study to Evaluate the Pharmacokinetics, Safety and Tolerability of CKD-355 | Phase 1 | Completed | 60 | Korea University Anam Hospital | 2019-02-15 – 2019-08-31 |
+| [NCT03569579](https://clinicaltrials.gov/study/NCT03569579) | CKD-355 Drug-drug Interaction Study (CKD-355 DDI P1) | Phase 1 | Completed | 20 | Chonbuk National University Hospital | 2018-04-16 – 2018-06-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-memantine_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -138,6 +159,7 @@ Memantine Hydrochloride는 NMDA 수용체를 차단하는 계열의 약물입니
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

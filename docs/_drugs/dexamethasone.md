@@ -73,6 +73,31 @@ TxGNN 모델은 **점액성 탈모증(alopecia mucinosa)**에 효과가 있을 �
 
 현재 관련 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-dexamethasone-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Dexamethasone을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02532634](https://clinicaltrials.gov/study/NCT02532634) | Ramosetron, Aprepitant, and Dexamethasone Versus Palonosetron, Aprepitant, and Dexamethasone | Phase 4 | Completed | 292 | St. Vincent'S Hospital · Keimyung University Dongsan Medical Center · Chungnam National University Hospita 외 7곳 | 2015-08-19 – 2018-05-08 |
+| [NCT01612702](https://clinicaltrials.gov/study/NCT01612702) | Efficacy and Safety of Single, Low-dose Dexamethasone in Patients After Total Knee Arthroplasty | Phase 4 | Completed | 291 | Joint Reconstruction Center, Seoul National University Bundang Hospital | 2011-04 – 2012-01 |
+| [NCT01007500](https://clinicaltrials.gov/study/NCT01007500) | Effect of Dexamethasone Combined With Ondansetron on Postoperative Nausea and Vomiting in Patients With Patient-controlled Analgesia After Video-assis… | Phase 4 | Completed | 123 | Severance Hospital, Yonsei University College of Medicine | 2009-09 – 2010-09 |
+| [NCT03194594](https://clinicaltrials.gov/study/NCT03194594) | Dexamethasone and Ketamine on Change of Postoperative Mood | Phase 4 | Completed | 93 | WonwangUH | 2017-05-02 – 2017-06-12 |
+| [NCT07699744](https://clinicaltrials.gov/study/NCT07699744) | Intravenous Dexamethasone With Single-Shot Versus Continuous Brachial Plexus Block for Rebound Pain After Shoulder Surgery | Phase 4 | Recruiting | 92 | Seoul National University Hospital | 2026-08-25 – 2027-07-15 |
+| [NCT01903720](https://clinicaltrials.gov/study/NCT01903720) | A Safety and Efficacy Study of OZURDEX® in Macular Edema Associated With Branch Retinal Vein Occlusion | Phase 4 | Completed | 71 | Seoul | 2013-07-16 – 2015-03-30 |
+| [NCT04448496](https://clinicaltrials.gov/study/NCT04448496) | Prospective Trial of Dexamethasone implAnt for Treatment Naïve diabeTic Macular Edema | Phase 4 | Unknown | 49 | Dong-A University Hospital · Maryknoll Medical Center · Gyeongsang National University Changwon Hospital 외 4곳 | 2020-06-22 – 2021-12-31 |
+| [NCT02399657](https://clinicaltrials.gov/study/NCT02399657) | Effect of Dexamethasone Implant in Hard Exudate Complicated With Diabetic Macular Edema | Phase 4 | Unknown | 48 | Gyeongsang National University Hospital · Kosin University Gospel Hospital · Dong-A University hospital 외 5곳 | 2015-02 – 2016-12 |
+| [NCT03892434](https://clinicaltrials.gov/study/NCT03892434) | Bevacizumab Versus DEX Implant Followed by Bevacizumab in ME Secondary to BRVO | Phase 4 | Unknown | 40 | Yeungnam university hospital | 2019-03-18 – 2020-06-18 |
+| [NCT03995563](https://clinicaltrials.gov/study/NCT03995563) | The Effect of Epidural Steroid Use in Patients With Continous Epidural Block in PHN Patients. | Phase 4 | Unknown | 40 | Kangnam sacred heart hospital | 2019-05-15 – 2020-11-30 |
+| [NCT01660867](https://clinicaltrials.gov/study/NCT01660867) | Nebulized 3% Hypertonic Saline in the Treatment of Acute Bronchiolitis in the Emergency Department | Phase 4 | Withdrawn | 0 | Seoul National University Bundang Hospital | 2012-08 – 2014-12 |
+| [NCT00366834](https://clinicaltrials.gov/study/NCT00366834) | Intravenous And Oral Casopitant (GW679769) For The Prevention Of Chemotherapy Induced Nausea And Vomiting | Phase 3 | Completed | 1840 | GSK Investigational Site | 2006-07 – 2009-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 159건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-dexamethasone-1 -->
+
 ## 한국 시판 정보
 
 유효 허가와 취소된 허가가 함께 있습니다(허가 건수와 상태는 빠른 개요 참조). 아래는 허가 중 주요 5건입니다(각 허가의 상태는 아래 표 참조).
@@ -164,6 +189,7 @@ TxGNN 모델은 **점액성 탈모증(alopecia mucinosa)**에 효과가 있을 �
 | 2026-12-01 | 단일·복합 표기: “아래는 유효한 단일 성분 허가 중 주요 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-12-01 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “유효 허가는 17건, 취소 허가는 3건입니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 17건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

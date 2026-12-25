@@ -80,6 +80,31 @@ TxGNN 모델은 **유잉 육종(Ewing sarcoma)**에 효과가 있을 수 있다�
 | [27566104](https://pubmed.ncbi.nlm.nih.gov/27566104/) | 2016 | In vitro | Neoplasia | 미세환경 스트레스가 유잉 육종에서 Src 의존적 침습위족 활성화와 세포 이동을 유도 |
 | [31521948](https://pubmed.ncbi.nlm.nih.gov/31521948/) | 2019 | In vitro | Neoplasia | Tenascin C와 Src의 협력이 유잉 육종 침습위족 형성을 촉진 |
 
+<!-- review:begin kr-lt-20261225-dasatinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Dasatinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04877522](https://clinicaltrials.gov/study/NCT04877522) | Asciminib Roll-over Study | Phase 4 | Recruiting | 347 | Novartis Investigative Site | 2022-08-30 – 2030-08-30 |
+| [NCT01660906](https://clinicaltrials.gov/study/NCT01660906) | Phase IV, Open-label, Multicenter Study of Dasatinib in Chronic-Phase Chronic Myeloid Leukemia (CP-CML) Patients With Chronic, Low-grade Non-Hematolog… | Phase 4 | Completed | 39 | Local Institution | 2012-12 – 2015-10 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT00123474](https://clinicaltrials.gov/study/NCT00123474) | Chronic Myelogenous Leukemia (CML) - Follow on: Study of BMS-354825 in Subjects With CML | Phase 3 | Completed | 724 | Local Institution | 2005-07 – 2014-07 |
+| [NCT00123487](https://clinicaltrials.gov/study/NCT00123487) | Advanced Chronic Myelogenous Leukemia (CML) - Follow On: Study of BMS-354825 in Subjects With CML | Phase 3 | Completed | 638 | Local Institution | 2005-06 – 2013-06 |
+| [NCT00481247](https://clinicaltrials.gov/study/NCT00481247) | A Phase III Study of Dasatinib vs Imatinib in Patients With Newly Diagnosed Chronic Phase Chronic Myeloid Leukemia | Phase 3 | Completed | 547 | Local Institution | 2007-09 – 2015-12 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT00101660](https://clinicaltrials.gov/study/NCT00101660) | Study of BMS-354825 (Dasatinib) in Patients With Chronic Myeloid Leukemia Who Are Either Resistant or Intolerant to Imatinib | Phase 2 | Completed | 387 | Local Institution | 2005-02 – 2008-04 |
+| [NCT01593254](https://clinicaltrials.gov/study/NCT01593254) | Study of Dasatinib vs Imatinib in Patients With Chronic Myeloid Leukemia (CML) Who Did Not Have Favorable Response to Imatinib | Phase 2 | Completed | 262 | Local Institution - 0039 · Local Institution - 0050 · Local Institution - 0040 | 2012-09-12 – 2022-04-12 |
+| [NCT00982488](https://clinicaltrials.gov/study/NCT00982488) | Long-term Safety of Dasatinib in Patients With Chronic Myelogenous Leukemia or Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 2 | Completed | 238 | Local Institution | 2007-10 – 2014-12 |
+| [NCT00101647](https://clinicaltrials.gov/study/NCT00101647) | Study of Dasatinib (BMS-354825) in Patients With Accelerated Phase Chronic Myeloid Leukemia | Phase 2 | Completed | 197 | Local Institution | 2004-12 – 2008-03 |
+| [NCT00103844](https://clinicaltrials.gov/study/NCT00103844) | Dasatinib (BMS-354835) Versus Imatinib Mesylate in Subjects With Chronic Myeloid Leukemia | Phase 2 | Completed | 150 | Local Institution | 2005-02 – 2008-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 20건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-dasatinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -156,6 +181,7 @@ TxGNN 모델은 **유잉 육종(Ewing sarcoma)**에 효과가 있을 수 있다�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Sprycel (dasatinib) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4764f37b-c9e6-4ede-bcc2-8a03b7c521df) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 9건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

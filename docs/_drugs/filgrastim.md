@@ -66,6 +66,31 @@ Filgrastim은 G-CSF(과립구 집락자극인자) 유사체로, 호중구 계열
 
 참고로 10순위 예측 질환인 "혈소판형 출혈 질환"에는 7건의 시험이 연결되어 있습니다. 모두 조혈모세포이식 시험으로, Filgrastim은 줄기세포 동원이나 이식 후 호중구 회복에 보조적으로 쓰였을 가능성이 높고 시험의 평가 대상은 아닙니다. 따라서 혈소판 질환에 대한 직접 근거로 볼 수 없습니다.
 
+<!-- review:begin kr-lt-20261225-filgrastim-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Filgrastim을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01164475](https://clinicaltrials.gov/study/NCT01164475) | Evaluation of Approved Weight-Based Dose Compared to Fixed Dose of Plerixafor in Patients With Non-Hodgkin's Lymphoma (NHL) Weighing Less Than 70 Kilo… | Phase 4 | Completed | 61 | Samsung Medical Center · St. Mary's Hospital | 2010-10 – 2013-02 |
+| [NCT03036488](https://clinicaltrials.gov/study/NCT03036488) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therap… | Phase 3 | Completed | 1174 | Seoul National University Hospital ( Site 2101) · Severance Hospital Yonsei University Health System ( Site 2100) · Asan Medical Center ( Site 2102) 외 1곳 | 2017-03-07 – 2025-10-14 |
+| [NCT03197935](https://clinicaltrials.gov/study/NCT03197935) | A Study to Investigate Atezolizumab and Chemotherapy Compared With Placebo and Chemotherapy in the Neoadjuvant Setting in Participants With Early Stag… | Phase 3 | Completed | 333 | National Cancer Center · Seoul National University Hospital · Severance Hospital, Yonsei University Health System 외 1곳 | 2017-07-24 – 2022-09-28 |
+| [NCT03504410](https://clinicaltrials.gov/study/NCT03504410) | Efficacy/Safety of CPI-613 in Combination With HD Cyt. and Mito. vs HD Cyt. and Mito. in Older Patients With R/R AML | Phase 3 | Terminated | 200 | Seoul National University Hospital · Severance Hospital · Asan Medical Center 외 1곳 | 2018-11-12 – 2022-01-19 |
+| [NCT02442180](https://clinicaltrials.gov/study/NCT02442180) | Efficacy and Safety of G-CSF in Patients With Severe Alcoholic Hepatitis With Null or Partial Response to Steroid | Phase 3 | Terminated | 64 | Chuncheon Sacred Heart hospital | 2015-07 – 2022-07 |
+| [NCT03860844](https://clinicaltrials.gov/study/NCT03860844) | Isatuximab in Combination With Chemotherapy in Pediatric Patients With Relapsed/Refractory Acute Lymphoblastic Leukemia or Acute Myeloid Leukemia | Phase 2 | Terminated | 67 | Investigational Site Number :4100001 · Investigational Site Number :4100002 · Investigational Site Number :4100004 | 2019-08-06 – 2023-05-26 |
+| [NCT02014506](https://clinicaltrials.gov/study/NCT02014506) | Haploidentical Allogeneic Hematopoietic Stem Cell Transplantation in Children and Adolescents | Phase 1/2 | Unknown | 30 | Asan Medical Center | 2017-01 – 2018-12 |
+| [NCT02685111](https://clinicaltrials.gov/study/NCT02685111) | Intermittent G-CSF in Patients With Breast Cancer Receiving Adjuvant Docetaxel, Doxorubicin, and Cyclophosphamide (TAC) | Phase 2 | Terminated | 22 | Asan Medical Center | 2016-02 – 2017-12 |
+| [NCT01105273](https://clinicaltrials.gov/study/NCT01105273) | Human Leukocyte Antigen (HLA)-Haploidentical Hematopoietic Stem Cell Transplantation for Patients With Aplastic Anemia | Phase 1/2 | Completed | 12 | Asan Medical Center | 2009-07 – 2012-07 |
+| [NCT01509300](https://clinicaltrials.gov/study/NCT01509300) | HLA-haploidentical Hematopoietic Stem Cell Transplantation for Children and Adolescents With Acute Leukemia, Myelodysplastic Syndrome and Solid Tumors | Phase 1/2 | Unknown | 10 | Asan Medical Center | 2012-01 – 2014-03 |
+| [NCT01759732](https://clinicaltrials.gov/study/NCT01759732) | Haploidentical Stem Cell Transplantation for Children With Acquired Severe Aplastic Anemia | Phase 2 | Unknown | 10 | Asan Medical Center | 2012-09 – 2015-12 |
+| [NCT04584112](https://clinicaltrials.gov/study/NCT04584112) | A Study of the Safety, Efficacy, and Pharmacokinetics of Tiragolumab in Combination With Atezolizumab and Chemotherapy in Participants With Triple-Neg… | Phase 1 | Completed | 83 | Severance Hospital, Yonsei University Health System · Seoul National University Hospital · Asan Medical Center | 2020-09-28 – 2023-03-08 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 14건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-filgrastim-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -141,6 +166,7 @@ Filgrastim은 G-CSF(과립구 집락자극인자) 유사체로, 호중구 계열
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
 | 2026-11-24 | 단일·복합 표기: “8건 모두 단일 성분 제제로 유효합니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 8건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

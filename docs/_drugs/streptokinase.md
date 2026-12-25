@@ -69,6 +69,20 @@ ChEMBL(EMBL-EBI)에 등록된 Streptokinase의 작용 기전(비공식 번역): 
 | [7315724](https://pubmed.ncbi.nlm.nih.gov/7315724/) | 1981 | 코호트/관찰 연구 | American Heart Journal | 불안정 협심증 등 불안정 허혈 증후군 환자의 혈관조영에서 관상동맥 내 혈전 소견이 관찰됨 (변이형 협심증을 직접 다룬 연구는 아님) |
 | [2535772](https://pubmed.ncbi.nlm.nih.gov/2535772/) | 1989 | 진단 연구 | American Journal of Cardiology | 급성 심근경색의 항미오신 항체 영상 진단 연구이며, 일부 환자가 streptokinase 혈전용해 치료를 받음 (이 약의 효과를 평가한 연구는 아님) |
 
+<!-- review:begin kr-lt-20261225-streptokinase-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Streptokinase을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04252963](https://clinicaltrials.gov/study/NCT04252963) | Clinical Trial to Assess the Efficacy and Safety of MUCOLASE Tablet(Streptokinase • Streptodornase) | Phase 4 | Unknown | 346 | Konkuk University Medical Center | 2018-11-02 – 2021-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 1건이 확인되었고 그중 1건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-streptokinase-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 문구는 텍스트가 아닌 MFDS 문서 링크로만 제공되어, 아래 표에서는 링크 형태로 표시합니다. 제품명에 모두 "수출용"이 붙어 있어 국내 시판 여부는 별도 확인이 필요합니다.
@@ -141,6 +155,7 @@ ChEMBL(EMBL-EBI)에 등록된 Streptokinase의 작용 기전(비공식 번역): 
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 ChEMBL 데이터베이스 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 (2026-11-20 수정, 이전 판은 기록에 보존) | [ChEMBL CHEMBL2108147 (streptokinase): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108147) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 7건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

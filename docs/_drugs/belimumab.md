@@ -71,6 +71,30 @@ TxGNN 모델은 **원발성 혈소판 방출장애(primary release disorder of p
 
 모든 예측 적응증에서 임상시험과 문헌 근거가 없습니다.
 
+<!-- review:begin kr-lt-20261225-belimumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Belimumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01705977](https://clinicaltrials.gov/study/NCT01705977) | Belimumab Assessment of Safety in SLE | Phase 4 | Completed | 4019 | GSK Investigational Site | 2012-11-27 – 2022-08-10 |
+| [NCT00424476](https://clinicaltrials.gov/study/NCT00424476) | A Study of Belimumab in Subjects With Systemic Lupus Erythematosus (SLE) | Phase 3 | Completed | 865 | Kyungpook National Univesity Hospital · Eulji University Hospital · Inha University Hospital 외 7곳 | 2007-05 – 2010-03 |
+| [NCT00712933](https://clinicaltrials.gov/study/NCT00712933) | A Continuation Trial for Subjects With Lupus That Completed Protocol HGS1006-C1056 or HGS1006-C1057 | Phase 3 | Completed | 738 | GSK Investigational Site | 2008-05-30 – 2016-12-09 |
+| [NCT01345253](https://clinicaltrials.gov/study/NCT01345253) | GSK1550188 A 52 Week Study of Belimumab Versus Placebo in the Treatment of Subjects With Systemic Lupus Erythematosus (SLE) Located in Northeast Asia | Phase 3 | Completed | 709 | GSK Investigational Site | 2011-05-23 – 2018-09-21 |
+| [NCT06716606](https://clinicaltrials.gov/study/NCT06716606) | A Study to Investigate the Long-term Safety and Efficacy of Belimumab in Adults With Interstitial Lung Disease (ILD) Associated With Systemic Sclerosi… | Phase 3 | Recruiting | 514 | GSK Investigational Site | 2024-12-12 – 2030-10-23 |
+| [NCT01639339](https://clinicaltrials.gov/study/NCT01639339) | Efficacy and Safety of Belimumab in Patients With Active Lupus Nephritis | Phase 3 | Completed | 448 | GSK Investigational Site | 2012-07-12 – 2020-03-12 |
+| [NCT06572384](https://clinicaltrials.gov/study/NCT06572384) | A Study of the Efficacy and Safety of Belimumab in Adults With Interstitial Lung Disease Associated With Connective Tissue Disease | Phase 3 | Recruiting | 440 | GSK Investigational Site | 2024-09-11 – 2029-10-25 |
+| [NCT05878717](https://clinicaltrials.gov/study/NCT05878717) | A Study of the Efficacy and Safety of Belimumab in Adults With Systemic Sclerosis Associated Interstitial Lung Disease | Phase 2/3 | Recruiting | 300 | GSK Investigational Site | 2023-09-13 – 2029-10-25 |
+| [NCT03312907](https://clinicaltrials.gov/study/NCT03312907) | A Study to Evaluate the Efficacy and Safety of Belimumab Administered in Combination With Rituximab to Adult Subjects With Systemic Lupus Erythematosu… | Phase 3 | Completed | 292 | GSK Investigational Site | 2018-03-01 – 2021-07-07 |
+| [NCT01597622](https://clinicaltrials.gov/study/NCT01597622) | BEL114333, a Continuation Study of BEL113750 in Subjects With Systemic Lupus Erythematosus (SLE) in Northeast Asia, and in Japan Subjects Completing t… | Phase 3 | Completed | 142 | GSK Investigational Site | 2012-06-11 – 2018-09-13 |
+| [NCT02119156](https://clinicaltrials.gov/study/NCT02119156) | Belimumab Treatment Holiday and Treatment Re-start Study in Lupus Patients | Phase 3 | Completed | 80 | GSK Investigational Site | 2014-05-13 – 2018-12-14 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 11건이 확인되었고 그중 11건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-belimumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -141,6 +165,7 @@ TxGNN 모델은 **원발성 혈소판 방출장애(primary release disorder of p
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Benlysta (belimumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2fa3c528-1777-4628-8a55-a69dae2381a3) |
 | 2026-11-24 | 단일·복합 표기: “두 제품 모두 (주)글락소스미스클라인이 허가받은 단일제이며 현재 유효합니…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

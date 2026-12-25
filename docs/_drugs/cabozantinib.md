@@ -73,6 +73,31 @@ TxGNN 모델은 **지방육종(Liposarcoma)**에 효과가 있을 수 있다고 
 |------|-----|------|------|---------|
 | [41770651](https://pubmed.ncbi.nlm.nih.gov/41770651/) | 2026 | Phase 1 시험 | American Journal of Clinical Oncology | 사지 연부조직육종에서 수술 전 Cabozantinib과 방사선 병용의 안전성을 평가했습니다. 병용 시 누공·천공 위험에 대한 우려가 배경이며, Cabozantinib은 여러 연부조직육종 아형에서 활성을 보이는 것으로 소개됩니다. |
 
+<!-- review:begin kr-lt-20261225-cabozantinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Cabozantinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01896479](https://clinicaltrials.gov/study/NCT01896479) | A Study of Two Different Doses of Cabozantinib (XL184) in Progressive, Metastatic Medullary Thyroid Cancer | Phase 4 | Active Not Recruiting | 247 | Goyang · Seoul | 2015-02-25 – 2035-01-31 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | Seoul National University Hospital · Severance Hospital · Asan Medical Center, Uni Ulsan Collegemedicine 외 2곳 | 2019-02-28 – 2028-07-05 |
+| [NCT07227402](https://clinicaltrials.gov/study/NCT07227402) | A Clinical Study of Belzutifan and Zanzalintinib in People With Recurrent Kidney Cancer Following Adjuvant Therapy (MK-6482-033) | Phase 3 | Recruiting | 904 | Chonnam National University Hwasun Hospital ( Site 2505) · Seoul National University Bundang Hospital ( Site 2504) · Chungnam National University Hospital ( Site 2506) 외 3곳 | 2025-11-26 – 2033-03-21 |
+| [NCT03937219](https://clinicaltrials.gov/study/NCT03937219) | Study of Cabozantinib in Combination With Nivolumab and Ipilimumab in Patients With Previously Untreated Advanced or Metastatic Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 855 | Exelixis Clinical Site #147 · Exelixis Clinical Site #143 · Exelixis Clinical Site #151 외 1곳 | 2019-06-25 – 2027-01-31 |
+| [NCT03755791](https://clinicaltrials.gov/study/NCT03755791) | Study of Cabozantinib in Combination With Atezolizumab Versus Sorafenib in Participants With Advanced Hepatocellular Carcinoma (HCC) Who Have Not Rece… | Phase 3 | Active Not Recruiting | 837 | Exelixis Clinical Site #157 · Exelixis Clinical Site #127 · Exelixis Clinical Site #77 외 8곳 | 2018-06-10 – 2026-07-31 |
+| [NCT04586231](https://clinicaltrials.gov/study/NCT04586231) | A Study of Belzutifan (MK-6482) in Combination With Lenvatinib Versus Cabozantinib for Treatment of Renal Cell Carcinoma (MK-6482-011) | Phase 3 | Active Not Recruiting | 747 | Chonnam National University Hwasun Hospital-Oncology ( Site 4203) · Asan Medical Center ( Site 4200) · Samsung Medical Center ( Site 4201) | 2021-02-25 – 2027-02-11 |
+| [NCT07011719](https://clinicaltrials.gov/study/NCT07011719) | Study of Casdatifan and Cabozantinib Versus Placebo and Cabozantinib in Patients With Advanced Clear Cell Renal Cell Carcinoma | Phase 3 | Recruiting | 720 | Research Site | 2025-09-08 – 2030-12 |
+| [NCT01908426](https://clinicaltrials.gov/study/NCT01908426) | Study of Cabozantinib (XL184) vs Placebo in Subjects With Hepatocellular Carcinoma Who Have Received Prior Sorafenib | Phase 3 | Completed | 707 | Goyang · Busan · Seongnam 외 2곳 | 2013-09-26 – 2021-01-12 |
+| [NCT01865747](https://clinicaltrials.gov/study/NCT01865747) | A Study of Cabozantinib (XL184) vs Everolimus in Subjects With Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 658 | Seoul | 2013-06 – 2021-01-15 |
+| [NCT04446117](https://clinicaltrials.gov/study/NCT04446117) | Study of Cabozantinib in Combination With Atezolizumab Versus Second NHT in Subjects With mCRPC | Phase 3 | Active Not Recruiting | 575 | Exelixis Clinical Site #20 · Exelixis Clinical Site #49 · Exelixis Clinical Site #60 외 10곳 | 2020-10-19 – 2026-10-16 |
+| [NCT04338269](https://clinicaltrials.gov/study/NCT04338269) | A Study of Atezolizumab in Combination With Cabozantinib Compared to Cabozantinib Alone in Participants With Advanced Renal Cell Carcinoma After Immun… | Phase 3 | Terminated | 522 | Chungnam National University Hospital · CHA Bundang Medical Center · Seoul National University Bundang Hospital 외 6곳 | 2020-07-28 – 2025-03-24 |
+| [NCT07405164](https://clinicaltrials.gov/study/NCT07405164) | Extension Study for Participants in Studies That Include Belzutifan (MK-6482-043/LITESPARK-043) | Phase 3 | Recruiting | 450 | Samsung Medical Center ( Site 2902) · Severance Hospital, Yonsei University Health System ( Site 2901) · Chungnam National University Hospital ( Site 2903) 외 2곳 | 2026-03-23 – 2034-04-22 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 23건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-cabozantinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -150,6 +175,7 @@ TxGNN 점수는 매우 높지만, 지방육종에 특이적인 근거는 혼합 
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Cabometyx (cabozantinib) prescribing information, Exelixis, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

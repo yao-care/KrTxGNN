@@ -93,6 +93,31 @@ Bendamustine Hydrochloride는 DNA 가교를 일으키는 이중 기능 알킬화
 | [32985902](https://pubmed.ncbi.nlm.nih.gov/32985902/) | 2021 | 시험 설계 | Future Oncol | 자누브루티닙+리툭시맙 대 BR 3상 시험 설계 |
 | [26755518](https://pubmed.ncbi.nlm.nih.gov/26755518/) | 2016 | Review | J Clin Oncol | 외투세포림프종 리뷰: 고령 환자에서 벤다무스틴 및 리툭시맙 유지요법의 이점 언급 |
 
+<!-- review:begin kr-lt-20261225-bendamustine_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Bendamustine Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | Seoul National University Bundang Hospital /ID# 260009 · Seoul National University Hospital /ID# 260007 · Asan Medical Center /ID# 260010 외 1곳 | 2024-02-05 – 2037-11 |
+| [NCT01905943](https://clinicaltrials.gov/study/NCT01905943) | A Safety and Efficacy Study of Obinutuzumab Alone or in Combination With Chemotherapy in Participants With Chronic Lymphocytic Leukemia | Phase 3 | Completed | 979 | Pusan University Hospital · Seoul National Uni Hospital; Dept. of Internal Medicine/Hematology/Oncology · Samsung Medical Centre; Division of Hematology/Oncology | 2013-11-04 – 2018-10-08 |
+| [NCT07634471](https://clinicaltrials.gov/study/NCT07634471) | A Clinical Trial of MK-1045 and Rituximab in People With Follicular Lymphoma (MK-1045-007) | Phase 2/3 | Recruiting | 960 | Samsung Medical Center ( Site 0801) | 2026-06-22 – 2035-07-23 |
+| [NCT06091254](https://clinicaltrials.gov/study/NCT06091254) | A Trial to Learn if Odronextamab is Safe and Well-Tolerated and How Well it Works Compared to Rituximab Combined With Different Types of Chemotherapy… | Phase 3 | Recruiting | 822 | Center for Hematologic Malignancy · St. Vincents Hospital - The Catholic University of Korea · Ajou University Hospital 외 5곳 | 2023-12-12 – 2029-11-30 |
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Busan · Daegu · Seoul | 2012-12 – 2015-01 |
+| [NCT02793583](https://clinicaltrials.gov/study/NCT02793583) | Study to Assess the Efficacy and Safety of Ublituximab + Umbralisib With or Without Bendamustine and Umbralisib Alone in Patients With Previously Trea… | Phase 2/3 | Terminated | 710 | TG Therapeutics Investigational Trial Site | 2016-05-25 – 2022-07-04 |
+| [NCT02972840](https://clinicaltrials.gov/study/NCT02972840) | A Study of BR Alone Versus in Combination With Acalabrutinib in Subjects With Previously Untreated MCL | Phase 3 | Active Not Recruiting | 635 | Research Site | 2017-04-05 – 2027-02-15 |
+| [NCT01611090](https://clinicaltrials.gov/study/NCT01611090) | A Study of Ibrutinib in Combination With Bendamustine and Rituximab in Patients With Relapsed or Refractory Chronic Lymphocytic Leukemia or Small Lymp… | Phase 3 | Completed | 578 | Seoul | 2012-09-19 – 2019-01-23 |
+| [NCT02626455](https://clinicaltrials.gov/study/NCT02626455) | Study of Copanlisib in Combination With Standard Immunochemotherapy in Relapsed Indolent Non-Hodgkin's Lymphoma (iNHL) | Phase 3 | Terminated | 551 | Seoul National University Hospital · Severance Hospital, Yonsei University Health System · Asan Medical Center 외 1곳 | 2016-01-06 – 2023-11-10 |
+| [NCT01776840](https://clinicaltrials.gov/study/NCT01776840) | A Study of the Bruton's Tyrosine Kinase Inhibitor Ibrutinib Given in Combination With Bendamustine and Rituximab in Patients With Newly Diagnosed Mant… | Phase 3 | Completed | 523 | Gyeonggi-do · Jeollanam-do · Seoul | 2013-05-16 – 2024-06-24 |
+| [NCT01732926](https://clinicaltrials.gov/study/NCT01732926) | Efficacy and Safety of Idelalisib (GS-1101) in Combination With Bendamustine and Rituximab for Previously Treated Indolent Non-Hodgkin Lymphomas | Phase 3 | Terminated | 475 | Dong-A University Medical Center · Seoul National University Hospital · Samsung Medical Center 외 1곳 | 2013-01-02 – 2016-05-17 |
+| [NCT02763319](https://clinicaltrials.gov/study/NCT02763319) | A Trial to Evaluate the Efficacy and Safety of Tafasitamab With Bendamustine (BEN) Versus Rituximab (RTX) With BEN in Adult Patients With Relapsed or… | Phase 2/3 | Completed | 453 | MorphoSys Research Site | 2016-11-28 – 2024-06-21 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 31건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-bendamustine_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -164,6 +189,7 @@ Bendamustine Hydrochloride는 DNA 가교를 일으키는 이중 기능 알킬화
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 3건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

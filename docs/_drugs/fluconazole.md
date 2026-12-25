@@ -62,6 +62,27 @@ TxGNN 모델은 **점상 상피성 각결막염(Punctate Epithelial Keratoconjun
 
 따라서 높은 예측 점수는 TxGNN 모델(딥러닝)에서 나온 것이며, 모델이 관련 질환 사이에서 학습한 유사성을 반영했을 수 있을 뿐 생물학적 근거는 아닙니다. 기전 연관성은 현재 가설 수준입니다.
 
+<!-- review:begin kr-lt-20261225-fluconazole-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Fluconazole을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00496197](https://clinicaltrials.gov/study/NCT00496197) | Study Will Evaluate The Safety And Efficacy Of Anidulafungin In Patients With Candidemia Or Invasive Candidiasis | Phase 4 | Completed | 282 | Pfizer Investigational Site | 2007-07 – 2010-06 |
+| [NCT05421858](https://clinicaltrials.gov/study/NCT05421858) | A Phase 3 Efficacy and Safety Study of Fosmanogepix for the Treatment of Adult Participants With Candidemia and/or Invasive Candidiasis. | Phase 3 | Recruiting | 450 | Kyungpook National University Hospital · Severance Hospital, Yonsei University Health System · Samsung Medical Center 외 1곳 | 2024-12-11 – 2028-01-30 |
+| [NCT03667690](https://clinicaltrials.gov/study/NCT03667690) | Study of Rezafungin Compared to Caspofungin in Subjects With Candidemia and/or Invasive Candidiasis | Phase 3 | Completed | 199 | Wonju Severance Christian Hospital · Dong-A University Hospital · Severance Hospital, Yonsei University Health System 외 3곳 | 2018-10-07 – 2021-10-07 |
+| [NCT01974375](https://clinicaltrials.gov/study/NCT01974375) | Micafungin Versus Fluconazole for Prevention of Invasive Fungal Disease in Living Donor Liver Transplant Recipients | Phase 3 | Unknown | 172 | Asan Medical Center | 2012-08 – 2014-12 |
+| [NCT00761267](https://clinicaltrials.gov/study/NCT00761267) | Study To Assess Pharmacokinetics, Safety & Efficacy of Anidulafungin When Treating Children With Invasive Candidiasis | Phase 3 | Completed | 70 | Asan Medical Center · Severance Hospital, Yonsei University Health System · Asan Medical Center, Department of Pharmacy | 2009-02 – 2018-02 |
+| [NCT05178862](https://clinicaltrials.gov/study/NCT05178862) | A Phase 3, Randomized, Double-blind Study for Patients With Invasive Candidiasis Treated With IV Echinocandin Followed by Either Oral Ibrexafungerp or… | Phase 3 | Terminated | 68 | Keimyung University - Dongsan Medical Center · CHA Bundang Medical Center, CHA University · Gangnam Severance Hospital 외 2곳 | 2022-08-03 – 2025-12-16 |
+| [NCT01683760](https://clinicaltrials.gov/study/NCT01683760) | Pharmacokinetic Study of Fluconazole in Premature Infants | Phase 2 | Completed | 80 | Seoul National University Children's Hospital | 2012-09 – 2014-10 |
+| [NCT00964106](https://clinicaltrials.gov/study/NCT00964106) | Validation Study of Multiple Probe Compounds for Drug Interaction Evaluation | Phase 1 | Completed | 87 | GSK Investigational Site | 2009-08-26 – 2011-08-29 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-fluconazole-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -149,6 +170,7 @@ TxGNN 모델은 **점상 상피성 각결막염(Punctate Epithelial Keratoconjun
 | 2026-11-24 | 단일·복합 표기: “전체 20건이 모두 단일 성분 제제로 유효하며, 취소된 허가는 없습니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-01 | 제형: 경구 외에 주사제·건조시럽·크림 | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보 (품목허가 상세 자료 2026-03, 현행 허가 목록)](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

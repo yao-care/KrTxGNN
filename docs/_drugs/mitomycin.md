@@ -60,6 +60,31 @@ TxGNN 모델은 **고형 가유두상 췌장암(solid pseudopapillary carcinoma 
 
 이러한 일반적인 세포독성 기전은 췌장의 희귀 상피성 종양에도 이론상 적용될 수 있습니다. 그러나 이 종양에 대한 임상시험이나 문헌이 제시되지 않았으므로, 현재의 연관성은 모델 예측에 근거한 가설 단계입니다.
 
+<!-- review:begin kr-lt-20261225-mitomycin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Mitomycin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00296335](https://clinicaltrials.gov/study/NCT00296335) | Trial of Adjuvant Chemotherapy for Gastric Cancer | Phase 3 | Completed | 855 | Asan Medical Center | 2002-02 – 2009-12 |
+| [NCT00296322](https://clinicaltrials.gov/study/NCT00296322) | Trial of Adjuvant Chemotherapy for Gastric Cancer | Phase 3 | Completed | 528 | Asan Medical Center | 2001-10 – 2010-03 |
+| [NCT04241185](https://clinicaltrials.gov/study/NCT04241185) | Efficacy and Safety of Pembrolizumab (MK-3475) in Combination With Chemoradiotherapy (CRT) Versus CRT Alone in Muscle-invasive Bladder Cancer (MIBC) (… | Phase 3 | Active Not Recruiting | 520 | National Cancer Center ( Site 0202) · Seoul National University Bundang Hospital ( Site 0204) · Chungnam National University Hospital ( Site 0203) 외 3곳 | 2020-05-19 – 2031-11-01 |
+| [NCT07566156](https://clinicaltrials.gov/study/NCT07566156) | Enfortumab Vedotin in Combination With Pembrolizumab vs. Concurrent Chemoradiotherapy (cCRT) in People With Muscle Invasive Bladder Cancer (EV-309) | Phase 3 | Recruiting | 390 | Site KR01062 · Site KR01113 · Site KR01063 외 5곳 | 2026-05-11 – 2032-02-29 |
+| [NCT06211764](https://clinicaltrials.gov/study/NCT06211764) | A Study of TAR-200 Versus Intravesical Chemotherapy in Participants With Recurrent High-Risk Non-Muscle-Invasive Bladder Cancer (HR-NMIBC) After Bacil… | Phase 3 | Active Not Recruiting | 272 | Chungbuk National University Hospital · Keimyung University Dongsan Hospital · National Cancer Center 외 5곳 | 2024-04-09 – 2031-04-14 |
+| [NCT06919965](https://clinicaltrials.gov/study/NCT06919965) | A Study to Evaluate TAR-210 Versus Intravesical Chemotherapy Treatment in Participants With High Risk Non-Muscle-Invasive Bladder Cancer | Phase 3 | Recruiting | 220 | Chungbuk National University Hospital · Samsung Medical Center · Seoul National University Bundang Hospital 외 2곳 | 2025-09-10 – 2032-03-16 |
+| [NCT02982395](https://clinicaltrials.gov/study/NCT02982395) | Study to Evaluate the Efficacy and Safety Of Intravesical Nanoxel®M In BCG Refractory NMIBC | Phase 3 | Terminated | 36 | Seoul National University Hospital | 2017-01 – 2018-08 |
+| [NCT04172675](https://clinicaltrials.gov/study/NCT04172675) | A Study of Erdafitinib Versus Investigator Choice of Intravesical Chemotherapy in Participants Who Received Bacillus Calmette-Guérin (BCG) and Recurre… | Phase 2 | Completed | 107 | Pusan National University Hospital · Chungbuk National University Hospital · Kyungpook National University Chilgok Hospital 외 7곳 | 2020-02-28 – 2025-02-27 |
+| [NCT06388720](https://clinicaltrials.gov/study/NCT06388720) | The Clinical Effectiveness and Safety of Intravesical Mitomycin-C and Gemcitabine Sequential Therapy | Phase 2 | Recruiting | 82 | National Cancer Center | 2024-11-19 – 2028-12-31 |
+| [NCT03058757](https://clinicaltrials.gov/study/NCT03058757) | The Effectiveness and Safety of Neoadjuvant Intravesical Mitomycin-C Instillation | Phase 2 | Completed | 71 | National Cancer Center | 2017-02-01 – 2022-12-31 |
+| [NCT01171482](https://clinicaltrials.gov/study/NCT01171482) | Comparison Study of Sorafenib and 5-fluorouracil/Mitomycin for Metastatic Hepatocellular Carcinoma | Phase 2 | Terminated | 5 | Seoul National University Hospital | 2015-11 – 2016-04 |
+| [NCT01953406](https://clinicaltrials.gov/study/NCT01953406) | The Efficacy of 5-fluorouracil/Mitomycin for the Patients With Pulmonary Metastasis of Hepatocellular Carcinoma | Phase 2 | Withdrawn | 0 | Seoul National University Hospital | 2015-11 – 2015-11 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 13건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-mitomycin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -140,6 +165,7 @@ TxGNN 모델은 **고형 가유두상 췌장암(solid pseudopapillary carcinoma 
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “두 건 모두 단일 성분 제제이며 현재 유효합니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

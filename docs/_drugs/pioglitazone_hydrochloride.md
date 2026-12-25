@@ -62,6 +62,31 @@ TxGNN 모델은 **옵시스모이형성증(opsismodysplasia)**에 효과가 있�
 
 따라서 높은 예측 점수(0.9959)는 모델 계산값일 뿐이며, 이를 뒷받침하는 실제 연구 자료는 없습니다.
 
+<!-- review:begin kr-lt-20261225-pioglitazone_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Pioglitazone Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01882907](https://clinicaltrials.gov/study/NCT01882907) | Safety and Efficacy Study to Compare Vildagliptin to Pioglitazone as Adding on Metformin in Type 2 Diabetes | Phase 4 | Completed | 287 | Busan Saint Mary's Medical Center · Dong-AUniversity Medical Center · Inje University Baik Hospital 외 12곳 | 2009-12 – 2013-03 |
+| [NCT00494559](https://clinicaltrials.gov/study/NCT00494559) | The Effect of Pioglitazone on Neointima Volume and Inflammatory Markers | Phase 4 | Completed | 240 | Korea University Anam Hospital | 2007-07 – 2015-07 |
+| [NCT02231021](https://clinicaltrials.gov/study/NCT02231021) | The Practical Evidence of Antidiabetic Combination Therapy in Korea | Phase 4 | Completed | 216 | Seoul St Mary's Hospital, The Catholic University of Korea | 2014-09 – 2019-01-28 |
+| [NCT06972732](https://clinicaltrials.gov/study/NCT06972732) | A Phase IV Clinical Trial to Compare the Efficacy and Safety of Metformin+Sodium-Glucose Cotransporter 2 Inhibitor(SGLT2-i)+Thiazolidinedione (TZD) in… | Phase 4 | Recruiting | 204 | The Catholic University of Korea, Seoul St. Mary's Hospital | 2025-06-11 – 2026-10-01 |
+| [NCT02315287](https://clinicaltrials.gov/study/NCT02315287) | Comparison of Lobeglitazone With Pioglitazone as Initial Triple Therapy for Diabetes Management | Phase 4 | Unknown | 190 | Seoul National University Bundang Hospital | 2014-09 – 2021-12-31 |
+| [NCT02426294](https://clinicaltrials.gov/study/NCT02426294) | Comparison of Pioglitazone Versus Glimepiride in Type 2 Diabetes Inadequately Controlled With Metformin Plus Alogliptin | Phase 4 | Unknown | 154 | Pusan National University Hospital | 2015-02 – 2016-05 |
+| [NCT03499704](https://clinicaltrials.gov/study/NCT03499704) | A Study to Evaluate the Effect of add-on Pioglitazone or Dapagliflozin in Participants With Type 2 Diabetes Mellitus Inadequately Controlled by DPP-4… | Phase 4 | Completed | 133 | The Catholic University of Korea, Bucheon, St. Marys Hospital · Seoul National University Bundang Hospital · The Catholic University of Korea, ST. Vincents Hospital 외 12곳 | 2020-02-11 – 2024-01-16 |
+| [NCT06399835](https://clinicaltrials.gov/study/NCT06399835) | Enavogliflozin vs. Pioglitazone on Glucose and Atherosclerosis | Phase 4 | Recruiting | 120 | Seoul National University Bundang Hospital | 2024-02-01 – 2027-12-31 |
+| [NCT06989723](https://clinicaltrials.gov/study/NCT06989723) | Pioglitazone and Empagliflozin for Fatty Liver Disease in Type 2 Diabetes | Phase 4 | Recruiting | 120 | Seoul National University Bundang Hospital | 2025-01-01 – 2027-06-30 |
+| [NCT01972724](https://clinicaltrials.gov/study/NCT01972724) | Efficacy of Pioglitazone in Participants With Inadequately Controlled Type 2 Diabetes Mellitus Treated With Stable Triple Oral Therapy | Phase 4 | Completed | 114 | Chagwon · Daegu · Daejeon 외 6곳 | 2013-12-16 – 2016-10-17 |
+| [NCT01331967](https://clinicaltrials.gov/study/NCT01331967) | The Effect of Pioglitazone on Neointima Volume and Characteristics Observed by Optical Coherence Tomography (OCT) | Phase 4 | Completed | 94 | Korea University Anam Hospital | 2011-02 – 2013-08 |
+| [NCT01339143](https://clinicaltrials.gov/study/NCT01339143) | Compare the Effect of DPP-IV Inhibitor or TZD on Glycemic Variability and Oxidative Stress in Patient With 2 Diabetes | Phase 4 | Unknown | 80 | Korea University Anam Hospital | 2010-04 – 2013-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 31건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-pioglitazone_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 단일 성분 제제 중 주요 허가는 다음과 같습니다. (전체 목록이 아닌 일부입니다.)
@@ -131,6 +156,7 @@ TxGNN 모델은 **옵시스모이형성증(opsismodysplasia)**에 효과가 있�
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

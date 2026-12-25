@@ -81,6 +81,27 @@ TxGNN 모델은 **폐쇄성 폐질환(Obstructive Lung Disease)**에 효과가 �
 | [11099681](https://pubmed.ncbi.nlm.nih.gov/11099681/) | 2000 | 연구 | Am J Med | COPD 급성 호흡부전 환자의 고혈압 기전(norepinephrine 포함) |
 | [29030339](https://pubmed.ncbi.nlm.nih.gov/29030339/) | 2018 | 생리 연구 | Am J Physiol Heart Circ Physiol | COPD 환자의 운동 중 근육 알파-아드레날린 반응성 |
 
+<!-- review:begin kr-lt-20261225-norepinephrine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Norepinephrine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00757029](https://clinicaltrials.gov/study/NCT00757029) | Pharmacogenetic Study of Methylphenidate in Attention Deficit/Hyperactivity Disorder(ADHD) | Phase 4 | Completed | 150 | Hallym University Sacred Heart Hospital | 2005-10 – 2010-08 |
+| [NCT02969239](https://clinicaltrials.gov/study/NCT02969239) | Norepinephrine and Phenylephrine for Maternal Cardiac Output During Spinal Anesthesia for Elective Cesarean Delivery | Phase 4 | Unknown | 50 | Jeju National University Hospital | 2016-01 – 2017-07 |
+| [NCT07562932](https://clinicaltrials.gov/study/NCT07562932) | Assessing Catecholamine Treatment Initiation Options: Norepinephrine vs Dopamine for Cardiogenic Shock | N/A | Recruiting | 512 | Chonnam National University Hospital | 2026-06-16 – 2032-05-31 |
+| [NCT04214145](https://clinicaltrials.gov/study/NCT04214145) | The Effect of Vasopressors on Cerebral Oxygentaion During Off Pump CABG | N/A | Completed | 90 | Department of Anesthesiology and Pain Medicine, Seoul National University Hospital | 2020-01-07 – 2021-09-03 |
+| [NCT01493102](https://clinicaltrials.gov/study/NCT01493102) | Discontinuation Order of Vasopressors in Septic Shock | N/A | Terminated | 78 | Samsung Medical Center | 2011-12 – 2013-12 |
+| [NCT05814601](https://clinicaltrials.gov/study/NCT05814601) | Effect of Preemptive Low Dose Norepinephrine Infusion on Intraoperative Hemodynamic Stability and Postoperative Outcomes in Patients Undergoing Brain… | N/A | Unknown | 70 | Yonsei University College of Medicine | 2023-05 – 2025-03 |
+| [NCT04170751](https://clinicaltrials.gov/study/NCT04170751) | Effect of Vasopressin vs Norepinephrine on Pulmonary Oxygenation and Lung Mechanics in Patients With Hypertension Therapy During One-lung Ventilation… | N/A | Unknown | 40 | Department of Anaesthesiology and Pain Medicine, Anaesthesia and Pain Research Institute, Yonsei University College of Medicine | 2019-11-18 – 2021-09 |
+| [NCT05049278](https://clinicaltrials.gov/study/NCT05049278) | Effects of Vasopressor on the Graft Blood Flow in TRAM | N/A | Completed | 20 | Seoul National University Hospital | 2021-09-24 – 2023-02-23 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-norepinephrine-1 -->
+
 ## 한국 시판 정보
 
 허가 적응증 텍스트는 허가사항 문서 링크로만 제공되어 요약하지 못했습니다.
@@ -154,6 +175,7 @@ TxGNN 모델은 **폐쇄성 폐질환(Obstructive Lung Disease)**에 효과가 �
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Norepinephrine Bitartrate In Dextrose (norepinephrine bitartrate) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be3c6f4f-54fc-4cb3-a299-8a022515d396) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

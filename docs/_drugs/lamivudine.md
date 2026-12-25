@@ -78,6 +78,31 @@ SIV는 HIV와 가까운 렌티바이러스로 역전사효소가 유사하므로
 | [12163615](https://pubmed.ncbi.nlm.nih.gov/12163615/) | 2002 | 전임상 | J Virol | M184V 변이가 약독화 SIV 변이체의 복귀를 지연시킬 수 있음 |
 | [31658118](https://pubmed.ncbi.nlm.nih.gov/31658118/) | 2020 | Review | Curr Opin HIV AIDS | islatravir의 HIV-1 치료·예방 역할 (lamivudine 자체와는 간접 관련) |
 
+<!-- review:begin kr-lt-20261225-lamivudine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Lamivudine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00823550](https://clinicaltrials.gov/study/NCT00823550) | Antiviral Therapy in Hepatitis B Virus (HBV)-Related Advanced Liver Disease Patients | Phase 4 | Unknown | 462 | Severance Hospital | 2009-01 – 2015-07 |
+| [NCT00531167](https://clinicaltrials.gov/study/NCT00531167) | Adding Adefovir Dipivoxil Versus Switching to Entecavir in Patients With Lamivudine-resistant Chronic Hepatitis B | Phase 4 | Completed | 219 | Korea University Ansan Hospital · Korea University Anam Hospital | 2007-04 – 2012-10 |
+| [NCT01732367](https://clinicaltrials.gov/study/NCT01732367) | TDF VS LAM + ADV in LAM + ADV Treated LAM-resistant CHB Patients With Undetectable Hepatitis B Virus DNA | Phase 4 | Completed | 171 | Department of Internal Medicine, Keimyung University Dongsan Medical Center | 2012-11 – 2016-04 |
+| [NCT00393484](https://clinicaltrials.gov/study/NCT00393484) | A Study in Korea of Entecavir Versus Lamivudine in Adults With Chronic Hepatitis B Infection | Phase 4 | Completed | 122 | Local Institution | 2007-02 – 2013-09 |
+| [NCT01023217](https://clinicaltrials.gov/study/NCT01023217) | Entecavir Plus Adefovir in Lamivudine-Resistant Chronic Hepatitis B Patients Who Fail Lamivudine Plus Adefovir | Phase 4 | Completed | 90 | Asan Medical Center | 2009-11 – 2012-09 |
+| [NCT02482272](https://clinicaltrials.gov/study/NCT02482272) | Compare Continuing Lamivudine Plus Adefovir or Adefovir Versus Switching to Entecavir Plus Adefovir in Patients With LAM-resistant Chronic Hepatitis B | Phase 4 | Unknown | 90 | Asan Medical Center | 2015-05 – 2017-05 |
+| [NCT00625339](https://clinicaltrials.gov/study/NCT00625339) | Continuing Lamivudine Versus Switching to Entecavir in Patients Who Achieved Undetectable HBV DNA | Phase 4 | Completed | 72 | Pusan National University School of Medicine · Severance Hospital | 2008-02 – 2010-11 |
+| [NCT00625560](https://clinicaltrials.gov/study/NCT00625560) | Continuing Lamivudine vs Switching to Entecavir in Patients With Detectable HBV DNA | Phase 4 | Completed | 72 | Pusan National University School of Medicine · Severance Hospital | 2008-02 – 2010-11 |
+| [NCT00637663](https://clinicaltrials.gov/study/NCT00637663) | Continuing Lamivudine Versus Switching to Entecavir in Patients Who Achieved Undetectable Hepatitis B Virus DNA | Phase 4 | Completed | 72 | Pusan National University School of Medicine · Severance Hospital | 2008-02 – 2010-11 |
+| [NCT01804387](https://clinicaltrials.gov/study/NCT01804387) | Comparison of Telbivudine Plus Adefovir With Lamivudine Plus Adefovir for the Treatment of Lamivudine-resistant Chronic Hepatitis B at 52 Weeks: A Pil… | Phase 4 | Unknown | 60 | Korea University Ansan Hospital | 2011-05 – 2014-05 |
+| [NCT00798460](https://clinicaltrials.gov/study/NCT00798460) | Efficacy of Clevudine Plus Lamivudine for Lamivudine-resistant Chronic Hepatitis B Patients | Phase 4 | Terminated | 30 | Ilsanpaik hospital | 2008-12 – 2010-11 |
+| [NCT01546116](https://clinicaltrials.gov/study/NCT01546116) | Adefovir and Lamivudine for Entecavir Resistance (ALTER Study) | Phase 4 | Completed | 20 | Chungbuk National University Hospital · Yonsei University Wonju Christian Hospital · Korea University Ansan Hospital 외 6곳 | 2010-02 – 2014-02 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 18건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-lamivudine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -147,6 +172,7 @@ SIV 감염은 사람의 적응증이 아닌 동물 모델이며, 이 질환을 �
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 7건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

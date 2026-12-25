@@ -62,6 +62,31 @@ TxGNN 모델은 **콜로보마성 소안구증-근위부 단축형 이형성 증
 
 TxGNN 점수 0.9961은 TxGNN 모델(딥러닝)이 산출한 예측일 뿐입니다. 극희귀 선천성 기형 증후군에서 이렇게 높은 점수가 나온 것은 실제 치료 효과보다 모델이 관련 질환 사이에서 학습한 유사성을 반영했을 가능성이 있으며, 생물학적 근거는 아닙니다.
 
+<!-- review:begin kr-lt-20261225-upadacitinib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Upadacitinib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05507580](https://clinicaltrials.gov/study/NCT05507580) | A Study to Assess Treat-to-Target and Dosing Flexibility of Oral Upadacitinib Tablets in Adult Participants With Moderate to Severe Atopic Dermatitis | Phase 4 | Completed | 461 | Korea University Ansan Hospital /ID# 245653 · Soon Chun Hyang University Hospital Bucheon /ID# 245654 · Ajou University Hospital /ID# 245652 외 3곳 | 2023-05-29 – 2024-08-15 |
+| [NCT03104400](https://clinicaltrials.gov/study/NCT03104400) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Participants With Psoriatic Arthritis Who Have an Inadequate Response to at L… | Phase 3 | Completed | 1705 | Ajou University Hospital /ID# 163891 · Inha University Hospital /ID# 163890 | 2017-04-27 – 2024-09-09 |
+| [NCT02629159](https://clinicaltrials.gov/study/NCT02629159) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Adults With Rheumatoid Arthritis Who Are on a Stable Dose of Methotrexate and… | Phase 3 | Active Not Recruiting | 1629 | Kyungpook National Univ Hosp /ID# 162073 · Chungnam National University Hospital /ID# 142977 · Inha University Hospital /ID# 150886 외 6곳 | 2015-12-01 – 2027-09-30 |
+| [NCT06012240](https://clinicaltrials.gov/study/NCT06012240) | A Study to Evaluate the Safety and Effectiveness of Upadacitinib Tablets in Adult and Adolescent Participants With Severe Alopecia Areata | Phase 3 | Recruiting | 1500 | Pusan National University Hospital /ID# 257910 · Kyungpook National University Hospital /ID# 257908 · Chungnam National University Hospital /ID# 267151 외 8곳 | 2023-10-11 – 2030-04 |
+| [NCT05889182](https://clinicaltrials.gov/study/NCT05889182) | A Study to Assess Change in Disease Activity and Adverse Events of Oral Upadacitinib in Adult and Adolescent Participants With Moderate to Severe Hidr… | Phase 3 | Active Not Recruiting | 1328 | Korea University Ansan Hospital /ID# 254128 · CHA Bundang Medical Center /ID# 254026 · Seoul National University Hospital /ID# 254027 외 2곳 | 2023-06-21 – 2028-08 |
+| [NCT02819635](https://clinicaltrials.gov/study/NCT02819635) | A Study to Evaluate the Safety and Efficacy of Upadacitinib (ABT-494) for Induction and Maintenance Therapy in Participants With Moderately to Severel… | Phase 2/3 | Completed | 1302 | Hayang University GuriHospital /ID# 150344 · CHA University Bundang Medical Center /ID# 159479 · The Catholic University of Korea, ST. Vincent's Hospital /ID# 150347 외 7곳 | 2016-09-26 – 2021-12-13 |
+| [NCT05843643](https://clinicaltrials.gov/study/NCT05843643) | Program to Assess Adverse Events and Change in Disease Activity of Oral Upadacitinib in Adult Participants With Moderate to Severe Systemic Lupus Eryt… | Phase 3 | Active Not Recruiting | 1014 | SoonChunHyang University Hospital Cheonan /ID# 254777 · Chonnam National University Bitgoeul Hospital /ID# 254675 · Hanyang University Seoul Hospital /ID# 252955 외 2곳 | 2023-07-25 – 2027-10 |
+| [NCT03006068](https://clinicaltrials.gov/study/NCT03006068) | A Study to Evaluate the Long-Term Safety and Efficacy of Upadacitinib (ABT-494) in Participants With Ulcerative Colitis (UC) | Phase 3 | Active Not Recruiting | 950 | Dong-A University Medical Center /ID# 161568 · Pusan National University Hospital /ID# 161569 · Duplicate_Hanyang University Gurihospital /ID# 150431 외 7곳 | 2017-01-31 – 2027-07 |
+| [NCT05601882](https://clinicaltrials.gov/study/NCT05601882) | A Study to Evaluate Adverse Events and Change in Disease Activity Comparing Oral Upadacitinib to Subcutaneous Dupilumab in Adolescent and Adult Partic… | Phase 3 | Completed | 920 | Pusan National University Hospital /ID# 249852 · Kyungpook National University Hospital /ID# 249855 · Korea University Ansan Hospital /ID# 249814 외 5곳 | 2022-11-28 – 2024-08-08 |
+| [NCT03607422](https://clinicaltrials.gov/study/NCT03607422) | A Study to Evaluate Upadacitinib in Adolescents and Adults With Moderate to Severe Atopic Dermatitis (Measure Up 2) | Phase 3 | Completed | 912 | Korea University Ansan Hospital /ID# 206342 · SoonChunHyang University Buchon Hospital /ID# 206391 · Ajou University Hospital /ID# 206341 외 4곳 | 2018-07-27 – 2025-11-11 |
+| [NCT03345823](https://clinicaltrials.gov/study/NCT03345823) | A Maintenance and Long-Term Extension Study of the Efficacy and Safety of Upadacitinib (ABT-494) in Participants With Crohn's Disease Who Completed th… | Phase 3 | Active Not Recruiting | 747 | Inje University Haeundae Hospital /ID# 202631 · Dong-A University Medical Center /ID# 167568 · Duplicate_Pusan National University Hospital /ID# 167565 외 7곳 | 2018-03-21 – 2027-09 |
+| [NCT04169373](https://clinicaltrials.gov/study/NCT04169373) | A Study to Evaluate Efficacy and Safety of Upadacitinib in Adults With Axial Spondyloarthritis | Phase 3 | Completed | 734 | Ajou University Hospital /ID# 214533 · Hanyang University Seoul Hospital /ID# 214297 · Gachon University Gil Medical Center /ID# 214534 외 4곳 | 2019-11-26 – 2025-02-28 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 32건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-upadacitinib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -125,6 +150,7 @@ TxGNN 점수 0.9961은 TxGNN 모델(딥러닝)이 산출한 예측일 뿐입니�
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

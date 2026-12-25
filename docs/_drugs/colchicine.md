@@ -78,6 +78,23 @@ TxGNN 모델은 상위 예측으로 **열대열 말라리아(Plasmodium falcipar
 | [23505424](https://pubmed.ncbi.nlm.nih.gov/23505424/) | 2013 | 전임상 (in vitro) | PLoS One | Curcumin이 열대열 말라리아 원충의 미세소관을 교란함. colchicine 자체를 시험한 연구는 아님 |
 | [7511206](https://pubmed.ncbi.nlm.nih.gov/7511206/) | 1994 | 전임상 (세포 기반) | Mol Cell Biol | 원충 pfmdr1 발현이 포유류 세포의 chloroquine 감수성을 높임. 다제내성 수송체 연구로, colchicine 효능 자료는 아님 |
 
+<!-- review:begin kr-lt-20261225-colchicine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Colchicine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06543082](https://clinicaltrials.gov/study/NCT06543082) | MACT (Mono Antiplatelet and Colchicine Therapy) Prospective Multicenter Study | Phase 4 | Recruiting | 490 | CHA Bundang Medical Center · Keimyung University Dongsan Hospital · Wonkwang University Hospital 외 6곳 | 2024-08-05 – 2028-12 |
+| [NCT04949516](https://clinicaltrials.gov/study/NCT04949516) | Mono Antiplatelet and Colchicine Therapy | Phase 4 | Completed | 200 | Wonkwang University Hospital | 2021-06-15 – 2022-12-31 |
+| [NCT01173107](https://clinicaltrials.gov/study/NCT01173107) | A Pilot Study for PK/PD Parameter of Colchicine in Chronic Kidney Disease Patient. | Phase 4 | Completed | 80 | Seoul National University Hospital | 2010-12 |
+| [NCT02260206](https://clinicaltrials.gov/study/NCT02260206) | Impact of Colchicine Therapy on Arrhythmia Recurrence After Acute Pericardial Effusion | Phase 4 | Completed | 20 | Seoul St Mary's Hospital | 2014-07 – 2023-10 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 4건이 확인되었고 그중 4건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-colchicine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -140,6 +157,7 @@ TxGNN 모델은 상위 예측으로 **열대열 말라리아(Plasmodium falcipar
 |------|------|------|------|
 | 2026-11-24 | 단일·복합 표기: “Colchicine은 한국에서 단일제 정제 2건으로 시판 중인 약물이며,…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

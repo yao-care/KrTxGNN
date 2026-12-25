@@ -66,6 +66,21 @@ Levothyroxine은 한국에서 허가증이 확인된 갑상선호르몬 제제�
 
 같은 순위권의 다른 예측(양측 신장 무형성, Potter 연속체, Carney 복합체)도 모두 L5이며 근거가 없습니다. 그중 Carney 복합체는 갑상선 병변 관리 차원에서 간접적 연관성만 추정됩니다.
 
+<!-- review:begin kr-lt-20261225-levothyroxine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Levothyroxine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07380854](https://clinicaltrials.gov/study/NCT07380854) | Thyroid Hormone Replacement After Coronary Artery Bypass Grafting for Patients With Subclinical Hypothyroidism | N/A | Recruiting | 338 | Department of Internal Medicine, Seoul National University Bundang Hospital | 2022-02-27 – 2037-02-26 |
+| [NCT07421869](https://clinicaltrials.gov/study/NCT07421869) | SNUH Immune Checkpoint Inhibitor-induced Hypothyroidism Recovery Trial | N/A | Recruiting | 107 | Department of Internal Medicine, Seoul National University Bundang Hospital | 2024-06-12 – 2029-03-04 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 2건이 확인되었고 그중 2건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-levothyroxine-1 -->
+
 ## 한국 시판 정보
 
 허가 건수와 상태는 빠른 개요와 아래 표에 있습니다. 허가 적응증 본문은 문서 링크로만 제공되어 내용을 요약하지 못했습니다. 아래는 주요 5건입니다.
@@ -144,6 +159,7 @@ Levothyroxine은 한국에서 허가증이 확인된 갑상선호르몬 제제�
 | 2026-11-24 | 단일·복합 표기: “Levothyroxine은 한국에서 19건의 단일제 허가증이 확인된 갑상…” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-24 | 단일·복합 표기: “허가 19건은 모두 단일제이며 유효 상태입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

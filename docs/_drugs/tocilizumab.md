@@ -86,6 +86,31 @@ TxGNN 모델은 **강직성 척추염(Ankylosing Spondylitis)**에 효과가 있
 | [39963138](https://pubmed.ncbi.nlm.nih.gov/39963138/) | 2025 | 리뷰 | Front Immunol | 생물학적제제 사용 자가면역 관절염 환자의 결핵 위험 관리 |
 | [33981717](https://pubmed.ncbi.nlm.nih.gov/33981717/) | 2021 | 증례 보고 | Front Med | 강직성 척추염에 속발한 AA 아밀로이드증에서 tocilizumab 치료 성공 2례 |
 
+<!-- review:begin kr-lt-20261225-tocilizumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Tocilizumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT03737708](https://clinicaltrials.gov/study/NCT03737708) | A Study Comparing Biologics + Methotrexate With Biologics + Tacrolimus in Patients With Rheumatoid Arthritis (RA) | Phase 4 | Completed | 21 | Site KR82003 · Site KR82007 · Site KR82006 외 7곳 | 2019-02-13 – 2020-06-16 |
+| [NCT07281027](https://clinicaltrials.gov/study/NCT07281027) | COMparison Between Anakinra and Tocilizumab in NORSE - "COMBAT-NORSE" | Phase 3 | Not Yet Recruiting | 438 | Seoul National University Hospital | 2026-12-01 – 2030-09-30 |
+| [NCT04408638](https://clinicaltrials.gov/study/NCT04408638) | A Phase III Study Evaluating Glofitamab in Combination With Gemcitabine + Oxaliplatin vs Rituximab in Combination With Gemcitabine + Oxaliplatin in Pa… | Phase 3 | Active Not Recruiting | 270 | Pusan National University Hospital · National Cancer Center · Seoul National University Bundang Hospital 외 3곳 | 2021-02-23 – 2028-03-31 |
+| [NCT05171647](https://clinicaltrials.gov/study/NCT05171647) | A Study Evaluating Efficacy and Safety of Mosunetuzumab in Combination With Polatuzumab Vedotin Compared to Rituximab in Combination With Gemcitabine… | Phase 3 | Active Not Recruiting | 208 | Pusan National University Hospital · Chungnam National University Hospital · Seoul National University Hospital 외 3곳 | 2022-04-25 – 2027-02-28 |
+| [NCT06084936](https://clinicaltrials.gov/study/NCT06084936) | A Study to Evaluate Glofitamab as a Single Agent vs. Investigator's Choice in Participants With Relapsed/Refractory Mantle Cell Lymphoma | Phase 3 | Recruiting | 182 | Chungnam National University Hospital · Severance Hospital, Yonsei University Health System · Seoul National University Hospital 외 2곳 | 2023-10-22 – 2028-12-29 |
+| [NCT01211834](https://clinicaltrials.gov/study/NCT01211834) | Efficacy and Safety of Tocilizumab in Combination With DMARDs in Patients With Moderate to Severe Rheumatoid Arthritis | Phase 3 | Completed | 90 | Seoul National Univ. Hospital | 2009-10 – 2010-10 |
+| [NCT01256736](https://clinicaltrials.gov/study/NCT01256736) | To Evaluate 1 Year Extension Study of the Efficacy and Safety of Tocilizumab in Patients With Moderate to Severe Rheumatoid Arthritis | Phase 3 | Completed | 89 | Seoul National Univ. Hospital | 2010-03 – 2013-11 |
+| [NCT03424005](https://clinicaltrials.gov/study/NCT03424005) | A Study Evaluating the Efficacy and Safety of Multiple Treatment Combinations in Patients With Metastatic or Locally Advanced Breast Cancer | Phase 1/2 | Recruiting | 1132 | National Cancer Center Clinical Trials Center / Center for Breast Cancer · Seoul National University Hospital · Severance Hospital 외 2곳 | 2018-03-30 – 2030-09-30 |
+| [NCT03564340](https://clinicaltrials.gov/study/NCT03564340) | Study of REGN4018 (Ubamatamab) Administered Alone or in Combination With Cemiplimab in Adult Patients With Recurrent Ovarian Cancer or Other Recurrent… | Phase 1/2 | Recruiting | 890 | Yonsei University Health System · Asan Medical Center, Univ. of Ulsan · Samsung Medical Center 외 2곳 | 2018-05-21 – 2027-05-10 |
+| [NCT04524871](https://clinicaltrials.gov/study/NCT04524871) | A Study Evaluating the Efficacy and Safety of Multiple Immunotherapy-Based Treatment Combinations in Patients With Advanced Liver Cancers (Morpheus-Li… | Phase 1/2 | Active Not Recruiting | 518 | CHA Bundang Medical Center · Samsung Medical Center · Asan Medical Center | 2020-11-01 – 2027-09-30 |
+| [NCT04077723](https://clinicaltrials.gov/study/NCT04077723) | A Study to Evaluate the Safety, Pharmacokinetics and Preliminary Anti-Tumor Activity of Englumafusp Alfa in Combination With Obinutuzumab and in Combi… | Phase 1/2 | Active Not Recruiting | 498 | Pusan National University Hospital · Seoul National University Hospital · Asan Medical Center 외 1곳 | 2019-08-13 – 2026-12-28 |
+| [NCT03193190](https://clinicaltrials.gov/study/NCT03193190) | A Study of Multiple Immunotherapy-Based Treatment Combinations in Participants With Metastatic Pancreatic Ductal Adenocarcinoma (Morpheus-Pancreatic C… | Phase 1/2 | Completed | 341 | Seoul National University Hospital · Asan Medical Center · Samsung Medical Center | 2017-07-05 – 2025-02-27 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 25건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-tocilizumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -152,6 +177,7 @@ TxGNN 모델은 **강직성 척추염(Ankylosing Spondylitis)**에 효과가 있
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

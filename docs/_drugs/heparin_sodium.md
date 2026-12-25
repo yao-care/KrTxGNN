@@ -63,6 +63,27 @@ TxGNN 모델은 **단백질 C 결핍으로 인한 혈전성향증, 상염색체 
 
 그러나 이는 네트워크 기반 예측과 이론적 추론일 뿐입니다. 이번에 정리된 데이터에는 이를 뒷받침하는 임상시험이나 문헌이 없으므로, 외부 가이드라인과 증례 보고를 통한 별도 검증이 필요합니다.
 
+<!-- review:begin kr-lt-20261225-heparin_sodium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Heparin Sodium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00790907](https://clinicaltrials.gov/study/NCT00790907) | Fondaparinux Trial With Unfractionated Heparin (UFH) During Revascularization in Acute Coronary Syndromes (ACS) | Phase 4 | Completed | 3235 | GSK Investigational Site | 2009-02 – 2010-05 |
+| [NCT02100228](https://clinicaltrials.gov/study/NCT02100228) | Study Of The Blood Thinner, Apixaban, For Patients Who Have An Abnormal Heart Rhythm (Atrial Fibrillation) And Expected To Have Treatment To Put Them… | Phase 4 | Completed | 1500 | Korea University Guro Hospital · Dong-A Unversity Hospital · Keimyung University Dongsan Medical Center 외 9곳 | 2014-07-14 – 2017-02-08 |
+| [NCT00986154](https://clinicaltrials.gov/study/NCT00986154) | Comparative Investigation of Low Molecular Weight (LMW) Heparin/Edoxaban Tosylate (DU176b) Versus (LMW) Heparin/Warfarin in the Treatment of Symptomat… | Phase 3 | Completed | 8292 | Investigational Site 4513 · Investigational Site 4509 · Investigational Site 4501 외 4곳 | 2009-10 – 2013-04 |
+| [NCT01448746](https://clinicaltrials.gov/study/NCT01448746) | Optimal Prophylactic Method of Venous Thromboembolism (VTE) | Phase 3 | Unknown | 682 | Seoul St. Mary's Hospital | 2011-10 – 2017-08 |
+| [NCT01935557](https://clinicaltrials.gov/study/NCT01935557) | Randomized Comparison of Continuous and Intermittent Heparin Infusion During Catheter Ablation of Atrial Fibrillation | Phase 3 | Completed | 296 | Seoul st. mary's hospital | 2012-12 – 2015-12 |
+| [NCT00317395](https://clinicaltrials.gov/study/NCT00317395) | Study of Otamixaban Versus Unfractionated Heparin (UFH) and Eptifibatide in Non-ST Elevation Acute Coronary Syndrome | Phase 2 | Completed | 3241 | Sanofi-Aventis Administrative Office | 2006-06 – 2009-03 |
+| [NCT05498428](https://clinicaltrials.gov/study/NCT05498428) | A Study of Amivantamab in Participants With Advanced or Metastatic Solid Tumors Including Epidermal Growth Factor Receptor (EGFR)-Mutated Non-Small Ce… | Phase 2 | Recruiting | 520 | National Cancer Center · Seoul National University Bundang Hospital · Seoul National University Hospital 외 2곳 | 2022-11-11 – 2028-08-18 |
+| [NCT01044888](https://clinicaltrials.gov/study/NCT01044888) | Heparin Resistance: Predictors and Outcomes | N/A | Completed | 199 | Yonsei University Severance hospital | 2007-04 – 2008-09 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-heparin_sodium-1 -->
+
 ## 한국 시판 정보
 
 허가 목록은 일부이며, 단일 성분 주사제 중심으로 주요 5건을 나열합니다. 허가 적응증 문구는 허가 문서 링크로만 제공되어 요약하지 않았습니다.
@@ -131,6 +152,7 @@ TxGNN 점수는 높지만, 이 질환을 직접 연구한 임상시험이나 문
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

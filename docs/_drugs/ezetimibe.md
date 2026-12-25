@@ -73,6 +73,31 @@ Ezetimibe가 이 질환 자체의 치료제라고 볼 기전적 근거는 없습
 | [40911366](https://pubmed.ncbi.nlm.nih.gov/40911366/) | 2025 | Review | European Heart Journal | LDL-C, 중성지방, apoB, Lp(a) 등 지질 저하 표적 전반을 다룬 종설로, CETP 결핍증을 직접 다루지 않음 |
 | [31779098](https://pubmed.ncbi.nlm.nih.gov/31779098/) | 2019 | 동물 모델 연구 (햄스터) | International Journal of Molecular Sciences | Ldlr 이형접합 결핍 햄스터에서 PCSK9 항체의 효능을 평가한 모델 연구로, Ezetimibe나 CETP 결핍증 치료를 직접 다루지 않음 |
 
+<!-- review:begin kr-lt-20261225-ezetimibe-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Ezetimibe을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT06722521](https://clinicaltrials.gov/study/NCT06722521) | GUIDE-CAC: Statin-Ezetimibe Without Aspirin vs. Statin Monotherapy With Aspirin in High Coronary Calcification | Phase 4 | Recruiting | 7435 | Asan Medical Center | 2025-07-09 – 2032-10-31 |
+| [NCT06186037](https://clinicaltrials.gov/study/NCT06186037) | Clinical Comparison of Low-dose Rosuvastatin Plus Ezetimibe Combination Therapy and High-dose Rosuvastatin Monotherapy in Patients With Minimal to Int… | Phase 4 | Recruiting | 6356 | St. Vincent's Hospital | 2024-02-01 – 2029-02-28 |
+| [NCT05845424](https://clinicaltrials.gov/study/NCT05845424) | High-intensity Statin and Ezetimibe Therapy for Asymptomatic Patients With Positive Coronary Calcium | Phase 4 | Recruiting | 6000 | SamsungMedicalCenter | 2023-07-03 – 2030-06-30 |
+| [NCT05579626](https://clinicaltrials.gov/study/NCT05579626) | Comparison of Low-Intensity Statin Plus Ezetimibe Versus High-Intensity Statin Therapy on Risk of New-Onset Diabetes Mellitus (PROVE-DM) | Phase 4 | Enrolling By Invitation | 4000 | Bycheon Sejong Hospital · Gyeongsang National University Changwon Hospital · Chungbuk National University Hospital 외 28곳 | 2023-03-14 – 2030-12-31 |
+| [NCT04499859](https://clinicaltrials.gov/study/NCT04499859) | Low Dose Rosuvastatin Plus Ezetimibe Versus High-dose Rosuvastatin in AMI | Phase 4 | Recruiting | 3548 | Bucheon St.Mary Hospital · St.Vincent's Hospital · Uijeongbu St.Mary's Hospital 외 4곳 | 2020-10-01 – 2027-08-30 |
+| [NCT03993236](https://clinicaltrials.gov/study/NCT03993236) | Study on Rosuvastatin+Ezetimibe and Rosuvastatin for LDL-C Goal in Patients With Recent Ischemic Stroke | Phase 4 | Completed | 584 | Korea University Ansan Hospital · Hallym University Medical Center · Myongji Hospital 외 9곳 | 2019-09-09 – 2021-09-27 |
+| [NCT04826354](https://clinicaltrials.gov/study/NCT04826354) | Effects of Statin for Elderly Patients With Atherosclerotic Cardiovascular Disease | Phase 4 | Completed | 582 | Kangbuk Samsung Hospital · Korea University Anam Hospital | 2021-08-11 – 2023-06-28 |
+| [NCT06767345](https://clinicaltrials.gov/study/NCT06767345) | Comparison of Moderate-Intensity Statin Plus Ezetimibe vs. High-Intensity Statin for Coronary Plaque Stabilization | Phase 4 | Active Not Recruiting | 410 | Korea University Anam Hospital · Inje University Ilsan Paik Hospital · Kyung Hee University Hospital 외 4곳 | 2025-05-12 – 2028-06-25 |
+| [NCT05884502](https://clinicaltrials.gov/study/NCT05884502) | A Multicenter Study to Evaluate the Effect of High Dose Rosuvastatin Versus Rosuvastatin and Ezetimibe in Stroke | Phase 4 | Unknown | 330 | Korea University Ansan Hospital · Korea University Anam Hospital · Koera University Guro Hospital | 2022-09-01 – 2024-12-31 |
+| [NCT07799779](https://clinicaltrials.gov/study/NCT07799779) | Early Intensive Lipid-Lowering With Inclisiran for Plaque Stabilization in Acute Coronary Syndrome | Phase 4 | Not Yet Recruiting | 294 | Seoul National University Bundang Hospital | 2026-11-30 – 2029-09 |
+| [NCT03169985](https://clinicaltrials.gov/study/NCT03169985) | Randomized Controlled Trial of Moderate-Intensity Rosuvastatin With Ezetimibe Combination Therapy Versus High-Intensity Rosuvastatin on Progression of… | Phase 4 | Active Not Recruiting | 280 | Samsung Medical Center | 2017-07-12 – 2027-01-28 |
+| [NCT04080310](https://clinicaltrials.gov/study/NCT04080310) | Efficacy and Safety of Combination Therapy of Moderate-intensity Statin and Ezetimibe Compared to High-intensity Statin | Phase 4 | Completed | 270 | Seoul National University Bundang Hospital | 2018-03-15 – 2019-09-17 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 58건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-ezetimibe-1 -->
+
 ## 한국 시판 정보
 
 아래는 확인된 허가 중 일부이며, 전체 목록이 아닐 수 있습니다. 허가 적응증 원문은 링크로만 제공되어 요약하지 못했습니다. 이 목록의 제품 중 다수는 스타틴 등과의 복합제이므로, 단일 성분 Ezetimibe의 허가 현황으로 해석해서는 안 됩니다.
@@ -153,6 +178,7 @@ CETP 결핍증은 그 자체로 치료 대상이 아닌 유전적 상태이며, 
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c37c695b-fb40-423c-9b73-d1aa58a34db9) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

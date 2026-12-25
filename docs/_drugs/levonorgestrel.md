@@ -76,6 +76,22 @@ Levonorgestrel은 합성 프로게스틴 계열 약물로, 한국에서 단일 �
 | [11727177](https://pubmed.ncbi.nlm.nih.gov/11727177/) | 2001 | Review | Semin Reprod Med | levonorgestrel 방출 자궁내 시스템의 내막 작용 개관 |
 | [1324552](https://pubmed.ncbi.nlm.nih.gov/1324552/) | 1992 | 비교 문헌 | Acta Obstet Gynecol Scand Suppl | 노르게스티메이트의 낮은 안드로겐 활성을 다른 프로게스틴과 비교 |
 
+<!-- review:begin kr-lt-20261225-levonorgestrel-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Levonorgestrel을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00884260](https://clinicaltrials.gov/study/NCT00884260) | GA Levonorgestrel Intrauterine Contraceptive System (LCS) Phase III Study China | Phase 3 | Completed | 918 | Sungnam-si · Seoul | 2009-04 – 2013-06 |
+| [NCT01234818](https://clinicaltrials.gov/study/NCT01234818) | Management of Endometrial Hyperplasia With a LNG-IUS: Multicenter Study: KGOG2006 | Phase 2 | Unknown | 80 | Gangnam CAH medical center | 2010-11 – 2012-12 |
+| [NCT01594879](https://clinicaltrials.gov/study/NCT01594879) | Treatment With Medroxyprogesterone Acetate Plus LNG-IUS in Young Women With Early Stage Endometrial Cancer | Phase 2 | Unknown | 39 | Gangnam CHA medical center | 2012-01 – 2014-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 3건이 확인되었고 그중 3건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-levonorgestrel-1 -->
+
 ## 한국 시판 정보
 
 주요 허가 5건입니다.
@@ -165,6 +181,7 @@ Levonorgestrel은 합성 프로게스틴 계열 약물로, 한국에서 단일 �
 | 2026-11-24 | 단일·복합 표기: “단일 성분 허가 중 주요 5건입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-25 | 허가 건수: “전체 허가는 20건이며, 이 중 유효 18건과 취소 2건이 확인됩니다.” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 18건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

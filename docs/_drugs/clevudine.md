@@ -74,6 +74,31 @@ C형 간염 바이러스(HCV)는 DNA가 아닌 RNA 바이러스로, NS5B RNA 의
 
 두 편 모두 클레부딘의 C형 간염 효과를 직접 검증한 연구가 아닙니다.
 
+<!-- review:begin kr-lt-20261225-clevudine-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Clevudine을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01264094](https://clinicaltrials.gov/study/NCT01264094) | A Study to Evaluate the Efficacy and the Change of sAg Levels in Chronic Hepatitis B Patients Receiving Clevudine Treatment Over the Long Period | Phase 4 | Terminated | 200 | Gangnam Severance Hospital | 2009-11 – 2015-06 |
+| [NCT01264133](https://clinicaltrials.gov/study/NCT01264133) | A Study With Clevudine Monotherapy or Adefovir and Clevudine Combination in Patients With Chronic Hepatitis B | Phase 4 | Terminated | 200 | Samsung Medical Center | 2009-09 – 2014-12 |
+| [NCT00558818](https://clinicaltrials.gov/study/NCT00558818) | Long-term Study With Clevudine | Phase 4 | Completed | 150 | KoreaUniversity Guro Hospital | 2007-06 – 2011-09 |
+| [NCT00558493](https://clinicaltrials.gov/study/NCT00558493) | Switching Study From Lamivudine to Clevudine in the Chronic Hepatitis B Patients | Phase 4 | Completed | 100 | Youngnam University Medical Center | 2007-11 |
+| [NCT01266005](https://clinicaltrials.gov/study/NCT01266005) | A Study to Compare and Evaluate Intrahepatic cccDNA Reduction After Administrating Clevudine or Entecavir in the Chronic HBV Patients | Phase 4 | Terminated | 75 | 9 Sites | 2009-08 – 2014-01 |
+| [NCT00501124](https://clinicaltrials.gov/study/NCT00501124) | Safety and Efficacy Study of Clevudine Compared With Clevudine and Vaccine in Patient With HBeAg(+) Chronic HBV | Phase 4 | Completed | 70 | Dankook University Hospital · Soon Chun Hyang University Cheonan Hospital · The Catholic University of Korea, Daejeon St. Mary's Hospital 외 4곳 | 2007-05 |
+| [NCT01264354](https://clinicaltrials.gov/study/NCT01264354) | An Open Study to Evaluate the Efficacy, Safety of Clevudine Monotherapy or Adefovir and Clevudine Combination in Patients With Chronic Hepatitis B | Phase 4 | Completed | 60 | Samsung Medical Center | 2010-03 – 2013-02 |
+| [NCT01264367](https://clinicaltrials.gov/study/NCT01264367) | A Study to Evaluate the Efficacy and Safety of Clevudine and Peg-interferon in Sequence Compared With Clevudine Alone in the Patients With HBeAg(+) Ch… | Phase 4 | Completed | 60 | Uijeongbu St.Mary's Hospital | 2008-12 – 2014-05 |
+| [NCT00641082](https://clinicaltrials.gov/study/NCT00641082) | A Double-Blind Randomized Clinical Trial Comparing the Safety and Antiviral Activity of 48-week Clevudine and Adefovir Dipivoxil in HBeAg(-) Chronic H… | Phase 4 | Completed | 43 | Seoul National University Bundang Hospital · Seoul National University Hospital | 2008-02 |
+| [NCT01263002](https://clinicaltrials.gov/study/NCT01263002) | A Study With Clevudine Monotherapy or Adefovir and Clevudine Combination in Proportion to Roadmap Concept in Patients With HBV Associated-HCC | Phase 4 | Completed | 33 | Seoul National University Hospital | 2010-06 – 2013-09 |
+| [NCT00798460](https://clinicaltrials.gov/study/NCT00798460) | Efficacy of Clevudine Plus Lamivudine for Lamivudine-resistant Chronic Hepatitis B Patients | Phase 4 | Terminated | 30 | Ilsanpaik hospital | 2008-12 – 2010-11 |
+| [NCT00313287](https://clinicaltrials.gov/study/NCT00313287) | Safety and Antiviral Activity Study of Clevudine 30 mg QD in Patient With Chronic HBV | Phase 3 | Terminated | 180 | St. Mercy's Hospital · Pusan Paik Hospital · Kangbuk Samsung Hospital 외 30곳 | 2003-06 – 2004-11 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 21건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-clevudine-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -130,6 +155,7 @@ HCV는 HBV와 복제 기전과 표적 효소가 달라 기전적 근거가 없�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

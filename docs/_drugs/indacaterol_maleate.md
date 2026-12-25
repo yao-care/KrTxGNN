@@ -68,6 +68,27 @@ TxGNN 모델은 **신성 항이뇨호르몬 부적절 분비 증후군(nephrogen
 
 현재 이 질환과 관련된 문헌이 없습니다.
 
+<!-- review:begin kr-lt-20261225-indacaterol_maleate-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Indacaterol Maleate을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02566031](https://clinicaltrials.gov/study/NCT02566031) | A Randomized, Multicenter, Open-label, Parallel-group, 12-week Study to Assess the Efficacy and Safety of Switching From Tiotropium to QVA149 (Indacat… | Phase 4 | Completed | 379 | Novartis Investigative Site | 2013-03-23 – 2018-06-04 |
+| [NCT02554786](https://clinicaltrials.gov/study/NCT02554786) | A Multicenter Randomized 52 Week Treatment Double-blind, Triple Dummy Parallel Group Study to Assess the Efficacy and Safety of QMF149 Compared to Mom… | Phase 3 | Completed | 2216 | Novartis Investigative Site | 2015-12-29 – 2019-06-28 |
+| [NCT00463567](https://clinicaltrials.gov/study/NCT00463567) | 26 Week Efficacy, Safety and Tolerability Study of Indacaterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 2/3 | Completed | 2059 | Novartis Investigator Site · Novartis | 2007-04 – 2008-08 |
+| [NCT00393458](https://clinicaltrials.gov/study/NCT00393458) | Efficacy, Safety, and Tolerability of Once Daily Indacaterol in Chronic Obstructive Pulmonary Disease (COPD) Using Formoterol Twice Daily as Active Co… | Phase 3 | Completed | 1732 | Novartis Investigator Site · Novartis | 2006-10 – 2008-07 |
+| [NCT01315249](https://clinicaltrials.gov/study/NCT01315249) | QVA149 Versus Fluticasone/Salmeterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 523 | Novartis Investigative Site | 2011-03 – 2012-03 |
+| [NCT00794157](https://clinicaltrials.gov/study/NCT00794157) | Confirmatory Study of Indacaterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 347 | Novartis Investigator Site · Novartis Investigative Site | 2008-11 – 2009-10 |
+| [NCT01778062](https://clinicaltrials.gov/study/NCT01778062) | Indacaterol EfectIveness In COPD Patients With Tuberculosis History | Phase 3 | Completed | 136 | Novartis Investigative Site | 2013-02 – 2014-09 |
+| [NCT01609478](https://clinicaltrials.gov/study/NCT01609478) | Efficacy, Safety and Pharmacokinetics of Indacaterol Acetate in Patients With Persistent Asthma | Phase 2 | Completed | 335 | Novartis Investigative Site | 2012-08 – 2013-07 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-indacaterol_maleate-1 -->
+
 ## 한국 시판 정보
 
 단일 성분 제제 6건과 복합제 6건이 유효 상태입니다. 아래는 단일 성분 제제입니다.
@@ -129,6 +150,7 @@ TxGNN 모델은 **신성 항이뇨호르몬 부적절 분비 증후군(nephrogen
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 8건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

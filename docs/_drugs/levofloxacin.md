@@ -68,6 +68,29 @@ Levofloxacin은 광범위 플루오로퀴놀론계 항균제입니다. TxGNN 모
 |------|-----|------|------|---------|
 | [30055152](https://pubmed.ncbi.nlm.nih.gov/30055152/) | 2018 | 집단 발생 보고 | American Journal of Ophthalmology | 대만 수영장 물 오염과 관련된 미포자충 각결막염 집단 발생 보고. Levofloxacin의 효과에 대한 자료는 없음 |
 
+<!-- review:begin kr-lt-20261225-levofloxacin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Levofloxacin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT02618057](https://clinicaltrials.gov/study/NCT02618057) | Effects of Oral Steroid in Mycoplasma Pneumoniae Pneumonia | Phase 4 | Unknown | 80 | Seoul National University Children's Hospital | 2016-06 – 2020-12 |
+| [NCT00840580](https://clinicaltrials.gov/study/NCT00840580) | Effect on Wound Healing of Vigamox Versus Cravit | Phase 4 | Completed | 79 | Seoul | 2009-01 |
+| [NCT02573610](https://clinicaltrials.gov/study/NCT02573610) | Study of DE-108 Ophthalmic Solution in Patients Who Are Scheduled for Cataract Surgery | Phase 3 | Completed | 576 | Kyungpook National University Hospital · Asan Medical Center · Kim's eye Hospital 외 3곳 | 2015-09-21 – 2017-03-31 |
+| [NCT02166476](https://clinicaltrials.gov/study/NCT02166476) | Efficacy/Safety of Meropenem-Vaborbactam Compared to Piperacillin-Tazobactam in Adults With cUTI and AP | Phase 3 | Completed | 550 | Gyeonggi-do | 2014-11-20 – 2016-04-28 |
+| [NCT00453349](https://clinicaltrials.gov/study/NCT00453349) | A Trial Comparing Moxifloxacin Versus Levofloxacin Plus Metronidazole In Uncomplicated Pelvic Inflammatory Disease | Phase 3 | Completed | 460 | Seoul | 2007-01 – 2008-05 |
+| [NCT01055145](https://clinicaltrials.gov/study/NCT01055145) | Comparison of the Effect Between Levofloxacin and Moxifloxacin Among MDR-TB Patients | Phase 3 | Terminated | 182 | Korea University Ansan Hospital · Catholic University of Korea Bucheon St. Mary's Hospital · Bundang CHA Hospital 외 26곳 | 2010-03 – 2012-10 |
+| [NCT02619994](https://clinicaltrials.gov/study/NCT02619994) | Treatment Shortening of MDR-TB Using Existing and New Drugs | Phase 2 | Completed | 214 | Division of Pulmonology and Critical Care Medicine, Department of Internal Medicine and Lung Institute of Medical Research Center, Seoul National University College of Medicine | 2016-01 – 2021-06 |
+| [NCT06977347](https://clinicaltrials.gov/study/NCT06977347) | Appropriateness of Antibiotic Combination Therapy for Severe Community-acquired Pneumonia in South Korea | N/A | Not Yet Recruiting | 100 | Hanyang University Seoul Hospital | 2025-06-15 – 2027-02-01 |
+| [NCT02212795](https://clinicaltrials.gov/study/NCT02212795) | Evaluation of Pharmacokinetics Profiles and Bactericidal Activity of Zabofloxacin | Phase 1 | Completed | 18 | Chonbuk National University Hospital | 2014-05 – 2014-09 |
+| [NCT02128308](https://clinicaltrials.gov/study/NCT02128308) | Clinical Trial to Investigate the Pharmacokinetics of Second-Line Anti-Tuberculosis Agents | Phase 1 | Completed | 16 | Seoul National University Bundang Hospital | 2013-11 – 2014-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 10건이 확인되었고 그중 10건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-levofloxacin-1 -->
+
 ## 한국 시판 정보
 
 일부 허가만 발췌한 목록입니다(허가 건수와 상태는 빠른 개요 참조). 허가 적응증은 허가사항 문서 링크로만 제공되어 요약할 수 없으며, 상세 내용은 해당 허가사항을 참조하세요.
@@ -145,6 +168,7 @@ Levofloxacin은 광범위 플루오로퀴놀론계 항균제입니다. TxGNN 모
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: levofloxacin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5) |
 | 2026-11-25 | 허가 건수: “일부 허가만 발췌한 목록입니다(총 20건).” → 건수를 쓰지 않도록 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

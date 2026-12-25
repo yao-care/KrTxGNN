@@ -70,6 +70,31 @@ TxGNN 모델은 **폴리클로날 과점성 증후군(Polyclonal Hyperviscosity 
 
 폴리클로날 과점성 증후군에 대한 관련 문헌이 현재 없습니다.
 
+<!-- review:begin kr-lt-20261225-moxifloxacin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Moxifloxacin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01792700](https://clinicaltrials.gov/study/NCT01792700) | Long-term Follow up Helicobacter Pylori Reinfection Rate After Second-Line Treatment: Bismuth-Containing Quadruple Therapy Versus Moxifloxacin-Based T… | Phase 4 | Completed | 648 | Seoul National University Bundang Hospital | 2003-01 – 2010-12 |
+| [NCT00840580](https://clinicaltrials.gov/study/NCT00840580) | Effect on Wound Healing of Vigamox Versus Cravit | Phase 4 | Completed | 79 | Seoul | 2009-01 |
+| [NCT01968733](https://clinicaltrials.gov/study/NCT01968733) | Efficacy and Safety Study of Intravenous to Oral Solithromycin (CEM-101) Compared to Intravenous to Oral Moxifloxacin in Treatment of Patients With Co… | Phase 3 | Completed | 863 | Anyang-si · Seoul · Ansan-si 외 2곳 | 2013-11 – 2015-09 |
+| [NCT02531438](https://clinicaltrials.gov/study/NCT02531438) | Omadacycline vs Moxifloxacin for the Treatment of CABP (EudraCT #2013-004071-13) | Phase 3 | Completed | 774 | Site 293 · Site 291 · Site 292 외 1곳 | 2015-11 – 2017-03-10 |
+| [NCT02813694](https://clinicaltrials.gov/study/NCT02813694) | Study to Compare Lefamulin to Moxifloxacin for the Treatment of Adults With Pneumonia | Phase 3 | Completed | 738 | Site 2254 · Site 2257 · Site 2253 외 4곳 | 2016-08 – 2018-01 |
+| [NCT07209761](https://clinicaltrials.gov/study/NCT07209761) | A Study of Quabodepistat-containing Regimens for the Treatment of Drug-resistant Pulmonary Tuberculosis | Phase 3 | Recruiting | 532 | The Catholic University of Korea, Incheon St. Mary's Hospital · Pusan National University Hospital · Asan Medical Center - Pulmonology | 2025-10-16 – 2028-09-29 |
+| [NCT00453349](https://clinicaltrials.gov/study/NCT00453349) | A Trial Comparing Moxifloxacin Versus Levofloxacin Plus Metronidazole In Uncomplicated Pelvic Inflammatory Disease | Phase 3 | Completed | 460 | Seoul | 2007-01 – 2008-05 |
+| [NCT00769171](https://clinicaltrials.gov/study/NCT00769171) | Dragon Study (the Safety and Efficacy for Treatment of Patients With Complicated Intra Abdominal Infections) | Phase 3 | Completed | 364 | Uijeongbu-si · Incheon · Seoul | 2005-10 – 2007-01 |
+| [NCT01658020](https://clinicaltrials.gov/study/NCT01658020) | A Study to Evaluate Efficacy and Safety Profile of Zabofloxacin Tablet 400mg and Moxifloxacin Tablet 400mg | Phase 3 | Completed | 345 | Asan Medical Center | 2012-08 – 2014-08 |
+| [NCT01055145](https://clinicaltrials.gov/study/NCT01055145) | Comparison of the Effect Between Levofloxacin and Moxifloxacin Among MDR-TB Patients | Phase 3 | Terminated | 182 | Korea University Ansan Hospital · Catholic University of Korea Bucheon St. Mary's Hospital · Bundang CHA Hospital 외 26곳 | 2010-03 – 2012-10 |
+| [NCT02098486](https://clinicaltrials.gov/study/NCT02098486) | Comparisons of Intravenous Ceftriaxone With Intravenous Moxifloxacin in ERCP | Phase 2 | Completed | 86 | Sungkyunkwan University Kangbuk Samsung Hospital | 2014-03 – 2015-09 |
+| [NCT02373280](https://clinicaltrials.gov/study/NCT02373280) | The Efficacy of the 7 Days Tailored Therapy as the 1st Eradication of H. Pylori Infection | N/A | Recruiting | 600 | Seoul National University Bundang Hospital | 2014-08 – 2027-12 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 19건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-moxifloxacin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -147,6 +172,7 @@ TxGNN 모델은 **폴리클로날 과점성 증후군(Polyclonal Hyperviscosity 
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Moxifloxacin (moxifloxacin hydrochloride) prescribing information, Kesin Pharma Corportation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6d3ff1-e853-a3d8-e063-6394a90a18f5) |
 | 2026-11-24 | 단일·복합 표기: “전체 20건(모두 단일제, 유효)이며, 점안액·정제·주사제가 포함됩니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

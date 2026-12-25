@@ -80,6 +80,31 @@ TxGNN 모델은 **지방육종(liposarcoma)**에 효과가 있을 수 있다고 
 | [40975452](https://pubmed.ncbi.nlm.nih.gov/40975452/) | 2025 | Review | Crit Rev Oncol Hematol | 진행성 연부조직육종 1차 치료 후 유지요법 |
 | [33290314](https://pubmed.ncbi.nlm.nih.gov/33290314/) | 2021 | 후향 연구 | Anti-Cancer Drugs | 다른 약물(anlotinib)의 지방육종 효능·안전성 |
 
+<!-- review:begin kr-lt-20261225-regorafenib-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Regorafenib을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT05425940](https://clinicaltrials.gov/study/NCT05425940) | Study of XL092 + Atezolizumab vs Regorafenib in Participants With Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 901 | Exelixis Clinical Site #36 · Exelixis Clinical Site #29 · Exelixis Clinical Site #28 외 8곳 | 2022-09-07 – 2027-01-31 |
+| [NCT05328908](https://clinicaltrials.gov/study/NCT05328908) | A Study of Nivolumab-relatlimab Fixed-dose Combination Versus Regorafenib or TAS-102 in Participants With Later-lines of Metastatic Colorectal Cancer | Phase 3 | Terminated | 769 | Local Institution - 0072 · Local Institution - 0073 · Local Institution - 0129 외 3곳 | 2022-04-28 – 2025-07-14 |
+| [NCT01774344](https://clinicaltrials.gov/study/NCT01774344) | Study of Regorafenib After Sorafenib in Patients With Hepatocellular Carcinoma | Phase 3 | Completed | 573 | Busan · Daegu · Seoul | 2013-05-14 – 2019-07-05 |
+| [NCT04776148](https://clinicaltrials.gov/study/NCT04776148) | Study of Lenvatinib (MK-7902/E7080) in Combination With Pembrolizumab (MK-3475) Versus Standard of Care in Participants With Metastatic Colorectal Can… | Phase 3 | Completed | 563 | Korea University Anam Hospital ( Site 1806) · Seoul National University Hospital-Internal Medicine ( Site 1800) · Severance Hospital, Yonsei University Health System-Medical oncology ( Site 1801) 외 3곳 | 2021-03-29 – 2024-09-27 |
+| [NCT03465722](https://clinicaltrials.gov/study/NCT03465722) | (VOYAGER) Study of Avapritinib vs Regorafenib in Patients With Locally Advanced Unresectable or Metastatic GIST | Phase 3 | Completed | 476 | Ajou University Hospital · Asan Medical Center · Samsung Medical Center 외 2곳 | 2018-03-26 – 2021-09-15 |
+| [NCT04879368](https://clinicaltrials.gov/study/NCT04879368) | RegoNivo vs Standard of Care Chemotherapy in AGOC | Phase 3 | Completed | 462 | Hallym University Sacred Heart Hospital · Dong-A University Hospital · Haeundae Paik Hospital 외 15곳 | 2021-05-05 – 2025-04-30 |
+| [NCT05064059](https://clinicaltrials.gov/study/NCT05064059) | A Study of Coformulated Favezelimab/Pembrolizumab (MK-4280A) Versus Standard of Care in Subjects With Previously Treated Metastatic PD-L1 Positive Col… | Phase 3 | Completed | 441 | Asan Medical Center ( Site 0650) · Seoul National University Hospital ( Site 0653) · Severance Hospital ( Site 0652) 외 1곳 | 2021-11-10 – 2025-02-21 |
+| [NCT02788279](https://clinicaltrials.gov/study/NCT02788279) | A Study to Investigate Efficacy and Safety of Cobimetinib Plus Atezolizumab and Atezolizumab Monotherapy Versus Regorafenib in Participants With Metas… | Phase 3 | Completed | 363 | National Cancer Center · Chonnam National University Hwasun Hospital · Seoul National University Hospital 외 3곳 | 2016-07-05 – 2018-12-26 |
+| [NCT07379047](https://clinicaltrials.gov/study/NCT07379047) | Efficacy and Safety of NB003 in Patients With Advanced Gastrointestinal Stromal Tumors (GIST) | Phase 2/3 | Recruiting | 255 | Seoul National University Bundang Hospital · Asan Medical Center · Kangbuk Samsung Hospital 외 2곳 | 2026-05-11 – 2028-09-01 |
+| [NCT02773524](https://clinicaltrials.gov/study/NCT02773524) | A Study of Regorafenib in Refractory Advanced Gastro-Oesophageal Cancer | Phase 3 | Unknown | 250 | Hallym University Sacred Heart Hospital · Dong-A University Hospital · Chonbuk National University Hospital 외 12곳 | 2016-11 – 2022-12 |
+| [NCT01584830](https://clinicaltrials.gov/study/NCT01584830) | Asian Subjects With Metastatic Colorectal Cancer Treated With Regorafenib or Placebo After Failure of Standard Therapy | Phase 3 | Completed | 204 | Seoul | 2012-04 – 2016-01 |
+| [NCT01271712](https://clinicaltrials.gov/study/NCT01271712) | Study of Regorafenib as a 3rd-line or Beyond Treatment for Gastrointestinal Stromal Tumors (GIST) | Phase 3 | Completed | 199 | Goyang-si · Busan · Seoul | 2011-01-04 – 2019-04-15 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 32건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-regorafenib-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -149,6 +174,7 @@ TxGNN 모델은 **지방육종(liposarcoma)**에 효과가 있을 수 있다고 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 2건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

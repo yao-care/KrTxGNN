@@ -79,6 +79,29 @@ Rifampicin은 항결핵 항생제로, 국내에서는 단일 성분 경구제(�
 | [30347565](https://pubmed.ncbi.nlm.nih.gov/30347565/) | 2018 | 유전형·감수성 연구 | Zhonghua Yan Ke Za Zhi | 황색포도알균 각막염·결막염 균주 34건의 유전형과 감수성을 분석했습니다. |
 | [33607832](https://pubmed.ncbi.nlm.nih.gov/33607832/) | 2021 | 증례 보고 | Medicine | 소아 원발성 부비동 결핵에 동반된 수포성 각결막염 사례입니다. |
 
+<!-- review:begin kr-lt-20261225-rifampicin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Rifampicin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT04485156](https://clinicaltrials.gov/study/NCT04485156) | Treatment Shortening of Drug-Sensitive Pulmonary Tuberculosis Using High Dose Rifampicin (Hi-DoRi-3) | Phase 3 | Not Yet Recruiting | 926 | Division of Pulmonology and Critical Care Medicine, Department of Internal Medicine and Lung Institute of Medical Research Center, Seoul National University College of Medicine | 2020-09 – 2026-12 |
+| [NCT04630145](https://clinicaltrials.gov/study/NCT04630145) | A Study of Bedaquiline Administered as Part of a Treatment Regimen With Clarithromycin and Ethambutol in Adult Patients With Treatment-refractory Myco… | Phase 2/3 | Completed | 129 | Chonnam National University Hospital · The Catholic University of Korea, Incheon St. Mary's Hospital · Asan Medical Center 외 1곳 | 2021-01-08 – 2025-11-14 |
+| [NCT02197247](https://clinicaltrials.gov/study/NCT02197247) | Study to Assess the Effect of Rifampicin on Blood Levels and Safety of AZD9291, in Patients With EGFRm+ NSCLC | Phase 1 | Completed | 41 | Research Site | 2014-12-04 – 2021-05-26 |
+| [NCT01426906](https://clinicaltrials.gov/study/NCT01426906) | Pharmacokinetic Drug Interaction Study in Healthy Male Subjects | Phase 1 | Completed | 24 | Asan Medical Center | 2011-01 – 2011-03 |
+| [NCT00816426](https://clinicaltrials.gov/study/NCT00816426) | Measurement of Anti-TB Drugs in Lung Tissue From Patients Having Surgery to Treat Tuberculosis | Phase 1 | Completed | 19 | Pusan National Unversity Hospital (PNUH) · Asan Medical Center · National Medical Center | 2008-12-29 – 2017-12-29 |
+| [NCT05991401](https://clinicaltrials.gov/study/NCT05991401) | Evaluate the Effect of Clarithromycin/Rifampicin on the Pharmacokinetics of DA-8010 in Healthy Adults | Phase 1 | Completed | 18 | Seoul National University Hospital | 2023-08-18 – 2023-11-17 |
+| [NCT01760642](https://clinicaltrials.gov/study/NCT01760642) | Identification and Evaluation of Endogenous Markers for the Assessment of CYP3A Activity | Phase 1 | Completed | 16 | Seoul National Universtiy Hospital | 2012-12 – 2013-09 |
+| [NCT05575297](https://clinicaltrials.gov/study/NCT05575297) | A Drug-drug Interaction Study to Evaluate the Effect of Rifampicin and Febuxostat on the Pharmacokinetics of Methotrexate in Healthy Subjects | Phase 1 | Completed | 12 | Seoul National University Bundang Hospital | 2021-12-20 – 2022-05-09 |
+| [NCT07196449](https://clinicaltrials.gov/study/NCT07196449) | Drug-Drug Interaction of Rifampicin and Cyclosporine on Methotrexate Pharmacokinetics in Healthy Subjects | Phase 1 | Active Not Recruiting | 12 | Seoul National University Bundang Hospital | 2025-05-14 – 2026-04-14 |
+| [NCT06108453](https://clinicaltrials.gov/study/NCT06108453) | A Drug-drug Interaction Study to Evaluate the Effect of Rifampicin on the Pharmacokinetics of Methotrexate in Elderly Subjects | Phase 1 | Unknown | 10 | Seoul National University Bundang Hospital | 2023-08-21 – 2024-11-24 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 10건이 확인되었고 그중 10건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-rifampicin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -163,6 +186,7 @@ Rifampicin은 항결핵 항생제로, 국내에서는 단일 성분 경구제(�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: rifampin prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8be91604-d7cd-4f2b-997d-e3364e4092e5) |
 | 2026-11-24 | 허가 건수: “14건 중 일부는 수출용 허가입니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 13건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

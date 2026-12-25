@@ -80,6 +80,24 @@ TxGNN 모델은 **결막염(Conjunctivitis)**에 효과가 있을 수 있다고 
 | [12226788](https://pubmed.ncbi.nlm.nih.gov/12226788/) | 2002 | 증례 보고 | Dtsch Med Wochenschr | BCG 방광 내 주입 후 만성 반응성 관절염 및 결막염 |
 | [1363080](https://pubmed.ncbi.nlm.nih.gov/1363080/) | 1992 | 리뷰 (부작용) | Optom Clin | 전신 약물의 안구 부작용 정리, 치료 근거 아님 |
 
+<!-- review:begin kr-lt-20261225-isoniazid-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Isoniazid을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT00931736](https://clinicaltrials.gov/study/NCT00931736) | Randomized Clinical Trial Comparing 4RIF vs. 9INH for LTBI Treatment-effectiveness | Phase 3 | Completed | 6031 | Korean Institute of Tuberculosis | 2009-08 – 2017-04 |
+| [NCT04485156](https://clinicaltrials.gov/study/NCT04485156) | Treatment Shortening of Drug-Sensitive Pulmonary Tuberculosis Using High Dose Rifampicin (Hi-DoRi-3) | Phase 3 | Not Yet Recruiting | 926 | Division of Pulmonology and Critical Care Medicine, Department of Internal Medicine and Lung Institute of Medical Research Center, Seoul National University College of Medicine | 2020-09 – 2026-12 |
+| [NCT01087190](https://clinicaltrials.gov/study/NCT01087190) | Isoniazid (INH) Treatment Based on ELISPOT Assay | N/A | Completed | 831 | Asan Medical Center | 2010-06 – 2013-11 |
+| [NCT00816426](https://clinicaltrials.gov/study/NCT00816426) | Measurement of Anti-TB Drugs in Lung Tissue From Patients Having Surgery to Treat Tuberculosis | Phase 1 | Completed | 19 | Pusan National Unversity Hospital (PNUH) · Asan Medical Center · National Medical Center | 2008-12-29 – 2017-12-29 |
+| [NCT03665402](https://clinicaltrials.gov/study/NCT03665402) | A Pharamcogenomic Study for Isoniazid According to NAT2 Polymorphism Status | N/A | Completed | 16 | Seoul National University Hospital Clinical Trials Center | 2018-05-13 – 2019-03-31 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 5건이 확인되었고 그중 5건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-isoniazid-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -151,6 +169,7 @@ TxGNN 점수는 높지만 임상시험이 없고, 문헌은 결핵 관련 결막
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

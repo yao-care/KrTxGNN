@@ -70,6 +70,27 @@ predicted_indications: ["punctate epithelial keratoconjunctivitis", "otitis exte
 |------|-----|------|------|---------|
 | [1424659](https://pubmed.ncbi.nlm.nih.gov/1424659/) | 1992 | 증례 보고 | Cornea | 클라미디아 여포성 결막염 2례에서 경구 테트라사이클린 또는 독시사이클린으로 여포는 소실되었으나, 이후 양안에 점상 상피성 각막염이 재발함 |
 
+<!-- review:begin kr-lt-20261225-doxycycline-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Doxycycline을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07306234](https://clinicaltrials.gov/study/NCT07306234) | Doxycycline vs. Macrolide for MRMP (DOMINO) | Phase 4 | Not Yet Recruiting | 208 | Department of Pediatrics, Pusan National University School of Medicine, Pusan National University Children's Hospital, Yangsan, Republic of Korea · Department of Pediatrics, Gyeongsang National University College of Medicine, Gyeongsang National University Changwon Hospital, Changwon, Republic of Korea · Department of Pediatrics, Chosun University College of Medicine, Chosun University Hospital, Gwangju, Republic of Korea 외 10곳 | 2026-03-01 – 2029-02-28 |
+| [NCT00883818](https://clinicaltrials.gov/study/NCT00883818) | Microorganism in Overactive Bladder Patients | Phase 4 | Completed | 84 | Inha University College of Medicine · Kangnam St. Mary's Hospital, The Catholic University of Korea · Asan Medical Center, Ulsan College of Medicine | 2007-01 – 2007-12 |
+| [NCT00351182](https://clinicaltrials.gov/study/NCT00351182) | Controlled Trial: 5-day Course of Telithromycin Versus Doxycycline for the Treatment of Mild to Moderate Scrub Typhus | Phase 3 | Completed | 92 | Chosun University Hospital | 2005-09 – 2005-12 |
+| [NCT06120140](https://clinicaltrials.gov/study/NCT06120140) | Enhanced Dermatological Care to Reduce Rash and Paronychia in Epidermal Growth Factor Receptor (EGRF)-Mutated Non-Small Cell Lung Cancer (NSCLC) Treat… | Phase 2 | Active Not Recruiting | 305 | Chungbuk National University Hospital · Gachon University Gil Medical Center · Severance Hospital Yonsei University Health System | 2024-02-16 – 2030-06-30 |
+| [NCT01465802](https://clinicaltrials.gov/study/NCT01465802) | Study Of Dacomitinib (PF-00299804) In Advanced NSCLC Patients (Post Chemo Or Select First Line) To Evaluate Prophylactic Intervention On Derm And GI A… | Phase 2 | Completed | 236 | Seoul National University Hospital · Severance Hospital, Yonsei University Health System | 2011-12-26 – 2015-05-18 |
+| [NCT01499225](https://clinicaltrials.gov/study/NCT01499225) | A Clinical Trial of YH14642 in Patients With Chronic Periodontal Disease | Phase 2 | Completed | 162 | Seoul National University Dental Hospital | 2011-12 |
+| [NCT00568711](https://clinicaltrials.gov/study/NCT00568711) | Controlled Trial: 5-day Course of Rifampin Versus Doxycycline for the Treatment of Mild to Moderate Scrub Typhus | N/A | Completed | 476 | Chosun University Hospital | 2006-09 – 2009-12 |
+| [NCT07513103](https://clinicaltrials.gov/study/NCT07513103) | Clinical Effectiveness of Tigecycline for Scrub Typhus. | N/A | Completed | 27 | Dankuk university hospital · Inha university hospital · Gyeonsang National University Hospital | 2022-11-19 – 2025-01-05 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 8건이 확인되었고 그중 8건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-doxycycline-1 -->
+
 ## 한국 시판 정보
 
 주요 허가는 아래 표와 같습니다. 허가 적응증 원문은 문서 링크로만 확인됩니다.
@@ -153,6 +174,7 @@ TxGNN 점수는 매우 높지만 임상시험이 없고, 문헌은 1992년 증�
 | 2026-11-24 | 삭제: “총 20건의 허가증이 모두 유효하며, 그중 수출용 허가도 포함됩니다” | 정정 (2026-11-24 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Doxycyclate Hyclate (doxycycline hyclate) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4dc319c1-b7ef-40e4-9e66-fb24cfdefea8) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

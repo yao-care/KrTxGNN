@@ -88,6 +88,31 @@ TxGNN 모델은 **호지킨 림프종(Hodgkin's lymphoma)**에 효과가 있을 
 
 위 문헌은 대부분 비호지킨 림프종이나 안트라사이클린 일반을 다룹니다. 호지킨 림프종에서 daunorubicin 효능을 직접 입증한 문헌은 없습니다.
 
+<!-- review:begin kr-lt-20261225-daunorubicin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Daunorubicin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT07007312](https://clinicaltrials.gov/study/NCT07007312) | Studies to Assess Ziftomenib in Combination With Ven+Aza or 7+3 in Patients With Untreated NPM1-m or KMT2A-r AML | Phase 3 | Recruiting | 1300 | Chungnam National University Daejeon Hospital · Daegu Catholic University Hospital · Pusan National University Hospital 외 7곳 | 2025-09-26 – 2031-11 |
+| [NCT03416179](https://clinicaltrials.gov/study/NCT03416179) | A Study Evaluating Intensive Chemotherapy With or Without Glasdegib or Azacitidine With or Without Glasdegib In Patients With Previously Untreated Acu… | Phase 3 | Completed | 730 | Chonbuk National University Hospital · Inje University Busan Paik Hospital · Keimyung University Dongsan Hospital 외 6곳 | 2018-04-20 – 2022-01-17 |
+| [NCT00715637](https://clinicaltrials.gov/study/NCT00715637) | Phase III Randomized Study of Amonafide (AS1413) and Cytarabine Versus Daunorubicin and Cytarabine in Patients With Secondary Acute Myeloid Leukemia (… | Phase 3 | Unknown | 420 | Inje University Busan Paik Hospital · Seoul National University Hospital · Severance Hospital in YUHS 외 4곳 | 2007-06 |
+| [NCT03507842](https://clinicaltrials.gov/study/NCT03507842) | A Prospective Randomized Comparison of HDAC Vs AD in the Induction Chemothrapy for AML. | Phase 3 | Enrolling By Invitation | 380 | Asan Medical Center, University of Ulsan College of Medicine | 2018-03-01 – 2028-12-31 |
+| [NCT01145846](https://clinicaltrials.gov/study/NCT01145846) | Idarubicin Versus High Dose Daunorubicin in Acute Myelogenous Leukemia (AML) | Phase 3 | Unknown | 316 | Asan Medical Center | 2010-05 – 2014-04 |
+| [NCT01890746](https://clinicaltrials.gov/study/NCT01890746) | A Safety and Efficacy Study of Eltrombopag in Subjects With AML | Phase 2 | Completed | 148 | Novartis Investigative Site | 2013-09-05 – 2017-01-25 |
+| [NCT03860844](https://clinicaltrials.gov/study/NCT03860844) | Isatuximab in Combination With Chemotherapy in Pediatric Patients With Relapsed/Refractory Acute Lymphoblastic Leukemia or Acute Myeloid Leukemia | Phase 2 | Terminated | 67 | Investigational Site Number :4100001 · Investigational Site Number :4100002 · Investigational Site Number :4100004 | 2019-08-06 – 2023-05-26 |
+| [NCT01004497](https://clinicaltrials.gov/study/NCT01004497) | First-line Dasatinib Plus Conventional Chemotherapy in Adults With Newly Diagnosed Ph-Positive ALL | Phase 2 | Completed | 51 | Soonchunhyang University Bucheon Hospital · National Cancer Center · Chonbuk National University Hospital 외 5곳 | 2010-03 – 2015-04 |
+| [NCT00618501](https://clinicaltrials.gov/study/NCT00618501) | Imatinib Mesylate and Combination Chemotherapy With or Without a Donor Stem Cell Transplant in Treating Patients With Newly Diagnosed Acute Lymphoblas… | Phase 2 | Completed | 50 | Asan Medical Center - University of Ulsan College of Medicine | 2005-10 – 2009-01 |
+| [NCT06516679](https://clinicaltrials.gov/study/NCT06516679) | Efficacy of Risk-Stratified Treatment in Newly Diagnosed Infant Leukemia | Phase 2 | Recruiting | 40 | Kyungpook National University Chilgok-Hospital · Chungnam National University Hospital · Chonnam National University Hwasun Hospital 외 7곳 | 2024-12-11 – 2032-12-31 |
+| [NCT03591510](https://clinicaltrials.gov/study/NCT03591510) | A Global Study of Midostaurin in Combination With Chemotherapy to Evaluate Safety, Efficacy and Pharmacokinetics in Newly Diagnosed Pediatric Patients… | Phase 2 | Active Not Recruiting | 22 | Novartis Investigative Site | 2019-03-13 – 2029-05-18 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | Seoul National University Hospital · Asan Medical Center · Samsung Medical Center 외 1곳 | 2015-02-16 – 2024-06-28 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 13건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-daunorubicin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -184,6 +209,7 @@ TxGNN 모델은 **호지킨 림프종(Hodgkin's lymphoma)**에 효과가 있을 
 | 2026-11-24 | 단일·복합 표기: “허가증 3건은 모두 단일 성분이며 유효 상태입니다.” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-11-24 | 단일·복합 표기: “Daunorubicin은 안트라사이클린 계열의 항암제로, 한국에서 단일 …” → 고정된 단일·복합 표기와 건수 삭제(건수는 빠른 개요와 표) | 정정 (2026-11-25 수정, 이전 판은 기록에 보존) | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 4건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

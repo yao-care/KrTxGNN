@@ -62,6 +62,31 @@ TxGNN 모델은 **고아밀라아제혈증(Hyperamylasemia)**에 효과가 있�
 
 참고로 같은 모델이 제시한 상위 예측들(다클론성 과점도 증후군, 선천성 무알부민혈증, 혈액형 부적합, 전악성 혈액계 질환, 단클론 감마병증, 후천성 말초신경병증 동반 혈액질환, 패혈성 페스트)도 대부분 타당한 기전이나 임상 근거가 없습니다. 패혈성 페스트만 항균제 관점에서 생물학적으로 그럴듯하지만, 베타락탐은 세포 내 페스트균에 활성이 낮고 1차 치료제도 아닙니다.
 
+<!-- review:begin kr-lt-20261225-amoxicillin-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Amoxicillin을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01792700](https://clinicaltrials.gov/study/NCT01792700) | Long-term Follow up Helicobacter Pylori Reinfection Rate After Second-Line Treatment: Bismuth-Containing Quadruple Therapy Versus Moxifloxacin-Based T… | Phase 4 | Completed | 648 | Seoul National University Bundang Hospital | 2003-01 – 2010-12 |
+| [NCT01922765](https://clinicaltrials.gov/study/NCT01922765) | Concomitant Therapy of H. Pylori | Phase 4 | Unknown | 540 | Yeouido St. Mary's Hospital | 2013-08 – 2014-02 |
+| [NCT03130452](https://clinicaltrials.gov/study/NCT03130452) | Helicobacter Pylori Eradication Study | Phase 4 | Completed | 423 | Inje University Busan Paik hosipital | 2016-12-17 – 2019-05-31 |
+| [NCT00990405](https://clinicaltrials.gov/study/NCT00990405) | Clinical Study to Evaluate the Efficacy and the Safety of Eradication Therapy for Helicobacter Pylori in Functional Dyspepsia | Phase 4 | Unknown | 400 | Korean Society of Helicobacter and Upper GI Research | 2009-10 – 2010-12 |
+| [NCT03220542](https://clinicaltrials.gov/study/NCT03220542) | The Effect of Broccoli Sprout Extract and Probiotics for Eradication of Helicobacter Pylori | Phase 4 | Unknown | 360 | Kyung Hee University Hospital | 2016-01 – 2019-12-31 |
+| [NCT00926809](https://clinicaltrials.gov/study/NCT00926809) | H. Pylori Eradication on Healing of Iatrogenic Gastric Ulcer by Endoscopic Mucosal Resection | Phase 4 | Unknown | 232 | National Cancer Center Korea · Asan Medical Center · Korea University Hospital 외 3곳 | 2008-09 – 2010-12 |
+| [NCT02401477](https://clinicaltrials.gov/study/NCT02401477) | Dual Therapy With High Doses of Ilaprazole and Amoxicillin for Helicobacter Pylori Infection | Phase 4 | Completed | 90 | Dongguk University Ilsan Hospital | 2014-12 – 2015-06 |
+| [NCT02407119](https://clinicaltrials.gov/study/NCT02407119) | Effects of H. Pylori Eradication on the Gastric Preneoplastic Lesion and Neoplasm After ESD | Phase 3 | Active Not Recruiting | 470 | National Cancer Center, Korea | 2003-06 – 2030-06 |
+| [NCT06751121](https://clinicaltrials.gov/study/NCT06751121) | Study to Evaluate the Efficacy and Safety of DWP14012-based Triple Therapy in Eradication of Helicobacter Pylori | Phase 3 | Completed | 461 | Asan Medical Center | 2024-02-06 – 2025-04-24 |
+| [NCT03317223](https://clinicaltrials.gov/study/NCT03317223) | A Phase 3 Study to Evaluate the Efficacy and Safety of Triple Therapy With CJ-12420 in H. Pylori Positive Patients | Phase 3 | Completed | 350 | Yonsei University Severance Hospital | 2017-10-17 – 2019-01-24 |
+| [NCT03498456](https://clinicaltrials.gov/study/NCT03498456) | Triple Therapy With Tegoprazan in H. Pylori Positive Patients | Phase 3 | Completed | 284 | Asan Medical Center | 2018-06-28 – 2019-12-31 |
+| [NCT00797108](https://clinicaltrials.gov/study/NCT00797108) | A Study Of Intravenous Sulopenem And Oral PF-03709270 In Community Acquired Pneumonia That Requires Hospitalization | Phase 2 | Completed | 35 | Asan Medical Center, Division of Infectious Diseases | 2009-01 – 2009-06 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 21건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-amoxicillin-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -147,6 +172,7 @@ TxGNN 모델은 **고아밀라아제혈증(Hyperamylasemia)**에 효과가 있�
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e9274c-c02e-44d9-8cc5-17536ef03a77) |
 | 2026-11-24 | 단일제·복합제 구분: “이 외에도 총 12건의 유효 허가가 있으며, 모두 단일 성분 허가로 분류되어 있습니다.” → 자료 기준으로 수정(건수는 빠른 개요와 표) | 정정 | [식품의약품안전처 의약품안전나라(nedrug) 의약품 허가 정보](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

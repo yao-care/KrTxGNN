@@ -70,6 +70,31 @@ Everolimus는 mTOR 억제제로, 한국에서 단일성분 정제로 시판되�
 |------|-----|------|------|---------|
 | [37967116](https://pubmed.ncbi.nlm.nih.gov/37967116/) | 2024 | Phase 2 임상시험 보고 | Clin Cancer Res | 진행성 탈분화 지방육종 및 평활근육종에서 ribociclib + everolimus 병용 2상 시험 결과. 두 약물의 병용은 여러 종양 모델에서 상승적 성장 억제를 보였음 |
 
+<!-- review:begin kr-lt-20261225-everolimus-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Everolimus을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01267734](https://clinicaltrials.gov/study/NCT01267734) | Harmonizing Optimal Strategy for Treatment of Coronary Artery Stenosis - SAfety & EffectiveneSS of Drug-ElUting Stents & Anti-platelet REgimen | Phase 4 | Unknown | 3750 | Seoul National University Hospital | 2010-06 – 2015-06 |
+| [NCT01605721](https://clinicaltrials.gov/study/NCT01605721) | Efficacy and Safety of Xience in Coronary arEry Disease aLL-comers After stENTing Using the PRIME Platform (EXCELLENT-PRIME Registry) | Phase 4 | Unknown | 2000 | Seoul National University Hospital | 2011-05 – 2015-04 |
+| [NCT01508663](https://clinicaltrials.gov/study/NCT01508663) | The Beneficial Role of Percutaneous Coronary Intervention Over Optimal Medical Therapy in Elderly Patients With Coronary Artery Disease | Phase 4 | Unknown | 1600 | Myeong-Ki, Hong | 2010-08 |
+| [NCT00698607](https://clinicaltrials.gov/study/NCT00698607) | Efficacy of Xience/Promus Versus Cypher in rEducing Late Loss After stENTing | Phase 4 | Completed | 1466 | Seoul National University Hospital | 2008-06 – 2014-04 |
+| [NCT01145079](https://clinicaltrials.gov/study/NCT01145079) | A New Strategy Regarding Discontinuation of Dual Antiplatelet | Phase 4 | Completed | 982 | Severance Cardiovascular Hospital, Yonsei University College of Medicine | 2009-05 – 2012-01 |
+| [NCT02831205](https://clinicaltrials.gov/study/NCT02831205) | Everolimus-Eluting Bioresorbable Scaffolds Versus Everolimus-Eluting Metallic Stents for Diffuse Long Coronary Artery Disease | Phase 4 | Terminated | 800 | Asan Medical Center | 2016-07 – 2017-12 |
+| [NCT01186120](https://clinicaltrials.gov/study/NCT01186120) | Everolimus-eluting(PROMUS-ELEMENT) vs. Biolimus A9-Eluting(NOBORI) Stents for Long-Coronary Lesions | Phase 4 | Completed | 500 | Soonchunhyang University Hospital, Buchen · Soonchunhyang University Cheonan Hospital · Kangwon National University Hospital 외 8곳 | 2010-08 – 2013-08 |
+| [NCT01347554](https://clinicaltrials.gov/study/NCT01347554) | Efficacy of Everolimus-Eluting Versus Zotarolimus-Eluting Sten for Coronary Lesions in Acute Myocardial Infarction | Phase 4 | Completed | 461 | Yonsei University Wonju College of Medicine; Wonju Severance Christian Hospital | 2009-01 – 2013-03 |
+| [NCT01093300](https://clinicaltrials.gov/study/NCT01093300) | Comparison of the Efficacy of Paclitaxel-releasing Balloon Catheter System Versus the Everolimus-Eluting Stent System for Treatment of In-Stent Resten… | Phase 4 | Unknown | 264 | Seoul National University Hospital | – |
+| [NCT02036554](https://clinicaltrials.gov/study/NCT02036554) | Evaluate Efficacy Study of Combination Therapy of Everolimus and Low Dose Tacrolimus in Renal Allograft Recipients | Phase 4 | Unknown | 234 | division of nephrology;Seoul St Mary's Hospital | 2013-03 – 2015-12 |
+| [NCT01967199](https://clinicaltrials.gov/study/NCT01967199) | Drug-eluting Stents vs. Drug-coated Balloon for Preventing Recurrent In-stent Restenosis | Phase 4 | Terminated | 175 | Asan Medical Center · Soon Chun Hyang University Hospital Bucheon · Chungbuk National University Hospital 외 8곳 | 2013-04-18 – 2017-02-14 |
+| [NCT01857843](https://clinicaltrials.gov/study/NCT01857843) | Early Effects of Intensive Lipid Lowering Treatment With Ezetimibe/ Simvastatin (Vytorin®) Assessed by Virtual Histology-Intravascular Ultrasound (VH-… | Phase 4 | Completed | 160 | Severance Hospital | 2009-11 – 2014-01 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 73건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-everolimus-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -148,6 +173,7 @@ Everolimus는 mTOR 억제제로, 한국에서 단일성분 정제로 시판되�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 16건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

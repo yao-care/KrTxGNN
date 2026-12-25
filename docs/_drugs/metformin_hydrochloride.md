@@ -62,6 +62,31 @@ TxGNN 모델은 **국소 강직 사지 증후군(focal stiff limb syndrome)**에
 
 따라서 높은 예측 점수는 계산 모델 상의 결과일 뿐이며, 임상시험이나 문헌 근거로 뒷받침되지 않습니다. 같은 점수를 받은 전형적 강직 인간 증후군 등 유사 질환과의 유사성에 기반한 예측일 가능성이 있습니다.
 
+<!-- review:begin kr-lt-20261225-metformin_hydrochloride-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Metformin Hydrochloride을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT02981121](https://clinicaltrials.gov/study/NCT02981121) | Hospital-based Diabetes Prevention Study in Korea | Phase 4 | Unknown | 744 | Kyunghee University Medical Center | 2016-11 – 2020-11 |
+| [NCT00386100](https://clinicaltrials.gov/study/NCT00386100) | A Type 2 Diabetes Study of the Longer-Term Glycemic Effect of AVANDAMET vs. Metformin | Phase 4 | Completed | 688 | GSK Investigational Site | 2006-10 – 2009-09 |
+| [NCT01519674](https://clinicaltrials.gov/study/NCT01519674) | Treatment Intensification With Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes Inadequately Controlled on Sitagliptin and Metformin | Phase 4 | Completed | 582 | Novo Nordisk Investigational Site | 2012-06 – 2013-10 |
+| [NCT00751114](https://clinicaltrials.gov/study/NCT00751114) | Evaluation of Insulin Glargine Versus Sitagliptin in Insulin-naive Patients | Phase 4 | Completed | 515 | Sanofi-Aventis Administrative Office | 2008-11 – 2011-07 |
+| [NCT00975065](https://clinicaltrials.gov/study/NCT00975065) | Galvus on Met Phase 4 Study : Study to Evaluate the Efficacy and Safety of Early Combination of Vildagliptin and Metformin in Patients With Type 2 Dia… | Phase 4 | Completed | 266 | Handok Pharmaceuticals | 2009-08 – 2012-04 |
+| [NCT06972732](https://clinicaltrials.gov/study/NCT06972732) | A Phase IV Clinical Trial to Compare the Efficacy and Safety of Metformin+Sodium-Glucose Cotransporter 2 Inhibitor(SGLT2-i)+Thiazolidinedione (TZD) in… | Phase 4 | Recruiting | 204 | The Catholic University of Korea, Seoul St. Mary's Hospital | 2025-06-11 – 2026-10-01 |
+| [NCT00612144](https://clinicaltrials.gov/study/NCT00612144) | Study Comparing Efficacy and Safety of Amaryl M and Metformin Uptitraion to Type 2 DM | Phase 4 | Completed | 192 | Handok Pharmaceuticals, Co., LTD | 2007-12 – 2009-05 |
+| [NCT07442006](https://clinicaltrials.gov/study/NCT07442006) | Glycemic Variability of Combination Therapies in T2DM | Phase 4 | Recruiting | 178 | The Catholic University of Korea, Bucheon St. Mary's Hospital, Principal Investigator | 2025-10-29 – 2027-03-31 |
+| [NCT01444248](https://clinicaltrials.gov/study/NCT01444248) | Compare the Compliance of Patients Treated With Once-daily (od) or Twice-daily (Bid) Glimepiride and Metformin Fixed Combination Therapy | Phase 4 | Completed | 168 | Handok Pharmaceuticals | 2010-08 – 2012-05 |
+| [NCT01490918](https://clinicaltrials.gov/study/NCT01490918) | Study to Evaluate the Efficacy of Acarbose,Metformin,Sitagliptin Combination Treatment in DM Patients | Phase 4 | Completed | 165 | MedicalExcellence | 2012-04 – 2014-09 |
+| [NCT00969566](https://clinicaltrials.gov/study/NCT00969566) | Predictive Parameters for Efficacy of Sitagliptin and Metformin Combination | Phase 4 | Completed | 150 | Seoul National University Bundang Hospital | 2009-01 – 2011-07 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 147건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-metformin_hydrochloride-1 -->
+
 ## 한국 시판 정보
 
 이번 데이터에는 허가 적응증 본문이 아닌 허가 문서 링크만 포함되어 있어 적응증은 요약하지 않습니다. 아래는 단일 성분 제제 중 주요 허가입니다(전체 목록은 일부만 확인됨).
@@ -135,6 +160,7 @@ TxGNN 모델은 **국소 강직 사지 증후군(focal stiff limb syndrome)**에
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Metformin Hydrochloride Extended Release (metformin hydrochloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f3091c-f243-4364-b433-727c7d4ef8d5) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

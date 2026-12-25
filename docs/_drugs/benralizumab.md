@@ -59,6 +59,31 @@ TxGNN 모델은 **면역 파괴에 의한 혈소판감소증(thrombocytopenia du
 
 그러나 호산구 감소와 혈소판 면역 파괴 사이의 직접적인 연결고리는 제공된 자료에서 확인되지 않습니다. 따라서 이 예측은 기전적으로 뒷받침되었다기보다 모델 점수에 근거한 가설 단계로 보아야 합니다.
 
+<!-- review:begin kr-lt-20261225-benralizumab-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Benralizumab을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01928771](https://clinicaltrials.gov/study/NCT01928771) | Efficacy and Safety Study of Benralizumab Added to High-dose Inhaled Corticosteroid Plus LABA in Patients With Uncontrolled Asthma | Phase 3 | Completed | 2681 | Research Site | 2013-09-19 – 2016-04-05 |
+| [NCT02258542](https://clinicaltrials.gov/study/NCT02258542) | A Safety Extension Study to Evaluate the Safety and Tolerability of Benralizumab (MEDI-563) in Asthmatic Adults and Adolescents on Inhaled Corticoster… | Phase 3 | Completed | 2133 | Research Site | 2014-11-19 – 2018-07-02 |
+| [NCT02138916](https://clinicaltrials.gov/study/NCT02138916) | Benralizumab Efficacy in Moderate to Very Severe Chronic Obstructive Pulmonary Disease (COPD) With Exacerbation History | Phase 3 | Completed | 1656 | Research Site | 2014-06-13 – 2018-04-10 |
+| [NCT03186209](https://clinicaltrials.gov/study/NCT03186209) | Efficacy and Safety Study of Benralizumab in Patients With Uncontrolled Asthma on Medium to High Dose Inhaled Corticosteroid Plus LABA (MIRACLE) | Phase 3 | Completed | 695 | Research Site | 2017-09-07 – 2023-01-30 |
+| [NCT04053634](https://clinicaltrials.gov/study/NCT04053634) | Efficacy and Safety of Benralizumab in Moderate to Very Severe Chronic Obstructive Pulmonary Disease (COPD) With a History of Frequent Exacerbations | Phase 3 | Completed | 689 | Research Site | 2019-08-26 – 2025-07-28 |
+| [NCT02869438](https://clinicaltrials.gov/study/NCT02869438) | A Study to Evaluate the Onset of Effect and Time Course of Change in Lung Function With Benralizumab in Severe, Uncontrolled Asthma Patients With Eosi… | Phase 3 | Completed | 233 | Research Site | 2016-11-09 – 2018-08-01 |
+| [NCT07444567](https://clinicaltrials.gov/study/NCT07444567) | Roll-over Study for Participants Who Have Completed a Previous Clinical Study With Benralizumab (Fasenra) and Benefit From Continued Treatment | Phase 3 | Recruiting | 230 | Research Site | 2026-07-24 – 2029-12-27 |
+| [NCT02075255](https://clinicaltrials.gov/study/NCT02075255) | Efficacy and Safety Study of Benralizumab to Reduce OCS Use in Patients With Uncontrolled Asthma on High Dose Inhaled Corticosteroid Plus LABA and Chr… | Phase 3 | Completed | 220 | Research Site | 2014-04-28 – 2016-08-08 |
+| [NCT04191304](https://clinicaltrials.gov/study/NCT04191304) | A Phase III Study to Evaluate the Efficacy and Safety of Benralizumab in Patients With Hypereosinophilic Syndrome (HES) | Phase 3 | Active Not Recruiting | 134 | Research Site | 2020-07-20 – 2027-02-28 |
+| [NCT05006573](https://clinicaltrials.gov/study/NCT05006573) | Efficacy and Safety of Benralizumab in Patients With Non-cystic Fibrosis Bronchiectasis | Phase 3 | Terminated | 100 | Research Site | 2021-07-21 – 2024-04-16 |
+| [NCT05692180](https://clinicaltrials.gov/study/NCT05692180) | A Multicentre, Randomised, Double-blind, Parallel Group, Placebo-controlled, Time-to-first Asthma Exacerbation Phase III Efficacy and Safety Study of… | Phase 3 | Active Not Recruiting | 94 | Research Site | 2023-04-05 – 2026-12-23 |
+| [NCT04605094](https://clinicaltrials.gov/study/NCT04605094) | Efficacy and Safety Study of the Use of Benralizumab for Patients With Moderate to Severe Atopic Dermatitis | Phase 2 | Terminated | 194 | Research Site | 2020-11-12 – 2022-09-13 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 13건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-benralizumab-1 -->
+
 ## 한국 시판 정보
 
 <!-- licenses:begin -->
@@ -114,6 +139,7 @@ TxGNN 모델은 **면역 파괴에 의한 혈소판감소증(thrombocytopenia du
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Fasenra (benralizumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

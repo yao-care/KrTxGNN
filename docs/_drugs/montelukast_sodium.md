@@ -95,6 +95,31 @@ TxGNN 점수 0.9995는 생물학적 개연성을 뒷받침하지만 컴퓨터 �
 | [28662986](https://pubmed.ncbi.nlm.nih.gov/28662986/) | 2017 | 체계적 문헌고찰 | J Heart Lung Transplant | 폐이식 후 만성 폐동종이식 기능부전(CLAD-BOS)의 1차 면역억제 이후 치료 옵션 검토 |
 | [28545478](https://pubmed.ncbi.nlm.nih.gov/28545478/) | 2017 | 전임상 | J Cardiothorac Surg | 쥐 이식 관련 폐쇄성 세기관지염에서 LTB4와 Montelukast의 역할 |
 
+<!-- review:begin kr-lt-20261225-montelukast_sodium-1 -->
+
+## 국내에 등록된 임상시험
+
+이 표는 ClinicalTrials.gov에 등록된 중재적(interventional) 임상시험 가운데 Montelukast Sodium을(를) 시험 중재로 명시하고 한국 내 시험기관이 한 곳 이상인 시험을 보여줍니다. 이 페이지의 「임상시험 근거」 항목과는 다릅니다. 그 항목은 모델이 예측한 적응증의 시험을 국가 구분 없이 다루고, 이 표는 이 약물이 한국에서 등록된 임상시험이 있는지에 답합니다. 시험 제목과 시험기관 이름은 등록 원문을 그대로 옮긴 것이며 번역하지 않았습니다. 임상시험 등록은 해당 적응증에 효과가 있다는 근거가 아니며, 이 페이지의 근거 수준이나 권고를 바꾸지 않습니다.
+
+| 등록번호 | 시험 제목 | 임상시험 단계 | 상태 | 목표 대상자 수 | 국내 시험기관 | 기간 |
+|------|------|------|------|------|------|------|
+| [NCT01147510](https://clinicaltrials.gov/study/NCT01147510) | Asthma Control in Elderly Patients With Montelukast | Phase 4 | Completed | 140 | Ajou University Medical Center | 2010-07 – 2012-09 |
+| [NCT00712335](https://clinicaltrials.gov/study/NCT00712335) | The Effects of Montelukast on Smokers With Asthma | Phase 4 | Completed | 105 | Asthma and Allergy Center, Inje University Sanggye Paik Hospital | 2007-02 – 2011-05 |
+| [NCT04270409](https://clinicaltrials.gov/study/NCT04270409) | Isatuximab in Combination With Lenalidomide and Dexamethasone in High-risk Smoldering Multiple Myeloma | Phase 3 | Active Not Recruiting | 337 | Investigational Site Number :4100004 · Investigational Site Number :4100003 · Investigational Site Number :4100001 외 1곳 | 2020-06-16 – 2033-10-21 |
+| [NCT01640535](https://clinicaltrials.gov/study/NCT01640535) | Efficacy and Safety of Concomitant Montelukast Sodium and Levocetirizine Dihydrochloride in Perennial Allergic Rhinitis (PAR) Patients | Phase 3 | Completed | 283 | Soonchunhyang University Bucheon Hospital | 2012-06 – 2013-02 |
+| [NCT00936624](https://clinicaltrials.gov/study/NCT00936624) | Dose Finding Trial to Assess the Efficacy and Safety of SOTB07 in Persistent Asthma | Phase 2 | Completed | 245 | Seoul National University Hospital | 2009-07 – 2011-05 |
+| [NCT01103349](https://clinicaltrials.gov/study/NCT01103349) | BI 671800 in Asthmatic Patients on Inhaled Corticosteroids | Phase 2 | Completed | 243 | 1268.16.82008 Boehringer Ingelheim Investigational Site · 1268.16.82009 Boehringer Ingelheim Investigational Site · 1268.16.82007 Boehringer Ingelheim Investigational Site 외 7곳 | 2010-04-20 – 2011-08-09 |
+| [NCT01717625](https://clinicaltrials.gov/study/NCT01717625) | The Efficacy and Safety of Montelukast Sodium in the Prevention of Bronchopulmonary Dysplasia | Phase 2 | Completed | 72 | Ajou university medical center | 2011-11 – 2013-10 |
+| [NCT05663866](https://clinicaltrials.gov/study/NCT05663866) | Premedication to Reduce Amivantamab Associated Infusion Related Reactions | Phase 2 | Active Not Recruiting | 68 | Chungbuk National University Hospital · National Cancer Center · Gachon University Gil Medical Center 외 3곳 | 2023-05-18 – 2027-09-30 |
+| [NCT00903357](https://clinicaltrials.gov/study/NCT00903357) | The Effectiveness of Montelukast on Atopic Dermatitis in Koreans | N/A | Completed | 54 | Pediatric Allergy & Respiratory Center, Department of Pediatrics, Soonchunhyang University Hospital | 2009-08 – 2011-04 |
+| [NCT02029313](https://clinicaltrials.gov/study/NCT02029313) | Safety and the Pharmacokinetic Study of Characteristics of MKT-N2 (Montelukast) and Singulair® (Montelukast Sodium)to Treat Asthma | Phase 1 | Completed | 40 | Inha University Hospital | 2013-11 – 2014-03 |
+| [NCT01491503](https://clinicaltrials.gov/study/NCT01491503) | A Drug Interaction Study of Montelukast and Levocetirizine | Phase 1 | Completed | 30 | Samsung medical center | 2011-11 – 2012-01 |
+| [NCT03371849](https://clinicaltrials.gov/study/NCT03371849) | PK and Safety Study of HCP1102, HGP0813 and HGP1408 | Phase 1 | Completed | 24 | Chonbuk National University Hospital | 2017-07-19 – 2017-08-03 |
+
+출처: ClinicalTrials.gov (필터 AREA[LocationCountry]South Korea AND AREA[StudyType]INTERVENTIONAL). 12건이 확인되었고 그중 12건을 임상시험 단계와 목표 대상자 수 순으로 표에 실었습니다. 확인일 2026-12-25.
+
+<!-- review:end kr-lt-20261225-montelukast_sodium-1 -->
+
 ## 한국 시판 정보
 
 목록은 일부만 포함되었을 수 있으며, 확인된 허가증 20건 중 19건이 유효, 1건이 취소 상태입니다. 허가 적응증은 각 허가증의 식약처 허가사항 문서에서 확인해야 합니다.
@@ -165,6 +190,7 @@ TxGNN 점수 0.9995는 생물학적 개연성을 뒷받침하지만 컴퓨터 �
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Singulair (montelukast sodium) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
