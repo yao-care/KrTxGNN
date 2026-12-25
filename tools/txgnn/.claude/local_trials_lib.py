@@ -239,7 +239,13 @@ def build_block(cfg, name, rows, accessed, total):
         body.append("| [{}](https://clinicaltrials.gov/study/{}) | {} | {} | {} | {} | {} | {} |".format(
             r["id"], r["id"], _title_cell(r), _cell(r["phase"]), _cell(r["status"]),
             _cell(r["enrollment"]), _fac_cell(cfg, r), _cell(span)))
-    tail = T["tail"].format(country=T["country"], total=total, shown=len(rows), accessed=accessed)
+    kw = dict(country=T["country"], total=total, shown=len(rows), accessed=accessed)
+    # 有單複數變化的語言（英文、葡萄牙文…）：T["units"] 給單數／複數寫法，模板用 {total_w}、{shown_w}
+    for key, n in (("total", total), ("shown", len(rows))):
+        forms = (T.get("units") or {}).get(key)
+        if forms:
+            kw[key + "_w"] = "{} {}".format(n, forms[0] if n == 1 else forms[1])
+    tail = T["tail"].format(**kw)
     return f"{cfg.heading}\n\n{lead}\n\n" + "\n".join([head, sep] + body) + f"\n\n{tail}\n"
 
 

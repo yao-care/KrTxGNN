@@ -128,14 +128,24 @@ def rows_of(cfg, local):
     return rows
 
 
+def _counts(T, local):
+    """給模板用的數字；有單複數變化的語言用 T["units"] 另給 {valid_w} 等寫法。"""
+    kw = {k: f'{local[k]:,}' for k in ("total", "valid", "cancelled")}
+    for key in ("total", "valid", "cancelled"):
+        forms = (T.get("units") or {}).get(key)
+        if forms:
+            kw[key + "_w"] = "{} {}".format(kw[key], forms[0] if local[key] == 1 else forms[1])
+    return kw
+
+
 def build_block(cfg, name, local, accessed):
     T = cfg.text
-    lead = T["lead"].format(drug=name, country=T["country"], total=f'{local["total"]:,}',
-                            valid=f'{local["valid"]:,}', cancelled=f'{local["cancelled"]:,}')
+    cnt = _counts(T, local)
+    lead = T["lead"].format(drug=name, country=T["country"], **cnt)
     head = "| " + " | ".join(T["cols"]) + " |"
     sep = "|" + "------|" * len(T["cols"])
     body = [f"| {md_safe(a)} | {md_safe(b)} | {c:,} |" for a, b, c in rows_of(cfg, local)]
-    tail = T["tail"].format(country=T["country"], valid=f'{local["valid"]:,}', accessed=accessed)
+    tail = T["tail"].format(country=T["country"], accessed=accessed, **cnt)
     return f"{cfg.heading}\n\n{lead}\n\n" + "\n".join([head, sep] + body) + f"\n\n{tail}\n"
 
 
@@ -150,7 +160,7 @@ def make_record(cfg, stem, fname, name, local, before, date):
         "id": f"{cfg.prefix}-{date.replace('-', '')}-{stem}-1",
         "drug": stem, "file": fname, "action": "section", "before": before,
         "markdown": build_block(cfg, name, local, date),
-        "summary": T["summary"].format(country=T["country"], valid=f'{local["valid"]:,}'),
+        "summary": T["summary"].format(country=T["country"], **_counts(T, local)),
         "finding": T["finding"],
         "note": T["note"],
         "sources": [dict(T["source"], drug_name=name, accessed=date, local=local,
