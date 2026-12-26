@@ -35,6 +35,26 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [주유소 기름값 7개월 넘게 내리막…중동발 공급 불안 변수](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
+
+2026-12-26 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [www.ebn.co.kr](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
+
+---
+
+### [우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
+
+---
+
 ### ["혹시 나쁜 일이 생기면 어쩌지?"… 불안 키우는 습관 5가지](https://news.google.com/rss/articles/CBMiakFVX3lxTFBxY2RPWHFqWDQwZmNmUE9YbXhXbUswNm1YTjZfZUx4VFlCbTJ4dU1GbWlaclNXY1FPOHlQbmVtSTk4MTVOUVV5OWcwZGpUbWtFSnR5TDVNV2lBT3VHYnBTLVlXa1ZxTUlXN1E?oc=5)
 
 2026-12-25 <span class="news-indication-tag">불안</span>
@@ -52,16 +72,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
-
----
-
-### [우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
-
-2026-12-25 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
 
 ---
 
@@ -95,6 +105,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [[경제와 세상] 미래의 불안이 오늘을 힘들게 한다](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZX2ItbTYySWlaTWtfU3JOTWJQcm9ROHNFa3J1dm10ODMzdWVBWTNZeXNxVFdoWUk3ZjBhcE1hY3ZaMFJ5OXdvZ0JkZWgwdzNDZEtGODREY2FFSDJxNzdlNVhDMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [영남일보](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZX2ItbTYySWlaTWtfU3JOTWJQcm9ROHNFa3J1dm10ODMzdWVBWTNZeXNxVFdoWUk3ZjBhcE1hY3ZaMFJ5OXdvZ0JkZWgwdzNDZEtGODREY2FFSDJxNzdlNVhDMA?oc=5)
+
+---
+
 ### [[경제와 세상] 미래의 불안이 오늘을 힘들게 한다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YMzVNRXVQYTV1WXVaZGJsNmE0X3c1aFQ4LXZzelc0NWsxYlJfSnRKRnplczMyUUgySFBaaThfeFVSOGFVY3JxUXB6VXpjRHNPRmF2VGwtZlNOTmk3QzJvTU9SWU82Ungya3BZ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">불안</span>
@@ -115,6 +135,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [영천 어르신 10명 중 9명 “응급의료 불안”…지역 의료·돌봄체계 개선 시급](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdWN1OGlqalMxcEdiczFxNU9uZ050TU5Ybjd1R2U4ak94cmdmYXZkTFVYdl9PUG1GSVAyMjFwMUdrNGhBYW9LeHJ6QUZhRk8zcGYxS2t2UnZ1V3gwSFBZOUQ4bWZ3QQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [경북TV](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdWN1OGlqalMxcEdiczFxNU9uZ050TU5Ybjd1R2U4ak94cmdmYXZkTFVYdl9PUG1GSVAyMjFwMUdrNGhBYW9LeHJ6QUZhRk8zcGYxS2t2UnZ1V3gwSFBZOUQ4bWZ3QQ?oc=5)
+
+---
+
 ### [[2027정시] '역대급 불안 보험심리' 이공특 경쟁률 얼마나 오르나.. '마지막 정시에 경쟁률 깜깜이까지'](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xa3ZUQU1HWGRPRnhXemVoR1ZlY2ZVYVplc1I2dFA3V1VnTnBXbVZjWHJ0aGZTMERpbmIxMC0tM3RMUTFOdWg2M1JQNEVPaWRiRFd0T21HcjlPeXFQa3V4RzJ3cFBKRXVRWWY3SA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">불안</span>
@@ -132,6 +162,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE8temFRanJ1bnZ2d205eHlkaFlaYTZ1NVBNNjhubmJ4ZHlJLXdZNW1fVWlKN2VKdjBtalcxU2tFZWN0Z29RcUpyLVVURUlhODhNaUZ2eFNOZDZKSUhHRi1zc0JPbDVTV3JhLW92eQ?oc=5)
+
+---
+
+### [AI, '지금이 기회'라는 손정의…시장은 왜 불안할까? - 네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENHdjVadlJoRmN5YmFwanB1a1VpdkVuMWpDUUNuMWtaUU9ST1dPNXY1V0FGVmpKUzZhbGN3dEJldDFVSFhEN1hrS3REazRrc1JMM2YyQUZDN3NpZmduQ2NfLVV4SVl6ZEpUYWwtNE5VMWxmQ1I1c0NkM0wxM0pHR2Y3Tm0tWVdi?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENHdjVadlJoRmN5YmFwanB1a1VpdkVuMWpDUUNuMWtaUU9ST1dPNXY1V0FGVmpKUzZhbGN3dEJldDFVSFhEN1hrS3REazRrc1JMM2YyQUZDN3NpZmduQ2NfLVV4SVl6ZEpUYWwtNE5VMWxmQ1I1c0NkM0wxM0pHR2Y3Tm0tWVdi?oc=5)
 
 ---
 
@@ -492,46 +532,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [KNEWSLA](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UR0twR19KbEFuUjd0M0EtMWJnd2k5UW9HMVVmTDI0R0IxZjdQOS1ERU0yZE44SzN2NHBlaE04ZXdNNXBXMG4wYzJoSi1sWGZsanZxWkthV0lhak90ZkE?oc=5)
-
----
-
-### [건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
-
----
-
-### [[메디컬·노인의학] 매일 온천하는 고령자 우울증 63% 급감… 심부 체온 조절 뒤에 숨은 ‘혈관·정신건강’의 경고](https://news.google.com/rss/articles/CBMiREFVX3lxTE1kRkpKYVkwM0RhRkRXRl85VDI2NUpYdzE5M2V5NGI0UXZ5OXk1WnlQWEJZVmJza2RReG5jaEFnblhJaFhT?oc=5)
-
-2026-12-18 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiREFVX3lxTE1kRkpKYVkwM0RhRkRXRl85VDI2NUpYdzE5M2V5NGI0UXZ5OXk1WnlQWEJZVmJza2RReG5jaEFnblhJaFhT?oc=5)
-
----
-
-### [고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
-
----
-
-### [제논, 'Kv7 활성제' 3상 우울증상 개선..부작용이슈 "해소"](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBINVI2eDBDM2lOR25Td1ZFVEFCWEE3VE5lU3dyTVRGTTRGeFVKbmZodktub2daRjdxSG5fZjlqRW1SRW9NREowVGFYLUVZY0JUdlRJcmdTdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [바이오스펙테이터](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBINVI2eDBDM2lOR25Td1ZFVEFCWEE3VE5lU3dyTVRGTTRGeFVKbmZodktub2daRjdxSG5fZjlqRW1SRW9NREowVGFYLUVZY0JUdlRJcmdTdw?oc=5)
 
 ---
 

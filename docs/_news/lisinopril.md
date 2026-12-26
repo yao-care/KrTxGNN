@@ -40,6 +40,16 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+---
+
 ### [“커피 하루 몇 잔이 적당할까?”… 뇌졸중 위험 가장 낮은 섭취량은](https://news.google.com/rss/articles/CBMiakFVX3lxTE9zU1BZOHdhei1hVG9odnV0WjFXQXZPQUdDODJxMF9qV1pmSXhzUzNGZ1NaZkxyREZxbHJfb21DdVpBbDJWcTZVZng0anJpek9JMXBYeDNBRnVXRnpzOTI3U2YxYy1GOWozWVE?oc=5)
 
 2026-12-26 <span class="news-indication-tag">당뇨병</span>
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1McWpHak5BUHhoVUFxWnl6X0d0cmhob0twNTZyNkItMWdINFMyNjBMQUtLMWp2RnZQV0EtQWE3SmsweF9mVk1JM1k4b3B0WmRoS3FaUTc5VFF4MVFKb2sxMU5FcFlqZkVuLWc?oc=5)
-
----
-
-### [“혈당 걱정에 밥 양부터 줄였는데”…식사 때 ‘이것’ 곁들였더니 나타난 놀라운 변화 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증; “혈압” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZmlaUEllVk5MNWUySlZqeEpranpHaXp6MHh2NC14ZktNTjN6YldsYmg3dFozS1lWRWNtSGpVeDgteWVVMUxYb18tUUU5emdGU1HSAVNBVV95cUxPRFZZODNoRm40Q00yWGxEYWZGQnd4Zl95LXY0dXpyLTdyblZCRmk2anpGLXBJVTNJamREd3hmMktidnRIamlvT2pRZXJyYkNCYTEtVQ?oc=5)
 
 ---
 

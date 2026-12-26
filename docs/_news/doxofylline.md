@@ -44,6 +44,16 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “호흡곤란” → 기존 적응증</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+---
+
 ### [추운 날씨에 노인에게 호흡곤란증후군이 발생할 수 있음을 경고합니다.](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">호흡곤란</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
-
----
-
-### [잠을 너무 많이 자는 것이 건강 문제의 징후일까요?](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심장 질환</span>
-
-<span class="news-basis">연결 근거: “심장 질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ndWd3T0xFTFFTLTJhZUg4bTlCTERYRGJlbnREc0Fzd0pQbng0UVVzUlcweHVfOXlRNHJWQzF2Smk3RFNzazVDQzhfWERtVUZ0enVLT2RFZVVub0R2NEo3VGJURGRuZ2xtQlNyOTVENzZRWU16OFJFeV94b2tvZw?oc=5)
 
 ---
 

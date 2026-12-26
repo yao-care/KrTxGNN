@@ -3,9 +3,9 @@ layout: default
 title: "만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "만성 B형간염 (chronic hepatitis b virus infection) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 5개."
+description: "만성 B형간염 (chronic hepatitis b virus infection) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 5개."
 permalink: /news/chronic-hepatitis-b-virus-infection/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="만성 B형간염 (chronic hepatitis b virus infection) 관련 뉴스는 무엇인가요?">
-<strong>만성 B형간염 (chronic hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 5개입니다.
+<strong>만성 B형간염 (chronic hepatitis b virus infection)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,15 +40,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
-
-### [B형간염 치료 기준 '간수치→바이러스 수치'…약제비 부담 해소 과제](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
-
-2026-12-24
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
-
----
+## 관련 뉴스 (8건)
 
 ### [술 안 마시고 간 수치 정상이어도 안심 금물…B형간염 환자 간암 주의](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
 

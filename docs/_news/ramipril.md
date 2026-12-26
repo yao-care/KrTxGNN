@@ -42,6 +42,26 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+---
+
+### [주유소 기름값 7개월 넘게 내리막…중동발 공급 불안 변수](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
+
+2026-12-26 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [www.ebn.co.kr](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
+
+---
+
 ### ["혹시 나쁜 일이 생기면 어쩌지?"… 불안 키우는 습관 5가지](https://news.google.com/rss/articles/CBMiakFVX3lxTFBxY2RPWHFqWDQwZmNmUE9YbXhXbUswNm1YTjZfZUx4VFlCbTJ4dU1GbWlaclNXY1FPOHlQbmVtSTk4MTVOUVV5OWcwZGpUbWtFSnR5TDVNV2lBT3VHYnBTLVlXa1ZxTUlXN1E?oc=5)
 
 2026-12-25 <span class="news-indication-tag">불안</span>
@@ -72,6 +92,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [[경제와 세상] 미래의 불안이 오늘을 힘들게 한다](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZX2ItbTYySWlaTWtfU3JOTWJQcm9ROHNFa3J1dm10ODMzdWVBWTNZeXNxVFdoWUk3ZjBhcE1hY3ZaMFJ5OXdvZ0JkZWgwdzNDZEtGODREY2FFSDJxNzdlNVhDMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [영남일보](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZX2ItbTYySWlaTWtfU3JOTWJQcm9ROHNFa3J1dm10ODMzdWVBWTNZeXNxVFdoWUk3ZjBhcE1hY3ZaMFJ5OXdvZ0JkZWgwdzNDZEtGODREY2FFSDJxNzdlNVhDMA?oc=5)
+
+---
+
 ### [[경제와 세상] 미래의 불안이 오늘을 힘들게 한다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YMzVNRXVQYTV1WXVaZGJsNmE0X3c1aFQ4LXZzelc0NWsxYlJfSnRKRnplczMyUUgySFBaaThfeFVSOGFVY3JxUXB6VXpjRHNPRmF2VGwtZlNOTmk3QzJvTU9SWU82Ungya3BZ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">불안</span>
@@ -92,6 +122,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [영천 어르신 10명 중 9명 “응급의료 불안”…지역 의료·돌봄체계 개선 시급](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdWN1OGlqalMxcEdiczFxNU9uZ050TU5Ybjd1R2U4ak94cmdmYXZkTFVYdl9PUG1GSVAyMjFwMUdrNGhBYW9LeHJ6QUZhRk8zcGYxS2t2UnZ1V3gwSFBZOUQ4bWZ3QQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [경북TV](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdWN1OGlqalMxcEdiczFxNU9uZ050TU5Ybjd1R2U4ak94cmdmYXZkTFVYdl9PUG1GSVAyMjFwMUdrNGhBYW9LeHJ6QUZhRk8zcGYxS2t2UnZ1V3gwSFBZOUQ4bWZ3QQ?oc=5)
+
+---
+
 ### [[2027정시] '역대급 불안 보험심리' 이공특 경쟁률 얼마나 오르나.. '마지막 정시에 경쟁률 깜깜이까지'](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xa3ZUQU1HWGRPRnhXemVoR1ZlY2ZVYVplc1I2dFA3V1VnTnBXbVZjWHJ0aGZTMERpbmIxMC0tM3RMUTFOdWg2M1JQNEVPaWRiRFd0T21HcjlPeXFQa3V4RzJ3cFBKRXVRWWY3SA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">불안</span>
@@ -109,6 +149,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE8temFRanJ1bnZ2d205eHlkaFlaYTZ1NVBNNjhubmJ4ZHlJLXdZNW1fVWlKN2VKdjBtalcxU2tFZWN0Z29RcUpyLVVURUlhODhNaUZ2eFNOZDZKSUhHRi1zc0JPbDVTV3JhLW92eQ?oc=5)
+
+---
+
+### [AI, '지금이 기회'라는 손정의…시장은 왜 불안할까? - 네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENHdjVadlJoRmN5YmFwanB1a1VpdkVuMWpDUUNuMWtaUU9ST1dPNXY1V0FGVmpKUzZhbGN3dEJldDFVSFhEN1hrS3REazRrc1JMM2YyQUZDN3NpZmduQ2NfLVV4SVl6ZEpUYWwtNE5VMWxmQ1I1c0NkM0wxM0pHR2Y3Tm0tWVdi?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENHdjVadlJoRmN5YmFwanB1a1VpdkVuMWpDUUNuMWtaUU9ST1dPNXY1V0FGVmpKUzZhbGN3dEJldDFVSFhEN1hrS3REazRrc1JMM2YyQUZDN3NpZmduQ2NfLVV4SVl6ZEpUYWwtNE5VMWxmQ1I1c0NkM0wxM0pHR2Y3Tm0tWVdi?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [조세일보](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
-
----
-
-### [안산 상록구 심근경색 증상 아는 성인 33%…경기 최저](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1p3Zml3UkVPMXJyR1ZTOHVsM1UtTTdTX0NJREFuM0l6VEFrOGVld0FSMVNZY0k1VjZzdjhZbVVTa3ZnQ1lmaEI0cmNDX0t1TV9vNWo4aWtBcERTSmgxcDRENVNGZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [경기연합신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1p3Zml3UkVPMXJyR1ZTOHVsM1UtTTdTX0NJREFuM0l6VEFrOGVld0FSMVNZY0k1VjZzdjhZbVVTa3ZnQ1lmaEI0cmNDX0t1TV9vNWo4aWtBcERTSmgxcDRENVNGZw?oc=5)
-
----
-
-### [심근경색 환자 14년 새 51% 늘었다… 고령화에, 재발도 2.2배](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ob1JBS0RIanoxWGZ0cE5jWllrTEIzZFBpQUk5QzNDYnVueldjcXY0YThURjg2eXVfSUlIMVhaOE5jSE5zUjViaXhNMHBSeng3X0VUOF9CVUZmVnl2RFRFbTAtdk1CVzIzSktQc3FuTFFKUllGb3ZFcXFmYnNWSzg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ob1JBS0RIanoxWGZ0cE5jWllrTEIzZFBpQUk5QzNDYnVueldjcXY0YThURjg2eXVfSUlIMVhaOE5jSE5zUjViaXhNMHBSeng3X0VUOF9CVUZmVnl2RFRFbTAtdk1CVzIzSktQc3FuTFFKUllGb3ZFcXFmYnNWSzg?oc=5)
-
----
-
-### [대한심근경색학회 출범…한국인 데이터로 진료지침 만든다](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHlKb3o0RDIxVmlpLWtoNWx4QXNyeUR5SUdUU3gyQTNPWDJsWlV4M2pfWVhzOTd3MFFOLVdQWUNLc2JRVnpaSVNjRm1KMzYzVE5HUVI3U25EOWh3Sk8xMnRFVXM3VFBNbHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHlKb3o0RDIxVmlpLWtoNWx4QXNyeUR5SUdUU3gyQTNPWDJsWlV4M2pfWVhzOTd3MFFOLVdQWUNLc2JRVnpaSVNjRm1KMzYzVE5HUVI3U25EOWh3Sk8xMnRFVXM3VFBNbHc?oc=5)
-
----
-
-### [‘파프리카서 추출했으니 안심?’ 천연 색소도 혈압 높인다](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
-
-2026-12-18 <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
-
----
-
-### [만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
 
 ---
 

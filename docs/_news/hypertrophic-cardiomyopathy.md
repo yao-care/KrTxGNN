@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "비후성 심근병증 (hypertrophic cardiomyopathy) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 1개."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # 비후성 심근병증 (hypertrophic cardiomyopathy) 관련 뉴스
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-19
 
 ## 관련 뉴스 (3건)
 
+### [비후성 심근병증, 정밀 진단과 치료 전략의 최신 지견 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JSlFXbzlDWEdQYm5Kem1zWnpfLS1CdTlCdlR3MkpEVVd1MFNQRER0NlJrcmJBamdZQkU5V0k1Z2YtM0JORzMtZzFTYW0tQU8yU09YWg?oc=5)
+
+2026-12-20
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JSlFXbzlDWEdQYm5Kem1zWnpfLS1CdTlCdlR3MkpEVVd1MFNQRER0NlJrcmJBamdZQkU5V0k1Z2YtM0JORzMtZzFTYW0tQU8yU09YWg?oc=5)
+
+---
+
 ### [비후성 심근병증의 최신 진단과 치료 전략: JAMA 리뷰 분석 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKOWxKUEg0SzUxR293Y2hTVFFSMmtVbko0VlpvbTNXV0tfU3VrVWhoS1NUZ2hwSkhFbG9zN2N0Z3lELXJhUHFNLWRlMkd4cjNjeE5UNg?oc=5)
 
 2026-12-17
@@ -45,14 +53,6 @@ last_modified_at: 2026-12-19
 2026-11-29
 
 출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
-
----
-
-### [비후성 심근증 ‘의미 불명’ 유전자 변이, 발견 유전자 따라 위험 차이](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oanRYdGkwZU1kaFFuNkdXa05CQ2kxVll6d3hGQVJlN3pMZ3hXVWpYS0xjVWFVVFNtdngyOVNZU2lkMmt1UVItbUIzTEFBQzd5MjQ0SnRZckg?oc=5)
-
-2026-11-26
-
-출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oanRYdGkwZU1kaFFuNkdXa05CQ2kxVll6d3hGQVJlN3pMZ3hXVWpYS0xjVWFVVFNtdngyOVNZU2lkMmt1UVItbUIzTEFBQzd5MjQ0SnRZckg?oc=5)
 
 ---
 

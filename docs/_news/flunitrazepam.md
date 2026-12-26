@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flunitrazepam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Flunitrazepam 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [주유소 기름값 7개월 넘게 내리막…중동발 공급 불안 변수](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
+
+2026-12-26 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [www.ebn.co.kr](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
+
+---
+
 ### ["혹시 나쁜 일이 생기면 어쩌지?"… 불안 키우는 습관 5가지](https://news.google.com/rss/articles/CBMiakFVX3lxTFBxY2RPWHFqWDQwZmNmUE9YbXhXbUswNm1YTjZfZUx4VFlCbTJ4dU1GbWlaclNXY1FPOHlQbmVtSTk4MTVOUVV5OWcwZGpUbWtFSnR5TDVNV2lBT3VHYnBTLVlXa1ZxTUlXN1E?oc=5)
 
 2026-12-25 <span class="news-indication-tag">불안</span>
@@ -72,6 +82,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [[경제와 세상] 미래의 불안이 오늘을 힘들게 한다](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZX2ItbTYySWlaTWtfU3JOTWJQcm9ROHNFa3J1dm10ODMzdWVBWTNZeXNxVFdoWUk3ZjBhcE1hY3ZaMFJ5OXdvZ0JkZWgwdzNDZEtGODREY2FFSDJxNzdlNVhDMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [영남일보](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZX2ItbTYySWlaTWtfU3JOTWJQcm9ROHNFa3J1dm10ODMzdWVBWTNZeXNxVFdoWUk3ZjBhcE1hY3ZaMFJ5OXdvZ0JkZWgwdzNDZEtGODREY2FFSDJxNzdlNVhDMA?oc=5)
+
+---
+
 ### [[경제와 세상] 미래의 불안이 오늘을 힘들게 한다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YMzVNRXVQYTV1WXVaZGJsNmE0X3c1aFQ4LXZzelc0NWsxYlJfSnRKRnplczMyUUgySFBaaThfeFVSOGFVY3JxUXB6VXpjRHNPRmF2VGwtZlNOTmk3QzJvTU9SWU82Ungya3BZ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">불안</span>
@@ -92,6 +112,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [영천 어르신 10명 중 9명 “응급의료 불안”…지역 의료·돌봄체계 개선 시급](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdWN1OGlqalMxcEdiczFxNU9uZ050TU5Ybjd1R2U4ak94cmdmYXZkTFVYdl9PUG1GSVAyMjFwMUdrNGhBYW9LeHJ6QUZhRk8zcGYxS2t2UnZ1V3gwSFBZOUQ4bWZ3QQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [경북TV](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdWN1OGlqalMxcEdiczFxNU9uZ050TU5Ybjd1R2U4ak94cmdmYXZkTFVYdl9PUG1GSVAyMjFwMUdrNGhBYW9LeHJ6QUZhRk8zcGYxS2t2UnZ1V3gwSFBZOUQ4bWZ3QQ?oc=5)
+
+---
+
 ### [[2027정시] '역대급 불안 보험심리' 이공특 경쟁률 얼마나 오르나.. '마지막 정시에 경쟁률 깜깜이까지'](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xa3ZUQU1HWGRPRnhXemVoR1ZlY2ZVYVplc1I2dFA3V1VnTnBXbVZjWHJ0aGZTMERpbmIxMC0tM3RMUTFOdWg2M1JQNEVPaWRiRFd0T21HcjlPeXFQa3V4RzJ3cFBKRXVRWWY3SA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">불안</span>
@@ -109,6 +139,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE8temFRanJ1bnZ2d205eHlkaFlaYTZ1NVBNNjhubmJ4ZHlJLXdZNW1fVWlKN2VKdjBtalcxU2tFZWN0Z29RcUpyLVVURUlhODhNaUZ2eFNOZDZKSUhHRi1zc0JPbDVTV3JhLW92eQ?oc=5)
+
+---
+
+### [AI, '지금이 기회'라는 손정의…시장은 왜 불안할까? - 네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENHdjVadlJoRmN5YmFwanB1a1VpdkVuMWpDUUNuMWtaUU9ST1dPNXY1V0FGVmpKUzZhbGN3dEJldDFVSFhEN1hrS3REazRrc1JMM2YyQUZDN3NpZmduQ2NfLVV4SVl6ZEpUYWwtNE5VMWxmQ1I1c0NkM0wxM0pHR2Y3Tm0tWVdi?oc=5)
+
+2026-12-24 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENHdjVadlJoRmN5YmFwanB1a1VpdkVuMWpDUUNuMWtaUU9ST1dPNXY1V0FGVmpKUzZhbGN3dEJldDFVSFhEN1hrS3REazRrc1JMM2YyQUZDN3NpZmduQ2NfLVV4SVl6ZEpUYWwtNE5VMWxmQ1I1c0NkM0wxM0pHR2Y3Tm0tWVdi?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [사례뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE41M09nNlF3UGozbUZFUGwyWFNuMVBsRTZ4SHhVaThlZFBhbnR3ajNhT050Q3cxTDYwTzdxcTZxYlhRMHpkdGk2ZUlaNWFhSDVCZWZyMzFRZ0tDVEt0Zk1MU25QRzJDV2U5bTBV0gFvQVVfeXFMUG41ZVdwMnN2Z0xMLU9pTVZ2ZjN1M2JqNkl1OHFkdDNZMXF1RU5tT2FUbF9zY3JCTS13UHpHZjFsLUx6d2hONTZHRFpXNkdvRjM4QlI1dHplMlRydXROS19FbTNKSUNrSndQaXBZSm5V?oc=5)
-
----
-
-### [성인과 다른 '소아 편두통', 조기 진단·관리 중요… '이마·관자놀이 양쪽 통증 흔하고 지속 시간 짧아' 경희대병원 소아청소년과 이은혜 교수](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zN0MwZ0VKMGFBZUhsR19KcElFTEdiMzFDMklGbkhvSWJQNXRCaHAyZW9lZnRlam9kX2dGd0xzSjhxY1BNbXdRcWlsOVBQTElIN0ZiLXZoUzRJcFZuZnkzenhwdVZoYkloYzRR0gFvQVVfeXFMUEJoOFNPRjQ0Z0pmTUFtV2VEcm1reVdsSlVQaWk5eURFU0RmV1hrQXAxVVl5Z2c1bVd5Ul8wSHdBWFBQTzdpaE5MWWFfOC1hTEFDOWRfVXQtcUJFVmdmYlY0NElXUmZzVk9pRXBLZHc4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zN0MwZ0VKMGFBZUhsR19KcElFTEdiMzFDMklGbkhvSWJQNXRCaHAyZW9lZnRlam9kX2dGd0xzSjhxY1BNbXdRcWlsOVBQTElIN0ZiLXZoUzRJcFZuZnkzenhwdVZoYkloYzRR0gFvQVVfeXFMUEJoOFNPRjQ0Z0pmTUFtV2VEcm1reVdsSlVQaWk5eURFU0RmV1hrQXAxVVl5Z2c1bVd5Ul8wSHdBWFBQTzdpaE5MWWFfOC1hTEFDOWRfVXQtcUJFVmdmYlY0NElXUmZzVk9pRXBLZHc4?oc=5)
-
----
-
-### [편두통 때문에 자퇴? ‘꾀병’ 오해받는 아이들의 ‘뇌 신호’ [건강한겨레]](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
-
----
-
-### [룬드벡, '바이엡티' 최대 매출 18억달러로 상향…편두통 2036년 23억달러 목표](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0tyOW1mU0E4RGV4VHVPN2FLby12ZkF1YzhOS0tCQ0dxWkM5YW1mNnF6Z1kwcy1adUVpeWNmWFZScm9naU1oMEJ2OWhJdW1OYXRadUFENnVtZjVFSWNOdDJkLWhiRnpjWFlfVkw2U2tKc3pjU09JV19vb3ZhUTFGUDZQa0MwR3k5WS11Z2dYNWxMT2ppS2JKYUVLVTZnYzRhZ0NzZnBhUU9SWUpzemhCRTBnUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0tyOW1mU0E4RGV4VHVPN2FLby12ZkF1YzhOS0tCQ0dxWkM5YW1mNnF6Z1kwcy1adUVpeWNmWFZScm9naU1oMEJ2OWhJdW1OYXRadUFENnVtZjVFSWNOdDJkLWhiRnpjWFlfVkw2U2tKc3pjU09JV19vb3ZhUTFGUDZQa0MwR3k5WS11Z2dYNWxMT2ppS2JKYUVLVTZnYzRhZ0NzZnBhUU9SWUpzemhCRTBnUQ?oc=5)
-
----
-
-### [마그네슘 보충제, 수면·불안 개선 효과 근거 제한적](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
 
 ---
 

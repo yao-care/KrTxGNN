@@ -37,6 +37,16 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+---
+
 ### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmxLbjc0bVdNZUtWN3JmblNrTDVxTUQ4OTREOElLZnFMYS1uZVJGVHRNN1lxNEdmakJDU0lFbVM4a0NMSFFoc0J2Q0xiaWpJcnFBWE82WEZMMG1IcG16azZwelV2MnI4T1cxWmotSDdqZGw1bFZHY2xoR21Yb1Jhc1lZVjJQZkUtWkpOTHVsMGNHWEZoblpLNHUxSzFiY2UwZXViXzVR?oc=5)
-
----
-
-### [옛 전남·광주 심근경색증 발생률 전국 1·2위…전국 평균 웃돌아](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2T3FKVENyNy1tQW5vdW44WGpLb0V6OE5VcXZMRkRoOWZjNlVBT0VhamctbGJSTm5YeGJMcGhNc3ZJWWM2djFET3I2dm1obE5uTDZyNU56NW5VWWZ3SFpWTW9sUHdvSXNodS1rbUhlZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">심근경색증</span>
-
-<span class="news-basis">연결 근거: “심근경색증” → 기존 적응증</span>
-
-출처: [전남일보|진일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2T3FKVENyNy1tQW5vdW44WGpLb0V6OE5VcXZMRkRoOWZjNlVBT0VhamctbGJSTm5YeGJMcGhNc3ZJWWM2djFET3I2dm1obE5uTDZyNU56NW5VWWZ3SFpWTW9sUHdvSXNodS1rbUhlZw?oc=5)
 
 ---
 

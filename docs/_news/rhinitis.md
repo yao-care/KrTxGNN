@@ -3,9 +3,9 @@ layout: default
 title: "비염 (rhinitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비염 (rhinitis) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 14개."
+description: "비염 (rhinitis) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 14개."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 비염 (rhinitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="비염 (rhinitis) 관련 뉴스는 무엇인가요?">
-<strong>비염 (rhinitis)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 14개입니다.
+<strong>비염 (rhinitis)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 14개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (15건)
+
+### [[전문의 칼럼] 알레르기 비염, 증상별 약물 선택 중요해](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmU3NXNwTk5aX1pMVUtfWGpsU25YZklFSlVGYmRKbExZZFBqamhLQ2ZQQWd0TkVGaG9wZFNmQzdwRHFTOEZlTXJWMmNFU3J0bzc5eHZNcGN2QTBuYlhWMHJPQnY2cGxrb2NNSnNvdXQyQmlLZlR3dzh0OGNpbUtmeA?oc=5)
+
+2026-12-25
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmU3NXNwTk5aX1pMVUtfWGpsU25YZklFSlVGYmRKbExZZFBqamhLQ2ZQQWd0TkVGaG9wZFNmQzdwRHFTOEZlTXJWMmNFU3J0bzc5eHZNcGN2QTBuYlhWMHJPQnY2cGxrb2NNSnNvdXQyQmlLZlR3dzh0OGNpbUtmeA?oc=5)
+
+---
 
 ### [경동제약, 복합 비염약 '코투루텐정' 출시…졸음 부담 낮췄다](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelgxWnhKRGdvZVJ5Nk9WdUhfRnRXS2dYdUdXQWtrWnZLZUF6R0VtS0VRTXBtbzM2b0lyNjFtU0JzeVN3UnE0WWVyN0lsSGktRDZTNUNVVVUwTGRwcTRwVGJZXzhTWHV6VkllNURUTXhWTHY4MjNGcmtyM2dnNndGbk9Mc2lzemhkeXpoLVUwd1ZrUnlOaXlsSjduSnBNUkJjSFVTd3dPYTE0LW9fMjVFcVJTN2szT2V1?oc=5)
 

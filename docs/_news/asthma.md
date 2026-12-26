@@ -3,7 +3,7 @@ layout: default
 title: "호흡곤란 (asthma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "호흡곤란 (asthma) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 21개."
+description: "호흡곤란 (asthma) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 21개."
 permalink: /news/asthma/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="호흡곤란 (asthma) 관련 뉴스는 무엇인가요?">
-<strong>호흡곤란 (asthma)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 21개입니다.
+<strong>호흡곤란 (asthma)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 21개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (22건)
+
+### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+2026-12-26
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+---
 
 ### [추운 날씨에 노인에게 호흡곤란증후군이 발생할 수 있음을 경고합니다.](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
 

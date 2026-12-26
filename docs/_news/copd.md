@@ -3,9 +3,9 @@ layout: default
 title: "만성폐쇄성폐질환 (copd) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "만성폐쇄성폐질환 (copd) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 2개."
+description: "만성폐쇄성폐질환 (copd) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 2개."
 permalink: /news/copd/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # 만성폐쇄성폐질환 (copd) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="만성폐쇄성폐질환 (copd) 관련 뉴스는 무엇인가요?">
-<strong>만성폐쇄성폐질환 (copd)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 2개입니다.
+<strong>만성폐쇄성폐질환 (copd)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
+
+### [J&J, 중국 호흡기 신약 개발사 투자… COPD 치료제 'AB-6725' 개발 탄력 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qMjZ6MGVwMFMwcnQwQ2hZYmFaSjNoa0U4MmVjXzczQWRMcEpJMzBsZTRCRW1TOUNXUnJLM19EY1hKOG53aDFhUmFNdGR3QUNGRzUxUQ?oc=5)
+
+2026-12-21
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qMjZ6MGVwMFMwcnQwQ2hZYmFaSjNoa0U4MmVjXzczQWRMcEpJMzBsZTRCRW1TOUNXUnJLM19EY1hKOG53aDFhUmFNdGR3QUNGRzUxUQ?oc=5)
+
+---
 
 ### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
 

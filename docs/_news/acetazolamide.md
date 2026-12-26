@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetazolamide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Acetazolamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Acetazolamide 관련 뉴스는 무엇인가요?">
-<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (39건)
+## 관련 뉴스 (40건)
 
 ### [Bausch + Lomb, 녹내장 치료기기 ELIOS System FDA 허가 획득 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
 
@@ -54,6 +54,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [J&J, 중국 호흡기 신약 개발사 투자… COPD 치료제 'AB-6725' 개발 탄력 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qMjZ6MGVwMFMwcnQwQ2hZYmFaSjNoa0U4MmVjXzczQWRMcEpJMzBsZTRCRW1TOUNXUnJLM19EY1hKOG53aDFhUmFNdGR3QUNGRzUxUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qMjZ6MGVwMFMwcnQwQ2hZYmFaSjNoa0U4MmVjXzczQWRMcEpJMzBsZTRCRW1TOUNXUnJLM19EY1hKOG53aDFhUmFNdGR3QUNGRzUxUQ?oc=5)
+
+---
+
 ### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
 
 2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
 
 출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
+
+---
+
+### [비후성 심근병증, 정밀 진단과 치료 전략의 최신 지견 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JSlFXbzlDWEdQYm5Kem1zWnpfLS1CdTlCdlR3MkpEVVd1MFNQRER0NlJrcmJBamdZQkU5V0k1Z2YtM0JORzMtZzFTYW0tQU8yU09YWg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">비후성 심근병증</span>
+
+<span class="news-basis">연결 근거: “비후성 심근병증” → 예측 적응증 ‘hypertrophic cardiomyopathy’ (L5)</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JSlFXbzlDWEdQYm5Kem1zWnpfLS1CdTlCdlR3MkpEVVd1MFNQRER0NlJrcmJBamdZQkU5V0k1Z2YtM0JORzMtZzFTYW0tQU8yU09YWg?oc=5)
 
 ---
 
@@ -421,16 +441,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “심근증” → 예측 적응증 ‘cardiomyopathy’ (L5)</span>
 
 출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWY1N2NEWGt2SjAwQWpDMzU1X3NlUW55Vm9naVNWNk92eVMwZXQydHY4T1N1YktWbWxvMXlGUUtuNzk0Q2VBTmo0TDBOUUVMX2ZrbGtEeGYzcnROOVpOb2tGaDlsbDh6eUFUMWhHWk9pay02TkliYl9VTnRvS0dEYnNIY2NOSjVfMkZaTXFabw?oc=5)
-
----
-
-### [비후성 심근증 ‘의미 불명’ 유전자 변이, 발견 유전자 따라 위험 차이](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oanRYdGkwZU1kaFFuNkdXa05CQ2kxVll6d3hGQVJlN3pMZ3hXVWpYS0xjVWFVVFNtdngyOVNZU2lkMmt1UVItbUIzTEFBQzd5MjQ0SnRZckg?oc=5)
-
-2026-11-26 <span class="news-indication-tag">비후성 심근증</span>
-
-<span class="news-basis">연결 근거: “비후성 심근증” → 예측 적응증 ‘hypertrophic cardiomyopathy’ (L5)</span>
-
-출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oanRYdGkwZU1kaFFuNkdXa05CQ2kxVll6d3hGQVJlN3pMZ3hXVWpYS0xjVWFVVFNtdngyOVNZU2lkMmt1UVItbUIzTEFBQzd5MjQ0SnRZckg?oc=5)
 
 ---
 
