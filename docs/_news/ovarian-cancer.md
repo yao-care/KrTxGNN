@@ -3,9 +3,9 @@ layout: default
 title: "난소암 (ovarian cancer) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 7개."
+description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 7개."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # 난소암 (ovarian cancer) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="난소암 (ovarian cancer) 관련 뉴스는 무엇인가요?">
-<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 7개입니다.
+<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [[전문가 칼럼] 난소암 진단에도 CI보험금 지급 유예한 이유는?](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVVhwWkpXR0VNa2M3ZlRSTXVJeUNpUGJhVVNabUpENEJfYVNmN1ByTmNyUENxeEZJVXdDNzBiWVE2b1Vyb0hMS0VhRnFwejNIMzZZQy1YRnZXSGNzRTllMA?oc=5)
+
+2026-12-26
+
+출처: [조세금융신문](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVVhwWkpXR0VNa2M3ZlRSTXVJeUNpUGJhVVNabUpENEJfYVNmN1ByTmNyUENxeEZJVXdDNzBiWVE2b1Vyb0hMS0VhRnFwejNIMzZZQy1YRnZXSGNzRTllMA?oc=5)
+
+---
 
 ### [“난소암 4기? 포기 말라⋯ ‘첫 치료’ 제대로 하면 완치도 가능”](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ESUFvSGJuTS1kQVRuamhJeFBFbU85LWZZUG9QMjU3czZibEM3a1F4MjhIQ1Y0V2s1eTE4bXFBTFc1RkVXcHBBWGFqQ2xmWVIyMmdBM1JpY1A?oc=5)
 

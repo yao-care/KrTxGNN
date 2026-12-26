@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nadolol 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/nadolol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nadolol 관련 뉴스
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-25
 
 ### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
 
-2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">감기</span>
+2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
 
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etizolam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/etizolam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Etizolam 관련 뉴스
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
+
+---
+
+### [우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [바이오스펙테이터](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBINVI2eDBDM2lOR25Td1ZFVEFCWEE3VE5lU3dyTVRGTTRGeFVKbmZodktub2daRjdxSG5fZjlqRW1SRW9NREowVGFYLUVZY0JUdlRJcmdTdw?oc=5)
-
----
-
-### [국산 디지털치료기 개발 다시 불붙나…우울증 등 시장 활황](https://news.google.com/rss/articles/CBMickFVX3lxTFBDT0M3LWRRWl9LcFhOM3NkZTBjQzBSempMN3VmcXdJaF9zdWZxd0JaX1k4LXhQTVNZZmhOXzBtN1RyVnNoZVNaaVFkM01VajQxLUJRNWR3VTF5X0p1bndDcndXUmVBWnpLOElkaW5rN2padw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTFBDT0M3LWRRWl9LcFhOM3NkZTBjQzBSempMN3VmcXdJaF9zdWZxd0JaX1k4LXhQTVNZZmhOXzBtN1RyVnNoZVNaaVFkM01VajQxLUJRNWR3VTF5X0p1bndDcndXUmVBWnpLOElkaW5rN2padw?oc=5)
 
 ---
 

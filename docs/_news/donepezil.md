@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Donepezil 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Donepezil 관련 뉴스
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [나이 들수록 살보다 ‘이것’ 빠지는 게 더 무섭다…치매 위험 42%↑](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PRFU4eVRWYUVoLWxTY2JoelZrNHkyc1hJbUNTTnBHM0xWckU0Nl9IOWJiTDhSSDl0MG1WRi10QXk1bjk0bmxUWEVHME9na2tMTUZIUFN0XzBOeThNaTFaLXZBd0phZS1IRWRz?oc=5)
+
+2026-12-26 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PRFU4eVRWYUVoLWxTY2JoelZrNHkyc1hJbUNTTnBHM0xWckU0Nl9IOWJiTDhSSDl0MG1WRi10QXk1bjk0bmxUWEVHME9na2tMTUZIUFN0XzBOeThNaTFaLXZBd0phZS1IRWRz?oc=5)
+
+---
+
+### [매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Xc0kyY3NRUXQyY0oxSFVwbGhyNERQbEZ0VEFwWjlBMnd5OXJWN0R1ZFBQR3Z3d1RBeXUxdVlCRXpPZnJzMEg2ZzlqSFctX1dK?oc=5)
+
+2026-12-25 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Xc0kyY3NRUXQyY0oxSFVwbGhyNERQbEZ0VEFwWjlBMnd5OXJWN0R1ZFBQR3Z3d1RBeXUxdVlCRXpPZnJzMEg2ZzlqSFctX1dK?oc=5)
+
+---
 
 ### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5YMHZ1QWY4em1yNVV6NmZsd242U0ZMWGI0elJvSXA4bTZDZEViT3VyQ0NxalRfcjBpbWtWMkNxdDkzZ2tWZ1JXR0NqYXdhbVNzSHlleFVlTGpUSjZqMzlqTmJ0Mkx3dW9uZGh3czZTZUdxdw?oc=5)
-
----
-
-### [매일 먹는 음식이 치매를 부른다?…뇌 건강 위협하는 식단](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlblFETXkzUmVYZDFjWjJxYkJRQWdNc0RFcHBoU1FCTHdFTjdscF9kQ2hYbzNFZkV2Q2Nta3Z1eUFEQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlblFETXkzUmVYZDFjWjJxYkJRQWdNc0RFcHBoU1FCTHdFTjdscF9kQ2hYbzNFZkV2Q2Nta3Z1eUFEQQ?oc=5)
-
----
-
-### [치매 환자의 망상… 가족이 절대 보여선 안 될 반응 있다](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WFNvWUhGWnNrem04UEg3c3p3YXM3OEFvSmgtMERUUFFjVjJMQWwwU0NuSGRRb2pvb3hhYk9mbmJaSVhnOUwxSXAtWnhyLW9mRExkRV9BQlNQQnQ1amNELThMMWlvSzBfS3k5cDFibTdrWUQ3ZkpRZkEtWFVKYkU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WFNvWUhGWnNrem04UEg3c3p3YXM3OEFvSmgtMERUUFFjVjJMQWwwU0NuSGRRb2pvb3hhYk9mbmJaSVhnOUwxSXAtWnhyLW9mRExkRV9BQlNQQnQ1amNELThMMWlvSzBfS3k5cDFibTdrWUQ3ZkpRZkEtWFVKYkU?oc=5)
 
 ---
 

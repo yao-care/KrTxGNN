@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alprazolam 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Alprazolam 관련 뉴스
@@ -53,6 +53,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
+
+---
+
+### [우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [SeattleN](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lT1piWTRvdXViVWQxXzNTTG5VX05HMnF0Nkt5RzdCSVRYNmRQMDBLVXh3S1pMYnRmYUM0UUVRNDRsd214RDdiMDZ3?oc=5)
-
----
-
-### [우울증 환자 뇌, 실제 나이보다 평균 2년 늙어… 55세 이상 격차 6.8년](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aQUo3QUZKNE9KdG5Yb3g3ZnBBU1h4U196T05QeWVrVkgxem16aTdJb2VtdHJ5d0ZqWGI4R1JuT1FOcHVZemtHaTN6RmltQTA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aQUo3QUZKNE9KdG5Yb3g3ZnBBU1h4U196T05QeWVrVkgxem16aTdJb2VtdHJ5d0ZqWGI4R1JuT1FOcHVZemtHaTN6RmltQTA?oc=5)
 
 ---
 

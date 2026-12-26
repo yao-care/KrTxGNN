@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Avatrombopag 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Avatrombopag 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Avatrombopag 관련 뉴스는 무엇인가요?">
-<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (43건)
+## 관련 뉴스 (46건)
 
 ### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
@@ -95,11 +95,41 @@ last_modified_at: 2026-12-25
 
 ### [B형간염 치료 기준 '간수치→바이러스 수치'…약제비 부담 해소 과제](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
 
-2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
+2026-12-24 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
 
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
+
+---
+
+### [C형간염 바이러스, 항체가 붙어도 표면 일부는 움직인다…백신 개발에 단서](https://news.google.com/rss/articles/CBMibEFVX3lxTE16QnJQWjNQaHMxRmVLZXFMUmNvYnloVHJ4SUVBWjNqb1lVaVdCTFFBLUlQM3Bid1NTbnQ3VF9vaVpDVV9HVnJ6aXdiMENnZWRfM3RIWUFLMXk0V3JLR0JtNDJ4ZnFIMlhzMkN4RA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">C형간염</span>
+
+<span class="news-basis">연결 근거: “C형간염” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE16QnJQWjNQaHMxRmVLZXFMUmNvYnloVHJ4SUVBWjNqb1lVaVdCTFFBLUlQM3Bid1NTbnQ3VF9vaVpDVV9HVnJ6aXdiMENnZWRfM3RIWUFLMXk0V3JLR0JtNDJ4ZnFIMlhzMkN4RA?oc=5)
+
+---
+
+### [[연말 특집⑥] FDA 신약 허가 역대 최다…첫 PROTAC·B형간염 ‘기능적 완치’](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdC1TdVBLRVlOWjVkVFNqTnViQmFEbElHYmtYUG45MUtxTWlTZ1AzWjg0MFVNbHY1T0FXMTN5SWNsUDNLV3hBb2RHdmNHNVcxa3VQREFzdGRTWUcxVlNVN1E1b3dyNlIyV2p4bdIBcEFVX3lxTFBlc2l0QnNUWTFXNVNlcXV1b1FhejR4WE9abWJRd215ZUNLN2F5cTg0QnJNOUJJOXBVSXU1al9kZ2lNNEdwOWtzZlk0VnRVdVc3bkhxdUhYM2szSHg5STF0dnZQeGo4M1RBTXRMODhINHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdC1TdVBLRVlOWjVkVFNqTnViQmFEbElHYmtYUG45MUtxTWlTZ1AzWjg0MFVNbHY1T0FXMTN5SWNsUDNLV3hBb2RHdmNHNVcxa3VQREFzdGRTWUcxVlNVN1E1b3dyNlIyV2p4bdIBcEFVX3lxTFBlc2l0QnNUWTFXNVNlcXV1b1FhejR4WE9abWJRd215ZUNLN2F5cTg0QnJNOUJJOXBVSXU1al9kZ2lNNEdwOWtzZlk0VnRVdVc3bkhxdUhYM2szSHg5STF0dnZQeGo4M1RBTXRMODhINHc?oc=5)
+
+---
+
+### [B형간염, 증상 없어도 간암 위험…치료율 22.2%에 머문 이유와 조기 치료의 중요성](https://news.google.com/rss/articles/CBMid0FVX3lxTE1tWFJvMmVKU09tdjJEX0lGaFZhS3UzZXhRcVVnLThyUEhfNjBPNDJ5alJhTFRsekE4eEhqT1g1Nm1HVmx1SG1qTFR2Q3hyRmRsbEg1el9WSkpqcHdNamxGYmFwYlRockE0Y3VndXgwSGk3YzFFZzBV?oc=5)
+
+2026-12-22 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1tWFJvMmVKU09tdjJEX0lGaFZhS3UzZXhRcVVnLThyUEhfNjBPNDJ5alJhTFRsekE4eEhqT1g1Nm1HVmx1SG1qTFR2Q3hyRmRsbEg1el9WSkpqcHdNamxGYmFwYlRockE0Y3VndXgwSGk3YzFFZzBV?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "천식 (asthma) 관련 뉴스"
+title: "호흡곤란 (asthma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "천식 (asthma) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 21개."
+description: "호흡곤란 (asthma) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 21개."
 permalink: /news/asthma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
-# 천식 (asthma) 관련 뉴스
+# 호흡곤란 (asthma) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="천식 (asthma) 관련 뉴스는 무엇인가요?">
-<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 21개입니다.
+<p class="key-answer" data-question="호흡곤란 (asthma) 관련 뉴스는 무엇인가요?">
+<strong>호흡곤란 (asthma)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 21개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘천식’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘호흡곤란’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,31 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (21건)
+
+### [추운 날씨에 노인에게 호흡곤란증후군이 발생할 수 있음을 경고합니다.](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
+
+2026-12-25
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
+
+---
+
+### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+2026-12-25
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+---
+
+### [계면활성제 투여와 제대 정맥 수액 주입은 심각한 호흡곤란을 겪는 미숙아를 살릴 수 있습니다.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEdrMV9KeW5jS0d6MjZCeVdWRm0yOWN6eTJrbDUtTzhtWl95TmpQa3FhTUpldTc5azhKYVh1ZlVkbDZNZ2FJRGpwVElfUHF4RUtIWFIxMGlKZzRIS0xOOXJrdV9oaTI0V1p2VWdwZGFoRXd3M0FLMGViMFhadWphb3VSNWRCTnlsX01vN1o0RHY4T3FwdkZJNXRlQXF2bzA?oc=5)
+
+2026-12-22
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEdrMV9KeW5jS0d6MjZCeVdWRm0yOWN6eTJrbDUtTzhtWl95TmpQa3FhTUpldTc5azhKYVh1ZlVkbDZNZ2FJRGpwVElfUHF4RUtIWFIxMGlKZzRIS0xOOXJrdV9oaTI0V1p2VWdwZGFoRXd3M0FLMGViMFhadWphb3VSNWRCTnlsX01vN1o0RHY4T3FwdkZJNXRlQXF2bzA?oc=5)
+
+---
 
 ### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRWRMalVCbWFuT2N6VDVyMXpMUkR0NEVoZEtJaXp5MXA3alFMaUtfQTVSaUdDd2JlMm4wdDhhNi1VdlZoOFJicEpQQ1NmN2VZNWU5WFJJdnYyNnBZZXk2VDhZenRzdWowWHo0LTZKc20?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 11개."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 심근경색 (myocardial infarction) 관련 뉴스
@@ -36,14 +36,6 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 관련 뉴스 (50건)
-
-### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
-
-2026-12-25
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
-
----
 
 ### [심장마비와 뇌졸중 위험을 줄이기 위해 매일 실천할 수 있는 세 가지 작은 변화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
 
@@ -434,6 +426,14 @@ last_modified_at: 2026-12-25
 2026-12-03
 
 출처: [디지털투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdkNucXlnYy04dmxtb1VTbFd6MndCV2MwNTJ2ZXNhTzRuRnV1VFM2SjY5ZmhfU1hFekdCUEdHQkpHQlBXR28yc201WjhteWI5RXJkeXhnZkpTb2NGMVEwbWVwS1U3WUJMeVp5LVVNVE9uck0?oc=5)
+
+---
+
+### [“심근경색부터 부정맥까지”… 서울 동부권 심장질환 치료 인프라 강화](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
+
+2026-12-02
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ranibizumab 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ranibizumab 관련 뉴스
@@ -42,6 +42,36 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [“커피 하루 몇 잔이 적당할까?”… 뇌졸중 위험 가장 낮은 섭취량은](https://news.google.com/rss/articles/CBMiakFVX3lxTE9zU1BZOHdhei1hVG9odnV0WjFXQXZPQUdDODJxMF9qV1pmSXhzUzNGZ1NaZkxyREZxbHJfb21DdVpBbDJWcTZVZng0anJpek9JMXBYeDNBRnVXRnpzOTI3U2YxYy1GOWozWVE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9zU1BZOHdhei1hVG9odnV0WjFXQXZPQUdDODJxMF9qV1pmSXhzUzNGZ1NaZkxyREZxbHJfb21DdVpBbDJWcTZVZng0anJpek9JMXBYeDNBRnVXRnpzOTI3U2YxYy1GOWozWVE?oc=5)
+
+---
+
+### [발톱 깎다 작은 상처…대수롭지 않게 넘겼다가 ‘발 절단’ 위기](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nOGZ5cE9DZWNSVlNMRllHZ3BQczZqRC1IZmVsYUlwblNNbzVPVl8yckRHbXhVbmtHd0h4dXVvd211S0hRT2g5dno4bkFyMVBjMFNhbmFMNmtCSHNYWnhXQ0tR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nOGZ5cE9DZWNSVlNMRllHZ3BQczZqRC1IZmVsYUlwblNNbzVPVl8yckRHbXhVbmtHd0h4dXVvd211S0hRT2g5dno4bkFyMVBjMFNhbmFMNmtCSHNYWnhXQ0tR?oc=5)
+
+---
+
+### [밥 식혀 먹으면 혈당 18% 덜 오른다더니…한국인 먹는 쌀은 효과 불분명](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hN2FLVXlWMmVLU01PbXRKdExvUERPdzNlRlFKRVhkbVFkRjRwdXdhNUNmR3ktYl9HaHpVcGUyb05idlFWNHprS1kxdlhRc0F5bU5DR1pPbFY?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hN2FLVXlWMmVLU01PbXRKdExvUERPdzNlRlFKRVhkbVFkRjRwdXdhNUNmR3ktYl9HaHpVcGUyb05idlFWNHprS1kxdlhRc0F5bU5DR1pPbFY?oc=5)
+
+---
+
 ### [우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">우울증</span>
@@ -69,6 +99,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [인민넷](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib1NLY01uUFpYUW5IMEM0ZU9mVEpuVGE0X3NUUU1BYmV0cjZKWHFmZlNtZFNSZXFvTzFYUTJTX3hlZFJJS1RWVzFQOEpRT1RjRC1JbVpxNTY1ZmlabHR6aWxDbFJhVkk2MkhXVXhR?oc=5)
+
+---
+
+### [대학 연구를 통해 당뇨병 치료에 대한 새로운 접근법이 제시되었습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxORDNmblY3Zko3WW5NSVY4UGRjRW1SdVo4MUpaWi0zNFp1a0R0TlNpbHhtYXg0Qnk5Tmx1Q1p0R3VPcm5qMnNSN3dIQjVGcUlLd2xsczQ4QUQ5aXlKanNYYjcyMUtBZ1k2Y0VyS0xOYVB1WTQwamNkWnhaOG80TU1OXzgzaG9OOHdJbnJySGhJN2g4aVZEVWZHMQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxORDNmblY3Zko3WW5NSVY4UGRjRW1SdVo4MUpaWi0zNFp1a0R0TlNpbHhtYXg0Qnk5Tmx1Q1p0R3VPcm5qMnNSN3dIQjVGcUlLd2xsczQ4QUQ5aXlKanNYYjcyMUtBZ1k2Y0VyS0xOYVB1WTQwamNkWnhaOG80TU1OXzgzaG9OOHdJbnJySGhJN2g4aVZEVWZHMQ?oc=5)
 
 ---
 
@@ -122,6 +162,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [당뇨병 환자 538만명 넘어…경기 107만·서울 69만 최다](https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMjAzT1BZTWRHRkVJV191RjlSQlpZUnFZZ092WWt3WGs3RzZ0aUtxQm5Ob3FONE0xaGgzRnNoTDdGTE44RDV3ck5PQWpMSEE1RnUyaVFrbGRtQnZzWmZoRmdkcnJyeUc1UGJwU2JB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMjAzT1BZTWRHRkVJV191RjlSQlpZUnFZZ092WWt3WGs3RzZ0aUtxQm5Ob3FONE0xaGgzRnNoTDdGTE44RDV3ck5PQWpMSEE1RnUyaVFrbGRtQnZzWmZoRmdkcnJyeUc1UGJwU2JB?oc=5)
+
+---
+
 ### [지중해식 식단에 열량 제한·운동을 더했더니 당뇨 발생 위험 31% 낮아졌다](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzNWlPaVpNVGVuck50eHJwbG5PajNUVlVHX0VoZFd6N1JtYzltUkROa2lnaUdra2YtSndDMEx5VktaTjQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">당뇨</span>
@@ -162,6 +212,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [당뇨병 합병증으로 콩팥 나빠진 줄 알았더니··· 자세히 들여다보면 달랐다](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV0gFfQVVfeXFMT1g5ZU9OZ3JLZHN6bktPWWlILXBrcDRPNF9PZVJpQ1N2MHp2Ny1JR1Vwa09BRHV2bm9NRlg2STk3dnV0OE9SMnoyYUpIa01JZ2hmcmI5T2dKSlJyaGdNQ1U?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV0gFfQVVfeXFMT1g5ZU9OZ3JLZHN6bktPWWlILXBrcDRPNF9PZVJpQ1N2MHp2Ny1JR1Vwa09BRHV2bm9NRlg2STk3dnV0OE9SMnoyYUpIa01JZ2hmcmI5T2dKSlJyaGdNQ1U?oc=5)
+
+---
+
 ### [서울대병원, 당뇨병콩팥병 환자별 정밀의료 모델 제시](https://news.google.com/rss/articles/CBMiakFVX3lxTE5wR0Y5TlUxLTZHblJvV3k4Vkd4ZkFkQ19RUFkydENWdWV4ZUlyYnBMTWRhM2ZQQktTaDFvcVpRZnp0dkVOOFZLcl9zSlpvYmJlR2RzZ0Z6elpqbW9aY1EzRDZ2OWtmQjdhRWc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">당뇨병</span>
@@ -169,6 +229,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5wR0Y5TlUxLTZHblJvV3k4Vkd4ZkFkQ19RUFkydENWdWV4ZUlyYnBMTWRhM2ZQQktTaDFvcVpRZnp0dkVOOFZLcl9zSlpvYmJlR2RzZ0Z6elpqbW9aY1EzRDZ2OWtmQjdhRWc?oc=5)
+
+---
+
+### [당뇨병콩팥병, 한 가지 병 아니야...환자별 맞춤 치료 필요](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UTWJ4aDN2RUJGZWxuSjhkLThOTHlKZkNzWmlxOGV3MjNITjhNQW95SWsxV2ZYZzZUTTZCTEF2b2RndV9fN1VMOE5TMGZPckVBVlhj?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [현대건강신문](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UTWJ4aDN2RUJGZWxuSjhkLThOTHlKZkNzWmlxOGV3MjNITjhNQW95SWsxV2ZYZzZUTTZCTEF2b2RndV9fN1VMOE5TMGZPckVBVlhj?oc=5)
 
 ---
 
@@ -469,76 +539,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [뉴스N연합](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RS0t6THZucTh6TkZfZE45LWtDYm4yTXJIT2ZmQzVkNmpZY0lCb2pnSzh0bThEc2ZWU0FNdVFYSXZFYkNLLTJTaloxZ1BOU0E?oc=5)
-
----
-
-### [“의외로 혈당 폭등합니다”… 의사가 ‘멀리하라’는 음식](https://news.google.com/rss/articles/CBMif0FVX3lxTE9rRXZMRS1YbHY3SmNKT3lZZXkxeGVpcmpOU1E4THpYYnhjUmZjblBQZExsUWdjY09Ha2I1R3ZJc2tXUHNRMUQ2QUlWam83MTFIMTVHZkZQWWlHZ1FyZjNOa2ctREptRjJQYS1jZGZweXctQm8xRkZlZ2hDRmRmOG8?oc=5)
-
-2026-12-17 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9rRXZMRS1YbHY3SmNKT3lZZXkxeGVpcmpOU1E4THpYYnhjUmZjblBQZExsUWdjY09Ha2I1R3ZJc2tXUHNRMUQ2QUlWam83MTFIMTVHZkZQWWlHZ1FyZjNOa2ctREptRjJQYS1jZGZweXctQm8xRkZlZ2hDRmRmOG8?oc=5)
-
----
-
-### [췌장암 더 일찍 발견할 순 없을까… 나이 들어 췌장 건강 지키는 식습관은?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KM1VuYktuTnpNZmkwNmJhUlNsNmdIb2lmdmRoZHBjbElzc1ZsdGlpQzFuaFRDTHh3WnZNX2JFZ2RtUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KM1VuYktuTnpNZmkwNmJhUlNsNmdIb2lmdmRoZHBjbElzc1ZsdGlpQzFuaFRDTHh3WnZNX2JFZ2RtUQ?oc=5)
-
----
-
-### [위장약 먹어도 계속 메스껍다면…하루 24명 숨지는 췌장암의 경고](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bnhxY3NxZjN0QkRPdnZmOEtBbTktZEpPcnBFeG8zNERlanF3bnRLM3VsY1VlUm1WbGw3UmRmaFRIT0ZpQ0JmYTFBdmFMWnBOS1hqUlNJbm8?oc=5)
-
----
-
-### [내장지방 많은 사람, 당뇨병 위험 최대 10배 높아](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RVndzMmNkT1RmcFNTZkZETll2WmZzTjdNOS1jVGtYSXpRd2JhMXFEOVpCVzNVUFYycHNuRXNBcVplckdYTWFKcG9Ccw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RVndzMmNkT1RmcFNTZkZETll2WmZzTjdNOS1jVGtYSXpRd2JhMXFEOVpCVzNVUFYycHNuRXNBcVplckdYTWFKcG9Ccw?oc=5)
-
----
-
-### [“단 음식 안 먹는데 당뇨?”… 생체리듬 무너지면 당뇨 위험 1.54배](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2eGdtRk1NUk5sMHMtS3pIM0YyeHdNVlhMVlNzcVV4Vkg5SnNLazk4bm9fTVU0MmZZZ1BVbnUybk85Q0wzeFJwWElDMjJ3enc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2eGdtRk1NUk5sMHMtS3pIM0YyeHdNVlhMVlNzcVV4Vkg5SnNLazk4bm9fTVU0MmZZZ1BVbnUybk85Q0wzeFJwWElDMjJ3enc?oc=5)
-
----
-
-### [껀터 지역의 고혈압 및 당뇨병 환자는 지역 보건소에서 관리받게 됩니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
----
-
-### [손발 끝 저리고 감각 무뎌진다면… 당뇨성 말초신경병증 주의보](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6X2l3TS1VX091X05sSU5iMHhlWUtxeUJFQ2lGRVNyTG1fOE9GdnlHVGdlMFViRzJKeXUwcUVSQm1FdXhTbkJPSUx6VTRJek0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6X2l3TS1VX091X05sSU5iMHhlWUtxeUJFQ2lGRVNyTG1fOE9GdnlHVGdlMFViRzJKeXUwcUVSQm1FdXhTbkJPSUx6VTRJek0?oc=5)
 
 ---
 

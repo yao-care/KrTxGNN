@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Codeine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/codeine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Codeine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Codeine 관련 뉴스는 무엇인가요?">
-<strong>Codeine</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Codeine</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/codeine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (27건)
+
+### [추운 날씨에 노인에게 호흡곤란증후군이 발생할 수 있음을 경고합니다.](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “호흡곤란” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
+
+---
+
+### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “호흡곤란” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+---
 
 ### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
 
@@ -44,6 +64,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
 
 출처: [시사캐스트](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
+
+---
+
+### [계면활성제 투여와 제대 정맥 수액 주입은 심각한 호흡곤란을 겪는 미숙아를 살릴 수 있습니다.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEdrMV9KeW5jS0d6MjZCeVdWRm0yOWN6eTJrbDUtTzhtWl95TmpQa3FhTUpldTc5azhKYVh1ZlVkbDZNZ2FJRGpwVElfUHF4RUtIWFIxMGlKZzRIS0xOOXJrdV9oaTI0V1p2VWdwZGFoRXd3M0FLMGViMFhadWphb3VSNWRCTnlsX01vN1o0RHY4T3FwdkZJNXRlQXF2bzA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “호흡곤란” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEdrMV9KeW5jS0d6MjZCeVdWRm0yOWN6eTJrbDUtTzhtWl95TmpQa3FhTUpldTc5azhKYVh1ZlVkbDZNZ2FJRGpwVElfUHF4RUtIWFIxMGlKZzRIS0xOOXJrdV9oaTI0V1p2VWdwZGFoRXd3M0FLMGViMFhadWphb3VSNWRCTnlsX01vN1o0RHY4T3FwdkZJNXRlQXF2bzA?oc=5)
 
 ---
 

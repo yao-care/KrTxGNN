@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "우울증 (depression) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -50,6 +50,14 @@ last_modified_at: 2026-12-25
 2026-12-25
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
+
+---
+
+### [우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
+
+2026-12-25
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
 
 ---
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-25
 2026-12-17
 
 출처: [뉴스프리존](https://news.google.com/rss/articles/CBMic0FVX3lxTE9XXy1LUEJod0R6MDZaUmlaTEY2Y3NiZDF1NXp6QkFUOEI2WS1qVGZUd0dqb0J2eGRFdU43aHBhSHdldk1sSVhXQk53MTZ5enh2S3phV2tIUEliUjd3cUhpQlM4d2t3Y0RPTjdVLVpnMWx6RVnSAXdBVV95cUxQaWF2Y3A4U3BpWW96RnhCbUhFZkdrblcwWUdybDZscElVa3RBa0RfZUNsdmRkMW0yMk9PbVZnbFBSQ01MZl9TUjVNb21peVFHZ3F5V3ZrckNGdDBWWVc4dGFPNklsUENLVC03ei1PajIwZDVlSVJNdw?oc=5)
-
----
-
-### [주요우울장애 환자, MRI로 추정한 ‘뇌 나이 격차’ 대조군보다 평균 2년 커](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkLXEwQlo2d3c0TTFPYlJMUVVLT05TNl9FWU5zVUV0OWFzcS1FUHVfZ3RkRHo1Yk5jQVg0dzk5bmw2TDkwTzJnb0wxajBFcERvUHpaZkpzQm1jVkhua1M3eDM1Skc5R19kNjJXQg?oc=5)
-
-2026-12-17
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkLXEwQlo2d3c0TTFPYlJMUVVLT05TNl9FWU5zVUV0OWFzcS1FUHVfZ3RkRHo1Yk5jQVg0dzk5bmw2TDkwTzJnb0wxajBFcERvUHpaZkpzQm1jVkhua1M3eDM1Skc5R19kNjJXQg?oc=5)
 
 ---
 

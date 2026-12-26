@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pembrolizumab 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Pembrolizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Pembrolizumab 관련 뉴스는 무엇인가요?">
-<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (28건)
+
+### [모더나·머크, 흑색종 치료제 FDA 우선심사](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hQXdqdmJSZF9uRUhNSEphd3BTdFJQYTFYdlU5a0NuSDdYMC1YVmRTRkFuYjBScmNfWEk2eU5iSmNubnVpSURNQUZiR002N2VFdmdzdTJB0gFbQVVfeXFMT3VZNFc2cFBDVkxfeDNRdi1Xa2FkUmFzWkpoLXBYM0kwQ1dPMGZBMjNKeE5HbHUydjNPVXFWb1dmcmJPRlhDT1V6dzBDWXJqQnFyYmY4cUFZbDdCZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [토큰포스트](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hQXdqdmJSZF9uRUhNSEphd3BTdFJQYTFYdlU5a0NuSDdYMC1YVmRTRkFuYjBScmNfWEk2eU5iSmNubnVpSURNQUZiR002N2VFdmdzdTJB0gFbQVVfeXFMT3VZNFc2cFBDVkxfeDNRdi1Xa2FkUmFzWkpoLXBYM0kwQ1dPMGZBMjNKeE5HbHUydjNPVXFWb1dmcmJPRlhDT1V6dzBDWXJqQnFyYmY4cUFZbDdCZw?oc=5)
+
+---
+
+### [한미,‘벨바라페닙’ 임상 2상 순항... '흑색종' 치료 해결사 나선다](https://news.google.com/rss/articles/CBMingFBVV95cUxOM2dFQUhRUW9FclVabHBucXAyUzFFb3hVcFZlM2poR0ZTQmZmQWlfTm9kNWItOWtpcjFSelRYdGdSSEpKdm1kOGFsSUd3bzQ3aVhvZ0liM2R5bXE4NzBKVmdxM0dtR2RPek5VYUZNYVZxVWdjWlh3V2ZyRnNWeENKRDltYm05QWNvWmRqd2VwNFlXUFV6dUM2MzRyVHFjdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMingFBVV95cUxOM2dFQUhRUW9FclVabHBucXAyUzFFb3hVcFZlM2poR0ZTQmZmQWlfTm9kNWItOWtpcjFSelRYdGdSSEpKdm1kOGFsSUd3bzQ3aVhvZ0liM2R5bXE4NzBKVmdxM0dtR2RPek5VYUZNYVZxVWdjWlh3V2ZyRnNWeENKRDltYm05QWNvWmRqd2VwNFlXUFV6dUM2MzRyVHFjdw?oc=5)
+
+---
+
+### [흑색종 넘어 방광암까지…모더나 mRNA 암백신 美 허가 심사](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5maDhPY2t2YmRmM2hZSGpMVFBkYTNIbzVvRzhxWHpnaTF3R29xTmNrR2xMZ08za0xlN1JNUVFXVjZsd2JWOFZ0LXJCZ2ZXekR4UVRGeHd3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5maDhPY2t2YmRmM2hZSGpMVFBkYTNIbzVvRzhxWHpnaTF3R29xTmNrR2xMZ08za0xlN1JNUVFXVjZsd2JWOFZ0LXJCZ2ZXekR4UVRGeHd3?oc=5)
+
+---
+
+### [FDA, 인티스메란+‘키트루다’ 흑색종 ‘신속심사’](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmdzZ1hub2ZfaWJKeHNOVTRNUXp3aVZoQzNlcTZQUTIxTmNtd3lVRHE0YWpIYzBFd1h4UnBNS3VGdUx6R2lqLVRMdFEwUldMT3h1S3RnZGJzOU91cmhmTkF4VUN3a1ZqYWxHeHJMS2szUkpnRkpqWkVWNUtLdHM3YXhNb29iZWhTbHdaQ2FtMA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmdzZ1hub2ZfaWJKeHNOVTRNUXp3aVZoQzNlcTZQUTIxTmNtd3lVRHE0YWpIYzBFd1h4UnBNS3VGdUx6R2lqLVRMdFEwUldMT3h1S3RnZGJzOU91cmhmTkF4VUN3a1ZqYWxHeHJMS2szUkpnRkpqWkVWNUtLdHM3YXhNb29iZWhTbHdaQ2FtMA?oc=5)
+
+---
+
+### [머크·모더나 개인 맞춤 mRNA 흑색종 백신, FDA 우선심사…2027년 6월 결정](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GSnRqRS1EOVJBNEtLbHpIVHdYelM1dHNOSEdRMGg1QWgxSTIzTzhOVm5WMG5CUnVfU24tdkxiWXJ0dW1RYXN5RWRqbXhhZ0ljOWpJOU1iUDBrQlJkY1pDTGI0OHhKTkE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">흑색종</span>
+
+<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GSnRqRS1EOVJBNEtLbHpIVHdYelM1dHNOSEdRMGg1QWgxSTIzTzhOVm5WMG5CUnVfU24tdkxiWXJ0dW1RYXN5RWRqbXhhZ0ljOWpJOU1iUDBrQlJkY1pDTGI0OHhKTkE?oc=5)
+
+---
 
 ### [MSD·모더나 항암백신, 흑색종 넘어 방광암까지 '전진'](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5)
 

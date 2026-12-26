@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tranilast 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/tranilast/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Tranilast 관련 뉴스
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [추운 날씨에 노인에게 호흡곤란증후군이 발생할 수 있음을 경고합니다.](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “호흡곤란” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
+
+---
+
+### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “호흡곤란” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+---
 
 ### [경동제약, 복합 비염약 '코투루텐정' 출시…졸음 부담 낮췄다](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNelgxWnhKRGdvZVJ5Nk9WdUhfRnRXS2dYdUdXQWtrWnZLZUF6R0VtS0VRTXBtbzM2b0lyNjFtU0JzeVN3UnE0WWVyN0lsSGktRDZTNUNVVVUwTGRwcTRwVGJZXzhTWHV6VkllNURUTXhWTHY4MjNGcmtyM2dnNndGbk9Mc2lzemhkeXpoLVUwd1ZrUnlOaXlsSjduSnBNUkJjSFVTd3dPYTE0LW9fMjVFcVJTN2szT2V1?oc=5)
 
@@ -101,6 +121,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVRubjhscGFpYS1WVWZEdWpQNm1KcS1WZ3ExdnBYZWZvcXRjNFlvN1Zpcm85c1NVbGJUNnplclJUM0VDbTAwcUpwb1VrM1BHSDVOTF9Xa0xaaWtMOElpbkZsZmpxemJldU5DTg?oc=5)
+
+---
+
+### [계면활성제 투여와 제대 정맥 수액 주입은 심각한 호흡곤란을 겪는 미숙아를 살릴 수 있습니다.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEdrMV9KeW5jS0d6MjZCeVdWRm0yOWN6eTJrbDUtTzhtWl95TmpQa3FhTUpldTc5azhKYVh1ZlVkbDZNZ2FJRGpwVElfUHF4RUtIWFIxMGlKZzRIS0xOOXJrdV9oaTI0V1p2VWdwZGFoRXd3M0FLMGViMFhadWphb3VSNWRCTnlsX01vN1o0RHY4T3FwdkZJNXRlQXF2bzA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “호흡곤란” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEdrMV9KeW5jS0d6MjZCeVdWRm0yOWN6eTJrbDUtTzhtWl95TmpQa3FhTUpldTc5azhKYVh1ZlVkbDZNZ2FJRGpwVElfUHF4RUtIWFIxMGlKZzRIS0xOOXJrdV9oaTI0V1p2VWdwZGFoRXd3M0FLMGViMFhadWphb3VSNWRCTnlsX01vN1o0RHY4T3FwdkZJNXRlQXF2bzA?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
 
 출처: [로이슈](https://news.google.com/rss/articles/CBMid0FVX3lxTE1WbmFKNDkwaWtuZnZXc0pVMklOZTdNV2xxbmVYMUdFLVVsdmRMeTl3TjM5Z3U0MHU3VFhIS1RGaFgzTDhUb0hVbXczcFZhTFV3WkU5SVVxTHdXRTZQM2JDSUdHQ2pHLW8zRnBRalc4WmhkMk5saFcw?oc=5)
-
----
-
-### [나병은 완전히 사라지지 않았으며, 피부염으로 오인되기 쉽습니다.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
-
-2026-12-03 <span class="news-indication-tag">나병</span> <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
-
----
-
-### [일반 담배·전자담배 병행 흡연…알레르기 비염 진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">비염</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
-
-출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
-
----
-
-### [포항 구정초, 아토피·천식 예방관리 우수학교 선정](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVUxpSWRiNGJIUVNTc1oxdGxveWt6bGRQWTVqaXRVUW40X0hOSl80eWtsY1c0UUdkRmQ0SjFjT1UwMmd4S3FzVklqOEhlYnVyZmE2OUZOdnVya0VQWUZGcl9KQkgtZDlzR2c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [www.hidomin.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVUxpSWRiNGJIUVNTc1oxdGxveWt6bGRQWTVqaXRVUW40X0hOSl80eWtsY1c0UUdkRmQ0SjFjT1UwMmd4S3FzVklqOEhlYnVyZmE2OUZOdnVya0VQWUZGcl9KQkgtZDlzR2c?oc=5)
 
 ---
 

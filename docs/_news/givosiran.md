@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Givosiran 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/givosiran/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Givosiran 관련 뉴스
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-25
 
 ### [B형간염 치료 기준 '간수치→바이러스 수치'…약제비 부담 해소 과제](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
 
-2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
+2026-12-24 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
 
 <span class="news-basis">연결 근거: “만성 B형간염” → 예측 적응증 ‘만성 B형 간염 (chronic hepatitis B virus infection)’ (L5)</span>
 

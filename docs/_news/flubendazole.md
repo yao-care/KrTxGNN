@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flubendazole 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/flubendazole/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Flubendazole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Flubendazole 관련 뉴스는 무엇인가요?">
-<strong>Flubendazole</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Flubendazole</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/flubendazole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (29건)
 
 ### [2030 통풍 환자, 신장·방광암 위험 높아](https://news.google.com/rss/articles/CBMieEFVX3lxTE96UjJYSlNsMVp0Z0FMWWhyWHF1ZWxFaEtJX2hsMEZHcmpOSEE1UXN0UlBJaUZrdV9iVGpyc2cwcVNPS0tRTWotVTFOOUNWMF9fX2ZhdnF5RjFtM3dTZVh5Q1RiUWppeUh6c3ktMnhpU3JvcWtqYUdSMQ?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “방광암” → 예측 적응증 ‘방광 암종 (urinary bladder carcinoma)’ (L5)</span>
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrV3hhaGlBVWxzNS1uMjlGTl8wNW9SN3pVWXN2cGZHWHdWZTFtSjlvOWFyaDBTNWZoRms2djBBQUkwZG5VRWI5NThnYkEwUkVoUGVDdzFkNHJLdGl1Y3U0YTlVWExNU1c4Y1RlTw?oc=5)
+
+---
+
+### [흑색종 넘어 방광암까지…모더나 mRNA 암백신 美 허가 심사](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5maDhPY2t2YmRmM2hZSGpMVFBkYTNIbzVvRzhxWHpnaTF3R29xTmNrR2xMZ08za0xlN1JNUVFXVjZsd2JWOFZ0LXJCZ2ZXekR4UVRGeHd3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 예측 적응증 ‘방광 암종 (urinary bladder carcinoma)’ (L5)</span>
+
+출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5maDhPY2t2YmRmM2hZSGpMVFBkYTNIbzVvRzhxWHpnaTF3R29xTmNrR2xMZ08za0xlN1JNUVFXVjZsd2JWOFZ0LXJCZ2ZXekR4UVRGeHd3?oc=5)
 
 ---
 

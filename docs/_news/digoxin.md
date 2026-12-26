@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Digoxin 관련 뉴스
@@ -38,11 +38,21 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [추운 날씨에 노인에게 호흡곤란증후군이 발생할 수 있음을 경고합니다.](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “호흡곤란” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
+
+---
+
 ### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
 
-2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">감기</span>
+2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
 
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “호흡곤란” → 기존 적응증</span>
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
 
@@ -65,6 +75,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
+
+---
+
+### [계면활성제 투여와 제대 정맥 수액 주입은 심각한 호흡곤란을 겪는 미숙아를 살릴 수 있습니다.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEdrMV9KeW5jS0d6MjZCeVdWRm0yOWN6eTJrbDUtTzhtWl95TmpQa3FhTUpldTc5azhKYVh1ZlVkbDZNZ2FJRGpwVElfUHF4RUtIWFIxMGlKZzRIS0xOOXJrdV9oaTI0V1p2VWdwZGFoRXd3M0FLMGViMFhadWphb3VSNWRCTnlsX01vN1o0RHY4T3FwdkZJNXRlQXF2bzA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “호흡곤란” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEdrMV9KeW5jS0d6MjZCeVdWRm0yOWN6eTJrbDUtTzhtWl95TmpQa3FhTUpldTc5azhKYVh1ZlVkbDZNZ2FJRGpwVElfUHF4RUtIWFIxMGlKZzRIS0xOOXJrdV9oaTI0V1p2VWdwZGFoRXd3M0FLMGViMFhadWphb3VSNWRCTnlsX01vN1o0RHY4T3FwdkZJNXRlQXF2bzA?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbkotZ1BvakVNZEZIUFIxRUpaanR0Ty1MYk82Q1RWYzR6eGJ6a0xUY05vRExKZnVleVpkdDRIYWVGcXl0UUhlZEpqTWJLQUdNRlZob0o1dS1rOC01dkJPODlSU2U?oc=5)
-
----
-
-### [인천성모병원 김도연 교수 “심장판막질환, 증상만으로 수술 시기 판단 말아야”](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfX2xZRnJQeUQyMkxFUTJuUnp1aWtvQUpQVnE5T1BZQ2lGS3dVQzBLSnhGR29xdUJVUGNxckF1VW5sSUkzZzZaOFlVSVk4eUhBVFl3X3dKeWZMTWNLZHQyaXVaNW5IenNaV2fSAW5BVV95cUxQWG1OdFFPWHNyamFOV3lXT1NXMkc3a1A5LTVsS0diRjByU0dlLXlDVGJXUWQ5Vl85cVVYby02R3JqdWYyMUxaQmRKTzdZd3lnWldPYlF6NlFDMlBYajNaMkNraUJoaDhwTm16aUhfZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">심장판막질환</span>
-
-<span class="news-basis">연결 근거: “심장판막질환” → 기존 적응증</span>
-
-출처: [더임팩트](https://news.google.com/rss/articles/CBMiakFVX3lxTFBfX2xZRnJQeUQyMkxFUTJuUnp1aWtvQUpQVnE5T1BZQ2lGS3dVQzBLSnhGR29xdUJVUGNxckF1VW5sSUkzZzZaOFlVSVk4eUhBVFl3X3dKeWZMTWNLZHQyaXVaNW5IenNaV2fSAW5BVV95cUxQWG1OdFFPWHNyamFOV3lXT1NXMkc3a1A5LTVsS0diRjByU0dlLXlDVGJXUWQ5Vl85cVVYby02R3JqdWYyMUxaQmRKTzdZd3lnWldPYlF6NlFDMlBYajNaMkNraUJoaDhwTm16aUhfZw?oc=5)
-
----
-
-### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
 
 ---
 

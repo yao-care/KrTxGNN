@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Carboplatin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Carboplatin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Carboplatin 관련 뉴스는 무엇인가요?">
-<strong>Carboplatin</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Carboplatin</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [[전문가 칼럼] 난소암 진단에도 CI보험금 지급 유예한 이유는?](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVVhwWkpXR0VNa2M3ZlRSTXVJeUNpUGJhVVNabUpENEJfYVNmN1ByTmNyUENxeEZJVXdDNzBiWVE2b1Vyb0hMS0VhRnFwejNIMzZZQy1YRnZXSGNzRTllMA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [조세금융신문](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVVhwWkpXR0VNa2M3ZlRSTXVJeUNpUGJhVVNabUpENEJfYVNmN1ByTmNyUENxeEZJVXdDNzBiWVE2b1Vyb0hMS0VhRnFwejNIMzZZQy1YRnZXSGNzRTllMA?oc=5)
+
+---
 
 ### [“난소암 4기? 포기 말라⋯ ‘첫 치료’ 제대로 하면 완치도 가능”](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ESUFvSGJuTS1kQVRuamhJeFBFbU85LWZZUG9QMjU3czZibEM3a1F4MjhIQ1Y0V2s1eTE4bXFBTFc1RkVXcHBBWGFqQ2xmWVIyMmdBM1JpY1A?oc=5)
 
