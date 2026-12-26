@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "관절염 (arthritis) 관련 뉴스"
+title: "퇴행성관절염 (arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관절염 (arthritis) 관련 건강 뉴스. 뉴스 26건, 관련 의약품 29개."
+description: "퇴행성관절염 (arthritis) 관련 건강 뉴스. 뉴스 28건, 관련 의약품 29개."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
-# 관절염 (arthritis) 관련 뉴스
+# 퇴행성관절염 (arthritis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="관절염 (arthritis) 관련 뉴스는 무엇인가요?">
-<strong>관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 관련 의약품은 29개입니다.
+<p class="key-answer" data-question="퇴행성관절염 (arthritis) 관련 뉴스는 무엇인가요?">
+<strong>퇴행성관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 관련 의약품은 29개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘관절염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘퇴행성관절염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -56,7 +56,23 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 관련 뉴스 (26건)
+## 관련 뉴스 (28건)
+
+### [[의학칼럼] 방치하면 퇴행성관절염 직행… 중장년 무릎 위협하는 ‘반월상 연골판 뿌리부 파열’](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTUFtWWVHUS1xTVBPcWcwNUpyRms4RzlBMHpjV0E3Qmttc1V6czEzbmRVVFUwbmEtUzhlalppbGRUVFRnYy13MTZEOGl0dmJZeDBTS2l4X0ljNzBUMXlVQTdWbm91THE5QkdlLV9LQ2pQRUVUOUVQR0pvNHd5QzA?oc=5)
+
+2026-12-24
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTUFtWWVHUS1xTVBPcWcwNUpyRms4RzlBMHpjV0E3Qmttc1V6czEzbmRVVFUwbmEtUzhlalppbGRUVFRnYy13MTZEOGl0dmJZeDBTS2l4X0ljNzBUMXlVQTdWbm91THE5QkdlLV9LQ2pQRUVUOUVQR0pvNHd5QzA?oc=5)
+
+---
+
+### [무릎 퇴행성관절염, 진행 단계별 증상과 치료 기준은](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Z0lfT0JCczE4dzB6ZVVJVmdsMjhMUEhEVUVVYmswc0pNRlhjZjVSUE5XTmhHMGxzcU1lSTlIRzFOZ0hETHhoNVZiUHYxYUJOMHFxTFlYdjhFLUswVjRpbUNfaTdwQQ?oc=5)
+
+2026-12-24
+
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Z0lfT0JCczE4dzB6ZVVJVmdsMjhMUEhEVUVVYmswc0pNRlhjZjVSUE5XTmhHMGxzcU1lSTlIRzFOZ0hETHhoNVZiUHYxYUJOMHFxTFlYdjhFLUswVjRpbUNfaTdwQQ?oc=5)
+
+---
 
 ### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUk1uMDQ4Sl91bk83MEpXYnJRM215NWpJMm9EX2pqSzU1aWZ0Q0ZHaTh1ay10VEVtWDFwQmxROEhPR09lTmN6M3ZUQU9aaHdIMzRRY3lwOWVycnU5T1hrMG94eXEwWXdOS1FGMQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "원형탈모 (alopecia areata) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "원형탈모 (alopecia areata) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 5개."
+description: "원형탈모 (alopecia areata) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 5개."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # 원형탈모 (alopecia areata) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="원형탈모 (alopecia areata) 관련 뉴스는 무엇인가요?">
-<strong>원형탈모 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 5개입니다.
+<strong>원형탈모 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
+
+### [올루미언트, 다양한 부위 원형탈모 개선](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZmpYUXl5dG90c3R3anlVQWJMbWRzWDBJNkpQUFJnRkNtSGRUeTFsVGw0QUtnUWdCSkhOYTRveUFsd1FnZF9md3ZieDNkaklDbTdYM3djLW1YdkVhLXBFWDNXTS13bUdT?oc=5)
+
+2026-12-24
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZmpYUXl5dG90c3R3anlVQWJMbWRzWDBJNkpQUFJnRkNtSGRUeTFsVGw0QUtnUWdCSkhOYTRveUFsd1FnZF9md3ZieDNkaklDbTdYM3djLW1YdkVhLXBFWDNXTS13bUdT?oc=5)
+
+---
 
 ### [탈모 치료, 얼마나 받아야 효과가 나타날까?｜남성탈모·원형탈모 실제 사례](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
 

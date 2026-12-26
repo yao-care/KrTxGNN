@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desoximetasone 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/desoximetasone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Desoximetasone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Desoximetasone 관련 뉴스는 무엇인가요?">
-<strong>Desoximetasone</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Desoximetasone</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/desoximetasone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (37건)
+## 관련 뉴스 (38건)
+
+### [올루미언트, 다양한 부위 원형탈모 개선](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZmpYUXl5dG90c3R3anlVQWJMbWRzWDBJNkpQUFJnRkNtSGRUeTFsVGw0QUtnUWdCSkhOYTRveUFsd1FnZF9md3ZieDNkaklDbTdYM3djLW1YdkVhLXBFWDNXTS13bUdT?oc=5)
+
+2026-12-24 <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZmpYUXl5dG90c3R3anlVQWJMbWRzWDBJNkpQUFJnRkNtSGRUeTFsVGw0QUtnUWdCSkhOYTRveUFsd1FnZF9md3ZieDNkaklDbTdYM3djLW1YdkVhLXBFWDNXTS13bUdT?oc=5)
+
+---
 
 ### [Arcutis, ZORYVE 폼의 2~11세 건선 치료 적응증 확대 신청 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9rZEpVUkxISF9IZEJKVXlXT19CQW5CeE9xd2xVM3hpQndkWEZKc21ncG5tbFhJRE13SUxKM1JMaXlDbFQxLVBvRE5ETURGM2VmalVhaGVQZ0Vab0piNlhzSW9SZTZJMXNXQ1J2N2JNZDc?oc=5)
 

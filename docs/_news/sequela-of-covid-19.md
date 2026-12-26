@@ -3,9 +3,9 @@ layout: default
 title: "롱코비드 (sequela of covid-19) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "롱코비드 (sequela of covid-19) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 2개."
+description: "롱코비드 (sequela of covid-19) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 2개."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # 롱코비드 (sequela of covid-19) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="롱코비드 (sequela of covid-19) 관련 뉴스는 무엇인가요?">
-<strong>롱코비드 (sequela of covid-19)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 2개입니다.
+<strong>롱코비드 (sequela of covid-19)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### [롱코비드 환자, 16주 원격 집단치료 후 우울·불안 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
+
+2026-12-22
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
+
+---
 
 ### [코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드 원인 실마리](https://news.google.com/rss/articles/CBMibEFVX3lxTE12YUJnS1cwOTY4TGh3bkoyNHlZNy01SXpOM2tIeWhqdkUyM1lZaHllOVYxaTJ4WmdZa2MxNHFsajFvWjZzdEpJaFp5WTI2SkhrYUd2ZGUyZFZPNlFzNkxfZTllNTdrTEJ0TlZCYg?oc=5)
 

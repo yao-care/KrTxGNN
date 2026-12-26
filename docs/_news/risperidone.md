@@ -238,6 +238,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
+
+---
+
 ### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xR3Vqc0JQUVhoX2xWYV9rRXJKNGp3UUxHUUUyVVF0YzVkaXpzdUtTclVfelk5aGppVUVjWTk0SE1rY0xhalBUaGpMczFRVjg?oc=5)
 
 2026-12-22 <span class="news-indication-tag">알츠하이머병</span>
@@ -245,16 +255,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [DongA Science](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xR3Vqc0JQUVhoX2xWYV9rRXJKNGp3UUxHUUUyVVF0YzVkaXpzdUtTclVfelk5aGppVUVjWTk0SE1rY0xhalBUaGpMczFRVjg?oc=5)
-
----
-
-### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
 
 ---
 
@@ -305,6 +305,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
+
+---
+
+### [걷는 속도로 10분만 달려도…뇌 깨어나고 기분도 ‘업’](https://news.google.com/rss/articles/CBMickFVX3lxTE40Mld4eW03RDVWMjJoWU5LRFg5LVE5Y0p1NWs0endTNUpYRmVydWF3Z1dDSXlGZ1FlUDk0bjVpRlJVaUY3Tnp6b1RPVlI4SjlGUkpuRlM0c1U3NTBfSU1jUzFQTlNQVjRjdmpYa2FpVERJQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE40Mld4eW03RDVWMjJoWU5LRFg5LVE5Y0p1NWs0endTNUpYRmVydWF3Z1dDSXlGZ1FlUDk0bjVpRlJVaUY3Tnp6b1RPVlI4SjlGUkpuRlM0c1U3NTBfSU1jUzFQTlNQVjRjdmpYa2FpVERJQQ?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02cHpseVRoMXFkbzkzVnVkcUtOU21aejdDUFBCR3h1TnZRX0s1a1RManRfZ0EtUWh6TFpab09mMEZUSENVOFhVc2JpcHV0S21ramRPcDdGWGNteUU?oc=5)
-
----
-
-### [[김연수의 식탁이야기(111)] 잠 설친 뇌, '치매 단백질' 청소도 덜 된다?](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VGVPcDlmTHU0N2UwbHVYZnZkempqcXFxTE0wYm9kektUZzM2NFZKNS12UUtyNW5NY20zVk04LTRQYUdwLWVFdDRVSDFfZjVPMzdfcjg5ZzBTQ0xGZ0E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [뉴스투데이](https://news.google.com/rss/articles/CBMiXkFVX3lxTE56VGVPcDlmTHU0N2UwbHVYZnZkempqcXFxTE0wYm9kektUZzM2NFZKNS12UUtyNW5NY20zVk04LTRQYUdwLWVFdDRVSDFfZjVPMzdfcjg5ZzBTQ0xGZ0E?oc=5)
 
 ---
 

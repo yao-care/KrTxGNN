@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Pentobarbital 관련 뉴스는 무엇인가요?">
-<strong>Pentobarbital</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pentobarbital</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/pentobarbital/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (38건)
+## 관련 뉴스 (39건)
 
 ### [주유소 기름값 7개월 넘게 내리막…중동발 공급 불안 변수](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
 
@@ -200,6 +200,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
+
+---
+
+### [롱코비드 환자, 16주 원격 집단치료 후 우울·불안 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">롱코비드</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
 
 ---
 

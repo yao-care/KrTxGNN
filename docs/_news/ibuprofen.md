@@ -41,6 +41,16 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [골관절염도 치료된다. 닥터존 광교점 1월 26일 오픈](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zY2pFZ0N4cFJ0aXh1UGlUTzdDVHB5UGNXRnFSbGtuc29yLU1kNGNlMGtDZGxkUjRSZkVjRzRDX21mOEhPRTJHeE5ZTlJLdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
+
+출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zY2pFZ0N4cFJ0aXh1UGlUTzdDVHB5UGNXRnFSbGtuc29yLU1kNGNlMGtDZGxkUjRSZkVjRzRDX21mOEhPRTJHeE5ZTlJLdw?oc=5)
+
+---
+
 ### [계절 변화 시기에 어린이 질병을 예방하기 위한 사전 조치.](https://news.google.com/rss/articles/CBMidEFVX3lxTFBpbHFFUHFycGwxekVNSWhFd0t2czZ6RkVaVm9uejV3bmhvdldrLWQ2ZS1IUmM1N1VkUHJndmU2UTRHVUNMeEs2NjJhdnItS096YnRWOVl5U3k5WGNCdFZTQXBzOXJjQW8yVnZ3SUJDUjhnQ0VB?oc=5)
 
 2026-12-26 <span class="news-indication-tag">감기</span>
@@ -51,13 +61,33 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [송년회 잦은 연말, 호흡기 감염 피하려면?… “콧속 방어력 높여야”](https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQS1zRmJRaU9vQVVOOXNnVU0yc0c1SkkxWE8wVUlvN21zZFk1Q3A1Vm10YmZpR2hGcVhpNnE2MUVlcUd2ZDVwaWZOaXhyRDRWMFdfXzlmVEdLTkNjTUozVWVnb2dxVEhfMlE?oc=5)
+### [광동제약, 퇴행성 관절염 증상 완화 돕는 ‘콘드로파워1200경구용겔’ 출시](https://news.google.com/rss/articles/CBMingFBVV95cUxOakFOZ1JLejQzMGpKZmh1dHNlNkZqT3dpcGFkbVIxX19tUHZHSEZ3aFpfUVBtaHctcjJIMURMZXVqNnU2WWYxNVlfZVR2QlRsdk5oRmx6N2NNSjFjbUV5VlJYSU5FTzZtWEU1cTY3eUtObXIwSWJzaGFXSnNpRFJhS1BkQ19LdDZLOGg5OGN0Mmt2ZVZMYUZtR0lvZU1PQQ?oc=5)
 
-2026-12-24 <span class="news-indication-tag">감기</span>
+2026-12-24 <span class="news-indication-tag">퇴행성 관절염</span>
 
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
 
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQS1zRmJRaU9vQVVOOXNnVU0yc0c1SkkxWE8wVUlvN21zZFk1Q3A1Vm10YmZpR2hGcVhpNnE2MUVlcUd2ZDVwaWZOaXhyRDRWMFdfXzlmVEdLTkNjTUozVWVnb2dxVEhfMlE?oc=5)
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMingFBVV95cUxOakFOZ1JLejQzMGpKZmh1dHNlNkZqT3dpcGFkbVIxX19tUHZHSEZ3aFpfUVBtaHctcjJIMURMZXVqNnU2WWYxNVlfZVR2QlRsdk5oRmx6N2NNSjFjbUV5VlJYSU5FTzZtWEU1cTY3eUtObXIwSWJzaGFXSnNpRFJhS1BkQ19LdDZLOGg5OGN0Mmt2ZVZMYUZtR0lvZU1PQQ?oc=5)
+
+---
+
+### [[의학칼럼] 방치하면 퇴행성관절염 직행… 중장년 무릎 위협하는 ‘반월상 연골판 뿌리부 파열’](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTUFtWWVHUS1xTVBPcWcwNUpyRms4RzlBMHpjV0E3Qmttc1V6czEzbmRVVFUwbmEtUzhlalppbGRUVFRnYy13MTZEOGl0dmJZeDBTS2l4X0ljNzBUMXlVQTdWbm91THE5QkdlLV9LQ2pQRUVUOUVQR0pvNHd5QzA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">퇴행성관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTUFtWWVHUS1xTVBPcWcwNUpyRms4RzlBMHpjV0E3Qmttc1V6czEzbmRVVFUwbmEtUzhlalppbGRUVFRnYy13MTZEOGl0dmJZeDBTS2l4X0ljNzBUMXlVQTdWbm91THE5QkdlLV9LQ2pQRUVUOUVQR0pvNHd5QzA?oc=5)
+
+---
+
+### [무릎 퇴행성관절염, 진행 단계별 증상과 치료 기준은](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Z0lfT0JCczE4dzB6ZVVJVmdsMjhMUEhEVUVVYmswc0pNRlhjZjVSUE5XTmhHMGxzcU1lSTlIRzFOZ0hETHhoNVZiUHYxYUJOMHFxTFlYdjhFLUswVjRpbUNfaTdwQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">퇴행성관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
+
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Z0lfT0JCczE4dzB6ZVVJVmdsMjhMUEhEVUVVYmswc0pNRlhjZjVSUE5XTmhHMGxzcU1lSTlIRzFOZ0hETHhoNVZiUHYxYUJOMHFxTFlYdjhFLUswVjRpbUNfaTdwQQ?oc=5)
 
 ---
 
@@ -158,6 +188,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GWDRUeVQ2ZUFmYmJwbjIxZzFZRUtzcHZjYVpvdDVhdmdLc1Q4NXV1T1hYelBVYXQ4cmwtRXE1a2ZtbFdqOGFPTVFRNzR1SU10cE91cTdIdGhqTE94TW1jY2tFZUtMdi1wenJPQm1B?oc=5)
+
+---
+
+### ["뜨거운 김을 쐬면 코감기가 빨리 낫는다는 말은 진짜일까?" 코가 뚫리는 느낌은 잠깐입니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qNHF0V1o4NUhwdk5xdkg4elVYc2FGSFU5N2Y2ZjRVX21ZMDBURmVueUhYN1p0OWhaMTFLeTZBSDRUVlhsb3dDb05XMlhraWlCZzZVR1FFUVVnNGJ2NnZPNnhYQ3g4b0NN0gFsQVVfeXFMUHdWYnRuVGxPSnpGbl9KcjdLY3VsYldmaHhOQWI2R0pSRWVvUFRCVXZxcEl1emRrZzlPMUkzSHRJTjlsLWNueXhhWHBDTjh1cm9GSU5hRHJsNXRvdG1GZ2pmM1hHWERsY0hoT1Zs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">코감기</span>
+
+<span class="news-basis">연결 근거: “코감기” → 기존 적응증</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qNHF0V1o4NUhwdk5xdkg4elVYc2FGSFU5N2Y2ZjRVX21ZMDBURmVueUhYN1p0OWhaMTFLeTZBSDRUVlhsb3dDb05XMlhraWlCZzZVR1FFUVVnNGJ2NnZPNnhYQ3g4b0NN0gFsQVVfeXFMUHdWYnRuVGxPSnpGbl9KcjdLY3VsYldmaHhOQWI2R0pSRWVvUFRCVXZxcEl1emRrZzlPMUkzSHRJTjlsLWNueXhhWHBDTjh1cm9GSU5hRHJsNXRvdG1GZ2pmM1hHWERsY0hoT1Zs?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [뉴스1](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TV0pNLXlDRV9OR0F5VG5NVy1GbnN5c2NJLS1aQ2hFcWU4LVpqcDJiMXphRmRCa2ZINE1jd2Q2bzZzTWdkdUhQSTVtdjVNUlhw?oc=5)
-
----
-
-### [손담비, 쌍꺼풀 수술한 눈에 다래끼라니‥감기까지 건강 총체적 난국](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkcFRmTWEzUzQ5NURnOG1LZ1V3NVJGNXNXN3JvcGVKb0JWTjBXblQzYXhpdUFKenFQV3VabG5NYkpwVXBNcGlFYmo0Z3ljaHJoNTRydTFGNXYwM2pvb2xCaHFwcUxpRDZh?oc=5)
-
-2026-12-18 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkcFRmTWEzUzQ5NURnOG1LZ1V3NVJGNXNXN3JvcGVKb0JWTjBXblQzYXhpdUFKenFQV3VabG5NYkpwVXBNcGlFYmo0Z3ljaHJoNTRydTFGNXYwM2pvb2xCaHFwcUxpRDZh?oc=5)
-
----
-
-### [무릎골관절염 줄기세포 치료, 정부가 안전성·유효성 검증…인하대병원 점검](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aejNUQWxkRGROMW5HYnoyY3dHUFVLSDlWenM1bm1KV0RRc2hjd2c0ajFUelZrRVVEaG9iQUYzOFJMekJ1MmZGU2F5VkJtTlM4SkJ3UnZGclZJRE9lNUhJZFpITHJ1ektxdDd3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">골관절염</span>
-
-<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aejNUQWxkRGROMW5HYnoyY3dHUFVLSDlWenM1bm1KV0RRc2hjd2c0ajFUelZrRVVEaG9iQUYzOFJMekJ1MmZGU2F5VkJtTlM4SkJ3UnZGclZJRE9lNUhJZFpITHJ1ektxdDd3?oc=5)
-
----
-
-### [암 치료 마친 뒤 건강관리…고용량 비타민C 정맥주사 고려 시 확인할 사항은?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">암</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9seF8xVjZ3enR2N2kzQnp1cklsVTB3N3dpaHczTDd0T0dtYS12YVJ5TkdUNl8wSTVsR2pNWmc0SG13ZXJ6WXdHVWRSREgtY245YzRRZ3hkdGEzajNjY0NGV01QZ1Jlc2FlbVlzdA?oc=5)
-
----
-
-### [건선 치료제 빔젤릭스, 관절염·척추염 환자도 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
-
-2026-12-18 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ka3FIbkE1eHJreUE0TnpZQVA3ZDFYSDE2d3QzTG4yOTdiMEo2VVN6Z2tmanBySDR3M2hnVmhTdE1fVnkyZHdaZ3dQT3pieVRMR01wSlFfQU1WQm9XbHo5a3Z2MUZORzUx?oc=5)
 
 ---
 

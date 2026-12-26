@@ -46,16 +46,6 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
-
----
-
 ### ["혹시 나쁜 일이 생기면 어쩌지?"… 불안 키우는 습관 5가지](https://news.google.com/rss/articles/CBMiakFVX3lxTFBxY2RPWHFqWDQwZmNmUE9YbXhXbUswNm1YTjZfZUx4VFlCbTJ4dU1GbWlaclNXY1FPOHlQbmVtSTk4MTVOUVV5OWcwZGpUbWtFSnR5TDVNV2lBT3VHYnBTLVlXa1ZxTUlXN1E?oc=5)
 
 2026-12-25 <span class="news-indication-tag">불안</span>
@@ -176,6 +166,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
+
+---
+
 ### [내년 LNG 공급 늘어도 아시아·유럽 확보 경쟁에 수급 불안 지속](https://news.google.com/rss/articles/CBMibEFVX3lxTFA0eEtaQzZvdFRuQTE0MFByMEd5a2otTTROekw3TzJTU1V4QTZtNzIxY0lPbXhrbm41SkY1VXlqS2N2YmFMUzg0cmFlM0puR1NobEtLTTN1cXh0dXU0Qm1MQV9sc2Q0Mm02OU9wb9IBcEFVX3lxTE1RTGxDbThxR0F5TllKV2o4WXFEZkVucEtNT2kxT05IaENBQkYyZEdnWVFnSDNsZmRLWVBENW4zcFpNaEZJQ1FIZVN4Y2FfMlhOMko0RWliOWgzRDNaNVFubjV1UjJxMzZQX1YyZ0VCZGo?oc=5)
 
 2026-12-24 <span class="news-indication-tag">불안</span>
@@ -273,6 +273,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [이투데이](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jNFBtdkxndmdXY05wUnFPRU9pMXJOSzZVSTQtTFZVMHVZa2xKYmtuRlBnMlY1Z1NDWlVPMHpZS3BvdWo4UHlLZ3hKeXRSWms1QWN3Qg?oc=5)
+
+---
+
+### [롱코비드 환자, 16주 원격 집단치료 후 우울·불안 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">롱코비드</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZN19oLWhfRGx3OFlUSHFJc2tNZF9iclNJa0ZiaGRWczNXOUdOcEprMExxSVRoM3FSOE82VHJTcFM5NkJKS1c1a005SEE5eGtyVmdZUg?oc=5)
-
----
-
-### [평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
 
 ---
 

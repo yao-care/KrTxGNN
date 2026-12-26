@@ -3,7 +3,7 @@ layout: default
 title: "불안 (anxiety) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 30건, 관련 의약품 16개."
+description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 16개."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="불안 (anxiety) 관련 뉴스는 무엇인가요?">
-<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 관련 의약품은 16개입니다.
+<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 관련 뉴스 (30건)
+## 관련 뉴스 (31건)
 
 ### [주유소 기름값 7개월 넘게 내리막…중동발 공급 불안 변수](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
 
@@ -177,6 +177,14 @@ last_modified_at: 2026-12-26
 2026-12-23
 
 출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52Uk1PdTBtT2F4MzBmQ2dQZFUxamtYQXNoMEpOcURyTnpjcUE3QlFmaUNsLVNQUTdyTWRTcVlWcnhsbVk?oc=5)
+
+---
+
+### [롱코비드 환자, 16주 원격 집단치료 후 우울·불안 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
+
+2026-12-22
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
 
 ---
 

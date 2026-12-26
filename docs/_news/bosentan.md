@@ -42,6 +42,16 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘통풍 (gout)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+---
+
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
-
----
-
-### [류마티스관절염 치료제 두 계열, 주요 심혈관 위험에 뚜렷한 차이 없어](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">류마티스관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
 
 ---
 

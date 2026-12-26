@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Daptomycin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Daptomycin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Daptomycin 관련 뉴스는 무엇인가요?">
-<strong>Daptomycin</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Daptomycin</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (30건)
+## 관련 뉴스 (33건)
+
+### [흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘통풍 (gout)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+---
+
+### [골관절염도 치료된다. 닥터존 광교점 1월 26일 오픈](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zY2pFZ0N4cFJ0aXh1UGlUTzdDVHB5UGNXRnFSbGtuc29yLU1kNGNlMGtDZGxkUjRSZkVjRzRDX21mOEhPRTJHeE5ZTlJLdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">골관절염</span>
+
+<span class="news-basis">연결 근거: “골관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
+
+출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zY2pFZ0N4cFJ0aXh1UGlUTzdDVHB5UGNXRnFSbGtuc29yLU1kNGNlMGtDZGxkUjRSZkVjRzRDX21mOEhPRTJHeE5ZTlJLdw?oc=5)
+
+---
+
+### [광동제약, 퇴행성 관절염 증상 완화 돕는 ‘콘드로파워1200경구용겔’ 출시](https://news.google.com/rss/articles/CBMingFBVV95cUxOakFOZ1JLejQzMGpKZmh1dHNlNkZqT3dpcGFkbVIxX19tUHZHSEZ3aFpfUVBtaHctcjJIMURMZXVqNnU2WWYxNVlfZVR2QlRsdk5oRmx6N2NNSjFjbUV5VlJYSU5FTzZtWEU1cTY3eUtObXIwSWJzaGFXSnNpRFJhS1BkQ19LdDZLOGg5OGN0Mmt2ZVZMYUZtR0lvZU1PQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">퇴행성 관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성 관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMingFBVV95cUxOakFOZ1JLejQzMGpKZmh1dHNlNkZqT3dpcGFkbVIxX19tUHZHSEZ3aFpfUVBtaHctcjJIMURMZXVqNnU2WWYxNVlfZVR2QlRsdk5oRmx6N2NNSjFjbUV5VlJYSU5FTzZtWEU1cTY3eUtObXIwSWJzaGFXSnNpRFJhS1BkQ19LdDZLOGg5OGN0Mmt2ZVZMYUZtR0lvZU1PQQ?oc=5)
+
+---
 
 ### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
 

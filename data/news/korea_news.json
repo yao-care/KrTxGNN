@@ -1,10 +1,46 @@
 {
   "source": "korea_news",
-  "fetched_at": "2026-12-26T13:38:41.396289+00:00",
-  "total_fetched": 117,
-  "unique_count": 116,
-  "health_related_count": 55,
+  "fetched_at": "2026-12-26T22:16:35.765018+00:00",
+  "total_fetched": 127,
+  "unique_count": 124,
+  "health_related_count": 61,
   "news": [
+    {
+      "id": "a01eececd3e0",
+      "title": "“신약 뺨치는 암 치료제 있다”…말기암 이겨낸 생존자 특징 - 미주중앙일보",
+      "published": "2026-12-26T21:00:00+00:00",
+      "summary": "“신약 뺨치는 암 치료제 있다”…말기암 이겨낸 생존자 특징&nbsp;&nbsp;미주중앙일보",
+      "sources": [
+        {
+          "name": "미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jVnZqaGMzLTFEMW5kakpPeEFPV1R2NmR1R3BFRndiQ0NxQnFnNHZYb21uWHExU1FsNVVma2VHM1B3elo1UC1HSENEOUZyTkNBbDZoV0RTYTZEaFV0eGdvUThn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e8e405fc07c2",
+      "title": "“혈당 건강에 치명적” 내과 의사가 경고한 ‘아침 습관’ - 헬스조선",
+      "published": "2026-12-26T15:30:00+00:00",
+      "summary": "“혈당 건강에 치명적” 내과 의사가 경고한 ‘아침 습관’&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50cmpMOXJ6ZmlIY2ZIcGlMWTE5VkdCRU15QU4tWm11aGF0QWRKa0xoYjRyWjg1eThISWRCWHVmZ3FZWC1mV3RaWi1ZNGlleDEwVUdEdFBiNUJCbTFFbzVMemJvSXVTbURnNDNFWUZCWmpSazUtYmNpSThJYmo3R2M?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b88ada8ddd7e",
+      "title": "새로운 기술은 복잡한 질병을 가진 사람들에게 치료의 기회를 열어줍니다. - Vietnam.vn",
+      "published": "2026-12-26T13:48:40+00:00",
+      "summary": "새로운 기술은 복잡한 질병을 가진 사람들에게 치료의 기회를 열어줍니다.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWZrcHRRZ29LZkx0VVo0ZjM2V2wyOWdOLS1GR3dLWFJZY2NReWZvZ005MHJFVm1vdHozZEQ1OUNHdnRlU3dIMHdkOWkzMEgtT2tVNHU3cUV2Yjh2UVRlUlYwNU5VeEYySFZRV3FnV2VSakg3SUk1c0tOb3pYVUhpQzkxNWxxbTRGbHZFRVNrYnFJZw?oc=5"
+        }
+      ]
+    },
     {
       "id": "914c7a5a40bd",
       "title": "새우를 먹고 두드러기가 나는 아이들이 반드시 알레르기가 있는 것은 아닙니다. - Vietnam.vn",
@@ -42,18 +78,6 @@
       ]
     },
     {
-      "id": "9b348aceaa3a",
-      "title": "매일 샤워하는데도 세균이 쌓인다?…씻을 때 놓치기 쉬운 신체 부위 3곳 - 데일리25",
-      "published": "2026-12-26T09:25:00+00:00",
-      "summary": "매일 샤워하는데도 세균이 쌓인다?…씻을 때 놓치기 쉬운 신체 부위 3곳&nbsp;&nbsp;데일리25",
-      "sources": [
-        {
-          "name": "데일리25",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VVHREa3VydnZHUk1pOWFxZVhUTTVTTFltSEZIVzBWUXZYQzdEQWRfX1dfTmVOM0t6R0FJZTVVT3YxRDNrMVh1UmpPMlB1blg3UlN5eE1HeFk0S2dqd29jOGdNcEVDWmtWZ1FxaEJ3?oc=5"
-        }
-      ]
-    },
-    {
       "id": "7941ba486c48",
       "title": "겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져 - 서울경제TV",
       "published": "2026-12-26T07:45:05+00:00",
@@ -66,6 +90,18 @@
       ]
     },
     {
+      "id": "f7fde82564f2",
+      "title": "베트남 뎅기열 22만 명 넘어…캄보디아도 13만 명, 한국인 여행객 주의 - 뉴스코리아",
+      "published": "2026-12-26T06:12:00+00:00",
+      "summary": "베트남 뎅기열 22만 명 넘어…캄보디아도 13만 명, 한국인 여행객 주의&nbsp;&nbsp;뉴스코리아연말 해외여행객 뎅기열 주의‥올해 국내 신고 환자 34.5% 증가&nbsp;&nbsp;MBC 뉴스한국인들 많이 가는데 “베트남 여행 취소해야 하나”…‘이 병’ 급증에 질병청 경고&nbsp;&nbsp;서울경제중남미·동남아 ‘뎅기열’ 유행…국내 위험도는 ‘매우 낮음’&nbsp;&nbsp;KBS 뉴스베트남·캄보디아 등 뎅기열 환자 급증···연말 해외여행 ‘모기 주의보’&nbsp;&nbsp;경향신문",
+      "sources": [
+        {
+          "name": "뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wQzQtNUtFb0Fya1lISDZXUEJkZnRENlRyZVZrVkNhcXJVTEcyX1FqSUVYd05SWHQxMnZzeDlZdW5rbnNfWFprNzhqcVVUcE1mV2luYlhQdS0wcF9YSHZIMVJkeENfckk5dlBDcnJ3?oc=5"
+        }
+      ]
+    },
+    {
       "id": "1d0ac76b0e23",
       "title": "[전문가 칼럼] 난소암 진단에도 CI보험금 지급 유예한 이유는? - 조세금융신문",
       "published": "2026-12-26T05:00:00+00:00",
@@ -74,18 +110,6 @@
         {
           "name": "조세금융신문",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVVhwWkpXR0VNa2M3ZlRSTXVJeUNpUGJhVVNabUpENEJfYVNmN1ByTmNyUENxeEZJVXdDNzBiWVE2b1Vyb0hMS0VhRnFwejNIMzZZQy1YRnZXSGNzRTllMA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "78267c973393",
-      "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계] - 동아일보",
-      "published": "2026-12-26T04:00:00+00:00",
-      "summary": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]&nbsp;&nbsp;동아일보우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다&nbsp;&nbsp;DongA Science우울증 있으면 뇌에 ‘의외의’ 변화가… 1290명 분석&nbsp;&nbsp;헬스조선",
-      "sources": [
-        {
-          "name": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5"
         }
       ]
     },
@@ -162,6 +186,18 @@
       ]
     },
     {
+      "id": "035b3407271e",
+      "title": "췌장암 오가노이드 항암제 선택 효과 확인…넥스트앤바이오 기술력 부각 - 메디코파마",
+      "published": "2026-12-25T23:00:00+00:00",
+      "summary": "췌장암 오가노이드 항암제 선택 효과 확인…넥스트앤바이오 기술력 부각&nbsp;&nbsp;메디코파마",
+      "sources": [
+        {
+          "name": "메디코파마",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fcjJvOF94UEhSdkxqU1haSGZrTnVzUDN4LVRMSUZyOFBuSUE4WElsT0wtUUhpODg1V0lFLTNZX0paa2czWmFrM3NHeGZNc1lld1B6cEY5VlR3SDVTaFVScXpyZVh4dm5EZGpjeUgxUkdkdw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "bbada2cfad43",
       "title": "매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요 - 세계일보",
       "published": "2026-12-25T22:02:59+00:00",
@@ -170,30 +206,6 @@
         {
           "name": "세계일보",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Xc0kyY3NRUXQyY0oxSFVwbGhyNERQbEZ0VEFwWjlBMnd5OXJWN0R1ZFBQR3Z3d1RBeXUxdVlCRXpPZnJzMEg2ZzlqSFctX1dK?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "90ea20ee7bc9",
-      "title": "25세 남성의 혈액이 \"우윳빛처럼 하얀색\"이라는 놀라운 증상이 나타났다고 의사들이 경고했습니다. - Vietnam.vn",
-      "published": "2026-12-25T21:23:49+00:00",
-      "summary": "25세 남성의 혈액이 \"우윳빛처럼 하얀색\"이라는 놀라운 증상이 나타났다고 의사들이 경고했습니다.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEJ0V3oxS3lzNkE4OTlhcENLZnA0SC1iMzF2TjNRZ1VpSC1na3JjN2FHMnVJeHR5WU5Pcl9Zem1ZOXpuN0RpamJTQjVfeXN4NmY0RkFndFd4MUtKVkowUjh1bmlCc1lfR1ZkRTctQm1vdzN4Y0dTV3lHSkY4c3RTYVNua2MtWFZIQmxZbDE0WEVBY2RsLXc4eW9xQk9jM1NwYlllUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c2f39881c9aa",
-      "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ 겪어 - 헬스조선",
-      "published": "2026-12-25T21:00:00+00:00",
-      "summary": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ 겪어&nbsp;&nbsp;헬스조선",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VcWlXbGNyekE5OFgwdUZBNkhBaUtjMEREUDdpTExXSFU2ZnNQajFXUW1ob0F3SktGZEdzWjVUalEyaHRYTS1aYUV4dzV1TU1PVHZkYWk4ZVBiOUhzVTBQNncxZzFhdU5rM19ick4wTDJQdE82TDdEd3RMV2FBN00?oc=5"
         }
       ]
     },
@@ -246,18 +258,6 @@
       ]
     },
     {
-      "id": "aab220846b9f",
-      "title": "중남미ㆍ동남아 뎅기열 환자 급증... 해외여행객 주의해야 - 한국재난뉴스",
-      "published": "2026-12-25T11:01:25+00:00",
-      "summary": "중남미ㆍ동남아 뎅기열 환자 급증... 해외여행객 주의해야&nbsp;&nbsp;한국재난뉴스연말 해외여행객 뎅기열 주의‥올해 국내 신고 환자 34.5% 증가&nbsp;&nbsp;MBC 뉴스한국인들 많이 가는데 “베트남 여행 취소해야 하나”…‘이 병’ 급증에 질병청 경고&nbsp;&nbsp;서울경제중남미·동남아 ‘뎅기열’ 유행…국내 위험도는 ‘매우 낮음’&nbsp;&nbsp;KBS 뉴스베트남·캄보디아 등 뎅기열 환자 급증···연말 해외여행 ‘모기 주의보’&nbsp;&nbsp;경향신문",
-      "sources": [
-        {
-          "name": "한국재난뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JXzlva2ZibWtxM25vWlVLWU5ORUNLNTlKem1FMnp6Szg4Z0c0Mk1NbHpIdE1mLUNsd3hxeTNPeDM1MUx4dWptRktsclJWbWRjNU1TRl9PMzExYkhlOElWZkVjc3FjbUl6Tmc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "e917ad804a1c",
       "title": "이 `장수 식단`에 두가지 더했더니…당뇨병 위험 31% `뚝` [매일비타민] - 매일신문",
       "published": "2026-12-25T09:10:00+00:00",
@@ -278,18 +278,6 @@
         {
           "name": "한겨레",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoSHRDbFFOQjFGeF9GZnFqemZndGM4WU9NeHUxMHJKYXdUVFlva3h3OHRsZl9OSjF2REJMejMxZXBhQ1BrU1Frb2s4VGotbHp2ZTl2bE80VzRsVk9lTWRIc0xpRjVxSjFIWTh4WlE0R0Zzdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "79a18ad4bae7",
-      "title": "[성탄특집] “사랑하는 사람과 함께하는 크리스마스”… 정서적 유대가 면역력과 투병 생존율 끌어올린다 - 유스연합",
-      "published": "2026-12-25T06:52:28+00:00",
-      "summary": "[성탄특집] “사랑하는 사람과 함께하는 크리스마스”… 정서적 유대가 면역력과 투병 생존율 끌어올린다&nbsp;&nbsp;유스연합",
-      "sources": [
-        {
-          "name": "유스연합",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SeDBNQTF5YktmcHIzaTg5Q0c3MVRnanZRbHMxcmh2Q1lfLTdydE90bDlZWlcyY1RjRFo5ODBnTlNsOUlaRkRQcExsQWg4dDZXRzlv?oc=5"
         }
       ]
     },
@@ -342,18 +330,6 @@
       ]
     },
     {
-      "id": "318f52e3b345",
-      "title": "\"냉동 블루베리도 좋다?\"... 의외로 심장에 좋은 음식 6가지 - 하이닥",
-      "published": "2026-12-25T03:00:00+00:00",
-      "summary": "\"냉동 블루베리도 좋다?\"... 의외로 심장에 좋은 음식 6가지&nbsp;&nbsp;하이닥“매일 먹다간 심장 망가진다”… 당장 끊어야 하는 ‘의외의 음식’&nbsp;&nbsp;헬스조선[크리스마스 특집] 즐거운 성탄절, 당신의 심장은 괴로울 수 있다&nbsp;&nbsp;전국뉴스“고기 대신 주 1~2번 콩”…심장 전문의가 권한 식탁의 세 가지&nbsp;&nbsp;뉴스와크리스마스 음식, 포기 안 해도 된다&nbsp;&nbsp;마음건강 길",
-      "sources": [
-        {
-          "name": "하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IbDd5czItclBTYktSLWhsNjY5eWxaS3B0YkdEY3R5OW9aRlMzWVRkazE5ZS00WENwOXVxTVNYZjMtTDBST01jWFJWVjZVS0Y0ODhqczBIekEtUWVPc3g4MnFzSG02cHVQN2c?oc=5"
-        }
-      ]
-    },
-    {
       "id": "79a3d2d98aa5",
       "title": "샌디에이고 독감 확산 비상…양성률 4년 새 최고치 - 미주중앙일보",
       "published": "2026-12-25T02:47:00+00:00",
@@ -378,14 +354,14 @@
       ]
     },
     {
-      "id": "307fcbd933cc",
-      "title": "불안이 일상을 흔들면 불안장애 의심…치료와 정확한 진단 중요 - 이데일리",
-      "published": "2026-12-25T00:29:01+00:00",
-      "summary": "불안이 일상을 흔들면 불안장애 의심…치료와 정확한 진단 중요&nbsp;&nbsp;이데일리",
+      "id": "079eed26e602",
+      "title": "“매일 먹다간 심장 망가진다”… 당장 끊어야 하는 ‘의외의 음식’ - 밴쿠버 조선일보",
+      "published": "2026-12-24T22:51:00+00:00",
+      "summary": "“매일 먹다간 심장 망가진다”… 당장 끊어야 하는 ‘의외의 음식’&nbsp;&nbsp;밴쿠버 조선일보Google 뉴스에서 헤드라인 및 의견 더보기",
       "sources": [
         {
-          "name": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9QZElYSHU2THRZWWl3VGtYOV9QYnFNcUwyRGd6MjZWUmRzcGN5eFZndU1YMzBremlkRlVGUng2aEF2dXZHMHZNLWdlZlpIZTVfVFZZSTRQWFoxd19GSGFyZEdYRFRSSXdMNHU5M3pESVRRT09iS3g0cW54a3VXQg?oc=5"
+          "name": "밴쿠버 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KWnZ6QmpQeVdKcER1dmtvR2taSVlqVTNFOTc3blBJSzRNV19BbFlyRUdMZWdBUXF4OVhXbXlqVVZjYkZDQ3dXckpzcm9scGItWnNYZWVELW5mQU1WdVdzNG41THdVMnV0VHdickZnVTFMaFNzSTU4cjNhRkxCdUE?oc=5"
         }
       ]
     },
@@ -398,30 +374,6 @@
         {
           "name": "Chosunbiz",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a901487af338",
-      "title": "“같은 뇌 손상에도 남녀 기억력은 다르다?”… 알츠하이머 연구서 뜻밖의 발견 - 하이닥",
-      "published": "2026-12-24T22:00:00+00:00",
-      "summary": "“같은 뇌 손상에도 남녀 기억력은 다르다?”… 알츠하이머 연구서 뜻밖의 발견&nbsp;&nbsp;하이닥",
-      "sources": [
-        {
-          "name": "하이닥",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRkJ2MUtpVzlYNC1tM1lvb2JHclVFYS1WMkhFbzNwMEpjS29VbVB3WTBGTjBlX3JmWFdwNWhvRzdYbGtncXJDdC0yX1lyNU1sZnc2TVJsZVdLTVRIemUybk1vVHNYNkFZUVE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a9dc17346802",
-      "title": "“췌장암 사망 위험 낮춘다”… 일주일에 세 번 먹으면 좋은 ‘달달한 간식’ - 헬스조선",
-      "published": "2026-12-24T20:00:00+00:00",
-      "summary": "“췌장암 사망 위험 낮춘다”… 일주일에 세 번 먹으면 좋은 ‘달달한 간식’&nbsp;&nbsp;헬스조선",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGMjN2NGlJcnlNSE9LUHNIZTNfZkRBNV9tS2ZNU0R0enJLVWdibU1ld1M1NHBqUmY5eWdDaXY1djJPeXdRVDdNRHZ5ZG42UGVWb3hiSEpTWHdiVnFiTkRxekZVVXpZa2dBZ1ZiOURJOHVBNWNZVlNadWtza1JWdlU?oc=5"
         }
       ]
     },
@@ -450,6 +402,18 @@
       ]
     },
     {
+      "id": "78267c973393",
+      "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계] - 동아일보",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]&nbsp;&nbsp;동아일보우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다&nbsp;&nbsp;DongA Science우울증 있으면 뇌에 ‘의외의’ 변화가… 1290명 분석&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "0d6e1f3c536e",
       "title": "자유롭게 돌아다니는 동물로부터 광견병이 전염될 위험성을 과소평가하지 마십시오. - Vietnam.vn",
       "published": "2026-12-24T07:44:09+00:00",
@@ -458,6 +422,18 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLVc3czJFeV9ScTVCNTU2VGlXQmpnZUZBRktZSU0yM0dXMldyelB2MTY4clBFSHFGMEJ0RVlLdTE4VnhGRHpXVlAySjNSM3BjV2lZODRuemtMUTFnbUJrUDgwUTVqVlpOYWxQOE1JZVhNY1pUVE14dEkzRjRmZjdPVVItRjc4bW9iblFEcUMtcnlRb2k4dVlN?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3386ec046eae",
+      "title": "B형간염 치료 기준 '간수치→바이러스 수치'…약제비 부담 해소 과제 - 메디칼업저버",
+      "published": "2026-12-24T01:25:00+00:00",
+      "summary": "B형간염 치료 기준 '간수치→바이러스 수치'…약제비 부담 해소 과제&nbsp;&nbsp;메디칼업저버",
+      "sources": [
+        {
+          "name": "메디칼업저버",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5"
         }
       ]
     },
@@ -486,6 +462,18 @@
       ]
     },
     {
+      "id": "8bee1646bf6e",
+      "title": "“당뇨병 시작됐다는 신호”… 의사 경고한 ‘위험한 식후 증상’ - 헬스조선",
+      "published": "2026-12-23T10:00:00+00:00",
+      "summary": "“당뇨병 시작됐다는 신호”… 의사 경고한 ‘위험한 식후 증상’&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5"
+        }
+      ]
+    },
+    {
       "id": "8544173e2769",
       "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력 - AI타임스",
       "published": "2026-12-23T08:21:35+00:00",
@@ -494,6 +482,30 @@
         {
           "name": "AI타임스",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15TE9GQlFZUDRLRDZ4bjBraUNyWnRsNDhCSHlreDVLeUFrM3VyN05mMWNaaTNRSi1sT3VHNVNKbGlnZlJQQ0hLZDRaY2ZmaTdYTThuM245SWJlbzJ0YkxidlNJR3Z3WTZsMkE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7b0d42181660",
+      "title": "테헤란 차량 폭발 사망 과학자, 이란 화학무기 개발 관여 의혹 - 조선일보",
+      "published": "2026-12-23T05:38:00+00:00",
+      "summary": "테헤란 차량 폭발 사망 과학자, 이란 화학무기 개발 관여 의혹&nbsp;&nbsp;조선일보",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVZwX2RRY0hFV1FKcm11R1hzamhaWktDX2NmOHZWdU8zWENjZnpneUxkX0F5ZFUybUpmSmlzcm1idVlQV0RVbXBxM2R3YWV3Y0hNeGdxRFZ2cmp5VU5iNGtHeG9MaFVQeVBaOXlZcFo5aE85QjBSMWZyUEgzZkhKTWdPRWthd3JFS2ZqX0hlX2E0dV90dHNnMTJETUxEdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2283049cf2fa",
+      "title": "견과류가 당뇨병 위험 낮추는 이유…장내 미생물에 단서 있었다 [노화설계] - 동아일보",
+      "published": "2026-12-23T04:52:55+00:00",
+      "summary": "견과류가 당뇨병 위험 낮추는 이유…장내 미생물에 단서 있었다 [노화설계]&nbsp;&nbsp;동아일보",
+      "sources": [
+        {
+          "name": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RXzlUSkVjdGdUYndFOTlDQ2dnUkFOeWZVYVRJU0YtLVVrN0xLT2swemVlcmlHbmc2YkFtSmpDOVNRV01YcThvTElNeXU0Y0g2bnBybl9uUnNKTE5LUENRN3N2VFFtdjVqQUgxZ1dYTdIBZkFVX3lxTE9nTVR4Z3RXZDA2NGJNZ0pUNFEzSVVWWnlCcTZRZ0Q0VnliOERCcWNYXy1lX3Y1a2NOMG9zUzdzazJkTG1ldGRwc0hyMWJQU1ZwVE1YRlJUNHZOaU5abF9JMlFIMkY0UQ?oc=5"
         }
       ]
     },
@@ -518,6 +530,30 @@
         {
           "name": "한겨레",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYQTA0SThhVE9wTk0xeVBTeER3bU83WXU1MFZtLUM2QmZWb3MzZlo4aWpzanNLQk5uYjFYOEhydWJEeHJBQXVSQWVCa0pFLUtRR0pEOXFWT1hWUzk5TDJmamM4dkthVmI3cEhqQVBYekhkZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8ee366a1bba6",
+      "title": "여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science",
+      "published": "2026-12-22T22:00:00+00:00",
+      "summary": "여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도&nbsp;&nbsp;DongA Science",
+      "sources": [
+        {
+          "name": "DongA Science",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "91cae381fef4",
+      "title": "국내 ADT 받은 전립선암 환자 CKM 관리 빈틈 드러나 - 메디칼업저버",
+      "published": "2026-12-22T21:04:14+00:00",
+      "summary": "국내 ADT 받은 전립선암 환자 CKM 관리 빈틈 드러나&nbsp;&nbsp;메디칼업저버",
+      "sources": [
+        {
+          "name": "메디칼업저버",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45OUQ2V19faDEwWDFtOFluYXBYZHlQenhjeWI3MzJpWGdjNy1kUTF2LWFqeHJDUlh2WkpwbWRBMVZtMlc5V1N0dGpDTUh5UWg3QlQ0R3A4MTBWVVZTbnRob19MQjdZUWN0UEtz?oc=5"
         }
       ]
     },
@@ -558,26 +594,50 @@
       ]
     },
     {
-      "id": "39e489abb365",
-      "title": "제주 수두 발생률 전국의 2배·SFTS는 3.5배…道, 내년 집중관리 감염병 10종 선정 - 제주뉴스",
-      "published": "2026-12-22T03:09:09+00:00",
-      "summary": "제주 수두 발생률 전국의 2배·SFTS는 3.5배…道, 내년 집중관리 감염병 10종 선정&nbsp;&nbsp;제주뉴스전국적으로 줄어든 ‘이 병’, 제주에서는 확 늘었다…“증상 없어도 바로 옮는다”&nbsp;&nbsp;서울경제제주 수두 발생률 전국의 2배…내년 감염병 10종 집중관리&nbsp;&nbsp;연합뉴스제주지역 감영병 10종 ‘예의주시’&nbsp;&nbsp;한라일보제주도, 집중관리 감염병 10종 선정…\"맞춤형 예방 강화\"&nbsp;&nbsp;뉴시스",
-      "sources": [
-        {
-          "name": "제주뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MM080dFQza2dwa3NXWVlIYWdvMVNlcUZBbHR0emJiU2tWckdJREtIVVFvMFdPNjNxYlYyV0k4M1ktVmRIUnduaXR3V2JaZHFZVnp2b2phbXJ3RW9Uc1dWSkVuMURLWVNkV1HSAW5BVV95cUxPZndlSm9hOXVOZG5UZjJDc1FsWDlzRkZJclp3MzUzSUdBenlDTzFiV2I4dWNlaHlPOTJNWWxCem11TFBfanN1NDRUWXJic0ViRFhabDVSMUQ2QTU1enBkT3U0V3R4QUt6Unc0cnJFUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "08a1c332f865",
+      "id": "45d993add12f",
       "title": "“HBM 같이 수직으로 쌓는 전략” KIST, 실리콘 칩에 새 기능 더하는 결합 기술 개발 - 전자신문",
       "published": "2026-12-22T03:00:00+00:00",
       "summary": "“HBM 같이 수직으로 쌓는 전략” KIST, 실리콘 칩에 새 기능 더하는 결합 기술 개발&nbsp;&nbsp;전자신문",
       "sources": [
         {
           "name": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSExtZUhMRkFVdllHb21nejJTUFV1NU5XbXU4b1B5WFBTbzVPb2FweGlqU1RVSW50clhqU2VzUDVYSzZnZndiamxSVlA3V0xZNFQ5elFwWjlFb2pfNHNfazN1b0hHUU9yRGhUTTFMN2V1THR3ZWZ2alVrYk5ReTNETldkc0ZMM0lEbS1CTW45RFZobVpaMUpTUVRZZkhKdzdBamV6T2lxNmdvc2JPZkFfMHh4bF9QTDB1NVJOZEJRUl8tXzdvOGdMZmZ0MUM2SDd6ckh0WWJVZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6UF9URHVudlFqMmgxeV9rajJ6V1lVVUc1SXRkZG9zVm14STRaQ1Jhd0VXNGxLUHhiNjluSEFzV096WFk1Rk9yY1ctUWV4UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8063b30f3cdb",
+      "title": "제주 수두 발생률 전국의 2배…내년 감염병 10종 집중관리 - 연합뉴스",
+      "published": "2026-12-22T01:14:02+00:00",
+      "summary": "제주 수두 발생률 전국의 2배…내년 감염병 10종 집중관리&nbsp;&nbsp;연합뉴스전국적으로 줄어든 ‘이 병’, 제주에서는 확 늘었다…“증상 없어도 바로 옮는다”&nbsp;&nbsp;서울경제제주지역 감영병 10종 ‘예의주시’&nbsp;&nbsp;한라일보제주도, 집중관리 감염병 10종 선정…\"맞춤형 예방 강화\"&nbsp;&nbsp;뉴시스제주서 기승 부리는 수두 집중관리 들아간다&nbsp;&nbsp;제민일보",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbHlKclRQcThIWFJyc0FmMnI4aHl6ejBCWWtwdUpfbXNlVUo3RDd1bU0taEJ5R0ItOTM1RTN4OXhjaGVMdWlwbWNGTmItVVZBZi1lNGQtVHgyMzjSAWBBVV95cUxQRm5OeDg5YlVNeU1zczRTTnFmZnE3LVpoYjNoLUdyeXRvd0I4RF91X1dMSnE0Q2pNSlhxRVI3aG5mQWFtRFhNc3oyZ2U5cjM4VW5hOXNMbnBtZmswcENsRkY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "050756660c93",
+      "title": "걷는 속도로 10분만 달려도…뇌 깨어나고 기분도 ‘업’ - 한겨레",
+      "published": "2026-12-22T00:53:00+00:00",
+      "summary": "걷는 속도로 10분만 달려도…뇌 깨어나고 기분도 ‘업’&nbsp;&nbsp;한겨레뇌도 ‘운동’이 필요하다 [신간]&nbsp;&nbsp;매일경제“뒤로 걷기·왼손 양치로 치매 막는다?”… 1만 1,563명 추적이 밝힌 ‘진짜 뇌 운동’&nbsp;&nbsp;이뉴스코리아",
+      "sources": [
+        {
+          "name": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40Mld4eW03RDVWMjJoWU5LRFg5LVE5Y0p1NWs0endTNUpYRmVydWF3Z1dDSXlGZ1FlUDk0bjVpRlJVaUY3Tnp6b1RPVlI4SjlGUkpuRlM0c1U3NTBfSU1jUzFQTlNQVjRjdmpYa2FpVERJQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "833b6fa61ffd",
+      "title": "[과학통통 시즌6] 유행에 논문 소매 넣기 - 으심되. 제로슈가. - BRIC",
+      "published": "2026-12-22T00:20:46+00:00",
+      "summary": "[과학통통 시즌6] 유행에 논문 소매 넣기 - 으심되. 제로슈가.&nbsp;&nbsp;BRIC“탄수화물 줄이고 혈당도 잡고”…포만감까지 챙기는 ‘이 음식’, 뭐길래?&nbsp;&nbsp;코메디닷컴몸에 나쁘다는 라면, 포기 못 한다면…면부터 먹지 마세요&nbsp;&nbsp;데일리25“혈당 쑥 오른다”… 내과 의사가 경고한 ‘흔히 속는 위험한 음식’&nbsp;&nbsp;헬스조선속 편하자고 먹은 흰죽이…혈당지수가 라면의 2배?&nbsp;&nbsp;전자신문",
+      "sources": [
+        {
+          "name": "BRIC",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5"
         }
       ]
     },
@@ -602,6 +662,18 @@
         {
           "name": "메디컬투데이",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwNU01azhzMmlpTXlyZGI1akxIMVhQSE11WUxSZjkzNVAwRWhoRmJxTE01cWtfYUtUZUNteHpiZVplVm1MeWE5cm0zSzhQTV9kX1ZYOWlwc1ZWenVpWmdHVUdZTmQtaXhEUWF0Wg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "21bc665ca52d",
+      "title": "몸속 ‘좀비 세포’ 찾아내는 영상 기술 개발 - 조선일보",
+      "published": "2026-12-21T06:49:00+00:00",
+      "summary": "몸속 ‘좀비 세포’ 찾아내는 영상 기술 개발&nbsp;&nbsp;조선일보",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaU9xdDhlaDBtZk9oOERzRGlJWHFja2lTd0pwSE54eVJ2SFNuakQ4UWx4eEczTXVfNzR5UEtyd3hVckNwcHBRRi1JQU9uLTFQakp6RHBSQm4xUWp0NDVUQ2hHNzJLWmJhRkNPbUh5eUVaZlhxdVlab3hTSWRtQk5ObHcyYw?oc=5"
         }
       ]
     },

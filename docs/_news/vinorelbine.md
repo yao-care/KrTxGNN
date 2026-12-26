@@ -42,6 +42,36 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [“신약 뺨치는 암 치료제 있다”…말기암 이겨낸 생존자 특징](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jVnZqaGMzLTFEMW5kakpPeEFPV1R2NmR1R3BFRndiQ0NxQnFnNHZYb21uWHExU1FsNVVma2VHM1B3elo1UC1HSENEOUZyTkNBbDZoV0RTYTZEaFV0eGdvUThn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jVnZqaGMzLTFEMW5kakpPeEFPV1R2NmR1R3BFRndiQ0NxQnFnNHZYb21uWHExU1FsNVVma2VHM1B3elo1UC1HSENEOUZyTkNBbDZoV0RTYTZEaFV0eGdvUThn?oc=5)
+
+---
+
+### [93세도 항암 치료 가능, 고령 암 환자 치료 결정의 핵심은 '신체 기능' - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kb05LWmtTSjY5QU56RUhNWDItdXhvZEVUN0ZKa2xLSWowTTFmd284aEZOaFBCektmRldaT1E0LXZYZ1BJWS1ra2Z4OEFZNkd3X2o5NHA0S3AyVVlZZEVHRkE3UW9BLXRMV28tOFpn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kb05LWmtTSjY5QU56RUhNWDItdXhvZEVUN0ZKa2xLSWowTTFmd284aEZOaFBCektmRldaT1E0LXZYZ1BJWS1ra2Z4OEFZNkd3X2o5NHA0S3AyVVlZZEVHRkE3UW9BLXRMV28tOFpn?oc=5)
+
+---
+
+### [췌장암 오가노이드 항암제 선택 효과 확인…넥스트앤바이오 기술력 부각](https://news.google.com/rss/articles/CBMickFVX3lxTE1fcjJvOF94UEhSdkxqU1haSGZrTnVzUDN4LVRMSUZyOFBuSUE4WElsT0wtUUhpODg1V0lFLTNZX0paa2czWmFrM3NHeGZNc1lld1B6cEY5VlR3SDVTaFVScXpyZVh4dm5EZGpjeUgxUkdkdw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE1fcjJvOF94UEhSdkxqU1haSGZrTnVzUDN4LVRMSUZyOFBuSUE4WElsT0wtUUhpODg1V0lFLTNZX0paa2czWmFrM3NHeGZNc1lld1B6cEY5VlR3SDVTaFVScXpyZVh4dm5EZGpjeUgxUkdkdw?oc=5)
+
+---
+
 ### [“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ 겪어](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VcWlXbGNyekE5OFgwdUZBNkhBaUtjMEREUDdpTExXSFU2ZnNQajFXUW1ob0F3SktGZEdzWjVUalEyaHRYTS1aYUV4dzV1TU1PVHZkYWk4ZVBiOUhzVTBQNncxZzFhdU5rM19ick4wTDJQdE82TDdEd3RMV2FBN00?oc=5)
 
 2026-12-25 <span class="news-indication-tag">암</span>
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE9UOG1JenhVbzFRUnZ5YnhKMkhxbGVRdFYzV0tJQU55U0xWbjZ3VXAwWm9LNFpBdk12U2czejdGOHdWcDFmdGhBTG93RURSbmZSUXdWYVRTWFJ4Y21OUUpoTDZjRzZubVI5YkpfdVpn?oc=5)
-
----
-
-### [고양이 항암 후보 파칼벳, 용량 탐색 결과 공개 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE5TQTllQ3NZS1NqRDQzRHNzcDdGS3hyNU1lRzd6QW9MMi1rYkVtWHpTTzZFTGhoR2M4Q2RXVUh5N3hmVEozYl83MjJmSnZ6MnZ6bW8zeGxOVF91cVh1aG1FZ09vNEZfZVBnNldfVmR3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">항암</span>
-
-<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE5TQTllQ3NZS1NqRDQzRHNzcDdGS3hyNU1lRzd6QW9MMi1rYkVtWHpTTzZFTGhoR2M4Q2RXVUh5N3hmVEozYl83MjJmSnZ6MnZ6bW8zeGxOVF91cVh1aG1FZ09vNEZfZVBnNldfVmR3?oc=5)
-
----
-
-### [유방암 치료 뒤 안심했는데⋯심장병·뇌졸중 위험 예상의 2배](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6YlJ1X3pqVFg0ejVibXJqeGg0X2dvUWZmMGdudDJxRWRGd2Q0Z2ZPVkEycXUyMGJ3S00wTHd0T19zUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6YlJ1X3pqVFg0ejVibXJqeGg0X2dvUWZmMGdudDJxRWRGd2Q0Z2ZPVkEycXUyMGJ3S00wTHd0T19zUQ?oc=5)
-
----
-
-### [FDA, MSD·모더나 맞춤형 mRNA 암 백신 ‘인티스메란 오토진’ 우선심사 지정](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tT1pldEFsX0l3MkI5R1A1T1hIYkZpVmdkNFpNN3JzT2hXLUhldnlwUWVJMnI0MFotU2ctR2xCQ2t2UzhnaVY3ampsemV3WWprWm5PRUlITjE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [헬스오](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tT1pldEFsX0l3MkI5R1A1T1hIYkZpVmdkNFpNN3JzT2hXLUhldnlwUWVJMnI0MFotU2ctR2xCQ2t2UzhnaVY3ampsemV3WWprWm5PRUlITjE?oc=5)
 
 ---
 

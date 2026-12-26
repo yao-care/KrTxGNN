@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pefloxacin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/pefloxacin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Pefloxacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Pefloxacin 관련 뉴스는 무엇인가요?">
-<strong>Pefloxacin</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Pefloxacin</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/pefloxacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (5건)
 
 ### [병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
 
@@ -51,6 +51,26 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “균종” → 기존 적응증</span>
 
 출처: [IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
+
+---
+
+### [추워질수록 심장 부담 커진다… 심장판막질환, 수술 필요한 시기 놓치지 말아야](https://news.google.com/rss/articles/CBMib0FVX3lxTFBKdXFKd2RBbFI2SnFkSEtyenhNX2U1TVBKemNJN0FBRUUxWFE0QTFKZm9KLVc4UGxHbVFvSE1fbEJmSlVaWlY0V01pQXh1RXFfZGI3cXJfM25rZWc3b01QMVc3UnBTZ1RRWEMwYVJxQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">심장판막질환</span>
+
+<span class="news-basis">연결 근거: “심장판막질환” → 예측 적응증 ‘heart valve disease’ (L5)</span>
+
+출처: [기호일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFBKdXFKd2RBbFI2SnFkSEtyenhNX2U1TVBKemNJN0FBRUUxWFE0QTFKZm9KLVc4UGxHbVFvSE1fbEJmSlVaWlY0V01pQXh1RXFfZGI3cXJfM25rZWc3b01QMVc3UnBTZ1RRWEMwYVJxQQ?oc=5)
+
+---
+
+### [추운 날 숨 차고 가슴 아프다면…심장판막질환 악화 주의](https://news.google.com/rss/articles/CBMigAFBVV95cUxNamtiOXp2Qk5KNFFVY1F4ZVJmbGdKb05JdldmM3RNZ25wUFNRRmxIb25oZnRhQXZ4NHlKN21IdnZjWVJtXzJrOU54TzFhZHBLUWpvdkpoX1JKSGZVeWdPN3N0U0Fxb09Hc0lkVlVGV1lhUzNUTE9pWDhydGlibkpPNg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">심장판막질환</span>
+
+<span class="news-basis">연결 근거: “심장판막질환” → 예측 적응증 ‘heart valve disease’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNamtiOXp2Qk5KNFFVY1F4ZVJmbGdKb05JdldmM3RNZ25wUFNRRmxIb25oZnRhQXZ4NHlKN21IdnZjWVJtXzJrOU54TzFhZHBLUWpvdkpoX1JKSGZVeWdPN3N0U0Fxb09Hc0lkVlVGV1lhUzNUTE9pWDhydGlibkpPNg?oc=5)
 
 ---
 

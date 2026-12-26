@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Famciclovir 관련 뉴스는 무엇인가요?">
-<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (26건)
+
+### [롱코비드 환자, 16주 원격 집단치료 후 우울·불안 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">롱코비드</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “롱코비드” → 예측 적응증 ‘sequela of COVID-19’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
+
+---
 
 ### [제주 수두 발생률 전국 2배·SFTS 3.5배…감염병 10종 집중관리 나선다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14eFltaDFod3ZYN1V6SzFFWWFYV1FkVURfN0xmNWc3YnNBMFF3S0FZTWtrOEZfR3BRR2ZTdGl5QXpQTC1yc3cxeXgtLU96N1pLX2ZXdnYyLTBEZVBCNHRPS3hRQmlqY28?oc=5)
 
@@ -120,6 +130,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
 
 출처: [뉴스1](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5id044eERZTTFOOHlBZnNPQ3oxcDh1QjY3UjBULUMxdkVqbGVOQXBDU3ZMaFJaczgzaDNjQl9lV0VHWXM3c3VnRUNNS0Zzc3Jn?oc=5)
+
+---
+
+### [제주 수두 발생률 전국의 2배…내년 감염병 10종 집중관리](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbHlKclRQcThIWFJyc0FmMnI4aHl6ejBCWWtwdUpfbXNlVUo3RDd1bU0taEJ5R0ItOTM1RTN4OXhjaGVMdWlwbWNGTmItVVZBZi1lNGQtVHgyMzjSAWBBVV95cUxQRm5OeDg5YlVNeU1zczRTTnFmZnE3LVpoYjNoLUdyeXRvd0I4RF91X1dMSnE0Q2pNSlhxRVI3aG5mQWFtRFhNc3oyZ2U5cjM4VW5hOXNMbnBtZmswcENsRkY?oc=5)
+
+2026-12-22 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbHlKclRQcThIWFJyc0FmMnI4aHl6ejBCWWtwdUpfbXNlVUo3RDd1bU0taEJ5R0ItOTM1RTN4OXhjaGVMdWlwbWNGTmItVVZBZi1lNGQtVHgyMzjSAWBBVV95cUxQRm5OeDg5YlVNeU1zczRTTnFmZnE3LVpoYjNoLUdyeXRvd0I4RF91X1dMSnE0Q2pNSlhxRVI3aG5mQWFtRFhNc3oyZ2U5cjM4VW5hOXNMbnBtZmswcENsRkY?oc=5)
 
 ---
 

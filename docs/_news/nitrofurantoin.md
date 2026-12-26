@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nitrofurantoin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nitrofurantoin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Nitrofurantoin 관련 뉴스는 무엇인가요?">
-<strong>Nitrofurantoin</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Nitrofurantoin</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
+
+### [흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘통풍 (gout)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+---
 
 ### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
 

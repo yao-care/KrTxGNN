@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Trihexyphenidyl 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Trihexyphenidyl 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 관련 뉴스는 무엇인가요?">
-<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (22건)
 
 ### [[유머] 종합 정신병 치료제](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wWGlRSEh4NVpQVTNzVXBYcHRRR1ZQeVVTV2VEU2tHTHdHeXVJX24yc2dMRk82YUZBYXBOXzVOY1RKRFV6TTVmaDhfZ3NRcG9ZSkhmNFZwSDg0SlBaQU04?oc=5)
 
@@ -261,16 +261,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFByaVNud3ZzTXRpemZHdmI5d09IQndONHFqTUVIWDZGaFBUbktjWDhtV0tEeWYwUGV3ZXY0Q3lqZGtOelpXem5DbnpIRllUNG1TMFJ0ZG1OYngzaW1DVmxiaTRkRTdEY3dpVlVv?oc=5)
-
----
-
-### [국립보건연구원, 치매·파킨슨병 연구자료 3468명 규모 구축](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TNEwtRnh2V21idmpEdzI3c0xLeUFuRTAxaDdJV3p6T3ZreUh2MkkwSHpGVWtTZHQyWGViQ0tocnZtVVkwZUt4UlhMUjRoS3V3TVRXZWUyNmxKREg2bzlSNTY3d2M?oc=5)
-
-2026-11-26 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
-
-출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TNEwtRnh2V21idmpEdzI3c0xLeUFuRTAxaDdJV3p6T3ZreUh2MkkwSHpGVWtTZHQyWGViQ0tocnZtVVkwZUt4UlhMUjRoS3V3TVRXZWUyNmxKREg2bzlSNTY3d2M?oc=5)
 
 ---
 

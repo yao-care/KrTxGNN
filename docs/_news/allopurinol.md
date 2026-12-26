@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Allopurinol 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Allopurinol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Allopurinol 관련 뉴스는 무엇인가요?">
-<strong>Allopurinol</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Allopurinol</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
+
+### [흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+---
 
 ### [2030 통풍 환자, 신장·방광암 위험 높아](https://news.google.com/rss/articles/CBMieEFVX3lxTE96UjJYSlNsMVp0Z0FMWWhyWHF1ZWxFaEtJX2hsMEZHcmpOSEE1UXN0UlBJaUZrdV9iVGpyc2cwcVNPS0tRTWotVTFOOUNWMF9fX2ZhdnF5RjFtM3dTZVh5Q1RiUWppeUh6c3ktMnhpU3JvcWtqYUdSMQ?oc=5)
 

@@ -138,6 +138,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [추워질수록 심장 부담 커진다… 심장판막질환, 수술 필요한 시기 놓치지 말아야](https://news.google.com/rss/articles/CBMib0FVX3lxTFBKdXFKd2RBbFI2SnFkSEtyenhNX2U1TVBKemNJN0FBRUUxWFE0QTFKZm9KLVc4UGxHbVFvSE1fbEJmSlVaWlY0V01pQXh1RXFfZGI3cXJfM25rZWc3b01QMVc3UnBTZ1RRWEMwYVJxQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">심장판막질환</span>
+
+<span class="news-basis">연결 근거: “심장판막질환” → 기존 적응증</span>
+
+출처: [기호일보](https://news.google.com/rss/articles/CBMib0FVX3lxTFBKdXFKd2RBbFI2SnFkSEtyenhNX2U1TVBKemNJN0FBRUUxWFE0QTFKZm9KLVc4UGxHbVFvSE1fbEJmSlVaWlY0V01pQXh1RXFfZGI3cXJfM25rZWc3b01QMVc3UnBTZ1RRWEMwYVJxQQ?oc=5)
+
+---
+
 ### ["혈압·콜레스테롤보다 더 무섭잖아"…노년 건강 좌우하는 뜻밖의 복병](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
 
 2026-12-21 <span class="news-indication-tag">혈압</span>
@@ -145,6 +155,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
+
+---
+
+### [추운 날 숨 차고 가슴 아프다면…심장판막질환 악화 주의](https://news.google.com/rss/articles/CBMigAFBVV95cUxNamtiOXp2Qk5KNFFVY1F4ZVJmbGdKb05JdldmM3RNZ25wUFNRRmxIb25oZnRhQXZ4NHlKN21IdnZjWVJtXzJrOU54TzFhZHBLUWpvdkpoX1JKSGZVeWdPN3N0U0Fxb09Hc0lkVlVGV1lhUzNUTE9pWDhydGlibkpPNg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">심장판막질환</span>
+
+<span class="news-basis">연결 근거: “심장판막질환” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNamtiOXp2Qk5KNFFVY1F4ZVJmbGdKb05JdldmM3RNZ25wUFNRRmxIb25oZnRhQXZ4NHlKN21IdnZjWVJtXzJrOU54TzFhZHBLUWpvdkpoX1JKSGZVeWdPN3N0U0Fxb09Hc0lkVlVGV1lhUzNUTE9pWDhydGlibkpPNg?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CdG41VEsxZUFnUlNsZGdTVUdSSE81dC1seldiS1J6YkpNclhEQnFReTZFNDRCb3NVUkRnMll2QXh1X21Ca1hieURleEd4bGozN2FmSHZ1RWE1VGRmUGE0RjFWdWVXTi1z?oc=5)
-
----
-
-### [겨울철 가슴 조이고 답답? 협심증·심근경색 주의](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vZHdpRVpYQTJSSW9Lam1iOXAwTVFnWlplQUdXSFJtTEYyY3hnaEZ0ZG9MZlVyQndjb3ViY01SQWVSVjJzUjNKS1lQR2VKeUh1WWUxNGp4Vmh3SUZSTGdqQXpTc1JPRlhR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [메디팜스투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vZHdpRVpYQTJSSW9Lam1iOXAwTVFnWlplQUdXSFJtTEYyY3hnaEZ0ZG9MZlVyQndjb3ViY01SQWVSVjJzUjNKS1lQR2VKeUh1WWUxNGp4Vmh3SUZSTGdqQXpTc1JPRlhR?oc=5)
-
----
-
-### [껀터 지역의 고혈압 및 당뇨병 환자는 지역 보건소에서 관리받게 됩니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
 
 ---
 

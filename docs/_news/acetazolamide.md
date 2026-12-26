@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Acetazolamide 관련 뉴스는 무엇인가요?">
-<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-26
 <li>hypertrophic cardiomyopathy due to intensive athletic training</li>
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
-<li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 심근증</span></li>
+<li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 심근병증</span></li>
 <li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 장폐색</span></li>
 <li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
 <li>unclassified intestinal pseudoobstruction</li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (40건)
+## 관련 뉴스 (39건)
 
 ### [Bausch + Lomb, 녹내장 치료기기 ELIOS System FDA 허가 획득 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnV4WnJlMUZLN01zOUxJNUczaVpMU1VNX1l5MV9iMXNzT0hIMkpuYi1DOXIwcUFzLU1OaGx1VGhtcnBPQWMxWDBfMm1HYzF5UERLV0U3MVVka2tqQnlIQzJKTmZFT05ZNEdra2diOEk?oc=5)
 
@@ -431,16 +431,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “비후성 심근증” → 예측 적응증 ‘hypertrophic cardiomyopathy’ (L5)</span>
 
 출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
-
----
-
-### ["심장근육 두꺼워지는 심근증, 유전자 따라 심혈관 위험 달라져"](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWY1N2NEWGt2SjAwQWpDMzU1X3NlUW55Vm9naVNWNk92eVMwZXQydHY4T1N1YktWbWxvMXlGUUtuNzk0Q2VBTmo0TDBOUUVMX2ZrbGtEeGYzcnROOVpOb2tGaDlsbDh6eUFUMWhHWk9pay02TkliYl9VTnRvS0dEYnNIY2NOSjVfMkZaTXFabw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">심근증</span>
-
-<span class="news-basis">연결 근거: “심근증” → 예측 적응증 ‘cardiomyopathy’ (L5)</span>
-
-출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWY1N2NEWGt2SjAwQWpDMzU1X3NlUW55Vm9naVNWNk92eVMwZXQydHY4T1N1YktWbWxvMXlGUUtuNzk0Q2VBTmo0TDBOUUVMX2ZrbGtEeGYzcnROOVpOb2tGaDlsbDh6eUFUMWhHWk9pay02TkliYl9VTnRvS0dEYnNIY2NOSjVfMkZaTXFabw?oc=5)
 
 ---
 

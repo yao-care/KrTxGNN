@@ -3,9 +3,9 @@ layout: default
 title: "통풍 (gout) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "통풍 (gout) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 17개."
+description: "통풍 (gout) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 17개."
 permalink: /news/gout/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 통풍 (gout) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="통풍 (gout) 관련 뉴스는 무엇인가요?">
-<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 17개입니다.
+<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 17개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+2026-12-26
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+---
 
 ### [2030 통풍 환자, 신장·방광암 위험 높아](https://news.google.com/rss/articles/CBMieEFVX3lxTE96UjJYSlNsMVp0Z0FMWWhyWHF1ZWxFaEtJX2hsMEZHcmpOSEE1UXN0UlBJaUZrdV9iVGpyc2cwcVNPS0tRTWotVTFOOUNWMF9fX2ZhdnF5RjFtM3dTZVh5Q1RiUWppeUh6c3ktMnhpU3JvcWtqYUdSMQ?oc=5)
 

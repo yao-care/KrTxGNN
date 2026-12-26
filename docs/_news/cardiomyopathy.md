@@ -3,9 +3,9 @@ layout: default
 title: "심근병증 (cardiomyopathy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심근병증 (cardiomyopathy) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 1개."
+description: "심근병증 (cardiomyopathy) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 1개."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # 심근병증 (cardiomyopathy) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="심근병증 (cardiomyopathy) 관련 뉴스는 무엇인가요?">
-<strong>심근병증 (cardiomyopathy)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 1개입니다.
+<strong>심근병증 (cardiomyopathy)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (3건)
 
 ### [주산기 심근병증으로 쇼크 겪은 환자 17명, 두 약제 병용 후 급성기 생존](https://news.google.com/rss/articles/CBMibEFVX3lxTFBsS3hXNGNiVnBUSldQUlAzUUZpcXI0VXZrenlTSExualhFZjZzOFZWUDZHUFdaVjR5X0NXMGd0YlA2Y2huYnNKU1VhR0R0clJWT0JhejJOOEtsR3hRS1hwUmVyYUlndUxJR09GWQ?oc=5)
 
@@ -53,14 +53,6 @@ last_modified_at: 2026-12-19
 2026-12-13
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMTFlEMHF4X19Ic0s4dXQtVm9SdXdIQ2tmaWFrMy1tRWF5eU1GUXdUNmVxcUZoVmVIUzZ6c0otZ1U3cVJURnZrTVRjZEhsY2lKWkZWOUNNajR4bU5WdE1JeTNrX1FEbHJnMW1n?oc=5)
-
----
-
-### ["심장근육 두꺼워지는 심근증, 유전자 따라 심혈관 위험 달라져"](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWY1N2NEWGt2SjAwQWpDMzU1X3NlUW55Vm9naVNWNk92eVMwZXQydHY4T1N1YktWbWxvMXlGUUtuNzk0Q2VBTmo0TDBOUUVMX2ZrbGtEeGYzcnROOVpOb2tGaDlsbDh6eUFUMWhHWk9pay02TkliYl9VTnRvS0dEYnNIY2NOSjVfMkZaTXFabw?oc=5)
-
-2026-11-26
-
-출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWY1N2NEWGt2SjAwQWpDMzU1X3NlUW55Vm9naVNWNk92eVMwZXQydHY4T1N1YktWbWxvMXlGUUtuNzk0Q2VBTmo0TDBOUUVMX2ZrbGtEeGYzcnROOVpOb2tGaDlsbDh6eUFUMWhHWk9pay02TkliYl9VTnRvS0dEYnNIY2NOSjVfMkZaTXFabw?oc=5)
 
 ---
 

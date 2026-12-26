@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Imiglucerase 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/imiglucerase/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Imiglucerase 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Imiglucerase 관련 뉴스는 무엇인가요?">
-<strong>Imiglucerase</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Imiglucerase</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/imiglucerase/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [일본, 고셔병 후보 JT408T 희귀의약품 지정 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wY3FJakMwQjk3c1dRVjNGMHdaWXZ0MWJXWU43YzZSal9TWmxRaGNRdmdBUVQ1Znk4WnJXeFM5YzRDeHpLMGdsOU95UE9BNmxyVkN5eWprUHYzaVdkTzFEd0xhZzdzeHlkMjQyT0pB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">고셔병</span>
+
+<span class="news-basis">연결 근거: “고셔병” → 기존 적응증</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wY3FJakMwQjk3c1dRVjNGMHdaWXZ0MWJXWU43YzZSal9TWmxRaGNRdmdBUVQ1Znk4WnJXeFM5YzRDeHpLMGdsOU95UE9BNmxyVkN5eWprUHYzaVdkTzFEd0xhZzdzeHlkMjQyT0pB?oc=5)
+
+---
 
 ### [진단 개선에 힘입어 글로벌 고셔병·폼페병 효소 대체 요법 시장, 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR1p2VFZyRmZHbTNMQWJORXBFd25hc082dFk0R0FCZ2hrQ0YwZHNhcjRmWks4ZEdqRTRwRTZWMldtZWxrTHptX0ZFWGVGaEhfVFJFN2pMUTlTblFiLUVtV2Q4YkRSbXl3b0t6eDFLRjFSNlcxbGplYjlVOGJhNHphbHJwRmczQlZ5c1BHekYwYnhNYm55ZjRMTnBLaTBqYXlqWjBRU3NQSFRVR2tLRnh2aVl4c2hublBxOWw0VjdteG9ydDc4VjdsV2g2X2hDX2FwdEhXN1FPLThnWGx0Y1dweWFLTjYtTTI0?oc=5)
 

@@ -35,6 +35,26 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
+
+---
+
+### [“혈당 건강에 치명적” 내과 의사가 경고한 ‘아침 습관’](https://news.google.com/rss/articles/CBMif0FVX3lxTE50cmpMOXJ6ZmlIY2ZIcGlMWTE5VkdCRU15QU4tWm11aGF0QWRKa0xoYjRyWjg1eThISWRCWHVmZ3FZWC1mV3RaWi1ZNGlleDEwVUdEdFBiNUJCbTFFbzVMemJvSXVTbURnNDNFWUZCWmpSazUtYmNpSThJYmo3R2M?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE50cmpMOXJ6ZmlIY2ZIcGlMWTE5VkdCRU15QU4tWm11aGF0QWRKa0xoYjRyWjg1eThISWRCWHVmZ3FZWC1mV3RaWi1ZNGlleDEwVUdEdFBiNUJCbTFFbzVMemJvSXVTbURnNDNFWUZCWmpSazUtYmNpSThJYmo3R2M?oc=5)
+
+---
+
 ### [“커피 하루 몇 잔이 적당할까?”… 뇌졸중 위험 가장 낮은 섭취량은](https://news.google.com/rss/articles/CBMiakFVX3lxTE9zU1BZOHdhei1hVG9odnV0WjFXQXZPQUdDODJxMF9qV1pmSXhzUzNGZ1NaZkxyREZxbHJfb21DdVpBbDJWcTZVZng0anJpek9JMXBYeDNBRnVXRnpzOTI3U2YxYy1GOWozWVE?oc=5)
 
 2026-12-26 <span class="news-indication-tag">당뇨병</span>
@@ -202,6 +222,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
+
+---
+
+### [견과류가 당뇨병 위험 낮추는 이유…장내 미생물에 단서 있었다 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE1RXzlUSkVjdGdUYndFOTlDQ2dnUkFOeWZVYVRJU0YtLVVrN0xLT2swemVlcmlHbmc2YkFtSmpDOVNRV01YcThvTElNeXU0Y0g2bnBybl9uUnNKTE5LUENRN3N2VFFtdjVqQUgxZ1dYTdIBZkFVX3lxTE9nTVR4Z3RXZDA2NGJNZ0pUNFEzSVVWWnlCcTZRZ0Q0VnliOERCcWNYXy1lX3Y1a2NOMG9zUzdzazJkTG1ldGRwc0hyMWJQU1ZwVE1YRlJUNHZOaU5abF9JMlFIMkY0UQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1RXzlUSkVjdGdUYndFOTlDQ2dnUkFOeWZVYVRJU0YtLVVrN0xLT2swemVlcmlHbmc2YkFtSmpDOVNRV01YcThvTElNeXU0Y0g2bnBybl9uUnNKTE5LUENRN3N2VFFtdjVqQUgxZ1dYTdIBZkFVX3lxTE9nTVR4Z3RXZDA2NGJNZ0pUNFEzSVVWWnlCcTZRZ0Q0VnliOERCcWNYXy1lX3Y1a2NOMG9zUzdzazJkTG1ldGRwc0hyMWJQU1ZwVE1YRlJUNHZOaU5abF9JMlFIMkY0UQ?oc=5)
 
 ---
 
@@ -425,6 +455,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [“혈당 높을 때 생기는 증상”… 1년에 세 번 이상 ‘질염’ 겪으면 의심](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMVRYVU42WFJRV3BrcG9VWmp1cERKb0lBS19Udmc5M1NKazQ0VlFaa1Bnb0lrSEE1bUZPcVF4dk1SN1VaTzU2dTNiRllTWWx1bXMtZ1EtZkxtMmF2X0FpTkJlUzZpLXNBMTByZ09kYjR0dHFWY0hGNkpuVk5oTk0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMVRYVU42WFJRV3BrcG9VWmp1cERKb0lBS19Udmc5M1NKazQ0VlFaa1Bnb0lrSEE1bUZPcVF4dk1SN1VaTzU2dTNiRllTWWx1bXMtZ1EtZkxtMmF2X0FpTkJlUzZpLXNBMTByZ09kYjR0dHFWY0hGNkpuVk5oTk0?oc=5)
+
+---
+
 ### [[데이터] 당뇨병 진단 후 치료율 93.4%…안질환 검사율은 37.8%](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZTRMUXMwQ0RwVVJmNzA0bE4xVDctZjZsdjdfcU9qNW4tV1N2ZkFQV0ZNNjJDM0FMVVdRM25HSmQ1NG9JYk52LVBjeHkybXktZlVzZ1hQSTMwaHMwcGNpSzd4SEg?oc=5)
 
 2026-12-20 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">안질환</span>
@@ -492,46 +532,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
-
----
-
-### [치솟던 당뇨병 유병률 꺾은 세계 첫 국가 모리셔스… 20년 공중보건 정책이 만든 반전](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1FVSTRwTHV5aXdXWEp6b3J3MkFaTFpyT0FhSVV1SWVjUktEbjFMejlLZXJIdXYzRF93MU96TndrZE1Na0dWOHFSeDU2S3VxcUhwWUJDZXc2Z0xjdmdpa0JhZ1RGTk1QVlhQd2RqVHBjb1hzMDFQRGlRbl9YaV9BcWp6WHNrSXliR1BtVkd1Sjdsb25qdU9wWkFlUlFtT3RtV3BWQ0ZiV2VZMm1wQ29RY2l4ejBkZDktX1RDdUx5X0ZSbjA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1FVSTRwTHV5aXdXWEp6b3J3MkFaTFpyT0FhSVV1SWVjUktEbjFMejlLZXJIdXYzRF93MU96TndrZE1Na0dWOHFSeDU2S3VxcUhwWUJDZXc2Z0xjdmdpa0JhZ1RGTk1QVlhQd2RqVHBjb1hzMDFQRGlRbl9YaV9BcWp6WHNrSXliR1BtVkd1Sjdsb25qdU9wWkFlUlFtT3RtV3BWQ0ZiV2VZMm1wQ29RY2l4ejBkZDktX1RDdUx5X0ZSbjA?oc=5)
-
----
-
-### [치솟던 당뇨병 유병률 꺾은 세계 첫 국가 모리셔스… 20년 공중보건 정책이 만든 반전](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckowNjhLYldLdHZjSGR3WFNZTXUxOHVkbGtaY21DMUUwRnZLR0hIRHNUcU4wMDZBY2ZReHNBVXFyeGwtQXE2dV9laU12b1lCRkEtclF6QWgtWWx3OUVLdFNhZUdTcFVIWlM5em9UMWV0WnF2dHNxRVo2Q2loV0hPV0k1U0lOdEc0SVl4bXFhV0ZHOGRBdjRLX04wNm5VRVgwM1JxLXoxT2N6MUIzMGZxeUM4Tm5TODZ1TGdSdktpUVdmWWc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckowNjhLYldLdHZjSGR3WFNZTXUxOHVkbGtaY21DMUUwRnZLR0hIRHNUcU4wMDZBY2ZReHNBVXFyeGwtQXE2dV9laU12b1lCRkEtclF6QWgtWWx3OUVLdFNhZUdTcFVIWlM5em9UMWV0WnF2dHNxRVo2Q2loV0hPV0k1U0lOdEc0SVl4bXFhV0ZHOGRBdjRLX04wNm5VRVgwM1JxLXoxT2N6MUIzMGZxeUM4Tm5TODZ1TGdSdktpUVdmWWc?oc=5)
-
----
-
-### [치솟던 당뇨병 유병률 꺾은 세계 첫 국가 모리셔스… 20년 공중보건 정책이 만든 반전](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEJwcGNjSFRyWi1zMTFBczJfano5RExTbkVpT0luTDFsWV9KQWNhT2lGeWNsSHBMcURNWWR5RTd3LUlBTFlkOGplSDZ5T2tsbkVGS3l0MzhBd0cxSXZhZzNuZHlTRkgyVHAyMkFvMGF4ZHJWLXZreEtsdC1jLVliME83akxRaUVXN2VtUm03RQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEJwcGNjSFRyWi1zMTFBczJfano5RExTbkVpT0luTDFsWV9KQWNhT2lGeWNsSHBMcURNWWR5RTd3LUlBTFlkOGplSDZ5T2tsbkVGS3l0MzhBd0cxSXZhZzNuZHlTRkgyVHAyMkFvMGF4ZHJWLXZreEtsdC1jLVliME83akxRaUVXN2VtUm03RQ?oc=5)
-
----
-
-### [당뇨·비만 치료제 엠파글리플로진, 복용 2주 만에 심혈관 염증 유발 혈액 세포 응집체 감소 확인](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RS0t6THZucTh6TkZfZE45LWtDYm4yTXJIT2ZmQzVkNmpZY0lCb2pnSzh0bThEc2ZWU0FNdVFYSXZFYkNLLTJTaloxZ1BOU0E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">당뇨</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [뉴스N연합](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RS0t6THZucTh6TkZfZE45LWtDYm4yTXJIT2ZmQzVkNmpZY0lCb2pnSzh0bThEc2ZWU0FNdVFYSXZFYkNLLTJTaloxZ1BOU0E?oc=5)
 
 ---
 

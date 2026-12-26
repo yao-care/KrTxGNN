@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sennosides 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/sennosides/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Sennosides 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Sennosides 관련 뉴스는 무엇인가요?">
-<strong>Sennosides</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Sennosides</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,77 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/sennosides/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (38건)
+## 관련 뉴스 (46건)
+
+### [스트레스, 영양불균형이 여성탈모의 원인? 예방은 ‘비비스칼’](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxb2FsVExoT2EwWTRQeTZJaWtWOFVFdV9Ca1lUZ1o5WVQzaERMNDdBOUN6bkxmejFwU2xsNno0U3NGS3d1TjAzdFZrU1dWdV9HYnlxOXlCd3FsT29qU2JhNDZZcDE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [bnt뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxb2FsVExoT2EwWTRQeTZJaWtWOFVFdV9Ca1lUZ1o5WVQzaERMNDdBOUN6bkxmejFwU2xsNno0U3NGS3d1TjAzdFZrU1dWdV9HYnlxOXlCd3FsT29qU2JhNDZZcDE?oc=5)
+
+---
+
+### [82세 선우용여, 탈모 걱정 없는 풍성 머리숱 비법 “나 미용학교도 나왔어” (순풍)](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zcFlXQXlZVTFCOWIxSHlLVlF3ZmstUFl1R01jbUR0N09mcTY5Znh5cERPX3A3Ui1RckxmNWFrdG04MDloMmdLME5oSnNSM2ZCT3d1MU5tRDNXR1NaSV9jUGdDRmMySVpk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zcFlXQXlZVTFCOWIxSHlLVlF3ZmstUFl1R01jbUR0N09mcTY5Znh5cERPX3A3Ui1RckxmNWFrdG04MDloMmdLME5oSnNSM2ZCT3d1MU5tRDNXR1NaSV9jUGdDRmMySVpk?oc=5)
+
+---
+
+### ["모낭 지키는 시대 넘어 되살리는 시대로"… 김범준 교수가 찾는 '모발 재생'의 실마리 [탈모 전문가 100인을 만나다]](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5waWlkVWVrZFNNa0c4QktkNV9PeXVqeHFRNnJ3ZmtNaXY2dGdxN1M2OVBVbXl3eGNReFRRWThaZzYzdFVmc3h4VjFJMVFYM2VtakR6bFloUWNWQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5waWlkVWVrZFNNa0c4QktkNV9PeXVqeHFRNnJ3ZmtNaXY2dGdxN1M2OVBVbXl3eGNReFRRWThaZzYzdFVmc3h4VjFJMVFYM2VtakR6bFloUWNWQQ?oc=5)
+
+---
+
+### [머리카락을 기증 받을 수 있을까 [김진오의 탈모탈출]](https://news.google.com/rss/articles/CBMiWkFVX3lxTE81dmNVSlI5cXVLSFczOVRlSDg5emNCSFlkUFQ1N0lBUHh2dWRzU1F6UnloU0FVZ1Z3dnZzRkV2Y2VUajRJd3BsR1hyYmdqc1doNElYV2FqT0s0dw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE81dmNVSlI5cXVLSFczOVRlSDg5emNCSFlkUFQ1N0lBUHh2dWRzU1F6UnloU0FVZ1Z3dnZzRkV2Y2VUajRJd3BsR1hyYmdqc1doNElYV2FqT0s0dw?oc=5)
+
+---
+
+### [생리대·탈모까지 챙기던 ‘만기친람’ 李의 입은 어디 갔나?](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qUE1PZGtRMHZScklyYlYxcC1oeVVKZGw0SW1VRkFub3RGOHVIM1F5VmJVZVdac2swZWxZUjVVX1lDSEpKRElMYURsbldxWmRwRXMyU3AxN3lGSGVnQjFOZDBPRHjSAWhBVV95cUxNNTRVV09yV0RnbkZBVmNHemJ0Yl9URkVuM1BhOWszendKd2M4b0szUmdBRDZLV3FVY1F6b2Q3S3FKcTdXWU9sU1VrSEdmaG8wb2dVUmZGbjFlVGpkcl9xSGdScDFhYkZDaQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [최보식의언론](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qUE1PZGtRMHZScklyYlYxcC1oeVVKZGw0SW1VRkFub3RGOHVIM1F5VmJVZVdac2swZWxZUjVVX1lDSEpKRElMYURsbldxWmRwRXMyU3AxN3lGSGVnQjFOZDBPRHjSAWhBVV95cUxNNTRVV09yV0RnbkZBVmNHemJ0Yl9URkVuM1BhOWszendKd2M4b0szUmdBRDZLV3FVY1F6b2Q3S3FKcTdXWU9sU1VrSEdmaG8wb2dVUmZGbjFlVGpkcl9xSGdScDFhYkZDaQ?oc=5)
+
+---
+
+### [탈모 고민하던 이선민, 모발 이식했다..."자신감 생겨" (나 혼자 산다)](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NeVdWaHF2TnB3WXo0NDhCYnMzS0pZYjFaTElEU3Q4M05XemJlQlFpWXZVTVk4X3RDZW5lQnhUZzI4eW1yNUhjOEozbEgxT3BxM3M3eA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [www.xportsnews.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NeVdWaHF2TnB3WXo0NDhCYnMzS0pZYjFaTElEU3Q4M05XemJlQlFpWXZVTVk4X3RDZW5lQnhUZzI4eW1yNUhjOEozbEgxT3BxM3M3eA?oc=5)
+
+---
+
+### [“내가 머리에 뭘 뿌린 거지?” 탈모인들 깜짝…미생물 2만배 검출된 해외직구](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVjNRT3N0cV9OSVBqLU4tTDNzU0tCMVNYcmtsV0xLWEdqdnZmeGlqWU41X1BnSVJvOUMwUEx6R1RQcW8zNGQxQWIzQWZ5UkF1U0HSAVNBVV95cUxPc2dCVVkwclhmdEE2dlVCQ25OaHluc3hnRlVJVVoyb3Vna1VaZ3J1S1kxS2J6RlpRNjFmblBnRjkzZEJmUDU2bzBMSlJ2RzBldmhVYw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVjNRT3N0cV9OSVBqLU4tTDNzU0tCMVNYcmtsV0xLWEdqdnZmeGlqWU41X1BnSVJvOUMwUEx6R1RQcW8zNGQxQWIzQWZ5UkF1U0HSAVNBVV95cUxPc2dCVVkwclhmdEE2dlVCQ25OaHluc3hnRlVJVVoyb3Vna1VaZ3J1S1kxS2J6RlpRNjFmblBnRjkzZEJmUDU2bzBMSlJ2RzBldmhVYw?oc=5)
+
+---
 
 ### [탈모약 복용 초기 머리카락 더 빠진다면? ‘쉐딩 현상’ 원리와 대처법](https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTmc2Z28wNm8yYkgweG9aTmV4a05hdXk2cWNKbG5qV1JFbHZmQ2ktTUp2RHZ0S3dKRTVLamUzUE1HSThLYUNuT2NZSmM2d3dQWHBXX2NwYkhGeUhuUkZLWF9HNU5BTEpLNmN6cA?oc=5)
 
@@ -47,6 +117,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTmc2Z28wNm8yYkgweG9aTmV4a05hdXk2cWNKbG5qV1JFbHZmQ2ktTUp2RHZ0S3dKRTVLamUzUE1HSThLYUNuT2NZSmM2d3dQWHBXX2NwYkhGeUhuUkZLWF9HNU5BTEpLNmN6cA?oc=5)
+
+---
+
+### [[전문의 칼럼] 춥고 건조한 날씨, 두피 예민해지고 탈모증 ‘빨간불’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INlNxTUFSUWpfaHJacWttNDNudW9DZzluak5yRlVfc29rQ1p3eTJaWkNKM1R0anVfN0tEUTVER21KLVpRdmNzWWNhdGI4QWZLVDAwaXFibjF1U2JKUXFTbWR1WQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">탈모증</span>
+
+<span class="news-basis">연결 근거: “탈모증” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INlNxTUFSUWpfaHJacWttNDNudW9DZzluak5yRlVfc29rQ1p3eTJaWkNKM1R0anVfN0tEUTVER21KLVpRdmNzWWNhdGI4QWZLVDAwaXFibjF1U2JKUXFTbWR1WQ?oc=5)
 
 ---
 

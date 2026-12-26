@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Salbutamol 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Salbutamol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Salbutamol 관련 뉴스는 무엇인가요?">
-<strong>Salbutamol</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Salbutamol</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-22
 <li>인두염 (pharyngitis)</li>
 <li>급성 후두인두염 (acute laryngopharyngitis)</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 아나필락시스</span></li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 코감기</span></li>
 <li>atopic conjunctivitis</li>
 <li>항문직장 협착 (anorectal stricture)</li>
 </ul></li>
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### ["뜨거운 김을 쐬면 코감기가 빨리 낫는다는 말은 진짜일까?" 코가 뚫리는 느낌은 잠깐입니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qNHF0V1o4NUhwdk5xdkg4elVYc2FGSFU5N2Y2ZjRVX21ZMDBURmVueUhYN1p0OWhaMTFLeTZBSDRUVlhsb3dDb05XMlhraWlCZzZVR1FFUVVnNGJ2NnZPNnhYQ3g4b0NN0gFsQVVfeXFMUHdWYnRuVGxPSnpGbl9KcjdLY3VsYldmaHhOQWI2R0pSRWVvUFRCVXZxcEl1emRrZzlPMUkzSHRJTjlsLWNueXhhWHBDTjh1cm9GSU5hRHJsNXRvdG1GZ2pmM1hHWERsY0hoT1Zs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">코감기</span>
+
+<span class="news-basis">연결 근거: “코감기” → 예측 적응증 ‘common cold’ (L5)</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qNHF0V1o4NUhwdk5xdkg4elVYc2FGSFU5N2Y2ZjRVX21ZMDBURmVueUhYN1p0OWhaMTFLeTZBSDRUVlhsb3dDb05XMlhraWlCZzZVR1FFUVVnNGJ2NnZPNnhYQ3g4b0NN0gFsQVVfeXFMUHdWYnRuVGxPSnpGbl9KcjdLY3VsYldmaHhOQWI2R0pSRWVvUFRCVXZxcEl1emRrZzlPMUkzSHRJTjlsLWNueXhhWHBDTjh1cm9GSU5hRHJsNXRvdG1GZ2pmM1hHWERsY0hoT1Zs?oc=5)
+
+---
 
 ### [91세 남성이 벌에 쏘여 아나필락시스 쇼크를 일으켰다.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01eFJrVzZ3M0hLTkRfaVlfU242ckJLQzF2Uy13SlJIRkk0Y05NLU41NjVBV1A0QjFQM0R2TTdGNHkzRUxCbEtUVG5RU1RyaktrZTlPNjJYMjJHRXFrNm5yN1EzSWotNVFKLUpnSVVvdjZDWm1kZTdIZV8wSUxQNjQ?oc=5)
 

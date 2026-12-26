@@ -3,7 +3,7 @@ layout: default
 title: "수두 (chickenpox) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 20건, 관련 의약품 1개."
+description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 1개."
 permalink: /news/chickenpox/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="수두 (chickenpox) 관련 뉴스는 무엇인가요?">
-<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 관련 의약품은 1개입니다.
+<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (21건)
 
 ### [제주 수두 발생률 전국 2배·SFTS 3.5배…감염병 10종 집중관리 나선다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14eFltaDFod3ZYN1V6SzFFWWFYV1FkVURfN0xmNWc3YnNBMFF3S0FZTWtrOEZfR3BRR2ZTdGl5QXpQTC1yc3cxeXgtLU96N1pLX2ZXdnYyLTBEZVBCNHRPS3hRQmlqY28?oc=5)
 
@@ -93,6 +93,14 @@ last_modified_at: 2026-12-26
 2026-12-22
 
 출처: [뉴스1](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5id044eERZTTFOOHlBZnNPQ3oxcDh1QjY3UjBULUMxdkVqbGVOQXBDU3ZMaFJaczgzaDNjQl9lV0VHWXM3c3VnRUNNS0Zzc3Jn?oc=5)
+
+---
+
+### [제주 수두 발생률 전국의 2배…내년 감염병 10종 집중관리](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbHlKclRQcThIWFJyc0FmMnI4aHl6ejBCWWtwdUpfbXNlVUo3RDd1bU0taEJ5R0ItOTM1RTN4OXhjaGVMdWlwbWNGTmItVVZBZi1lNGQtVHgyMzjSAWBBVV95cUxQRm5OeDg5YlVNeU1zczRTTnFmZnE3LVpoYjNoLUdyeXRvd0I4RF91X1dMSnE0Q2pNSlhxRVI3aG5mQWFtRFhNc3oyZ2U5cjM4VW5hOXNMbnBtZmswcENsRkY?oc=5)
+
+2026-12-22
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbHlKclRQcThIWFJyc0FmMnI4aHl6ejBCWWtwdUpfbXNlVUo3RDd1bU0taEJ5R0ItOTM1RTN4OXhjaGVMdWlwbWNGTmItVVZBZi1lNGQtVHgyMzjSAWBBVV95cUxQRm5OeDg5YlVNeU1zczRTTnFmZnE3LVpoYjNoLUdyeXRvd0I4RF91X1dMSnE0Q2pNSlhxRVI3aG5mQWFtRFhNc3oyZ2U5cjM4VW5hOXNMbnBtZmswcENsRkY?oc=5)
 
 ---
 
