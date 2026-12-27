@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Sofosbuvir 관련 뉴스는 무엇인가요?">
-<strong>Sofosbuvir</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Sofosbuvir</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (43건)
+## 관련 뉴스 (44건)
 
 ### [질병 발생 예방, 조기 발견 및 원격 제어.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlgxV01PX1B5dUNQdTZFT25FTEdsS1RUbE12RkEtRjFXTHNxakQ2X0pyMkszNUZyTjFXQ0VxMGoyTjlsbm1oR0VKeGJiTGtWb1cyZHlKeUE3bEhLY2xuUklSY2tqa25wQk8wVEV3QTl3Nk1XVjBEWTRzb2l6aDFjQndXSVRaM0Vxc29IdHNrclY?oc=5)
 
@@ -149,6 +149,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [jinju.news](https://news.google.com/rss/articles/CBMickFVX3lxTE1kYWk0YVlpLUtZS2xRTGp3VlY0VzJfMzBaNHVFcXpmQ1V5MXJsVWFWdVA3QmpyYmNaZHEtMUhXR3llZjR3T1ZjS1Ffb1RYT25mTWpUZ2pJRDROSUlpbWhkUFhVbHFSTW54azVCNFV3dmFkdw?oc=5)
+
+---
+
+### [술보다 흔한 간암 원인…‘B형간염’ 소리 없이 온다](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXcWhBX0RuUG5DX3VDeVN0NTMzMTBzNjZhNDVaM0c3dEp5Q1Q2dlJOVHlnb2toMUtkVkRNdzg0RnJqYk9fRF9YT3BzSUpFLVQyMVNoSXVvTW0zS01UQ1hRQ2VEX0tNWFZ4RFQta0duWTVCVE5qRnfSAWZBVV95cUxQMEVWQkFwbVhScUdhcmotcnVmTmxQQW5wenpCcFkwenc1MG80RW5tdHZ2SVJSd0FMRnRPbEl0STNYb0d3N0xKQWpYRWZqUnZjMk02M0pVMmxhTjd3VUxzc1YxcDhzRVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXcWhBX0RuUG5DX3VDeVN0NTMzMTBzNjZhNDVaM0c3dEp5Q1Q2dlJOVHlnb2toMUtkVkRNdzg0RnJqYk9fRF9YT3BzSUpFLVQyMVNoSXVvTW0zS01UQ1hRQ2VEX0tNWFZ4RFQta0duWTVCVE5qRnfSAWZBVV95cUxQMEVWQkFwbVhScUdhcmotcnVmTmxQQW5wenpCcFkwenc1MG80RW5tdHZ2SVJSd0FMRnRPbEl0STNYb0d3N0xKQWpYRWZqUnZjMk02M0pVMmxhTjd3VUxzc1YxcDhzRVE?oc=5)
 
 ---
 

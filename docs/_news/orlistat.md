@@ -35,6 +35,16 @@ last_modified_at: 2026-12-27
 
 ## 관련 뉴스 (50건)
 
+### [스텐트 시술 후 당뇨약, SGLT2 억제제가 DPP4 억제제보다 심뇌혈관 사건 위험 38% 낮아](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lc2xfT2F2U1BWcEtGeUg5Y2VoUHdKWlNYZWVpVTkyc3FyY1FuemoxRGZzX0ZHcWw3RE1pa2xaZE5Yazh4NlVXZG5LTVJ3X1BZLUVZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lc2xfT2F2U1BWcEtGeUg5Y2VoUHdKWlNYZWVpVTkyc3FyY1FuemoxRGZzX0ZHcWw3RE1pa2xaZE5Yazh4NlVXZG5LTVJ3X1BZLUVZ?oc=5)
+
+---
+
 ### [베트남 북부는 혹독한 추위를 경험합니다. 추위를 이겨내기 위한 위험한 방법들을 피하세요.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
 
 2026-12-27 <span class="news-indication-tag">혈압</span>
@@ -47,9 +57,9 @@ last_modified_at: 2026-12-27
 
 ### [지중해식 식단, 당뇨 위험 31% 낮춘 조건](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43c1FuREd4N3NTNzNPaGZNcW1ycDdxWTl6M1hnWEhlb0ZRRHBfakdzZHluZXZDb2RubjgwT3RrQXhNOWZlRDBoTkR3?oc=5)
 
-2026-12-27 <span class="news-indication-tag">당뇨병</span>
+2026-12-27 <span class="news-indication-tag">당뇨</span>
 
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [얼리어답터뉴스](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43c1FuREd4N3NTNzNPaGZNcW1ycDdxWTl6M1hnWEhlb0ZRRHBfakdzZHluZXZDb2RubjgwT3RrQXhNOWZlRDBoTkR3?oc=5)
 
@@ -252,6 +262,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
+
+---
+
+### [“밥, 보온모드로 절대 보관하지 마세요”…귀찮아도 식혀 먹어야 하는 이유 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KaFBvazNqQ0pmWmZtZ3VWcmg1aDRjZWZ2dkdMd0R2QkFYZkdnbnlyTDJOUmtuVk5VQmxadWlrbW5rZC1YNFBVazk2T0RIMGZRWmfSAVNBVV95cUxNNjBnMzRhcUdxOEoxY0RaSVQ4MXFPYkIxTVNDanJTX1lIaHV0WnN5ZldMc2tiaUpJQ1NHMHJlcUZFZHJpNTVLbWttdHFUMS1Pb1p2dw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KaFBvazNqQ0pmWmZtZ3VWcmg1aDRjZWZ2dkdMd0R2QkFYZkdnbnlyTDJOUmtuVk5VQmxadWlrbW5rZC1YNFBVazk2T0RIMGZRWmfSAVNBVV95cUxNNjBnMzRhcUdxOEoxY0RaSVQ4MXFPYkIxTVNDanJTX1lIaHV0WnN5ZldMc2tiaUpJQ1NHMHJlcUZFZHJpNTVLbWttdHFUMS1Pb1p2dw?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
-
----
-
-### [“혈당 쑥 오른다”… 내과 의사가 경고한 ‘흔히 속는 위험한 음식’](https://news.google.com/rss/articles/CBMif0FVX3lxTE45WHIybnV1U19SR3BvRDd1NFNnZkt4YVJKMWtiUF9XSXlPZHlSV2xhb2hJTWtDMTVPOWd1UlNwTjgzUlBOdE1DTndDOXVGWkNiZ1lmcWw3c1Q2TDJwN3UydF9LaHdhc2wyZnVyTjl5RTg1dklyeEVjMnVaTEotU3c?oc=5)
-
-2026-12-21 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE45WHIybnV1U19SR3BvRDd1NFNnZkt4YVJKMWtiUF9XSXlPZHlSV2xhb2hJTWtDMTVPOWd1UlNwTjgzUlBOdE1DTndDOXVGWkNiZ1lmcWw3c1Q2TDJwN3UydF9LaHdhc2wyZnVyTjl5RTg1dklyeEVjMnVaTEotU3c?oc=5)
-
----
-
-### [서울대병원, 당뇨병성 위마비 생쥐 위 배출 기능 개선 확인 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fTTdibWRrNWlPMUd4N0xwOUV1ZlZkX2dERDJScERmcHVJeUF4d203NDV3UEdkWUZLWW85Y0FDYzhZYTJVYkxPWlRRWHNqLVEzUnQzZkVB?oc=5)
-
-2026-12-21 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fTTdibWRrNWlPMUd4N0xwOUV1ZlZkX2dERDJScERmcHVJeUF4d203NDV3UEdkWUZLWW85Y0FDYzhZYTJVYkxPWlRRWHNqLVEzUnQzZkVB?oc=5)
 
 ---
 

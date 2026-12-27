@@ -3,9 +3,9 @@ layout: default
 title: "불안 (anxiety) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 16개."
+description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 32건, 관련 의약품 16개."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 불안 (anxiety) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="불안 (anxiety) 관련 뉴스는 무엇인가요?">
-<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 16개입니다.
+<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 관련 뉴스 (31건)
+## 관련 뉴스 (32건)
 
 ### [주유소 기름값 7개월 넘게 내리막…중동발 공급 불안 변수](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
 
@@ -185,6 +185,14 @@ last_modified_at: 2026-12-26
 2026-12-22
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
+
+---
+
+### ["괜한 걱정인 줄 알면서도"…멈출 수 없는 불안, 왜? [김효경의 데일리 헬스]](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHlVeWtLNy1hRHVJeWxWNnlzaUlxUTZ6TS1jcG5xVVVEb1BpSWpUNk1yZUhKX3ZIanJxRU5kVEkwMElSbG9UWUJ2ZU05RUhPNFNoQzJQaTQ0a3gzSE1pUTRtVk01bWRWdGVSY0lFLVhpNVhzRDMyTDdlT2xyeExZTWF6YzYwVzdzRm51bFBxTjN0ZGRVclR0cTFBYWRHRUxmV3RXMTZtQ1lTYlZBYnJ4SF9qTHE5aFJZdm5JUEJiVmZrb2VTNkNFNXp6WlJSQ0s4Z1E3R3ViTG5Dc0U5b3psdkdKZmJ2a2VkeTlhT19fRzFnbkdVLWRZNGdKdnpZOFRPbk1hZnByR1NELVN6a0c1TnhJOFpTYmQw?oc=5)
+
+2026-12-21
+
+출처: [데일리안](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHlVeWtLNy1hRHVJeWxWNnlzaUlxUTZ6TS1jcG5xVVVEb1BpSWpUNk1yZUhKX3ZIanJxRU5kVEkwMElSbG9UWUJ2ZU05RUhPNFNoQzJQaTQ0a3gzSE1pUTRtVk01bWRWdGVSY0lFLVhpNVhzRDMyTDdlT2xyeExZTWF6YzYwVzdzRm51bFBxTjN0ZGRVclR0cTFBYWRHRUxmV3RXMTZtQ1lTYlZBYnJ4SF9qTHE5aFJZdm5JUEJiVmZrb2VTNkNFNXp6WlJSQ0s4Z1E3R3ViTG5Dc0U5b3psdkdKZmJ2a2VkeTlhT19fRzFnbkdVLWRZNGdKdnpZOFRPbk1hZnByR1NELVN6a0c1TnhJOFpTYmQw?oc=5)
 
 ---
 

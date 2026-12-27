@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alteplase 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/alteplase/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Alteplase 관련 뉴스
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [급성 심근경색증 30분 넘는 흉통 오면 손따기 말고 119 불러야](https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “심근경색증” → 기존 적응증</span>
+
+출처: [센머니](https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5)
+
+---
 
 ### [심장마비와 뇌졸중 위험을 줄이기 위해 매일 실천할 수 있는 세 가지 작은 변화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [디지털투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdkNucXlnYy04dmxtb1VTbFd6MndCV2MwNTJ2ZXNhTzRuRnV1VFM2SjY5ZmhfU1hFekdCUEdHQkpHQlBXR28yc201WjhteWI5RXJkeXhnZkpTb2NGMVEwbWVwS1U3WUJMeVp5LVVNVE9uck0?oc=5)
-
----
-
-### [“심근경색부터 부정맥까지”… 서울 동부권 심장질환 치료 인프라 강화](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
 
 ---
 

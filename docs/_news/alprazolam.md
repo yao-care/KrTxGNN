@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alprazolam 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Alprazolam 관련 뉴스
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [우울증 환자의 뇌, 55세 되니 실제 나이보다 '이만큼 더' 늙었다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5)
+
+---
 
 ### [주유소 기름값 7개월 넘게 내리막…중동발 공급 불안 변수](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
 
@@ -163,6 +173,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENHdjVadlJoRmN5YmFwanB1a1VpdkVuMWpDUUNuMWtaUU9ST1dPNXY1V0FGVmpKUzZhbGN3dEJldDFVSFhEN1hrS3REazRrc1JMM2YyQUZDN3NpZmduQ2NfLVV4SVl6ZEpUYWwtNE5VMWxmQ1I1c0NkM0wxM0pHR2Y3Tm0tWVdi?oc=5)
+
+---
+
+### [이경규가 겪은 공황장애, 초기진단·치료 중요](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPWWhLZXllNzBmaWczcm9BMHExMFNfeWM0cUpFd0R3SlNoVDNjdzNqS1VnQWptRG5LTG05dzkybXRfVDNkY2h2SGZxRTRlUl90Rl9sTWEwYXJqZUZrRGlkc2RDWFI0SXBMa2JDUtIBcEFVX3lxTE5qdDRaS1hDNXB1ZENZUk9ZQnVRd09rX2FMcFBIaHVDUC1STlB2YjQzaUpvUGJlMm43X1VtZjdzMUxKV2QtcmYwQUpSempYT2NtVEJ6TE54UmxVWkcxUG40TE1HWTZaai1XQ3ZMdWpJamM?oc=5)
+
+2026-12-24 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 기존 적응증</span>
+
+출처: [에이블뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPWWhLZXllNzBmaWczcm9BMHExMFNfeWM0cUpFd0R3SlNoVDNjdzNqS1VnQWptRG5LTG05dzkybXRfVDNkY2h2SGZxRTRlUl90Rl9sTWEwYXJqZUZrRGlkc2RDWFI0SXBMa2JDUtIBcEFVX3lxTE5qdDRaS1hDNXB1ZENZUk9ZQnVRd09rX2FMcFBIaHVDUC1STlB2YjQzaUpvUGJlMm43X1VtZjdzMUxKV2QtcmYwQUpSempYT2NtVEJ6TE54UmxVWkcxUG40TE1HWTZaai1XQ3ZMdWpJamM?oc=5)
 
 ---
 
@@ -313,6 +333,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGh6MHFXRmdkM0pzX1N6YTZ2dHRCbXBMZ0g5SHdEYTY4MlUySUlwTFZxTDNEQ0NVMWphY0czM0pGaHJvTnVOR1hwcC10ajg?oc=5)
+
+---
+
+### ["괜한 걱정인 줄 알면서도"…멈출 수 없는 불안, 왜? [김효경의 데일리 헬스]](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHlVeWtLNy1hRHVJeWxWNnlzaUlxUTZ6TS1jcG5xVVVEb1BpSWpUNk1yZUhKX3ZIanJxRU5kVEkwMElSbG9UWUJ2ZU05RUhPNFNoQzJQaTQ0a3gzSE1pUTRtVk01bWRWdGVSY0lFLVhpNVhzRDMyTDdlT2xyeExZTWF6YzYwVzdzRm51bFBxTjN0ZGRVclR0cTFBYWRHRUxmV3RXMTZtQ1lTYlZBYnJ4SF9qTHE5aFJZdm5JUEJiVmZrb2VTNkNFNXp6WlJSQ0s4Z1E3R3ViTG5Dc0U5b3psdkdKZmJ2a2VkeTlhT19fRzFnbkdVLWRZNGdKdnpZOFRPbk1hZnByR1NELVN6a0c1TnhJOFpTYmQw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [데일리안](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHlVeWtLNy1hRHVJeWxWNnlzaUlxUTZ6TS1jcG5xVVVEb1BpSWpUNk1yZUhKX3ZIanJxRU5kVEkwMElSbG9UWUJ2ZU05RUhPNFNoQzJQaTQ0a3gzSE1pUTRtVk01bWRWdGVSY0lFLVhpNVhzRDMyTDdlT2xyeExZTWF6YzYwVzdzRm51bFBxTjN0ZGRVclR0cTFBYWRHRUxmV3RXMTZtQ1lTYlZBYnJ4SF9qTHE5aFJZdm5JUEJiVmZrb2VTNkNFNXp6WlJSQ0s4Z1E3R3ViTG5Dc0U5b3psdkdKZmJ2a2VkeTlhT19fRzFnbkdVLWRZNGdKdnpZOFRPbk1hZnByR1NELVN6a0c1TnhJOFpTYmQw?oc=5)
 
 ---
 
@@ -503,36 +533,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE02VlJKVUhURm96VDFBeXcyeldoeklkYXJfN25IbWh0QnR1eXBFSk9vNkJjQXFKTjdMQU5Xc0JUUDFIM1g4cGJfdE53d1NqNEQxYkdSY2dXZmZkNlFZMy0xR0R0OG1hX0lpYlRxZHdybUNwX1A1M1HSAWZBVV95cUxPbV9MSGlpWHpvRjcwN2s0R201ZE1yUTZ0RUEzNFNkTFNLdXlVZGxCYXR6TDdmZFFYaThRY29haURCT2x2ckpwcWsteTF4dS01SnB2WUhCMU9fcEVkUmdsbjNWY3Fscmc?oc=5)
-
----
-
-### [연예인과 결혼 안 한다던 솔비 “공황장애 겪다 ♥이규한 만나 안정적” 눈물(전참시)[어제TV]](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TR0Y1dkcwdzl3b2dDMThvbmNvUGdNYUVxcEhCNTVBc0ZHVnFMTnJ1T3M0RlBMa1J5WWFXdUpoYk1qX1pLalhwdGN4MDdJZmdNZGNCUVNpLTJFcGJXNWJ1R29mZlAzTTQxU1hCZ0hoSVo5Y0ttWFBmbUljaw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 기존 적응증</span>
-
-출처: [뉴스엔](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TR0Y1dkcwdzl3b2dDMThvbmNvUGdNYUVxcEhCNTVBc0ZHVnFMTnJ1T3M0RlBMa1J5WWFXdUpoYk1qX1pLalhwdGN4MDdJZmdNZGNCUVNpLTJFcGJXNWJ1R29mZlAzTTQxU1hCZ0hoSVo5Y0ttWFBmbUljaw?oc=5)
-
----
-
-### [김경아, 권재관 ’10개월 무직’에 생활고→산후우울증까지…”너무 외로웠다” 고백](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sdHl6ZHAtNVJObUV0LXdRTHFKS3BicnRTZHVrRG8wUmRQejdxRFUzSEI2UUJiZW5vUUQ5VlVXLWlhY1hHMEpDRk93NE1rdmZZelR3VzU5azVqZWtBNlJTcXV1MNIBaEFVX3lxTE55NTAxY0pOUnNBb25qbGwtT0twN3FFd0NDZ2Uza2pDM0JISEkwNVRvX1RRamhRcExFOTNaeVdwQllGZ0Vxak16VjlXSHdSZUFPa0pjM0wtTGIzbHlOMWxWVkhfVEE4Z2NT?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sdHl6ZHAtNVJObUV0LXdRTHFKS3BicnRTZHVrRG8wUmRQejdxRFUzSEI2UUJiZW5vUUQ5VlVXLWlhY1hHMEpDRk93NE1rdmZZelR3VzU5azVqZWtBNlJTcXV1MNIBaEFVX3lxTE55NTAxY0pOUnNBb25qbGwtT0twN3FFd0NDZ2Uza2pDM0JISEkwNVRvX1RRamhRcExFOTNaeVdwQllGZ0Vxak16VjlXSHdSZUFPa0pjM0wtTGIzbHlOMWxWVkhfVEE4Z2NT?oc=5)
-
----
-
-### [‘산후우울증 고백’ 트루디, 이대은과 5번째 ‘결기’에 활짝! 입맞춤까지 “내 사랑”](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZN19oLWhfRGx3OFlUSHFJc2tNZF9iclNJa0ZiaGRWczNXOUdOcEprMExxSVRoM3FSOE82VHJTcFM5NkJKS1c1a005SEE5eGtyVmdZUg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZN19oLWhfRGx3OFlUSHFJc2tNZF9iclNJa0ZiaGRWczNXOUdOcEprMExxSVRoM3FSOE82VHJTcFM5NkJKS1c1a005SEE5eGtyVmdZUg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flunitrazepam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Flunitrazepam 관련 뉴스
@@ -152,6 +152,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [이경규가 겪은 공황장애, 초기진단·치료 중요](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPWWhLZXllNzBmaWczcm9BMHExMFNfeWM0cUpFd0R3SlNoVDNjdzNqS1VnQWptRG5LTG05dzkybXRfVDNkY2h2SGZxRTRlUl90Rl9sTWEwYXJqZUZrRGlkc2RDWFI0SXBMa2JDUtIBcEFVX3lxTE5qdDRaS1hDNXB1ZENZUk9ZQnVRd09rX2FMcFBIaHVDUC1STlB2YjQzaUpvUGJlMm43X1VtZjdzMUxKV2QtcmYwQUpSempYT2NtVEJ6TE54UmxVWkcxUG40TE1HWTZaai1XQ3ZMdWpJamM?oc=5)
+
+2026-12-24 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [에이블뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPWWhLZXllNzBmaWczcm9BMHExMFNfeWM0cUpFd0R3SlNoVDNjdzNqS1VnQWptRG5LTG05dzkybXRfVDNkY2h2SGZxRTRlUl90Rl9sTWEwYXJqZUZrRGlkc2RDWFI0SXBMa2JDUtIBcEFVX3lxTE5qdDRaS1hDNXB1ZENZUk9ZQnVRd09rX2FMcFBIaHVDUC1STlB2YjQzaUpvUGJlMm43X1VtZjdzMUxKV2QtcmYwQUpSempYT2NtVEJ6TE54UmxVWkcxUG40TE1HWTZaai1XQ3ZMdWpJamM?oc=5)
+
+---
+
 ### [내년 LNG 공급 늘어도 아시아·유럽 확보 경쟁에 수급 불안 지속](https://news.google.com/rss/articles/CBMibEFVX3lxTFA0eEtaQzZvdFRuQTE0MFByMEd5a2otTTROekw3TzJTU1V4QTZtNzIxY0lPbXhrbm41SkY1VXlqS2N2YmFMUzg0cmFlM0puR1NobEtLTTN1cXh0dXU0Qm1MQV9sc2Q0Mm02OU9wb9IBcEFVX3lxTE1RTGxDbThxR0F5TllKV2o4WXFEZkVucEtNT2kxT05IaENBQkYyZEdnWVFnSDNsZmRLWVBENW4zcFpNaEZJQ1FIZVN4Y2FfMlhOMko0RWliOWgzRDNaNVFubjV1UjJxMzZQX1YyZ0VCZGo?oc=5)
 
 2026-12-24 <span class="news-indication-tag">불안</span>
@@ -249,6 +259,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
 
 출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzVjFkeTR1YnFOMWRDeWp5UnpGaF9EVk13cVU0U0NQdnp6bzRfUk83SDhDRkFFUnIxYmpGV0g4MHpiSmc0QlRTeWMwUXI4MFc1dEVZSFUzRE14dw?oc=5)
+
+---
+
+### ["괜한 걱정인 줄 알면서도"…멈출 수 없는 불안, 왜? [김효경의 데일리 헬스]](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHlVeWtLNy1hRHVJeWxWNnlzaUlxUTZ6TS1jcG5xVVVEb1BpSWpUNk1yZUhKX3ZIanJxRU5kVEkwMElSbG9UWUJ2ZU05RUhPNFNoQzJQaTQ0a3gzSE1pUTRtVk01bWRWdGVSY0lFLVhpNVhzRDMyTDdlT2xyeExZTWF6YzYwVzdzRm51bFBxTjN0ZGRVclR0cTFBYWRHRUxmV3RXMTZtQ1lTYlZBYnJ4SF9qTHE5aFJZdm5JUEJiVmZrb2VTNkNFNXp6WlJSQ0s4Z1E3R3ViTG5Dc0U5b3psdkdKZmJ2a2VkeTlhT19fRzFnbkdVLWRZNGdKdnpZOFRPbk1hZnByR1NELVN6a0c1TnhJOFpTYmQw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [데일리안](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHlVeWtLNy1hRHVJeWxWNnlzaUlxUTZ6TS1jcG5xVVVEb1BpSWpUNk1yZUhKX3ZIanJxRU5kVEkwMElSbG9UWUJ2ZU05RUhPNFNoQzJQaTQ0a3gzSE1pUTRtVk01bWRWdGVSY0lFLVhpNVhzRDMyTDdlT2xyeExZTWF6YzYwVzdzRm51bFBxTjN0ZGRVclR0cTFBYWRHRUxmV3RXMTZtQ1lTYlZBYnJ4SF9qTHE5aFJZdm5JUEJiVmZrb2VTNkNFNXp6WlJSQ0s4Z1E3R3ViTG5Dc0U5b3psdkdKZmJ2a2VkeTlhT19fRzFnbkdVLWRZNGdKdnpZOFRPbk1hZnByR1NELVN6a0c1TnhJOFpTYmQw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [약업신문](https://news.google.com/rss/articles/CBMimgFBVV95cUxOREJsdGtOelZuaXp6UUdyeDdYZnhBSTFRTUtRdVRWRjhTTEc1WG1CbGdIMUtLd0JGYU9FeDRVRU5vdU1kVVpmZVRUd3RHdENHczdzdXhtZ2g1WUVOdGZpRF94VG9oYjE5S3BkTnFTMl8tdWphU21XcVppTW1MUWN6WXMyRjBiekNqU3J4WU1MME40ejhGd0dnNWhn?oc=5)
-
----
-
-### [일산백병원, 5분간 뇌파·맥파 측정해 우울·공황장애 분류 연구](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wZFFKc2MzSHVPTXlwZ053TE5lMTRnOEdFenRmWGVLZ0JtX3o0czlQOUpWSTZHNGdvT3RkRTJabmNvaHFTcFhEZHdKUjVlMElWX25ZTVpNa2hfeVVOZkJFdUY0MHk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
-
-출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wZFFKc2MzSHVPTXlwZ053TE5lMTRnOEdFenRmWGVLZ0JtX3o0czlQOUpWSTZHNGdvT3RkRTJabmNvaHFTcFhEZHdKUjVlMElWX25ZTVpNa2hfeVVOZkJFdUY0MHk?oc=5)
-
----
-
-### [셀트리온, 美 CMO 품목 베일 벗다…릴리 편두통 치료제 원료 제조](https://news.google.com/rss/articles/CBMickFVX3lxTE16NmNfeHU0SHNCSTFhUUZQZFB1bFRBV0NVRHlVeXB2UGt2Z09CS19fV1M5eVlHSDdDeGhQQ0ptbGFXMlJFM18xYTFSUjdxUS1jMm5fbTU1S2w2VnIydndZRVprb0hJNGExT3Bmc2dkLTg0dw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE16NmNfeHU0SHNCSTFhUUZQZFB1bFRBV0NVRHlVeXB2UGt2Z09CS19fV1M5eVlHSDdDeGhQQ0ptbGFXMlJFM18xYTFSUjdxUS1jMm5fbTU1S2w2VnIydndZRVprb0hJNGExT3Bmc2dkLTg0dw?oc=5)
 
 ---
 

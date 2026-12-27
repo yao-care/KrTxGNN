@@ -57,6 +57,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [급성 심근경색증 30분 넘는 흉통 오면 손따기 말고 119 불러야](https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “심근경색증” → 기존 적응증</span>
+
+출처: [센머니](https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5)
+
+---
+
 ### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbkotZ1BvakVNZEZIUFIxRUpaanR0Ty1MYk82Q1RWYzR6eGJ6a0xUY05vRExKZnVleVpkdDRIYWVGcXl0UUhlZEpqTWJLQUdNRlZob0o1dS1rOC01dkJPODlSU2U?oc=5)
-
----
-
-### [심근경색 및 뇌졸중 수일 전 예측: PREDICT-HS, 비포 헬스 인텔리전스의 AI 기술 평가](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWDc3OTMtNHJxX3VyWFQ2U2ZSZmkzUVp2T0YwRS03MXRnNjF0bWRCaVdKMzFDZ0ctcUc3d3VnQ1JoRmM2WkdsUmFnTm5HVnJxUmozWjhGUUdmeGwtaGxxdEtycEhuLXFnUl9RdDM5OUg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [굿모닝베트남미디어](https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWDc3OTMtNHJxX3VyWFQ2U2ZSZmkzUVp2T0YwRS03MXRnNjF0bWRCaVdKMzFDZ0ctcUc3d3VnQ1JoRmM2WkdsUmFnTm5HVnJxUmozWjhGUUdmeGwtaGxxdEtycEhuLXFnUl9RdDM5OUg?oc=5)
 
 ---
 

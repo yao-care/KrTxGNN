@@ -42,6 +42,26 @@ last_modified_at: 2026-12-27
 
 ## 관련 뉴스 (50건)
 
+### [스웨덴 우메오대 보렌 교수팀, 헬리코박터 부착 차단 백신 동물실험서 위암 예방 가능성 확인](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUF9MeDdqQXJoM0l0bTdJTGdoNHE4b1NjZFctSGlobmdTTXFrZ1dTMURINzcwdzBjVkg3TEpLRE83MmhkcnJnVDRYWUVad1RLLTNITTc2bHBWcXlEOWVRem9MVjA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUF9MeDdqQXJoM0l0bTdJTGdoNHE4b1NjZFctSGlobmdTTXFrZ1dTMURINzcwdzBjVkg3TEpLRE83MmhkcnJnVDRYWUVad1RLLTNITTc2bHBWcXlEOWVRem9MVjA?oc=5)
+
+---
+
+### [대마초 발암? IARC, 대마초 연기를 2A군으로 분류 - Hanf Magazin](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU4zV0xxU3RvdzE4ck42M3ZLT1hrNVBNZ0lZTFl5MEs0VGw5RDJHU0ppenpqVXR5MWMycWRlZ3Z5QXVzVjJhMFZndzVYbUY1Z2hWTFowNWZLdWNHTEMwQ1ZFZUkzZmN0NkdJSkU5dkY1UkdzR1FDNHdYMUJCS3k2RTBSdEFVektJTEdTaWx0a0RNRTlrY25lZzNiQ0VvS2o2OGVTYW9PQ3g5UGt3dWJiQnJpUHpXZGJYNlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
+
+출처: [Hanf Magazin](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU4zV0xxU3RvdzE4ck42M3ZLT1hrNVBNZ0lZTFl5MEs0VGw5RDJHU0ppenpqVXR5MWMycWRlZ3Z5QXVzVjJhMFZndzVYbUY1Z2hWTFowNWZLdWNHTEMwQ1ZFZUkzZmN0NkdJSkU5dkY1UkdzR1FDNHdYMUJCS3k2RTBSdEFVektJTEdTaWx0a0RNRTlrY25lZzNiQ0VvS2o2OGVTYW9PQ3g5UGt3dWJiQnJpUHpXZGJYNlE?oc=5)
+
+---
+
 ### [남성 암 발생률 3.2% 감소, 여성은 7.2% 증가... 이유는](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2NHdkFWRWxraUIzbC1LQ3NLRFZRYnZVa3ZPWXlRZEJLeGdtRzRMYk11eGpsdFlnR05wZVpXdzdSUmZuTXVFNmZIMEJjclFrMTJvTmJYeDh5dEpwQlIzRVJaZ05aaDJVOGppMl9TZ2lLZ1U0Ti1KLUNBd3BHdEhiVE1majBWVEd0Z3UyeTlMdw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">암</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wN3NhODI0cU9UVHVmSDhQQ19aVTZGc2NXalpYdmhac0t2M3A5dTRGS1dwTklxQzBfR1FoM2NTcGNRRk9UTkdLQXJjclRzcnpqVzQw?oc=5)
-
----
-
-### [`흡연의 끝은 폐암`…답뱃갑 경고문구 더 강해졌다](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1OTVTQmI2MzFzTWVZVmNzVXZxcnZ0ajAxRmU0T1BXSDhfTm5NN25PaUhnc2FpcUlQOGZGbWpYSG5NRlJsTG5CUnlB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
-
-출처: [https://www.sisakoreanews.kr/](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1OTVTQmI2MzFzTWVZVmNzVXZxcnZ0ajAxRmU0T1BXSDhfTm5NN25PaUhnc2FpcUlQOGZGbWpYSG5NRlJsTG5CUnlB?oc=5)
-
----
-
-### [원광대병원 호흡기내과 황기은 교수, 국가폐암검진 활용 COPD 연구 논문 2편 잇따라 게재](https://news.google.com/rss/articles/CBMia0FVX3lxTE82Tzd1Ny14bDBXUXBKVFhZMUpRVXJ0bDBOSUoyNERoMFp0SFkxYjFuVkxzSFpwTlBMRzRlbnZNaW04SDhUbjBENDdwZk9MaWVWWkdlcGZodG91OG5SQ241dmhwX19lVVhHOFln?oc=5)
-
-2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">copd</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘골수성 백혈병 (myeloid leukemia)’ (L3)</span>
-
-출처: [익산시민뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE82Tzd1Ny14bDBXUXBKVFhZMUpRVXJ0bDBOSUoyNERoMFp0SFkxYjFuVkxzSFpwTlBMRzRlbnZNaW04SDhUbjBENDdwZk9MaWVWWkdlcGZodG91OG5SQ241dmhwX19lVVhHOFln?oc=5)
 
 ---
 

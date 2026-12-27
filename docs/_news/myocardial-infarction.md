@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "심근경색 (myocardial infarction) 관련 뉴스"
+title: "심근경색증 (myocardial infarction) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심근경색 (myocardial infarction) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 11개."
+description: "심근경색증 (myocardial infarction) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 11개."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# 심근경색 (myocardial infarction) 관련 뉴스
+# 심근경색증 (myocardial infarction) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="심근경색 (myocardial infarction) 관련 뉴스는 무엇인가요?">
-<strong>심근경색 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 11개입니다.
+<p class="key-answer" data-question="심근경색증 (myocardial infarction) 관련 뉴스는 무엇인가요?">
+<strong>심근경색증 (myocardial infarction)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘심근경색’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘심근경색증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -36,6 +36,14 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [급성 심근경색증 30분 넘는 흉통 오면 손따기 말고 119 불러야](https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5)
+
+2026-12-25
+
+출처: [센머니](https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5)
+
+---
 
 ### [심장마비와 뇌졸중 위험을 줄이기 위해 매일 실천할 수 있는 세 가지 작은 변화.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWVjMHBGMkV5ekNwV2stTENVcDB1cDg5Y3JMNU13TkZVNVdrNkNxMm9DMTY1ZmN5ZU5iVHVtQ0J6eUVzV1I2ckxDdFVJcUJWcUU4bWVSaHhvQWhtUzZOUVhDbTNnRFlycXNhZnlUcHI1NXlNTG5YUmRpSzRXeEl6cEh5WXNydl8yQmln?oc=5)
 
@@ -426,14 +434,6 @@ last_modified_at: 2026-12-26
 2026-12-03
 
 출처: [디지털투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdkNucXlnYy04dmxtb1VTbFd6MndCV2MwNTJ2ZXNhTzRuRnV1VFM2SjY5ZmhfU1hFekdCUEdHQkpHQlBXR28yc201WjhteWI5RXJkeXhnZkpTb2NGMVEwbWVwS1U3WUJMeVp5LVVNVE9uck0?oc=5)
-
----
-
-### [“심근경색부터 부정맥까지”… 서울 동부권 심장질환 치료 인프라 강화](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
-
-2026-12-02
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE42S0lYajROcEJ0VW1rWlJyTjlucFp2Zl9tTjl5QS1zZUV6cUZLbkdnUXB4bFQ0azI3TmxEd2tMRFFTdw?oc=5)
 
 ---
 

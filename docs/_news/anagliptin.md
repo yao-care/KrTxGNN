@@ -42,11 +42,21 @@ last_modified_at: 2026-12-27
 
 ## 관련 뉴스 (50건)
 
+### [스텐트 시술 후 당뇨약, SGLT2 억제제가 DPP4 억제제보다 심뇌혈관 사건 위험 38% 낮아](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lc2xfT2F2U1BWcEtGeUg5Y2VoUHdKWlNYZWVpVTkyc3FyY1FuemoxRGZzX0ZHcWw3RE1pa2xaZE5Yazh4NlVXZG5LTVJ3X1BZLUVZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lc2xfT2F2U1BWcEtGeUg5Y2VoUHdKWlNYZWVpVTkyc3FyY1FuemoxRGZzX0ZHcWw3RE1pa2xaZE5Yazh4NlVXZG5LTVJ3X1BZLUVZ?oc=5)
+
+---
+
 ### [지중해식 식단, 당뇨 위험 31% 낮춘 조건](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43c1FuREd4N3NTNzNPaGZNcW1ycDdxWTl6M1hnWEhlb0ZRRHBfakdzZHluZXZDb2RubjgwT3RrQXhNOWZlRDBoTkR3?oc=5)
 
-2026-12-27 <span class="news-indication-tag">당뇨병</span>
+2026-12-27 <span class="news-indication-tag">당뇨</span>
 
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [얼리어답터뉴스](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43c1FuREd4N3NTNzNPaGZNcW1ycDdxWTl6M1hnWEhlb0ZRRHBfakdzZHluZXZDb2RubjgwT3RrQXhNOWZlRDBoTkR3?oc=5)
 
@@ -229,6 +239,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
+
+---
+
+### [“밥, 보온모드로 절대 보관하지 마세요”…귀찮아도 식혀 먹어야 하는 이유 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KaFBvazNqQ0pmWmZtZ3VWcmg1aDRjZWZ2dkdMd0R2QkFYZkdnbnlyTDJOUmtuVk5VQmxadWlrbW5rZC1YNFBVazk2T0RIMGZRWmfSAVNBVV95cUxNNjBnMzRhcUdxOEoxY0RaSVQ4MXFPYkIxTVNDanJTX1lIaHV0WnN5ZldMc2tiaUpJQ1NHMHJlcUZFZHJpNTVLbWttdHFUMS1Pb1p2dw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KaFBvazNqQ0pmWmZtZ3VWcmg1aDRjZWZ2dkdMd0R2QkFYZkdnbnlyTDJOUmtuVk5VQmxadWlrbW5rZC1YNFBVazk2T0RIMGZRWmfSAVNBVV95cUxNNjBnMzRhcUdxOEoxY0RaSVQ4MXFPYkIxTVNDanJTX1lIaHV0WnN5ZldMc2tiaUpJQ1NHMHJlcUZFZHJpNTVLbWttdHFUMS1Pb1p2dw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Zb1FvUTdFVzdiVURBbWZTZlliT0tBb3hYd3pHenRvbS1RQ0UzZlFNSGk0NW1GZ09tSTRvN2g1LXgteXJWaU4tX2RLYUwxRk43RDNBVERObXREYTdmYXBNZW9hQVRVeXM?oc=5)
-
----
-
-### [당뇨병성 위마비, 신경 자극 기반 치료 가능성](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmZG03di1yV1gzZ0dPNWoyd0VJRDgyUnBwcFc1Z3Q2U1Q3TjdfY21fNUE1TDVJWmlRQnp0c0ZIM0NhcU9SMEt0Vk04cUI1Xy00cEllMDRHNWRPdGZONU9wd0Jwb0FYTEtE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [데일리메디](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmZG03di1yV1gzZ0dPNWoyd0VJRDgyUnBwcFc1Z3Q2U1Q3TjdfY21fNUE1TDVJWmlRQnp0c0ZIM0NhcU9SMEt0Vk04cUI1Xy00cEllMDRHNWRPdGZONU9wd0Jwb0FYTEtE?oc=5)
-
----
-
-### [JW중외제약, 당뇨병치료제 보팡글루타이드 국내 3상 승인](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tQ3NhUmoxeXEzcml0X3NHN2hpWGV6aVNnNmtKVkZ0WnF0bXY1dk5tZjh2b1FpSTMxVW9aZ0RVYmdKbGhEN1RjMUF0djVnYTZWYWRUYjF3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tQ3NhUmoxeXEzcml0X3NHN2hpWGV6aVNnNmtKVkZ0WnF0bXY1dk5tZjh2b1FpSTMxVW9aZ0RVYmdKbGhEN1RjMUF0djVnYTZWYWRUYjF3?oc=5)
 
 ---
 

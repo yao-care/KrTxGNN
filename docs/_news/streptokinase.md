@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Streptokinase 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Streptokinase 관련 뉴스
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [급성 심근경색증 30분 넘는 흉통 오면 손따기 말고 119 불러야](https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “심근경색증” → 기존 적응증</span>
+
+출처: [센머니](https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5)
+
+---
 
 ### [심초음파학회, 정맥혈전색전증 미리 예방하세요](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnRvSnJzUUV3Uk5xeVFHSjlLbUtFOExXOUY1WUFTeEl3LVRPSlo2RG9RU1lWNm5CbFZxbGJmMF82TTBnQTRicF92WndDSGJnRGVpd2FSZkN3VG9qN0FPLUZkLXNtSEUzZDNPZ0NQR3dUek1USkNCSjdfSEtSQUhVSWJqSExoQk5pNlJSbWRYTTdEWnpTMUJhMk41RXY4SDlMdW1jdVlHNFNqQzVhWjlSWk5sV0dCLWxqNWd3d0Qzd1plcUNp?oc=5)
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RRnBiaXhXR01YV0dORmpnUkRlNDE5M0FucHM4WUxmUkJsNF95X3RMZ0I2NHJONjJaSjN1SlpEdjZVS0stMU10U3FMRWJ3RWdaZHFv?oc=5)
-
----
-
-### [[위클리 건강] 독감이 무서운 또 다른 이유…"심근경색 위험 6배"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxV9IBYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxVw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxV9IBYEFVX3lxTE1JU1ZVSXdFWlppZDduTTlOaDRrSVktUUtGQ25YYkE5d1FhMERUSWFUYTUyOVAxTjZLU2c4aDIxaklhV21sejRSeFZoeWJtbVpyZWVlV21UbWxmUWR5b1gxVw?oc=5)
 
 ---
 

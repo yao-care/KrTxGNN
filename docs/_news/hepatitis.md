@@ -3,9 +3,9 @@ layout: default
 title: "B형간염 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 9개."
+description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 25건, 관련 의약품 9개."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # B형간염 (hepatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="B형간염 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 9개입니다.
+<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (25건)
 
 ### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
 
@@ -99,6 +99,14 @@ last_modified_at: 2026-12-26
 2026-12-21
 
 출처: [jinju.news](https://news.google.com/rss/articles/CBMickFVX3lxTE1kYWk0YVlpLUtZS2xRTGp3VlY0VzJfMzBaNHVFcXpmQ1V5MXJsVWFWdVA3QmpyYmNaZHEtMUhXR3llZjR3T1ZjS1Ffb1RYT25mTWpUZ2pJRDROSUlpbWhkUFhVbHFSTW54azVCNFV3dmFkdw?oc=5)
+
+---
+
+### [술보다 흔한 간암 원인…‘B형간염’ 소리 없이 온다](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXcWhBX0RuUG5DX3VDeVN0NTMzMTBzNjZhNDVaM0c3dEp5Q1Q2dlJOVHlnb2toMUtkVkRNdzg0RnJqYk9fRF9YT3BzSUpFLVQyMVNoSXVvTW0zS01UQ1hRQ2VEX0tNWFZ4RFQta0duWTVCVE5qRnfSAWZBVV95cUxQMEVWQkFwbVhScUdhcmotcnVmTmxQQW5wenpCcFkwenc1MG80RW5tdHZ2SVJSd0FMRnRPbEl0STNYb0d3N0xKQWpYRWZqUnZjMk02M0pVMmxhTjd3VUxzc1YxcDhzRVE?oc=5)
+
+2026-12-21
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXcWhBX0RuUG5DX3VDeVN0NTMzMTBzNjZhNDVaM0c3dEp5Q1Q2dlJOVHlnb2toMUtkVkRNdzg0RnJqYk9fRF9YT3BzSUpFLVQyMVNoSXVvTW0zS01UQ1hRQ2VEX0tNWFZ4RFQta0duWTVCVE5qRnfSAWZBVV95cUxQMEVWQkFwbVhScUdhcmotcnVmTmxQQW5wenpCcFkwenc1MG80RW5tdHZ2SVJSd0FMRnRPbEl0STNYb0d3N0xKQWpYRWZqUnZjMk02M0pVMmxhTjd3VUxzc1YxcDhzRVE?oc=5)
 
 ---
 

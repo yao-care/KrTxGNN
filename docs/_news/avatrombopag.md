@@ -185,7 +185,7 @@ last_modified_at: 2026-12-27
 
 ### [주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
 
-2026-12-22 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+2026-12-22 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span> <span class="news-indication-tag">항암</span>
 
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
@@ -230,6 +230,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [jinju.news](https://news.google.com/rss/articles/CBMickFVX3lxTE1kYWk0YVlpLUtZS2xRTGp3VlY0VzJfMzBaNHVFcXpmQ1V5MXJsVWFWdVA3QmpyYmNaZHEtMUhXR3llZjR3T1ZjS1Ffb1RYT25mTWpUZ2pJRDROSUlpbWhkUFhVbHFSTW54azVCNFV3dmFkdw?oc=5)
+
+---
+
+### [술보다 흔한 간암 원인…‘B형간염’ 소리 없이 온다](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXcWhBX0RuUG5DX3VDeVN0NTMzMTBzNjZhNDVaM0c3dEp5Q1Q2dlJOVHlnb2toMUtkVkRNdzg0RnJqYk9fRF9YT3BzSUpFLVQyMVNoSXVvTW0zS01UQ1hRQ2VEX0tNWFZ4RFQta0duWTVCVE5qRnfSAWZBVV95cUxQMEVWQkFwbVhScUdhcmotcnVmTmxQQW5wenpCcFkwenc1MG80RW5tdHZ2SVJSd0FMRnRPbEl0STNYb0d3N0xKQWpYRWZqUnZjMk02M0pVMmxhTjd3VUxzc1YxcDhzRVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTFBXcWhBX0RuUG5DX3VDeVN0NTMzMTBzNjZhNDVaM0c3dEp5Q1Q2dlJOVHlnb2toMUtkVkRNdzg0RnJqYk9fRF9YT3BzSUpFLVQyMVNoSXVvTW0zS01UQ1hRQ2VEX0tNWFZ4RFQta0duWTVCVE5qRnfSAWZBVV95cUxQMEVWQkFwbVhScUdhcmotcnVmTmxQQW5wenpCcFkwenc1MG80RW5tdHZ2SVJSd0FMRnRPbEl0STNYb0d3N0xKQWpYRWZqUnZjMk02M0pVMmxhTjd3VUxzc1YxcDhzRVE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “간염” → 기존 적응증</span>
 
 출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZemNKQkRnV2t4dFlMczhNaTVmMFh4SC1jTEpwU3lRbXpWZUk0UFVXQ3IyZmphY3ZmMDJRVnNUMXpMOVp2ZG96VjBkeENTVGdFN0dTRjVabklGdw?oc=5)
-
----
-
-### [적당한 음주, 사망 위험 22% 낮았다…한국 연구는 정반대 [건강팩트체크]](https://news.google.com/rss/articles/CBMib0FVX3lxTE1adkdiZVdkaGhGbFk3Mmx1M19PSE5CTHhodDNNaTNxblVlcUtoaENXZjNTU0xzamxCZUdxeGFuNmRTZEVjeFNNUGJ6b1FXRnNVR29QMFFjczFhTEhnVlJSem1ZejRiR1kwN190d19URdIBZkFVX3lxTE0zUkdZTWRxZV96UkxDRzJUZGJEN2tSTVpzUmUxbXhTdk9GR1d2eXJjSFpSYlZENm9IUDFKalo5OW1zeHF2QklqZWx1Yk9iemdkMDU4TDZrN3lSRVdZVzlPRHNfMEpVdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">간질환</span>
-
-<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
-
-출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1adkdiZVdkaGhGbFk3Mmx1M19PSE5CTHhodDNNaTNxblVlcUtoaENXZjNTU0xzamxCZUdxeGFuNmRTZEVjeFNNUGJ6b1FXRnNVR29QMFFjczFhTEhnVlJSem1ZejRiR1kwN190d19URdIBZkFVX3lxTE0zUkdZTWRxZV96UkxDRzJUZGJEN2tSTVpzUmUxbXhTdk9GR1d2eXJjSFpSYlZENm9IUDFKalo5OW1zeHF2QklqZWx1Yk9iemdkMDU4TDZrN3lSRVdZVzlPRHNfMEpVdw?oc=5)
 
 ---
 

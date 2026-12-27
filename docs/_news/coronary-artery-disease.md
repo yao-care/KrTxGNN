@@ -3,9 +3,9 @@ layout: default
 title: "관상동맥질환 (coronary artery disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관상동맥질환 (coronary artery disease) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 3개."
+description: "관상동맥질환 (coronary artery disease) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 3개."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # 관상동맥질환 (coronary artery disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="관상동맥질환 (coronary artery disease) 관련 뉴스는 무엇인가요?">
-<strong>관상동맥질환 (coronary artery disease)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 3개입니다.
+<strong>관상동맥질환 (coronary artery disease)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (7건)
+
+### [관상동맥질환 바로 스텐트 시술, 11년 추적해 보니 약물치료와 생존율 차이 없었다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IWjhkbnF2cGZnb2hqb0dUdUZwSGR3ZDFDdzI3RWt3NTZnVjJ3NGx4b0lDUnlrZ1d6djBmdjd0ZlJUX0x2NklTU3oxb29BNUU?oc=5)
+
+2026-12-25
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IWjhkbnF2cGZnb2hqb0dUdUZwSGR3ZDFDdzI3RWt3NTZnVjJ3NGx4b0lDUnlrZ1d6djBmdjd0ZlJUX0x2NklTU3oxb29BNUU?oc=5)
+
+---
 
 ### [[DH times/AI]“AI로 불필요한 침습적 심장검사를 줄일 수 있을까”…관상동맥질환 진단의 경제성 주목](https://news.google.com/rss/articles/CBMiakFVX3lxTE9KLUVlRWhmRk9mcHNlQjdmSnZKRlNfakQ5VFJyZV92SGhLdEl3MzhDZlFTVjlIZVZDZTVyWkFlS3Z2YWJpXzBQUkNvNXFVQ2xmZElWN0lsSWNiWDhoTVB4Z0xFM0Z3NXg4VkE?oc=5)
 

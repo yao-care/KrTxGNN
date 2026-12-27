@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pretomanid 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Pretomanid 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Pretomanid 관련 뉴스는 무엇인가요?">
-<strong>Pretomanid</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Pretomanid</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (20건)
+
+### [관상동맥질환 바로 스텐트 시술, 11년 추적해 보니 약물치료와 생존율 차이 없었다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IWjhkbnF2cGZnb2hqb0dUdUZwSGR3ZDFDdzI3RWt3NTZnVjJ3NGx4b0lDUnlrZ1d6djBmdjd0ZlJUX0x2NklTU3oxb29BNUU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">관상동맥질환</span>
+
+<span class="news-basis">연결 근거: “관상동맥질환” → 예측 적응증 ‘관상동맥질환 (coronary artery disease)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IWjhkbnF2cGZnb2hqb0dUdUZwSGR3ZDFDdzI3RWt3NTZnVjJ3NGx4b0lDUnlrZ1d6djBmdjd0ZlJUX0x2NklTU3oxb29BNUU?oc=5)
+
+---
 
 ### [병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "불안장애 (anxiety disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 5개."
+description: "불안장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 25건, 관련 의약품 5개."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # 불안장애 (anxiety disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="불안장애 (anxiety disorder) 관련 뉴스는 무엇인가요?">
-<strong>불안장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 5개입니다.
+<strong>불안장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (25건)
 
 ### [루푸스 환자, 중성지방·혈당 지수 높을수록 우울증·불안장애 동반 가능성 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
 
@@ -54,6 +54,14 @@ last_modified_at: 2026-12-25
 2026-12-25
 
 출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9QZElYSHU2THRZWWl3VGtYOV9QYnFNcUwyRGd6MjZWUmRzcGN5eFZndU1YMzBremlkRlVGUng2aEF2dXZHMHZNLWdlZlpIZTVfVFZZSTRQWFoxd19GSGFyZEdYRFRSSXdMNHU5M3pESVRRT09iS3g0cW54a3VXQg?oc=5)
+
+---
+
+### [이경규가 겪은 공황장애, 초기진단·치료 중요](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPWWhLZXllNzBmaWczcm9BMHExMFNfeWM0cUpFd0R3SlNoVDNjdzNqS1VnQWptRG5LTG05dzkybXRfVDNkY2h2SGZxRTRlUl90Rl9sTWEwYXJqZUZrRGlkc2RDWFI0SXBMa2JDUtIBcEFVX3lxTE5qdDRaS1hDNXB1ZENZUk9ZQnVRd09rX2FMcFBIaHVDUC1STlB2YjQzaUpvUGJlMm43X1VtZjdzMUxKV2QtcmYwQUpSempYT2NtVEJ6TE54UmxVWkcxUG40TE1HWTZaai1XQ3ZMdWpJamM?oc=5)
+
+2026-12-24
+
+출처: [에이블뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPWWhLZXllNzBmaWczcm9BMHExMFNfeWM0cUpFd0R3SlNoVDNjdzNqS1VnQWptRG5LTG05dzkybXRfVDNkY2h2SGZxRTRlUl90Rl9sTWEwYXJqZUZrRGlkc2RDWFI0SXBMa2JDUtIBcEFVX3lxTE5qdDRaS1hDNXB1ZENZUk9ZQnVRd09rX2FMcFBIaHVDUC1STlB2YjQzaUpvUGJlMm43X1VtZjdzMUxKV2QtcmYwQUpSempYT2NtVEJ6TE54UmxVWkcxUG40TE1HWTZaai1XQ3ZMdWpJamM?oc=5)
 
 ---
 

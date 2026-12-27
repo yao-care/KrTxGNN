@@ -3,9 +3,9 @@ layout: default
 title: "공포증 (phobic disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 2개."
+description: "공포증 (phobic disorder) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 2개."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # 공포증 (phobic disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="공포증 (phobic disorder) 관련 뉴스는 무엇인가요?">
-<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 2개입니다.
+<strong>공포증 (phobic disorder)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
+
+### [모건 린드홀름, 무대 공포증 소녀가 ‘마셜스’의 성난 딸이 되기까지 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMitAJBVV95cUxPMW1SLVRqUnpjMnpQRGhNYW5ZR1drcHBTc1ZWYWk2dUNvY1pOdU1tcm53UWxGRE5MSzV4VVV3akNBUUZ5ZnowbXRjTGpEbWNkYXhyOExhNjh4X2Z2ZE1aOTBjVmF0YmdITkI0MGdtb0JnN2toZWh0YkFvRnQyaW5NYXdKMjEtNUNNM2VJclhlLWVMWGJxSHlyeklfSDlBWW1jRVFoQVRPeDBMT0dlRHowVE43Q3ZDWmkyLVRhRmVVVHQ0eko4ME9UU1lnSW82MTJja2lEd05qV09pLXY5YVpnMjBfM09vUnZQOEp5UzhBdzlQUExuU0lqUlpkYjhUZlRPM3VFQ21xbV9tcGJUVmNjTzVGWGNGekNJYzVfZVBZay11dFJxMlUxWEhmOVRrWkJOVUVnRA?oc=5)
+
+2026-12-25
+
+출처: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMitAJBVV95cUxPMW1SLVRqUnpjMnpQRGhNYW5ZR1drcHBTc1ZWYWk2dUNvY1pOdU1tcm53UWxGRE5MSzV4VVV3akNBUUZ5ZnowbXRjTGpEbWNkYXhyOExhNjh4X2Z2ZE1aOTBjVmF0YmdITkI0MGdtb0JnN2toZWh0YkFvRnQyaW5NYXdKMjEtNUNNM2VJclhlLWVMWGJxSHlyeklfSDlBWW1jRVFoQVRPeDBMT0dlRHowVE43Q3ZDWmkyLVRhRmVVVHQ0eko4ME9UU1lnSW82MTJja2lEd05qV09pLXY5YVpnMjBfM09vUnZQOEp5UzhBdzlQUExuU0lqUlpkYjhUZlRPM3VFQ21xbV9tcGJUVmNjTzVGWGNGekNJYzVfZVBZay11dFJxMlUxWEhmOVRrWkJOVUVnRA?oc=5)
+
+---
 
 ### [버지니아 가드너, ‘폴: 600미터’ 찍고 고소공포증 생긴 배우 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMinwJBVV95cUxNT3lhZ29BbWpqSS1EWGpya0Rvek1YX1YxTC1BamNvaGJ5QXhGWW0wVHh1bFpuUXRLZ0x2OEpJM1NCV3lWWVlqdkd3RWJBTC1DQlQydVByX19UUzNnODJndVlYSkVlMmN5dnN5aGdfRzI2SGhnbE5xWWZaU3VGQlM0UE9DcWVjZ3lxOUpON0t6TEdqSDlVdjFWX3ZkWEUwUjltcEY0SVoyU3Ywbi11Y3BIb3hGeWZyQ3dISjdqNUhtSFBxMTQwNWpZTEpocmhMVDdnOGljQUFZelhvNGdkZGQ3SDBHM0FjQnlnb19nSVBFWmJUdEwxTm50a2pEejc5dXA3XzZoQzNvNHlPZElSZ2U2NFprTVlfS3hING5TcXNVWQ?oc=5)
 

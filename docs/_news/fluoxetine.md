@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluoxetine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Fluoxetine 관련 뉴스
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [우울증 환자의 뇌, 55세 되니 실제 나이보다 '이만큼 더' 늙었다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5)
+
+---
+
+### [모건 린드홀름, 무대 공포증 소녀가 ‘마셜스’의 성난 딸이 되기까지 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMitAJBVV95cUxPMW1SLVRqUnpjMnpQRGhNYW5ZR1drcHBTc1ZWYWk2dUNvY1pOdU1tcm53UWxGRE5MSzV4VVV3akNBUUZ5ZnowbXRjTGpEbWNkYXhyOExhNjh4X2Z2ZE1aOTBjVmF0YmdITkI0MGdtb0JnN2toZWh0YkFvRnQyaW5NYXdKMjEtNUNNM2VJclhlLWVMWGJxSHlyeklfSDlBWW1jRVFoQVRPeDBMT0dlRHowVE43Q3ZDWmkyLVRhRmVVVHQ0eko4ME9UU1lnSW82MTJja2lEd05qV09pLXY5YVpnMjBfM09vUnZQOEp5UzhBdzlQUExuU0lqUlpkYjhUZlRPM3VFQ21xbV9tcGJUVmNjTzVGWGNGekNJYzVfZVBZay11dFJxMlUxWEhmOVRrWkJOVUVnRA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">공포증</span>
+
+<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
+
+출처: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMitAJBVV95cUxPMW1SLVRqUnpjMnpQRGhNYW5ZR1drcHBTc1ZWYWk2dUNvY1pOdU1tcm53UWxGRE5MSzV4VVV3akNBUUZ5ZnowbXRjTGpEbWNkYXhyOExhNjh4X2Z2ZE1aOTBjVmF0YmdITkI0MGdtb0JnN2toZWh0YkFvRnQyaW5NYXdKMjEtNUNNM2VJclhlLWVMWGJxSHlyeklfSDlBWW1jRVFoQVRPeDBMT0dlRHowVE43Q3ZDWmkyLVRhRmVVVHQ0eko4ME9UU1lnSW82MTJja2lEd05qV09pLXY5YVpnMjBfM09vUnZQOEp5UzhBdzlQUExuU0lqUlpkYjhUZlRPM3VFQ21xbV9tcGJUVmNjTzVGWGNGekNJYzVfZVBZay11dFJxMlUxWEhmOVRrWkJOVUVnRA?oc=5)
+
+---
 
 ### [우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “depression” → 기존 적응증</span>
 
 출처: [TIKR.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1k3OFRpdG5jYk5FRjhNYTg1NkVYQ0xkVTNqcDliTldMMmxHekNGWGJGX1lUTU5TbU9qZjJndng2V0pPdk11aGcyWDhhbTFGRHZnT2pqak9rNzJVNlkxWV9QLTNOUE11Z253ZVJBc3p6eWM4MFMwWWZhTU1KQVZSTFhlMDlwRmhvNDRxX3BONWthOWF1Y0VPU0Q5dkpmZWVuVUNGOGtPaWtrd0ZxSmxoRHo3QUl2LXN1QXZiRzB2ZHVNSlU?oc=5)
-
----
-
-### [‘파이널 테이블’ 안효섭, 홍화연 요리 공포증 치유 돕는다](https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYlZINXU1VUIwaEt4bVFaR3VLZFkxTVFISzRTTWVCdWduN3daMk1vWDdHYk84MUFoUUw2V2R3UWdCZlpHLVBOZXg2QWczbVNidHR4Y3NMWDlVazhLdHdITDBmWmVrdTZCZ0E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">공포증</span>
-
-<span class="news-basis">연결 근거: “공포증” → 예측 적응증 ‘phobic disorder’ (L5)</span>
-
-출처: [JTBC](https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYlZINXU1VUIwaEt4bVFaR3VLZFkxTVFISzRTTWVCdWduN3daMk1vWDdHYk84MUFoUUw2V2R3UWdCZlpHLVBOZXg2QWczbVNidHR4Y3NMWDlVazhLdHdITDBmWmVrdTZCZ0E?oc=5)
-
----
-
-### [BofA, 우울증 임상 결과에 Xenon 목표주가 80달러로 상향 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSGwtWl94WkdjY1J4bzV3YUJ2X2lKT1QxTjVycU4tcHlYZXNSS2JDSlgxU0pWcUNJVEVTeW5fSEtXZFd1UWd3YlFia2ZsTVlEZG5TTzFzenFnWjk5UGQzOE1pZTRTVnlIT2M1NG5QNnVxOUdE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSGwtWl94WkdjY1J4bzV3YUJ2X2lKT1QxTjVycU4tcHlYZXNSS2JDSlgxU0pWcUNJVEVTeW5fSEtXZFd1UWd3YlFia2ZsTVlEZG5TTzFzenFnWjk5UGQzOE1pZTRTVnlIT2M1NG5QNnVxOUdE?oc=5) · [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1NT1N2cldBQkZWNnJ1eFdkb0pRTURJcnRIRzgyM1VUOVUyR3lvTldvS2JDaU9DRzRyRkdsdWtQc05lY0JIMGxtSGp3enNwQ2l5ZGtiOTZFbXlSaXNQSDlETW5aLUg2czRMRU5Gb2JBXzlNalha?oc=5)
 
 ---
 

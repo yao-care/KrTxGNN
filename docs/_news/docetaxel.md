@@ -41,6 +41,26 @@ last_modified_at: 2026-12-27
 
 ## 관련 뉴스 (50건)
 
+### [스웨덴 우메오대 보렌 교수팀, 헬리코박터 부착 차단 백신 동물실험서 위암 예방 가능성 확인](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUF9MeDdqQXJoM0l0bTdJTGdoNHE4b1NjZFctSGlobmdTTXFrZ1dTMURINzcwdzBjVkg3TEpLRE83MmhkcnJnVDRYWUVad1RLLTNITTc2bHBWcXlEOWVRem9MVjA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUF9MeDdqQXJoM0l0bTdJTGdoNHE4b1NjZFctSGlobmdTTXFrZ1dTMURINzcwdzBjVkg3TEpLRE83MmhkcnJnVDRYWUVad1RLLTNITTc2bHBWcXlEOWVRem9MVjA?oc=5)
+
+---
+
+### [대마초 발암? IARC, 대마초 연기를 2A군으로 분류 - Hanf Magazin](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU4zV0xxU3RvdzE4ck42M3ZLT1hrNVBNZ0lZTFl5MEs0VGw5RDJHU0ppenpqVXR5MWMycWRlZ3Z5QXVzVjJhMFZndzVYbUY1Z2hWTFowNWZLdWNHTEMwQ1ZFZUkzZmN0NkdJSkU5dkY1UkdzR1FDNHdYMUJCS3k2RTBSdEFVektJTEdTaWx0a0RNRTlrY25lZzNiQ0VvS2o2OGVTYW9PQ3g5UGt3dWJiQnJpUHpXZGJYNlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
+
+출처: [Hanf Magazin](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU4zV0xxU3RvdzE4ck42M3ZLT1hrNVBNZ0lZTFl5MEs0VGw5RDJHU0ppenpqVXR5MWMycWRlZ3Z5QXVzVjJhMFZndzVYbUY1Z2hWTFowNWZLdWNHTEMwQ1ZFZUkzZmN0NkdJSkU5dkY1UkdzR1FDNHdYMUJCS3k2RTBSdEFVektJTEdTaWx0a0RNRTlrY25lZzNiQ0VvS2o2OGVTYW9PQ3g5UGt3dWJiQnJpUHpXZGJYNlE?oc=5)
+
+---
+
 ### [남성 암 발생률 3.2% 감소, 여성은 7.2% 증가... 이유는](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2NHdkFWRWxraUIzbC1LQ3NLRFZRYnZVa3ZPWXlRZEJLeGdtRzRMYk11eGpsdFlnR05wZVpXdzdSUmZuTXVFNmZIMEJjclFrMTJvTmJYeDh5dEpwQlIzRVJaZ05aaDJVOGppMl9TZ2lLZ1U0Ti1KLUNBd3BHdEhiVE1majBWVEd0Z3UyeTlMdw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">암</span>
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
 
 출처: [AI타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTFB3TmtZMGU5S1N6aG02ald0UnBWT3dXWUNxV2U2VDlyUXhXNkpzenpqcWxzblc0Z19hWVlrNlR4WWNwRE0wamdyV3pVOHF3VDYycGhQQmVsdnR1WDNLczR3dGpJVXhmY1paVXc?oc=5)
-
----
-
-### [담배도 피우지 않고 술도 마시지 않는 한 젊은 남성이 식도에서 초기 단계의 암 병변 5개를 동시에 발견했다.](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVlRlc0FGRUlxeGc4cThrMVJlYzRoSmdXRVN6Zk84YVl1S1Y3T3BfMlRWT2Z0M3hJS0trY2NEaEViQXQ3dUgxVUlDbndsWWVkOHd3YnFuaFF5QUFvdzRpRjZEb3VuVjRxdHV6TXE4b1Z3Qk9TdEo3eGhaQlZ3MzlzQWJlTEtzcHhQRndvNDNEMXU2UDZHenFIdjRHUkt2TTFOdG0wWGZuQlNGcW5VUU1EdjhjRU9SOWFPUkZBOWpHTmNlbW9K?oc=5)
-
-2026-12-23 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVlRlc0FGRUlxeGc4cThrMVJlYzRoSmdXRVN6Zk84YVl1S1Y3T3BfMlRWT2Z0M3hJS0trY2NEaEViQXQ3dUgxVUlDbndsWWVkOHd3YnFuaFF5QUFvdzRpRjZEb3VuVjRxdHV6TXE4b1Z3Qk9TdEo3eGhaQlZ3MzlzQWJlTEtzcHhQRndvNDNEMXU2UDZHenFIdjRHUkt2TTFOdG0wWGZuQlNGcW5VUU1EdjhjRU9SOWFPUkZBOWpHTmNlbW9K?oc=5)
-
----
-
-### [흑색종 넘어 방광암까지…모더나 mRNA 암백신 美 허가 심사](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5maDhPY2t2YmRmM2hZSGpMVFBkYTNIbzVvRzhxWHpnaTF3R29xTmNrR2xMZ08za0xlN1JNUVFXVjZsd2JWOFZ0LXJCZ2ZXekR4UVRGeHd3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span> <span class="news-indication-tag">방광암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L2)</span>
-
-출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5maDhPY2t2YmRmM2hZSGpMVFBkYTNIbzVvRzhxWHpnaTF3R29xTmNrR2xMZ08za0xlN1JNUVFXVjZsd2JWOFZ0LXJCZ2ZXekR4UVRGeHd3?oc=5)
 
 ---
 
