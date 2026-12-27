@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Reslizumab 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/reslizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Reslizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Reslizumab 관련 뉴스는 무엇인가요?">
-<strong>Reslizumab</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Reslizumab</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/reslizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (24건)
 
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 
@@ -83,6 +83,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “면역성 혈소판감소증” → 예측 적응증 ‘면역 파괴에 의한 혈소판감소증 (thrombocytopenia due to immune destruction)’ (L5)</span>
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZm5HQ0RwbXVBUWNBRXJmRXlHRDM5NkFVUVJPWVJrcGs0cGZ0SEF5aTNzc193U0VPV3l4YTU3dGZTa0pTSFFlQ002WUpHQUZYZFF5OW85LVdmeC1PTFU3eFczd3hCNmFVQ0RtZjY1V0Y?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
 
 ---
 

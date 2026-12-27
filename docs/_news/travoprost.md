@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Travoprost 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Travoprost 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Travoprost 관련 뉴스는 무엇인가요?">
-<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (20건)
+
+### [뇌혈관 질환 및 뇌졸중의 진단과 치료에 관한 과학 워크숍 "꽃 피는 돌의 나라".](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZMNVlyd1FuYW4zZmM3aFE3M1UzUkl1TkN2c3NpZHhWbm85eWhsTGViYWFkRWhkT3VNbFFHSWZzU1NfLTB3TmRDSkVsamUzNXIxeTlkSl9qT0E5eHYxb1RMaFZqeGl0TExfUTllXzktMjA1ZS1LZ3RUZTJEUExEQ1FyTTBnV2dma2FCc1Bldnd0YnIycmNzVmVqRVlGd3lEMnRHWFpjSTRCRGFZRFFBZlBR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈관 질환</span>
+
+<span class="news-basis">연결 근거: “혈관 질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZMNVlyd1FuYW4zZmM3aFE3M1UzUkl1TkN2c3NpZHhWbm85eWhsTGViYWFkRWhkT3VNbFFHSWZzU1NfLTB3TmRDSkVsamUzNXIxeTlkSl9qT0E5eHYxb1RMaFZqeGl0TExfUTllXzktMjA1ZS1LZ3RUZTJEUExEQ1FyTTBnV2dma2FCc1Bldnd0YnIycmNzVmVqRVlGd3lEMnRHWFpjSTRCRGFZRFFBZlBR?oc=5)
+
+---
 
 ### [망막으로 혈관질환 예측 가능성 살핀 양지명 교수, 학술상](https://news.google.com/rss/articles/CBMibkFVX3lxTFBTS0hEbXI5aGJOZm9IWnNGSzRiTHAycUQxZXhxSTFGdngzdV9YRWpDQjROdEt3c2JIaXZLR3g5NEMyNFZqcmJUd2FzOEhFS2pSaUw5OERmV0R4a1p1UG5qNEdBWF9Tc3QtZXNqam1B?oc=5)
 

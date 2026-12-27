@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tolperisone 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/tolperisone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Tolperisone 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [40세 미만 고위험군, 스타틴 일찍 시작했더니 5년 심혈관 사건 줄었다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HR3lGWFNOcHNkUG1taDRBRFJRbkJCRk1YV3lyQlRVTlVjLVVwRHc2N0RiX3JtOFV6OXlRMzhPeFZ4V1VlMjJPT2E4TFpSdGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HR3lGWFNOcHNkUG1taDRBRFJRbkJCRk1YV3lyQlRVTlVjLVVwRHc2N0RiX3JtOFV6OXlRMzhPeFZ4V1VlMjJPT2E4TFpSdGc?oc=5)
+
+---
 
 ### [유방암 생존자 심장병 예측 8.3%, 실제는 16.4%… 1만 2,000명 분석](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SU1pwNHlVbzAtMVlsNG5ONHl6Q0I2eVBzWVYyN0ZWSEViQ3ZmSHQ4TlhoenpFelJJS2dOdGlleTRReXBWRVlJYWVOYUd5Nms?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
-
----
-
-### [독감 걸리면 심근경색 위험 6배…심혈관질환도 주의해야](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
-
-2026-12-05 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
 
 ---
 

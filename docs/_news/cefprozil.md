@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cefprozil 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # Cefprozil 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Cefprozil 관련 뉴스는 무엇인가요?">
-<strong>Cefprozil</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Cefprozil</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (5건)
+
+### ["인후염 아니였어?"…AI, 타액으로 두경부암 진단[빠정예진]](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iWHRfaVpsTjRFQ2NUTWFoZVB2M1BTTWNFZGo0MlQ1LTRkazB1NENWU3h1MUFSUjI0amJjSmpKUXhrT3hfXy1yckJfS0FzRVFXaTNNRUlyV2tBbkRwRlhoWdIBeEFVX3lxTE5SLUdsclhVUDE4TnJycnowX1IyNmwwclFhR1dybkFTLVFPUGVmVDQ1SnVjUGpYRk9ldkVCZy0xb1JtNGc1dlRETUUxd0dTWlptUUxoTkc2T1cyeXB5cXlrZkpsWHlMSjdyUlZuUTRRYS0zZi1rTFRiUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">인후염</span> <span class="news-indication-tag">두경부암</span>
+
+<span class="news-basis">연결 근거: “인후염” → 기존 적응증</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iWHRfaVpsTjRFQ2NUTWFoZVB2M1BTTWNFZGo0MlQ1LTRkazB1NENWU3h1MUFSUjI0amJjSmpKUXhrT3hfXy1yckJfS0FzRVFXaTNNRUlyV2tBbkRwRlhoWdIBeEFVX3lxTE5SLUdsclhVUDE4TnJycnowX1IyNmwwclFhR1dybkFTLVFPUGVmVDQ1SnVjUGpYRk9ldkVCZy0xb1JtNGc1dlRETUUxd0dTWlptUUxoTkc2T1cyeXB5cXlrZkpsWHlMSjdyUlZuUTRRYS0zZi1rTFRiUQ?oc=5)
+
+---
 
 ### [사람 소변에서 드러난 대장균의 치명적 약점…요로감염 새 치료법 개발 실마리](https://news.google.com/rss/articles/CBMibEFVX3lxTE9sd0gxeVpmN0Y3Mm9CX1JxTjdXV2o2aDliUnNXanJDVF9ZVlBUYVA5WURyLTZIMTIyQXBoOTlRMWtCSWtSOF9qa0t0TDdkTHd3SlBKbVF2bUg4TkFjajhnRkdyWEtCR00ybENSLQ?oc=5)
 

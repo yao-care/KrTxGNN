@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risperidone 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Risperidone 관련 뉴스
@@ -178,6 +178,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [하루 한 알 먹는 'AR1001'…"치매 치료의 첫 선택 될 것"](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNFhfUXNvdmRNcjJ0eC1ncWVvSjZsdlMtQXUtSy1WbU5Wek5aSXlwV2pjSnB2VjZ5NU5meDdpY3NPWnhKdU9UUmJYMnBNeUszcGtEU2pqNlloNERvbXJ3SVd0UkhOV1ctYmtN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNFhfUXNvdmRNcjJ0eC1ncWVvSjZsdlMtQXUtSy1WbU5Wek5aSXlwV2pjSnB2VjZ5NU5meDdpY3NPWnhKdU9UUmJYMnBNeUszcGtEU2pqNlloNERvbXJ3SVd0UkhOV1ctYmtN?oc=5)
+
+---
+
 ### [[건강포커스] "혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYjE3Rl9XN1ZBRmE3UTJqSUxkZWhyVzNtOEFxUEQ1bTJjTERHSWJpdUNVdFhXNFBybzVFM01WU3pnRTlrVWlSRUN3dzlNYkhKdU9JM1VGWWlzaW_SAWBBVV95cUxNRUpyTFRRLTM0bWpfN0lwR3VGd1R1bm9ydTI5b0NlbmJ2TWNnSGFDNkRYVGxoT2R6cFptNktaU0ZBcnI1Z2xsd29HUXRKZERvb0hPSVBsYk9XY2ptaWt1bGo?oc=5)
 
 2026-12-23 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">파킨슨병</span>
@@ -195,6 +205,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE1zbkRPOHh4cTBka0pWNjhvSGlrbzk0UnM2dm9Jc2Y0VUthVzZEQk9RZU9TRUhkT0RPaURkSmJWVGRyR3gyQ3BQd290T1pDVWZ1bHVoWGdhdmR4RkdSdGxDVnRMR2JQUzVJeGI3SDU0ZDNhZw?oc=5)
+
+---
+
+### [[유명인의 치매] ⑲ “같은 이야기를 또 하더라도 웃어 주세요”…찰턴 헤스턴의 용기 있는 고백](https://news.google.com/rss/articles/CBMickFVX3lxTE5NWVV0RFNsc0d1VjhBdzdvVy10akw1VTVXaXl1WWEyZnlMbWhjczk4dFR3bVgxZm8xRTBldTdLRnI3QmpPaC1Xd2Q4ZnJpREI1WWhLcUIzeUtXRmt5aEtfQVFhdm5SUDlFNEVNT3FNQjhhQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5NWVV0RFNsc0d1VjhBdzdvVy10akw1VTVXaXl1WWEyZnlMbWhjczk4dFR3bVgxZm8xRTBldTdLRnI3QmpPaC1Xd2Q4ZnJpREI1WWhLcUIzeUtXRmt5aEtfQVFhdm5SUDlFNEVNT3FNQjhhQQ?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [아던트뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2o3R1lsbkREYW9qRFg0S3lxUDdKSEpZeFBYNWZGZ1EyX2lyclM4R1N4WWZRWUxCS1labl9ObWNPdDdEdkZ2WDlOOEI0YW5TX1Rwcl80aUpXZkVKNFdQXzNxQjBkY3RLVUJ4dFAtMNIBc0FVX3lxTE15TmU5aDRVTmNuNnBGYTlwRGpId2ZTcjF5b2x3SkVqVFBQVWpwQ09GeXdsSDdFbzhzc3B3MDJJbVJUdmVQeDY2YldkSEVxdzNTNXdJd0RZOGFNSEpySlk1eVFSejZucXFQOUdER3hVMW00V28?oc=5)
-
----
-
-### [하루 4분 30초 격렬히 움직였더니… 치매·심혈관 위험 낮추는 고강도 일상 활동](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EM1M3bWtPLVhBdzMwQkJ3T0NJRGdQV1FBMU5DRUNCb2MwSEp2SURqWGRVV0ljcy1ld1FuUF9kdkl1WW9wYU9VSTB2TVVyc2s?oc=5)
-
-2026-12-19 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EM1M3bWtPLVhBdzMwQkJ3T0NJRGdQV1FBMU5DRUNCb2MwSEp2SURqWGRVV0ljcy1ld1FuUF9kdkl1WW9wYU9VSTB2TVVyc2s?oc=5)
-
----
-
-### [뇌영양제 처방 세계 1등?…‘기억력 좋아지는 약은 없다’ [닥터한방] - KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02cHpseVRoMXFkbzkzVnVkcUtOU21aejdDUFBCR3h1TnZRX0s1a1RManRfZ0EtUWh6TFpab09mMEZUSENVOFhVc2JpcHV0S21ramRPcDdGWGNteUU?oc=5)
-
-2026-12-19 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [KBS 뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02cHpseVRoMXFkbzkzVnVkcUtOU21aejdDUFBCR3h1TnZRX0s1a1RManRfZ0EtUWh6TFpab09mMEZUSENVOFhVc2JpcHV0S21ramRPcDdGWGNteUU?oc=5)
 
 ---
 

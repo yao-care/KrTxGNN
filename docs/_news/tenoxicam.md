@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tenoxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Tenoxicam 관련 뉴스
@@ -122,6 +122,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [류마티스관절염 산정특례, 류마티스 전문의 진단 의무화해야](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+---
+
 ### [광동제약, 퇴행성 관절염 증상 완화 돕는 ‘콘드로파워1200경구용겔’ 출시](https://news.google.com/rss/articles/CBMingFBVV95cUxOakFOZ1JLejQzMGpKZmh1dHNlNkZqT3dpcGFkbVIxX19tUHZHSEZ3aFpfUVBtaHctcjJIMURMZXVqNnU2WWYxNVlfZVR2QlRsdk5oRmx6N2NNSjFjbUV5VlJYSU5FTzZtWEU1cTY3eUtObXIwSWJzaGFXSnNpRFJhS1BkQ19LdDZLOGg5OGN0Mmt2ZVZMYUZtR0lvZU1PQQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">퇴행성 관절염</span>
@@ -169,6 +179,36 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “탈모증” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INlNxTUFSUWpfaHJacWttNDNudW9DZzluak5yRlVfc29rQ1p3eTJaWkNKM1R0anVfN0tEUTVER21KLVpRdmNzWWNhdGI4QWZLVDAwaXFibjF1U2JKUXFTbWR1WQ?oc=5)
+
+---
+
+### [﻿대한류마티스학회, 국회 정책토론회 개최 '류마티스관절염 치료 전문성 강화 및 산정특례 제도 개선 촉구'…'﻿류마티스관절염, 전신 침범하는 복합 자가면역질환' 류마티스내과 전문의 직접 진단 및 혈청음성 산정특례 확대돼야](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
+### [류마티스학회, 혈청음성 류마티스관절염 산정특례 확대 제안](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+---
+
+### [대한류마티스학회, 류마티스관절염 치료 전문성 강화·산정특례 개선 촉구](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQ09nVUMxalpScXJZQ3JqeHhBd0VLNUg2ejMxdS1tcTgzMkxPcmZEQXI3MG5idkpYd2I0b0hyZGdYWVBWdnJkV3VqNTRIN2lzclVRMDhZVGxvaURhV25lTldRZTBodjFDVWxzVW9n?oc=5)
-
----
-
-### [이윤석, '갓경규' 출연해 탈모 고백…영상 조회수 117만 회 돌파](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TN294ZHozdk0tTGFUWFAzZW9QdnlfaXZKa0w2a2FfenBuX09zZ3c0MjVYQkhwa3E0a2RKU095Mjh0WEVZWVRfX2F6cjI2aFpKeFF4X2tJWmNxTTRRUjV6QUpnN2VqVTI0ZzV4Qm9SRkRMSDQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [스페셜타임스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TN294ZHozdk0tTGFUWFAzZW9QdnlfaXZKa0w2a2FfenBuX09zZ3c0MjVYQkhwa3E0a2RKU095Mjh0WEVZWVRfX2F6cjI2aFpKeFF4X2tJWmNxTTRRUjV6QUpnN2VqVTI0ZzV4Qm9SRkRMSDQ?oc=5)
-
----
-
-### [탈모 고민 코미디언 이윤석, 가발 착용 경험 털어놔](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVHhnSS1NMUVmampNb1owSE5kNzVzRDMxVE5acFIzZjhDY2RFTU8zelZ6emlsWmE2dlRCODNyalhqVUJ5bFJyNlpzdmpRckxvbFJPYWVnc1V6d2pQ0gFcQVVfeXFMTmZUeGdJLU0xRWZqak1vWjBITmQ3NXNEMzFUTlpwUjNmOENjZEVNTzN6Vnp6aWxaYTZ2VEI4M3JqWGpVQnlsUnI2WnN2alFyTG9sUk9hZWdzVXp3alA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [기독일보](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVHhnSS1NMUVmampNb1owSE5kNzVzRDMxVE5acFIzZjhDY2RFTU8zelZ6emlsWmE2dlRCODNyalhqVUJ5bFJyNlpzdmpRckxvbFJPYWVnc1V6d2pQ0gFcQVVfeXFMTmZUeGdJLU0xRWZqak1vWjBITmQ3NXNEMzFUTlpwUjNmOENjZEVNTzN6Vnp6aWxaYTZ2VEI4M3JqWGpVQnlsUnI2WnN2alFyTG9sUk9hZWdzVXp3alA?oc=5)
-
----
-
-### [탈모! 속보여 속상한 당신, 모근 심폐소생 골든타임 잡아라](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UdIBX0FVX3lxTE9SaFJHam5FWEVkeC1ST0ZSQXFuQk1JSGlyN1RxbWNmMm1GU1RFQ3NjVGtzSGRJYl9NcG9CY1NIaFUtY2ttWWpfOHJSU3dxMHVtcDYteFpveGs5SmlDQXVr?oc=5)
-
-2026-12-12 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UdIBX0FVX3lxTE9SaFJHam5FWEVkeC1ST0ZSQXFuQk1JSGlyN1RxbWNmMm1GU1RFQ3NjVGtzSGRJYl9NcG9CY1NIaFUtY2ttWWpfOHJSU3dxMHVtcDYteFpveGs5SmlDQXVr?oc=5)
-
----
-
-### [탈모! 속보여 속상한 당신, 모근 심폐소생 골든타임 잡아라](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UQ?oc=5)
 
 ---
 

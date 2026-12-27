@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Doxofylline 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [40세 미만 고위험군, 스타틴 일찍 시작했더니 5년 심혈관 사건 줄었다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HR3lGWFNOcHNkUG1taDRBRFJRbkJCRk1YV3lyQlRVTlVjLVVwRHc2N0RiX3JtOFV6OXlRMzhPeFZ4V1VlMjJPT2E4TFpSdGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HR3lGWFNOcHNkUG1taDRBRFJRbkJCRk1YV3lyQlRVTlVjLVVwRHc2N0RiX3JtOFV6OXlRMzhPeFZ4V1VlMjJPT2E4TFpSdGc?oc=5)
+
+---
 
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 
@@ -261,6 +271,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE1VS1g4bk1JV3JjSl9hWE0wcmp1ZGtoUzJUenVUX3JZN1B4WXhpVzRPVUtzMTMwMnlNMy11QTVneU0tNnFOZTgyVmFCVlQzWjBwVGRfa0ZiWklVNXh6VlBIM2IzMjZkaE90UWJKMkI4VmloR1Z2Q0tQYw?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
 
 출처: [경기도정신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIZlBSUFFmZ082Y3ZlR0hUckgwNG5IeUNYT3pjWjI4UE5aV1BJaEJyZkNDYzNyRzVGUE91bEpxQmRQZ0hkNmxlVVJ0YnZIVkhfdzlsTzFEclVicUFDTzltSU5acjdMTXEw?oc=5)
-
----
-
-### [경기, 닭 전염성기관지염 맞춤형 방역체계 구축](https://news.google.com/rss/articles/CBMia0FVX3lxTE5GejBGMldlWDhES2lEWC1QTnZlWTlQQTllYndTOHdvTHExTE1fdVFBTG52SGFUblBDS1dUMzlUR3gzQ0NoY2J3MlNZSHNPMWNlaUJBOUk2M2ptZS1QMURXT1UtcGgtR1p2aXAw0gFvQVVfeXFMTlZGMG51MlJpQ0RhRFhkTWtFZW15T0oxYVNheXFZSmRqVnU3YTBlcnFIcjNSXzZLS2E3M3RTYlI4RGVLQWs1TW5RbC1BZE5PRzA1LUJDT0NvM0VOMTR1dDgzYjl4OFpacWJqcmFZLVRV?oc=5)
-
-2026-12-15 <span class="news-indication-tag">기관지염</span>
-
-<span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
-
-출처: [서울일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5GejBGMldlWDhES2lEWC1QTnZlWTlQQTllYndTOHdvTHExTE1fdVFBTG52SGFUblBDS1dUMzlUR3gzQ0NoY2J3MlNZSHNPMWNlaUJBOUk2M2ptZS1QMURXT1UtcGgtR1p2aXAw0gFvQVVfeXFMTlZGMG51MlJpQ0RhRFhkTWtFZW15T0oxYVNheXFZSmRqVnU3YTBlcnFIcjNSXzZLS2E3M3RTYlI4RGVLQWs1TW5RbC1BZE5PRzA1LUJDT0NvM0VOMTR1dDgzYjl4OFpacWJqcmFZLVRV?oc=5) · [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4WHV5bXpmNWljbnM2dnZXWnpucGE2MUdoWG1VWEtuOVVTbmhqLWkwbUtCcWRHS0hVOTNqX00wdTNoM1EwRzhsaExHSkg4dm5xR2doNjlja2pJRVNO?oc=5) · [데일리안](https://news.google.com/rss/articles/CBMijgJBVV95cUxQMktPcUdkVENkUUx2aFYyMTlwRVFiWnlVUDFqRXQ5eDZWdW9laF9qajZoaDBpSXgxUDBiYnBKRjFSNGZ6VGQweml2NE5aWlU5aTZuOUZaRzJ0cmQ4dUJnOWl2N19TdzNjUkF6MXdkQ2lDb19NUGtvYlNCczh0WDhzMGZKdGxWVS1Bd21OR0pkVEpDZkI0dF8yV3I5U1FPeEVvYW4wOFFuQ3FLZFpDeWxXeG1BcjFlUnRRSGtkMENQaWdlbHJHY3ZEaWl0R1NtVkx6Y1lPXzNqa2JidXg3cVRSejJJVDdTOVhXemtOZFJJdnJXOEVZUk50WXc0cWU3ZGJJTldoUFdSUVVRX1ZDekE?oc=5) · [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wT0RIaFRFcmVRODdzdDNiLXFvUzk3QXZoems0cnNEbFR1Z1BOZ2h4cWNuZXRWNjRBZjFBWmV2NE5oQ2xwQTFBX1p6c0ppSVViZ1FUY3ZR?oc=5)
-
----
-
-### [“치매 부를라”… 의사가 ‘최악의 조리법’이라 꼽은 달걀 요리](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y284aTV2aDZUeThvWHRtc2M2Q2ZhWU1kbU5xWXlTYzJvQzNrNkkzLU9tRGliZ3J1RnZDTHZ3REFEZl9PTm5YR2RPYXJ2ZFpBTlVBUEc3cXN5UHJnOFFiSnFEN3R4Q3VnYmo1UHYzb2o4a3pyem85UUpzVG5pMWc?oc=5)
 
 ---
 

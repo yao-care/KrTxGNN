@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Naproxen 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/naproxen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Naproxen 관련 뉴스
@@ -58,6 +58,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [류마티스관절염 산정특례, 류마티스 전문의 진단 의무화해야](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+---
+
 ### [광동제약, 퇴행성 관절염 증상 완화 돕는 ‘콘드로파워1200경구용겔’ 출시](https://news.google.com/rss/articles/CBMingFBVV95cUxOakFOZ1JLejQzMGpKZmh1dHNlNkZqT3dpcGFkbVIxX19tUHZHSEZ3aFpfUVBtaHctcjJIMURMZXVqNnU2WWYxNVlfZVR2QlRsdk5oRmx6N2NNSjFjbUV5VlJYSU5FTzZtWEU1cTY3eUtObXIwSWJzaGFXSnNpRFJhS1BkQ19LdDZLOGg5OGN0Mmt2ZVZMYUZtR0lvZU1PQQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">퇴행성 관절염</span>
@@ -95,6 +105,36 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
 
 출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTE96UjJYSlNsMVp0Z0FMWWhyWHF1ZWxFaEtJX2hsMEZHcmpOSEE1UXN0UlBJaUZrdV9iVGpyc2cwcVNPS0tRTWotVTFOOUNWMF9fX2ZhdnF5RjFtM3dTZVh5Q1RiUWppeUh6c3ktMnhpU3JvcWtqYUdSMQ?oc=5)
+
+---
+
+### [﻿대한류마티스학회, 국회 정책토론회 개최 '류마티스관절염 치료 전문성 강화 및 산정특례 제도 개선 촉구'…'﻿류마티스관절염, 전신 침범하는 복합 자가면역질환' 류마티스내과 전문의 직접 진단 및 혈청음성 산정특례 확대돼야](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
+### [류마티스학회, 혈청음성 류마티스관절염 산정특례 확대 제안](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+---
+
+### [대한류마티스학회, 류마티스관절염 치료 전문성 강화·산정특례 개선 촉구](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
-
----
-
-### [무릎 통증에 계단 오르내리기 힘들다면… 골관절염 신호일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">골관절염</span>
-
-<span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
-
----
-
-### [[정형외과 수술 바로알기]무릎이 보내는 신호 ‘퇴행성 관절염’ 초기 확인 핵심](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
-2026-12-08 <span class="news-indication-tag">퇴행성 관절염</span>
-
-<span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
----
-
-### [“어깨 아프면 혈당 재보세요”…오십견과 ‘이 병’ 의외의 연결고리 나왔다 [헬스픽]](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ncHN4RFZQbUVwcmF5M1lPNjFrYkJVa1c2MXRodFN0MFZxZFJVdHJpUWp2ay15T3FweGgwdjJwd19OZUlyVWwycmZDaFR2WHE1TXRqT0JRTE03M0lIMTl3UlU4ME9jVVdZUkxlTl9JOVJZVmdvNEJYSGNGdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">건염</span>
-
-<span class="news-basis">연결 근거: “건염” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ncHN4RFZQbUVwcmF5M1lPNjFrYkJVa1c2MXRodFN0MFZxZFJVdHJpUWp2ay15T3FweGgwdjJwd19OZUlyVWwycmZDaFR2WHE1TXRqT0JRTE03M0lIMTl3UlU4ME9jVVdZUkxlTl9JOVJZVmdvNEJYSGNGdw?oc=5)
-
----
-
-### [“당뇨병 있는데, 오십견 조심해야겠네”… 유전적 특성 확인](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
-
-2026-12-05 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">건염</span>
-
-<span class="news-basis">연결 근거: “건염” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV0E5R3lCb213MVdXTW4xWmR6NzFmOGMxNWw1RzhvaEJIbFhvTjBKZHpfQ25BNFN3M3NER3Y2aFdUSGpMM0tvczJOSGo1SDVsb1NWaGdBYVJ2MEZNdWRqdzFETDJQSUhaRTMtRHJXdUxILVhnLXNfeHRFNEhROGs?oc=5)
 
 ---
 

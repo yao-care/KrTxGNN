@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Dexrazoxane 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
+
+---
 
 ### [포항 A병원 내시경 50대, 장 천공·복막염 재입원 등 고통 호소](https://news.google.com/rss/articles/CBMiUkFVX3lxTE03MVROcXRLeU93cVBnM3NGOFdCeWh0NVRMamhPaHhGUW9IcXoxN016NS1adE9veWhwclNyVVdXakdKdERzTWpMNml0MXU2WWV2Umc?oc=5)
 

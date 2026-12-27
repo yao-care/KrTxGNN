@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Captopril 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/captopril/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Captopril 관련 뉴스
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMiakFVX3lxTE45dFVqTDk5TUlnc01SYzRWZXpPWnhtbWVaSkpWc1pRYkY3RVdnc3I0R2syZTdUS0NrdXdid01ibDBQN2NEOVBwYXZNZkU5enJ0WnNCei1jeEV2U1o3VlhlOWhFV2dzS2dacHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE45dFVqTDk5TUlnc01SYzRWZXpPWnhtbWVaSkpWc1pRYkY3RVdnc3I0R2syZTdUS0NrdXdid01ibDBQN2NEOVBwYXZNZkU5enJ0WnNCei1jeEV2U1o3VlhlOWhFV2dzS2dacHc?oc=5)
+
+---
 
 ### [흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
 
@@ -74,6 +84,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9zU1BZOHdhei1hVG9odnV0WjFXQXZPQUdDODJxMF9qV1pmSXhzUzNGZ1NaZkxyREZxbHJfb21DdVpBbDJWcTZVZng0anJpek9JMXBYeDNBRnVXRnpzOTI3U2YxYy1GOWozWVE?oc=5)
+
+---
+
+### [4,746명 6년 임상… 지중해식에 운동·절식 더하자 당뇨 31% 낮아졌다](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhclhuQkZCNDdjMjI3NjJlbUpxNlR6eGZLTUZud2FQRFNTcTcxcngzREtWbTlpckRLejllTlFyTEtodVQxWEN2STg2NFV4U0E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhclhuQkZCNDdjMjI3NjJlbUpxNlR6eGZLTUZud2FQRFNTcTcxcngzREtWbTlpckRLejllTlFyTEtodVQxWEN2STg2NFV4U0E?oc=5)
 
 ---
 
@@ -194,6 +214,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
+
+---
+
+### [겨울철 발 시리다고 온열기구 썼다가…당뇨발, 작은 상처도 주의](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IckNlTVdvVW9hQmxOdHFKd0kwcUo2eVlrbVMxaF9uZHVWVFR1dW80OVdGc3h6VWxmYjZSVk95NE9BREUtVGZvdWV2anhuRDRBZm1rNnhpZjBQakZwNWNCR2l5SQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [쿠키메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IckNlTVdvVW9hQmxOdHFKd0kwcUo2eVlrbVMxaF9uZHVWVFR1dW80OVdGc3h6VWxmYjZSVk95NE9BREUtVGZvdWV2anhuRDRBZm1rNnhpZjBQakZwNWNCR2l5SQ?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
-
----
-
-### [변기에서 힘줬을 뿐인데…1시간 내 ‘뇌내출혈’ 위험 37.6배](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOR1Jtd2Y5RDB0VXd0YmZhWkFBbEJZaUs0ZC1mRTE4SlNqYUdieVItbndhNHhUbnVRa05kSDIzVjcxRjZxeWdOMmhiS2x3bmdYWFdkamk1MmM?oc=5)
-
-2026-12-20 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">뇌내출혈</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOR1Jtd2Y5RDB0VXd0YmZhWkFBbEJZaUs0ZC1mRTE4SlNqYUdieVItbndhNHhUbnVRa05kSDIzVjcxRjZxeWdOMmhiS2x3bmdYWFdkamk1MmM?oc=5)
-
----
-
-### [식후 바로 앉아 있으면 혈당이 더 오른다, 10분 걷기의 힘](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NakE5M1dTVmxVQXRVZ1d6WXUza1k4ODJqX19GbFNwMnh5TU5CM2dxa3VGNy1ndUVGXzM5UWhPZFNXWXU2RUJDOGlmRWZsVmRRNC1sN2c3YzdENTV5LTJkU05uUktrckE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">골다공증</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NakE5M1dTVmxVQXRVZ1d6WXUza1k4ODJqX19GbFNwMnh5TU5CM2dxa3VGNy1ndUVGXzM5UWhPZFNXWXU2RUJDOGlmRWZsVmRRNC1sN2c3YzdENTV5LTJkU05uUktrckE?oc=5)
-
----
-
-### [“혈당 높을 때 생기는 증상”… 1년에 세 번 이상 ‘질염’ 겪으면 의심](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMVRYVU42WFJRV3BrcG9VWmp1cERKb0lBS19Udmc5M1NKazQ0VlFaa1Bnb0lrSEE1bUZPcVF4dk1SN1VaTzU2dTNiRllTWWx1bXMtZ1EtZkxtMmF2X0FpTkJlUzZpLXNBMTByZ09kYjR0dHFWY0hGNkpuVk5oTk0?oc=5)
-
-2026-12-20 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMVRYVU42WFJRV3BrcG9VWmp1cERKb0lBS19Udmc5M1NKazQ0VlFaa1Bnb0lrSEE1bUZPcVF4dk1SN1VaTzU2dTNiRllTWWx1bXMtZ1EtZkxtMmF2X0FpTkJlUzZpLXNBMTByZ09kYjR0dHFWY0hGNkpuVk5oTk0?oc=5)
 
 ---
 

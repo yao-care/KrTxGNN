@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Digoxin 관련 뉴스
@@ -165,6 +165,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “심장판막질환” → 기존 적응증</span>
 
 출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNamtiOXp2Qk5KNFFVY1F4ZVJmbGdKb05JdldmM3RNZ25wUFNRRmxIb25oZnRhQXZ4NHlKN21IdnZjWVJtXzJrOU54TzFhZHBLUWpvdkpoX1JKSGZVeWdPN3N0U0Fxb09Hc0lkVlVGV1lhUzNUTE9pWDhydGlibkpPNg?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVm44NGdpeC1CVzVEeDlvcXFhckxOWTEwblhGazliQlNndDJjeHBxaXBFVzlya2xMRlZuZTNMY0QzeFRQdE91NDJFTldNTTdBNHM4ZlNkQTVHcWlxVWpQMEJFLUpIZk5GRWw2NQ?oc=5)
-
----
-
-### [가슴 조이고 숨까지 차다면... 협심증과 심근경색 구별법](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CdG41VEsxZUFnUlNsZGdTVUdSSE81dC1seldiS1J6YkpNclhEQnFReTZFNDRCb3NVUkRnMll2QXh1X21Ca1hieURleEd4bGozN2FmSHZ1RWE1VGRmUGE0RjFWdWVXTi1z?oc=5)
-
-2026-12-16 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CdG41VEsxZUFnUlNsZGdTVUdSSE81dC1seldiS1J6YkpNclhEQnFReTZFNDRCb3NVUkRnMll2QXh1X21Ca1hieURleEd4bGozN2FmSHZ1RWE1VGRmUGE0RjFWdWVXTi1z?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Molsidomine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/molsidomine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Molsidomine 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [뇌혈관 질환 및 뇌졸중의 진단과 치료에 관한 과학 워크숍 "꽃 피는 돌의 나라".](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZMNVlyd1FuYW4zZmM3aFE3M1UzUkl1TkN2c3NpZHhWbm85eWhsTGViYWFkRWhkT3VNbFFHSWZzU1NfLTB3TmRDSkVsamUzNXIxeTlkSl9qT0E5eHYxb1RMaFZqeGl0TExfUTllXzktMjA1ZS1LZ3RUZTJEUExEQ1FyTTBnV2dma2FCc1Bldnd0YnIycmNzVmVqRVlGd3lEMnRHWFpjSTRCRGFZRFFBZlBR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈관 질환</span>
+
+<span class="news-basis">연결 근거: “혈관 질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZMNVlyd1FuYW4zZmM3aFE3M1UzUkl1TkN2c3NpZHhWbm85eWhsTGViYWFkRWhkT3VNbFFHSWZzU1NfLTB3TmRDSkVsamUzNXIxeTlkSl9qT0E5eHYxb1RMaFZqeGl0TExfUTllXzktMjA1ZS1LZ3RUZTJEUExEQ1FyTTBnV2dma2FCc1Bldnd0YnIycmNzVmVqRVlGd3lEMnRHWFpjSTRCRGFZRFFBZlBR?oc=5)
+
+---
 
 ### [스트레스, 영양불균형이 여성탈모의 원인? 예방은 ‘비비스칼’](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxb2FsVExoT2EwWTRQeTZJaWtWOFVFdV9Ca1lUZ1o5WVQzaERMNDdBOUN6bkxmejFwU2xsNno0U3NGS3d1TjAzdFZrU1dWdV9HYnlxOXlCd3FsT29qU2JhNDZZcDE?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
 
 출처: [엔지오프레스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
-
----
-
-### [매일 차 마시면 혈관질환 11%↓…단, 설탕·우유 넣으면 효과 뚝](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14OS1yQmJvNUtZeEVfbndJc0pKN0wwS3gtdmtYSXVJYnlsNXdNYVpkTEJaZDBzUXlVY1ZzdXNtaTN0QXM1amhsUlAzaXB5cC0tRHB1OEhic3UxVXlYWGkyekRGZWVXU2Fq0gFsQVVfeXFMUFpDcWk2cHdGNmdmSUw4XzdkOWJGTXgyenVGWTNBM05TQk9qX0tPUWJTTDBCSGpEUG1raW9oY2tOcFUwTmptMUVwNE1UUmF4bzBQRVYtbGNaaGpoUjZCTnN0Zk81aFIwajZUaFFQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
-
-출처: [엔지오프레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14OS1yQmJvNUtZeEVfbndJc0pKN0wwS3gtdmtYSXVJYnlsNXdNYVpkTEJaZDBzUXlVY1ZzdXNtaTN0QXM1amhsUlAzaXB5cC0tRHB1OEhic3UxVXlYWGkyekRGZWVXU2Fq0gFsQVVfeXFMUFpDcWk2cHdGNmdmSUw4XzdkOWJGTXgyenVGWTNBM05TQk9qX0tPUWJTTDBCSGpEUG1raW9oY2tOcFUwTmptMUVwNE1UUmF4bzBQRVYtbGNaaGpoUjZCTnN0Zk81aFIwajZUaFFQ?oc=5)
 
 ---
 

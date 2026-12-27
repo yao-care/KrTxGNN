@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etoricoxib 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/etoricoxib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Etoricoxib 관련 뉴스
@@ -53,6 +53,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [류마티스관절염 산정특례, 류마티스 전문의 진단 의무화해야](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+---
+
 ### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">폐고혈압</span>
@@ -90,6 +100,36 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
 
 출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Z0lfT0JCczE4dzB6ZVVJVmdsMjhMUEhEVUVVYmswc0pNRlhjZjVSUE5XTmhHMGxzcU1lSTlIRzFOZ0hETHhoNVZiUHYxYUJOMHFxTFlYdjhFLUswVjRpbUNfaTdwQQ?oc=5)
+
+---
+
+### [﻿대한류마티스학회, 국회 정책토론회 개최 '류마티스관절염 치료 전문성 강화 및 산정특례 제도 개선 촉구'…'﻿류마티스관절염, 전신 침범하는 복합 자가면역질환' 류마티스내과 전문의 직접 진단 및 혈청음성 산정특례 확대돼야](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
+### [류마티스학회, 혈청음성 류마티스관절염 산정특례 확대 제안](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+---
+
+### [대한류마티스학회, 류마티스관절염 치료 전문성 강화·산정특례 개선 촉구](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE92eGo1QUl2WVY4a3BiTU0taHZ6TVltdjc4eXE1QTB4cllUM0sxbzJSeXZWdExFVFFTdDJQdFlzSVU0OFY0WVU0bG9OZGtXT2lwTU52RzQwYW9GRHZ2ZUFnNU1VMW1YM0M3S1B3?oc=5)
-
----
-
-### [[정형외과 수술 바로알기]무릎이 보내는 신호 ‘퇴행성 관절염’ 초기 확인 핵심](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
-2026-12-08 <span class="news-indication-tag">퇴행성 관절염</span>
-
-<span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
----
-
-### [[대한폐고혈압학회-메디컬월드뉴스⑦]소아 폐고혈압 ‘삼중 사각지대’](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNUZ1dE03Rjdxd2NVWF9UUXlFZ1FGRzFKbS03MFBnUlJ1a2RrS3pmS0d0eGdXQzAtUFMtdGFJNXFtb3FCcGk0RTZCRmdBV0JvZmRKQXVVWlR1TzNMNHpkN25GTUhxNGpBejdIampPRTY?oc=5)
-
-2026-12-07 <span class="news-indication-tag">폐고혈압</span>
-
-<span class="news-basis">연결 근거: “폐고혈압” → 예측 적응증 ‘폐고혈압 (pulmonary hypertension)’ (L5)</span>
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNUZ1dE03Rjdxd2NVWF9UUXlFZ1FGRzFKbS03MFBnUlJ1a2RrS3pmS0d0eGdXQzAtUFMtdGFJNXFtb3FCcGk0RTZCRmdBV0JvZmRKQXVVWlR1TzNMNHpkN25GTUhxNGpBejdIampPRTY?oc=5)
-
----
-
-### [[대한폐고혈압학회-메디컬월드뉴스⑥]코드 하나에 묶인 폐고혈압](https://news.google.com/rss/articles/CBMicEFVX3lxTE4xdk1fQkFpYmw4eXhkcjF1VGgyejQzLTh6WHNSOXU0QWxCYmkwYmtoMWVwX01CRllyMGV3VEYzc1ZESWV2MUVuM18yQm42VlRjMS14OVRyUHo5SldabW1mZkJrU19KSThFVXJMMS1ybUU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">폐고혈압</span>
-
-<span class="news-basis">연결 근거: “폐고혈압” → 예측 적응증 ‘폐고혈압 (pulmonary hypertension)’ (L5)</span>
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE4xdk1fQkFpYmw4eXhkcjF1VGgyejQzLTh6WHNSOXU0QWxCYmkwYmtoMWVwX01CRllyMGV3VEYzc1ZESWV2MUVuM18yQm42VlRjMS14OVRyUHo5SldabW1mZkJrU19KSThFVXJMMS1ybUU?oc=5)
-
----
-
-### [빔젤릭스, 건선성 관절염·강직성 척추염 건강보험 급여 확대](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
-
-2026-12-03 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Zaltoprofen 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/zaltoprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Zaltoprofen 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-26
 
 ## 관련 뉴스 (50건)
 
+### [류마티스관절염 산정특례, '전문의 진단 의무화'로 치료 전문성 높여야 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
+
+2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
+
+---
+
 ### [골관절염도 치료된다. 닥터존 광교점 1월 26일 오픈](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zY2pFZ0N4cFJ0aXh1UGlUTzdDVHB5UGNXRnFSbGtuc29yLU1kNGNlMGtDZGxkUjRSZkVjRzRDX21mOEhPRTJHeE5ZTlJLdw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">골관절염</span>
@@ -49,6 +59,36 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
 
 출처: [한국IT산업뉴스](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zY2pFZ0N4cFJ0aXh1UGlUTzdDVHB5UGNXRnFSbGtuc29yLU1kNGNlMGtDZGxkUjRSZkVjRzRDX21mOEhPRTJHeE5ZTlJLdw?oc=5)
+
+---
+
+### [류마티스관절염 산정특례, '전문의 진단 의무화' 목소리 높이는 의료계 : 정책](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oSWlXWFJrQXNpS2NlRVFDc0FhOWhzeW5MckJXUWNkNXQyaEJKUTBIWENFcW1mNDRIZnF2bmIySmJYLW9RZS12elEyQUJVRnh5MTB2ZQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oSWlXWFJrQXNpS2NlRVFDc0FhOWhzeW5MckJXUWNkNXQyaEJKUTBIWENFcW1mNDRIZnF2bmIySmJYLW9RZS12elEyQUJVRnh5MTB2ZQ?oc=5)
+
+---
+
+### [경희대-한양대 공동연구팀 류마티스 관절염 유전 영역 29곳 새로 발견.. '한국인 포함 35만명 유전체 분석해 약물 후보까지 제시' 국제학술지 게재](https://news.google.com/rss/articles/CBMibEFVX3lxTE85eUlOY0podzV1MWtBYjlGb0p2YW1sTFQtOWJ4eFA1YUl0Zmc4YW02aE9FSzhheG5lVkpseWVPazFTVEY4TGNGMjZXZ2NWM2p0WU9weG9RWVhCSDRsUjB3bnMzS2F2aTI1cUJTYQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스 관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스 관절염” → 기존 적응증</span>
+
+출처: [베리타스알파](https://news.google.com/rss/articles/CBMibEFVX3lxTE85eUlOY0podzV1MWtBYjlGb0p2YW1sTFQtOWJ4eFA1YUl0Zmc4YW02aE9FSzhheG5lVkpseWVPazFTVEY4TGNGMjZXZ2NWM2p0WU9weG9RWVhCSDRsUjB3bnMzS2F2aTI1cUJTYQ?oc=5)
+
+---
+
+### [류마티스관절염 산정특례, 류마티스 전문의 진단 의무화해야](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증; “류마티스관절염” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
 
 ---
 
@@ -72,16 +112,6 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
-
----
-
 ### [무릎 퇴행성관절염, 진행 단계별 증상과 치료 기준은](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Z0lfT0JCczE4dzB6ZVVJVmdsMjhMUEhEVUVVYmswc0pNRlhjZjVSUE5XTmhHMGxzcU1lSTlIRzFOZ0hETHhoNVZiUHYxYUJOMHFxTFlYdjhFLUswVjRpbUNfaTdwQQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">퇴행성관절염</span>
@@ -89,6 +119,66 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
 
 출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Z0lfT0JCczE4dzB6ZVVJVmdsMjhMUEhEVUVVYmswc0pNRlhjZjVSUE5XTmhHMGxzcU1lSTlIRzFOZ0hETHhoNVZiUHYxYUJOMHFxTFlYdjhFLUswVjRpbUNfaTdwQQ?oc=5)
+
+---
+
+### [배상철 교수, 류마티스관절염 건강강좌](https://news.google.com/rss/articles/CBMixAFBVV95cUxNLVZNSnNwbjZMcHJQSG5VZ18zSGxyWHlxSXVlcDhJdnRFOTVMampCalZvc21mMlN2eS1wRVg5MHpEM1FHOUhCUWhkVlE1OWlzaVAwN3luSkJNWU1QTUJlRmhwOVFfMjh3RHVwZ0JrXzlNUFg4M1pvbXJvV3JVakdBQzI5YWF4bnBzV0xHcXJ2TTVjcy10TWV0bHBza1ZPRW54R2swM3JIRFdZcUdNZHVaODlwQnJISnpOeE5Xbjl6OG9iZV9Q?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMixAFBVV95cUxNLVZNSnNwbjZMcHJQSG5VZ18zSGxyWHlxSXVlcDhJdnRFOTVMampCalZvc21mMlN2eS1wRVg5MHpEM1FHOUhCUWhkVlE1OWlzaVAwN3luSkJNWU1QTUJlRmhwOVFfMjh3RHVwZ0JrXzlNUFg4M1pvbXJvV3JVakdBQzI5YWF4bnBzV0xHcXJ2TTVjcy10TWV0bHBza1ZPRW54R2swM3JIRFdZcUdNZHVaODlwQnJISnpOeE5Xbjl6OG9iZV9Q?oc=5)
+
+---
+
+### [류마티스관절염 산정특례 사각지대 해소 목소리 높아져](https://news.google.com/rss/articles/CBMia0FVX3lxTE43QkJvUnRxaWNOaE4zNFJfaDR5a3ZmaDduaVZ0ZXRiZUE3T3ROenFXcjZsQkVSQVRSaHN6ekE5X1pfUlRyRXZYVEYxNzBpNDFVajJ2MXRkSDdXMkRCV1VPcTNLUkFpZ1VManFj0gFvQVVfeXFMUEkydE9JUWtvdDBxWklCbHByNDJVN2ljOG5lcExyWWxkYkRNa2RCN1BSQUlVQkZRU0daQUtfVC1mVDR4V2xoVnh6RFB4SVZvaWNySTlhQnpzS2huVHl4amFpT2ZEN2h2MjE4WHo4LTBZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [e-의료정보](https://news.google.com/rss/articles/CBMia0FVX3lxTE43QkJvUnRxaWNOaE4zNFJfaDR5a3ZmaDduaVZ0ZXRiZUE3T3ROenFXcjZsQkVSQVRSaHN6ekE5X1pfUlRyRXZYVEYxNzBpNDFVajJ2MXRkSDdXMkRCV1VPcTNLUkFpZ1VManFj0gFvQVVfeXFMUEkydE9JUWtvdDBxWklCbHByNDJVN2ljOG5lcExyWWxkYkRNa2RCN1BSQUlVQkZRU0daQUtfVC1mVDR4V2xoVnh6RFB4SVZvaWNySTlhQnpzS2huVHl4amFpT2ZEN2h2MjE4WHo4LTBZ?oc=5)
+
+---
+
+### [﻿대한류마티스학회, 국회 정책토론회 개최 '류마티스관절염 치료 전문성 강화 및 산정특례 제도 개선 촉구'…'﻿류마티스관절염, 전신 침범하는 복합 자가면역질환' 류마티스내과 전문의 직접 진단 및 혈청음성 산정특례 확대돼야](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증; “류마티스관절염” → 기존 적응증</span>
+
+출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
+### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 기존 적응증</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FUWkxRDdDZlljdmRSTUJ2NWNoeGZKWTUwV3F0NkpRNVVpdEhkdGliSDJIZkczOHV4S3h3NXN1LXZEMTRsZzd2T0lJeTB1T0lfUjVoemNybm9sMDJyeERBWS1lUGsyOWV6akg2RFNn?oc=5)
+
+---
+
+### [류마티스학회, 혈청음성 류마티스관절염 산정특례 확대 제안](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증; “류마티스관절염” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+---
+
+### [대한류마티스학회, 류마티스관절염 치료 전문성 강화·산정특례 개선 촉구](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증; “류마티스관절염” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
 
 ---
 
@@ -449,96 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YSEVsSjc0RDdSMjZrR09FRnBDWnAxUXotdjBsdk5qUzBYRHJfXzRuUTFwU2tSNHM2OFIwTGRVMktHazNqQktTb3I3OE5KcjBCT3hzQ19RVUFWWnVPaTc2ZjZPczZGMDNHV1pn?oc=5)
-
----
-
-### [제주해녀 무릎관절염 진행 느리고 수술위험성 낮다!!](https://news.google.com/rss/articles/CBMibEFVX3lxTE96eW5kOWREeWpraGxYbDVaNlM1cXI4MTByTlh1Ny1NZUcwZEliV0FYZGpvR2dMbE5IcWtYOWJLWGdSdXh0enVOeFRPWDBKZ1ZaN1BWMGtNYV9VNURlbTNDNXhhT1dKeGZfdGJRVA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [일간제주](https://news.google.com/rss/articles/CBMibEFVX3lxTE96eW5kOWREeWpraGxYbDVaNlM1cXI4MTByTlh1Ny1NZUcwZEliV0FYZGpvR2dMbE5IcWtYOWJLWGdSdXh0enVOeFRPWDBKZ1ZaN1BWMGtNYV9VNURlbTNDNXhhT1dKeGZfdGJRVA?oc=5)
-
----
-
-### [12월 추워지는 날씨에 심해지는 퇴행성 관절염, 초기 치료 중요 [강영훈 원장 칼럼]](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">퇴행성 관절염</span>
-
-<span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
-
-출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
-
----
-
-### [무릎 관절염, 걸음걸이와 팔 흔들림까지 바꾼다...보행 기능 회복이 중요](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
-
-2026-12-10 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [글로벌경제신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
-
----
-
-### [주름개선제 ‘디스포트’ 편두통 예방요법제 장착?](https://news.google.com/rss/articles/CBMimgFBVV95cUxOREJsdGtOelZuaXp6UUdyeDdYZnhBSTFRTUtRdVRWRjhTTEc1WG1CbGdIMUtLd0JGYU9FeDRVRU5vdU1kVVpmZVRUd3RHdENHczdzdXhtZ2g1WUVOdGZpRF94VG9oYjE5S3BkTnFTMl8tdWphU21XcVppTW1MUWN6WXMyRjBiekNqU3J4WU1MME40ejhGd0dnNWhn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [약업신문](https://news.google.com/rss/articles/CBMimgFBVV95cUxOREJsdGtOelZuaXp6UUdyeDdYZnhBSTFRTUtRdVRWRjhTTEc1WG1CbGdIMUtLd0JGYU9FeDRVRU5vdU1kVVpmZVRUd3RHdENHczdzdXhtZ2g1WUVOdGZpRF94VG9oYjE5S3BkTnFTMl8tdWphU21XcVppTW1MUWN6WXMyRjBiekNqU3J4WU1MME40ejhGd0dnNWhn?oc=5)
-
----
-
-### [한올 신약, 난치성 관절염 반응 확인…3상 설계가 고비](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
-
----
-
-### [셀트리온, 美 CMO 품목 베일 벗다…릴리 편두통 치료제 원료 제조](https://news.google.com/rss/articles/CBMickFVX3lxTE16NmNfeHU0SHNCSTFhUUZQZFB1bFRBV0NVRHlVeXB2UGt2Z09CS19fV1M5eVlHSDdDeGhQQ0ptbGFXMlJFM18xYTFSUjdxUS1jMm5fbTU1S2w2VnIydndZRVprb0hJNGExT3Bmc2dkLTg0dw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE16NmNfeHU0SHNCSTFhUUZQZFB1bFRBV0NVRHlVeXB2UGt2Z09CS19fV1M5eVlHSDdDeGhQQ0ptbGFXMlJFM18xYTFSUjdxUS1jMm5fbTU1S2w2VnIydndZRVprb0hJNGExT3Bmc2dkLTg0dw?oc=5)
-
----
-
-### ["추워서 무릎 시큰한 줄 알았는데"…관절염 아닌 '이 질환'일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
-
----
-
-### [편두통 앓는 간호사는 정말 두 배 더 자주 병가를 낼까](https://news.google.com/rss/articles/CBMia0FVX3lxTE41M09nNlF3UGozbUZFUGwyWFNuMVBsRTZ4SHhVaThlZFBhbnR3ajNhT050Q3cxTDYwTzdxcTZxYlhRMHpkdGk2ZUlaNWFhSDVCZWZyMzFRZ0tDVEt0Zk1MU25QRzJDV2U5bTBV0gFvQVVfeXFMUG41ZVdwMnN2Z0xMLU9pTVZ2ZjN1M2JqNkl1OHFkdDNZMXF1RU5tT2FUbF9zY3JCTS13UHpHZjFsLUx6d2hONTZHRFpXNkdvRjM4QlI1dHplMlRydXROS19FbTNKSUNrSndQaXBZSm5V?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [사례뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE41M09nNlF3UGozbUZFUGwyWFNuMVBsRTZ4SHhVaThlZFBhbnR3ajNhT050Q3cxTDYwTzdxcTZxYlhRMHpkdGk2ZUlaNWFhSDVCZWZyMzFRZ0tDVEt0Zk1MU25QRzJDV2U5bTBV0gFvQVVfeXFMUG41ZVdwMnN2Z0xMLU9pTVZ2ZjN1M2JqNkl1OHFkdDNZMXF1RU5tT2FUbF9zY3JCTS13UHpHZjFsLUx6d2hONTZHRFpXNkdvRjM4QlI1dHplMlRydXROS19FbTNKSUNrSndQaXBZSm5V?oc=5)
-
----
-
-### [성인과 다른 '소아 편두통', 조기 진단·관리 중요… '이마·관자놀이 양쪽 통증 흔하고 지속 시간 짧아' 경희대병원 소아청소년과 이은혜 교수](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zN0MwZ0VKMGFBZUhsR19KcElFTEdiMzFDMklGbkhvSWJQNXRCaHAyZW9lZnRlam9kX2dGd0xzSjhxY1BNbXdRcWlsOVBQTElIN0ZiLXZoUzRJcFZuZnkzenhwdVZoYkloYzRR0gFvQVVfeXFMUEJoOFNPRjQ0Z0pmTUFtV2VEcm1reVdsSlVQaWk5eURFU0RmV1hrQXAxVVl5Z2c1bVd5Ul8wSHdBWFBQTzdpaE5MWWFfOC1hTEFDOWRfVXQtcUJFVmdmYlY0NElXUmZzVk9pRXBLZHc4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zN0MwZ0VKMGFBZUhsR19KcElFTEdiMzFDMklGbkhvSWJQNXRCaHAyZW9lZnRlam9kX2dGd0xzSjhxY1BNbXdRcWlsOVBQTElIN0ZiLXZoUzRJcFZuZnkzenhwdVZoYkloYzRR0gFvQVVfeXFMUEJoOFNPRjQ0Z0pmTUFtV2VEcm1reVdsSlVQaWk5eURFU0RmV1hrQXAxVVl5Z2c1bVd5Ul8wSHdBWFBQTzdpaE5MWWFfOC1hTEFDOWRfVXQtcUJFVmdmYlY0NElXUmZzVk9pRXBLZHc4?oc=5)
 
 ---
 

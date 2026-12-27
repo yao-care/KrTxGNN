@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ciclesonide 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/ciclesonide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ciclesonide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Ciclesonide 관련 뉴스는 무엇인가요?">
-<strong>Ciclesonide</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Ciclesonide</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/ciclesonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (36건)
 
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 
@@ -96,6 +96,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
 
 출처: [바이오타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ1d3SEd0Z2swcXZLeU1rT2JZaXNoZF9rNUxMb3B3Und0SlllR2F6TEFBM3BlZ2djeVQ2N3ZKeFdIbEM1a0pBbUk1STZOa2ZsU1UyUE9IN1ExYnZ3a3pyNTNHdWpLaWVlSUJ6UA?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
 
 ---
 

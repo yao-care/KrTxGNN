@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flurbiprofen 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/flurbiprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Flurbiprofen 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Flurbiprofen 관련 뉴스는 무엇인가요?">
-<strong>Flurbiprofen</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Flurbiprofen</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/flurbiprofen/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (32건)
+
+### [류마티스관절염 산정특례, 류마티스 전문의 진단 의무화해야](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+---
 
 ### [[의학칼럼] 방치하면 퇴행성관절염 직행… 중장년 무릎 위협하는 ‘반월상 연골판 뿌리부 파열’](https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTUFtWWVHUS1xTVBPcWcwNUpyRms4RzlBMHpjV0E3Qmttc1V6czEzbmRVVFUwbmEtUzhlalppbGRUVFRnYy13MTZEOGl0dmJZeDBTS2l4X0ljNzBUMXlVQTdWbm91THE5QkdlLV9LQ2pQRUVUOUVQR0pvNHd5QzA?oc=5)
 
@@ -59,6 +69,36 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
 
 출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Z0lfT0JCczE4dzB6ZVVJVmdsMjhMUEhEVUVVYmswc0pNRlhjZjVSUE5XTmhHMGxzcU1lSTlIRzFOZ0hETHhoNVZiUHYxYUJOMHFxTFlYdjhFLUswVjRpbUNfaTdwQQ?oc=5)
+
+---
+
+### [﻿대한류마티스학회, 국회 정책토론회 개최 '류마티스관절염 치료 전문성 강화 및 산정특례 제도 개선 촉구'…'﻿류마티스관절염, 전신 침범하는 복합 자가면역질환' 류마티스내과 전문의 직접 진단 및 혈청음성 산정특례 확대돼야](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
+### [류마티스학회, 혈청음성 류마티스관절염 산정특례 확대 제안](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+---
+
+### [대한류마티스학회, 류마티스관절염 치료 전문성 강화·산정특례 개선 촉구](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
 
 ---
 

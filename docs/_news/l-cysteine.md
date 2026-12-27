@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "L-Cysteine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/l-cysteine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # L-Cysteine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="L-Cysteine 관련 뉴스는 무엇인가요?">
-<strong>L-Cysteine</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 7개입니다.
+<strong>L-Cysteine</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-23
 <li>closed-angle glaucoma</li>
 <li>nasal cavity disease</li>
 <li>acute laryngopharyngitis</li>
-<li>pharyngitis</li>
+<li class="indication-matched">pharyngitis<span class="indication-tag">📰 인후염</span></li>
 <li>exercise-induced malignant hyperthermia</li>
 <li>angle-closure glaucoma</li>
 </ul></li>
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/l-cysteine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (40건)
+## 관련 뉴스 (41건)
+
+### ["인후염 아니였어?"…AI, 타액으로 두경부암 진단[빠정예진]](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iWHRfaVpsTjRFQ2NUTWFoZVB2M1BTTWNFZGo0MlQ1LTRkazB1NENWU3h1MUFSUjI0amJjSmpKUXhrT3hfXy1yckJfS0FzRVFXaTNNRUlyV2tBbkRwRlhoWdIBeEFVX3lxTE5SLUdsclhVUDE4TnJycnowX1IyNmwwclFhR1dybkFTLVFPUGVmVDQ1SnVjUGpYRk9ldkVCZy0xb1JtNGc1dlRETUUxd0dTWlptUUxoTkc2T1cyeXB5cXlrZkpsWHlMSjdyUlZuUTRRYS0zZi1rTFRiUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">인후염</span> <span class="news-indication-tag">두경부암</span>
+
+<span class="news-basis">연결 근거: “인후염” → 예측 적응증 ‘pharyngitis’ (L5)</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iWHRfaVpsTjRFQ2NUTWFoZVB2M1BTTWNFZGo0MlQ1LTRkazB1NENWU3h1MUFSUjI0amJjSmpKUXhrT3hfXy1yckJfS0FzRVFXaTNNRUlyV2tBbkRwRlhoWdIBeEFVX3lxTE5SLUdsclhVUDE4TnJycnowX1IyNmwwclFhR1dybkFTLVFPUGVmVDQ1SnVjUGpYRk9ldkVCZy0xb1JtNGc1dlRETUUxd0dTWlptUUxoTkc2T1cyeXB5cXlrZkpsWHlMSjdyUlZuUTRRYS0zZi1rTFRiUQ?oc=5)
+
+---
 
 ### [비대면진료 처방 규제 강화…여드름약 초진 처방 금지](https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZ3VYWGJlSVdPdjY5NVlVeWZiQThBR2d2Q2NzSjV5Sk5xeXVLZEZnMG96dk9BVlY0T0tYOFpWS3RHMnlRckJ6NFE1bXVpWld6Nk9Wek9oOUxXRnNteUg1dVdoWllvS0dkUTNhdw?oc=5)
 

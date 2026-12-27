@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 13개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -112,6 +112,14 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2a0tSc2EtOHZGbUhyaEp2NGNqajFuYkF5YVJTRGRvV3FxYmJBYXNuSG4tVXpUYWQ4MmFPX2RBWTN6VEhVQVpPbTlmcENkRkhiMVdSenRVMVFka2dldmNqc2lIZndQZk8tTlk1aTF0R3dIRHFoS01TSg?oc=5)
+
+2026-12-21
+
+출처: [부산일보](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2a0tSc2EtOHZGbUhyaEp2NGNqajFuYkF5YVJTRGRvV3FxYmJBYXNuSG4tVXpUYWQ4MmFPX2RBWTN6VEhVQVpPbTlmcENkRkhiMVdSenRVMVFka2dldmNqc2lIZndQZk8tTlk1aTF0R3dIRHFoS01TSg?oc=5)
+
+---
+
 ### [감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1VWVHaXc1VmphelYzQ1BXWW1mVW1DN3JxRjJFc1ZiQkZONldheHdfV0hqR1pYR0tuSDZwcFp2Q2FyOUFUdGpfN0hwSGs0Nk5CN2pBT25ZOVo5b2VLcmt1a3Flc1hRaDZMM0MwR0VaTzFrWmwtZjY2QjhESQ?oc=5)
 
 2026-12-21
@@ -197,6 +205,14 @@ last_modified_at: 2026-12-26
 2026-12-21
 
 출처: [공감신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUEdFc2MtRGpMMVBKTE56YUtYU0dKU0dESzVVRjVhYk84N1JuM1lqUDNIOGlsaVpZY3JwSDJ6VlgtTk9pSTNxWDR0TjhCNHpRMmhBd3BQSFhJMWxSUVpabFFiaHhHbXpW?oc=5)
+
+---
+
+### [“감기 독감엔 비타민C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93QzhVVUZ1M214bmNEVm5wb2JPRC1fVmZwTDBQSzJKMjhyTkxJZEYwa0dINFRxeTFHQW5vNlV3bHFyZw?oc=5)
+
+2026-12-20
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93QzhVVUZ1M214bmNEVm5wb2JPRC1fVmZwTDBQSzJKMjhyTkxJZEYwa0dINFRxeTFHQW5vNlV3bHFyZw?oc=5)
 
 ---
 
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-26
 2026-12-06
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5)
-
----
-
-### [CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1scEVOQVA3TGhIZWxzMlFETGFUSjR2LTFhX21tbzJVcjE0T04xaUloUnVRbFE4V0d1Sldna1FsSlAyZW1pOWxCc0NidmVVaHppVmdTaWdQQWloakNNY3Zjb2FIWUE?oc=5)
-
-2026-12-05
-
-출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1scEVOQVA3TGhIZWxzMlFETGFUSjR2LTFhX21tbzJVcjE0T04xaUloUnVRbFE4V0d1Sldna1FsSlAyZW1pOWxCc0NidmVVaHppVmdTaWdQQWloakNNY3Zjb2FIWUE?oc=5)
-
----
-
-### [CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzlUVVllbmhQemdicEZnQnZqUC1LV1lCY2d2bHp0Ukx0SUtkczBxYlg0UXJtS0FYckNpQlpocGt5WGRCRGpJekJ1VXpId18tOF90a0xuWHdWSkxvc1RV?oc=5)
-
-2026-12-05
-
-출처: [라디오코리아](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzlUVVllbmhQemdicEZnQnZqUC1LV1lCY2d2bHp0Ukx0SUtkczBxYlg0UXJtS0FYckNpQlpocGt5WGRCRGpJekJ1VXpId18tOF90a0xuWHdWSkxvc1RV?oc=5)
 
 ---
 

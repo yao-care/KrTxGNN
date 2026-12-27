@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Omalizumab 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Omalizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Omalizumab 관련 뉴스는 무엇인가요?">
-<strong>Omalizumab</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Omalizumab</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (47건)
+## 관련 뉴스 (48건)
 
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 
@@ -120,6 +120,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
 
 출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKWjNPYzE5bUJTOUM1V3M0Q0hmVEtjdUt5SUdCajRBWEJBaHVja3NDS0gzT1NHdXN0WHhNODRRcWE0QUpJZnl2U3I0SDFramdPVHZlMkdsX1ZZLUIyc19rR3UtVnduaFdsZUJWaGd3?oc=5)
+
+---
+
+### [천식·COPD 수가 보상 '물꼬'…대웅제약·티알 콜라보 대박 조짐](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
+
+2026-12-20 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdjR3MW9RWkpvSnZqRHVmNWFpMU1neUFycHdxbXNtdmlLdVc4dnp6NnFzYkdjTDFSTG45amd6M2JraTV6SGIycEE4YWwwTVd5NE1nSWZlVXdmZUNRLXJ6TXl2RHlIMXloVjU4eUlveThES00?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rifampicin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Rifampicin 관련 뉴스
@@ -44,6 +44,46 @@ last_modified_at: 2026-12-25
 
 ## 관련 뉴스 (50건)
 
+### [류마티스관절염 산정특례, '전문의 진단 의무화'로 치료 전문성 높여야 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
+
+2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
+
+---
+
+### [질병 발생 예방, 조기 발견 및 원격 제어.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlgxV01PX1B5dUNQdTZFT25FTEdsS1RUbE12RkEtRjFXTHNxakQ2X0pyMkszNUZyTjFXQ0VxMGoyTjlsbm1oR0VKeGJiTGtWb1cyZHlKeUE3bEhLY2xuUklSY2tqa25wQk8wVEV3QTl3Nk1XVjBEWTRzb2l6aDFjQndXSVRaM0Vxc29IdHNrclY?oc=5)
+
+2026-12-27 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlgxV01PX1B5dUNQdTZFT25FTEdsS1RUbE12RkEtRjFXTHNxakQ2X0pyMkszNUZyTjFXQ0VxMGoyTjlsbm1oR0VKeGJiTGtWb1cyZHlKeUE3bEhLY2xuUklSY2tqa25wQk8wVEV3QTl3Nk1XVjBEWTRzb2l6aDFjQndXSVRaM0Vxc29IdHNrclY?oc=5)
+
+---
+
+### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L3)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
+
+---
+
+### [류마티스관절염 산정특례, '전문의 진단 의무화' 목소리 높이는 의료계 : 정책](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oSWlXWFJrQXNpS2NlRVFDc0FhOWhzeW5MckJXUWNkNXQyaEJKUTBIWENFcW1mNDRIZnF2bmIySmJYLW9RZS12elEyQUJVRnh5MTB2ZQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oSWlXWFJrQXNpS2NlRVFDc0FhOWhzeW5MckJXUWNkNXQyaEJKUTBIWENFcW1mNDRIZnF2bmIySmJYLW9RZS12elEyQUJVRnh5MTB2ZQ?oc=5)
+
+---
+
 ### [HIV 감염 환자들을 조용히 지원하고 있습니다.](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZTU9lNElkU1dvUXF1b3Y0TzNVU1dsd204SC1hZ0NpOFc5cVpPbjdXYTUzR0pWNm1lRkRTM09hVXdQRWx6Q09fck9tSFZhdnUweGdFX2dQUU5aaVRDN09VaElNQ3R1aURoX1MyYVRsTWxBSEwtLUhn?oc=5)
 
 2026-12-25 <span class="news-indication-tag">HIV 감염</span>
@@ -54,13 +94,83 @@ last_modified_at: 2026-12-25
 
 ---
 
-### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+### [경희대-한양대 공동연구팀 류마티스 관절염 유전 영역 29곳 새로 발견.. '한국인 포함 35만명 유전체 분석해 약물 후보까지 제시' 국제학술지 게재](https://news.google.com/rss/articles/CBMibEFVX3lxTE85eUlOY0podzV1MWtBYjlGb0p2YW1sTFQtOWJ4eFA1YUl0Zmc4YW02aE9FSzhheG5lVkpseWVPazFTVEY4TGNGMjZXZ2NWM2p0WU9weG9RWVhCSDRsUjB3bnMzS2F2aTI1cUJTYQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스 관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [베리타스알파](https://news.google.com/rss/articles/CBMibEFVX3lxTE85eUlOY0podzV1MWtBYjlGb0p2YW1sTFQtOWJ4eFA1YUl0Zmc4YW02aE9FSzhheG5lVkpseWVPazFTVEY4TGNGMjZXZ2NWM2p0WU9weG9RWVhCSDRsUjB3bnMzS2F2aTI1cUJTYQ?oc=5)
+
+---
+
+### [류마티스관절염 산정특례, 류마티스 전문의 진단 의무화해야](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+---
+
+### [배상철 교수, 류마티스관절염 건강강좌](https://news.google.com/rss/articles/CBMixAFBVV95cUxNLVZNSnNwbjZMcHJQSG5VZ18zSGxyWHlxSXVlcDhJdnRFOTVMampCalZvc21mMlN2eS1wRVg5MHpEM1FHOUhCUWhkVlE1OWlzaVAwN3luSkJNWU1QTUJlRmhwOVFfMjh3RHVwZ0JrXzlNUFg4M1pvbXJvV3JVakdBQzI5YWF4bnBzV0xHcXJ2TTVjcy10TWV0bHBza1ZPRW54R2swM3JIRFdZcUdNZHVaODlwQnJISnpOeE5Xbjl6OG9iZV9Q?oc=5)
 
 2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
 
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+출처: [후생신보](https://news.google.com/rss/articles/CBMixAFBVV95cUxNLVZNSnNwbjZMcHJQSG5VZ18zSGxyWHlxSXVlcDhJdnRFOTVMampCalZvc21mMlN2eS1wRVg5MHpEM1FHOUhCUWhkVlE1OWlzaVAwN3luSkJNWU1QTUJlRmhwOVFfMjh3RHVwZ0JrXzlNUFg4M1pvbXJvV3JVakdBQzI5YWF4bnBzV0xHcXJ2TTVjcy10TWV0bHBza1ZPRW54R2swM3JIRFdZcUdNZHVaODlwQnJISnpOeE5Xbjl6OG9iZV9Q?oc=5)
+
+---
+
+### [류마티스관절염 산정특례 사각지대 해소 목소리 높아져](https://news.google.com/rss/articles/CBMia0FVX3lxTE43QkJvUnRxaWNOaE4zNFJfaDR5a3ZmaDduaVZ0ZXRiZUE3T3ROenFXcjZsQkVSQVRSaHN6ekE5X1pfUlRyRXZYVEYxNzBpNDFVajJ2MXRkSDdXMkRCV1VPcTNLUkFpZ1VManFj0gFvQVVfeXFMUEkydE9JUWtvdDBxWklCbHByNDJVN2ljOG5lcExyWWxkYkRNa2RCN1BSQUlVQkZRU0daQUtfVC1mVDR4V2xoVnh6RFB4SVZvaWNySTlhQnpzS2huVHl4amFpT2ZEN2h2MjE4WHo4LTBZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [e-의료정보](https://news.google.com/rss/articles/CBMia0FVX3lxTE43QkJvUnRxaWNOaE4zNFJfaDR5a3ZmaDduaVZ0ZXRiZUE3T3ROenFXcjZsQkVSQVRSaHN6ekE5X1pfUlRyRXZYVEYxNzBpNDFVajJ2MXRkSDdXMkRCV1VPcTNLUkFpZ1VManFj0gFvQVVfeXFMUEkydE9JUWtvdDBxWklCbHByNDJVN2ljOG5lcExyWWxkYkRNa2RCN1BSQUlVQkZRU0daQUtfVC1mVDR4V2xoVnh6RFB4SVZvaWNySTlhQnpzS2huVHl4amFpT2ZEN2h2MjE4WHo4LTBZ?oc=5)
+
+---
+
+### [﻿대한류마티스학회, 국회 정책토론회 개최 '류마티스관절염 치료 전문성 강화 및 산정특례 제도 개선 촉구'…'﻿류마티스관절염, 전신 침범하는 복합 자가면역질환' 류마티스내과 전문의 직접 진단 및 혈청음성 산정특례 확대돼야](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
+### [류마티스관절염 산정특례, 전문의 확진 거쳐 혈청음성까지 확대해야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSWI5TklXZExEdTlPeHh2djBmYWpOLXN3eTZta3pwWndwMDNPUGFyTXhWQXJqaVNRVEFjVElQUFY1eTZXX3B0UEFpQmZEQXFERmNEdEZlLVY1LThhM3I2T0ZlRHhIVlVwYXJZ?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FUWkxRDdDZlljdmRSTUJ2NWNoeGZKWTUwV3F0NkpRNVVpdEhkdGliSDJIZkczOHV4S3h3NXN1LXZEMTRsZzd2T0lJeTB1T0lfUjVoemNybm9sMDJyeERBWS1lUGsyOWV6akg2RFNn?oc=5)
+
+---
+
+### [류마티스학회, 혈청음성 류마티스관절염 산정특례 확대 제안](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+---
+
+### [대한류마티스학회, 류마티스관절염 치료 전문성 강화·산정특례 개선 촉구](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
 
 ---
 
@@ -431,116 +541,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
 
 출처: [위메이크뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RVNaYXlWZ2ItRUVqdnFhREJyaG5fallHaG5DSkZNY2VGYkVZYTJIVW0wTk04dHplZTRzNWZXZHRXLXJUNmp2WkpIT1BJampWdngzQUM1bkRybVU?oc=5)
-
----
-
-### [신신제약, 붉은 여드름·뾰루지 초기 케어 ‘아크덤클리어크림’ 출시](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXVwZDZwc2VlaFRuNXJpVjk2SEJmczU0THNQc0ZlUXNSMUt4MnE0S0J3OFlyYlVlWktQeldUU3JpcEIzaVRPSUd0NTR3dTlQV1BuZjNLUzhyTlVvVzM2MGpOZGRlakVmTnhSYmgzUjR4UFhGTmdvVjJmaUcxWjdmQWE2OWdCTWVpQmZsdTJySnpkbWhVMEo1YXZ3eVVzZkdub1E5NTdlQ1VLdTVTTGNBMF9tQVJYbFMtVGtiQw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXVwZDZwc2VlaFRuNXJpVjk2SEJmczU0THNQc0ZlUXNSMUt4MnE0S0J3OFlyYlVlWktQeldUU3JpcEIzaVRPSUd0NTR3dTlQV1BuZjNLUzhyTlVvVzM2MGpOZGRlakVmTnhSYmgzUjR4UFhGTmdvVjJmaUcxWjdmQWE2OWdCTWVpQmZsdTJySnpkbWhVMEo1YXZ3eVVzZkdub1E5NTdlQ1VLdTVTTGNBMF9tQVJYbFMtVGtiQw?oc=5)
-
----
-
-### [기미·여드름약에 꽂힌 제약사들…피부외용제 시장 판 커진다](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uNWRwaHRZLS12QW1BSkRXZE5ZVlJUWkNOdTJhLVhJXzJBUDM5QllFcDNNMWZIZnhRbzJHSXJxTWFZc3FGOWJ6ODQxQjRDaGx0bHh2a0txOENRWTdveTFVMWNjLUg5UE1pd2tEYUxRSdIBc0FVX3lxTE01SExEck1lMzFpM2NRRWNZcFdXSVRteXlRYUIzLWRlaUF1UVc1b3BEdmc4WTQySkI3VVZFTjktU3Y4dEN1VV81R3dJeHpGZ2NYMHBEN1dYcGZSbEVmNG1lekZFanJodE9jYkF2NG5FNHJFRXc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [데일리한국](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uNWRwaHRZLS12QW1BSkRXZE5ZVlJUWkNOdTJhLVhJXzJBUDM5QllFcDNNMWZIZnhRbzJHSXJxTWFZc3FGOWJ6ODQxQjRDaGx0bHh2a0txOENRWTdveTFVMWNjLUg5UE1pd2tEYUxRSdIBc0FVX3lxTE01SExEck1lMzFpM2NRRWNZcFdXSVRteXlRYUIzLWRlaUF1UVc1b3BEdmc4WTQySkI3VVZFTjktU3Y4dEN1VV81R3dJeHpGZ2NYMHBEN1dYcGZSbEVmNG1lekZFanJodE9jYkF2NG5FNHJFRXc?oc=5)
-
----
-
-### [“흉터 평생 간다”… 여드름 흉터 없애려다 ‘화학적 화상’ 입은 英 여성 (‘더시크릿’)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNllwT2pyTXQ5TlhkYlJPUVlnWno1eDdabjFoNkVFNUE1NzUxTkxMTnhUWjJ1SE50bGxUeENrU252S04wQVF4X2RSVURPVjh5OGNiRDVvNGhpNVlBTVHSAWNBVV95cUxOZWVDbFBMbldYbEYwdENQUEh4Y0lwLXU4M2xhTEhYcldPalJmU3ZQaWh5c00wQk4yTDlRcjhxOFhlRTRsTXZHSEN4QnNCcVRtRHZuSUJKRkREeGN2TDQxbGpmaTA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNllwT2pyTXQ5TlhkYlJPUVlnWno1eDdabjFoNkVFNUE1NzUxTkxMTnhUWjJ1SE50bGxUeENrU252S04wQVF4X2RSVURPVjh5OGNiRDVvNGhpNVlBTVHSAWNBVV95cUxOZWVDbFBMbldYbEYwdENQUEh4Y0lwLXU4M2xhTEhYcldPalJmU3ZQaWh5c00wQk4yTDlRcjhxOFhlRTRsTXZHSEN4QnNCcVRtRHZuSUJKRkREeGN2TDQxbGpmaTA?oc=5)
-
----
-
-### [한미약품, 여드름부터 색소침착 고민까지 잡은 ‘아젤클린크림’ 출시](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYWNZeklfZ1VEMXVaNjFIS0picTdjbDlveVhydzE4TGZ4cGk2aUJmQ0ppY0xpZFhPb1h4bnkydGpaOE5mZjBGQVlvc0JWU0VoVnIwZjRIc2NGVVJLTkRWbmtPRkxHeVhlMGViTzdJdFhRQ3ZfS2l1SmdobVkxNlh2RTM5NXJHWmUzSWZsNWRLMktZVjN6M2JjLTBYUk4?oc=5)
-
-2026-12-06 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYWNZeklfZ1VEMXVaNjFIS0picTdjbDlveVhydzE4TGZ4cGk2aUJmQ0ppY0xpZFhPb1h4bnkydGpaOE5mZjBGQVlvc0JWU0VoVnIwZjRIc2NGVVJLTkRWbmtPRkxHeVhlMGViTzdJdFhRQ3ZfS2l1SmdobVkxNlh2RTM5NXJHWmUzSWZsNWRLMktZVjN6M2JjLTBYUk4?oc=5)
-
----
-
-### [약국도 다 털어간다…인공눈물·여드름약 싹쓸이, 외국인 소비 190% 폭증](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xSEMtUDJEYVVZTFVCYkNsODZTZFdxSEhsOXBsZWhGWmJ3aG1zYmhtU3pwWEhFRzNuQ2lQdGtaN29VblkyTG1nQVNDS04yaS1Ld2JWUU9BbGM2U3EzT0MybQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xSEMtUDJEYVVZTFVCYkNsODZTZFdxSEhsOXBsZWhGWmJ3aG1zYmhtU3pwWEhFRzNuQ2lQdGtaN29VblkyTG1nQVNDS04yaS1Ld2JWUU9BbGM2U3EzT0MybQ?oc=5)
-
----
-
-### ['생리 건너뛰기' 스트레스 탓? 자궁내막암 부르는 '이 병' 신호일 수도](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CM2M2UmhxcFBhMmc3Q3lwdlN5TGVjS29mV2xPQjFjM3d6Um5RZVpBMmpNMHdvWFdnUWFqdFZlbTM4a1RWeW5tVGxiRy1lSGhrUUxjZnRTR1ZfS0czUTdjZmZOeGQ3bjM5cXfSAW9BVV95cUxQYWFHTHgwV09GaUZ6SHdyS3pkVkcyTmM4MWpnaldsTFo5SGwtV2l3QkZIUFFwUjBqOXJyQ2dtamc3UUNyZ1FDZWItS3F5NnBQSUl6SHUyUThJLTQyR1lmSnZmaW9GXzhNdS01d3hQb2c?oc=5)
-
-2026-12-04 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CM2M2UmhxcFBhMmc3Q3lwdlN5TGVjS29mV2xPQjFjM3d6Um5RZVpBMmpNMHdvWFdnUWFqdFZlbTM4a1RWeW5tVGxiRy1lSGhrUUxjZnRTR1ZfS0czUTdjZmZOeGQ3bjM5cXfSAW9BVV95cUxQYWFHTHgwV09GaUZ6SHdyS3pkVkcyTmM4MWpnaldsTFo5SGwtV2l3QkZIUFFwUjBqOXJyQ2dtamc3UUNyZ1FDZWItS3F5NnBQSUl6SHUyUThJLTQyR1lmSnZmaW9GXzhNdS01d3hQb2c?oc=5)
-
----
-
-### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">류마티스 관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
-
-출처: [BRIC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVFfdWxUU0QtOGE0U0o5RFJUSkozV0NjVXpRQXR0ZFRCdzFHY1B3YkZQcHBvbzgwV0FpdGZWcDYyc3F2RkFiM3cydjZhX2xHcnNYQUdEbXQwV1Q1U1JDOWo2Z0gzX09vYW54aThjOEJJNXVDdkxXMEJrRnlmalVNX2IxcjVrdDVvRlYzd1pwVFRyV214ZHBQUXlWdF9SaVpmU08taXhJeWJkZw?oc=5)
-
----
-
-### [류마티스 관절염 억제 효과 보이는 국내 자생식물 ‘마디풀’ 발굴](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
-
-2026-12-04 <span class="news-indication-tag">류마티스 관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
-
-출처: [BRIC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
-
----
-
-### [유엔은 HIV 감염 위험이 다시 증가할 수 있다고 경고했습니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">HIV 감염</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
-
----
-
-### [영국, HIV 전파 종식 목표 연도 2030 - 자문관은 유럽이 통제력을 잃을 위험이 있다고 경고](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdXWjMwWWxZbVF2WFJaeERjYUVpZks1cWF4MVk5SXNUS0Utd2VSaGpycU1VWWEyNS1naXd3ajB5N0lCUlVMWDJHOWhDLW11eExEQ0xLQUNDMU82bnNZRDBrVTV3YWpCcHRMQkdaVGxnYUdhMTJUUllCdEt1LXFPdkRhNWJTa1ZZd1g5ejcyeXFVXy1jYUwwSm5fMXQ4TUxFaVE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">HIV 감염</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [Mezha.net](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdXWjMwWWxZbVF2WFJaeERjYUVpZks1cWF4MVk5SXNUS0Utd2VSaGpycU1VWWEyNS1naXd3ajB5N0lCUlVMWDJHOWhDLW11eExEQ0xLQUNDMU82bnNZRDBrVTV3YWpCcHRMQkdaVGxnYUdhMTJUUllCdEt1LXFPdkRhNWJTa1ZZd1g5ejcyeXFVXy1jYUwwSm5fMXQ4TUxFaVE?oc=5)
-
----
-
-### [논미에서는 올해 첫 9개월 동안 7건의 새로운 HIV 감염 사례가 기록되었습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
 
 ---
 

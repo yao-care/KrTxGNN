@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Avatrombopag 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Avatrombopag 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Avatrombopag 관련 뉴스는 무엇인가요?">
-<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Avatrombopag</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (46건)
+## 관련 뉴스 (50건)
+
+### [루게릭병 유발하는 단백질 이상 기전 규명…신경세포 손상 전부터 변화 시작](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jdWhEdmhjaTEzOVFzaVhHVGJzUzJHU3VwaDJTVWtqWWVWbFlGa1BOME9ucmhfWFpoSWlfRHdGNkk4aDN2YXI4dXJ1ZFBnMEd5XzRRekhKZERHTi1UMEpQSGZweG40VjVrS2JROQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jdWhEdmhjaTEzOVFzaVhHVGJzUzJHU3VwaDJTVWtqWWVWbFlGa1BOME9ucmhfWFpoSWlfRHdGNkk4aDN2YXI4dXJ1ZFBnMEd5XzRRekhKZERHTi1UMEpQSGZweG40VjVrS2JROQ?oc=5)
+
+---
+
+### [코아스템켐온,'뉴로나타-알®주' 루게릭병 임상3b상 IND 신청](https://news.google.com/rss/articles/CBMingFBVV95cUxPaURQV1NfZjhvR3REZmR1NTRqdVlPT2JUaktNLXRsU09oVEZqVnBLa3BHVFpIb0JJc00xQk9vME4wa0JXeGxoUjRhRjRDb0V5aHh1dVUza0l4bnVYM2tQMHpjRzVjWWdSZm45ZVlHbFlaZU9ZZjJ4ZW53dEVKTzhEQVNpSHJ5MWp5SmtkVzBsSGs1eUlXRHc5aVJCN05HQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMingFBVV95cUxPaURQV1NfZjhvR3REZmR1NTRqdVlPT2JUaktNLXRsU09oVEZqVnBLa3BHVFpIb0JJc00xQk9vME4wa0JXeGxoUjRhRjRDb0V5aHh1dVUza0l4bnVYM2tQMHpjRzVjWWdSZm45ZVlHbFlaZU9ZZjJ4ZW53dEVKTzhEQVNpSHJ5MWp5SmtkVzBsSGs1eUlXRHc5aVJCN05HQQ?oc=5)
+
+---
 
 ### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
@@ -50,6 +70,26 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
 출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
+
+---
+
+### [메디치노바, 루게릭병 임상 실패…제약바이오 R&D 리스크 재점화 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdzF5YVJLY3U1ZlFLYXRZc1psdDJLakF6dW1objJRMzhHb09VdFhCWW1jYjdYZXY0dVgzQ3U2cEJkd09sXzBFNU5Fbm05QnJ5d1pndA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdzF5YVJLY3U1ZlFLYXRZc1psdDJLakF6dW1objJRMzhHb09VdFhCWW1jYjdYZXY0dVgzQ3U2cEJkd09sXzBFNU5Fbm05QnJ5d1pndA?oc=5)
+
+---
+
+### [뉴럴링크, 루게릭병 환자 뇌 임플란트 '본임상' 첫 수술 완료… 상용화 관문 진입](https://news.google.com/rss/articles/CBMickFVX3lxTE5ZeVowMmZvLXotbl84aXA5dU1DanBsLVlHeHYyQnJpeWQ0QV9reko1UUhQNWRqSUxUUVJjUmpwT0F1N3FzRjVNYzg0eWp1NHQzMndPbTkySnI2NFdadW5hd1hmQWY0OXFiNDVGQU1BLUljZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [https://www.newscenterkorea.com/](https://news.google.com/rss/articles/CBMickFVX3lxTE5ZeVowMmZvLXotbl84aXA5dU1DanBsLVlHeHYyQnJpeWQ0QV9reko1UUhQNWRqSUxUUVJjUmpwT0F1N3FzRjVNYzg0eWp1NHQzMndPbTkySnI2NFdadW5hd1hmQWY0OXFiNDVGQU1BLUljZw?oc=5)
 
 ---
 
@@ -100,6 +140,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE53bVNGZnBlNkJXZ0hiWEUyRzN1UHVGSHQyR1NYdEoxd3EtNTdSTU9RSWtQTHB6eG4tZnI1MFI3d2FlOV9vQkVkTWdiY0c3Z1lDMlJqYWNhX1pWTTJFbnBxbW1aMFdydU40eEhV?oc=5)
+
+---
+
+### [美 메디시노바, 루게릭병 후보약 '이부딜라스트' 임상2b·3상서 1차 평가변수 미충족…구음 발병군 가능성 탐색](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
 
 ---
 
@@ -490,16 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
 
 출처: [스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
-
----
-
-### [환인제약, 뇌전증치료제 '프리렙톨' 50mg 출시](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5)
-
-2026-12-01 <span class="news-indication-tag">뇌전증</span>
-
-<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
-
-출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5) · [메디팜뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9oRFZ1R3htNkd4NmRobHBIRlJJTTYyY2NiaFJaUDh1akJ3VDB3QWkwaEFTeDZhQnNvUVBNNlhXYk5QWjV2OGNCbWdDZVFOVUsxTk5kQTNrNy1xNzBwNkZfc3dEc2FMYi05a2hoZGN5S3NpZ9IBdkFVX3lxTE1KY29UY2p0MDlwMkpTYnhiWkZxNzZ2NWJJRmZKbDZlNmx2c296MkpabUhlNkhMYTlnT3hPWnFIc1hMeG9salVfVFZwT1JTWjZZWG50cFhyLWU4UU5QNFJMcUVLM1lwMl9rOE84OGtOMGIta29zalE?oc=5) · [약업닷컴](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkRWUFVpY2RrUHc2MVpNbmdkNF91NTE1UkhnVnNCWGY5dndUeWlmUWdpYUpZb0tEUjhqNEZwZm1NMFRyWUVoXzVXOHJEQ19EeHI2TXd5OWduNXNHNWJhcVdTaWRIbHhCcDdPZmdvU3VSNnQwUTFaUGp6X3V4V2pLcE9rT0V3SUtzSjBDdGpwQWl4S0JlUEdhMQ?oc=5)
 
 ---
 

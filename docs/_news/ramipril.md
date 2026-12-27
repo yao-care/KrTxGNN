@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ramipril 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [뇌혈관 질환 및 뇌졸중의 진단과 치료에 관한 과학 워크숍 "꽃 피는 돌의 나라".](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZMNVlyd1FuYW4zZmM3aFE3M1UzUkl1TkN2c3NpZHhWbm85eWhsTGViYWFkRWhkT3VNbFFHSWZzU1NfLTB3TmRDSkVsamUzNXIxeTlkSl9qT0E5eHYxb1RMaFZqeGl0TExfUTllXzktMjA1ZS1LZ3RUZTJEUExEQ1FyTTBnV2dma2FCc1Bldnd0YnIycmNzVmVqRVlGd3lEMnRHWFpjSTRCRGFZRFFBZlBR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈관 질환</span>
+
+<span class="news-basis">연결 근거: “혈관 질환” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZMNVlyd1FuYW4zZmM3aFE3M1UzUkl1TkN2c3NpZHhWbm85eWhsTGViYWFkRWhkT3VNbFFHSWZzU1NfLTB3TmRDSkVsamUzNXIxeTlkSl9qT0E5eHYxb1RMaFZqeGl0TExfUTllXzktMjA1ZS1LZ3RUZTJEUExEQ1FyTTBnV2dma2FCc1Bldnd0YnIycmNzVmVqRVlGd3lEMnRHWFpjSTRCRGFZRFFBZlBR?oc=5)
+
+---
 
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [재활뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1rTzVJRmlpdk5KdDg5SlY5WDhWVE9ZTmFXNDZkbWNWZzJMbmsyV0tpcFV6OHlfN043bkxJRlZxcVNxWDg4MVY2OG5TTmtMQlI1V1VPR2tKWTZXQVVGVTUyRHd1d01BZ2NVY2Y4?oc=5)
-
----
-
-### [“13년 연구회 벗어나 독립 학회로” 심근경색학회 출범](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbVp2QkFOUVM0TVJmdFYtYVFKa2duZ0dwd1JlNTdSRDhoWFRveHoxcHVGendwaFJwQzVBUWRYbGNtSmhUaU83ekM2ckRyOV8wOHhBUzAyWG1PSXVXVFd0ZTJvdUFOU1hZ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbVp2QkFOUVM0TVJmdFYtYVFKa2duZ0dwd1JlNTdSRDhoWFRveHoxcHVGendwaFJwQzVBUWRYbGNtSmhUaU83ekM2ckRyOV8wOHhBUzAyWG1PSXVXVFd0ZTJvdUFOU1hZ?oc=5)
 
 ---
 

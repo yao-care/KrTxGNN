@@ -3,9 +3,9 @@ layout: default
 title: "말라리아 (malaria) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "말라리아 (malaria) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 4개."
+description: "말라리아 (malaria) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 4개."
 permalink: /news/malaria/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # 말라리아 (malaria) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="말라리아 (malaria) 관련 뉴스는 무엇인가요?">
-<strong>말라리아 (malaria)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 4개입니다.
+<strong>말라리아 (malaria)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [중부 및 중부 고원 지역에서 지난 50년 동안 가장 낮은 말라리아 발병률을 기록했습니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlp6N3RPVXl0MjBya2VLblB0a3loYXljM01oRkdBR2tuSkdReVJvM1FqT1FCakhGMGt3V3p0TUJ2czVJUE5HeWE3TXJoSWJJZ2xzOVdYUEtTeUIwZjZnTWFheXI0aGh6NVp1WmxLa3h3bjh6R2RlMVRwWkloSnJHT0R5UUFKaWE4VGJQOWNrNUM?oc=5)
+
+2026-12-25
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlp6N3RPVXl0MjBya2VLblB0a3loYXljM01oRkdBR2tuSkdReVJvM1FqT1FCakhGMGt3V3p0TUJ2czVJUE5HeWE3TXJoSWJJZ2xzOVdYUEtTeUIwZjZnTWFheXI0aGh6NVp1WmxLa3h3bjh6R2RlMVRwWkloSnJHT0R5UUFKaWE4VGJQOWNrNUM?oc=5)
+
+---
 
 ### [질병관리청, 말라리아 진단받았는데, 신고내역은 어디서 확인하나요?](https://news.google.com/rss/articles/CBMic0FVX3lxTE1FOThaTENZbFdFZll0LVVNTTdncUNhVjRBQk5VZ2c3OTMwUDU4SnlyeDhIMjV2Y2ZoQ3JrR184NkVHcGVVanVmbzZSNm50d3NybmFLYUxGX3NzTW5pU1NRVGhtdG1GLXBlTWY4TXVxbUxXMUU?oc=5)
 

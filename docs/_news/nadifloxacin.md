@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nadifloxacin 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/nadifloxacin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Nadifloxacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Nadifloxacin 관련 뉴스는 무엇인가요?">
-<strong>Nadifloxacin</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Nadifloxacin</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [중부 및 중부 고원 지역에서 지난 50년 동안 가장 낮은 말라리아 발병률을 기록했습니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlp6N3RPVXl0MjBya2VLblB0a3loYXljM01oRkdBR2tuSkdReVJvM1FqT1FCakhGMGt3V3p0TUJ2czVJUE5HeWE3TXJoSWJJZ2xzOVdYUEtTeUIwZjZnTWFheXI0aGh6NVp1WmxLa3h3bjh6R2RlMVRwWkloSnJHT0R5UUFKaWE4VGJQOWNrNUM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">말라리아</span>
+
+<span class="news-basis">연결 근거: “말라리아” → 예측 적응증 ‘말라리아 (malaria)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlp6N3RPVXl0MjBya2VLblB0a3loYXljM01oRkdBR2tuSkdReVJvM1FqT1FCakhGMGt3V3p0TUJ2czVJUE5HeWE3TXJoSWJJZ2xzOVdYUEtTeUIwZjZnTWFheXI0aGh6NVp1WmxLa3h3bjh6R2RlMVRwWkloSnJHT0R5UUFKaWE4VGJQOWNrNUM?oc=5)
+
+---
 
 ### [병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ibuprofen 관련 뉴스
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [류마티스관절염 산정특례, 류마티스 전문의 진단 의무화해야](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+---
+
 ### [광동제약, 퇴행성 관절염 증상 완화 돕는 ‘콘드로파워1200경구용겔’ 출시](https://news.google.com/rss/articles/CBMingFBVV95cUxOakFOZ1JLejQzMGpKZmh1dHNlNkZqT3dpcGFkbVIxX19tUHZHSEZ3aFpfUVBtaHctcjJIMURMZXVqNnU2WWYxNVlfZVR2QlRsdk5oRmx6N2NNSjFjbUV5VlJYSU5FTzZtWEU1cTY3eUtObXIwSWJzaGFXSnNpRFJhS1BkQ19LdDZLOGg5OGN0Mmt2ZVZMYUZtR0lvZU1PQQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">퇴행성 관절염</span>
@@ -91,6 +101,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [﻿대한류마티스학회, 국회 정책토론회 개최 '류마티스관절염 치료 전문성 강화 및 산정특례 제도 개선 촉구'…'﻿류마티스관절염, 전신 침범하는 복합 자가면역질환' 류마티스내과 전문의 직접 진단 및 혈청음성 산정특례 확대돼야](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
 ### [[건강 돋보기] 감기와 비슷한 RSV…어린 자녀 호흡 곤란·수유량 변화 살펴야](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5)
 
 2026-12-23 <span class="news-indication-tag">감기</span>
@@ -98,6 +118,26 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5)
+
+---
+
+### [류마티스학회, 혈청음성 류마티스관절염 산정특례 확대 제안](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBickV1ZTJUemtwU3ZsY19RYkFvZGxKNXFxSWFoX1plck1xRS0xMmhLSXh3N21TNXR5a1VIRk5pTFc5b3kwOUJncC1oelFMeEwxSXhmaHVHc2ZqZlA2aHNUb2hJSWU?oc=5)
+
+---
+
+### [대한류마티스학회, 류마티스관절염 치료 전문성 강화·산정특례 개선 촉구](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
+
+2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
 
 ---
 
@@ -198,6 +238,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “코감기” → 기존 적응증</span>
 
 출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qNHF0V1o4NUhwdk5xdkg4elVYc2FGSFU5N2Y2ZjRVX21ZMDBURmVueUhYN1p0OWhaMTFLeTZBSDRUVlhsb3dDb05XMlhraWlCZzZVR1FFUVVnNGJ2NnZPNnhYQ3g4b0NN0gFsQVVfeXFMUHdWYnRuVGxPSnpGbl9KcjdLY3VsYldmaHhOQWI2R0pSRWVvUFRCVXZxcEl1emRrZzlPMUkzSHRJTjlsLWNueXhhWHBDTjh1cm9GSU5hRHJsNXRvdG1GZ2pmM1hHWERsY0hoT1Zs?oc=5)
+
+---
+
+### [감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2a0tSc2EtOHZGbUhyaEp2NGNqajFuYkF5YVJTRGRvV3FxYmJBYXNuSG4tVXpUYWQ4MmFPX2RBWTN6VEhVQVpPbTlmcENkRkhiMVdSenRVMVFka2dldmNqc2lIZndQZk8tTlk1aTF0R3dIRHFoS01TSg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [부산일보](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2a0tSc2EtOHZGbUhyaEp2NGNqajFuYkF5YVJTRGRvV3FxYmJBYXNuSG4tVXpUYWQ4MmFPX2RBWTN6VEhVQVpPbTlmcENkRkhiMVdSenRVMVFka2dldmNqc2lIZndQZk8tTlk1aTF0R3dIRHFoS01TSg?oc=5)
 
 ---
 
@@ -361,6 +411,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [“감기 독감엔 비타민C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93QzhVVUZ1M214bmNEVm5wb2JPRC1fVmZwTDBQSzJKMjhyTkxJZEYwa0dINFRxeTFHQW5vNlV3bHFyZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93QzhVVUZ1M214bmNEVm5wb2JPRC1fVmZwTDBQSzJKMjhyTkxJZEYwa0dINFRxeTFHQW5vNlV3bHFyZw?oc=5)
+
+---
+
 ### [대한류마티스학회, 1월 17일 연수강좌…8일까지 사전등록](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV2cxdkYwOGU4N2RHVkVQdXRLMXZOTnRYSk04OFphX3d0dXJFLWt1SUpmZDFIUTdVQlkxRENGZnN5cGFCLS1kQjBZR3NLdnktWVEtazZkbVRNOXRIaUFQT29pR2k?oc=5)
 
 2026-12-19 <span class="news-indication-tag">류마티스</span>
@@ -478,66 +538,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
-
----
-
-### [감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5)
-
-2026-12-19 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5)
-
----
-
-### [“하루 걸음 수 1,000보 줄었다면?”…무릎 관절염 가능성 70% 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bb0hxam5hRDFzRlR2Zm5mSUc0TzhTVmt2WDB2eHBoaDJTLTNXNVVQeGtGakpzS1hTcktvLVR2M3RPQXd3UUZoVmZSMW1zRFdvUGFNYVRYY3ZiR1djSEE3TENzNVFiSTlBUGc?oc=5)
-
----
-
-### [Multimedia de WHIB de Weverse - [ᴡʜɪʙ:ʟɪꜱᴛ] 이기찬 - 감기 | Cover by HASEUNG](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dmtOMlRaUHlCUm0zd0VvdHpwVnVXRDJiR2J1LXZZVFd5VmtnNlhSb3JEbVhRYlJ0LTRuMi1oZURaNm9lSWMyU1NweGc2NTR3T1ROSmhTQko3S28?oc=5)
-
-2026-12-18 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [Weverse](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dmtOMlRaUHlCUm0zd0VvdHpwVnVXRDJiR2J1LXZZVFd5VmtnNlhSb3JEbVhRYlJ0LTRuMi1oZURaNm9lSWMyU1NweGc2NTR3T1ROSmhTQko3S28?oc=5)
-
----
-
-### ['피감기관장과 식사' 한동수 제주도의원에 공개경고 징계](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EcmdBQVdWLV9hc0VJcWMtTHRka2FZX3Z0RjhabFlQWGRGWnRycVZRT0hzQnZ4VlJ1LU1abXcwM3QtWUNaZEhVbDRPZ080azNQazhCR2o4NEpBd03SAWBBVV95cUxNTjdQRk5zaFlwUWtiT2NpVjNSZFJ0MlZGVEVKRUJPZ2NWRkhtUk1yLXVjcm1zM1ZTRGRPNTZCVVd3cmJMaGg3OFFBdTl4UVB6MnB3bFdmZk1aX3ZITV9DVE0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EcmdBQVdWLV9hc0VJcWMtTHRka2FZX3Z0RjhabFlQWGRGWnRycVZRT0hzQnZ4VlJ1LU1abXcwM3QtWUNaZEhVbDRPZ080azNQazhCR2o4NEpBd03SAWBBVV95cUxNTjdQRk5zaFlwUWtiT2NpVjNSZFJ0MlZGVEVKRUJPZ2NWRkhtUk1yLXVjcm1zM1ZTRGRPNTZCVVd3cmJMaGg3OFFBdTl4UVB6MnB3bFdmZk1aX3ZITV9DVE0?oc=5)
-
----
-
-### [제주도의회, 피감기관장과 식사 한동수 의원에 ‘경고’](https://news.google.com/rss/articles/CBMibkFVX3lxTE9OTzVjNkR4MGlhenlGQVJKcXRobkt5SV9fcWRtNlN2UEw4SVFRTWhzNU1waGdpa045Qjc2eDdCN05neWxRM0xWREZrOXBLZU0zZDBEdmpUeWxrMW0xYWt0X0x5WGRGclljVkdDRmVR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [제주투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE9OTzVjNkR4MGlhenlGQVJKcXRobkt5SV9fcWRtNlN2UEw4SVFRTWhzNU1waGdpa045Qjc2eDdCN05neWxRM0xWREZrOXBLZU0zZDBEdmpUeWxrMW0xYWt0X0x5WGRGclljVkdDRmVR?oc=5)
-
----
-
-### [행감 앞두고 피감기관장과 식사…한동수 제주도의원 '공개 경고' 징계](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TV0pNLXlDRV9OR0F5VG5NVy1GbnN5c2NJLS1aQ2hFcWU4LVpqcDJiMXphRmRCa2ZINE1jd2Q2bzZzTWdkdUhQSTVtdjVNUlhw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [뉴스1](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TV0pNLXlDRV9OR0F5VG5NVy1GbnN5c2NJLS1aQ2hFcWU4LVpqcDJiMXphRmRCa2ZINE1jd2Q2bzZzTWdkdUhQSTVtdjVNUlhw?oc=5)
 
 ---
 

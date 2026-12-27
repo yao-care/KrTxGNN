@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Camphor 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/camphor/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Camphor 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Camphor 관련 뉴스는 무엇인가요?">
-<strong>Camphor</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Camphor</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
+
+### [추운 날씨에 손이 보라색으로 변한다면 괴사를 유발할 수 있는 레이노 증후군을 의심해 봐야 합니다.](https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2tPX1RwdExpdU1haFNmeG5Hb0ZGWDRPZGtNamNZYlFqa2d5RlZGZjNvdDhmS1hpN285QUVUTHpRMjI3M2dRUE1QOGxfWlUwaThSSDNBSXlFeDF6djhEeGFPc1l0VElETEpPazctSWNaSnZQWTMyeFVEX3JINm1zNV9CaFpHUUQwVTAwcWVDall4aHBuZE9jWWp1QmE2bGN4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">레이노 증후군</span>
+
+<span class="news-basis">연결 근거: “레이노 증후군” → 예측 적응증 ‘Raynaud disease’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2tPX1RwdExpdU1haFNmeG5Hb0ZGWDRPZGtNamNZYlFqa2d5RlZGZjNvdDhmS1hpN285QUVUTHpRMjI3M2dRUE1QOGxfWlUwaThSSDNBSXlFeDF6djhEeGFPc1l0VElETEpPazctSWNaSnZQWTMyeFVEX3JINm1zNV9CaFpHUUQwVTAwcWVDall4aHBuZE9jWWp1QmE2bGN4?oc=5)
+
+---
 
 ### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
 

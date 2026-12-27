@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Artemether 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/artemether/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Artemether 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Artemether 관련 뉴스는 무엇인가요?">
-<strong>Artemether</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Artemether</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (12건)
+
+### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">결막염</span>
+
+<span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
+
+---
+
+### [중부 및 중부 고원 지역에서 지난 50년 동안 가장 낮은 말라리아 발병률을 기록했습니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlp6N3RPVXl0MjBya2VLblB0a3loYXljM01oRkdBR2tuSkdReVJvM1FqT1FCakhGMGt3V3p0TUJ2czVJUE5HeWE3TXJoSWJJZ2xzOVdYUEtTeUIwZjZnTWFheXI0aGh6NVp1WmxLa3h3bjh6R2RlMVRwWkloSnJHT0R5UUFKaWE4VGJQOWNrNUM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">말라리아</span>
+
+<span class="news-basis">연결 근거: “말라리아” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlp6N3RPVXl0MjBya2VLblB0a3loYXljM01oRkdBR2tuSkdReVJvM1FqT1FCakhGMGt3V3p0TUJ2czVJUE5HeWE3TXJoSWJJZ2xzOVdYUEtTeUIwZjZnTWFheXI0aGh6NVp1WmxLa3h3bjh6R2RlMVRwWkloSnJHT0R5UUFKaWE4VGJQOWNrNUM?oc=5)
+
+---
 
 ### [질병관리청, 말라리아 진단받았는데, 신고내역은 어디서 확인하나요?](https://news.google.com/rss/articles/CBMic0FVX3lxTE1FOThaTENZbFdFZll0LVVNTTdncUNhVjRBQk5VZ2c3OTMwUDU4SnlyeDhIMjV2Y2ZoQ3JrR184NkVHcGVVanVmbzZSNm50d3NybmFLYUxGX3NzTW5pU1NRVGhtdG1GLXBlTWY4TXVxbUxXMUU?oc=5)
 
