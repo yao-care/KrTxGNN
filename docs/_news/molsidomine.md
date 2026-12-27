@@ -44,6 +44,16 @@ last_modified_at: 2026-12-27
 
 ## 관련 뉴스 (50건)
 
+### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
+
+2026-12-27 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
+
+---
+
 ### [뇌혈관 질환 및 뇌졸중의 진단과 치료에 관한 과학 워크숍 "꽃 피는 돌의 나라".](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZMNVlyd1FuYW4zZmM3aFE3M1UzUkl1TkN2c3NpZHhWbm85eWhsTGViYWFkRWhkT3VNbFFHSWZzU1NfLTB3TmRDSkVsamUzNXIxeTlkSl9qT0E5eHYxb1RMaFZqeGl0TExfUTllXzktMjA1ZS1LZ3RUZTJEUExEQ1FyTTBnV2dma2FCc1Bldnd0YnIycmNzVmVqRVlGd3lEMnRHWFpjSTRCRGFZRFFBZlBR?oc=5)
 
 2026-12-26 <span class="news-indication-tag">혈관 질환</span>
@@ -151,6 +161,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “탈모증” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INlNxTUFSUWpfaHJacWttNDNudW9DZzluak5yRlVfc29rQ1p3eTJaWkNKM1R0anVfN0tEUTVER21KLVpRdmNzWWNhdGI4QWZLVDAwaXFibjF1U2JKUXFTbWR1WQ?oc=5)
+
+---
+
+### [“탈모 걱정하면서 담배는 왜 피워?”… 얼굴, 손가락, 옷에 배인 역한 냄새는?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EcnBVak5VUHpNWXV3SVo5cHZuOGJFUEI4a2pXMFpWbGN5bHZaR2ZGSkdJZ0RMd0RwRG9PR1dXS01mdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EcnBVak5VUHpNWXV3SVo5cHZuOGJFUEI4a2pXMFpWbGN5bHZaR2ZGSkdJZ0RMd0RwRG9PR1dXS01mdw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [Chosunbiz](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tnc9IBpwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tncw?oc=5)
-
----
-
-### [이윤석, 가발 벗고 탈모 상태 공개 "어머니도 우셔" (갓경규)](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEVzZZNDhzMHI2NkdGa21YTTZPeXRUVTdSMXB1WU5VZEpIUDNtUDJvUEozYm9jNDh2eDE4cFJPT2FDTnNWandnUUk5c0VESEpRTjRUUTlzR0hyUmtjRlp0MWxqLVVOZUxySXBj?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [티브이데일리](https://news.google.com/rss/articles/CBMia0FVX3lxTFBEVzZZNDhzMHI2NkdGa21YTTZPeXRUVTdSMXB1WU5VZEpIUDNtUDJvUEozYm9jNDh2eDE4cFJPT2FDTnNWandnUUk5c0VESEpRTjRUUTlzR0hyUmtjRlp0MWxqLVVOZUxySXBj?oc=5)
-
----
-
-### [매일 차 마시면 혈관질환 11%↓…단, 설탕·우유 넣으면 효과 뚝](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
-
-출처: [엔지오프레스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUNIBbEFVX3lxTFBaQ3FpNnB3RjZnZklMOF83ZDliRk14Mnp1RlkzQTNOU0JPal9LT1FiU0wwQkhqRFBta2lvaGNrTnBVME5qbTFFcDRNVFJheG8wUEVWLWxjWmhqaFI2Qk5zdGZPNWhSMGo2VGhRUA?oc=5)
 
 ---
 

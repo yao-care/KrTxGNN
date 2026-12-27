@@ -34,6 +34,14 @@ last_modified_at: 2026-12-27
 
 ## 관련 뉴스 (50건)
 
+### [“슈퍼푸드 하나보다 꾸준한 밥상” 치매 위험 낮추는 ‘마인드 식단’, 한국식 한 끼로 실천하는 법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxb19aUzZQOFk2UERyZlRYVEtoMkJUUXB5RTZ2VmM1LVBBTlY2a2dUeXZhWW4wQXEza2lIYkROb1pkUUdxMWJGYmJkNGlHdk0?oc=5)
+
+2026-12-27
+
+출처: [뉴스N연합](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxb19aUzZQOFk2UERyZlRYVEtoMkJUUXB5RTZ2VmM1LVBBTlY2a2dUeXZhWW4wQXEza2lIYkROb1pkUUdxMWJGYmJkNGlHdk0?oc=5)
+
+---
+
 ### [나이 들수록 살보다 ‘이것’ 빠지는 게 더 무섭다…치매 위험 42%↑](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PRFU4eVRWYUVoLWxTY2JoelZrNHkyc1hJbUNTTnBHM0xWckU0Nl9IOWJiTDhSSDl0MG1WRi10QXk1bjk0bmxUWEVHME9na2tMTUZIUFN0XzBOeThNaTFaLXZBd0phZS1IRWRz?oc=5)
 
 2026-12-26
@@ -423,14 +431,6 @@ last_modified_at: 2026-12-27
 2026-12-18
 
 출처: [파이낸스스코프](https://news.google.com/rss/articles/CBMiakFVX3lxTE5pZFpqdHk4YjVqZjBZb2l4b1loWnBUQlhwNmZhYjIzRVZ6ck0ycGdnakhsUnQ4RGRSUGw3SDIyRmx5bkJTdDV4MXRDMF8yXzIzRWpic1pkbF9zTC1mUFV3UmcwLXlxWkpLSXc?oc=5)
-
----
-
-### [[광학 생검의 시대 ①] 아미디스, 형광 추적자 AMDX-8050으로 루게릭병·치매 TDP-43 망막 진단 돌파구 열었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
-
-2026-12-17
-
-출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bWtJRnFUb2ZoNzJMLTdLenNBdW5xa1IwOG1fb1V6X3g5TVoxSTc0WU1MN3BkZUhnRVpCQ2NpdzBsUmVoUEdOS2RMeHBaNXlTaExsREw1QVIyZFhURUx2d0pEQzdFbDA?oc=5)
 
 ---
 

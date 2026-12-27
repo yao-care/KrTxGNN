@@ -51,16 +51,6 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [계절 변화 시기에 어린이 질병을 예방하기 위한 사전 조치.](https://news.google.com/rss/articles/CBMidEFVX3lxTFBpbHFFUHFycGwxekVNSWhFd0t2czZ6RkVaVm9uejV3bmhvdldrLWQ2ZS1IUmM1N1VkUHJndmU2UTRHVUNMeEs2NjJhdnItS096YnRWOVl5U3k5WGNCdFZTQXBzOXJjQW8yVnZ3SUJDUjhnQ0VB?oc=5)
-
-2026-12-26 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBpbHFFUHFycGwxekVNSWhFd0t2czZ6RkVaVm9uejV3bmhvdldrLWQ2ZS1IUmM1N1VkUHJndmU2UTRHVUNMeEs2NjJhdnItS096YnRWOVl5U3k5WGNCdFZTQXBzOXJjQW8yVnZ3SUJDUjhnQ0VB?oc=5)
-
----
-
 ### [류마티스관절염 산정특례, 류마티스 전문의 진단 의무화해야](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
 
 2026-12-24 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
@@ -538,6 +528,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZElTa19tLVFaWmhXb1RJcmVmOFlYTHpRVWhsS2prazh4bTRwb1ByX0xIb3hDeXRXMTlycDhscFd4RnZIVjZiTGVDeGt3VzlUc3NIaGctQVpRaVZpUzh5b3pPT3pUU3JVWWlZeA?oc=5)
+
+---
+
+### [감기 뒤끝이 8주째 계속 된다고요?···진짜 범인은 따로 있습니다](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5)
+
+2026-12-19 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OURxZThOUkI4ek1oM0hpOWJ1SWlzZWtXSTkxbEdkVDFGQzh6SnZqN0RlODlIV2FQRER1WER4UkpPRy13bzFYRkZhcVB4c3MydTltc20waGRsUdIBX0FVX3lxTE1DOU5mRER6dmJ0cVhKTVdaMkNjQW1WZjQ3b2E2eUUzXzFjT3FWNl9KOUFLRlFKLV9DUzNPMFFQTDBGTXZEZGs2UHAzYU9fOHNEbmpQMG1iRFZ2SFNURTZj?oc=5)
 
 ---
 

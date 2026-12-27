@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Riluzole 관련 뉴스는 무엇인가요?">
-<strong>Riluzole</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Riluzole</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/riluzole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
 
 ### [루게릭병 유발하는 단백질 이상 기전 규명…신경세포 손상 전부터 변화 시작](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jdWhEdmhjaTEzOVFzaVhHVGJzUzJHU3VwaDJTVWtqWWVWbFlGa1BOME9ucmhfWFpoSWlfRHdGNkk4aDN2YXI4dXJ1ZFBnMEd5XzRRekhKZERHTi1UMEpQSGZweG40VjVrS2JROQ?oc=5)
 
@@ -129,6 +129,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “루게릭병” → 기존 적응증</span>
 
 출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
+
+---
+
+### [주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
 
 ---
 

@@ -38,6 +38,16 @@ last_modified_at: 2026-12-27
 
 ## 관련 뉴스 (50건)
 
+### [“슈퍼푸드 하나보다 꾸준한 밥상” 치매 위험 낮추는 ‘마인드 식단’, 한국식 한 끼로 실천하는 법](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxb19aUzZQOFk2UERyZlRYVEtoMkJUUXB5RTZ2VmM1LVBBTlY2a2dUeXZhWW4wQXEza2lIYkROb1pkUUdxMWJGYmJkNGlHdk0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [뉴스N연합](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxb19aUzZQOFk2UERyZlRYVEtoMkJUUXB5RTZ2VmM1LVBBTlY2a2dUeXZhWW4wQXEza2lIYkROb1pkUUdxMWJGYmJkNGlHdk0?oc=5)
+
+---
+
 ### [나이 들수록 살보다 ‘이것’ 빠지는 게 더 무섭다…치매 위험 42%↑](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PRFU4eVRWYUVoLWxTY2JoelZrNHkyc1hJbUNTTnBHM0xWckU0Nl9IOWJiTDhSSDl0MG1WRi10QXk1bjk0bmxUWEVHME9na2tMTUZIUFN0XzBOeThNaTFaLXZBd0phZS1IRWRz?oc=5)
 
 2026-12-26 <span class="news-indication-tag">치매</span>
@@ -320,7 +330,7 @@ last_modified_at: 2026-12-27
 
 ### [주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
 
-2026-12-22 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span>
+2026-12-22 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
 
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VeFBMNFJqR3JKZnZ2cnNlcFowdTNweEp5OVFwYm9feHhZLVZ2TkRNY0w3TGluVDQwYk50Rlc2UkFFdm8xRHNhZTFQTU5mNEk?oc=5)
-
----
-
-### ["달걀프라이 만들 때 '이 한 방울' 올려 보세요"… 담백하면서도 건강하게 먹는 방법입니다](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2o3R1lsbkREYW9qRFg0S3lxUDdKSEpZeFBYNWZGZ1EyX2lyclM4R1N4WWZRWUxCS1labl9ObWNPdDdEdkZ2WDlOOEI0YW5TX1Rwcl80aUpXZkVKNFdQXzNxQjBkY3RLVUJ4dFAtMNIBc0FVX3lxTE15TmU5aDRVTmNuNnBGYTlwRGpId2ZTcjF5b2x3SkVqVFBQVWpwQ09GeXdsSDdFbzhzc3B3MDJJbVJUdmVQeDY2YldkSEVxdzNTNXdJd0RZOGFNSEpySlk1eVFSejZucXFQOUdER3hVMW00V28?oc=5)
-
-2026-12-19 <span class="news-indication-tag">심장병</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [아던트뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2o3R1lsbkREYW9qRFg0S3lxUDdKSEpZeFBYNWZGZ1EyX2lyclM4R1N4WWZRWUxCS1labl9ObWNPdDdEdkZ2WDlOOEI0YW5TX1Rwcl80aUpXZkVKNFdQXzNxQjBkY3RLVUJ4dFAtMNIBc0FVX3lxTE15TmU5aDRVTmNuNnBGYTlwRGpId2ZTcjF5b2x3SkVqVFBQVWpwQ09GeXdsSDdFbzhzc3B3MDJJbVJUdmVQeDY2YldkSEVxdzNTNXdJd0RZOGFNSEpySlk1eVFSejZucXFQOUdER3hVMW00V28?oc=5)
 
 ---
 

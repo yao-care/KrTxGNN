@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Benzbromarone 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/benzbromarone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Benzbromarone 관련 뉴스
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [베트남 북부는 혹독한 추위를 경험합니다. 추위를 이겨내기 위한 위험한 방법들을 피하세요.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
+
+---
 
 ### [흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVjZrZ09CcEo4b0psLVlYckk1QVA0c2xhN0F2WEphVExwMVk0dVlSeXdNNmV2ZkVBMS1VaXYtNUdwU0FGejJIeEVKLUMzZnNQ?oc=5)
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XSVFTa1FJQzJuYjNONXh1WHdua3QwbHZpblEtX29FeGFiZ0JxcVpZU19IYVdVSTcyLVBQZjdLRXNnQldHMFotdV9ad2JBV1hCMDBsMWotMWNWNUI4NmsyRHRYTWNlYTBHM1E?oc=5)
-
----
-
-### [국내 성인 1361만 명이 고혈압… 혈압 관리에 잇몸 건강도 챙겨야](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
-
-2026-12-06 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
 
 ---
 

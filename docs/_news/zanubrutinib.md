@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Zanubrutinib 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Zanubrutinib 관련 뉴스
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-24
 
 ### [머리에타·메니피도 유잉육종 조사 촉구…시와 교육구가 공동 성명](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44WlRBQk1HSDdqRFFDYWlfTGg1WUJRRHNxVE4wYXNHRDU5QUloNjlTLTNVRy15Rk9KN2poQVplTmI0bFdnTURZRnZxLUVFVDY5aEd3TnNXLXVTVDJaTDRkc0FtaXY?oc=5)
 
-2026-12-23 <span class="news-indication-tag">암</span> <span class="news-indication-tag">유잉육종</span>
+2026-12-23 <span class="news-indication-tag">유잉육종</span>
 
 <span class="news-basis">연결 근거: “유잉육종” → 예측 적응증 ‘유잉육종 (Ewing sarcoma)’ (L5)</span>
 

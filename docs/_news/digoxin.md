@@ -38,6 +38,16 @@ last_modified_at: 2026-12-27
 
 ## 관련 뉴스 (50건)
 
+### [베트남 북부는 혹독한 추위를 경험합니다. 추위를 이겨내기 위한 위험한 방법들을 피하세요.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
+
+---
+
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
-
----
-
-### [복잡한 관상동맥질환, 우회술 장기 이점은 심근경색·재시술 감소](https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVm44NGdpeC1CVzVEeDlvcXFhckxOWTEwblhGazliQlNndDJjeHBxaXBFVzlya2xMRlZuZTNMY0QzeFRQdE91NDJFTldNTTdBNHM4ZlNkQTVHcWlxVWpQMEJFLUpIZk5GRWw2NQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">관상동맥질환</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVm44NGdpeC1CVzVEeDlvcXFhckxOWTEwblhGazliQlNndDJjeHBxaXBFVzlya2xMRlZuZTNMY0QzeFRQdE91NDJFTldNTTdBNHM4ZlNkQTVHcWlxVWpQMEJFLUpIZk5GRWw2NQ?oc=5)
 
 ---
 

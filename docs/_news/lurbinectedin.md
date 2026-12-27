@@ -334,6 +334,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
+
+---
+
 ### [류마티스관절염, 치료 전문성 강화 및 산정특례 제도 개선 시급](https://news.google.com/rss/articles/CBMickFVX3lxTE9hcVNVUXpJRDVueFloQTBJQmZfYTNsT3IzRnVXa3plWmM1b2I3X2lEa1FOZWFIczY0UEJUdGluOTlqVXdLN3BGUjlaOWFLM0ZUN0dxU29SR3ZKWjBNUHcweFpSTDVMOXItdjBZaXJfZnlkUQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">류마티스관절염</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
 
 출처: [에너지안전신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTE1zaGRhT19BamFsQk03Qk9MS2lmajhNV2haTnpCUWZpQ3p2STNOS0dCYkp2anlhYlZ0bDZsOUtUWnlZUHRSQWdJU3lRMy1Bc2xJMzBGZzVWRW9GdkYwT3lxMXQ?oc=5)
-
----
-
-### [[ESMO Asia 2026] 타그리소, EGFR 양성 비소세포폐암 영역 확장](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxQU5XcFBYOUFRaHZNdWJrY3BRQjZiRG10Q0cxOFZFa1hES0tuZFppOVh6ODhDd0hvMkNoSGp3bTA2NGdON3VidlczeTlVWVlteDF6a3QwVGF1aUQzZ0dQdklaSUw5R3FO?oc=5)
-
-2026-12-05 <span class="news-indication-tag">소세포폐암</span>
-
-<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxQU5XcFBYOUFRaHZNdWJrY3BRQjZiRG10Q0cxOFZFa1hES0tuZFppOVh6ODhDd0hvMkNoSGp3bTA2NGdON3VidlczeTlVWVlteDF6a3QwVGF1aUQzZ0dQdklaSUw5R3FO?oc=5)
 
 ---
 

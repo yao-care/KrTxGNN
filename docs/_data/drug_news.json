@@ -478,7 +478,7 @@
     {
       "url": "/news/arginine/",
       "title": "Arginine 관련 뉴스",
-      "count": 33
+      "count": 41
     },
     {
       "url": "/news/hepatitis/",
@@ -486,14 +486,14 @@
       "count": 24
     },
     {
+      "url": "/news/gastroparesis/",
+      "title": "위마비 (gastroparesis) 관련 뉴스",
+      "count": 9
+    },
+    {
       "url": "/news/epilepsy/",
       "title": "뇌전증 (epilepsy) 관련 뉴스",
       "count": 8
-    },
-    {
-      "url": "/news/gastroparesis/",
-      "title": "위마비 (gastroparesis) 관련 뉴스",
-      "count": 1
     }
   ],
   "/drugs/aripiprazole/": [
@@ -561,7 +561,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/vascular-disease/",
@@ -595,7 +595,7 @@
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/epilepsy/",
@@ -799,7 +799,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/glaucoma/",
@@ -811,17 +811,17 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin 관련 뉴스",
-      "count": 6
+      "count": 14
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "위마비 (gastroparesis) 관련 뉴스",
+      "count": 9
     },
     {
       "url": "/news/dyspepsia/",
       "title": "소화불량 (dyspepsia) 관련 뉴스",
       "count": 5
-    },
-    {
-      "url": "/news/gastroparesis/",
-      "title": "위마비 (gastroparesis) 관련 뉴스",
-      "count": 1
     }
   ],
   "/drugs/biperiden/": [
@@ -1054,12 +1054,12 @@
     {
       "url": "/news/cabozantinib/",
       "title": "Cabozantinib 관련 뉴스",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/liposarcoma/",
@@ -1184,13 +1184,13 @@
       "count": 50
     },
     {
-      "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "혈압 (hypertension) 관련 뉴스",
+      "url": "/news/diabetes-mellitus/",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -1890,7 +1890,7 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine 관련 뉴스",
-      "count": 39
+      "count": 47
     },
     {
       "url": "/news/acne/",
@@ -1898,14 +1898,14 @@
       "count": 33
     },
     {
+      "url": "/news/gastroparesis/",
+      "title": "위마비 (gastroparesis) 관련 뉴스",
+      "count": 9
+    },
+    {
       "url": "/news/conjunctivitis/",
       "title": "결막염 (conjunctivitis) 관련 뉴스",
       "count": 2
-    },
-    {
-      "url": "/news/gastroparesis/",
-      "title": "위마비 (gastroparesis) 관련 뉴스",
-      "count": 1
     },
     {
       "url": "/news/pharyngitis/",
@@ -2225,7 +2225,7 @@
     {
       "url": "/news/desoximetasone/",
       "title": "Desoximetasone 관련 뉴스",
-      "count": 38
+      "count": 40
     },
     {
       "url": "/news/psoriasis/",
@@ -2235,7 +2235,7 @@
     {
       "url": "/news/alopecia-areata/",
       "title": "원형탈모 (alopecia areata) 관련 뉴스",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/desvenlafaxine/": [
@@ -2742,16 +2742,16 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Erdafitinib 관련 뉴스",
-      "count": 39
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 18
+      "count": 40
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스",
+      "count": 19
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
       "count": 18
     },
     {
@@ -3043,12 +3043,12 @@
     {
       "url": "/news/finasteride/",
       "title": "Finasteride 관련 뉴스",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/hypertrichosis/",
@@ -3133,7 +3133,7 @@
     {
       "url": "/news/fluocinonide/",
       "title": "Fluocinonide 관련 뉴스",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/dermatitis/",
@@ -3141,14 +3141,14 @@
       "count": 17
     },
     {
+      "url": "/news/alopecia-areata/",
+      "title": "원형탈모 (alopecia areata) 관련 뉴스",
+      "count": 8
+    },
+    {
       "url": "/news/dermatitis-atopic/",
       "title": "아토피피부염 (dermatitis, atopic) 관련 뉴스",
       "count": 7
-    },
-    {
-      "url": "/news/alopecia-areata/",
-      "title": "원형탈모 (alopecia areata) 관련 뉴스",
-      "count": 6
     }
   ],
   "/drugs/fluorescein/": [
@@ -3424,7 +3424,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3565,7 +3565,7 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone 관련 뉴스",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/dermatitis/",
@@ -3575,7 +3575,7 @@
     {
       "url": "/news/alopecia-areata/",
       "title": "원형탈모 (alopecia areata) 관련 뉴스",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/hydroquinone/": [
@@ -3820,7 +3820,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3842,7 +3842,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4009,12 +4009,12 @@
     {
       "url": "/news/l-alanine/",
       "title": "L-Alanine 관련 뉴스",
-      "count": 1
+      "count": 9
     },
     {
       "url": "/news/gastroparesis/",
       "title": "위마비 (gastroparesis) 관련 뉴스",
-      "count": 1
+      "count": 9
     }
   ],
   "/drugs/l-carnitine/": [
@@ -4087,29 +4087,29 @@
     {
       "url": "/news/l-histidine/",
       "title": "L-Histidine 관련 뉴스",
-      "count": 3
+      "count": 11
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "위마비 (gastroparesis) 관련 뉴스",
+      "count": 9
     },
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "원발성 경화성 담관염 (sclerosing cholangitis) 관련 뉴스",
       "count": 2
-    },
-    {
-      "url": "/news/gastroparesis/",
-      "title": "위마비 (gastroparesis) 관련 뉴스",
-      "count": 1
     }
   ],
   "/drugs/l-isoleucine/": [
     {
       "url": "/news/l-isoleucine/",
       "title": "L-Isoleucine 관련 뉴스",
-      "count": 1
+      "count": 9
     },
     {
       "url": "/news/gastroparesis/",
       "title": "위마비 (gastroparesis) 관련 뉴스",
-      "count": 1
+      "count": 9
     }
   ],
   "/drugs/l-serine/": [
@@ -4385,13 +4385,13 @@
       "count": 50
     },
     {
-      "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "혈압 (hypertension) 관련 뉴스",
+      "url": "/news/diabetes-mellitus/",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -4431,13 +4431,13 @@
       "count": 50
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
-      "count": 18
-    },
-    {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스",
+      "count": 19
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "류마티스관절염 (rheumatoid arthritis) 관련 뉴스",
       "count": 18
     },
     {
@@ -4698,7 +4698,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4710,12 +4710,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "Minoxidil 관련 뉴스",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -4768,7 +4768,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/vascular-disease/",
@@ -4985,7 +4985,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/osteoarthritis/",
@@ -5063,7 +5063,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
@@ -5175,7 +5175,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
@@ -5222,13 +5222,13 @@
       "count": 50
     },
     {
-      "url": "/news/diabetes-mellitus/",
-      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "혈압 (hypertension) 관련 뉴스",
+      "url": "/news/diabetes-mellitus/",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -5485,12 +5485,12 @@
     {
       "url": "/news/pemigatinib/",
       "title": "Pemigatinib 관련 뉴스",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/cytomegalovirus-infection/",
@@ -5803,7 +5803,7 @@
     {
       "url": "/news/alopecia-areata/",
       "title": "원형탈모 (alopecia areata) 관련 뉴스",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/pregabalin/": [
@@ -6121,12 +6121,12 @@
     {
       "url": "/news/riluzole/",
       "title": "Riluzole 관련 뉴스",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/rimegepant/": [
@@ -6381,12 +6381,12 @@
     {
       "url": "/news/sennosides/",
       "title": "Sennosides 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     }
   ],
   "/drugs/serine/": [
@@ -6692,7 +6692,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/arthritis/",
@@ -6797,7 +6797,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/arthritis/",
@@ -7280,7 +7280,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Prednisolone 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Prednisolone 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [잠 못 드는 밤과 두근거림 뒤 생긴 빈자리, 원형탈모 자율신경 상태 살펴야](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXJONnVPVUlHY3M4S01walFKTUlnbjZudjIxTU1kNFhnczh0LWgyR1ozT0lNTGFvUUk5TENFLXNKX002Z3ZsVEhlN3I4emMycHQyMENmanJRdERPcFNLSHd1UkdrM3hzTmNSSg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXJONnVPVUlHY3M4S01walFKTUlnbjZudjIxTU1kNFhnczh0LWgyR1ozT0lNTGFvUUk5TENFLXNKX002Z3ZsVEhlN3I4emMycHQyMENmanJRdERPcFNLSHd1UkdrM3hzTmNSSg?oc=5)
+
+---
 
 ### [올루미언트, 다양한 부위 원형탈모 개선](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZmpYUXl5dG90c3R3anlVQWJMbWRzWDBJNkpQUFJnRkNtSGRUeTFsVGw0QUtnUWdCSkhOYTRveUFsd1FnZF9md3ZieDNkaklDbTdYM3djLW1YdkVhLXBFWDNXTS13bUdT?oc=5)
 
@@ -90,6 +100,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
 출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYMWVuTWd0V1pRVlJwdUpBWDIzRmZEeFhCUC1qclpmZ05IUW1EVzdyc2U5Zl8taldFdWRNdHlYUDNKYlU5TWRGbm9KeXcxQQ?oc=5)
+
+---
+
+### [항암제 별 두피 부작용 다양…표적치료제 '탈색'·면역항암제 '원형탈모'도](https://news.google.com/rss/articles/CBMickFVX3lxTE1naDhLUlpsU2o5WEJobG9JbU05UHIwaVluME8tWHJpZEZDa0pYVXgxRWVUU3lpVEFKejFZRFRzeGxycGpnSEFaZnhtdjBWU19RS3hJTFkwUGxnY2FpVXFBVk8xN1d6ZV84d1F2RDVleVZZZ9IBdkFVX3lxTE4yQWQ0aVlySUR1OXczSVA1NHBYNFBxMGxCbDA2OW4tdEpxZEFCQ0xfTV9NdUliYVdEQURfU1RSZ3pQeDlUZTZnbzVmcnlMckZxeTFCVGVRVmppd1dmQmNtanhvN2d0TGZRN21FdXJ2Rzg5N2djTFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1naDhLUlpsU2o5WEJobG9JbU05UHIwaVluME8tWHJpZEZDa0pYVXgxRWVUU3lpVEFKejFZRFRzeGxycGpnSEFaZnhtdjBWU19RS3hJTFkwUGxnY2FpVXFBVk8xN1d6ZV84d1F2RDVleVZZZ9IBdkFVX3lxTE4yQWQ0aVlySUR1OXczSVA1NHBYNFBxMGxCbDA2OW4tdEpxZEFCQ0xfTV9NdUliYVdEQURfU1RSZ3pQeDlUZTZnbzVmcnlMckZxeTFCVGVRVmppd1dmQmNtanhvN2d0TGZRN21FdXJ2Rzg5N2djTFE?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1XU1hWODdEV01WZTZlTXFKUVpVQWVsZ1FoVW1aemx0dl9RdkRUaEVuVi1UT21nYUNoQ01xdG5wdzVuWW9wLW5kQ1BYeGdDa1U1ZktHSUJGZmNSSHNmcTZ0WDdUR2NORE5SXzdaaQ?oc=5)
-
----
-
-### [원형탈모 치료제가 백반증까지…화이자 '리트풀로' 영토 확장](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mXzdoU0dQeV9JWThxZFlXYjVhMHNNS0FWR3puLXlXcVloR3VNXzg4bGFDdERMbnpZbkJlbTctV2NJZjlLSmNfVFpFeHVoM1Z0eks0SWlxNzVENDVfUS1XMWxhRHpsWWZselZ3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">원형탈모</span>
-
-<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
-
-출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mXzdoU0dQeV9JWThxZFlXYjVhMHNNS0FWR3puLXlXcVloR3VNXzg4bGFDdERMbnpZbkJlbTctV2NJZjlLSmNfVFpFeHVoM1Z0eks0SWlxNzVENDVfUS1XMWxhRHpsWWZselZ3?oc=5)
-
----
-
-### [빔젤릭스, 건선성 관절염 및 강직성 척추염 치료까지 급여 확대](https://news.google.com/rss/articles/CBMickFVX3lxTE1lc3JsYUFHTWJGM1J0N183SjdLNXlDWXpwQW1qMkozdzNIYWFQVHo4RS1sS1lvbGxTY2IzYmVUN19QbXV6VDM5eEtVd0pULWU2OUFxZDJOUlNEaTlhV0dQRGQyY3FZTHJCTlRpdzNFVjNRQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
-
-<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
-
-출처: [의협신문](https://news.google.com/rss/articles/CBMickFVX3lxTE1lc3JsYUFHTWJGM1J0N183SjdLNXlDWXpwQW1qMkozdzNIYWFQVHo4RS1sS1lvbGxTY2IzYmVUN19QbXV6VDM5eEtVd0pULWU2OUFxZDJOUlNEaTlhV0dQRGQyY3FZTHJCTlRpdzNFVjNRQQ?oc=5) · [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5pcWZvMHFPSkpDY09jMEtyV01yMnVHam1uN3h2MU9WbmVvNTYyRDdOMExiS0Z6MEl6RmhtaHg4MGZpTE5h?oc=5)
 
 ---
 

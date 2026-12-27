@@ -43,6 +43,14 @@ last_modified_at: 2026-12-27
 
 ---
 
+### ["채소·과일 바빠서 못 먹어" 이런 사람 위한 '로우코어 주스' 뭐길래 - 서플 뉴스](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5scjd2ZmpQYU1WYWdqaHZxOV90QzRWbGxEYi1LTUo3dWxlbDkzQVZHSW1ISzBaYlFSZG5LbUc4REVWUlo0aUtpQTdrRXpBY2tWbl9VbTVHb1NNYWtm?oc=5)
+
+2026-12-26
+
+출처: [서플 뉴스](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5scjd2ZmpQYU1WYWdqaHZxOV90QzRWbGxEYi1LTUo3dWxlbDkzQVZHSW1ISzBaYlFSZG5LbUc4REVWUlo0aUtpQTdrRXpBY2tWbl9VbTVHb1NNYWtm?oc=5)
+
+---
+
 ### [유방암 생존자 심장병 예측 8.3%, 실제는 16.4%… 1만 2,000명 분석](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SU1pwNHlVbzAtMVlsNG5ONHl6Q0I2eVBzWVYyN0ZWSEViQ3ZmSHQ4TlhoenpFelJJS2dOdGlleTRReXBWRVlJYWVOYUd5Nms?oc=5)
 
 2026-12-25
@@ -424,14 +432,6 @@ last_modified_at: 2026-12-27
 2026-12-06
 
 출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
-
----
-
-### [독감 걸리면 심근경색 위험 6배…심혈관질환도 주의해야](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
-
-2026-12-05
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Minoxidil 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Minoxidil 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Minoxidil 관련 뉴스는 무엇인가요?">
-<strong>Minoxidil</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Minoxidil</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (49건)
+## 관련 뉴스 (50건)
+
+### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
+
+2026-12-27 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
+
+---
 
 ### [스트레스, 영양불균형이 여성탈모의 원인? 예방은 ‘비비스칼’](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxb2FsVExoT2EwWTRQeTZJaWtWOFVFdV9Ca1lUZ1o5WVQzaERMNDdBOUN6bkxmejFwU2xsNno0U3NGS3d1TjAzdFZrU1dWdV9HYnlxOXlCd3FsT29qU2JhNDZZcDE?oc=5)
 
@@ -131,6 +141,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “탈모증” → 기존 적응증</span>
 
 출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INlNxTUFSUWpfaHJacWttNDNudW9DZzluak5yRlVfc29rQ1p3eTJaWkNKM1R0anVfN0tEUTVER21KLVpRdmNzWWNhdGI4QWZLVDAwaXFibjF1U2JKUXFTbWR1WQ?oc=5)
+
+---
+
+### [“탈모 걱정하면서 담배는 왜 피워?”… 얼굴, 손가락, 옷에 배인 역한 냄새는?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EcnBVak5VUHpNWXV3SVo5cHZuOGJFUEI4a2pXMFpWbGN5bHZaR2ZGSkdJZ0RMd0RwRG9PR1dXS01mdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EcnBVak5VUHpNWXV3SVo5cHZuOGJFUEI4a2pXMFpWbGN5bHZaR2ZGSkdJZ0RMd0RwRG9PR1dXS01mdw?oc=5)
 
 ---
 
@@ -521,16 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
 
 출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
-
----
-
-### [“다들 잘못 알고 있다”…의사가 말하는 탈모 예방하는 데 가장 중요한 습관](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
 
 ---
 

@@ -53,6 +53,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
+
+2026-12-27 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
+
+---
+
 ### [골관절염도 치료된다. 닥터존 광교점 1월 26일 오픈](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zY2pFZ0N4cFJ0aXh1UGlUTzdDVHB5UGNXRnFSbGtuc29yLU1kNGNlMGtDZGxkUjRSZkVjRzRDX21mOEhPRTJHeE5ZTlJLdw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">골관절염</span>
@@ -250,6 +260,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
+
+---
+
+### [“탈모 걱정하면서 담배는 왜 피워?”… 얼굴, 손가락, 옷에 배인 역한 냄새는?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EcnBVak5VUHpNWXV3SVo5cHZuOGJFUEI4a2pXMFpWbGN5bHZaR2ZGSkdJZ0RMd0RwRG9PR1dXS01mdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EcnBVak5VUHpNWXV3SVo5cHZuOGJFUEI4a2pXMFpWbGN5bHZaR2ZGSkdJZ0RMd0RwRG9PR1dXS01mdw?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0VnlPQWFiQ2RPNWlEaHczLTJYSGd1RE5jbkpkQ19ZNTJhVmhSX0JISXpCZWtjMGplUzhfLWJFRmdOLVlPUjhXT0FEWVI2cDBoaU5CaDczVVVPUQ?oc=5)
-
----
-
-### [‘탈모’ 이윤석, 가발 벗은 동영상 하루만에 100만 돌파했다…이경규 ‘활짝’[Oh!쎈 이슈]](https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWdIBpwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [Chosunbiz](https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWdIBpwFBVV95cUxOR0J3ZUR4ckttRmpodHd0N3dWWFkzYUpITGc4YndOMXhGZGNBdTFjRjZzdjcwRVROQllfOFhPRHJlVVhuMkpZenF3cl9nLTRQUzJmWndxa1BodlB1WWVyODZzYWFrWlNfNnZKRGtoc3F0X0x0RmdLa3F3Y0U4OWRGQ1hYcGd6R1FOSTNIT3BmRTZWd005Yzlnd2U0OXduVW1kY3hGTVVCWQ?oc=5) · [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SYzZVOUdjUDRlOG0wU0VqRVJMcFFoQWplbzFzNHNhb3BTU1ZoLWlQTWIxWC1kZXg1QktYMkJkaElpdVU1RlpwcXVwY0wxMS1QR2szYw?oc=5)
-
----
-
-### [풍성한 줄 알았는데…이윤석·하하, 가발부터 탈모약까지 '웃픈 고백' [엑's 이슈]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnajgtVXVXNmJvUFlNSXVubXpVckE2MUI2WlhEQ2RDZnR5V1pYZ0tUZGQ0dkR5NnpJTGU2dWo1aGNxcFVqVlN2WUhmQjJvQzRBX3RMUw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [엑스포츠뉴스](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnajgtVXVXNmJvUFlNSXVubXpVckE2MUI2WlhEQ2RDZnR5V1pYZ0tUZGQ0dkR5NnpJTGU2dWo1aGNxcFVqVlN2WUhmQjJvQzRBX3RMUw?oc=5)
 
 ---
 

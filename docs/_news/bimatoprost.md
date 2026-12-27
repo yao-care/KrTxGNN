@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bimatoprost 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Bimatoprost 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
+
+2026-12-27 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
+
+---
 
 ### [스트레스, 영양불균형이 여성탈모의 원인? 예방은 ‘비비스칼’](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxb2FsVExoT2EwWTRQeTZJaWtWOFVFdV9Ca1lUZ1o5WVQzaERMNDdBOUN6bkxmejFwU2xsNno0U3NGS3d1TjAzdFZrU1dWdV9HYnlxOXlCd3FsT29qU2JhNDZZcDE?oc=5)
 
@@ -131,6 +141,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “탈모증” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INlNxTUFSUWpfaHJacWttNDNudW9DZzluak5yRlVfc29rQ1p3eTJaWkNKM1R0anVfN0tEUTVER21KLVpRdmNzWWNhdGI4QWZLVDAwaXFibjF1U2JKUXFTbWR1WQ?oc=5)
+
+---
+
+### [“탈모 걱정하면서 담배는 왜 피워?”… 얼굴, 손가락, 옷에 배인 역한 냄새는?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EcnBVak5VUHpNWXV3SVo5cHZuOGJFUEI4a2pXMFpWbGN5bHZaR2ZGSkdJZ0RMd0RwRG9PR1dXS01mdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EcnBVak5VUHpNWXV3SVo5cHZuOGJFUEI4a2pXMFpWbGN5bHZaR2ZGSkdJZ0RMd0RwRG9PR1dXS01mdw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
 
 출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HRXRuN0ZJUmNuMU5VYTQ1RmNYMHVOUko5Z1lsdmYxMDZCcm9sTF9zYmE1azAybkZ0dU9lZHVKSWM3eGpsNE1DdUpVc283ZmpzRjdUbjFZc0dTTU8yQUxr?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTFB4c2VzbmxaYVFuRjlmMFQ1WWM2UnRBRm1KT29wak11UzM5d0E0SUl6STF3aXJLVEdXc0JUajBWYmY0NVRVemRwclZPX2kyMFlVQnRVb2xXS25qWDBCZXFQUm5jYm9vbzdOVWFCSEdCbw?oc=5)
-
----
-
-### [뉴롭티카, 신규 기전 녹내장·황반변성 신약 개발 본격화…영장류 검증 돌입](https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVUFEVzZMQnNQZmRRTC1pQWFvdFBxOVIwY2tITHY0bnZrSHFyQlRLM0tpQkl6b0h3NmtaOWROdVVzbmZOVWdzQzZmRlJQVFppb1o2TFh0N3dkSy1aczk0VC00cXZwSTYxRWh2UNIBcEFVX3lxTE9SUDdWclZ5QXhoR2sxTWtJX0NJc2FaUVB6emFQemdFWXg4QVpyekljb0wyTndtT01JalJhaHhsVGlOeHpiOU9QVjdhNlIzRTA3QTdlRzhoX1g2U3JlS1pQNHlrTF84UUF1N2g2aHZtUEQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">녹내장</span>
-
-<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVUFEVzZMQnNQZmRRTC1pQWFvdFBxOVIwY2tITHY0bnZrSHFyQlRLM0tpQkl6b0h3NmtaOWROdVVzbmZOVWdzQzZmRlJQVFppb1o2TFh0N3dkSy1aczk0VC00cXZwSTYxRWh2UNIBcEFVX3lxTE9SUDdWclZ5QXhoR2sxTWtJX0NJc2FaUVB6emFQemdFWXg4QVpyekljb0wyTndtT01JalJhaHhsVGlOeHpiOU9QVjdhNlIzRTA3QTdlRzhoX1g2U3JlS1pQNHlrTF84UUF1N2g2aHZtUEQ?oc=5)
-
----
-
-### [한림대성심병원 백성욱 교수, 한국녹내장학회 '우수연구자상' 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRFBURl9DSWJxT05BU2xhRXplQW90MzhxZDR1U0tiOFpRVVNXUERNaGpBbmNoUmlBVUNFaHVpR2xtNjJKamRMbkdfMzRlcXNBZzUwYk9aYnpaUWNnVWw0NVg1bVZOaFJPeXc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">녹내장</span>
-
-<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
-
-출처: [컨슈머타임스](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRFBURl9DSWJxT05BU2xhRXplQW90MzhxZDR1U0tiOFpRVVNXUERNaGpBbmNoUmlBVUNFaHVpR2xtNjJKamRMbkdfMzRlcXNBZzUwYk9aYnpaUWNnVWw0NVg1bVZOaFJPeXc?oc=5) · [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VeWVWOVZOeVVpTFBVbmFsTFZ6VmktRXlNTVdhcGhKellvNldxTm1zRUVvM1ROZUNRVzhVbjRBQU93SUh3eHhwLTE3QURCRUU0Vnd4OEhKZGI?oc=5) · [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNVo2TUxzdHJ2V3RPN3pJNnp1WDF2WDh4R3pvclZ1MkJ6eDdseGsxdjF5V2NaUXo1ejFtd0VkSmlkRWU5aHNvTnpsTW82WGlVcjNkR1k3V2ltQ0JBa2FMemYzdVhmVWd2MUE?oc=5)
 
 ---
 

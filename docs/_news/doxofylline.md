@@ -64,6 +64,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### ["채소·과일 바빠서 못 먹어" 이런 사람 위한 '로우코어 주스' 뭐길래 - 서플 뉴스](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5scjd2ZmpQYU1WYWdqaHZxOV90QzRWbGxEYi1LTUo3dWxlbDkzQVZHSW1ISzBaYlFSZG5LbUc4REVWUlo0aUtpQTdrRXpBY2tWbl9VbTVHb1NNYWtm?oc=5)
+
+2026-12-26 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [서플 뉴스](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5scjd2ZmpQYU1WYWdqaHZxOV90QzRWbGxEYi1LTUo3dWxlbDkzQVZHSW1ISzBaYlFSZG5LbUc4REVWUlo0aUtpQTdrRXpBY2tWbl9VbTVHb1NNYWtm?oc=5)
+
+---
+
 ### [추운 날씨에 노인에게 호흡곤란증후군이 발생할 수 있음을 경고합니다.](https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRUZTeDRRdjJqZG1zSUgyQlZ2a1k5Z3FZNEtwU3FnSW9icU1wTUpVcnF2WlYyOTBfR3VMTzJLZlU4R1J3R09CWElRbnhjQmp6SVlUeV9UWkpBM3MxUDUwcC1VcnkxUzgyRDVEeUN2UVU1SkhKMkFseW53TQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">호흡곤란</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
 
 출처: [데일리엔뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTzB0V190clZzWk1RZ2hOYmprN3BrdmJCRjJodmRqRVpkMFdNMjVHTmpVMENRdmptckhwVEVZNHBRWDlENFgyeFczYnc1Q21QYS1RUGtJYXRsUQ?oc=5)
-
----
-
-### [경기도, 닭 전염성기관지염 유전형 분석으로 맞춤형 백신 방역체계 구축](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIZlBSUFFmZ082Y3ZlR0hUckgwNG5IeUNYT3pjWjI4UE5aV1BJaEJyZkNDYzNyRzVGUE91bEpxQmRQZ0hkNmxlVVJ0YnZIVkhfdzlsTzFEclVicUFDTzltSU5acjdMTXEw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">기관지염</span>
-
-<span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
-
-출처: [경기도정신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIZlBSUFFmZ082Y3ZlR0hUckgwNG5IeUNYT3pjWjI4UE5aV1BJaEJyZkNDYzNyRzVGUE91bEpxQmRQZ0hkNmxlVVJ0YnZIVkhfdzlsTzFEclVicUFDTzltSU5acjdMTXEw?oc=5)
 
 ---
 

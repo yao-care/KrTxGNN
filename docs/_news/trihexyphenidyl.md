@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Trihexyphenidyl 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Trihexyphenidyl 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 관련 뉴스 (22건)
+
+### [잠드는 시간 불규칙한 사람, 파킨슨병 위험 높다](https://news.google.com/rss/articles/CBMif0FVX3lxTE9icjlqN2tja3pPX0xDMnU2bnNnWlBxYWVHeDJrb3BVb0xMT1lrVE1pVlNCT3h1VUQxUDlmWngzTDVxQ0Q0QkxhcmRfTlBsR0xHVHRCVGo5ZmotNEVPY285dXg1WWo0S2xtMTJGMEtFeXVDajI3SUNkTjIyVkxEQVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9icjlqN2tja3pPX0xDMnU2bnNnWlBxYWVHeDJrb3BVb0xMT1lrVE1pVlNCT3h1VUQxUDlmWngzTDVxQ0Q0QkxhcmRfTlBsR0xHVHRCVGo5ZmotNEVPY285dXg1WWo0S2xtMTJGMEtFeXVDajI3SUNkTjIyVkxEQVE?oc=5)
+
+---
 
 ### [[유머] 종합 정신병 치료제](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wWGlRSEh4NVpQVTNzVXBYcHRRR1ZQeVVTV2VEU2tHTHdHeXVJX24yc2dMRk82YUZBYXBOXzVOY1RKRFV6TTVmaDhfZ3NRcG9ZSkhmNFZwSDg0SlBaQU04?oc=5)
 
@@ -251,16 +261,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “척수염” → 예측 적응증 ‘척수염 (myelitis)’ (L5)</span>
 
 출처: [농어업경제귀농신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PV29sZldLMmRSdEJPRHNGSmVLYXBZSTF5RFI2M2hOQ054Z1o0SFJKTFpOcUhoREVLM1lMRndjZy1LR0RiYjc5am02VWtHbzNkNndLTkJybFZ3SHNpNlV4MEJDSDA0TUdYVk9B?oc=5)
-
----
-
-### [파킨슨병 치료에서 Amantadine의 역할과 활용](https://news.google.com/rss/articles/CBMia0FVX3lxTFByaVNud3ZzTXRpemZHdmI5d09IQndONHFqTUVIWDZGaFBUbktjWDhtV0tEeWYwUGV3ZXY0Q3lqZGtOelpXem5DbnpIRllUNG1TMFJ0ZG1OYngzaW1DVmxiaTRkRTdEY3dpVlVv?oc=5)
-
-2026-11-27 <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFByaVNud3ZzTXRpemZHdmI5d09IQndONHFqTUVIWDZGaFBUbktjWDhtV0tEeWYwUGV3ZXY0Q3lqZGtOelpXem5DbnpIRllUNG1TMFJ0ZG1OYngzaW1DVmxiaTRkRTdEY3dpVlVv?oc=5)
 
 ---
 

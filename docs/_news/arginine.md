@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Arginine 관련 뉴스는 무엇인가요?">
-<strong>Arginine</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Arginine</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/arginine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (33건)
+## 관련 뉴스 (41건)
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMiakFVX3lxTE45dFVqTDk5TUlnc01SYzRWZXpPWnhtbWVaSkpWc1pRYkY3RVdnc3I0R2syZTdUS0NrdXdid01ibDBQN2NEOVBwYXZNZkU5enJ0WnNCei1jeEV2U1o3VlhlOWhFV2dzS2dacHc?oc=5)
 
@@ -45,6 +45,26 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [서울대병원 정현수·서울의대 권오빈 교수팀, 당뇨병성 위마비 새 신경 표적 제시](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wamZiR0ROQ2dVSkZ5eUtFRXdtQVZURWJsNnVzY2lidmh1RE44akZLZ25Eb1NHQ3lNYUJ6NGNOUVRfdHVUT2NacC03SkxxeGRsdEtoNEFJanZWay04SEg5c1lPU1c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (Gastroparesis) (gastroparesis (disease))’ (L4)</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wamZiR0ROQ2dVSkZ5eUtFRXdtQVZURWJsNnVzY2lidmh1RE44akZLZ25Eb1NHQ3lNYUJ6NGNOUVRfdHVUT2NacC03SkxxeGRsdEtoNEFJanZWay04SEg5c1lPU1c?oc=5)
+
+---
+
+### [Vogenx, 위마비 치료제 mizagliflozin 2상 임상시험계획 제출 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAyRXFKc0VoOW4xZXBnN1ZFVjBYS3hRNWM0NHJBMDNRMHFGVFh2bjRnSHRwelpBWnRRQkZEUXRXempyWDlmeENuTmFJWHRpdDNvUnY0bkJxVXcxNWV6ZEFTQmJqSEc4bk5adC1mS1hHLWw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (Gastroparesis) (gastroparesis (disease))’ (L4)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAyRXFKc0VoOW4xZXBnN1ZFVjBYS3hRNWM0NHJBMDNRMHFGVFh2bjRnSHRwelpBWnRRQkZEUXRXempyWDlmeENuTmFJWHRpdDNvUnY0bkJxVXcxNWV6ZEFTQmJqSEc4bk5adC1mS1hHLWw?oc=5)
+
+---
+
 ### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">폐고혈압</span>
@@ -52,6 +72,26 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
+
+---
+
+### [소아 위마비 환자 절반, 삶의 질 현저히 낮아…학교생활·정서 건강까지 영향](https://news.google.com/rss/articles/CBMibEFVX3lxTE41ZW52aWZQMjNyd2QyeDB0TzNTa1FsYjcwSEVHdExBRkJiOFBBalhxLWo1YjlnNElrb2hVRGFFbDRic3lKdkVvZ2lUeERQVnpEN2JCc0FfTnpha2lQR3ZLelFRVklvalZLYnBQWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (Gastroparesis) (gastroparesis (disease))’ (L4)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE41ZW52aWZQMjNyd2QyeDB0TzNTa1FsYjcwSEVHdExBRkJiOFBBalhxLWo1YjlnNElrb2hVRGFFbDRic3lKdkVvZ2lUeERQVnpEN2JCc0FfTnpha2lQR3ZLelFRVklvalZLYnBQWA?oc=5)
+
+---
+
+### [서울대병원, 감각신경 활성화로 당뇨병성 위마비 개선 가능성 확인](https://news.google.com/rss/articles/CBMiakFVX3lxTE1aeDU0Q0JNeXllZTdCV2t6U2VBMXZUQWZ2cWxkNV9LMVJLdUFJNkdqVFRTcllmN1BjUUNkZ2VzXzEzc1p0UzZOR3RrQURXSmllU2w5YkRBWmM0UWZlVUwwWWlSMS14N2FFQXc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (Gastroparesis) (gastroparesis (disease))’ (L4)</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE1aeDU0Q0JNeXllZTdCV2t6U2VBMXZUQWZ2cWxkNV9LMVJLdUFJNkdqVFRTcllmN1BjUUNkZ2VzXzEzc1p0UzZOR3RrQURXSmllU2w5YkRBWmM0UWZlVUwwWWlSMS14N2FFQXc?oc=5)
 
 ---
 
@@ -85,6 +125,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [[논문읽기] 당뇨병 합병증 ‘위마비’, 날숨으로 치료 효과 확인 가능성 열렸다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QT2hUU21KQllYQ3lXM3BMdGxEQmJNdXlFNTVXNGtrTW1GSFI5SDJSWlhKdldSa3Y4TF9LTTBoeUdlRWhXdlRPNmFPdkRwTFZnOEIzMW9ydHI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (Gastroparesis) (gastroparesis (disease))’ (L4)</span>
+
+출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QT2hUU21KQllYQ3lXM3BMdGxEQmJNdXlFNTVXNGtrTW1GSFI5SDJSWlhKdldSa3Y4TF9LTTBoeUdlRWhXdlRPNmFPdkRwTFZnOEIzMW9ydHI?oc=5)
+
+---
+
 ### [B형간염, 증상 없어도 간암 위험…치료율 22.2%에 머문 이유와 조기 치료의 중요성](https://news.google.com/rss/articles/CBMid0FVX3lxTE1tWFJvMmVKU09tdjJEX0lGaFZhS3UzZXhRcVVnLThyUEhfNjBPNDJ5alJhTFRsekE4eEhqT1g1Nm1HVmx1SG1qTFR2Q3hyRmRsbEg1el9WSkpqcHdNamxGYmFwYlRockE0Y3VndXgwSGk3YzFFZzBV?oc=5)
 
 2026-12-22 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
@@ -102,6 +152,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
+
+---
+
+### [감각신경 활성화로 ‘당뇨병성 위마비’ 개선 가능성 확인](https://news.google.com/rss/articles/CBMiREFVX3lxTE9YNFNQbUpfZ1E3b19NZ2czTElDWkluNjg5TVRNeXVrMVhiSF90Mnh2bnRlelI1aDBWY3EwQWludmpYY1do?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (Gastroparesis) (gastroparesis (disease))’ (L4)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE9YNFNQbUpfZ1E3b19NZ2czTElDWkluNjg5TVRNeXVrMVhiSF90Mnh2bnRlelI1aDBWY3EwQWludmpYY1do?oc=5)
 
 ---
 
@@ -132,6 +192,26 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNUlObjZEZEV0bDJkR0pQNE9tSElBYk5MbUdUbmFtRTdqS2R3TVg0aUZ6TnByNjdFN0RQWFlqRklFVVJwLW94Y0p3SGxzTnpVVFZtazIwenM5dXJBSmYtMNIBeEFVX3lxTE5tUjhNV010Mm5pcjVyXzMtX21Uc05qOXRKVkRGeHlQTEt0dXhrcGJSa2x2alE4S2N1TWUzd2hMNm5jWWNBMUtUcmdpcWozbXJ6Yk1pS1RwUXZQRDRXQWkzOUdfby1Ibmo2TWRCbTdfQktVWDlyeFktSA?oc=5)
+
+---
+
+### [서울대병원, 당뇨병성 위마비 생쥐 위 배출 기능 개선 확인 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fTTdibWRrNWlPMUd4N0xwOUV1ZlZkX2dERDJScERmcHVJeUF4d203NDV3UEdkWUZLWW85Y0FDYzhZYTJVYkxPWlRRWHNqLVEzUnQzZkVB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (Gastroparesis) (gastroparesis (disease))’ (L4)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fTTdibWRrNWlPMUd4N0xwOUV1ZlZkX2dERDJScERmcHVJeUF4d203NDV3UEdkWUZLWW85Y0FDYzhZYTJVYkxPWlRRWHNqLVEzUnQzZkVB?oc=5)
+
+---
+
+### [당뇨병성 위마비, 신경 자극 기반 치료 가능성](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmZG03di1yV1gzZ0dPNWoyd0VJRDgyUnBwcFc1Z3Q2U1Q3TjdfY21fNUE1TDVJWmlRQnp0c0ZIM0NhcU9SMEt0Vk04cUI1Xy00cEllMDRHNWRPdGZONU9wd0Jwb0FYTEtE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (Gastroparesis) (gastroparesis (disease))’ (L4)</span>
+
+출처: [데일리메디](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmZG03di1yV1gzZ0dPNWoyd0VJRDgyUnBwcFc1Z3Q2U1Q3TjdfY21fNUE1TDVJWmlRQnp0c0ZIM0NhcU9SMEt0Vk04cUI1Xy00cEllMDRHNWRPdGZONU9wd0Jwb0FYTEtE?oc=5)
 
 ---
 

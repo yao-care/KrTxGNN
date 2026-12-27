@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluocinonide 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/fluocinonide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Fluocinonide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Fluocinonide 관련 뉴스는 무엇인가요?">
-<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/fluocinonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (30건)
+## 관련 뉴스 (32건)
+
+### [잠 못 드는 밤과 두근거림 뒤 생긴 빈자리, 원형탈모 자율신경 상태 살펴야](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXJONnVPVUlHY3M4S01walFKTUlnbjZudjIxTU1kNFhnczh0LWgyR1ozT0lNTGFvUUk5TENFLXNKX002Z3ZsVEhlN3I4emMycHQyMENmanJRdERPcFNLSHd1UkdrM3hzTmNSSg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXJONnVPVUlHY3M4S01walFKTUlnbjZudjIxTU1kNFhnczh0LWgyR1ozT0lNTGFvUUk5TENFLXNKX002Z3ZsVEhlN3I4emMycHQyMENmanJRdERPcFNLSHd1UkdrM3hzTmNSSg?oc=5)
+
+---
 
 ### [올루미언트, 다양한 부위 원형탈모 개선](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZmpYUXl5dG90c3R3anlVQWJMbWRzWDBJNkpQUFJnRkNtSGRUeTFsVGw0QUtnUWdCSkhOYTRveUFsd1FnZF9md3ZieDNkaklDbTdYM3djLW1YdkVhLXBFWDNXTS13bUdT?oc=5)
 
@@ -78,6 +88,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE56ajVKaXQ2akdwWUloZXI1R0Z3MTBkS3NsejNieUw0T2pDQjRsMVNhZTE0MEx5T3MzakhEeV9sdXk5dHVtUFhfSWp2bVRlRjh0SGtKdQ?oc=5)
+
+---
+
+### [항암제 별 두피 부작용 다양…표적치료제 '탈색'·면역항암제 '원형탈모'도](https://news.google.com/rss/articles/CBMickFVX3lxTE1naDhLUlpsU2o5WEJobG9JbU05UHIwaVluME8tWHJpZEZDa0pYVXgxRWVUU3lpVEFKejFZRFRzeGxycGpnSEFaZnhtdjBWU19RS3hJTFkwUGxnY2FpVXFBVk8xN1d6ZV84d1F2RDVleVZZZ9IBdkFVX3lxTE4yQWQ0aVlySUR1OXczSVA1NHBYNFBxMGxCbDA2OW4tdEpxZEFCQ0xfTV9NdUliYVdEQURfU1RSZ3pQeDlUZTZnbzVmcnlMckZxeTFCVGVRVmppd1dmQmNtanhvN2d0TGZRN21FdXJ2Rzg5N2djTFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L5)</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1naDhLUlpsU2o5WEJobG9JbU05UHIwaVluME8tWHJpZEZDa0pYVXgxRWVUU3lpVEFKejFZRFRzeGxycGpnSEFaZnhtdjBWU19RS3hJTFkwUGxnY2FpVXFBVk8xN1d6ZV84d1F2RDVleVZZZ9IBdkFVX3lxTE4yQWQ0aVlySUR1OXczSVA1NHBYNFBxMGxCbDA2OW4tdEpxZEFCQ0xfTV9NdUliYVdEQURfU1RSZ3pQeDlUZTZnbzVmcnlMckZxeTFCVGVRVmppd1dmQmNtanhvN2d0TGZRN21FdXJ2Rzg5N2djTFE?oc=5)
 
 ---
 
