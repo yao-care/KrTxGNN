@@ -43,13 +43,13 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
-### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+### [임신성 고혈압, 아이 5세 운동발달 가른 건 혈압보다 출생 주수였다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc0I1SzdVLU1Ec0taVGhsbFZhQk5EWmxBUnlZbF9BZzhVaFpSelp2Z3dERng2UVJaaTJuSS1yY3hXZkhxbXpPb3pjejM2YWc?oc=5)
 
-2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+2026-12-28 <span class="news-indication-tag">고혈압</span>
 
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
-출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc0I1SzdVLU1Ec0taVGhsbFZhQk5EWmxBUnlZbF9BZzhVaFpSelp2Z3dERng2UVJaaTJuSS1yY3hXZkhxbXpPb3pjejM2YWc?oc=5)
 
 ---
 
@@ -190,6 +190,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “탈모증” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INlNxTUFSUWpfaHJacWttNDNudW9DZzluak5yRlVfc29rQ1p3eTJaWkNKM1R0anVfN0tEUTVER21KLVpRdmNzWWNhdGI4QWZLVDAwaXFibjF1U2JKUXFTbWR1WQ?oc=5)
+
+---
+
+### [20대인데 벌써 고혈압약이라니⋯내 딸도 혹시 자가면역병?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51bVVWc2h0YmZBbmg3VnhUSlIyQ1IyRFpUMHphYUpWS0xVa3JibXN3emQzVFRsbmR6NThQemIyMHBCdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51bVVWc2h0YmZBbmg3VnhUSlIyQ1IyRFpUMHphYUpWS0xVa3JibXN3emQzVFRsbmR6NThQemIyMHBCdw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
-
----
-
-### [‘54세’ 이윤석, 충격 탈모 상태…“가발 벗으니 어머니 우셨다”](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [매일경제](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
 
 ---
 

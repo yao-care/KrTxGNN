@@ -41,11 +41,21 @@ last_modified_at: 2026-12-28
 
 ### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
 
-2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+2026-12-28 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색증</span>
 
 <span class="news-basis">연결 근거: “심근경색증” → 기존 적응증</span>
 
 출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+---
+
+### [용인세브란스병원 이오현·김용철 교수팀, 심근경색 후 SGLT2 억제제 사용과 낮은 심뇌혈관 위험 연관 확인](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55cDFlMjQ5eVZuQ0FLclk5WU1qalRDejdGSmYxUzBtVGZCX2FTNXYxQUVjZ0JzODd6MEo0N0pvLVM1emU4aDczRUk0WUdIR1RTVURNeC1IMkYtMERPZUJ0NGdsa2Q?oc=5)
+
+2026-12-27 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55cDFlMjQ5eVZuQ0FLclk5WU1qalRDejdGSmYxUzBtVGZCX2FTNXYxQUVjZ0JzODd6MEo0N0pvLVM1emU4aDczRUk0WUdIR1RTVURNeC1IMkYtMERPZUJ0NGdsa2Q?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SYWhzWDZ5MlVqelZ0MjNTV1lva1NtaHdSbndKdW1ZdGxFd1RzSy1IamVCbzUxUW9VcWltanpWVkIxeHdFWmszYkNBY25zUG9q?oc=5)
-
----
-
-### [독감 뒤 일주일, 심근경색 위험 평소보다 6배 높아 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SbFJva2VoLUZxZlRWUnZsSTIwM3ZJMThkRWtwS1NkZXR2QWNOYV83V3JhQzd6WF8yVG91dWFMQmE3MXl4MDF6QmcwTnFzUHQybDk0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SbFJva2VoLUZxZlRWUnZsSTIwM3ZJMThkRWtwS1NkZXR2QWNOYV83V3JhQzd6WF8yVG91dWFMQmE3MXl4MDF6QmcwTnFzUHQybDk0?oc=5)
 
 ---
 

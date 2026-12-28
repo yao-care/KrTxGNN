@@ -35,13 +35,13 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
-### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+### [임신성 고혈압, 아이 5세 운동발달 가른 건 혈압보다 출생 주수였다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc0I1SzdVLU1Ec0taVGhsbFZhQk5EWmxBUnlZbF9BZzhVaFpSelp2Z3dERng2UVJaaTJuSS1yY3hXZkhxbXpPb3pjejM2YWc?oc=5)
 
-2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+2026-12-28 <span class="news-indication-tag">고혈압</span>
 
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
-출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc0I1SzdVLU1Ec0taVGhsbFZhQk5EWmxBUnlZbF9BZzhVaFpSelp2Z3dERng2UVJaaTJuSS1yY3hXZkhxbXpPb3pjejM2YWc?oc=5)
 
 ---
 
@@ -92,6 +92,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
 
 출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTE96UjJYSlNsMVp0Z0FMWWhyWHF1ZWxFaEtJX2hsMEZHcmpOSEE1UXN0UlBJaUZrdV9iVGpyc2cwcVNPS0tRTWotVTFOOUNWMF9fX2ZhdnF5RjFtM3dTZVh5Q1RiUWppeUh6c3ktMnhpU3JvcWtqYUdSMQ?oc=5)
+
+---
+
+### [20대인데 벌써 고혈압약이라니⋯내 딸도 혹시 자가면역병?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51bVVWc2h0YmZBbmg3VnhUSlIyQ1IyRFpUMHphYUpWS0xVa3JibXN3emQzVFRsbmR6NThQemIyMHBCdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51bVVWc2h0YmZBbmg3VnhUSlIyQ1IyRFpUMHphYUpWS0xVa3JibXN3emQzVFRsbmR6NThQemIyMHBCdw?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
-
----
-
-### [일하며 움직이는 신체활동은 오히려 스트레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
-
-2026-12-07 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [문화투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
 
 ---
 

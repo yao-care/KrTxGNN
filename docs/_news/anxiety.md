@@ -3,7 +3,7 @@ layout: default
 title: "불안 (anxiety) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 33건, 관련 의약품 16개."
+description: "불안 (anxiety) 관련 건강 뉴스. 뉴스 34건, 관련 의약품 16개."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="불안 (anxiety) 관련 뉴스는 무엇인가요?">
-<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 관련 의약품은 16개입니다.
+<strong>불안 (anxiety)</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (33건)
+## 관련 뉴스 (34건)
+
+### [틱장애 및 불안장애·강박증, 동반 증상과 반복 행동 원인까지 살펴서 치료해야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tOTAxNzdMWktHYy0zcTV1QjRwVXI5Qmg2enhtOWIwMjk1VEhBOGtRSHBjOGFPS3l3Qm05T1loR0lVa2lzbmltMWhRZFVjWHJlOVhFUTdnOXlQbEhjV1RhUzAzMUo?oc=5)
+
+2026-12-28
+
+출처: [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tOTAxNzdMWktHYy0zcTV1QjRwVXI5Qmg2enhtOWIwMjk1VEhBOGtRSHBjOGFPS3l3Qm05T1loR0lVa2lzbmltMWhRZFVjWHJlOVhFUTdnOXlQbEhjV1RhUzAzMUo?oc=5)
+
+---
 
 ### [틱장애 및 불안장애·강박증, 동반 증상과 반복 행동 원인까지 살펴서 치료해야](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qUjVpTUdhbFYtaUp5X1hOQ2lBVHFuYkRnRzFkZ0gxMm9RalNjRUIzaHI5VzdyTDRFdHZEdU9pWG1mb0JyajVGVDA3VEpWbG5ldG5GMXg0UmNOR01XckRSVEJBVQ?oc=5)
 

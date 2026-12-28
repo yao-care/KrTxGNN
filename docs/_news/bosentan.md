@@ -42,13 +42,23 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
-### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+### [임신성 고혈압, 아이 5세 운동발달 가른 건 혈압보다 출생 주수였다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc0I1SzdVLU1Ec0taVGhsbFZhQk5EWmxBUnlZbF9BZzhVaFpSelp2Z3dERng2UVJaaTJuSS1yY3hXZkhxbXpPb3pjejM2YWc?oc=5)
 
-2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+2026-12-28 <span class="news-indication-tag">고혈압</span>
 
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
-출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc0I1SzdVLU1Ec0taVGhsbFZhQk5EWmxBUnlZbF9BZzhVaFpSelp2Z3dERng2UVJaaTJuSS1yY3hXZkhxbXpPb3pjejM2YWc?oc=5)
+
+---
+
+### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 
 ---
 
@@ -199,6 +209,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
 
 출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSUlGVGE2OGlVOWp1ak52bThtRUJISGNoOWllNW5TakxYazh3ZjVSOFRBdmlISmotTEE3bnhPY0xpdUFxZDRkYVp5RWZWOFhGVFRWN0VmXzV5RHQzMnJydlpncENnNkst?oc=5)
+
+---
+
+### [20대인데 벌써 고혈압약이라니⋯내 딸도 혹시 자가면역병?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51bVVWc2h0YmZBbmg3VnhUSlIyQ1IyRFpUMHphYUpWS0xVa3JibXN3emQzVFRsbmR6NThQemIyMHBCdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51bVVWc2h0YmZBbmg3VnhUSlIyQ1IyRFpUMHphYUpWS0xVa3JibXN3emQzVFRsbmR6NThQemIyMHBCdw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
-
----
-
-### [통풍 환자들은 자가 치료로 인해 관절 변형과 부신 기능 부전을 겪게 됩니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFlXNmwxZGdrYkNqSW9vRjdCQnhBS3VJdmhWZERZQThKZHJPTnBoZmNLM1dXbTRQbXREZ1lZdEF3MS1Sb1FsdXpyN3lGYlpGeTBtOGNwaDlhTHNXaDhMSWRQVE5wZmI2dUJQbHo5TEtuaGE1bnZpM2FxbENGYnhGY040NFV0aktpcFhodVdhMGFwVmVhZjVOYTFYOA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">통풍</span>
-
-<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘통풍 (gout)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFlXNmwxZGdrYkNqSW9vRjdCQnhBS3VJdmhWZERZQThKZHJPTnBoZmNLM1dXbTRQbXREZ1lZdEF3MS1Sb1FsdXpyN3lGYlpGeTBtOGNwaDlhTHNXaDhMSWRQVE5wZmI2dUJQbHo5TEtuaGE1bnZpM2FxbENGYnhGY040NFV0aktpcFhodVdhMGFwVmVhZjVOYTFYOA?oc=5)
-
----
-
-### [심장마비·뇌졸중 위험, 30년 전부터 예측 가능](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [위클리코리아](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
 
 ---
 

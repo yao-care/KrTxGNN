@@ -49,6 +49,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [큐라클, JP모건 연계 행사서 혈관질환 신약 기술이전 논의](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PRmNOc0FSTGZHTWVNRmgtS01aYzFJT3pvVE1XM3dFclIwUzA3NGtidnVmOVVMdURoendid09zcmxHMmNETEtXWEc0azVrVTNIcHpSTjJWNkJ1TmhGUGMydV9TdlhMQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
+
+출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PRmNOc0FSTGZHTWVNRmgtS01aYzFJT3pvVE1XM3dFclIwUzA3NGtidnVmOVVMdURoendid09zcmxHMmNETEtXWEc0azVrVTNIcHpSTjJWNkJ1TmhGUGMydV9TdlhMQQ?oc=5)
+
+---
+
 ### [나이 들어도 머리 쌩쌩한 `장수마을` 노인들…장 속에 `이것` 많았다 [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE82YldqUXJfM1Vmd0Fja3N2d0lLU05HUlJpUmh0azZvaW9WRnpCRU9MZjhIMmI5Nm9haW5IYV8tNTNaTkZ5MTh4aDhwd1V4NXJXYkRQQkQ5V1lORW10cy1iYTNR?oc=5)
 
 2026-12-27 <span class="news-indication-tag">혈당</span>
@@ -86,6 +96,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlgxV01PX1B5dUNQdTZFT25FTEdsS1RUbE12RkEtRjFXTHNxakQ2X0pyMkszNUZyTjFXQ0VxMGoyTjlsbm1oR0VKeGJiTGtWb1cyZHlKeUE3bEhLY2xuUklSY2tqa25wQk8wVEV3QTl3Nk1XVjBEWTRzb2l6aDFjQndXSVRaM0Vxc29IdHNrclY?oc=5)
+
+---
+
+### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
 
 ---
 
@@ -499,6 +519,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [연속혈당측정기부터 인공췌장·AI까지... 달라지는 당뇨병 관리의 현재와 미래 ⑪ [당뇨병체크아웃]](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNi1QMHV1RE9qU1NKRjczMW9xTTNCbURXbl9obDhFc2M2X1J4Q2swSEt6SDVmWVB3QVo2S3lBY3hhYlVfRkplQVBKMlJzb0REODJZWURBX0ZyVWVwbnZlVTRWZU9CMGxNUEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNi1QMHV1RE9qU1NKRjczMW9xTTNCbURXbl9obDhFc2M2X1J4Q2swSEt6SDVmWVB3QVo2S3lBY3hhYlVfRkplQVBKMlJzb0REODJZWURBX0ZyVWVwbnZlVTRWZU9CMGxNUEE?oc=5)
+
+---
+
 ### [노인과 당뇨병 환자는 왜 추운 날씨에 신장 결석 예방을 위해 특별한 주의를 기울여야 할까요?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlRBREVpbFlvcjE0Y19lR0M0MzRXQUtoSy1jeHZ0M2h3bmNUMms3TFd3OXV4azI5eEhiWnhaZGlxQnB0aDY4MExPMFNFcHg5UVd4Nm1WXzBmenFQcHkyQjNoVy15TDU2bVJmeTNCdmlBcmJSb3o2Y3pCci1nbmhOa3dLaDl5aWVKZHBxMlA4eHZjQUM2X3U2eHA3LW5lTkxYOFJJY1lHZU4?oc=5)
 
 2026-12-22 <span class="news-indication-tag">당뇨병</span>
@@ -506,36 +536,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlRBREVpbFlvcjE0Y19lR0M0MzRXQUtoSy1jeHZ0M2h3bmNUMms3TFd3OXV4azI5eEhiWnhaZGlxQnB0aDY4MExPMFNFcHg5UVd4Nm1WXzBmenFQcHkyQjNoVy15TDU2bVJmeTNCdmlBcmJSb3o2Y3pCci1nbmhOa3dLaDl5aWVKZHBxMlA4eHZjQUM2X3U2eHA3LW5lTkxYOFJJY1lHZU4?oc=5)
-
----
-
-### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BX1NkWmlUcnNTNDZ1c3BncGNwa0tJbm15eUlfeFE3RVk5NGhPYXJJVHVFUzlvNkdTYjQtcDRMazRGdzR0enlDbHBSZjU0S3BsbHFuLVRPRjY0eXBtNHpiRGtZaw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈관 질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증; “혈관 질환” → 기존 적응증</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BX1NkWmlUcnNTNDZ1c3BncGNwa0tJbm15eUlfeFE3RVk5NGhPYXJJVHVFUzlvNkdTYjQtcDRMazRGdzR0enlDbHBSZjU0S3BsbHFuLVRPRjY0eXBtNHpiRGtZaw?oc=5)
-
----
-
-### [아스피린+스타틴, 당뇨병 환자에서 심뇌혈관 질환 예방 시너지](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xd09OaVo2aENvSlhOaUNJSWZETTNvby1pWWhZWDJzT1JxRm02SFFuS0cyeTlHeE1WMFBOSnRQMDVhQ05TOTN3aGswYVc4MVZidkwwaWdZWFJmQzgtdGRvS3loTmpYRkti?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈관 질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증; “혈관 질환” → 기존 적응증</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xd09OaVo2aENvSlhOaUNJSWZETTNvby1pWWhZWDJzT1JxRm02SFFuS0cyeTlHeE1WMFBOSnRQMDVhQ05TOTN3aGswYVc4MVZidkwwaWdZWFJmQzgtdGRvS3loTmpYRkti?oc=5)
-
----
-
-### [[과학통통 시즌6] 유행에 논문 소매 넣기 - 으심되. 제로슈가.](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [BRIC](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5)
 
 ---
 

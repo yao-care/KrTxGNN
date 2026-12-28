@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Capreomycin 관련 뉴스는 무엇인가요?">
-<strong>Capreomycin</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Capreomycin</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (48건)
+## 관련 뉴스 (49건)
+
+### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+---
 
 ### [류마티스관절염 산정특례, '전문의 진단 의무화'로 치료 전문성 높여야 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
 

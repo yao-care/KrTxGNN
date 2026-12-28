@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Mannitol 관련 뉴스는 무엇인가요?">
-<strong>Mannitol</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Mannitol</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/mannitol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+---
 
 ### [서울대병원, 당뇨병콩팥병 환자별 차이 반영한 4단계 정밀의료 모델 제시](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
 

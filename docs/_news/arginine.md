@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Arginine 관련 뉴스는 무엇인가요?">
-<strong>Arginine</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Arginine</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/arginine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (41건)
+## 관련 뉴스 (43건)
+
+### [[진료실에서] 간암 고위험군, 효소 수치 관계없이 B형간염 항바이러스제 권고](https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2hGNUdWVGJtcV9Ob01feTh4UnRQOWozQ0lqTnNVZFdFV0JtYVYtRmlSOTB2WjZlZkh3Nm1sT0NwVml0a0d3OG5rMGpFekRkdUpobW5PZnpJUmZGNTVQT05yS1lMYlF2bmdZTVREN2NnTm9FUGRsaEJaWmhCWU13WWFEeHJFZGR6YlVPT0tn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [국제신문](https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2hGNUdWVGJtcV9Ob01feTh4UnRQOWozQ0lqTnNVZFdFV0JtYVYtRmlSOTB2WjZlZkh3Nm1sT0NwVml0a0d3OG5rMGpFekRkdUpobW5PZnpJUmZGNTVQT05yS1lMYlF2bmdZTVREN2NnTm9FUGRsaEJaWmhCWU13WWFEeHJFZGR6YlVPT0tn?oc=5)
+
+---
+
+### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (Gastroparesis) (gastroparesis (disease))’ (L4)</span>
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+---
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMiakFVX3lxTE45dFVqTDk5TUlnc01SYzRWZXpPWnhtbWVaSkpWc1pRYkY3RVdnc3I0R2syZTdUS0NrdXdid01ibDBQN2NEOVBwYXZNZkU5enJ0WnNCei1jeEV2U1o3VlhlOWhFV2dzS2dacHc?oc=5)
 

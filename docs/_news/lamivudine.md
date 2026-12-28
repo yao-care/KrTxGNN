@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Lamivudine 관련 뉴스는 무엇인가요?">
-<strong>Lamivudine</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Lamivudine</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (26건)
+## 관련 뉴스 (27건)
+
+### [[진료실에서] 간암 고위험군, 효소 수치 관계없이 B형간염 항바이러스제 권고](https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2hGNUdWVGJtcV9Ob01feTh4UnRQOWozQ0lqTnNVZFdFV0JtYVYtRmlSOTB2WjZlZkh3Nm1sT0NwVml0a0d3OG5rMGpFekRkdUpobW5PZnpJUmZGNTVQT05yS1lMYlF2bmdZTVREN2NnTm9FUGRsaEJaWmhCWU13WWFEeHJFZGR6YlVPT0tn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
+
+<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
+
+출처: [국제신문](https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2hGNUdWVGJtcV9Ob01feTh4UnRQOWozQ0lqTnNVZFdFV0JtYVYtRmlSOTB2WjZlZkh3Nm1sT0NwVml0a0d3OG5rMGpFekRkdUpobW5PZnpJUmZGNTVQT05yS1lMYlF2bmdZTVREN2NnTm9FUGRsaEJaWmhCWU13WWFEeHJFZGR6YlVPT0tn?oc=5)
+
+---
 
 ### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
 

@@ -42,6 +42,16 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [틱장애 및 불안장애·강박증, 동반 증상과 반복 행동 원인까지 살펴서 치료해야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tOTAxNzdMWktHYy0zcTV1QjRwVXI5Qmg2enhtOWIwMjk1VEhBOGtRSHBjOGFPS3l3Qm05T1loR0lVa2lzbmltMWhRZFVjWHJlOVhFUTdnOXlQbEhjV1RhUzAzMUo?oc=5)
+
+2026-12-28 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">강박증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5); “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [보건신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tOTAxNzdMWktHYy0zcTV1QjRwVXI5Qmg2enhtOWIwMjk1VEhBOGtRSHBjOGFPS3l3Qm05T1loR0lVa2lzbmltMWhRZFVjWHJlOVhFUTdnOXlQbEhjV1RhUzAzMUo?oc=5)
+
+---
+
 ### [틱장애 및 불안장애·강박증, 동반 증상과 반복 행동 원인까지 살펴서 치료해야](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qUjVpTUdhbFYtaUp5X1hOQ2lBVHFuYkRnRzFkZ0gxMm9RalNjRUIzaHI5VzdyTDRFdHZEdU9pWG1mb0JyajVGVDA3VEpWbG5ldG5GMXg0UmNOR01XckRSVEJBVQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">강박증</span> <span class="news-indication-tag">불안</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YSEVsSjc0RDdSMjZrR09FRnBDWnAxUXotdjBsdk5qUzBYRHJfXzRuUTFwU2tSNHM2OFIwTGRVMktHazNqQktTb3I3OE5KcjBCT3hzQ19RVUFWWnVPaTc2ZjZPczZGMDNHV1pn?oc=5)
-
----
-
-### [[공식발표] 전격 은퇴 선언! '한화→삼성→LG' 거친 베테랑 포수, 가슴 아픈 작별 인사…"공황장애도 겪었다, 인생의 전부였던 야구 이제 내려놓으려 한다"](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMb1NWdlhTVFJEejlsLUxocnRLdkJTUUR5Tk9QN0hha0Jmdkk2ZUJ0LXlfOG41TDdmUWVMZVdGN3VyLWpDaExnS1VYZ1ltbDNJZk9peA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
-
-출처: [엑스포츠뉴스](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMb1NWdlhTVFJEejlsLUxocnRLdkJTUUR5Tk9QN0hha0Jmdkk2ZUJ0LXlfOG41TDdmUWVMZVdGN3VyLWpDaExnS1VYZ1ltbDNJZk9peA?oc=5)
 
 ---
 

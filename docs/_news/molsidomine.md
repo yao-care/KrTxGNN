@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Molsidomine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/molsidomine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Molsidomine 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [큐라클, JP모건 연계 행사서 혈관질환 신약 기술이전 논의](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PRmNOc0FSTGZHTWVNRmgtS01aYzFJT3pvVE1XM3dFclIwUzA3NGtidnVmOVVMdURoendid09zcmxHMmNETEtXWEc0azVrVTNIcHpSTjJWNkJ1TmhGUGMydV9TdlhMQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">혈관질환</span>
+
+<span class="news-basis">연결 근거: “혈관질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
+
+출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PRmNOc0FSTGZHTWVNRmgtS01aYzFJT3pvVE1XM3dFclIwUzA3NGtidnVmOVVMdURoendid09zcmxHMmNETEtXWEc0azVrVTNIcHpSTjJWNkJ1TmhGUGMydV9TdlhMQQ?oc=5)
+
+---
 
 ### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12bUlHOGdYZG5NNlphUG1pcG91c2VFbzZuMDNNOTR1LXFOdGhqWnFtbWN5S3Q4bk8yN3lBcmdUY2dIRklfTWI5djVyVEQ3bkxZYnkwZFpWaTFfbF9kRFdGX9IBeEFVX3lxTFBtc0dzb180V3E4aGZZNURlUlE5WTlHSnNsUk5tZmNHSG5zRjVCMnVZM011RXB5MW9BTGVZSlRuY1AyZy1XbFVPU3VONEhqTDlJc0dWSVFJcTVINXgtSWhVcHdlMlhQQjdJYWdZUV9rYUhMNkQ2a3VXWg?oc=5)
-
----
-
-### [이윤석, 고작 50대인데···탈모로 어머니까지 울렸다('갓경규')](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tnc9IBpwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tncw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [Chosunbiz](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tnc9IBpwFBVV95cUxQTnBzWmNaMXFPYjlYMVQ1UHNMb0xVOWN6SGNwYlI2TnUxQm5NR3YwQVQ3YWVmU2g2dXdaY21KOXFfU0tuNUY1X2dRLXFWSzUtc3BnMlJtZEloNzF5TEdoOFY2bEd6Q0tEWG42T0JpMm1rdUtxMDJMNWZOVlEzNkxIUDYzc3hEMDZMY0pzOUZtYkpfckZfZjRPWDBvWGJHOGVVSWtlc0tncw?oc=5)
 
 ---
 

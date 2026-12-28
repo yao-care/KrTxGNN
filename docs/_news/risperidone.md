@@ -38,6 +38,66 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [70대 치매, 50대에 시작된다… 영양제 찾기 전 점검할 세 가지](https://news.google.com/rss/articles/CBMieEFVX3lxTE1pWlhzc1ZyQm56WktQMVFpemJZWGxrQmtaSHNaejhoUVBWblFyUmNPNVpsb1pBdmQ3VVBzZHRLS3BlYTRVQXJrQ2pNeGhNcjlfT1MzaXY0YnN1SERubmNfSUlnQU0wa092c2hYSkpiYTloYjZ4aERleA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTE1pWlhzc1ZyQm56WktQMVFpemJZWGxrQmtaSHNaejhoUVBWblFyUmNPNVpsb1pBdmQ3VVBzZHRLS3BlYTRVQXJrQ2pNeGhNcjlfT1MzaXY0YnN1SERubmNfSUlnQU0wa092c2hYSkpiYTloYjZ4aERleA?oc=5)
+
+---
+
+### [[김용언의 건강강좌(24)]복식호흡과 치매예방](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HTDg3UWI1Zm9NR1BsS292bTZkeUYyVThOS1gwWFZaOHh2MEJ6UXJoZ1ZHZ2ZhTjVEQ3Myb0oxaFo3bkZCYWV1TkpYLXg3YnFRRnZ4aloweGJ2d0VrWGRBZzRPNmtadWpVOEEwcmZ3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [울산일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HTDg3UWI1Zm9NR1BsS292bTZkeUYyVThOS1gwWFZaOHh2MEJ6UXJoZ1ZHZ2ZhTjVEQ3Myb0oxaFo3bkZCYWV1TkpYLXg3YnFRRnZ4aloweGJ2d0VrWGRBZzRPNmtadWpVOEEwcmZ3?oc=5)
+
+---
+
+### [몸속 염증, 오래가면 치매도 빨라질까...뇌 병리 상태 따라 달라](https://news.google.com/rss/articles/CBMickFVX3lxTE9aeGhqTVRuQVdTd3QteXEyeW1iSXR3M0h1SDJuSm4zbGtJSzhRWlNzM2taaVVyVldldU50VkhIN2prSnNIYVpTNjNJckdCYXhiVWpFeU83SWREZjhJWGFDSjFKNVg0THhReWlUVFg2bFBtdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9aeGhqTVRuQVdTd3QteXEyeW1iSXR3M0h1SDJuSm4zbGtJSzhRWlNzM2taaVVyVldldU50VkhIN2prSnNIYVpTNjNJckdCYXhiVWpFeU83SWREZjhJWGFDSjFKNVg0THhReWlUVFg2bFBtdw?oc=5)
+
+---
+
+### [부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSkE3TWg2cXlpTl9aSkgtMlNGR1UyVGdUUHMtLVFGUmVyRHF5OEVuN0hRZ0RTYnNEQW1EdjVlZ2VpaEo1VmtvQ0JPNjYtN3NPcVBPR2tHNHN5Y0JEdFJHYnVvZEExOFR6RXc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSkE3TWg2cXlpTl9aSkgtMlNGR1UyVGdUUHMtLVFGUmVyRHF5OEVuN0hRZ0RTYnNEQW1EdjVlZ2VpaEo1VmtvQ0JPNjYtN3NPcVBPR2tHNHN5Y0JEdFJHYnVvZEExOFR6RXc?oc=5)
+
+---
+
+### [치매관리주치의 1차 시범사업 성적표…진료 연속성·복약 순응도 개선, 지속 관리 방안 모색 필요](https://news.google.com/rss/articles/CBMicEFVX3lxTE10UmhQNk15eFdDV2tQbXh0anRjZVNKWkZnTTIwUHdnUVlQZGItN090d0h5MDVTS1BmZlc0Zkg3MkNtSTJtelJIaGp6UGJzQmNuazNLM0pfMG93dGJpOGxZUVBMRTlVUFFTdEs5WHhjYm8?oc=5)
+
+2026-12-28 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE10UmhQNk15eFdDV2tQbXh0anRjZVNKWkZnTTIwUHdnUVlQZGItN090d0h5MDVTS1BmZlc0Zkg3MkNtSTJtelJIaGp6UGJzQmNuazNLM0pfMG93dGJpOGxZUVBMRTlVUFFTdEs5WHhjYm8?oc=5)
+
+---
+
+### [쿠바, 코에 넣는 치매약 정식 허가⋯중등도 환자도 치료 대상](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yTjRJY2NNdDg0T19BcmV1ZzZiMmdFR2EzblNqanlwV0E4ZVlMS3NUTS13UU15Y01BemFCZGxYRFZldw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yTjRJY2NNdDg0T19BcmV1ZzZiMmdFR2EzblNqanlwV0E4ZVlMS3NUTS13UU15Y01BemFCZGxYRFZldw?oc=5)
+
+---
+
 ### [미국 유타대, 분자여권 단 파클리탁셀로 알츠하이머 인지 저하 개선](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSmU1ZHJETU52Z2ZiTGQ0QUdtNmJpZ3hYRENNTE1kNEtYX25aUFRHY2Q4dFdFdTVRczdXbFNUYXByRGZyeXN6Y1BDRVY3QV8tNjh5cjRn?oc=5)
 
 2026-12-28 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
@@ -75,6 +135,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WRjh0QjhUek5JNnhKeGNFNnNXZVIxeU5MekJxaVdWM2g0M3ZwZWRZLXdkc3R6WlFza1VkWi1rV1M2dUtiLUo1bU5RWUF3WnBnTEllR20tZmk1bE5VXzZLZUNHUWxNVTQ?oc=5)
+
+---
+
+### [[미용칼럼] 치매, 건강한 노년을 위해 지금부터 준비하자](https://news.google.com/rss/articles/CBMiakFVX3lxTE13M0VFbWRTUHVfOGlxSlRxVGV5VHlNNWFzQ2x1dU5jampTVTdxTkdTMnFxX28zX1NmdC04LWZKZjhVMFFkdE5yX2hqUDltb3hfY0VVTkYzanFUdDE0YVEzOVNyQ1d0UV8zTEHSAW5BVV95cUxOVzZmWEp6U21sSHFEbVByQ3J5ZG13ckV2TmEyRWxuc0F5ck9KaWJNRVAxVlVhWkxiZWdYZTQxUXI3aExwOGhUZG1QaDduMUtaRUtydTI0bjI4WUhlRTlKcFlrd0xtVjJkTnVYYzVmZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [충청신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE13M0VFbWRTUHVfOGlxSlRxVGV5VHlNNWFzQ2x1dU5jampTVTdxTkdTMnFxX28zX1NmdC04LWZKZjhVMFFkdE5yX2hqUDltb3hfY0VVTkYzanFUdDE0YVEzOVNyQ1d0UV8zTEHSAW5BVV95cUxOVzZmWEp6U21sSHFEbVByQ3J5ZG13ckV2TmEyRWxuc0F5ck9KaWJNRVAxVlVhWkxiZWdYZTQxUXI3aExwOGhUZG1QaDduMUtaRUtydTI0bjI4WUhlRTlKcFlrd0xtVjJkTnVYYzVmZw?oc=5)
 
 ---
 
@@ -155,6 +225,26 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
+
+---
+
+### [지엔티파마, 치매 치료제 ‘크리스데살라진’ 신규 결정형 특허 일본서 첫 등록결정](https://news.google.com/rss/articles/CBMia0FVX3lxTE9FRzMtRzF4amo0MG5Vc2NyNlpOX0ZsM1ZvSVNiZG0zOFJHbzhETDJ0WDlPSDlKRDVkSm5od1RWXzJKWWFDWFM0TjZmaWViOFQ5S0xwVDhqS0MzVTg4bWpNQ2QzN1djZFhyc180?oc=5)
+
+2026-12-25 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [뉴스펫](https://news.google.com/rss/articles/CBMia0FVX3lxTE9FRzMtRzF4amo0MG5Vc2NyNlpOX0ZsM1ZvSVNiZG0zOFJHbzhETDJ0WDlPSDlKRDVkSm5od1RWXzJKWWFDWFM0TjZmaWViOFQ5S0xwVDhqS0MzVTg4bWpNQ2QzN1djZFhyc180?oc=5)
+
+---
+
+### [하루 한 알 먹는 'AR1001'…"치매 치료의 첫 선택 될 것"](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNFhfUXNvdmRNcjJ0eC1ncWVvSjZsdlMtQXUtSy1WbU5Wek5aSXlwV2pjSnB2VjZ5NU5meDdpY3NPWnhKdU9UUmJYMnBNeUszcGtEU2pqNlloNERvbXJ3SVd0UkhOV1ctYmtN?oc=5)
+
+2026-12-25 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNFhfUXNvdmRNcjJ0eC1ncWVvSjZsdlMtQXUtSy1WbU5Wek5aSXlwV2pjSnB2VjZ5NU5meDdpY3NPWnhKdU9UUmJYMnBNeUszcGtEU2pqNlloNERvbXJ3SVd0UkhOV1ctYmtN?oc=5)
 
 ---
 
@@ -268,16 +358,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [하루 한 알 먹는 'AR1001'…"치매 치료의 첫 선택 될 것"](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNFhfUXNvdmRNcjJ0eC1ncWVvSjZsdlMtQXUtSy1WbU5Wek5aSXlwV2pjSnB2VjZ5NU5meDdpY3NPWnhKdU9UUmJYMnBNeUszcGtEU2pqNlloNERvbXJ3SVd0UkhOV1ctYmtN?oc=5)
-
-2026-12-24 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNFhfUXNvdmRNcjJ0eC1ncWVvSjZsdlMtQXUtSy1WbU5Wek5aSXlwV2pjSnB2VjZ5NU5meDdpY3NPWnhKdU9UUmJYMnBNeUszcGtEU2pqNlloNERvbXJ3SVd0UkhOV1ctYmtN?oc=5)
-
----
-
 ### [[건강포커스] "혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYjE3Rl9XN1ZBRmE3UTJqSUxkZWhyVzNtOEFxUEQ1bTJjTERHSWJpdUNVdFhXNFBybzVFM01WU3pnRTlrVWlSRUN3dzlNYkhKdU9JM1VGWWlzaW_SAWBBVV95cUxNRUpyTFRRLTM0bWpfN0lwR3VGd1R1bm9ydTI5b0NlbmJ2TWNnSGFDNkRYVGxoT2R6cFptNktaU0ZBcnI1Z2xsd29HUXRKZERvb0hPSVBsYk9XY2ptaWt1bGo?oc=5)
 
 2026-12-23 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">파킨슨병</span>
@@ -315,16 +395,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
 
 출처: [자유일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
-
----
-
-### [50대부터 살피는 근감소증…저속노화의 기준은 혼자 걷는 힘 [한국인의 건강 트렌드④]](https://news.google.com/rss/articles/CBMicEFVX3lxTFBjWDEzTm1WaWdLWm5yOWRYalN5M3lJYWthRzRXQUhsSWRyNEtuamtXMUFnSUV6U3p3Ml9XWFl3SllXcGRUUzA0eWJBR2JTeDN1RVJ5MGpqRXFzX0hsclJVa2hreklKaXd6TzgzVFZEWlo?oc=5)
-
-2026-12-23 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [케이트렌디뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTFBjWDEzTm1WaWdLWm5yOWRYalN5M3lJYWthRzRXQUhsSWRyNEtuamtXMUFnSUV6U3p3Ml9XWFl3SllXcGRUUzA0eWJBR2JTeDN1RVJ5MGpqRXFzX0hsclJVa2hreklKaXd6TzgzVFZEWlo?oc=5)
 
 ---
 
@@ -465,76 +535,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE5faVpPcEVEQVNIV0VPTHQ5ZVUwWU41WkEtYTg5dmZoN29zenVva0tidTZVbEVYYjI5WFZCeVY3Wm5xUnZGeHRfRkFkalpTREJIekkyQjRQZjJ5T1RHQnVFQWw0aW1KTVI4Q2QyV9IBcEFVX3lxTFBnTUxuUHhBWGwyN28xMlhPakl1MXAydlZwUnFtN1dPcTZ5MGNPWEQ4NEFtX0N2TlY0OS0wOG1vWHZ6cmpYandwR3E1d2ZrTWtRVmEzWUUyUm9NeFFWRmdPbk8wY3otR2RmVFU5RFlXbnE?oc=5)
-
----
-
-### [[장석영의 '실버 산업' 현황과 전망] 너무 이른 나이에 찾아온 치매, 흔들리는 가족의 시간](https://news.google.com/rss/articles/CBMiakFVX3lxTE96RmtpQzhON0tHbVZXSG1lOG9UY05MTmYxeF83WjZfLUE4MXlCMThBaDVtS2ZJM3dwZ2hnblI0MnFCS09xX3dIaDRzekluSWdVRDJ3ZWhwaG15RkJfUDdEU28zWXBEbWNnRVE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [청년일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE96RmtpQzhON0tHbVZXSG1lOG9UY05MTmYxeF83WjZfLUE4MXlCMThBaDVtS2ZJM3dwZ2hnblI0MnFCS09xX3dIaDRzekluSWdVRDJ3ZWhwaG15RkJfUDdEU28zWXBEbWNnRVE?oc=5)
-
----
-
-### [‘키토 식단’이 ‘조현병 치료’에 끼치는 영향… “의외의 결과”](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">조현병</span>
-
-<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWEpJZkszZlBwc2JZNGU5cjFjdUM2NHBQdGZqNXpxX1JzMTcxcVp2NXI2VFE4VmJlZFRHWmxTYUkwRlE3Wm9tUlhsV1VCdjBnUGItRU1DOVFTcFdGLTdZUFhRMUV2QmxiQU5pb3JtTUZ0TEVTRXZDbW1UeXdNZTA?oc=5)
-
----
-
-### [지엔티파마,치매 치료제 ‘크리스데살라진’ 신규 결정형 특허 일본서 첫 등록결정](https://news.google.com/rss/articles/CBMid0FVX3lxTE5zMElTeTU2am85U2dqYkFGeVkxY3dNNGpiM0RwdlZTVm04OWdtVjJXSlFrdmxXM1FZdUhPZFdoYTVVY1BpcGVnaGc5R0pNY3RqeVVuWl9QUW5ZN2pVRlVNbVNkamYzV1NpWHB6UGJnZzJUVlRqbFJn?oc=5)
-
-2026-12-20 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [약업신문](https://news.google.com/rss/articles/CBMid0FVX3lxTE5zMElTeTU2am85U2dqYkFGeVkxY3dNNGpiM0RwdlZTVm04OWdtVjJXSlFrdmxXM1FZdUhPZFdoYTVVY1BpcGVnaGc5R0pNY3RqeVVuWl9QUW5ZN2pVRlVNbVNkamYzV1NpWHB6UGJnZzJUVlRqbFJn?oc=5)
-
----
-
-### [주 1회 '집밥' 요리 습관, 고령층 치매 발병 위험 최대 67% 낮춘다 : 라이프](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWnRraFh6VTZzM0NaLWVQcmIydmVBLXhfNGo0N3hqRXlseVhuY2owZ1NPellKLVhuRGRTd0RPN3RNd2pZQUtGSlpSZjU2el9HRXgzWQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWnRraFh6VTZzM0NaLWVQcmIydmVBLXhfNGo0N3hqRXlseVhuY2owZ1NPellKLVhuRGRTd0RPN3RNd2pZQUtGSlpSZjU2el9HRXgzWQ?oc=5)
-
----
-
-### [치매 환자, 암 발생 위험 43%↓···검진 빈도 차이만으론 설명 어려워](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
-
-2026-12-20 <span class="news-indication-tag">암</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9zU3lBUDRYVUhmTENndTNaMVZ2ZUVFRzc2blFTSWVacGxCZXNTcUwtM3hDRjVNYk9ITTRlVFBWYXkzb21Yd0FIQ0Q1Z1JEWlVzajdmby1wUjFPV2dFUUdfSF9LVnVDUXd4RFlF?oc=5)
-
----
-
-### [[광학 생검의 시대 ③] 아미디스 AMDX-8050, 루게릭병 임상 2상 진입 예고하며 신약 개발 판도 바꾼다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
-
-2026-12-20 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Ny1Db1oyWi1RQTI1bEFPbzM4UE1qZWtOUU5mTGI2QlJRbjJYRFhsUE5wSXBDVHBhQ1lRdEEzc1RDenFMTTNJZzdDdFB6ZlJtd1N0Z3MzQ3FwY3VDTmVZY1ZQSDQ5Z28?oc=5)
-
----
-
-### [알츠하이머 항암제 세라마이드, 뇌세포 청소 되살려 동물 기억 개선](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Y3dfRnh2NzIxU29VWHhnOThLaGVWUU9EeEc3ZGdPQkVINWp0Tm1qVmRpc3BPcFJVYzhNcVFjNS0xZjluUXFkMXpWYjBsWnVjNUdmVGR1SEYyal9FNW05a2d2NnVzWkk?oc=5)
-
-2026-12-20 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머</span>
-
-<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
-
-출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Y3dfRnh2NzIxU29VWHhnOThLaGVWUU9EeEc3ZGdPQkVINWp0Tm1qVmRpc3BPcFJVYzhNcVFjNS0xZjluUXFkMXpWYjBsWnVjNUdmVGR1SEYyal9FNW05a2d2NnVzWkk?oc=5)
 
 ---
 

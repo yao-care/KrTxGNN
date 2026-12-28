@@ -64,6 +64,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+---
+
 ### [류마티스관절염 산정특례, '전문의 진단 의무화'로 치료 전문성 높여야 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
 
 2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
@@ -274,16 +284,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [美 메디시노바, 루게릭병 후보약 '이부딜라스트' 임상2b·3상서 1차 평가변수 미충족…구음 발병군 가능성 탐색](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">루게릭병</span>
-
-<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
-
----
-
 ### [임핀지, 소세포폐암 급여 확대 첫 관문 통과…플루빅토·다잘렉스 고배](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUEJHTV9jdGVJUFdwVFQ4bWRYQjFubmtzNzU2cHVCN2gwOXloUjBjZVZDLTc3anRGZF9KejdsdFR2SHdjeHFsbHNZMFlQdFpoejhDR2Y5T05uWnQyN0FIcWQycGs3Zw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">소세포폐암</span>
@@ -301,6 +301,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
+### [美 메디시노바, 루게릭병 후보약 ‘이부딜라스트’ 2b·3상 1차 평가변수 ‘미충족’](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
-
----
-
-### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [약업신문](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
 
 ---
 

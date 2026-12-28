@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="L-Histidine 관련 뉴스는 무엇인가요?">
-<strong>L-Histidine</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 2개입니다.
+<strong>L-Histidine</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/l-histidine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
+
+### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (gastroparesis (disease))’ (L5)</span>
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+---
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMiakFVX3lxTE45dFVqTDk5TUlnc01SYzRWZXpPWnhtbWVaSkpWc1pRYkY3RVdnc3I0R2syZTdUS0NrdXdid01ibDBQN2NEOVBwYXZNZkU5enJ0WnNCei1jeEV2U1o3VlhlOWhFV2dzS2dacHc?oc=5)
 

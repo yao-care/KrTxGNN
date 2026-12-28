@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Rifampicin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Rifampicin 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+---
 
 ### [류마티스관절염 산정특례, '전문의 진단 의무화'로 치료 전문성 높여야 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
 
 출처: [Hypebae](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2d0VkxTc2NLZEtKLUF6dHlzVGtmd1R2SUY2Y1FTa1I0QlhMV3dpU3hMQ3BYS2F4RXBjZkVPNGZzLXFpcWhsVlloUjZDRThGd1NoRGFFQkV1ZHNwdjhGRXVTUERudzhpTm8zXzFSbEZyWFA0M3dNbXNGT2ZmRzAxM2V2TWlCOHR4NUxPY01KT2lNUkhjWWpN?oc=5)
-
----
-
-### [[김초연의 피부밸런스] 겨울만 되면 반복되는 여드름, 홈케어만으로 해결?](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RVNaYXlWZ2ItRUVqdnFhREJyaG5fallHaG5DSkZNY2VGYkVZYTJIVW0wTk04dHplZTRzNWZXZHRXLXJUNmp2WkpIT1BJampWdngzQUM1bkRybVU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [위메이크뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RVNaYXlWZ2ItRUVqdnFhREJyaG5fallHaG5DSkZNY2VGYkVZYTJIVW0wTk04dHplZTRzNWZXZHRXLXJUNmp2WkpIT1BJampWdngzQUM1bkRybVU?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Erdafitinib 관련 뉴스는 무엇인가요?">
-<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (42건)
+## 관련 뉴스 (43건)
 
 ### [미국 유타대, 분자여권 단 파클리탁셀로 알츠하이머 인지 저하 개선](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSmU1ZHJETU52Z2ZiTGQ0QUdtNmJpZ3hYRENNTE1kNEtYX25aUFRHY2Q4dFdFdTVRczdXbFNUYXByRGZyeXN6Y1BDRVY3QV8tNjh5cjRn?oc=5)
 
@@ -57,6 +57,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6dzRnZGg5c0xfQ01jWFJfdDM3T3dKOWZOV1pLeGM4UGNleE8wcFl3ZU83Ujgwc3BFeEtfMmxMNGY0QQ?oc=5)
+
+---
+
+### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 
 ---
 
@@ -210,16 +220,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [美 메디시노바, 루게릭병 후보약 '이부딜라스트' 임상2b·3상서 1차 평가변수 미충족…구음 발병군 가능성 탐색](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">루게릭병</span>
-
-<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
-
----
-
 ### [﻿대한류마티스학회, 국회 정책토론회 개최 '류마티스관절염 치료 전문성 강화 및 산정특례 제도 개선 촉구'…'﻿류마티스관절염, 전신 침범하는 복합 자가면역질환' 류마티스내과 전문의 직접 진단 및 혈청음성 산정특례 확대돼야](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">류마티스</span> <span class="news-indication-tag">류마티스관절염</span>
@@ -227,6 +227,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
+### [美 메디시노바, 루게릭병 후보약 ‘이부딜라스트’ 2b·3상 1차 평가변수 ‘미충족’](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWE9Ld1ZRQzFqV2dUV19MTjZKRjd3UHB5UWZCU0RyTWtwc1pLbFl6ellZQ0VvcDJuT3AyZVZFd003WENORzJudEo4bEZoM1hjRk5YU1JtWV83b1pnaGUtZ0pCRm9PbFZfU1VlT9IBcEFVX3lxTE5VaDNFRmdmMGJsd3prTFB5SzYzcU9jZXJpR3diRXpZd3VQeDUwMGR6a01ON0I3TzljR0tIWlNFUEdBLTVsc2RLemtXX1o1Tkw1N2x2UHZJNGVOWGxfdXpOQm9hZkdQaTZxUVlpc0hiSFg?oc=5)
 
 ---
 

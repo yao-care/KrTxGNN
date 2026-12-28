@@ -45,6 +45,14 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSkE3TWg2cXlpTl9aSkgtMlNGR1UyVGdUUHMtLVFGUmVyRHF5OEVuN0hRZ0RTYnNEQW1EdjVlZ2VpaEo1VmtvQ0JPNjYtN3NPcVBPR2tHNHN5Y0JEdFJHYnVvZEExOFR6RXc?oc=5)
+
+2026-12-28
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSkE3TWg2cXlpTl9aSkgtMlNGR1UyVGdUUHMtLVFGUmVyRHF5OEVuN0hRZ0RTYnNEQW1EdjVlZ2VpaEo1VmtvQ0JPNjYtN3NPcVBPR2tHNHN5Y0JEdFJHYnVvZEExOFR6RXc?oc=5)
+
+---
+
 ### [“우울하면 뇌도 늙을까?”… 우울증 환자 뇌 노화 속도 달라](https://news.google.com/rss/articles/CBMiakFVX3lxTE5WbUEtbU1GMVJqSXBGcFZtM1cwbnRRMC1meTRpZDdINVNIME95UzBYREdISEloUXRTT3VPaDlOQ1JReDFuaFlLY2xjMHJ0dl9uM0luYUFpZ2txUElKRUh5RzVjRkt5b0FaWGc?oc=5)
 
 2026-12-28
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-28
 2026-12-17
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
-
----
-
-### [[하이라이트] O튜브+AI에서 주워들은 정보로(!) 우울증 아내에게 '내현적 나르시시스트' 프레임 씌운 남편💢](https://news.google.com/rss/articles/CBMickFVX3lxTFBQYlh6RzhHNzBUWjJxMERKbW5kcnpFbG83SkF1dmI3Z21lZmVYVkFIM2dwdUNWaU1IXzBrUkZDXzlHTVo4OXkwaEhpSmhubmxMWEk3MjFNOGtQamZNb2N5Z1FpSkZkVXpXMk5sSHd1WE56UQ?oc=5)
-
-2026-12-17
-
-출처: [JTBC](https://news.google.com/rss/articles/CBMickFVX3lxTFBQYlh6RzhHNzBUWjJxMERKbW5kcnpFbG83SkF1dmI3Z21lZmVYVkFIM2dwdUNWaU1IXzBrUkZDXzlHTVo4OXkwaEhpSmhubmxMWEk3MjFNOGtQamZNb2N5Z1FpSkZkVXpXMk5sSHd1WE56UQ?oc=5)
 
 ---
 

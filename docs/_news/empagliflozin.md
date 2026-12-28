@@ -77,6 +77,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+---
+
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMiakFVX3lxTE45dFVqTDk5TUlnc01SYzRWZXpPWnhtbWVaSkpWc1pRYkY3RVdnc3I0R2syZTdUS0NrdXdid01ibDBQN2NEOVBwYXZNZkU5enJ0WnNCei1jeEV2U1o3VlhlOWhFV2dzS2dacHc?oc=5)
 
 2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
@@ -457,6 +467,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [연속혈당측정기부터 인공췌장·AI까지... 달라지는 당뇨병 관리의 현재와 미래 ⑪ [당뇨병체크아웃]](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNi1QMHV1RE9qU1NKRjczMW9xTTNCbURXbl9obDhFc2M2X1J4Q2swSEt6SDVmWVB3QVo2S3lBY3hhYlVfRkplQVBKMlJzb0REODJZWURBX0ZyVWVwbnZlVTRWZU9CMGxNUEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNi1QMHV1RE9qU1NKRjczMW9xTTNCbURXbl9obDhFc2M2X1J4Q2swSEt6SDVmWVB3QVo2S3lBY3hhYlVfRkplQVBKMlJzb0REODJZWURBX0ZyVWVwbnZlVTRWZU9CMGxNUEE?oc=5)
+
+---
+
 ### [노인과 당뇨병 환자는 왜 추운 날씨에 신장 결석 예방을 위해 특별한 주의를 기울여야 할까요?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlRBREVpbFlvcjE0Y19lR0M0MzRXQUtoSy1jeHZ0M2h3bmNUMms3TFd3OXV4azI5eEhiWnhaZGlxQnB0aDY4MExPMFNFcHg5UVd4Nm1WXzBmenFQcHkyQjNoVy15TDU2bVJmeTNCdmlBcmJSb3o2Y3pCci1nbmhOa3dLaDl5aWVKZHBxMlA4eHZjQUM2X3U2eHA3LW5lTkxYOFJJY1lHZU4?oc=5)
 
 2026-12-22 <span class="news-indication-tag">당뇨병</span>
@@ -464,6 +484,26 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlRBREVpbFlvcjE0Y19lR0M0MzRXQUtoSy1jeHZ0M2h3bmNUMms3TFd3OXV4azI5eEhiWnhaZGlxQnB0aDY4MExPMFNFcHg5UVd4Nm1WXzBmenFQcHkyQjNoVy15TDU2bVJmeTNCdmlBcmJSb3o2Y3pCci1nbmhOa3dLaDl5aWVKZHBxMlA4eHZjQUM2X3U2eHA3LW5lTkxYOFJJY1lHZU4?oc=5)
+
+---
+
+### [큐라클, 당뇨병성 황반부종 치료제 CU06 미국 FDA 임상 2b상 승인](https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUHZMVzMtWjZsdFAwMWxqdV9jYkRFZkJ2Zm56R1Nac0pDRHBreS1ZXzVmWDlvZFlPV0pIWERrTlJmRWh0eHljVjZLX0N3aW5IT3lRMy1vaVZibFQtYjEtMjV3Vl9LTzA2QmVFM3pQOW4xdGM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [데이터투자](https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUHZMVzMtWjZsdFAwMWxqdV9jYkRFZkJ2Zm56R1Nac0pDRHBreS1ZXzVmWDlvZFlPV0pIWERrTlJmRWh0eHljVjZLX0N3aW5IT3lRMy1vaVZibFQtYjEtMjV3Vl9LTzA2QmVFM3pQOW4xdGM?oc=5)
+
+---
+
+### [큐라클, CU06 미국 FDA 제2b상 IND 승인… 당뇨병성 황반부종 치료제](https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRm5mYVQwa3RPYk9Cd1plejJyblgtbnhSZmxVLXFuOVJzOEhIcmljUm0xeEoxVVg1VVBLeHFGc1poT0Rvb1NwWlZ2bGc0RDRyMS1xcWF0OGJfQjViVnZoV1VQbEk0VFRPRjhoaQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [파이낸스투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRm5mYVQwa3RPYk9Cd1plejJyblgtbnhSZmxVLXFuOVJzOEhIcmljUm0xeEoxVVg1VVBLeHFGc1poT0Rvb1NwWlZ2bGc0RDRyMS1xcWF0OGJfQjViVnZoV1VQbEk0VFRPRjhoaQ?oc=5)
 
 ---
 
@@ -487,53 +527,13 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [[과학통통 시즌6] 유행에 논문 소매 넣기 - 으심되. 제로슈가.](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5)
+### [당뇨병환자 사망위험 최대요인은 신장기능](https://news.google.com/rss/articles/CBMidkFVX3lxTE8weUJLVjdfdy0zaDZwN0tYZEEzU0h5LXcxdDdjUUphQk50OW1zenN4Z3NxdGpRWHZVR1YwNVZldWZQeEU1dnlXYnViSUxGNFZRNDhMcmdrUWRaekUxekF1cHhkVVdIdzVfQkFVT3lnNGtKQlZtc0E?oc=5)
 
-2026-12-22 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [BRIC](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5)
-
----
-
-### [감각신경 활성화로 ‘당뇨병성 위마비’ 개선 가능성 확인](https://news.google.com/rss/articles/CBMiREFVX3lxTE9YNFNQbUpfZ1E3b19NZ2czTElDWkluNjg5TVRNeXVrMVhiSF90Mnh2bnRlelI1aDBWY3EwQWludmpYY1do?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
+2026-12-22 <span class="news-indication-tag">당뇨병</span>
 
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
-출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE9YNFNQbUpfZ1E3b19NZ2czTElDWkluNjg5TVRNeXVrMVhiSF90Mnh2bnRlelI1aDBWY3EwQWludmpYY1do?oc=5)
-
----
-
-### [채소 먼저 먹고 탄수화물은 나중에… ‘거꾸로 식사법’이 혈당 완만히 올리는 원리](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">골다공증</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
-
----
-
-### [“혈당 쑥 오른다”… 내과 의사가 경고한 ‘흔히 속는 위험한 음식’](https://news.google.com/rss/articles/CBMif0FVX3lxTE45WHIybnV1U19SR3BvRDd1NFNnZkt4YVJKMWtiUF9XSXlPZHlSV2xhb2hJTWtDMTVPOWd1UlNwTjgzUlBOdE1DTndDOXVGWkNiZ1lmcWw3c1Q2TDJwN3UydF9LaHdhc2wyZnVyTjl5RTg1dklyeEVjMnVaTEotU3c?oc=5)
-
-2026-12-21 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE45WHIybnV1U19SR3BvRDd1NFNnZkt4YVJKMWtiUF9XSXlPZHlSV2xhb2hJTWtDMTVPOWd1UlNwTjgzUlBOdE1DTndDOXVGWkNiZ1lmcWw3c1Q2TDJwN3UydF9LaHdhc2wyZnVyTjl5RTg1dklyeEVjMnVaTEotU3c?oc=5)
-
----
-
-### [서울대병원, 당뇨병성 위마비 생쥐 위 배출 기능 개선 확인 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fTTdibWRrNWlPMUd4N0xwOUV1ZlZkX2dERDJScERmcHVJeUF4d203NDV3UEdkWUZLWW85Y0FDYzhZYTJVYkxPWlRRWHNqLVEzUnQzZkVB?oc=5)
-
-2026-12-21 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fTTdibWRrNWlPMUd4N0xwOUV1ZlZkX2dERDJScERmcHVJeUF4d203NDV3UEdkWUZLWW85Y0FDYzhZYTJVYkxPWlRRWHNqLVEzUnQzZkVB?oc=5)
+출처: [메디칼트리뷴](https://news.google.com/rss/articles/CBMidkFVX3lxTE8weUJLVjdfdy0zaDZwN0tYZEEzU0h5LXcxdDdjUUphQk50OW1zenN4Z3NxdGpRWHZVR1YwNVZldWZQeEU1dnlXYnViSUxGNFZRNDhMcmdrUWRaekUxekF1cHhkVVdIdzVfQkFVT3lnNGtKQlZtc0E?oc=5)
 
 ---
 

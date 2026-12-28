@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Moxifloxacin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Moxifloxacin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Moxifloxacin 관련 뉴스는 무엇인가요?">
-<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Moxifloxacin</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (47건)
+## 관련 뉴스 (48건)
+
+### [‘혈액암서 자가면역질환으로’ 영역 넓히는 TCE…빅파마, 잇단 인수·기술도입](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WFlDTkItYmx4VExzdHM4N2FNQkpjUDZOczhhb3BIUHVKeVpLZjJHOEd1TERSWnZHVU10cEw4NUFxMUxhX1lYc29BbzhhRHRNNjZpdFFPTnlnaHlDUmNKNWNBRzB6bzB2TmVqeNIBcEFVX3lxTE03QWRTWE9CSHJkODlKYVZRYlA4TW9Bak1fa3ZOTHNPZnBDZDhfWFZwTnFrMDRZQ0V2M0d0WEJpdDlnaXRiX1Zhc1RfV1JJVkZDUzktblotekRScmlxUklfN0dadHRaUE1QMDRDMXZCd0s?oc=5)
+
+2026-12-27 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WFlDTkItYmx4VExzdHM4N2FNQkpjUDZOczhhb3BIUHVKeVpLZjJHOEd1TERSWnZHVU10cEw4NUFxMUxhX1lYc29BbzhhRHRNNjZpdFFPTnlnaHlDUmNKNWNBRzB6bzB2TmVqeNIBcEFVX3lxTE03QWRTWE9CSHJkODlKYVZRYlA4TW9Bak1fa3ZOTHNPZnBDZDhfWFZwTnFrMDRZQ0V2M0d0WEJpdDlnaXRiX1Zhc1RfV1JJVkZDUzktblotekRScmlxUklfN0dadHRaUE1QMDRDMXZCd0s?oc=5)
+
+---
 
 ### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
 

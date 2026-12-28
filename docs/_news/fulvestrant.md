@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fulvestrant 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Fulvestrant 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
+
+<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+---
 
 ### [류마티스관절염 산정특례, '전문의 진단 의무화'로 치료 전문성 높여야 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
 
 출처: [약업닷컴](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXVwZDZwc2VlaFRuNXJpVjk2SEJmczU0THNQc0ZlUXNSMUt4MnE0S0J3OFlyYlVlWktQeldUU3JpcEIzaVRPSUd0NTR3dTlQV1BuZjNLUzhyTlVvVzM2MGpOZGRlakVmTnhSYmgzUjR4UFhGTmdvVjJmaUcxWjdmQWE2OWdCTWVpQmZsdTJySnpkbWhVMEo1YXZ3eVVzZkdub1E5NTdlQ1VLdTVTTGNBMF9tQVJYbFMtVGtiQw?oc=5)
-
----
-
-### [기미·여드름약에 꽂힌 제약사들…피부외용제 시장 판 커진다](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uNWRwaHRZLS12QW1BSkRXZE5ZVlJUWkNOdTJhLVhJXzJBUDM5QllFcDNNMWZIZnhRbzJHSXJxTWFZc3FGOWJ6ODQxQjRDaGx0bHh2a0txOENRWTdveTFVMWNjLUg5UE1pd2tEYUxRSdIBc0FVX3lxTE01SExEck1lMzFpM2NRRWNZcFdXSVRteXlRYUIzLWRlaUF1UVc1b3BEdmc4WTQySkI3VVZFTjktU3Y4dEN1VV81R3dJeHpGZ2NYMHBEN1dYcGZSbEVmNG1lekZFanJodE9jYkF2NG5FNHJFRXc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [데일리한국](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uNWRwaHRZLS12QW1BSkRXZE5ZVlJUWkNOdTJhLVhJXzJBUDM5QllFcDNNMWZIZnhRbzJHSXJxTWFZc3FGOWJ6ODQxQjRDaGx0bHh2a0txOENRWTdveTFVMWNjLUg5UE1pd2tEYUxRSdIBc0FVX3lxTE01SExEck1lMzFpM2NRRWNZcFdXSVRteXlRYUIzLWRlaUF1UVc1b3BEdmc4WTQySkI3VVZFTjktU3Y4dEN1VV81R3dJeHpGZ2NYMHBEN1dYcGZSbEVmNG1lekZFanJodE9jYkF2NG5FNHJFRXc?oc=5)
 
 ---
 

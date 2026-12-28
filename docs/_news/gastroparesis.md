@@ -3,9 +3,9 @@ layout: default
 title: "위마비 (gastroparesis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "위마비 (gastroparesis) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 11개."
+description: "위마비 (gastroparesis) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 11개."
 permalink: /news/gastroparesis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 위마비 (gastroparesis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="위마비 (gastroparesis) 관련 뉴스는 무엇인가요?">
-<strong>위마비 (gastroparesis)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 11개입니다.
+<strong>위마비 (gastroparesis)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 11개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+2026-12-27
+
+출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+---
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMiakFVX3lxTE45dFVqTDk5TUlnc01SYzRWZXpPWnhtbWVaSkpWc1pRYkY3RVdnc3I0R2syZTdUS0NrdXdid01ibDBQN2NEOVBwYXZNZkU5enJ0WnNCei1jeEV2U1o3VlhlOWhFV2dzS2dacHc?oc=5)
 
