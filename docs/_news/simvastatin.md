@@ -39,6 +39,16 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [지난해 사망자 10명 중 8명 암·당뇨병 등 만성질환…진료비는 97조원](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TRzB6dGN5SU9JVjFUOVdBeTZFcF9lWFhLQUZoSnRhb3ZUaHpoNkdzX0lqeEd6am4zZFRYUDZtN216MHM5eHFVcEYzbWZHUkpjdXFqcWczMDNRaHBmVmR5S2FnSXlVQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TRzB6dGN5SU9JVjFUOVdBeTZFcF9lWFhLQUZoSnRhb3ZUaHpoNkdzX0lqeEd6am4zZFRYUDZtN216MHM5eHFVcEYzbWZHUkpjdXFqcWczMDNRaHBmVmR5S2FnSXlVQQ?oc=5)
+
+---
+
 ### [아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [건강 올레길]](https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dk5XNWR6b0hMRkl1VS1NQXVrRmplSWhnaUFwdFVZSlllMFp1OEJvQW1CbjZHcDFRaTNvbE1Pb0w1UlpLNnVKSzNNM2JFcm9IckhqN1hrdl8yYnNBLU92Y2txSk5oMW12ei1EN0xLaw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">혈당</span>
@@ -86,6 +96,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
 
 출처: [얼리어답터뉴스](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43c1FuREd4N3NTNzNPaGZNcW1ycDdxWTl6M1hnWEhlb0ZRRHBfakdzZHluZXZDb2RubjgwT3RrQXhNOWZlRDBoTkR3?oc=5)
+
+---
+
+### [마운자로 쓴 당뇨·비만 환자, 1년 감염 사망 위험 60% 낮았다… BMJ 분석](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrM0dvVmR3ZDFJcVkzLWhseEJSWnpjZ083a1M1TURNVXBkV3NSeGNISFFIMXFDcVI3Q25DWjlLOU1XcEVtWGJqODFCOHlfTzQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrM0dvVmR3ZDFJcVkzLWhseEJSWnpjZ083a1M1TURNVXBkV3NSeGNISFFIMXFDcVI3Q25DWjlLOU1XcEVtWGJqODFCOHlfTzQ?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUg0Zl9BRTRUdVlnMDNSOGFVb0ZVRnRVVjJRdEFvN2ZVSkc0bkszcTlFQ3FUUUJ4VVBIdmhiZVpna1pSU2tPbU5DM2pZNVhzSnJYeHRwTHdyVHN0NUMtelRUQXp2TUk?oc=5)
-
----
-
-### [연속혈당측정기부터 인공췌장·AI까지... 달라지는 당뇨병 관리의 현재와 미래 ⑪ [당뇨병체크아웃]](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNi1QMHV1RE9qU1NKRjczMW9xTTNCbURXbl9obDhFc2M2X1J4Q2swSEt6SDVmWVB3QVo2S3lBY3hhYlVfRkplQVBKMlJzb0REODJZWURBX0ZyVWVwbnZlVTRWZU9CMGxNUEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNi1QMHV1RE9qU1NKRjczMW9xTTNCbURXbl9obDhFc2M2X1J4Q2swSEt6SDVmWVB3QVo2S3lBY3hhYlVfRkplQVBKMlJzb0REODJZWURBX0ZyVWVwbnZlVTRWZU9CMGxNUEE?oc=5)
-
----
-
-### [노인과 당뇨병 환자는 왜 추운 날씨에 신장 결석 예방을 위해 특별한 주의를 기울여야 할까요?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlRBREVpbFlvcjE0Y19lR0M0MzRXQUtoSy1jeHZ0M2h3bmNUMms3TFd3OXV4azI5eEhiWnhaZGlxQnB0aDY4MExPMFNFcHg5UVd4Nm1WXzBmenFQcHkyQjNoVy15TDU2bVJmeTNCdmlBcmJSb3o2Y3pCci1nbmhOa3dLaDl5aWVKZHBxMlA4eHZjQUM2X3U2eHA3LW5lTkxYOFJJY1lHZU4?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlRBREVpbFlvcjE0Y19lR0M0MzRXQUtoSy1jeHZ0M2h3bmNUMms3TFd3OXV4azI5eEhiWnhaZGlxQnB0aDY4MExPMFNFcHg5UVd4Nm1WXzBmenFQcHkyQjNoVy15TDU2bVJmeTNCdmlBcmJSb3o2Y3pCci1nbmhOa3dLaDl5aWVKZHBxMlA4eHZjQUM2X3U2eHA3LW5lTkxYOFJJY1lHZU4?oc=5)
 
 ---
 

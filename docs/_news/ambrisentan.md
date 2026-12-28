@@ -39,6 +39,26 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+---
+
+### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+---
+
 ### [임신성 고혈압, 아이 5세 운동발달 가른 건 혈압보다 출생 주수였다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc0I1SzdVLU1Ec0taVGhsbFZhQk5EWmxBUnlZbF9BZzhVaFpSelp2Z3dERng2UVJaaTJuSS1yY3hXZkhxbXpPb3pjejM2YWc?oc=5)
 
 2026-12-28 <span class="news-indication-tag">고혈압</span>
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE8tM1N6U1k3XzBJdTVfQVNNd2ZSVDF0c09neWNSS2tXS1d2cmpiM1NHYlh5LWlWdjhZNnpDWjA3dkM1bUJKa3lzcThmM1lfaU00eTNoM3BsU2JCSEFnYmFaOVBMZkhEdFZxYWpGRg?oc=5)
-
----
-
-### [혈압약, 심혈관 저위험군에서도 예방 효과…절대 이득은 고위험군서 더 커](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5)
-
----
-
-### [[건강 돋보기] 식사 특히 아침 자주 거르면 우울증 위험 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
 
 ---
 

@@ -35,6 +35,26 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+---
+
+### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+---
+
 ### [임신성 고혈압, 아이 5세 운동발달 가른 건 혈압보다 출생 주수였다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc0I1SzdVLU1Ec0taVGhsbFZhQk5EWmxBUnlZbF9BZzhVaFpSelp2Z3dERng2UVJaaTJuSS1yY3hXZkhxbXpPb3pjejM2YWc?oc=5)
 
 2026-12-28 <span class="news-indication-tag">고혈압</span>
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
-
----
-
-### [“당뇨병 많아진 이유”… 의사는 ‘밥 먹고 한 행동’을 원인으로 지목](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
-
----
-
-### [K-고혈압 관리, 세계 최고 반열에 우뚝 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
 
 ---
 

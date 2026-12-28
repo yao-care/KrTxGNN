@@ -3,9 +3,9 @@ layout: default
 title: "신장암 (renal carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 1개."
+description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 1개."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # 신장암 (renal carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="신장암 (renal carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 1개입니다.
+<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (10건)
 
 ### [[GAM] 모더나 52주 신고가 ② 월가 '환호 반, 경계 반'...진짜 시험대는 신장암](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rdVo2UWRxSThHMTRVWUVKS0FiNzVScWhMMGdTeUFBcS1nU1JIek03bUxDcDdGZlhybi1zM3VGS0xDQ2F4bk1zaHRrSXBDUy1TcEZ5WXJUdV96UnVy?oc=5)
 
@@ -109,14 +109,6 @@ last_modified_at: 2026-12-19
 2026-11-29
 
 출처: [한국강사신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFBuY1FDakF0dVU3M1hSRFRJNmc1a09oRDRsT09FeE1hRTUzd1pTaWNvMEZuejY4dkVCMTA4T0ZaZXd4bDRwYnFLVm9pS0tTLXo2T0RoOUFKZ3NDQ0g1VmpEc0RKWl9ObFd6YnlOUUVHa0c?oc=5)
-
----
-
-### [암세포 성장 억제하는 니캉 테라퓨틱스의 신약, 신장암 넘어 간암까지 문 두드린다](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONjdnQzE5aXQ4QTU0cFhYR3NBcXNLMWxpVHNtMUxvcWZhOVlKMC1JSnQyV1ozQTBZZW5QcVl6N0VacW92OEplUzItTE1tUlpiVks4S2txM2U5VHpXdy1MXzd1RFBiZ1dYcGxNcHdhN3dJNmhHTUJwYUxzYmM4c0swV2pEVW1UR1BJ?oc=5)
-
-2026-11-28
-
-출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONjdnQzE5aXQ4QTU0cFhYR3NBcXNLMWxpVHNtMUxvcWZhOVlKMC1JSnQyV1ozQTBZZW5QcVl6N0VacW92OEplUzItTE1tUlpiVks4S2txM2U5VHpXdy1MXzd1RFBiZ1dYcGxNcHdhN3dJNmhHTUJwYUxzYmM4c0swV2pEVW1UR1BJ?oc=5)
 
 ---
 

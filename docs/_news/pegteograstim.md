@@ -64,16 +64,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
-
-2026-12-28 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색증</span>
-
-<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
-
----
-
 ### [고위험 청년, 스타틴 개입 시점을 다시 따져야 한다](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSFlyZ2xXSTdfdkdLaVBlNWZjdWszQTd5bWlsNGtMOVZIR2RMTUR0QmFJQlpXd01zUVBwdFI3dVUweThzSmMwckVHV0E4b0ozZFRn?oc=5)
 
 2026-12-28 <span class="news-indication-tag">심혈관질환</span>
@@ -541,6 +531,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
+
+---
+
+### [[스타트UP] 심전도 데이터로 심장질환 찾는다…아슬론, AI 진단 기술 개발](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGRBamtJbzdlcXdyZDVlTUgyay1mTE50R3k5UTB3NHZQNXcwRG52RnVWLW5uMklJT1hNWExibm00T1pXTU8tSkhkR01aRTVkTUFodkJQemhJN1laVV9rX1J1VTFDbkQtbkg0Tk93bHIyeGRyaEZ0WUlHaVQ0VmlYQXc5TzNMbDlPYmMzUzdrX0nSAaQBQVVfeXFMUGk3LUZHWHdNNWJNQm9JWGFacmtKbTJCXzdTODE4TDc1YkNrXzVCQ1dlN1hsbW9PNEJUbGkyVjFJSHQzZDRTQXh0SHBNcTFQa0lmS3BTZDdRbHNMVTJaLTE3YWpLRDFlbHVlZWd3WDFPWkprcGF1LXF2M25oaTNWc1RRUHg3bnZRT0dESklfZ2xfelZRUG9YQ1pOS1ByQkdISEtFbGQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">심장질환</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGRBamtJbzdlcXdyZDVlTUgyay1mTE50R3k5UTB3NHZQNXcwRG52RnVWLW5uMklJT1hNWExibm00T1pXTU8tSkhkR01aRTVkTUFodkJQemhJN1laVV9rX1J1VTFDbkQtbkg0Tk93bHIyeGRyaEZ0WUlHaVQ0VmlYQXc5TzNMbDlPYmMzUzdrX0nSAaQBQVVfeXFMUGk3LUZHWHdNNWJNQm9JWGFacmtKbTJCXzdTODE4TDc1YkNrXzVCQ1dlN1hsbW9PNEJUbGkyVjFJSHQzZDRTQXh0SHBNcTFQa0lmS3BTZDdRbHNMVTJaLTE3YWpLRDFlbHVlZWd3WDFPWkprcGF1LXF2M25oaTNWc1RRUHg3bnZRT0dESklfZ2xfelZRUG9YQ1pOS1ByQkdISEtFbGQ?oc=5)
 
 ---
 

@@ -39,7 +39,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -336,7 +336,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -431,7 +431,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -742,7 +742,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -861,7 +861,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -905,7 +905,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -1184,13 +1184,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "url": "/news/diabetes-mellitus/",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -1275,7 +1275,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -1479,7 +1479,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -1579,7 +1579,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -2288,7 +2288,7 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Dexketoprofen 관련 뉴스",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2304,6 +2304,11 @@
       "url": "/news/tendinitis/",
       "title": "건염 (tendinitis) 관련 뉴스",
       "count": 8
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "섬유근육통 (fibromyalgia) 관련 뉴스",
+      "count": 1
     }
   ],
   "/drugs/dexpanthenol/": [
@@ -2440,13 +2445,13 @@
       "count": 50
     },
     {
-      "url": "/news/myocardial-infarction/",
-      "title": "심근경색증 (myocardial infarction) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "url": "/news/myocardial-infarction/",
+      "title": "심근경색증 (myocardial infarction) 관련 뉴스",
       "count": 50
     },
     {
@@ -2681,7 +2686,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -3011,7 +3016,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -3035,7 +3040,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -3411,7 +3416,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -3666,7 +3671,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -3897,7 +3902,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -4385,13 +4390,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "url": "/news/diabetes-mellitus/",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -4731,7 +4736,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -4884,7 +4889,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -5057,7 +5062,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -5083,13 +5088,13 @@
       "count": 50
     },
     {
-      "url": "/news/myocardial-infarction/",
-      "title": "심근경색증 (myocardial infarction) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "url": "/news/myocardial-infarction/",
+      "title": "심근경색증 (myocardial infarction) 관련 뉴스",
       "count": 50
     },
     {
@@ -5169,7 +5174,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -5222,13 +5227,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "url": "/news/diabetes-mellitus/",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -5547,7 +5552,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -5595,7 +5600,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -5951,13 +5956,13 @@
       "count": 50
     },
     {
-      "url": "/news/myocardial-infarction/",
-      "title": "심근경색증 (myocardial infarction) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "url": "/news/myocardial-infarction/",
+      "title": "심근경색증 (myocardial infarction) 관련 뉴스",
       "count": 50
     },
     {
@@ -5984,7 +5989,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -6421,7 +6426,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -6499,7 +6504,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -6526,7 +6531,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -6665,7 +6670,7 @@
     {
       "url": "/news/talc/",
       "title": "Talc 관련 뉴스",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -6681,6 +6686,11 @@
       "url": "/news/thrombotic-disease/",
       "title": "혈전증 (thrombotic disease) 관련 뉴스",
       "count": 3
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "섬유근육통 (fibromyalgia) 관련 뉴스",
+      "count": 1
     }
   ],
   "/drugs/talniflumate/": [
@@ -6755,7 +6765,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -7083,7 +7093,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -7250,7 +7260,7 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "고혈압 (hypertension) 관련 뉴스",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     }
   ],
@@ -7268,7 +7278,7 @@
     {
       "url": "/news/renal-carcinoma/",
       "title": "신장암 (renal carcinoma) 관련 뉴스",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/varenicline/": [
@@ -7340,7 +7350,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     }
   ],
@@ -7374,7 +7384,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "혈당 (diabetes mellitus) 관련 뉴스",
+      "title": "당뇨병 (diabetes mellitus) 관련 뉴스",
       "count": 50
     },
     {
@@ -7472,12 +7482,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Zonisamide 관련 뉴스",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "결막염 (conjunctivitis) 관련 뉴스",
       "count": 2
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "섬유근육통 (fibromyalgia) 관련 뉴스",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",

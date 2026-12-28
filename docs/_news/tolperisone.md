@@ -64,16 +64,6 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
-
-2026-12-28 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색증</span>
-
-<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
-
----
-
 ### [고위험 청년, 스타틴 개입 시점을 다시 따져야 한다](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSFlyZ2xXSTdfdkdLaVBlNWZjdWszQTd5bWlsNGtMOVZIR2RMTUR0QmFJQlpXd01zUVBwdFI3dVUweThzSmMwckVHV0E4b0ozZFRn?oc=5)
 
 2026-12-28 <span class="news-indication-tag">심혈관질환</span>
@@ -541,6 +531,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [뉴스워커](https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcTBXUnExbG5ISDVXaUFHWm5DSWUweW5taVg3TWRUZVQ3SWV0VGlXdmpZcER5YnJJbEN5MGJ6MUFLV0wxSG84b19MRUswX2hDSGdiX0V4eXVYMVB3czdHUmczbjJiNUJ4SWpfeUFNU1FubF9B0gF0QVVfeXFMTWlxMFdScTFsbkhINVdpQUdabkNJZTB5bm1pWDdNZFRlVDdJZXRUaVd2allwRHlicklsQ3kwYnoxQUtXTDFIbzhvX0xFSzBfaENIZ2JfRXh5dVgxUHdzN0dSZzNuMmI1QnhJal95QU1TUW5sX0E?oc=5) · [충남일보](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqaDFrejdhRmJLZHJzODJPUnh4NUhCUnpSYWxva2lzem0yaU9nSkNIQXdJVHZFS1ktTEw3Y1M5MVlwalBiQkVuWmlzVzVwOGtXM2liN0E0UlZyUXhmUUJnYm5XaFZTUmR2bVNKT1BJZE5rRUE?oc=5)
+
+---
+
+### [LG화학, 한국머크 심혈관질환 치료제 '콩코르' 국내 독점판매 계약 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Zonisamide 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Zonisamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Zonisamide 관련 뉴스는 무엇인가요?">
-<strong>Zonisamide</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Zonisamide</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
 
 ### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
+
+---
+
+### [자고 일어나도 온몸이 뻐근…겨울 몸살로 착각하기 쉬운 ‘섬유근육통’[일터일침]](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDOUNadllMVUJaUV9VTTA3Q3U4NlJfb2ZqTERzS01keThZU0E3ZzRGcE83Vk0tOU5NMGwzVkl5X3hjS3hKZVVNVGhGSnNuZ0dXdGfSAVNBVV95cUxNZk05Z0NacnFlWDZYc2NSdldyaUl6MDBCQUszX0s4UTNYUGNsR1dMN3VrQy1zT1BlR0lNdjBmVkJyOEJvdGN5LWRiTjRITk9oYXRwYw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">섬유근육통</span>
+
+<span class="news-basis">연결 근거: “섬유근육통” → 예측 적응증 ‘섬유근육통 (fibromyalgia)’ (L4)</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDOUNadllMVUJaUV9VTTA3Q3U4NlJfb2ZqTERzS01keThZU0E3ZzRGcE83Vk0tOU5NMGwzVkl5X3hjS3hKZVVNVGhGSnNuZ0dXdGfSAVNBVV95cUxNZk05Z0NacnFlWDZYc2NSdldyaUl6MDBCQUszX0s4UTNYUGNsR1dMN3VrQy1zT1BlR0lNdjBmVkJyOEJvdGN5LWRiTjRITk9oYXRwYw?oc=5)
 
 ---
 
