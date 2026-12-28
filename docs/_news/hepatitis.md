@@ -3,9 +3,9 @@ layout: default
 title: "B형간염 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 25건, 관련 의약품 9개."
+description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 9개."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # B형간염 (hepatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="B형간염 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 관련 의약품은 9개입니다.
+<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (24건)
 
 ### [폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQWxfN1l5UTdkdnA1Q0R2YXZaV2JKd1d4ZGl1Nm51QXJkaUZ5WTNxUTBTWjZROGdQdFpBaGZyc24tRUtLNFdfSndibVl1NDVaZGZXUmYwYnFYWHVtemFScFlVR0c1Y3Ffb0RRUA?oc=5)
 
@@ -83,14 +83,6 @@ last_modified_at: 2026-12-27
 2026-12-22
 
 출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
-
----
-
-### [[송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
-
-2026-12-21
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
 
 ---
 

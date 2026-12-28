@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lurbinectedin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Lurbinectedin 관련 뉴스
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [미국 유타대, 분자여권 단 파클리탁셀로 알츠하이머 인지 저하 개선](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSmU1ZHJETU52Z2ZiTGQ0QUdtNmJpZ3hYRENNTE1kNEtYX25aUFRHY2Q4dFdFdTVRczdXbFNUYXByRGZyeXN6Y1BDRVY3QV8tNjh5cjRn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSmU1ZHJETU52Z2ZiTGQ0QUdtNmJpZ3hYRENNTE1kNEtYX25aUFRHY2Q4dFdFdTVRczdXbFNUYXByRGZyeXN6Y1BDRVY3QV8tNjh5cjRn?oc=5)
+
+---
+
+### [1분간 글을 소리 내 읽었더니⋯AI가 치매·루게릭병 신호 찾아냈다](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6dzRnZGg5c0xfQ01jWFJfdDM3T3dKOWZOV1pLeGM4UGNleE8wcFl3ZU83Ujgwc3BFeEtfMmxMNGY0QQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6dzRnZGg5c0xfQ01jWFJfdDM3T3dKOWZOV1pLeGM4UGNleE8wcFl3ZU83Ujgwc3BFeEtfMmxMNGY0QQ?oc=5)
+
+---
 
 ### [류마티스관절염 산정특례, '전문의 진단 의무화'로 치료 전문성 높여야 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
 
@@ -336,7 +356,7 @@ last_modified_at: 2026-12-27
 
 ### [주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
 
-2026-12-22 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span> <span class="news-indication-tag">항암</span>
+2026-12-22 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
 
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [약업신문](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
-
----
-
-### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
-
----
-
-### [소세포폐암 새 대안 될까…납-212 방사성의약품 안전성 확인](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTE1zaGRhT19BamFsQk03Qk9MS2lmajhNV2haTnpCUWZpQ3p2STNOS0dCYkp2anlhYlZ0bDZsOUtUWnlZUHRSQWdJU3lRMy1Bc2xJMzBGZzVWRW9GdkYwT3lxMXQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">소세포폐암</span>
-
-<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
-
-출처: [에너지안전신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTE1zaGRhT19BamFsQk03Qk9MS2lmajhNV2haTnpCUWZpQ3p2STNOS0dCYkp2anlhYlZ0bDZsOUtUWnlZUHRSQWdJU3lRMy1Bc2xJMzBGZzVWRW9GdkYwT3lxMXQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cefprozil 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Cefprozil 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Cefprozil 관련 뉴스는 무엇인가요?">
-<strong>Cefprozil</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Cefprozil</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (6건)
 
 ### ["인후염 아니였어?"…AI, 타액으로 두경부암 진단[빠정예진]](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iWHRfaVpsTjRFQ2NUTWFoZVB2M1BTTWNFZGo0MlQ1LTRkazB1NENWU3h1MUFSUjI0amJjSmpKUXhrT3hfXy1yckJfS0FzRVFXaTNNRUlyV2tBbkRwRlhoWdIBeEFVX3lxTE5SLUdsclhVUDE4TnJycnowX1IyNmwwclFhR1dybkFTLVFPUGVmVDQ1SnVjUGpYRk9ldkVCZy0xb1JtNGc1dlRETUUxd0dTWlptUUxoTkc2T1cyeXB5cXlrZkpsWHlMSjdyUlZuUTRRYS0zZi1rTFRiUQ?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “인후염” → 기존 적응증</span>
 
 출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iWHRfaVpsTjRFQ2NUTWFoZVB2M1BTTWNFZGo0MlQ1LTRkazB1NENWU3h1MUFSUjI0amJjSmpKUXhrT3hfXy1yckJfS0FzRVFXaTNNRUlyV2tBbkRwRlhoWdIBeEFVX3lxTE5SLUdsclhVUDE4TnJycnowX1IyNmwwclFhR1dybkFTLVFPUGVmVDQ1SnVjUGpYRk9ldkVCZy0xb1JtNGc1dlRETUUxd0dTWlptUUxoTkc2T1cyeXB5cXlrZkpsWHlMSjdyUlZuUTRRYS0zZi1rTFRiUQ?oc=5)
+
+---
+
+### [재발 예방 수요와 전자상거래 확산에 글로벌 요로감염 치료제 시장, 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMVUwSFNkRWI3MEJXc1BEZks1MUlrZkhEand4My1pSzl4eDJJdlJqZlNoLW9DQ2JQVVhhdU5pX1NKX3ZMYXhZOVFsbGVmY3JIQXhCV0l6cDJ4MmlFQ3JWN0x1QmNQc1BRQ0JKTXpTNUVHS1A1QU10STMwZWR4SE9VRVZqQUVILUJfVjdlM25fVGlkUmlHazFTdmVwaTJLV3F4RjBUY0FDS09QWjBJUHRQVUtWcFdtV3MwN01yY3VlVlNZWUlNLUZVaDVvTm5uWGJ0anVIQkFldllXdWM4ZnFiV2JaZ3VmRnpK?oc=5)
+
+2026-12-22 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L1)</span>
+
+출처: [IndexBox](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMVUwSFNkRWI3MEJXc1BEZks1MUlrZkhEand4My1pSzl4eDJJdlJqZlNoLW9DQ2JQVVhhdU5pX1NKX3ZMYXhZOVFsbGVmY3JIQXhCV0l6cDJ4MmlFQ3JWN0x1QmNQc1BRQ0JKTXpTNUVHS1A1QU10STMwZWR4SE9VRVZqQUVILUJfVjdlM25fVGlkUmlHazFTdmVwaTJLV3F4RjBUY0FDS09QWjBJUHRQVUtWcFdtV3MwN01yY3VlVlNZWUlNLUZVaDVvTm5uWGJ0anVIQkFldllXdWM4ZnFiV2JaZ3VmRnpK?oc=5)
 
 ---
 

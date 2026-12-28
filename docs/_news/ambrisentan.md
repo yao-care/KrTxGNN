@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ambrisentan 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/ambrisentan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ambrisentan 관련 뉴스
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+---
 
 ### [베트남 북부는 혹독한 추위를 경험합니다. 추위를 이겨내기 위한 위험한 방법들을 피하세요.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [세계일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RWUpoOHlsUHhzbnAxMERBUExlVlV0cnR0REphcWk4TVFWQzFhbnhNeHl1S1FLTGRkR0ZVWnZHbURndkZwR2U4M05UcWtCVk9jc1RPLW9n0gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
----
-
-### [“하루 양치 3번? 횟수에 집중하지 마세요”…치주과 전문의 박정철 원장이 알려주는 치아 관리법 [의사소통]](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalNLX3IwWXVlODlnMmVZQnVublhKZmF4ZkM2RGhpNDdjdlR1enhtNGE5MVRNbWFHbHFGd1BNNXFnT2dhRk1ubzFWRjN6Nkp5UjJkNEhILThlZ25hZHJjNlM4OUNhYUEyZlc00gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
-2026-12-04 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalNLX3IwWXVlODlnMmVZQnVublhKZmF4ZkM2RGhpNDdjdlR1enhtNGE5MVRNbWFHbHFGd1BNNXFnT2dhRk1ubzFWRjN6Nkp5UjJkNEhILThlZ25hZHJjNlM4OUNhYUEyZlc00gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
 
 ---
 

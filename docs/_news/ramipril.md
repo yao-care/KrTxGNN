@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ramipril 관련 뉴스
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색증” → 기존 적응증</span>
+
+출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+---
+
+### [틱장애 및 불안장애·강박증, 동반 증상과 반복 행동 원인까지 살펴서 치료해야](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qUjVpTUdhbFYtaUp5X1hOQ2lBVHFuYkRnRzFkZ0gxMm9RalNjRUIzaHI5VzdyTDRFdHZEdU9pWG1mb0JyajVGVDA3VEpWbG5ldG5GMXg0UmNOR01XckRSVEJBVQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">강박증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [보건신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qUjVpTUdhbFYtaUp5X1hOQ2lBVHFuYkRnRzFkZ0gxMm9RalNjRUIzaHI5VzdyTDRFdHZEdU9pWG1mb0JyajVGVDA3VEpWbG5ldG5GMXg0UmNOR01XckRSVEJBVQ?oc=5)
+
+---
 
 ### [베트남 북부는 혹독한 추위를 경험합니다. 추위를 이겨내기 위한 위험한 방법들을 피하세요.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [청년의사](https://news.google.com/rss/articles/CBMicEFVX3lxTE5mck1Za25HRE9aRGE4V3ZhQ0syck9JLV9XcFlMVlAzMmRZM29YS2dmaGt5b0pkZzhBLWlzTmk4d19FRjViWEdiNXY5anBiU0h2TWJjaDBnUFBHVWJZd0ZCR25WaEo0Nk5VSnQ0Y3djOXPSAXRBVV95cUxPdkdtU25fWFFLdkdoc1RyVGI0bFZmZTR0NUs5WWxhbFl6am5SWUJuMlUwT213S3NGWFo5MVNjb2xENFYwNDBDVHA4aGdtLVNlaGF6RTdOTkRqQTVVQlhDZ3N5LVdjUnNpM3NDTG51UjZFZ29LOA?oc=5)
-
----
-
-### [9만명 환자 데이터로 한국형 심근경색 약물치료법 만든다](https://news.google.com/rss/articles/CBMia0FVX3lxTFBrZzBCWGVRQkctZTFDaXlENDBWR25xLXZYNmp4QlcyWk16czlPckpfQmtfYU53MTI3czRoUzlHZ3Jkb1NNbnhfQWdzT2E3SGZpRDZTNDlUVVBKXzE5SC1td3BraTRiWXI2ZnFJ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFBrZzBCWGVRQkctZTFDaXlENDBWR25xLXZYNmp4QlcyWk16czlPckpfQmtfYU53MTI3czRoUzlHZ3Jkb1NNbnhfQWdzT2E3SGZpRDZTNDlUVVBKXzE5SC1td3BraTRiWXI2ZnFJ?oc=5)
-
----
-
-### [급성기 치료 너머…고령화가 바꾼 심근경색 관리 과제](https://news.google.com/rss/articles/CBMia0FVX3lxTE9uM0VvY2JSZy12eFdpODFFcmd2QTRnM1hsTFhXTkNhcUhnWjRob0ZiZVNwd1FnWUFoN1pPei1HaU5aRkowSFN1VXp4U2ppNFZGNXItVlRxLTlWWnp5RzdIZGUzM3M3eDhmRXlr?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE9uM0VvY2JSZy12eFdpODFFcmd2QTRnM1hsTFhXTkNhcUhnWjRob0ZiZVNwd1FnWUFoN1pPei1HaU5aRkowSFN1VXp4U2ppNFZGNXItVlRxLTlWWnp5RzdIZGUzM3M3eDhmRXlr?oc=5)
 
 ---
 

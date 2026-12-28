@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Doxofylline 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [고위험 청년, 스타틴 개입 시점을 다시 따져야 한다](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSFlyZ2xXSTdfdkdLaVBlNWZjdWszQTd5bWlsNGtMOVZIR2RMTUR0QmFJQlpXd01zUVBwdFI3dVUweThzSmMwckVHV0E4b0ozZFRn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">심혈관질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSFlyZ2xXSTdfdkdLaVBlNWZjdWszQTd5bWlsNGtMOVZIR2RMTUR0QmFJQlpXd01zUVBwdFI3dVUweThzSmMwckVHV0E4b0ozZFRn?oc=5)
+
+---
 
 ### [40세 미만 고위험군, 스타틴 일찍 시작했더니 5년 심혈관 사건 줄었다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HR3lGWFNOcHNkUG1taDRBRFJRbkJCRk1YV3lyQlRVTlVjLVVwRHc2N0RiX3JtOFV6OXlRMzhPeFZ4V1VlMjJPT2E4TFpSdGc?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
 
 출처: [서남투데이](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXNHhQZVZaWTlLdWVWU0ZZYWYtVkJieHN0VjN6VTJNYXVEUWF2YzRQb3pxdDRsbVp4REhmSFFLc2tDajBxY3A2SWYwLTlyelJBVjJRbkJkOWE4Zw?oc=5)
-
----
-
-### [경기도, 닭 전염성기관지염 유행 바이러스 분석…농가별 맞춤 백신 선택 지원](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTzB0V190clZzWk1RZ2hOYmprN3BrdmJCRjJodmRqRVpkMFdNMjVHTmpVMENRdmptckhwVEVZNHBRWDlENFgyeFczYnc1Q21QYS1RUGtJYXRsUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">기관지염</span>
-
-<span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
-
-출처: [데일리엔뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTzB0V190clZzWk1RZ2hOYmprN3BrdmJCRjJodmRqRVpkMFdNMjVHTmpVMENRdmptckhwVEVZNHBRWDlENFgyeFczYnc1Q21QYS1RUGtJYXRsUQ?oc=5)
 
 ---
 

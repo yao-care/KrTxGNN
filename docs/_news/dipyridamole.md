@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dipyridamole 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/dipyridamole/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dipyridamole 관련 뉴스
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “심근경색증” → 기존 적응증</span>
+
+출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+---
 
 ### [급성 심근경색증 30분 넘는 흉통 오면 손따기 말고 119 불러야](https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DOWRaV05JVGRkV3BvX21wdHVuWHBSMURVOVkwN0puZTNfOUkxVDJEWjh2YXBSbXQ1QVFLQzd0dnpjMXU1VnJ4ZVhqTDVYMW1qLWlTdjdkVk1iUjktRVhhaFFFWGRtc2ZXTnNiXw?oc=5)
-
----
-
-### [심근경색·뇌졸중, 30년 전부터 징후 있었다…연구](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdkNucXlnYy04dmxtb1VTbFd6MndCV2MwNTJ2ZXNhTzRuRnV1VFM2SjY5ZmhfU1hFekdCUEdHQkpHQlBXR28yc201WjhteWI5RXJkeXhnZkpTb2NGMVEwbWVwS1U3WUJMeVp5LVVNVE9uck0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [디지털투데이](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdkNucXlnYy04dmxtb1VTbFd6MndCV2MwNTJ2ZXNhTzRuRnV1VFM2SjY5ZmhfU1hFekdCUEdHQkpHQlBXR28yc201WjhteWI5RXJkeXhnZkpTb2NGMVEwbWVwS1U3WUJMeVp5LVVNVE9uck0?oc=5)
 
 ---
 

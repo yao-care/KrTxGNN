@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lisinopril 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Lisinopril 관련 뉴스
@@ -39,6 +39,36 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [건강 올레길]](https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dk5XNWR6b0hMRkl1VS1NQXVrRmplSWhnaUFwdFVZSlllMFp1OEJvQW1CbjZHcDFRaTNvbE1Pb0w1UlpLNnVKSzNNM2JFcm9IckhqN1hrdl8yYnNBLU92Y2txSk5oMW12ei1EN0xLaw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [스포츠동아](https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dk5XNWR6b0hMRkl1VS1NQXVrRmplSWhnaUFwdFVZSlllMFp1OEJvQW1CbjZHcDFRaTNvbE1Pb0w1UlpLNnVKSzNNM2JFcm9IckhqN1hrdl8yYnNBLU92Y2txSk5oMW12ei1EN0xLaw?oc=5)
+
+---
+
+### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심근경색증</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [충남인터넷뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
+
+---
+
+### [나이 들어도 머리 쌩쌩한 `장수마을` 노인들…장 속에 `이것` 많았다 [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE82YldqUXJfM1Vmd0Fja3N2d0lLU05HUlJpUmh0azZvaW9WRnpCRU9MZjhIMmI5Nm9haW5IYV8tNTNaTkZ5MTh4aDhwd1V4NXJXYkRQQkQ5V1lORW10cy1iYTNR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE82YldqUXJfM1Vmd0Fja3N2d0lLU05HUlJpUmh0azZvaW9WRnpCRU9MZjhIMmI5Nm9haW5IYV8tNTNaTkZ5MTh4aDhwd1V4NXJXYkRQQkQ5V1lORW10cy1iYTNR?oc=5)
+
+---
 
 ### [스텐트 시술 후 당뇨약, SGLT2 억제제가 DPP4 억제제보다 심뇌혈관 사건 위험 38% 낮아](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lc2xfT2F2U1BWcEtGeUg5Y2VoUHdKWlNYZWVpVTkyc3FyY1FuemoxRGZzX0ZHcWw3RE1pa2xaZE5Yazh4NlVXZG5LTVJ3X1BZLUVZ?oc=5)
 
@@ -262,7 +292,7 @@ last_modified_at: 2026-12-27
 
 ### [서울대병원, 당뇨병콩팥병 환자별 차이 반영한 4단계 정밀의료 모델 제시](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
 
-2026-12-24 <span class="news-indication-tag">당뇨병</span>
+2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span>
 
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
@@ -507,36 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [BRIC](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBiNXU0OUlrSGZjMU5sSkdtRWNXRU00LWQ4ZTctSTZJOTRRMjBrNnB6aWFvZFRHbk91UWw4LUFhWkZzM3QyTGpLSThEYk8wR3JLOE1qX3JNZEtrc3U2WjBhMGdHUGhKdXdiU3JiaHJtdUFRYnVvZy1ySk1MejBGXzVOc2pZRERyZVdaWlBvWWJxalYzUVNZRmY0YWlWRlhIRl9iVm5KSENkZElwWUd1VHJGOVZIY0xZNzA2THl4WUFPYXpFTnc?oc=5)
-
----
-
-### [감각신경 활성화로 ‘당뇨병성 위마비’ 개선 가능성 확인](https://news.google.com/rss/articles/CBMiREFVX3lxTE9YNFNQbUpfZ1E3b19NZ2czTElDWkluNjg5TVRNeXVrMVhiSF90Mnh2bnRlelI1aDBWY3EwQWludmpYY1do?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE9YNFNQbUpfZ1E3b19NZ2czTElDWkluNjg5TVRNeXVrMVhiSF90Mnh2bnRlelI1aDBWY3EwQWludmpYY1do?oc=5)
-
----
-
-### [채소 먼저 먹고 탄수화물은 나중에… ‘거꾸로 식사법’이 혈당 완만히 올리는 원리](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">골다공증</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTE0V0ExNUMyVmRTTG1SWnBCZ2dtRGNnMzJBNk0tXzZZbVBXVEIwSm5xMVVzeE90MVZLbGQzZE1IVEh1a2pHd1VWTkZrazg?oc=5)
-
----
-
-### [고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반질환' 맞춤형으로](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Mecobalamin 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/mecobalamin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # Mecobalamin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Mecobalamin 관련 뉴스는 무엇인가요?">
-<strong>Mecobalamin</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Mecobalamin</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/mecobalamin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQem0wMFVzVjBLVXY2WV95dGdqRzJacEZndVZtNmxEZURMQmtkcU1KSnZUaFVfVUU3ZF9mMTdHWnBNSzhmd2VCUVAxZUlVWW5WQnpxLUpEb014YmxQMzU1V3htRUJ2TVJSX21OekU0M24zUjU1LVB1ai1TeEh3aFBxdjNZdm9QRlp5TXEzdk9pd3ZyU1FwaUVnZUg3Nnc0U2VIR2dVZ1U1RXVMTV9reExNRGJ3MkpiZkR6RmJ1eEFLaHFoeHlNYnFUX043eHlhUTRidnVFenVPTUNOT2lFQk9nZQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQem0wMFVzVjBLVXY2WV95dGdqRzJacEZndVZtNmxEZURMQmtkcU1KSnZUaFVfVUU3ZF9mMTdHWnBNSzhmd2VCUVAxZUlVWW5WQnpxLUpEb014YmxQMzU1V3htRUJ2TVJSX21OekU0M24zUjU1LVB1ai1TeEh3aFBxdjNZdm9QRlp5TXEzdk9pd3ZyU1FwaUVnZUg3Nnc0U2VIR2dVZ1U1RXVMTV9reExNRGJ3MkpiZkR6RmJ1eEFLaHFoeHlNYnFUX043eHlhUTRidnVFenVPTUNOT2lFQk9nZQ?oc=5)
+
+---
 
 ### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMic0FVX3lxTE0wY2RvSDRYZzNLcjd1bXFfQnJRNXljSGs0bHY4THlSMnpoZmRZNU44WW1ydzdVc1k0WkNMRkJVdjRONllXanVObjJCUnN4WVZ0WVhRM1JQYWkybWtGUUdCMm1MWC1HRzNLdlZNV1ZGS3N5M2M?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Glecaprevir 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Glecaprevir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Glecaprevir 관련 뉴스는 무엇인가요?">
-<strong>Glecaprevir</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Glecaprevir</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (36건)
+## 관련 뉴스 (35건)
 
 ### [질병 발생 예방, 조기 발견 및 원격 제어.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlgxV01PX1B5dUNQdTZFT25FTEdsS1RUbE12RkEtRjFXTHNxakQ2X0pyMkszNUZyTjFXQ0VxMGoyTjlsbm1oR0VKeGJiTGtWb1cyZHlKeUE3bEhLY2xuUklSY2tqa25wQk8wVEV3QTl3Nk1XVjBEWTRzb2l6aDFjQndXSVRaM0Vxc29IdHNrclY?oc=5)
 
@@ -121,16 +121,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
-
----
-
-### [[송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
-
-<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
 
 ---
 

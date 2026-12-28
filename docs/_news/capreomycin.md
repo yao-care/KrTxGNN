@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Capreomycin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Capreomycin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Capreomycin 관련 뉴스는 무엇인가요?">
-<strong>Capreomycin</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Capreomycin</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/capreomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (47건)
+## 관련 뉴스 (48건)
 
 ### [류마티스관절염 산정특례, '전문의 진단 의무화'로 치료 전문성 높여야 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
 
@@ -110,6 +110,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “퇴행성 관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L5)</span>
 
 출처: [약업닷컴](https://news.google.com/rss/articles/CBMingFBVV95cUxOakFOZ1JLejQzMGpKZmh1dHNlNkZqT3dpcGFkbVIxX19tUHZHSEZ3aFpfUVBtaHctcjJIMURMZXVqNnU2WWYxNVlfZVR2QlRsdk5oRmx6N2NNSjFjbUV5VlJYSU5FTzZtWEU1cTY3eUtObXIwSWJzaGFXSnNpRFJhS1BkQ19LdDZLOGg5OGN0Mmt2ZVZMYUZtR0lvZU1PQQ?oc=5)
+
+---
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQem0wMFVzVjBLVXY2WV95dGdqRzJacEZndVZtNmxEZURMQmtkcU1KSnZUaFVfVUU3ZF9mMTdHWnBNSzhmd2VCUVAxZUlVWW5WQnpxLUpEb014YmxQMzU1V3htRUJ2TVJSX21OekU0M24zUjU1LVB1ai1TeEh3aFBxdjNZdm9QRlp5TXEzdk9pd3ZyU1FwaUVnZUg3Nnc0U2VIR2dVZ1U1RXVMTV9reExNRGJ3MkpiZkR6RmJ1eEFLaHFoeHlNYnFUX043eHlhUTRidnVFenVPTUNOT2lFQk9nZQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQem0wMFVzVjBLVXY2WV95dGdqRzJacEZndVZtNmxEZURMQmtkcU1KSnZUaFVfVUU3ZF9mMTdHWnBNSzhmd2VCUVAxZUlVWW5WQnpxLUpEb014YmxQMzU1V3htRUJ2TVJSX21OekU0M24zUjU1LVB1ai1TeEh3aFBxdjNZdm9QRlp5TXEzdk9pd3ZyU1FwaUVnZUg3Nnc0U2VIR2dVZ1U1RXVMTV9reExNRGJ3MkpiZkR6RmJ1eEFLaHFoeHlNYnFUX043eHlhUTRidnVFenVPTUNOT2lFQk9nZQ?oc=5)
 
 ---
 

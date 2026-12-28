@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Riluzole 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/riluzole/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Riluzole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Riluzole 관련 뉴스는 무엇인가요?">
-<strong>Riluzole</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Riluzole</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/riluzole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (21건)
+
+### [미국 유타대, 분자여권 단 파클리탁셀로 알츠하이머 인지 저하 개선](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSmU1ZHJETU52Z2ZiTGQ0QUdtNmJpZ3hYRENNTE1kNEtYX25aUFRHY2Q4dFdFdTVRczdXbFNUYXByRGZyeXN6Y1BDRVY3QV8tNjh5cjRn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 기존 적응증</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSmU1ZHJETU52Z2ZiTGQ0QUdtNmJpZ3hYRENNTE1kNEtYX25aUFRHY2Q4dFdFdTVRczdXbFNUYXByRGZyeXN6Y1BDRVY3QV8tNjh5cjRn?oc=5)
+
+---
+
+### [1분간 글을 소리 내 읽었더니⋯AI가 치매·루게릭병 신호 찾아냈다](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6dzRnZGg5c0xfQ01jWFJfdDM3T3dKOWZOV1pLeGM4UGNleE8wcFl3ZU83Ujgwc3BFeEtfMmxMNGY0QQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6dzRnZGg5c0xfQ01jWFJfdDM3T3dKOWZOV1pLeGM4UGNleE8wcFl3ZU83Ujgwc3BFeEtfMmxMNGY0QQ?oc=5)
+
+---
 
 ### [루게릭병 유발하는 단백질 이상 기전 규명…신경세포 손상 전부터 변화 시작](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jdWhEdmhjaTEzOVFzaVhHVGJzUzJHU3VwaDJTVWtqWWVWbFlGa1BOME9ucmhfWFpoSWlfRHdGNkk4aDN2YXI4dXJ1ZFBnMEd5XzRRekhKZERHTi1UMEpQSGZweG40VjVrS2JROQ?oc=5)
 
@@ -134,7 +154,7 @@ last_modified_at: 2026-12-27
 
 ### [주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
 
-2026-12-22 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span> <span class="news-indication-tag">항암</span>
+2026-12-22 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
 
 <span class="news-basis">연결 근거: “루게릭병” → 기존 적응증</span>
 

@@ -3,9 +3,9 @@ layout: default
 title: "원형탈모 (alopecia areata) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "원형탈모 (alopecia areata) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 5개."
+description: "원형탈모 (alopecia areata) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 5개."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 원형탈모 (alopecia areata) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="원형탈모 (alopecia areata) 관련 뉴스는 무엇인가요?">
-<strong>원형탈모 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 5개입니다.
+<strong>원형탈모 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
 
 ### [잠 못 드는 밤과 두근거림 뒤 생긴 빈자리, 원형탈모 자율신경 상태 살펴야](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXJONnVPVUlHY3M4S01walFKTUlnbjZudjIxTU1kNFhnczh0LWgyR1ozT0lNTGFvUUk5TENFLXNKX002Z3ZsVEhlN3I4emMycHQyMENmanJRdERPcFNLSHd1UkdrM3hzTmNSSg?oc=5)
 
@@ -48,6 +48,14 @@ last_modified_at: 2026-12-27
 2026-12-24
 
 출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZmpYUXl5dG90c3R3anlVQWJMbWRzWDBJNkpQUFJnRkNtSGRUeTFsVGw0QUtnUWdCSkhOYTRveUFsd1FnZF9md3ZieDNkaklDbTdYM3djLW1YdkVhLXBFWDNXTS13bUdT?oc=5)
+
+---
+
+### [넥타테라퓨틱스, 중증 원형탈모 치료제 3상 임상시험 시작 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldkxaWGFNOC1WM0YyXzdodHRoQ0FXM1lMdFVLN3lGTmdvUFRJSW5ucHJHUzRzTVNZUmJ0TFZHcUJMNzY2WmpLbGJsQXJxbUpfQUR1ckVvcjBiSzdxQUxIUTVaQUc0N0cybTNfUGtHZVM?oc=5)
+
+2026-12-22
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldkxaWGFNOC1WM0YyXzdodHRoQ0FXM1lMdFVLN3lGTmdvUFRJSW5ucHJHUzRzTVNZUmJ0TFZHcUJMNzY2WmpLbGJsQXJxbUpfQUR1ckVvcjBiSzdxQUxIUTVaQUc0N0cybTNfUGtHZVM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Avatrombopag 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Avatrombopag 관련 뉴스
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [미국 유타대, 분자여권 단 파클리탁셀로 알츠하이머 인지 저하 개선](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSmU1ZHJETU52Z2ZiTGQ0QUdtNmJpZ3hYRENNTE1kNEtYX25aUFRHY2Q4dFdFdTVRczdXbFNUYXByRGZyeXN6Y1BDRVY3QV8tNjh5cjRn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSmU1ZHJETU52Z2ZiTGQ0QUdtNmJpZ3hYRENNTE1kNEtYX25aUFRHY2Q4dFdFdTVRczdXbFNUYXByRGZyeXN6Y1BDRVY3QV8tNjh5cjRn?oc=5)
+
+---
+
+### [1분간 글을 소리 내 읽었더니⋯AI가 치매·루게릭병 신호 찾아냈다](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6dzRnZGg5c0xfQ01jWFJfdDM3T3dKOWZOV1pLeGM4UGNleE8wcFl3ZU83Ujgwc3BFeEtfMmxMNGY0QQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6dzRnZGg5c0xfQ01jWFJfdDM3T3dKOWZOV1pLeGM4UGNleE8wcFl3ZU83Ujgwc3BFeEtfMmxMNGY0QQ?oc=5)
+
+---
 
 ### [루게릭병 유발하는 단백질 이상 기전 규명…신경세포 손상 전부터 변화 시작](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jdWhEdmhjaTEzOVFzaVhHVGJzUzJHU3VwaDJTVWtqWWVWbFlGa1BOME9ucmhfWFpoSWlfRHdGNkk4aDN2YXI4dXJ1ZFBnMEd5XzRRekhKZERHTi1UMEpQSGZweG40VjVrS2JROQ?oc=5)
 
@@ -185,7 +205,7 @@ last_modified_at: 2026-12-27
 
 ### [주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화설계]](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tanctV2paX0h3WDJEbENRQjF0NzBZd0RCUkJEamZMOFc4VGo4ODdYTTY2c3ZrRlRMU0FtOVM4UUIweTJDbW9QdWgyLVdEbzFvZGVuZTBoVUM3U0k0aXRZZEtzMHF1ZGJFeXBzc0t2SdIBZkFVX3lxTE80ZFR0NDZoZjRSY0V1SG5nc2Q1YmZia2VQQkQzMDNDSlJkZU96LWl3UGg5elVaQXRFQmZybUpRWWJpX1p0MG9pWHRIam5mLTJxa2dSQWR4SkhpTlFEaTB3bHBibEhDQQ?oc=5)
 
-2026-12-22 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span> <span class="news-indication-tag">항암</span>
+2026-12-22 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
 
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
@@ -210,16 +230,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
 
 출처: [코리아이글뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaW5CVHhxZ0xqaFJGMFd0aGo2aF9rMFRFZ21yWnNPX1NpekNoSENQdTFjUUNVQ0p0dGJsU1RfVUI3RzFfenRLVjA2dU1DOTNvcHI1clIyM0sxOTRZQkMzMWpYenRIWnAyMjFvNmdZekFENlE?oc=5)
-
----
-
-### [[송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
-
-2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
-
-<span class="news-basis">연결 근거: “B형간염” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “간염” → 기존 적응증</span>
 
 출처: [노컷뉴스](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uZ2RnWGEzaGZPZWwyc3hVWHZ3NzhuaHRLN3NaWlZ4Tnl5b0pERnNqX1dHT1JmVlVhRGV5TWUzV0o1ZzNpQ1NyWWFHeHNORmRRbkE?oc=5)
-
----
-
-### [박정수 갑상샘암 투병…"면역 무너져 황달·간염까지"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZemNKQkRnV2t4dFlMczhNaTVmMFh4SC1jTEpwU3lRbXpWZUk0UFVXQ3IyZmphY3ZmMDJRVnNUMXpMOVp2ZG96VjBkeENTVGdFN0dTRjVabklGdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">암</span> <span class="news-indication-tag">간염</span>
-
-<span class="news-basis">연결 근거: “간염” → 기존 적응증</span>
-
-출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZemNKQkRnV2t4dFlMczhNaTVmMFh4SC1jTEpwU3lRbXpWZUk0UFVXQ3IyZmphY3ZmMDJRVnNUMXpMOVp2ZG96VjBkeENTVGdFN0dTRjVabklGdw?oc=5)
 
 ---
 

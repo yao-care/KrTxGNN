@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dexrazoxane 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (20건)
 
 ### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “결막염” → 예측 적응증 ‘결막염 (conjunctivitis)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
+
+---
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQem0wMFVzVjBLVXY2WV95dGdqRzJacEZndVZtNmxEZURMQmtkcU1KSnZUaFVfVUU3ZF9mMTdHWnBNSzhmd2VCUVAxZUlVWW5WQnpxLUpEb014YmxQMzU1V3htRUJ2TVJSX21OekU0M24zUjU1LVB1ai1TeEh3aFBxdjNZdm9QRlp5TXEzdk9pd3ZyU1FwaUVnZUg3Nnc0U2VIR2dVZ1U1RXVMTV9reExNRGJ3MkpiZkR6RmJ1eEFLaHFoeHlNYnFUX043eHlhUTRidnVFenVPTUNOT2lFQk9nZQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQem0wMFVzVjBLVXY2WV95dGdqRzJacEZndVZtNmxEZURMQmtkcU1KSnZUaFVfVUU3ZF9mMTdHWnBNSzhmd2VCUVAxZUlVWW5WQnpxLUpEb014YmxQMzU1V3htRUJ2TVJSX21OekU0M24zUjU1LVB1ai1TeEh3aFBxdjNZdm9QRlp5TXEzdk9pd3ZyU1FwaUVnZUg3Nnc0U2VIR2dVZ1U1RXVMTV9reExNRGJ3MkpiZkR6RmJ1eEFLaHFoeHlNYnFUX043eHlhUTRidnVFenVPTUNOT2lFQk9nZQ?oc=5)
 
 ---
 
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “기관지염” → 예측 적응증 ‘기관지염 (bronchitis)’ (L5)</span>
 
 출처: [시사캐스트](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
+
+---
+
+### [재발 예방 수요와 전자상거래 확산에 글로벌 요로감염 치료제 시장, 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMVUwSFNkRWI3MEJXc1BEZks1MUlrZkhEand4My1pSzl4eDJJdlJqZlNoLW9DQ2JQVVhhdU5pX1NKX3ZMYXhZOVFsbGVmY3JIQXhCV0l6cDJ4MmlFQ3JWN0x1QmNQc1BRQ0JKTXpTNUVHS1A1QU10STMwZWR4SE9VRVZqQUVILUJfVjdlM25fVGlkUmlHazFTdmVwaTJLV3F4RjBUY0FDS09QWjBJUHRQVUtWcFdtV3MwN01yY3VlVlNZWUlNLUZVaDVvTm5uWGJ0anVIQkFldllXdWM4ZnFiV2JaZ3VmRnpK?oc=5)
+
+2026-12-22 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
+
+출처: [IndexBox](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMVUwSFNkRWI3MEJXc1BEZks1MUlrZkhEand4My1pSzl4eDJJdlJqZlNoLW9DQ2JQVVhhdU5pX1NKX3ZMYXhZOVFsbGVmY3JIQXhCV0l6cDJ4MmlFQ3JWN0x1QmNQc1BRQ0JKTXpTNUVHS1A1QU10STMwZWR4SE9VRVZqQUVILUJfVjdlM25fVGlkUmlHazFTdmVwaTJLV3F4RjBUY0FDS09QWjBJUHRQVUtWcFdtV3MwN01yY3VlVlNZWUlNLUZVaDVvTm5uWGJ0anVIQkFldllXdWM4ZnFiV2JaZ3VmRnpK?oc=5)
 
 ---
 

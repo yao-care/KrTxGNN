@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Prednisolone 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Prednisolone 관련 뉴스
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+---
+
+### [넥타테라퓨틱스, 중증 원형탈모 치료제 3상 임상시험 시작 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldkxaWGFNOC1WM0YyXzdodHRoQ0FXM1lMdFVLN3lGTmdvUFRJSW5ucHJHUzRzTVNZUmJ0TFZHcUJMNzY2WmpLbGJsQXJxbUpfQUR1ckVvcjBiSzdxQUxIUTVaQUc0N0cybTNfUGtHZVM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldkxaWGFNOC1WM0YyXzdodHRoQ0FXM1lMdFVLN3lGTmdvUFRJSW5ucHJHUzRzTVNZUmJ0TFZHcUJMNzY2WmpLbGJsQXJxbUpfQUR1ckVvcjBiSzdxQUxIUTVaQUc0N0cybTNfUGtHZVM?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “원형탈모증” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
 
 출처: [헬스오](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GTUk5MG50bGFvSmpLazRWT2M3UGpZajVGQ2I5eVZlM1psRDZXcTBSTUVYSkZPLU9MRnNTVDhnRWNrUjZyU2N5Qko2aDRwRkJjUUl5eWpVa2ZfYzdZU2RUeHdxZldfcTI2UGtNdEVyTkdOektiNEE?oc=5)
-
----
-
-### [건조한 겨울, 건선과 피부건조증 구분이 중요](https://news.google.com/rss/articles/CBMibEFVX3lxTE1XU1hWODdEV01WZTZlTXFKUVpVQWVsZ1FoVW1aemx0dl9RdkRUaEVuVi1UT21nYUNoQ01xdG5wdzVuWW9wLW5kQ1BYeGdDa1U1ZktHSUJGZmNSSHNmcTZ0WDdUR2NORE5SXzdaaQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">건선</span>
-
-<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1XU1hWODdEV01WZTZlTXFKUVpVQWVsZ1FoVW1aemx0dl9RdkRUaEVuVi1UT21nYUNoQ01xdG5wdzVuWW9wLW5kQ1BYeGdDa1U1ZktHSUJGZmNSSHNmcTZ0WDdUR2NORE5SXzdaaQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluocinonide 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/fluocinonide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Fluocinonide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Fluocinonide 관련 뉴스는 무엇인가요?">
-<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/fluocinonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (32건)
+## 관련 뉴스 (33건)
 
 ### [잠 못 드는 밤과 두근거림 뒤 생긴 빈자리, 원형탈모 자율신경 상태 살펴야](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXJONnVPVUlHY3M4S01walFKTUlnbjZudjIxTU1kNFhnczh0LWgyR1ozT0lNTGFvUUk5TENFLXNKX002Z3ZsVEhlN3I4emMycHQyMENmanJRdERPcFNLSHd1UkdrM3hzTmNSSg?oc=5)
 
@@ -68,6 +68,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
+
+---
+
+### [넥타테라퓨틱스, 중증 원형탈모 치료제 3상 임상시험 시작 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldkxaWGFNOC1WM0YyXzdodHRoQ0FXM1lMdFVLN3lGTmdvUFRJSW5ucHJHUzRzTVNZUmJ0TFZHcUJMNzY2WmpLbGJsQXJxbUpfQUR1ckVvcjBiSzdxQUxIUTVaQUc0N0cybTNfUGtHZVM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">원형탈모</span>
+
+<span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L5)</span>
+
+출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldkxaWGFNOC1WM0YyXzdodHRoQ0FXM1lMdFVLN3lGTmdvUFRJSW5ucHJHUzRzTVNZUmJ0TFZHcUJMNzY2WmpLbGJsQXJxbUpfQUR1ckVvcjBiSzdxQUxIUTVaQUc0N0cybTNfUGtHZVM?oc=5)
 
 ---
 

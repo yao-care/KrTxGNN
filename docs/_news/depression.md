@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "우울증 (depression) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -45,11 +45,51 @@ last_modified_at: 2026-12-27
 
 ## 관련 뉴스 (50건)
 
+### [“우울하면 뇌도 늙을까?”… 우울증 환자 뇌 노화 속도 달라](https://news.google.com/rss/articles/CBMiakFVX3lxTE5WbUEtbU1GMVJqSXBGcFZtM1cwbnRRMC1meTRpZDdINVNIME95UzBYREdISEloUXRTT3VPaDlOQ1JReDFuaFlLY2xjMHJ0dl9uM0luYUFpZ2txUElKRUh5RzVjRkt5b0FaWGc?oc=5)
+
+2026-12-28
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE5WbUEtbU1GMVJqSXBGcFZtM1cwbnRRMC1meTRpZDdINVNIME95UzBYREdISEloUXRTT3VPaDlOQ1JReDFuaFlLY2xjMHJ0dl9uM0luYUFpZ2txUElKRUh5RzVjRkt5b0FaWGc?oc=5)
+
+---
+
+### [여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아](https://news.google.com/rss/articles/CBMibEFVX3lxTE84bG1sLUFrb281cnFrYVlRS0pfR0Z5U1EwX2puWElsVFdtQTR5VkR6UHg1UXFoSXU2dFI3RXpsNEV5Y015MVBEZlZVeGxSdFlpb09mMlE0UnVVal8wdWVUQnpKV3YzLWR4SkRpVw?oc=5)
+
+2026-12-27
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE84bG1sLUFrb281cnFrYVlRS0pfR0Z5U1EwX2puWElsVFdtQTR5VkR6UHg1UXFoSXU2dFI3RXpsNEV5Y015MVBEZlZVeGxSdFlpb09mMlE0UnVVal8wdWVUQnpKV3YzLWR4SkRpVw?oc=5)
+
+---
+
+### [처방받은 우울증 약, 먹고 운전하면 유죄](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvNkdEeHFPeHZYLXRtZUwyRFlscWpkbXpjNGxjMVo5WUVrdnFHdXpSMk1JMzZRajBzRFBOTzFIeklYSVRSazRCRTkyWTdwQjljenhV?oc=5)
+
+2026-12-27
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvNkdEeHFPeHZYLXRtZUwyRFlscWpkbXpjNGxjMVo5WUVrdnFHdXpSMk1JMzZRajBzRFBOTzFIeklYSVRSazRCRTkyWTdwQjljenhV?oc=5)
+
+---
+
 ### [우울증 환자의 뇌, 55세 되니 실제 나이보다 '이만큼 더' 늙었다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5)
 
 2026-12-27
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5)
+
+---
+
+### [컴패스, 실로시빈 우울증 치료제 'COMP360' FDA 우선심사…내년 7월 결론](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2tXazZzNGRwb2VkdmxPRzlWS2FFYXVWVno4V0dYZTFPVlRBcXBvejBmdjAzTW8xcTB3LTVNdmZUWnNaZnZDdG1sQ0lXOVUtNFh6NEVJWlExTUQ2Rmg1U3luVU5vZFJuMzNjYlhGZ2gtQkF3bkpTell1V1FyYzJ5UXRZSXd6dGJ4TmZUY05B?oc=5)
+
+2026-12-27
+
+출처: [더파마뉴스](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2tXazZzNGRwb2VkdmxPRzlWS2FFYXVWVno4V0dYZTFPVlRBcXBvejBmdjAzTW8xcTB3LTVNdmZUWnNaZnZDdG1sQ0lXOVUtNFh6NEVJWlExTUQ2Rmg1U3luVU5vZFJuMzNjYlhGZ2gtQkF3bkpTell1V1FyYzJ5UXRZSXd6dGJ4TmZUY05B?oc=5)
+
+---
+
+### ["밥 못 먹고 잠도 못 자고, 죽을 뻔했다" 방출 선수의 충격 고백, 왜 사라졌나 했는데…우울증으로 27세에 은퇴 수순](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXVBWGdtLW9XZlUyUmk0SFFKaHcxMEpsOHM3X1g3dG82ZTltTVFrRTFuNXRxd3FUelh3Nl9BOExNcW1VdTZDcmpyNFZkcExUY0FoZC1ueXhuWDdFTXNYSWdrUXVBbXZXdC1ndi1kNDVZbmRkM0wtX2MyNThMWUlQYy0tMkRyR1dPQmFr?oc=5)
+
+2026-12-27
+
+출처: [조선일보](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXVBWGdtLW9XZlUyUmk0SFFKaHcxMEpsOHM3X1g3dG82ZTltTVFrRTFuNXRxd3FUelh3Nl9BOExNcW1VdTZDcmpyNFZkcExUY0FoZC1ueXhuWDdFTXNYSWdrUXVBbXZXdC1ndi1kNDVZbmRkM0wtX2MyNThMWUlQYy0tMkRyR1dPQmFr?oc=5) · [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LRU9UaWVKdkEzUHRHN1BCZUJkdk5HbEVkQWFHZ3I2bGxXOTlRTWJsbGRRWnI0SlZLUE54ZlBuTHZGR3YxaVgxR0lxMHBzOE1ISXdB?oc=5) · [Chosunbiz](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUG5WcXUwcmN2S0gyWnFCUHBDOFdxNkIwdEhvNXVwS0kzTFFoWUVOY0VuRlZJWmJ1Vlk0R1c5QWlUWjZkbHoxZkxnZzBpMTN6a1pmNWp3RWlfMk52TDVDS3c3T3F1QmQ4Z3dPRlNDMkV1LVJrcFZKXzJVb2t0Z1BWTEY2RHVMVW1pR0VKdHdhRi0yZnFrY1lvbWhOa1dFU2fSAZ8BQVVfeXFMUFBuVnF1MHJjdktIMlpxQlBwQzhXcTZCMHRIbzV1cEtJM0xRaFlFTmNFbkZWSVpidVZZNEdXOUFpVFo2ZGx6MWZMZ2cwaTEzemtaZjVqd0VpXzJOdkw1Q0t3N09xdUJkOGd3T0ZTQzJFdS1Sa3BWSl8yVW9rdGdQVkxGNkR1TFVtaUdFSnR3YUYtMmZxa2NZb21oTmtXRVNn?oc=5)
 
 ---
 
@@ -82,6 +122,22 @@ last_modified_at: 2026-12-27
 2026-12-24
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5)
+
+---
+
+### [코오롱제약, 리솔과 우울증 전자약 국내 판촉 계약…병·의원 영업 맡는다](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TSGk2ZDZiTU5UT0ZOc2s2VXZpQUYwNnk5ME1WVEZVWG5oamlHa1d5Z2FJak1GU1VRamFlSFBBcXM1Rl82SzJNRkFEdldUQ1pMUklrMkE5SEtDbUc4a1ByaS1FTUpRQk5VYl9VVA?oc=5)
+
+2026-12-23
+
+출처: [뉴스락](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TSGk2ZDZiTU5UT0ZOc2s2VXZpQUYwNnk5ME1WVEZVWG5oamlHa1d5Z2FJak1GU1VRamFlSFBBcXM1Rl82SzJNRkFEdldUQ1pMUklrMkE5SEtDbUc4a1ByaS1FTUpRQk5VYl9VVA?oc=5)
+
+---
+
+### [코오롱제약, 전자약 시장 진출…리솔과 우울증 치료기기 국내 판촉 계약](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUXEyZnlMeDYySWJPNmhZMGJjTTQ2dHNlSmlLNWg2TXVSeEEzSVVSQUdiTW9DSVkyRmxFNS1fRWNFV29RVVQzeUFRbXZqbVBhaGpNTFFNY2I2NVZ1TXlNdGxuRjN2STh5R0k2Nmo2ZTlkMjN6NXZsVlhUUi1CaUVibDdtTXdZZlhMdEZWeVJBa0Viak9pSG1mU09R?oc=5)
+
+2026-12-23
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUXEyZnlMeDYySWJPNmhZMGJjTTQ2dHNlSmlLNWg2TXVSeEEzSVVSQUdiTW9DSVkyRmxFNS1fRWNFV29RVVQzeUFRbXZqbVBhaGpNTFFNY2I2NVZ1TXlNdGxuRjN2STh5R0k2Nmo2ZTlkMjN6NXZsVlhUUi1CaUVibDdtTXdZZlhMdEZWeVJBa0Viak9pSG1mU09R?oc=5)
 
 ---
 
@@ -386,62 +442,6 @@ last_modified_at: 2026-12-27
 2026-12-17
 
 출처: [JTBC](https://news.google.com/rss/articles/CBMickFVX3lxTFBQYlh6RzhHNzBUWjJxMERKbW5kcnpFbG83SkF1dmI3Z21lZmVYVkFIM2dwdUNWaU1IXzBrUkZDXzlHTVo4OXkwaEhpSmhubmxMWEk3MjFNOGtQamZNb2N5Z1FpSkZkVXpXMk5sSHd1WE56UQ?oc=5)
-
----
-
-### [Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry”](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1k3OFRpdG5jYk5FRjhNYTg1NkVYQ0xkVTNqcDliTldMMmxHekNGWGJGX1lUTU5TbU9qZjJndng2V0pPdk11aGcyWDhhbTFGRHZnT2pqak9rNzJVNlkxWV9QLTNOUE11Z253ZVJBc3p6eWM4MFMwWWZhTU1KQVZSTFhlMDlwRmhvNDRxX3BONWthOWF1Y0VPU0Q5dkpmZWVuVUNGOGtPaWtrd0ZxSmxoRHo3QUl2LXN1QXZiRzB2ZHVNSlU?oc=5)
-
-2026-12-17
-
-출처: [TIKR.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1k3OFRpdG5jYk5FRjhNYTg1NkVYQ0xkVTNqcDliTldMMmxHekNGWGJGX1lUTU5TbU9qZjJndng2V0pPdk11aGcyWDhhbTFGRHZnT2pqak9rNzJVNlkxWV9QLTNOUE11Z253ZVJBc3p6eWM4MFMwWWZhTU1KQVZSTFhlMDlwRmhvNDRxX3BONWthOWF1Y0VPU0Q5dkpmZWVuVUNGOGtPaWtrd0ZxSmxoRHo3QUl2LXN1QXZiRzB2ZHVNSlU?oc=5)
-
----
-
-### [BofA, 우울증 임상 결과에 Xenon 목표주가 80달러로 상향 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSGwtWl94WkdjY1J4bzV3YUJ2X2lKT1QxTjVycU4tcHlYZXNSS2JDSlgxU0pWcUNJVEVTeW5fSEtXZFd1UWd3YlFia2ZsTVlEZG5TTzFzenFnWjk5UGQzOE1pZTRTVnlIT2M1NG5QNnVxOUdE?oc=5)
-
-2026-12-17
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSGwtWl94WkdjY1J4bzV3YUJ2X2lKT1QxTjVycU4tcHlYZXNSS2JDSlgxU0pWcUNJVEVTeW5fSEtXZFd1UWd3YlFia2ZsTVlEZG5TTzFzenFnWjk5UGQzOE1pZTRTVnlIT2M1NG5QNnVxOUdE?oc=5) · [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1NT1N2cldBQkZWNnJ1eFdkb0pRTURJcnRIRzgyM1VUOVUyR3lvTldvS2JDaU9DRzRyRkdsdWtQc05lY0JIMGxtSGp3enNwQ2l5ZGtiOTZFbXlSaXNQSDlETW5aLUg2czRMRU5Gb2JBXzlNalha?oc=5)
-
----
-
-### [제논 파머슈티컬(XENE), 우울증 신약 3상 1차 지표 충족...주가 24.88%↑](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCamFncW1oV1I3YjVPM3cyajNRb0hoQTh1T29OMGgzaldqYlh3YWNzaE9hVFpyeG41dTJpYmsyc0dtYk9KQ0dsTTZDY2VPcGgzNUxMOEdrMHZnVjZBdEp2Q3VVaHZad2hnXzZ0NXFYQnJ5MmNteFE?oc=5)
-
-2026-12-17
-
-출처: [인포스탁데일리](https://news.google.com/rss/articles/CBMidkFVX3lxTFBCamFncW1oV1I3YjVPM3cyajNRb0hoQTh1T29OMGgzaldqYlh3YWNzaE9hVFpyeG41dTJpYmsyc0dtYk9KQ0dsTTZDY2VPcGgzNUxMOEdrMHZnVjZBdEp2Q3VVaHZad2hnXzZ0NXFYQnJ5MmNteFE?oc=5)
-
----
-
-### [임신 중 불안·우울증, 약물치료보다 방치가 아이에게 더 위험할 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
-
-2026-12-17
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1UdkhGWHpwam9oRmFFbXM5Z1pHVlE1OFplQlJYNkVzQ1FuRHJubTlqanFoUEhVa3VRckpNVjB1dFpFMXRvcWhVR1lHVWVVMEVDVzlkVHl6enI3VDJaOWpKR2RYR0NiNk43ZFVpMw?oc=5)
-
----
-
-### [제논 '아제투칼너', 우울증 3상서 1차 지표 충족…투여 중단 19.8%](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVh0OUFxZTRTMkdjaktjRk9JMHBzX3YyTWRvNHJNUWc1TWxsb1liUEpVNXdTLTlXLWVXMW00R0s3VGVHbDdMYURVaXNyRUtNRUNHU0NkVXMtdnhYbDNYVENjR2pfWTdYUWU3TUl6NUpOOUE4c18tRHRwNG9VY2s0REVuYXFqN09MSkJZaVc1VlpKVVRfS3lVYkxMMTBrWklCMzl6Z3FGTEVwd3hI?oc=5)
-
-2026-12-17
-
-출처: [더파마뉴스](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVh0OUFxZTRTMkdjaktjRk9JMHBzX3YyTWRvNHJNUWc1TWxsb1liUEpVNXdTLTlXLWVXMW00R0s3VGVHbDdMYURVaXNyRUtNRUNHU0NkVXMtdnhYbDNYVENjR2pfWTdYUWU3TUl6NUpOOUE4c18tRHRwNG9VY2s0REVuYXFqN09MSkJZaVc1VlpKVVRfS3lVYkxMMTBrWklCMzl6Z3FGTEVwd3hI?oc=5)
-
----
-
-### ['마음의 감기’ 우울증…약물치료 한계에 전기경련치료 주목](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
-
-2026-12-17
-
-출처: [파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOGNHVnVkQS10YzFvVE1hNFlHRFlEYUJ6UlBKTnp2am1hd1dfYkFvYVBhSnpGcVRFY3R0S1F3RDVHQmVWSmM4U2FqSmlHSEdHRk13Wi1jVTJRT3BsMGpSXzJfbWVRYTljamRUTUxyRjZYcUFm?oc=5)
-
----
-
-### [김경아 "10개월 무직 ♥권재관 바빠지자 더 힘들었다"…산후우울증 속 벚꽃 내던진 사연](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk5EREkycnZXV21Ma0lidHNWUGRGTTdtai0tdEN0dHZVMG8xc3pCMFN6WW5heFNiRmViMVNGbFpXYjdEQVZDb05GU2ttcTdRV0JqeXp3dm5ZcVdYc01uWVowdzFSY0trd1ZLaG1Ndm54QmtVWTA4bkxHTkJJcjBHb3Uzc0g?oc=5)
-
-2026-12-17
-
-출처: [스포츠조선](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk5EREkycnZXV21Ma0lidHNWUGRGTTdtai0tdEN0dHZVMG8xc3pCMFN6WW5heFNiRmViMVNGbFpXYjdEQVZDb05GU2ttcTdRV0JqeXp3dm5ZcVdYc01uWVowdzFSY0trd1ZLaG1Ndm54QmtVWTA4bkxHTkJJcjBHb3Uzc0g?oc=5)
 
 ---
 

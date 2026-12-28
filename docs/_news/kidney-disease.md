@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "신장질환 (kidney disease) 관련 뉴스"
+title: "신부전 (kidney disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장질환 (kidney disease) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 8개."
+description: "신부전 (kidney disease) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 8개."
 permalink: /news/kidney-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
-# 신장질환 (kidney disease) 관련 뉴스
+# 신부전 (kidney disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="신장질환 (kidney disease) 관련 뉴스는 무엇인가요?">
-<strong>신장질환 (kidney disease)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 8개입니다.
+<p class="key-answer" data-question="신부전 (kidney disease) 관련 뉴스는 무엇인가요?">
+<strong>신부전 (kidney disease)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘신장질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘신부전’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [서울대병원, 당뇨병콩팥병 환자별 차이 반영한 4단계 정밀의료 모델 제시](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
+
+2026-12-24
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
+
+---
 
 ### [압타바이오, JPM서 신장질환 치료제 패키지 딜 공략…빅파마 후속 협상](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vbTJkUllVVEI3YUNnTHZRejdNTmhMSkpPRWVFLXgwaVV1WWVwLVZ5MjM3UjBSSmtNRWRXejI1ZURlQ0ZNbnVXUXpsOW01NWpfNzlWMEduam9Nbmlpb01uUUFVTFFkYkxraEtOTGxn?oc=5)
 

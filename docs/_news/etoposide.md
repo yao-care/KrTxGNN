@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etoposide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/etoposide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Etoposide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Etoposide 관련 뉴스는 무엇인가요?">
-<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (46건)
+
+### [일본 후생노동성, 애스텔라스 방광암 병용요법 승인](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXljZHY4ZjBuVlpLT09ZVk1PUzVFVEc2LWlKMjhieS1oNGtSeWRYbVVXNnF6Nk55TXBYbHlvTnR6alNVSl9NZ01zNjhPcWV2bXBzVlJTTlVSZE5mV3dzV2xFeWV5YURzM21IMjd6TS0xTE5ab3FUZFM4WTQtZVExdTR1dndjZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [데일리바이트](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXljZHY4ZjBuVlpLT09ZVk1PUzVFVEc2LWlKMjhieS1oNGtSeWRYbVVXNnF6Nk55TXBYbHlvTnR6alNVSl9NZ01zNjhPcWV2bXBzVlJTTlVSZE5mV3dzV2xFeWV5YURzM21IMjd6TS0xTE5ab3FUZFM4WTQtZVExdTR1dndjZw?oc=5)
+
+---
 
 ### [임핀지, 소세포폐암 급여기준 설정…삼중음성 유방암 항암요법도 포함](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcEx2bEZPNXlJazB5MEtzU09KdHB0emNQdURqVWpZYnJfeUxKZFlyUVc5Ny00cmFHbzVycnJ5dkpvelBlaTItaGhhTzJLZjdhaEdaQlphZm5qVkdXbkxIUFgtSV9MMTd0?oc=5)
 
@@ -211,6 +221,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtLThNcDJkbF9CVkdZV2pXSk5mUThGYTlMMlVzYS00ZF9wcFFpcWstUXc4Zy1TU1ViYng3UTVJMWlncWxPUXVDUlc2ME43SXVLdTRN?oc=5)
+
+---
+
+### [[DH times/맞춤형 항암치료-의료AI]“환자마다 다른 암 백신을 설계한다”…머크·모더나, 방광암 임상연구 주목](https://news.google.com/rss/articles/CBMiakFVX3lxTE5fUHlRTXIzNmJ1Y2JDZ2lQTGxzdzBiN1M3M0ZaYV9NMmpKVHJfMXVrYV9hMjUtY1dnQjFqU19XdXBoZkh4LUowTjY5ZlZBWHdzVmVYN0d1Q3RxRUpBNkhRUXBSNmdWX1RWZFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">방광암</span>
+
+<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
+
+출처: [https://www.dhtimes.co.kr/](https://news.google.com/rss/articles/CBMiakFVX3lxTE5fUHlRTXIzNmJ1Y2JDZ2lQTGxzdzBiN1M3M0ZaYV9NMmpKVHJfMXVrYV9hMjUtY1dnQjFqU19XdXBoZkh4LUowTjY5ZlZBWHdzVmVYN0d1Q3RxRUpBNkhRUXBSNmdWX1RWZFE?oc=5)
 
 ---
 

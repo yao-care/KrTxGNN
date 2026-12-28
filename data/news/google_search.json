@@ -1,798 +1,317 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-27T22:35:28.772600+00:00",
-  "count": 63,
+  "fetched_at": "2026-12-28T07:15:08.459686+00:00",
+  "count": 57,
   "queries": [
-    "골수형성이상증후군",
-    "골외 비만세포종",
-    "골파제트병",
-    "공격성 전신 비만세포증",
-    "공포장애",
-    "공포증",
-    "공황장애",
-    "과민대장증후군",
-    "과민성 대장 증후군",
-    "과민성 장 증후군",
-    "과민성대장증후군",
-    "과투명 폐",
-    "관 또는 세관 증식",
-    "관상동맥 기시이상",
-    "관상동맥 기형",
-    "관상동맥 질환",
-    "관상동맥 협착",
-    "관상동맥질환",
-    "관상동맥협착",
-    "광장공포증",
-    "괴사성 궤양성 치은염",
-    "구강 칸디다증",
-    "구강작열감 증후군",
-    "구더기증",
-    "구마비 소아마비",
-    "구마비성 소아마비",
-    "구주위 근간대경련을 동반한 결신",
-    "구진두드러기",
-    "국소 강직 사지 증후군",
-    "국소 경직 사지 증후군",
-    "궤양 천공",
-    "균종",
-    "그물울혈반",
-    "근경화증",
-    "근막동통증후군",
-    "근막통증증후군",
-    "근염",
-    "근위축성 측삭경화증",
-    "근침윤성 방광암",
-    "글란츠만 혈소판무력증",
-    "급성 간성 포르피린증",
-    "급성 간헐성 포르피린증",
-    "급성 괴사성 궤양성 치은염",
-    "급성 림프구성 백혈병",
-    "급성 림프모구성 백혈병",
-    "급성 신우신염",
-    "급성 요산 신병증",
-    "급성 위확장",
-    "급성 전염성 결막염",
-    "급성 출혈성 결막염",
-    "급성 태선양 비강진",
-    "급성 폐성심",
-    "급성 후두개염",
-    "급성 후두인두염",
-    "기관 협착",
-    "기관지 선종",
-    "기관지 지방종",
-    "기관지 평활근종",
-    "기관지내 지방종",
-    "기관지내 평활근종"
+    "연골점액양 섬유종",
+    "연골종",
+    "연소성 특발성 관절염",
+    "열대열 말라리아",
+    "열대열말라리아",
+    "염색체 이상을 동반한 피에르 로뱅 증후군",
+    "엽산 결핍 빈혈",
+    "엽산 결핍성 빈혈",
+    "엽산결핍빈혈",
+    "엽산결핍성 빈혈",
+    "영아 양성 발작성 사경",
+    "오프시모이형성이상증",
+    "옴스크 출혈열",
+    "옵시스모이형성증",
+    "외골증",
+    "외모근 감염성 질환",
+    "외모근성 감염병",
+    "외배엽간엽종",
+    "외부 털줄기 감염증",
+    "외음부 궤양",
+    "외음부 역전 모낭각화증",
+    "외음부 역전모낭각화증",
+    "외음부암",
+    "외음부염",
+    "외음질 칸디다증",
+    "외음질염",
+    "외이도 용종",
+    "외이도염",
+    "외투세포림프종",
+    "요로감염",
+    "요로상피암",
+    "요소회로대사장애",
+    "요소회로이상증",
+    "요추 척추관협착증",
+    "요추관협착증",
+    "우레아플라스마 요도염",
+    "우울장애",
+    "우울증",
+    "우유알칼리 증후군",
+    "운동 유발 악성 고열증",
+    "운동 유발성 악성 고열증",
+    "울혈성 심부전",
+    "울혈성 심부전증",
+    "원발개방각녹내장",
+    "원발성 경화성 담관염",
+    "원발성 고옥살산뇨증",
+    "원발성 난소부전",
+    "원발성 문맥혈전증",
+    "원발성 아밀로이드증",
+    "원발성 유전성 녹내장",
+    "원발성 폐 림프종",
+    "원발성 피부 T세포 림프종",
+    "원숭이 면역결핍 바이러스 감염",
+    "원숭이 면역결핍바이러스 감염",
+    "원숭이면역결핍바이러스",
+    "원숭이면역결핍바이러스 감염",
+    "원인 불명확한 다인성 폐고혈압",
+    "원형탈모",
+    "원형탈모증",
+    "위 선암 및 위 근위부 용종증"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "00fb19239fb5",
-      "title": "이유 없이 멍 들고 피로감 지속된다면…'이 질환' 의심 - 매경헬스",
-      "published": "2026-12-21T04:00:00+00:00",
-      "summary": "이유 없이 멍 들고 피로감 지속된다면…'이 질환' 의심&nbsp;&nbsp;매경헬스",
-      "sources": [
-        {
-          "name": "매경헬스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UcHV3OHpWUjRGZVdGdjFUUjY5UmZNejZIVU9pb3o2V3NhNmY5ZW00U2gyVFcybFk0YTlxVGtlcUZUTDlNZHh0ZUw1RGJMUzNVdEN5bFBoZzhSb0NfWVNRWkYyd1A1MU82Nk13WQ?oc=5"
-        }
-      ],
-      "query": "골수형성이상증후군"
-    },
-    {
-      "id": "eafa8cb32d9d",
-      "title": "‘독선과 선민의식’ 운동권 정치, 사면초가에 몰렸다 - 조선일보",
-      "published": "2026-12-26T18:00:00+00:00",
-      "summary": "‘독선과 선민의식’ 운동권 정치, 사면초가에 몰렸다&nbsp;&nbsp;조선일보",
-      "sources": [
-        {
-          "name": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTlI3ODJBNF8ySDNMWFBnenRKejdrVWlSSFJCUGt3WTBCRG9WeUd1YkdJc05Oblc4Y1BXTnRlVkFWcnZyWHZPb051UUg5engtSnRGZW1LdTM3V3pZUUVKVXFtVWNZWHliRWZSRVhGdWs1QzJUYzhMT3VFTEJ6N2prM19BQXhyeVBqU2VVc3FkTVc?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "3557681f4900",
-      "title": "가수로 활동한 지 10년이 된 호앙 둥은 \"로맨틱한 미남 이미지로만 비춰지고 싶지 않다\"고 말했다. - Vietnam.vn",
-      "published": "2026-12-26T16:21:02+00:00",
-      "summary": "가수로 활동한 지 10년이 된 호앙 둥은 \"로맨틱한 미남 이미지로만 비춰지고 싶지 않다\"고 말했다.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnJFSkJHNVlwZXBFSGotOU90VXRwTHhjdDc0T1FSX0pHN0ZvYWRFd2labzJkaXZEVDg0X2xuNHlDX3pJeU92SW5aZXZjcGV1Y2RoX2FhWVg3NzN4cGtpNkItUFRMZFI5bDZjLVRZNW1vQ1d2dm1td1Q5eDBZVmRaY1pfR1hFQkFQblo0MTV0QTlBazdMbmUtSjJVZUh0WWdFdTJiaG56QQ?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "68dc96cb6a68",
-      "title": "모건 린드홀름, 무대 공포증 소녀가 ‘마셜스’의 성난 딸이 되기까지 - Martin Cid Magazine",
-      "published": "2026-12-25T11:10:09+00:00",
-      "summary": "모건 린드홀름, 무대 공포증 소녀가 ‘마셜스’의 성난 딸이 되기까지&nbsp;&nbsp;Martin Cid Magazine",
-      "sources": [
-        {
-          "name": "Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPMW1SLVRqUnpjMnpQRGhNYW5ZR1drcHBTc1ZWYWk2dUNvY1pOdU1tcm53UWxGRE5MSzV4VVV3akNBUUZ5ZnowbXRjTGpEbWNkYXhyOExhNjh4X2Z2ZE1aOTBjVmF0YmdITkI0MGdtb0JnN2toZWh0YkFvRnQyaW5NYXdKMjEtNUNNM2VJclhlLWVMWGJxSHlyeklfSDlBWW1jRVFoQVRPeDBMT0dlRHowVE43Q3ZDWmkyLVRhRmVVVHQ0eko4ME9UU1lnSW82MTJja2lEd05qV09pLXY5YVpnMjBfM09vUnZQOEp5UzhBdzlQUExuU0lqUlpkYjhUZlRPM3VFQ21xbV9tcGJUVmNjTzVGWGNGekNJYzVfZVBZay11dFJxMlUxWEhmOVRrWkJOVUVnRA?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "2f798dd0550f",
-      "title": "與 ‘퍼펙트 스톰’ 공포증… “이러다 내년 정국 급변 사태 온다” - 조선일보",
-      "published": "2026-12-24T00:10:05+00:00",
-      "summary": "與 ‘퍼펙트 스톰’ 공포증… “이러다 내년 정국 급변 사태 온다”&nbsp;&nbsp;조선일보",
-      "sources": [
-        {
-          "name": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMMGVjNWdvMXZqVnBfMmJCT1NVWjl4Tzd3Vk51WUxtU2FMU2Z1RFVoZm1xZHc2YXNYVHhZUmJLMEdKWjJQVm1UaFNsNWhHTXdzSkpvTUJod3dfcGtVNnVOVEJUOGJSSlZ2c0R5Ui03ZkF2cHJuRzEwOXd3?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "33a528a89a0b",
-      "title": "세리에A: 이탈리아 매체 \"인테르, 라치오전 패배 후 밀란 나이트클럽 VIP룸 대관\" - 懂球帝",
-      "published": "2026-12-23T00:56:00+00:00",
-      "summary": "세리에A: 이탈리아 매체 \"인테르, 라치오전 패배 후 밀란 나이트클럽 VIP룸 대관\"&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WRVhOaFRTSUt5cVFUZGV1MUtnWGptZUhKSXUxdXVORGt0Y1d3NzNJUE40Rm5ZTENiTEx3MlM1ZGVfdWc5cEQ0ZGVMaVNPeU8wS284WHVOWQ?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "ebc9286a1b54",
-      "title": "세리에A: 이삭센, 라치오와 첫 우승에 기쁨 \"내가 사랑하는 팀과 트로피를 들어 올려 행복\" - 懂球帝",
-      "published": "2026-12-22T22:18:00+00:00",
-      "summary": "세리에A: 이삭센, 라치오와 첫 우승에 기쁨 \"내가 사랑하는 팀과 트로피를 들어 올려 행복\"&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1cVgzVkxmcGR4MXRfR2pxZTlOUHhucFc4RmFWVGZOeTU1QmJXQVFOcGlCQThNV0doUXJISEpmNmY0djRWeEVsUjRWSVBMS1JnMmJaeGpUOA?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "993886632f2a",
-      "title": "세리에A: 라치오 미드필더 케네스 테일러, 수페르코파 이탈리아나 결승서 부상 교체 - 懂球帝",
-      "published": "2026-12-22T22:00:00+00:00",
-      "summary": "세리에A: 라치오 미드필더 케네스 테일러, 수페르코파 이탈리아나 결승서 부상 교체&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82OW1VaVk1RHc4UmlhT1VBRkF6Mm82UXdzdUdPSi16SVcxZWlSM2FGY0VVbWlQSkxPLXRrcXRIazFRdWY5RlgyRU9aQ08zR2luYmU2OGg2WQ?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "d40af64f5712",
-      "title": "세리에A: 왼발 쐐기골: 제드 스펜스, 인테르나치오날레 첫 골 - 懂球帝",
-      "published": "2026-12-22T21:45:00+00:00",
-      "summary": "세리에A: 왼발 쐐기골: 제드 스펜스, 인테르나치오날레 첫 골&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YMEU3M0dLZEp3dnFDbXk4QWI3QTl6bU5pWWo2T1ZWeU5mZURkcDJqaDBtTEJNbW5MRXVoU1lQOHAwdDBGSnlBdXhrOXFHQXYzLUpLelo0SQ?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "0b2f5cc64f12",
-      "title": "세리에A: 전반전 인테르나치오날레 0-1 라치오, 이삭센 선제골·라우타로 골대 강타 - 懂球帝",
-      "published": "2026-12-22T21:00:00+00:00",
-      "summary": "세리에A: 전반전 인테르나치오날레 0-1 라치오, 이삭센 선제골·라우타로 골대 강타&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00LWY5MWJOTzJxb2xvaHRSRzQ0aHdJbnFvVlROUlZnSWxvYU15WW5jcUQ2bEc0ZDRWdzNHSXMtUTktdUFNRFp4RFBFQmszNTdsTmpOc3ZmUQ?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "06a81d10d698",
-      "title": "세리에A: 인테르나치오날레 vs 라치오: 프로베델 친정팀 상대, 라우타로-튀람 선발 - 懂球帝",
-      "published": "2026-12-22T18:56:00+00:00",
-      "summary": "세리에A: 인테르나치오날레 vs 라치오: 프로베델 친정팀 상대, 라우타로-튀람 선발&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uUm1OM2FoNUI3bWxKc1U2RTBDN2tQeThPekF5cGcwR1h3X2ktT3JUTlc4VWVKd25nNjQ4Q1A1bU9uZ0FtTjI2Y3U5S09WdF9zZ2dpZnVlbw?oc=5"
-        }
-      ],
-      "query": "공포증"
-    },
-    {
-      "id": "17e4afd889f7",
-      "title": "이경규가 겪은 공황장애, 초기진단·치료 중요 - 에이블뉴스",
-      "published": "2026-12-24T08:44:00+00:00",
-      "summary": "이경규가 겪은 공황장애, 초기진단·치료 중요&nbsp;&nbsp;에이블뉴스",
-      "sources": [
-        {
-          "name": "에이블뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPWWhLZXllNzBmaWczcm9BMHExMFNfeWM0cUpFd0R3SlNoVDNjdzNqS1VnQWptRG5LTG05dzkybXRfVDNkY2h2SGZxRTRlUl90Rl9sTWEwYXJqZUZrRGlkc2RDWFI0SXBMa2JDUtIBcEFVX3lxTE5qdDRaS1hDNXB1ZENZUk9ZQnVRd09rX2FMcFBIaHVDUC1STlB2YjQzaUpvUGJlMm43X1VtZjdzMUxKV2QtcmYwQUpSempYT2NtVEJ6TE54UmxVWkcxUG40TE1HWTZaai1XQ3ZMdWpJamM?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "0b057124190a",
-      "title": "27살에 사채 빚 6억 8천…이재한, 공황장애까지 딛고 참치액 1억 병 판매 신화 (백만장자) - 픽콘",
-      "published": "2026-12-23T08:50:00+00:00",
-      "summary": "27살에 사채 빚 6억 8천…이재한, 공황장애까지 딛고 참치액 1억 병 판매 신화 (백만장자)&nbsp;&nbsp;픽콘",
-      "sources": [
-        {
-          "name": "픽콘",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3dGQ1ZVp6RkstNnFrUlJTcnJIaEZUWUQ2aVUyWDZ5NzRod1ZIZC1xR3Rpc2pEZE5QNTY4U0ZyZ1V5QzkyRk1QM0hHUVZOX0FWMWdIZlROVUJEaWluRnpkM1YtNEFSWWFOUTJHMGViQWIyQXBjQzJmQ213?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "e1ca5dccb9bd",
-      "title": "EP.01 여느처럼 - 브런치",
-      "published": "2026-12-23T03:00:18+00:00",
-      "summary": "EP.01 여느처럼&nbsp;&nbsp;브런치",
-      "sources": [
-        {
-          "name": "브런치",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MMGJSLVNDVHBMNmlQRFE5ZGs4emY5WUxacWFuNG83Z2J2VmJubUExS0VMWURJZmNCXzRZZ2FVVXdTQktBeDZTYzI5RQ?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "b302479e1c9c",
-      "title": "집 세 채 잃고 공황장애까지…한기범 아내 안미애, 이혼 고민 고백 [헬스톡] - 파이낸셜뉴스",
-      "published": "2026-12-22T20:20:00+00:00",
-      "summary": "집 세 채 잃고 공황장애까지…한기범 아내 안미애, 이혼 고민 고백 [헬스톡]&nbsp;&nbsp;파이낸셜뉴스",
-      "sources": [
-        {
-          "name": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzVjFkeTR1YnFOMWRDeWp5UnpGaF9EVk13cVU0U0NQdnp6bzRfUk83SDhDRkFFUnIxYmpGV0g4MHpiSmc0QlRTeWMwUXI4MFc1dEVZSFUzRE14dw?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "5afecba229af",
-      "title": "부산 민원처리 담당자 3명 중 1명 '우울 증상' 고위험군 - 연합뉴스",
-      "published": "2026-12-22T01:31:49+00:00",
-      "summary": "부산 민원처리 담당자 3명 중 1명 '우울 증상' 고위험군&nbsp;&nbsp;연합뉴스",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WTdEUko2NEl5a1p3MFM3UFdXRVRSX3Azc2x5TEFwZ3YtcDN0R2p1Zm5QSl9OZkVsZXM5RVRYdU9pdV90dkJTUFhoN0pHcWUwVHl4c243UkRQbm_SAWBBVV95cUxPaFNULWxjRmhENl9vLXRrVDN5RXlHZUFNZVVZMW5UMTk1WEJVRWxJZXprRzBTVDRBeGViMU1Xdmh5OWhmTGdwLUdxcGZWU2dJNDg5bjNiczYwQU53aGZ2U2g?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "a7f2710499bf",
-      "title": "\"괜한 걱정인 줄 알면서도\"…멈출 수 없는 불안, 왜? [김효경의 데일리 헬스] - 데일리안",
-      "published": "2026-12-21T19:00:00+00:00",
-      "summary": "\"괜한 걱정인 줄 알면서도\"…멈출 수 없는 불안, 왜? [김효경의 데일리 헬스]&nbsp;&nbsp;데일리안",
-      "sources": [
-        {
-          "name": "데일리안",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHlVeWtLNy1hRHVJeWxWNnlzaUlxUTZ6TS1jcG5xVVVEb1BpSWpUNk1yZUhKX3ZIanJxRU5kVEkwMElSbG9UWUJ2ZU05RUhPNFNoQzJQaTQ0a3gzSE1pUTRtVk01bWRWdGVSY0lFLVhpNVhzRDMyTDdlT2xyeExZTWF6YzYwVzdzRm51bFBxTjN0ZGRVclR0cTFBYWRHRUxmV3RXMTZtQ1lTYlZBYnJ4SF9qTHE5aFJZdm5JUEJiVmZrb2VTNkNFNXp6WlJSQ0s4Z1E3R3ViTG5Dc0U5b3psdkdKZmJ2a2VkeTlhT19fRzFnbkdVLWRZNGdKdnpZOFRPbk1hZnByR1NELVN6a0c1TnhJOFpTYmQw?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "979c3aa30ab5",
-      "title": "김용빈 “7살 때부터 행사 30년째” → 허언증인 이유 - 네이트 판",
-      "published": "2026-12-21T12:27:09+00:00",
-      "summary": "김용빈 “7살 때부터 행사 30년째” → 허언증인 이유&nbsp;&nbsp;네이트 판",
-      "sources": [
-        {
-          "name": "네이트 판",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FaDJwbTFpb1didUFqWkd3LWxuQzlTeTU4MFlDa1QyY0RnUlRvWXA1U3RyUVNKd2xUakc2eEFPTHJ4THpoZHRYRGFjajE?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "898a17e6354e",
-      "title": "집 세 채 날리고 공황장애까지…한기범 아내, 이혼 결심 “이제 그만 살려고” (‘동치미’) - TV리포트",
-      "published": "2026-12-21T08:32:20+00:00",
-      "summary": "집 세 채 날리고 공황장애까지…한기범 아내, 이혼 결심 “이제 그만 살려고” (‘동치미’)&nbsp;&nbsp;TV리포트",
-      "sources": [
-        {
-          "name": "TV리포트",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IbEZ3am5MY3I5Q2dDTl85U2QwN2xOMFJpRUhKSkt6eWNpanZoX3ZfZjcyUExudTVKQTk5RU9TZEtSY0F3eTlMOVZNejI5WGJsRndobmlKOUgtZl96UVh3OUNlWdIBaEFVX3lxTFBzNDEyaUxhSVhqYXVvTVg5VEVVQzQxb2U5aUJwT05udUlKelFCN0gzR20tSTVISjNWOXF2SzBCLUxRanQxNVBmdk5VVXV0VWotazJHTk1PVmFTLTgyajBVRERycnptWk1j?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "73642b65d56d",
-      "title": "AOA 탈퇴 권민아 \"14년째 약물치료\"…SNS 폭로·악성 댓글 심경 고백 - 파이낸셜포스트",
-      "published": "2026-12-21T04:44:00+00:00",
-      "summary": "AOA 탈퇴 권민아 \"14년째 약물치료\"…SNS 폭로·악성 댓글 심경 고백&nbsp;&nbsp;파이낸셜포스트",
-      "sources": [
-        {
-          "name": "파이낸셜포스트",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZUnBlM2lLV3dRRzRJSExQRTBzd2RKVE5hLTlkY25rV05Qc0JQWjJ2QTQzNnV0Rk8waVNXOVlsT0d4NENlbWFEOFR0RXItNW4xcUl3Y1ZtaTFMdjZlSHpzQ2hGbFdhNWFwOFB1akxYMXBpUWhD?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "80d0420eadaf",
-      "title": "권민아 \"SNS 하다 이미지 좋지 않아져…하지만 떳떳하다\" - 뉴시스",
-      "published": "2026-12-21T04:05:48+00:00",
-      "summary": "권민아 \"SNS 하다 이미지 좋지 않아져…하지만 떳떳하다\"&nbsp;&nbsp;뉴시스",
-      "sources": [
-        {
-          "name": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5renlaQTZ1c0FWb0F1SlN1bnJFT2FRcmhDclNzRjF2c3ZyWU1VaDgxWTA1dEp3QWdYcm9KMDhkbTFQM3cweTlhMzk3cGtGRjBYdVdJUXBDM2owd1QxVGtqd9IBeEFVX3lxTE9PYlh3TWhiS2cxVExJcmJwR0N0aUNyaEpxYl8wRjNJaTFvdGNMYndvNUVRWUdZOXRQcUhtM0FMRzlrcUxjSlp6cmhUNmRjQ2tZbEg0S2lwOTE4NDNEY0JYd0RQTHRtM2hVOVVxVFFVX1d6MDktSk14Vw?oc=5"
-        }
-      ],
-      "query": "공황장애"
-    },
-    {
-      "id": "72d049591729",
-      "title": "고엽제 피해자들의 고통을 함께 나누는 여정. - Vietnam.vn",
-      "published": "2026-12-27T10:39:23+00:00",
-      "summary": "고엽제 피해자들의 고통을 함께 나누는 여정.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wNEY1WFVFYktOdG81b0pLV3U2UnQ0d1YxemVtNlhwcHhmMEVzYXVfMU5neW5GdkpzYlZteVdXdWNoRFYxdWk3bTZhOXphMlYxSjIwOW8xcUs5My1SVFFCS1UweU52NTdkd2hZ?oc=5"
-        }
-      ],
-      "query": "과민성 대장 증후군"
-    },
-    {
-      "id": "c2f39881c9aa",
-      "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ 겪어 - 헬스조선",
-      "published": "2026-12-25T21:00:00+00:00",
-      "summary": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ 겪어&nbsp;&nbsp;헬스조선",
+      "id": "36e5b3e11421",
+      "title": "재발하는 ‘생식기 사마귀’, 완치 불가능할까? - 헬스조선",
+      "published": "2026-12-22T02:21:21+00:00",
+      "summary": "재발하는 ‘생식기 사마귀’, 완치 불가능할까?&nbsp;&nbsp;헬스조선",
       "sources": [
         {
           "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VcWlXbGNyekE5OFgwdUZBNkhBaUtjMEREUDdpTExXSFU2ZnNQajFXUW1ob0F3SktGZEdzWjVUalEyaHRYTS1aYUV4dzV1TU1PVHZkYWk4ZVBiOUhzVTBQNncxZzFhdU5rM19ick4wTDJQdE82TDdEd3RMV2FBN00?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SaUpXbkl2WWF0OWJZajJxdzU0TDdFeVJFeV90WURsWmJVTUY5X0luTWNZcG9Lc201cDBMN2tCS24tYTFjU3l0NjlxNUwtQlpINXpwZ0JWRGcwS2FLUldRdWJnU01TNkVyZ2swU1ZkaEE?oc=5"
         }
       ],
-      "query": "과민성 대장 증후군"
+      "query": "외음부암"
     },
     {
-      "id": "b618a7807761",
-      "title": "장내에 노폐물이 머무르는 시간은 건강에 큰 영향을 미칩니다. - Vietnam.vn",
-      "published": "2026-12-25T00:56:06+00:00",
-      "summary": "장내에 노폐물이 머무르는 시간은 건강에 큰 영향을 미칩니다.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRkZqOHZkUmJqdEhBWjY5eWE2a1dNeGVVNE42TThpV2RnMjJ4aWRGOEdPSU0wbFdsRkNUNzluOE9seHhNTkVwQzZFaDdFb1FDOFF1cFpyTDNJcmJLUFRRYnpkdE5mcEtaN1VGYjYwYUxIVHZVdmYtWm5ZYVBoTXl3eWFGWHJ4S3B0SEZqSWp5LVRTc1N3bmc?oc=5"
-        }
-      ],
-      "query": "과민성 대장 증후군"
-    },
-    {
-      "id": "1b612dcff74b",
-      "title": "'티처스3' 최종 순위전 돌입⋯재수생들, 수능 앞두고 무단이탈 - 이투데이",
-      "published": "2026-12-23T08:05:00+00:00",
-      "summary": "'티처스3' 최종 순위전 돌입⋯재수생들, 수능 앞두고 무단이탈&nbsp;&nbsp;이투데이",
-      "sources": [
-        {
-          "name": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhV2dOVUFrdTd4eXNfNk9ERWd5MGd4emJPazBwWjlqMmhvSVZ3Z1MySGlpQVo3OGoyak1yVE5UVko1aUFlZmM2NVl4MkZiSlFsYlc3Vg?oc=5"
-        }
-      ],
-      "query": "과민성 대장 증후군"
-    },
-    {
-      "id": "1d1ca0fd81e7",
-      "title": "‘티처스3 : 재수전쟁’ 유대종 “수능 날 ‘화장실 안 가는 약’ 먹어”…수능 코앞 재수생들 덮친 ‘입시병’, 극복 가능? - 채널A",
-      "published": "2026-12-23T00:57:00+00:00",
-      "summary": "‘티처스3 : 재수전쟁’ 유대종 “수능 날 ‘화장실 안 가는 약’ 먹어”…수능 코앞 재수생들 덮친 ‘입시병’, 극복 가능?&nbsp;&nbsp;채널A",
-      "sources": [
-        {
-          "name": "채널A",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0dHJqRG1EQjNVMlhjc2tpMUdCNWg1QVJzRk1qbTR3dkZKUDJEVm9BQlUyZjNBQWhwR0NZel9CRzJ3UFJkWF9tWkM4N2hEWTRsT2xRQU5lQVVLX2kyVmfSAWNBVV95cUxQbEtBQ1ZyZ1dyemx0NmlRbjdRYUVFOFRjamdrak80aDNHSElGdU1rTkQ2TzNBQnVPYWFqT2FvTFVEVjRrdkZCX1R6b1hVSTdGNzdoN0xGeTVxeGlVT0ZDTzhibU0?oc=5"
-        }
-      ],
-      "query": "과민성 대장 증후군"
-    },
-    {
-      "id": "6c50ff757715",
-      "title": "티처스3 재수전쟁, 수능 순위 결정전 - bnt뉴스",
-      "published": "2026-12-23T00:02:58+00:00",
-      "summary": "티처스3 재수전쟁, 수능 순위 결정전&nbsp;&nbsp;bnt뉴스",
-      "sources": [
-        {
-          "name": "bnt뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HeGEtQUFKS0toYVoyZDlEZTZfT3RVbEVfdGVQSmZESGlpbVdkdFpiZjh1d1ZoaUJKel9CUmlkNzRhdEVPa3ZsUHRpSExsZlJWZmNva3pkVTllU29BMlJweDNnRnM?oc=5"
-        }
-      ],
-      "query": "과민성 대장 증후군"
-    },
-    {
-      "id": "b70d39fb27ff",
-      "title": "예전엔 안 그랬는데…나이 들수록 변비가 심해지는 이유 - 레이디경향",
-      "published": "2026-12-21T22:00:00+00:00",
-      "summary": "예전엔 안 그랬는데…나이 들수록 변비가 심해지는 이유&nbsp;&nbsp;레이디경향",
-      "sources": [
-        {
-          "name": "레이디경향",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lb3NHcFN6STFFTmI3S2xvd3g4a0h4OG9jbU1IYjJud1VjTHBKcmtDaTl5TnEyWVQ0WXJCVzN1d2RHemtTbzU5OXpIMUlvYWdxVjdjeDdlTzBiTUQ1UFNaS2dtQ3M?oc=5"
-        }
-      ],
-      "query": "과민성 대장 증후군"
-    },
-    {
-      "id": "dfb163734140",
-      "title": "[채수완의 ‘100세 건강식탁’] (13) 청국장 - 쿡앤셰프",
-      "published": "2026-12-21T06:00:21+00:00",
-      "summary": "[채수완의 ‘100세 건강식탁’] (13) 청국장&nbsp;&nbsp;쿡앤셰프",
-      "sources": [
-        {
-          "name": "쿡앤셰프",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4WTFLVGY2UWRONFh0RGNTVVNUbFljcF90YmQ3blVWTk5aR3c4ZFBsX3dvc0RXZVUza1hkcFFqeWlsVkJrM3JFaU1hR3VlTHNjNTliN2RnMkgwZTRGYXY1U0tn0gFaQVVfeXFMTWQ5eTBHRVJZQUhDTkdxeEtpUVlmYkRqSlV6OEVCNFZ0MWR2TV9NTVdKejdUZDNJdlZLZGgwLVBLRTZzaHhvNlc1OTA3ZTNQYnJET3ZEeGJlQUpB?oc=5"
-        }
-      ],
-      "query": "과민성 대장 증후군"
-    },
-    {
-      "id": "8f7ca880dae6",
-      "title": "수능 도시락 반찬… 인스턴트 식품은 피해야 - 경기일보",
-      "published": "2026-12-23T13:48:31+00:00",
-      "summary": "수능 도시락 반찬… 인스턴트 식품은 피해야&nbsp;&nbsp;경기일보",
-      "sources": [
-        {
-          "name": "경기일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96TVppdTN2MnBGbm16c0hEek5fNzRKS1liYVJWYWhIcGJjbXh3R2tKZkdpX3dzck9RWG5PMmc4SXZCaDVfX2VacXZNYlJvV01ST2lkVVVHZ0tIYnhJN2Y3bXN2VXU?oc=5"
-        }
-      ],
-      "query": "과민성 장 증후군"
-    },
-    {
-      "id": "89fa8c983fb3",
-      "title": "‘국어 절대강자’ 유대종 “수능 날 ‘화장실 안 가는 약’ 먹어” - 스포츠경향",
-      "published": "2026-12-23T10:47:00+00:00",
-      "summary": "‘국어 절대강자’ 유대종 “수능 날 ‘화장실 안 가는 약’ 먹어”&nbsp;&nbsp;스포츠경향",
-      "sources": [
-        {
-          "name": "스포츠경향",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUDJKN0hIR2tDTnY2OE9OSUVJOXZYbDdqZ0I4dGt1Z3JabE5vaGlYc2VOQlBNcGlsY1l4Q0NzbnZzcHN4NEJyam5TRWRQTzVyZ21SdHBxZEoxWTRud2fSAWNBVV95cUxQXzB4aUx4b0pDNEYxell2aE9XY3pVWkxfeHRRLXpVaGpIN1VxTy0tQVhTbk8yZUdjRGcwQjlGMmFaRkthd0VNQ2g1clN2c2pwZG1FcmM1M1g1eldtU09MSUkwR3c?oc=5"
-        }
-      ],
-      "query": "과민성대장증후군"
-    },
-    {
-      "id": "50e9374b1084",
-      "title": "급성 심근경색증 30분 넘는 흉통 오면 손따기 말고 119 불러야 - 센머니",
-      "published": "2026-12-25T08:26:00+00:00",
-      "summary": "급성 심근경색증 30분 넘는 흉통 오면 손따기 말고 119 불러야&nbsp;&nbsp;센머니",
-      "sources": [
-        {
-          "name": "센머니",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56Q1FCMEgtUEQtdHA4WFEwSGZQNG4wOVphdm1aSldGUG9RY0lPYmRmU2x3enl5aGFMbFFtVTc4c3hpMlRhS25GWlFHT1R0NnNER05GbFVkR1RkNy1MRHNjRHFnNW81am9qWlZINQ?oc=5"
-        }
-      ],
-      "query": "관상동맥 질환"
-    },
-    {
-      "id": "c044614ee36a",
-      "title": "관상동맥질환 바로 스텐트 시술, 11년 추적해 보니 약물치료와 생존율 차이 없었다 - 이뉴스코리아",
-      "published": "2026-12-25T03:28:11+00:00",
-      "summary": "관상동맥질환 바로 스텐트 시술, 11년 추적해 보니 약물치료와 생존율 차이 없었다&nbsp;&nbsp;이뉴스코리아",
-      "sources": [
-        {
-          "name": "이뉴스코리아",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IWjhkbnF2cGZnb2hqb0dUdUZwSGR3ZDFDdzI3RWt3NTZnVjJ3NGx4b0lDUnlrZ1d6djBmdjd0ZlJUX0x2NklTU3oxb29BNUU?oc=5"
-        }
-      ],
-      "query": "관상동맥 질환"
-    },
-    {
-      "id": "c19190e3f501",
-      "title": "심장질환 유전자 검사도 소득 따라 정확도 달라…저소득층 위험 과소평가 - 메디컬투데이",
-      "published": "2026-12-23T10:22:52+00:00",
-      "summary": "심장질환 유전자 검사도 소득 따라 정확도 달라…저소득층 위험 과소평가&nbsp;&nbsp;메디컬투데이",
+      "id": "1e62436b6cce",
+      "title": "말 못할 고민 소음순 비대증, 수술 전ㆍ후 주요 체크포인트 - 메디컬투데이",
+      "published": "2026-12-28T00:00:00+00:00",
+      "summary": "말 못할 고민 소음순 비대증, 수술 전ㆍ후 주요 체크포인트&nbsp;&nbsp;메디컬투데이",
       "sources": [
         {
           "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15dGZQNVU4NENrXzg0TWxmeWpHdmh5YXFpOEMxeWNUOHlFMUhNdGRjaGJIWTgwMFdRNXI3eHVZM1JWNGVKUThSUGo4RE9BNWZyWV9DYk94UFNPdm5vTVNidUlNR0FsVGcteW1ybg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzVGZwOUhVR2F5MkZUc21uaGlGQjFCelBpVGNOYmtidXJqc0hvVzFJaWJ1eTduWFBZMkRoVkVYLUw5RWtwUTlNZE8xQlFVQ0JOS1RfQXp6cDFvazR1R3lxRDBxRnVTMlQzY2JRaQ?oc=5"
         }
       ],
-      "query": "관상동맥 질환"
+      "query": "외음질염"
     },
     {
-      "id": "8bee1646bf6e",
-      "title": "“당뇨병 시작됐다는 신호”… 의사 경고한 ‘위험한 식후 증상’ - 헬스조선",
-      "published": "2026-12-23T10:00:00+00:00",
-      "summary": "“당뇨병 시작됐다는 신호”… 의사 경고한 ‘위험한 식후 증상’&nbsp;&nbsp;헬스조선",
+      "id": "f3d74978de1f",
+      "title": "[2027 해외 유망주] 비원메디신① 브루킨사 흥행 넘어 글로벌 항암제 강자로 - 네이버 프리미엄콘텐츠",
+      "published": "2026-12-22T07:43:57+00:00",
+      "summary": "[2027 해외 유망주] 비원메디신① 브루킨사 흥행 넘어 글로벌 항암제 강자로&nbsp;&nbsp;네이버 프리미엄콘텐츠",
       "sources": [
         {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5"
+          "name": "네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40VjljQ3VtYkxQeTNYNUNEVUdmSUJhTEdCakZudFZQUUc5RG1BTjh1djNqenN5aXNIY1ZUWU44Mlh3TUhvOUQxWExRdHZXM05VZHNxQ1phd1BJZmJVS3lUczdiVDRHRW4wcmZ2dmR2Unc2bTdvc0tINFBMRQ?oc=5"
         }
       ],
-      "query": "관상동맥 질환"
+      "query": "외투세포림프종"
     },
     {
-      "id": "6f4e6b8e7e09",
-      "title": "[송년특집] 국내 연구로 급여 장벽·예방 근거·성별 격차 증명 - ② - 메디칼업저버",
-      "published": "2026-12-23T03:08:00+00:00",
-      "summary": "[송년특집] 국내 연구로 급여 장벽·예방 근거·성별 격차 증명 - ②&nbsp;&nbsp;메디칼업저버",
+      "id": "415fd8fe0908",
+      "title": "척수 손상 환자의 배뇨·배변 기능 회복… 신경에 감는 전자 장치로 돌파구 여나 - 조선일보",
+      "published": "2026-12-25T07:45:45+00:00",
+      "summary": "척수 손상 환자의 배뇨·배변 기능 회복… 신경에 감는 전자 장치로 돌파구 여나&nbsp;&nbsp;조선일보",
       "sources": [
         {
-          "name": "메디칼업저버",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfT3hCMlFnbngxMGxOZndrNkhNdndHR2tQVm8xN1lkWUlQMGtoXzZvQTVKNkM3YjhQWVRYZWd1TVo0ay1mUFp1WktOSlJYZnhBbzg5NjhvaUVFM0VSZDdjRThpTU1DajN4OFFB?oc=5"
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa056RW9MWFlPaWluUFQ5dzJaY0hfU29hS0d3NWFyTjFSZTdjM1pDamk4R25RR2I5WDhQSzRESDFpbVhpckIwODJqb3pfSkRfa2ptdHZjUzJZcFBtYTlGaHF5ODdJbk1NTHE4S1h5RHNyY1A1Wm9OZHB3QWdVTXI0ekdsdw?oc=5"
         }
       ],
-      "query": "관상동맥 질환"
+      "query": "요로감염"
     },
     {
-      "id": "569ff532f988",
-      "title": "\"추운 겨울은 위험해\" 혈관 건강·심혈관 질환에 좋은 음식·예방법 - 소셜타임스",
-      "published": "2026-12-22T23:07:00+00:00",
-      "summary": "\"추운 겨울은 위험해\" 혈관 건강·심혈관 질환에 좋은 음식·예방법&nbsp;&nbsp;소셜타임스",
+      "id": "b3fccc386d8d",
+      "title": "전립선비대증 방치하면 방광 기능 저하까지…치료 시기 놓치지 말아야 - 이코노미사이언스",
+      "published": "2026-12-24T02:37:07+00:00",
+      "summary": "전립선비대증 방치하면 방광 기능 저하까지…치료 시기 놓치지 말아야&nbsp;&nbsp;이코노미사이언스",
       "sources": [
         {
-          "name": "소셜타임스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mUEZ3ZGEtYzNUWmVVOFlxbTkxX3pYVVRNak9KdVJ1Y1NwNGxHQXY2UkU1LWF3bW0tSnZkbjI4WTNEejRLMGJDUml2Y19RSHE1YUNJNXY5emNNNTUzRlY4SUhKZjRISTB6TURnazliTQ?oc=5"
+          "name": "이코노미사이언스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0R0M3R09rLTN1TE16NTVmOUNaSVJYbm05clBPcUhHWjg1RlJZcVFORW1oVHkzUHNsNktEQk5qN0VFUUxPUTJrclE2bUdjZEh1R3NodnBqSDNtTWNuTXB4U0xiOGxlTHJEY0g5X183MA?oc=5"
         }
       ],
-      "query": "관상동맥 질환"
+      "query": "요로감염"
     },
     {
-      "id": "877b521d603f",
-      "title": "견과류 한 봉지 다 먹었다면 이미 3배…기준은 '28g·주 5회'였다 - 제민일보",
-      "published": "2026-12-22T06:09:11+00:00",
-      "summary": "견과류 한 봉지 다 먹었다면 이미 3배…기준은 '28g·주 5회'였다&nbsp;&nbsp;제민일보",
+      "id": "62f5dace0519",
+      "title": "겨울철 배뇨장애, 남성은 전립선·여성은 방광 건강 살펴야 - 이데일리",
+      "published": "2026-12-23T23:03:02+00:00",
+      "summary": "겨울철 배뇨장애, 남성은 전립선·여성은 방광 건강 살펴야&nbsp;&nbsp;이데일리",
       "sources": [
         {
-          "name": "제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSFhfdXBXLTRORVBZZlVhVXhTYVRuU2ZaSW5qWkFDSGU2SjdISDBiaVhTTmRjd0sxNVEza3ZUQjJ0RlBJRy1IOE5FcWxrNFZLeGtVS0lWQ3RQWHJpdjRCWUVqSy12UEU?oc=5"
+          "name": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDVUZy01TjdFRFhrSkNNaVgxU2NFYTRJclROWEpyX293MmViNVNKY2V5LTBXVFoxRjN4bldMWHZQb1MxcEkzLTJMbC1BSGU5YVVsdGNpbHh2OFQ3ZzZhcG1IYkR5THJkRWgyeWdxY2FvYjBDSWQxdkRIalRNZ2EwZA?oc=5"
         }
       ],
-      "query": "관상동맥 질환"
+      "query": "요로감염"
     },
     {
-      "id": "5b52bcfca16a",
-      "title": "발목 붓고 잇몸에서 피가 난다?…의외로 심장병 알리는 몸의 신호 - 코메디닷컴",
-      "published": "2026-12-22T00:05:00+00:00",
-      "summary": "발목 붓고 잇몸에서 피가 난다?…의외로 심장병 알리는 몸의 신호&nbsp;&nbsp;코메디닷컴",
+      "id": "4aa4e4cda360",
+      "title": "보라매병원 요도협착재건센터 개설 - 재활뉴스",
+      "published": "2026-12-23T04:44:02+00:00",
+      "summary": "보라매병원 요도협착재건센터 개설&nbsp;&nbsp;재활뉴스",
       "sources": [
         {
-          "name": "코메디닷컴",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0NzdZcGkyQjlDUTUxRTlYSFRUM1Y0V2NQUV9VSTA2X0tYZVdjVE50bFhCM0RTaWswVTdjOG1NczR5UQ?oc=5"
+          "name": "재활뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uN3AxZXh5UGFQOVhkVkNJTHVwaVNMLVNqZzRrQm9GTS1YVXBHWmJlSk9wbExleFcwOFFtS1dHdGRadUVQanBVc0x5YnlCeDcwblBVbTBZZkhMNU5GallyZ3BXRjQ2WVlURE5V?oc=5"
         }
       ],
-      "query": "관상동맥 질환"
+      "query": "요로감염"
     },
     {
-      "id": "c6199f2a46a5",
-      "title": "사회적으로 고립돼 외로운 사람, 사망 위험 50% 높다 - 헬스조선",
-      "published": "2026-12-21T07:00:00+00:00",
-      "summary": "사회적으로 고립돼 외로운 사람, 사망 위험 50% 높다&nbsp;&nbsp;헬스조선",
+      "id": "d3542c483550",
+      "title": "보라매병원, 요도협착재건센터 개설 - 헬스미디어뉴스",
+      "published": "2026-12-23T00:25:08+00:00",
+      "summary": "보라매병원, 요도협착재건센터 개설&nbsp;&nbsp;헬스미디어뉴스",
       "sources": [
         {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYODZ1aFNsVnNOS1RaOVdSRDVJYVpxUHdXd09WYzZjY1p2MW1CSjYwNURsdlc4cWtDM1hWQnVJQkZ6Y2IxVjQ5ODI1T1BWM1ZRYjVwdWc3dTVFUmNWWXg4aXEtM2ZhMEpnTm1xNWowakZGZmpoOXN5eVdPelU1YkU?oc=5"
+          "name": "헬스미디어뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1ZThyc3R6U1lYbVZ6czNMdTgya3dJMzF4UXpOYmd0cV8wMDlRWGRuU3lLMndLQmx4dFZjaW1vQ2VjR0NaVXhQLWVsaXNhNU5IbFJuc0kzbFlEbWc0QWdrX29OV2h0bzVKcmVITzVDeDV2UQ?oc=5"
         }
       ],
-      "query": "관상동맥 질환"
+      "query": "요로감염"
     },
     {
-      "id": "1f5d07ea388f",
-      "title": "망막으로 혈관질환 예측 가능성 살핀 양지명 교수, 학술상 - 간호사신문",
-      "published": "2026-12-24T00:52:11+00:00",
-      "summary": "망막으로 혈관질환 예측 가능성 살핀 양지명 교수, 학술상&nbsp;&nbsp;간호사신문",
+      "id": "7fa4aee9613b",
+      "title": "보라매병원, 요도협착재건센터 오픈 - 후생신보",
+      "published": "2026-12-23T00:21:00+00:00",
+      "summary": "보라매병원, 요도협착재건센터 오픈&nbsp;&nbsp;후생신보",
       "sources": [
         {
-          "name": "간호사신문",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTS0hEbXI5aGJOZm9IWnNGSzRiTHAycUQxZXhxSTFGdngzdV9YRWpDQjROdEt3c2JIaXZLR3g5NEMyNFZqcmJUd2FzOEhFS2pSaUw5OERmV0R4a1p1UG5qNEdBWF9Tc3QtZXNqam1B?oc=5"
+          "name": "후생신보",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RZndoRC1IWGhqX2lrX3ZtNnh4OVljRFNDcVltY0xvN21hb1o0N1QzS3Rtc1FxMzB6S01QZmktSTExVTRr?oc=5"
         }
       ],
-      "query": "관상동맥 협착"
+      "query": "요로감염"
     },
     {
-      "id": "d05d1fc8c02b",
-      "title": "볼레스와프 프루스, 신문 연재소설 ‘Lalka’로 바르샤바 전체를 그린 칼럼니스트 - Martin Cid Magazine",
-      "published": "2026-12-26T16:33:12+00:00",
-      "summary": "볼레스와프 프루스, 신문 연재소설 ‘Lalka’로 바르샤바 전체를 그린 칼럼니스트&nbsp;&nbsp;Martin Cid Magazine",
-      "sources": [
-        {
-          "name": "Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQLVoxTGJvd2ZIVHhJLTlwaTJzdTEzSHkwVmNvNHVybVMyVEl1UHFlNk5EX1BpcERzRnNjeGgycExCTnZiRjdHaHdGa0kzNDJsLUNvLXNJUDhQS29IYkU4bFBKMk4tVGtxTGtMX0JjMDlXcFY0NkF6TWd5UnNVN3ZIWXB2Y2xGUU1rVm9ETE1WR3VFUVVjZzJJVlhNNDZQeGZoanM4Tkljb21wTHlVU1RGT1V2WEM4MXB3c256WXVQWlNtY2F2VVFHbXNaN3pGeXY5eFVKd25LN0oySXQ0dHdqTzcxb2VjcGpYME4xanpPMUEzVE1BOHRmaUJtZVhqeEFQbGVTSGdCcUZrY1U?oc=5"
-        }
-      ],
-      "query": "광장공포증"
-    },
-    {
-      "id": "9ab67dd9841c",
-      "title": "비아트리스, 비마약성 급성 통증 치료제 ‘KLADGLO’ 미국 허가 - 메디포뉴스",
-      "published": "2026-12-26T04:01:24+00:00",
-      "summary": "비아트리스, 비마약성 급성 통증 치료제 ‘KLADGLO’ 미국 허가&nbsp;&nbsp;메디포뉴스",
+      "id": "edaa72ad13b6",
+      "title": "보라매병원, 요도협착재건센터 개설…난치성 요도협착 전문진료 강화 - 메디포뉴스",
+      "published": "2026-12-23T00:00:28+00:00",
+      "summary": "보라매병원, 요도협착재건센터 개설…난치성 요도협착 전문진료 강화&nbsp;&nbsp;메디포뉴스",
       "sources": [
         {
           "name": "메디포뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55QTN2YjMyYjBFODVNeFZGSnlxUFE4c0VFRS1SOFV5amtZSG81c2ZGQlVSWVBBY25BT3c4elp1VENtbWNFTUVfWVNsbjMycVloTl9fSGFYaXUxYVJ4RVFzTmRUZUE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lWUpTS2pRaVIxbFFLZ0hzeUFjTV9wZ0RFWjBVRXA5RTY2cm90WlNNWHJ4eWlWRFVXVmt6S0FGcTVZRVVKd2pITUNIanVQVmVRd1FQVnFqUzZKb2cwQ1VuWTJqZXk?oc=5"
         }
       ],
-      "query": "궤양 천공"
+      "query": "요로감염"
     },
     {
-      "id": "cc8ae3acdb00",
-      "title": "병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
-      "published": "2026-12-22T01:32:31+00:00",
-      "summary": "병원 진단 수요 증가에 글로벌 칸디다 균종 동정 시험 키트 시장 2035년까지 성장 전망 - 뉴스 및 통계&nbsp;&nbsp;IndexBox",
+      "id": "b4747eb0db91",
+      "title": "재발 예방 수요와 전자상거래 확산에 글로벌 요로감염 치료제 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+      "published": "2026-12-22T22:11:17+00:00",
+      "summary": "재발 예방 수요와 전자상거래 확산에 글로벌 요로감염 치료제 시장, 2035년까지 성장 전망 - 뉴스 및 통계&nbsp;&nbsp;IndexBox",
       "sources": [
         {
           "name": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEQ0bEJmMUNaMjR5ZjVmc2pWM3dtYUpETnJLcjdXX09jX3RDQ09aaEhDSUltRjd4WGZmdUxBbklkS1ZzR0dEOWdiQUFXRWduRVFKTjl6R0xVWGRBODFtdUJDWXVadE1ISnlhVm5aTVVuN0RDRUVlaVVkVGJHazJhT2FJTFdHejg3RURxUzRUMnloT0ppVW9wdFNkRVpZcWt5Z1RpUEM4eVFxV2JNSzk2RGY0eGc0NXBQc2d2aUc0ZVJoSjJrQXl4Q0otbWowb19sVUluUG9MMEo1OE5Z?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMVUwSFNkRWI3MEJXc1BEZks1MUlrZkhEand4My1pSzl4eDJJdlJqZlNoLW9DQ2JQVVhhdU5pX1NKX3ZMYXhZOVFsbGVmY3JIQXhCV0l6cDJ4MmlFQ3JWN0x1QmNQc1BRQ0JKTXpTNUVHS1A1QU10STMwZWR4SE9VRVZqQUVILUJfVjdlM25fVGlkUmlHazFTdmVwaTJLV3F4RjBUY0FDS09QWjBJUHRQVUtWcFdtV3MwN01yY3VlVlNZWUlNLUZVaDVvTm5uWGJ0anVIQkFldllXdWM4ZnFiV2JaZ3VmRnpK?oc=5"
         }
       ],
-      "query": "균종"
+      "query": "요로감염"
     },
     {
-      "id": "90e6235529aa",
-      "title": "7600억 유산균 시장…20년 된 제도에 균주 정보 ‘깜깜이’, 기술력도 묻혀 - Chosunbiz",
-      "published": "2026-12-21T21:04:00+00:00",
-      "summary": "7600억 유산균 시장…20년 된 제도에 균주 정보 ‘깜깜이’, 기술력도 묻혀&nbsp;&nbsp;Chosunbiz",
+      "id": "b2ceb93a6378",
+      "title": "“척추수술 후 소변에서 피가”… 80대 여성, 결국 방광 파열돼 소변줄 신세 - 헬스조선",
+      "published": "2026-12-21T12:00:00+00:00",
+      "summary": "“척추수술 후 소변에서 피가”… 80대 여성, 결국 방광 파열돼 소변줄 신세&nbsp;&nbsp;헬스조선",
       "sources": [
         {
-          "name": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXNkQ1VOTzNaLU14SlIzeWNRQS1JamZDS0I0MGw2SjR2eXROQWhaSHU3V3VwazZrUUNpNU5maEh3Q0pXVG9zblVWckZmdlFVTGI2YXBpejNZNFAycFNaaHo3V0Z2YUNRaVpfVUpsQnVPcFFwbEhCdHZQaVUzUUtqcUdyUU9idFXSAZsBQVVfeXFMTnF2MUNVaFdsS3l2SHZGb1VYckIxVjNxOHVPZi1adkIxalpSQXRNcktrVk5TcjZabXlaV0w2bXI5Z3hUWTBOVDA4X0VRaUJ0QTllOXlNQ1dpSWdsX1JpbTZqX0doLUlyZUFSd19Yb1FJTDJPVGdmazZudmlRa0czMlRjaGtvMnFRYTNadEZnbWdZNTE3NkdqVzIxYzQ?oc=5"
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50Q242MHpkdEZfU3VPYVZNMmhwVl8tWEYwV2xTa0ZrRTBJS3BEWTh4aFhpMTl5WkNZUnlIQ0M4eG5ibF95clFFRWNTTEUybkVEaUR1UUNLbGVjTXhodGJhWlRKWk9ia3lfem5zODFUNnRUdjVrTnpiZUd0dzRkejA?oc=5"
         }
       ],
-      "query": "균종"
+      "query": "요로감염"
     },
     {
-      "id": "a514d802cd92",
-      "title": "[메디컬금강]겨울철 두꺼운 외투와 무거운 옷차림, 목·어깨통증 주의 - 금강일보",
-      "published": "2026-12-24T05:38:59+00:00",
-      "summary": "[메디컬금강]겨울철 두꺼운 외투와 무거운 옷차림, 목·어깨통증 주의&nbsp;&nbsp;금강일보",
+      "id": "6adcbbd8054c",
+      "title": "일본 후생노동성, 애스텔라스 방광암 병용요법 승인 - 데일리바이트",
+      "published": "2026-12-28T00:41:38+00:00",
+      "summary": "일본 후생노동성, 애스텔라스 방광암 병용요법 승인&nbsp;&nbsp;데일리바이트",
       "sources": [
         {
-          "name": "금강일보",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hdWdfcHdzejVvcEJJOWJZeXZYTmFOQVM2cGtIa3FXRXhmMVBfVk1Hak83MzQ4Z29nVDVsc0d0ZXhKLUZrY1JmZ0U5eGxSYUd5d2lwZ3NLXzh4VHY4Znl0WEFNVDhiellILVE?oc=5"
+          "name": "데일리바이트",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXljZHY4ZjBuVlpLT09ZVk1PUzVFVEc2LWlKMjhieS1oNGtSeWRYbVVXNnF6Nk55TXBYbHlvTnR6alNVSl9NZ01zNjhPcWV2bXBzVlJTTlVSZE5mV3dzV2xFeWV5YURzM21IMjd6TS0xTE5ab3FUZFM4WTQtZVExdTR1dndjZw?oc=5"
         }
       ],
-      "query": "근막통증증후군"
+      "query": "요로상피암"
     },
     {
-      "id": "f0f566709e41",
-      "title": "루게릭병 유발하는 단백질 이상 기전 규명…신경세포 손상 전부터 변화 시작 - 메디컬투데이",
-      "published": "2026-12-26T03:33:01+00:00",
-      "summary": "루게릭병 유발하는 단백질 이상 기전 규명…신경세포 손상 전부터 변화 시작&nbsp;&nbsp;메디컬투데이",
+      "id": "0de25d916659",
+      "title": "[2026 글로벌제약 뉴스] 파드셉 병용요법 급여…항암 병용치료 접근성 확대 물꼬 - 메디코파마",
+      "published": "2026-12-27T22:00:00+00:00",
+      "summary": "[2026 글로벌제약 뉴스] 파드셉 병용요법 급여…항암 병용치료 접근성 확대 물꼬&nbsp;&nbsp;메디코파마",
+      "sources": [
+        {
+          "name": "메디코파마",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ibXMyZnFJaFc4eWU4SW5MSDBVVkU2S0JqMktDMVBCYV9OLVpHRl9ZdHBIUDhLTlVQMHM1dUliYV9ldlVjVDhWZlNFWGZVdkJqZkE1bEU3LVhhUkxnR0d2S25MV21xQ01kc2dJb1VCNTJDZw?oc=5"
+        }
+      ],
+      "query": "요로상피암"
+    },
+    {
+      "id": "5fc8057c2693",
+      "title": "발베사 급여 10개월 만에 FGFR3 동반진단 검사도 급여 - 의학신문",
+      "published": "2026-12-27T21:00:00+00:00",
+      "summary": "발베사 급여 10개월 만에 FGFR3 동반진단 검사도 급여&nbsp;&nbsp;의학신문",
+      "sources": [
+        {
+          "name": "의학신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ab3N6NWtMMnFEbGlSWnd5LTB2YVZYSHMxV250eklfZTNsV0FoZWxmdmNTWVhiX2ZQU2NRZjR3RmRCVEZuSm85OU15UWZIQ1M3ZlJrbjQwaXRjaWFXYXJjaDY4Vi1lVkd1cUE?oc=5"
+        }
+      ],
+      "query": "요로상피암"
+    },
+    {
+      "id": "67180c9c9944",
+      "title": "주사 대신 먹는 암 백신 개발…임상 1상서 환자 절반 항암 면역반응 확인 - 메디컬투데이",
+      "published": "2026-12-25T06:11:17+00:00",
+      "summary": "주사 대신 먹는 암 백신 개발…임상 1상서 환자 절반 항암 면역반응 확인&nbsp;&nbsp;메디컬투데이",
       "sources": [
         {
           "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jdWhEdmhjaTEzOVFzaVhHVGJzUzJHU3VwaDJTVWtqWWVWbFlGa1BOME9ucmhfWFpoSWlfRHdGNkk4aDN2YXI4dXJ1ZFBnMEd5XzRRekhKZERHTi1UMEpQSGZweG40VjVrS2JROQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PT1Znelh2Q0stVzQzV3RVbWdYdVI1UWtQYkVCc3RzX0NqMmNFSUNzS2I0djg2SVo4amJxZjJLSzFkNmc0dzRZRjRKSUNTVmQtaHIyYTBXb0c4WGw4anVTVzRiTXBub2tPVERNVg?oc=5"
         }
       ],
-      "query": "근위축성 측삭경화증"
+      "query": "요로상피암"
     },
     {
-      "id": "a919fd01bd08",
-      "title": "코아스템켐온,'뉴로나타-알®주' 루게릭병 임상3b상 IND 신청 - 약업닷컴",
-      "published": "2026-12-26T01:52:30+00:00",
-      "summary": "코아스템켐온,'뉴로나타-알®주' 루게릭병 임상3b상 IND 신청&nbsp;&nbsp;약업닷컴",
+      "id": "7e4456c7ef42",
+      "title": "인티스메란 오토진+‘키트루다’ 요로상피암 개선 - 약업닷컴",
+      "published": "2026-12-23T07:24:43+00:00",
+      "summary": "인티스메란 오토진+‘키트루다’ 요로상피암 개선&nbsp;&nbsp;약업닷컴",
       "sources": [
         {
           "name": "약업닷컴",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaURQV1NfZjhvR3REZmR1NTRqdVlPT2JUaktNLXRsU09oVEZqVnBLa3BHVFpIb0JJc00xQk9vME4wa0JXeGxoUjRhRjRDb0V5aHh1dVUza0l4bnVYM2tQMHpjRzVjWWdSZm45ZVlHbFlaZU9ZZjJ4ZW53dEVKTzhEQVNpSHJ5MWp5SmtkVzBsSGs1eUlXRHc5aVJCN05HQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVltdWJrUGdGQ1B3Z0pWMDdaWUozd3BHS3lUYVZ2UmJVNmpGbnUtc0RkV0F1MVVtdW1MSXdqUWFHRERmaE14YzVsLVJzR09lRWltTXV6YWF0T3Ewa3BUaGJoUThfX2JGYkFTQnI4bkx4Y3lBOHdjOVN2c2tHQm52akJnN3NTZmYyQ0VtbEtBbjd2SVR3UkpjcXN3?oc=5"
         }
       ],
-      "query": "근위축성 측삭경화증"
+      "query": "요로상피암"
     },
     {
-      "id": "8643e7852ec6",
-      "title": "뉴럴링크, ALS 뇌-컴퓨터 인터페이스 핵심임상… 첫 환자 이식 - CEO Economy",
-      "published": "2026-12-25T16:04:08+00:00",
-      "summary": "뉴럴링크, ALS 뇌-컴퓨터 인터페이스 핵심임상… 첫 환자 이식&nbsp;&nbsp;CEO Economy",
+      "id": "c5a7aa54b239",
+      "title": "FDA, MSD·모더나 맞춤형 mRNA 암 백신 ‘인티스메란 오토진’ 우선심사 지정 - 헬스오",
+      "published": "2026-12-23T02:15:19+00:00",
+      "summary": "FDA, MSD·모더나 맞춤형 mRNA 암 백신 ‘인티스메란 오토진’ 우선심사 지정&nbsp;&nbsp;헬스오",
       "sources": [
         {
-          "name": "CEO Economy",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXZLM2Uyc19DMzlDbGtxWDcyenJEcG1PR3N0RHZCMGF2bzFSYnItWlpwbkFKMkVHSXFaMjRYTWpCZFVxczM1ZndOVVJ1X2hqM1ZtejJ2RlJjZkhvNEVUanhBSFcwWVdubm4taW9zb1g4TlBkblp5OVc3MVMxQXQta1lBY28yLUtKUEowWGc3cURUYk1LWHhacnYzZS1kSlh5cWRtOF9yMzgtMHo1VUVtdjFn?oc=5"
+          "name": "헬스오",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tT1pldEFsX0l3MkI5R1A1T1hIYkZpVmdkNFpNN3JzT2hXLUhldnlwUWVJMnI0MFotU2ctR2xCQ2t2UzhnaVY3ampsemV3WWprWm5PRUlITjE?oc=5"
         }
       ],
-      "query": "근위축성 측삭경화증"
+      "query": "요로상피암"
     },
     {
-      "id": "480a6ab8bf7b",
-      "title": "뉴럴링크, 루게릭병 환자 뇌 임플란트 '본임상' 첫 수술 완료… 상용화 관문 진입 - https://www.newscenterkorea.com/",
-      "published": "2026-12-25T07:07:11+00:00",
-      "summary": "뉴럴링크, 루게릭병 환자 뇌 임플란트 '본임상' 첫 수술 완료… 상용화 관문 진입&nbsp;&nbsp;https://www.newscenterkorea.com/",
+      "id": "ce5f46f7314c",
+      "title": "머크·모더나 개인 맞춤 mRNA 흑색종 백신, FDA 우선심사…2027년 6월 결정 - 제민일보",
+      "published": "2026-12-22T21:39:37+00:00",
+      "summary": "머크·모더나 개인 맞춤 mRNA 흑색종 백신, FDA 우선심사…2027년 6월 결정&nbsp;&nbsp;제민일보",
       "sources": [
         {
-          "name": "https://www.newscenterkorea.com/",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZeVowMmZvLXotbl84aXA5dU1DanBsLVlHeHYyQnJpeWQ0QV9reko1UUhQNWRqSUxUUVJjUmpwT0F1N3FzRjVNYzg0eWp1NHQzMndPbTkySnI2NFdadW5hd1hmQWY0OXFiNDVGQU1BLUljZw?oc=5"
+          "name": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GSnRqRS1EOVJBNEtLbHpIVHdYelM1dHNOSEdRMGg1QWgxSTIzTzhOVm5WMG5CUnVfU24tdkxiWXJ0dW1RYXN5RWRqbXhhZ0ljOWpJOU1iUDBrQlJkY1pDTGI0OHhKTkE?oc=5"
         }
       ],
-      "query": "근위축성 측삭경화증"
-    },
-    {
-      "id": "0fd4382a53f9",
-      "title": "알츠하이머병·루게릭병·전두측두엽치매, 공통 원인 단백질 찾았다 - 메디컬투데이",
-      "published": "2026-12-24T10:43:07+00:00",
-      "summary": "알츠하이머병·루게릭병·전두측두엽치매, 공통 원인 단백질 찾았다&nbsp;&nbsp;메디컬투데이",
-      "sources": [
-        {
-          "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5"
-        }
-      ],
-      "query": "근위축성 측삭경화증"
-    },
-    {
-      "id": "6ae162c699ab",
-      "title": "금으로 루게릭병 치료제 만든다고?⋯美 FDA, 내년 6월 허가 여부 결정 - 코메디닷컴",
-      "published": "2026-12-24T06:12:00+00:00",
-      "summary": "금으로 루게릭병 치료제 만든다고?⋯美 FDA, 내년 6월 허가 여부 결정&nbsp;&nbsp;코메디닷컴",
-      "sources": [
-        {
-          "name": "코메디닷컴",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RS21keUk2LUVEV051U3NMbXBzdE0wcHhUa0NORm9ER0NSTlJHbHlhWlVRVVctcmFxTlZ1OU5HWG1vQQ?oc=5"
-        }
-      ],
-      "query": "근위축성 측삭경화증"
-    },
-    {
-      "id": "c450d65f8546",
-      "title": "메디치노바 ALS 신약 MN-166, 1차 평가지표 미충족에도 구근 발병군 26점 격차 반전 신호 - 아이알팜",
-      "published": "2026-12-23T22:26:20+00:00",
-      "summary": "메디치노바 ALS 신약 MN-166, 1차 평가지표 미충족에도 구근 발병군 26점 격차 반전 신호&nbsp;&nbsp;아이알팜",
-      "sources": [
-        {
-          "name": "아이알팜",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kVkFuT19sZkhuU2h5SXB3bWlPUTVaaHJGYjVKel8wd21DNXlkWDV0REVjaUJnY3RxVW5sTXJ0VlZ5aV9ta0luOVY4d2xPUjYySDNvQUF3MnNHZzA4WEIyaGhDN3FzYjA?oc=5"
-        }
-      ],
-      "query": "근위축성 측삭경화증"
-    },
-    {
-      "id": "f21a2fe43534",
-      "title": "MediciNova ALS 치료제, 임상시험 1차 평가변수 달성 실패 - Investing.com 한국어",
-      "published": "2026-12-23T11:05:00+00:00",
-      "summary": "MediciNova ALS 치료제, 임상시험 1차 평가변수 달성 실패&nbsp;&nbsp;Investing.com 한국어",
-      "sources": [
-        {
-          "name": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmemxxVkQ0OTVCZ3ZScXBicW9BSHZmb0pDZzB6dWI3cnJEWXlQNHdDQnN1b0NTRTFURUZNQVZSZXdoMUhaVW9YdUFxTFRXZllnb2dRMEpadWxRTm5JYnVENm1abnY4OC1uZXRQbGJMSnM?oc=5"
-        }
-      ],
-      "query": "근위축성 측삭경화증"
-    },
-    {
-      "id": "4cab1a3e004a",
-      "title": "Boral Capital, FDA 우선심사에 Clene 목표주가 $15로 상향 - Investing.com 한국어",
-      "published": "2026-12-22T17:15:00+00:00",
-      "summary": "Boral Capital, FDA 우선심사에 Clene 목표주가 $15로 상향&nbsp;&nbsp;Investing.com 한국어",
-      "sources": [
-        {
-          "name": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBza1RmaDFDbDVGQVFnLUZJWmNqNmhYVjVZa3JtRFFDdVphMHp5VjQ5bGxKbWdUTDlva0lPeWJoZ0Zzdk9YdVBVVjMtY0k4WWN2dmhjd0hOYW5KbXhfR1RsQ3RyODJkb2ppUXJNSUNjaUdMcnBF?oc=5"
-        }
-      ],
-      "query": "근위축성 측삭경화증"
-    },
-    {
-      "id": "331b3cc9b17a",
-      "title": "클렌, FDA가 ALS 치료제 'CNM-Au8' 신약허가신청 수락…우선심사 지정 - 데이터투자",
-      "published": "2026-12-22T13:35:32+00:00",
-      "summary": "클렌, FDA가 ALS 치료제 'CNM-Au8' 신약허가신청 수락…우선심사 지정&nbsp;&nbsp;데이터투자",
-      "sources": [
-        {
-          "name": "데이터투자",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZOEF4MEFZbzZ0blJMTTNZX2NyQmEyWXJFbUVsakRMQU42NHlkOUZvRkNjV1I3dng0ZmpjbHlNZ3lHdGFVZC1RbVFUUzRjc3A5R3VNRU5seEM0UzFORFZjcHFQVzlPNTY5c0FZMDVkY3dWakk?oc=5"
-        }
-      ],
-      "query": "근위축성 측삭경화증"
+      "query": "요로상피암"
     },
     {
       "id": "064bd9943991",
@@ -805,85 +324,488 @@
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mTmI1SGotUEM3ak02U05sX0lHUlNqTm16U251NUM4LW9qLUIzejNReW1MWXR6ZjhRbmJNekg4bHNMU0kySjN0U3lZYjN5VnBsQVRnM292M0JNTXEtQ19ndFQxdE5JUXJ2NHAw?oc=5"
         }
       ],
-      "query": "근침윤성 방광암"
+      "query": "요로상피암"
     },
     {
-      "id": "d79a313ff0f7",
-      "title": "모더나 주가 끌어올린 항암백신…진짜 시험대는 '이것' - 뉴시스",
-      "published": "2026-12-22T02:16:28+00:00",
-      "summary": "모더나 주가 끌어올린 항암백신…진짜 시험대는 '이것'&nbsp;&nbsp;뉴시스",
+      "id": "fb5c410b0304",
+      "title": "[DH times/맞춤형 항암치료-의료AI]“환자마다 다른 암 백신을 설계한다”…머크·모더나, 방광암 임상연구 주목 - https://www.dhtimes.co.kr/",
+      "published": "2026-12-21T21:00:00+00:00",
+      "summary": "[DH times/맞춤형 항암치료-의료AI]“환자마다 다른 암 백신을 설계한다”…머크·모더나, 방광암 임상연구 주목&nbsp;&nbsp;https://www.dhtimes.co.kr/",
+      "sources": [
+        {
+          "name": "https://www.dhtimes.co.kr/",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fUHlRTXIzNmJ1Y2JDZ2lQTGxzdzBiN1M3M0ZaYV9NMmpKVHJfMXVrYV9hMjUtY1dnQjFqU19XdXBoZkh4LUowTjY5ZlZBWHdzVmVYN0d1Q3RxRUpBNkhRUXBSNmdWX1RWZFE?oc=5"
+        }
+      ],
+      "query": "요로상피암"
+    },
+    {
+      "id": "cf1d8995f7f4",
+      "title": "“우울하면 뇌도 늙을까?”… 우울증 환자 뇌 노화 속도 달라 - 하이닥",
+      "published": "2026-12-28T07:00:00+00:00",
+      "summary": "“우울하면 뇌도 늙을까?”… 우울증 환자 뇌 노화 속도 달라&nbsp;&nbsp;하이닥",
+      "sources": [
+        {
+          "name": "하이닥",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WbUEtbU1GMVJqSXBGcFZtM1cwbnRRMC1meTRpZDdINVNIME95UzBYREdISEloUXRTT3VPaDlOQ1JReDFuaFlLY2xjMHJ0dl9uM0luYUFpZ2txUElKRUh5RzVjRkt5b0FaWGc?oc=5"
+        }
+      ],
+      "query": "우울장애"
+    },
+    {
+      "id": "42c38ac173b6",
+      "title": "여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아 - 메디컬투데이",
+      "published": "2026-12-27T22:57:42+00:00",
+      "summary": "여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아&nbsp;&nbsp;메디컬투데이",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84bG1sLUFrb281cnFrYVlRS0pfR0Z5U1EwX2puWElsVFdtQTR5VkR6UHg1UXFoSXU2dFI3RXpsNEV5Y015MVBEZlZVeGxSdFlpb09mMlE0UnVVal8wdWVUQnpKV3YzLWR4SkRpVw?oc=5"
+        }
+      ],
+      "query": "우울장애"
+    },
+    {
+      "id": "c756a3a734a7",
+      "title": "우울증 환자의 뇌, 55세 되니 실제 나이보다 '이만큼 더' 늙었다 - 약사공론",
+      "published": "2026-12-27T20:48:00+00:00",
+      "summary": "우울증 환자의 뇌, 55세 되니 실제 나이보다 '이만큼 더' 늙었다&nbsp;&nbsp;약사공론",
+      "sources": [
+        {
+          "name": "약사공론",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5"
+        }
+      ],
+      "query": "우울장애"
+    },
+    {
+      "id": "28047953aa10",
+      "title": "스프라바토 급여기준 의견수렴 오늘 마감…내달 1일 시행 - 메디칼타임즈",
+      "published": "2026-12-27T16:07:41+00:00",
+      "summary": "스프라바토 급여기준 의견수렴 오늘 마감…내달 1일 시행&nbsp;&nbsp;메디칼타임즈",
+      "sources": [
+        {
+          "name": "메디칼타임즈",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZNWpEOGdkV3BFXzF3clI5U2pIRGloSHNFWWx2dTJGa1M1QUpLUlNqRWZweE5GbGVDLU55VDVfUjVMb2lHeGpUd2VZejlzb0NmRlo0eWVYR1A4QWZycjNhZnF3c3BkRDQ?oc=5"
+        }
+      ],
+      "query": "우울장애"
+    },
+    {
+      "id": "bcd9a58c69bb",
+      "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아 - 메디컬투데이",
+      "published": "2026-12-25T10:36:46+00:00",
+      "summary": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아&nbsp;&nbsp;메디컬투데이",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5"
+        }
+      ],
+      "query": "우울장애"
+    },
+    {
+      "id": "78267c973393",
+      "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계] - 동아일보",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설계]&nbsp;&nbsp;동아일보",
+      "sources": [
+        {
+          "name": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9id29DTzF5bkt2Y3Y0R0hNa3NvbkU5WndYSzVfeXg5ZjdKMXZWYVFsZDBZdlg2Q28xbGZrYVRHMDFDbmNCTTFUenpyZlMyVkVpMC1OakRtbXJRTzQwWkl0UjZmWDhGc0p1ZlVQUzUyNNIBZkFVX3lxTFBmV21FTmNjWE1NM3FSdGN3QXNldXZrVW45ZWJwbnExZGhLaGU1d3FOTTJBZGQ4cU0xVE13ZzRRM3B6Y29qelFTeHFiRXZVUy1XWm9PM05rWjUxdkM0TGVJaXUwazQtZw?oc=5"
+        }
+      ],
+      "query": "우울장애"
+    },
+    {
+      "id": "0965f0d86e83",
+      "title": "코오롱제약, 리솔과 우울증 전자약 국내 판촉 계약…병·의원 영업 맡는다 - 뉴스락",
+      "published": "2026-12-23T07:47:24+00:00",
+      "summary": "코오롱제약, 리솔과 우울증 전자약 국내 판촉 계약…병·의원 영업 맡는다&nbsp;&nbsp;뉴스락",
+      "sources": [
+        {
+          "name": "뉴스락",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TSGk2ZDZiTU5UT0ZOc2s2VXZpQUYwNnk5ME1WVEZVWG5oamlHa1d5Z2FJak1GU1VRamFlSFBBcXM1Rl82SzJNRkFEdldUQ1pMUklrMkE5SEtDbUc4a1ByaS1FTUpRQk5VYl9VVA?oc=5"
+        }
+      ],
+      "query": "우울장애"
+    },
+    {
+      "id": "def26ea31f61",
+      "title": "코오롱제약, 전자약 시장 진출…리솔과 우울증 치료기기 국내 판촉 계약 - 약업닷컴",
+      "published": "2026-12-23T02:05:00+00:00",
+      "summary": "코오롱제약, 전자약 시장 진출…리솔과 우울증 치료기기 국내 판촉 계약&nbsp;&nbsp;약업닷컴",
+      "sources": [
+        {
+          "name": "약업닷컴",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUXEyZnlMeDYySWJPNmhZMGJjTTQ2dHNlSmlLNWg2TXVSeEEzSVVSQUdiTW9DSVkyRmxFNS1fRWNFV29RVVQzeUFRbXZqbVBhaGpNTFFNY2I2NVZ1TXlNdGxuRjN2STh5R0k2Nmo2ZTlkMjN6NXZsVlhUUi1CaUVibDdtTXdZZlhMdEZWeVJBa0Viak9pSG1mU09R?oc=5"
+        }
+      ],
+      "query": "우울장애"
+    },
+    {
+      "id": "9340190174f2",
+      "title": "코오롱제약, '전자약' 시장 진출…\"국내 영업 담당\" - 뉴시스",
+      "published": "2026-12-23T00:44:52+00:00",
+      "summary": "코오롱제약, '전자약' 시장 진출…\"국내 영업 담당\"&nbsp;&nbsp;뉴시스",
       "sources": [
         {
           "name": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BRjlMMDVrazVrQm5DSkY2TmdxVkx6Znp0RE1BUll6TUVlSXBsNi1yOHJPSDFwaXpIVHZLc1hmeFdNaUlURXRwbXhCM0NySmVtOU5zcFVJREJUa2Z3bnVybdIBeEFVX3lxTE54bHktWC1DSHJoajV3U3Q0NGhaUjlaOXNUaHlYQldKQ2NEcnBEN0YtV2FCdkhwLU4wNVpUWlZsWmJwSEU5RXB1MUU2T2p6TmVVcnVLMFV5R3pFTzh1TzdqMGtQVnlyNUtGQmtfN2dkTFRhdGdBdlBleg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5veWlwX0UxaWtRUHFpQ3NWZHRIUS01LXoxNDdhTXlqY0xuTE9ETHh3M1p1Yzh4S1JiNmZsNW9PeVVXSnA2eVJKQ1BwRExicTNuNEQ5bmtyQ3dCb2h6ckJZbtIBeEFVX3lxTE1kNW1kUWMtRjlMU0pmM0hUSDlfZXZEMHV3d3U1akRVMnh3blh6X0d5MU43bUx5SUdKYkwyYUp0VzhyV3E0RE5hUXpDTk50cTRLS0VOWWdZZVd0S2RsRThFdnEybkFmY0JGZDh6bkFoX3k2U0pwOVI0Wg?oc=5"
         }
       ],
-      "query": "근침윤성 방광암"
+      "query": "우울장애"
     },
     {
-      "id": "b3cbfa0010cc",
-      "title": "백혈병 투병 11세 Cooper Rusaw, 1998년부터 시즌권 보유한 Broncos 팬 JoJo Nirschl에게서 티켓 선물 받아 - 懂球帝",
-      "published": "2026-12-26T18:03:00+00:00",
-      "summary": "백혈병 투병 11세 Cooper Rusaw, 1998년부터 시즌권 보유한 Broncos 팬 JoJo Nirschl에게서 티켓 선물 받아&nbsp;&nbsp;懂球帝",
+      "id": "9173bfb3ff13",
+      "title": "코오롱제약, 리솔 우울증 전자약 국내 판촉…디지털 헬스케어 진출 - 이투데이",
+      "published": "2026-12-23T00:39:00+00:00",
+      "summary": "코오롱제약, 리솔 우울증 전자약 국내 판촉…디지털 헬스케어 진출&nbsp;&nbsp;이투데이",
       "sources": [
         {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11Z1VOZ2VRVG5pU3lVWDBfdGhZalVtZUVYZG04cG9Qa0w5WmFwWUpXS0EtYzhCNkVsUFAyR2pLVkUxeEoxN3dlbWZSWDk1Rms?oc=5"
+          "name": "이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jNFBtdkxndmdXY05wUnFPRU9pMXJOSzZVSTQtTFZVMHVZa2xKYmtuRlBnMlY1Z1NDWlVPMHpZS3BvdWo4UHlLZ3hKeXRSWms1QWN3Qg?oc=5"
         }
       ],
-      "query": "급성 림프구성 백혈병"
+      "query": "우울장애"
     },
     {
-      "id": "0d6e857f3f71",
-      "title": "하우 호앙의 병세에 대한 근거 없는 추측, 댄 티 - Vietnam.vn",
-      "published": "2026-12-26T11:15:28+00:00",
-      "summary": "하우 호앙의 병세에 대한 근거 없는 추측, 댄 티&nbsp;&nbsp;Vietnam.vn",
+      "id": "ccf3e30a91f7",
+      "title": "처방받은 우울증 약, 먹고 운전하면 유죄 - 브런치",
+      "published": "2026-12-27T21:33:20+00:00",
+      "summary": "처방받은 우울증 약, 먹고 운전하면 유죄&nbsp;&nbsp;브런치",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnNyejdfc0ZVZXFsZjJPaGRibk1LSkFtN0NWTDIyaDJTR25seGhnUk5hX05xUk1OUGR4YjNjai1CeGZUMjliRjlHZFNtMHczUEtjYUxqUXpMY25OMHFfZmdYeW9XYjQ0eEI5V3F4eUVhVlZoVU5tMVJuLWQ2YVZ4bU5LbmQ?oc=5"
+          "name": "브런치",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvNkdEeHFPeHZYLXRtZUwyRFlscWpkbXpjNGxjMVo5WUVrdnFHdXpSMk1JMzZRajBzRFBOTzFIeklYSVRSazRCRTkyWTdwQjljenhV?oc=5"
         }
       ],
-      "query": "급성 림프구성 백혈병"
+      "query": "우울증"
     },
     {
-      "id": "5a3ac902b4ca",
-      "title": "[사랑이 피어나는 곳에] 백혈병으로 한쪽 다리 잃은 20대 딸 - cpbc News",
-      "published": "2026-12-22T00:33:00+00:00",
-      "summary": "[사랑이 피어나는 곳에] 백혈병으로 한쪽 다리 잃은 20대 딸&nbsp;&nbsp;cpbc News",
+      "id": "f7ee9f2941ec",
+      "title": "컴패스, 실로시빈 우울증 치료제 'COMP360' FDA 우선심사…내년 7월 결론 - 더파마뉴스",
+      "published": "2026-12-27T20:45:00+00:00",
+      "summary": "컴패스, 실로시빈 우울증 치료제 'COMP360' FDA 우선심사…내년 7월 결론&nbsp;&nbsp;더파마뉴스",
       "sources": [
         {
-          "name": "cpbc News",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16Q3U2d1pTRm14X3BfQ3FwZmp0Q19VUWZ5YXQ2RFp6cThfWWsxRlVHUk83SmVjVlNKRGRUckUyaVd2SDBEOElLOVFYQ3lTXzNB?oc=5"
+          "name": "더파마뉴스",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2tXazZzNGRwb2VkdmxPRzlWS2FFYXVWVno4V0dYZTFPVlRBcXBvejBmdjAzTW8xcTB3LTVNdmZUWnNaZnZDdG1sQ0lXOVUtNFh6NEVJWlExTUQ2Rmg1U3luVU5vZFJuMzNjYlhGZ2gtQkF3bkpTell1V1FyYzJ5UXRZSXd6dGJ4TmZUY05B?oc=5"
         }
       ],
-      "query": "급성 림프구성 백혈병"
+      "query": "우울증"
     },
     {
-      "id": "a585f3167b60",
-      "title": "쿠키뉴스 - 쿠키뉴스",
-      "published": "2026-12-21T03:15:38+00:00",
-      "summary": "쿠키뉴스&nbsp;&nbsp;쿠키뉴스",
+      "id": "edaaa54b568c",
+      "title": "\"밥 못 먹고 잠도 못 자고, 죽을 뻔했다\" 방출 선수의 충격 고백, 왜 사라졌나 했는데…우울증으로 27세에 은퇴 수순 - 조선일보",
+      "published": "2026-12-27T16:17:00+00:00",
+      "summary": "\"밥 못 먹고 잠도 못 자고, 죽을 뻔했다\" 방출 선수의 충격 고백, 왜 사라졌나 했는데…우울증으로 27세에 은퇴 수순&nbsp;&nbsp;조선일보",
       "sources": [
         {
-          "name": "쿠키뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUaVBtcGF5LXplV1RxRWwtbS1WWG01cjY3a1o2dGlROUxhRE5Jd29HdTJlaEdaVDZLRl9WTllzaUxwckplWlZSbXptMm5Gc19vTHUzQXFweFRUV3gzY0xmOFNGTGk?oc=5"
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXVBWGdtLW9XZlUyUmk0SFFKaHcxMEpsOHM3X1g3dG82ZTltTVFrRTFuNXRxd3FUelh3Nl9BOExNcW1VdTZDcmpyNFZkcExUY0FoZC1ueXhuWDdFTXNYSWdrUXVBbXZXdC1ndi1kNDVZbmRkM0wtX2MyNThMWUlQYy0tMkRyR1dPQmFr?oc=5"
         }
       ],
-      "query": "급성 림프구성 백혈병"
+      "query": "우울증"
     },
     {
-      "id": "6aa1e1a4823c",
-      "title": "큐로셀·앱클론·HLB…'K CAR-T', 내년 성장 분수령 - PRESS9",
-      "published": "2026-12-23T04:00:00+00:00",
-      "summary": "큐로셀·앱클론·HLB…'K CAR-T', 내년 성장 분수령&nbsp;&nbsp;PRESS9",
+      "id": "8cac9dbdcebe",
+      "title": "\"밥 못 먹고 잠도 못 자고, 죽을 뻔했다\" 방출 선수의 충격 고백, 왜 사라졌나 했는데…우울증으로 27세에 은퇴 수순 - OSEN",
+      "published": "2026-12-27T16:17:00+00:00",
+      "summary": "\"밥 못 먹고 잠도 못 자고, 죽을 뻔했다\" 방출 선수의 충격 고백, 왜 사라졌나 했는데…우울증으로 27세에 은퇴 수순&nbsp;&nbsp;OSEN",
       "sources": [
         {
-          "name": "PRESS9",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ?oc=5"
+          "name": "OSEN",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LRU9UaWVKdkEzUHRHN1BCZUJkdk5HbEVkQWFHZ3I2bGxXOTlRTWJsbGRRWnI0SlZLUE54ZlBuTHZGR3YxaVgxR0lxMHBzOE1ISXdB?oc=5"
         }
       ],
-      "query": "급성 림프모구성 백혈병"
+      "query": "우울증"
+    },
+    {
+      "id": "fc8f0d7b76e2",
+      "title": "\"밥 못 먹고 잠도 못 자고, 죽을 뻔했다\" 방출 선수의 충격 고백, 왜 사라졌나 했는데…우울증으로 27세에 은퇴 수순 - Chosunbiz",
+      "published": "2026-12-27T16:17:00+00:00",
+      "summary": "\"밥 못 먹고 잠도 못 자고, 죽을 뻔했다\" 방출 선수의 충격 고백, 왜 사라졌나 했는데…우울증으로 27세에 은퇴 수순&nbsp;&nbsp;Chosunbiz",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUG5WcXUwcmN2S0gyWnFCUHBDOFdxNkIwdEhvNXVwS0kzTFFoWUVOY0VuRlZJWmJ1Vlk0R1c5QWlUWjZkbHoxZkxnZzBpMTN6a1pmNWp3RWlfMk52TDVDS3c3T3F1QmQ4Z3dPRlNDMkV1LVJrcFZKXzJVb2t0Z1BWTEY2RHVMVW1pR0VKdHdhRi0yZnFrY1lvbWhOa1dFU2fSAZ8BQVVfeXFMUFBuVnF1MHJjdktIMlpxQlBwQzhXcTZCMHRIbzV1cEtJM0xRaFlFTmNFbkZWSVpidVZZNEdXOUFpVFo2ZGx6MWZMZ2cwaTEzemtaZjVqd0VpXzJOdkw1Q0t3N09xdUJkOGd3T0ZTQzJFdS1Sa3BWSl8yVW9rdGdQVkxGNkR1TFVtaUdFSnR3YUYtMmZxa2NZb21oTmtXRVNn?oc=5"
+        }
+      ],
+      "query": "우울증"
+    },
+    {
+      "id": "9af68131a68c",
+      "title": "치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목하세요 - 위키트리",
+      "published": "2026-12-27T01:00:00+00:00",
+      "summary": "치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목하세요&nbsp;&nbsp;위키트리",
+      "sources": [
+        {
+          "name": "위키트리",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16SmVmRm9LT0hZZnBobGpURUlheGthbzZxY3BZVlZSZDVQb19ESUs3eTc2RXlKd28xR3NjNEVGMjgyVnd4SGhfeXgxcUF4LXAwU19PeEhn?oc=5"
+        }
+      ],
+      "query": "우울증"
+    },
+    {
+      "id": "b90b8e7cb624",
+      "title": "\"그래도 아버지는 돌아오지 않는다\" 마라도나 사망 6년 만에 주치의 살인죄 인정→징역 10년...두 딸은 눈물 쏟았다 - 조선일보",
+      "published": "2026-12-23T07:59:00+00:00",
+      "summary": "\"그래도 아버지는 돌아오지 않는다\" 마라도나 사망 6년 만에 주치의 살인죄 인정→징역 10년...두 딸은 눈물 쏟았다&nbsp;&nbsp;조선일보",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTW9qS2FBbHpWV0V2UXI0dmo2X2tTa0hTcGFZTzN4TzBkTUdYOEpyaHdBNVlVMEZ2dHVpcFotWHdhUElVQ296OGlNYUpGR0lLQmRmc0tZRjhneWRZeXU1U09CLWljZldJX2piQ1RnSGtVRE1xVTU0WlVUSGhVbnRwWDJfVnNoS1lvZ2VN?oc=5"
+        }
+      ],
+      "query": "울혈성 심부전"
+    },
+    {
+      "id": "15eba5cf5939",
+      "title": "'충격' 마라도나 미필적 고의 살인 인정, 끝내 최대 10년형 선고... \"정의가 실현됐다\" - 스타뉴스",
+      "published": "2026-12-23T00:06:07+00:00",
+      "summary": "'충격' 마라도나 미필적 고의 살인 인정, 끝내 최대 10년형 선고... \"정의가 실현됐다\"&nbsp;&nbsp;스타뉴스",
+      "sources": [
+        {
+          "name": "스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBadENIaG1nb0o4Tl9vUkR2V3hFMUVNX1V5UTNkVHNKUjRkN2FmZHBaZTlsSkhxX1dFcFcxdHhSV2ZsSXpUMVZwa3VUN3BnYjhPR2s4R0tGVFBKdjd1N1JXWVViOE04MjdfTGhCZ0lFSVo0Z0pRS3c?oc=5"
+        }
+      ],
+      "query": "울혈성 심부전"
+    },
+    {
+      "id": "e819c20a0b8b",
+      "title": "마라도나 사망 의료진 유죄…징역 10년 - bnt뉴스",
+      "published": "2026-12-22T21:35:15+00:00",
+      "summary": "마라도나 사망 의료진 유죄…징역 10년&nbsp;&nbsp;bnt뉴스",
+      "sources": [
+        {
+          "name": "bnt뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UZXdpckJDaXVvaXIwWWpnWkl5TElVb0h3SHFPVU42Z3J0T1FtcHZLY05jdklhd3Z1ZHFrWUtRVDhZS3JMYUZoOHI5b2c2NmZDU0d4TUxZckJ5QkR4NWJ2czAtWHE?oc=5"
+        }
+      ],
+      "query": "울혈성 심부전"
+    },
+    {
+      "id": "592465e36dd3",
+      "title": "내가 겪은 일을 기록하는 것조차 이렇게 어려워야 하는가 - 브런치",
+      "published": "2026-12-21T18:10:24+00:00",
+      "summary": "내가 겪은 일을 기록하는 것조차 이렇게 어려워야 하는가&nbsp;&nbsp;브런치",
+      "sources": [
+        {
+          "name": "브런치",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zdlB2anUwckhHOVY2aVA3dENkOVIwXzJHS0tVTG1JOGdpQ0RnN2NlQnBTOGw5VWpyZGljTTk5aDE0aWY2cFZvcA?oc=5"
+        }
+      ],
+      "query": "울혈성 심부전"
+    },
+    {
+      "id": "e7cde89b4353",
+      "title": "원발성 경화성 담관염 치료제 EU서 승인 성큼 - 약업닷컴",
+      "published": "2026-12-24T06:45:59+00:00",
+      "summary": "원발성 경화성 담관염 치료제 EU서 승인 성큼&nbsp;&nbsp;약업닷컴",
+      "sources": [
+        {
+          "name": "약업닷컴",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQem0wMFVzVjBLVXY2WV95dGdqRzJacEZndVZtNmxEZURMQmtkcU1KSnZUaFVfVUU3ZF9mMTdHWnBNSzhmd2VCUVAxZUlVWW5WQnpxLUpEb014YmxQMzU1V3htRUJ2TVJSX21OekU0M24zUjU1LVB1ai1TeEh3aFBxdjNZdm9QRlp5TXEzdk9pd3ZyU1FwaUVnZUg3Nnc0U2VIR2dVZ1U1RXVMTV9reExNRGJ3MkpiZkR6RmJ1eEFLaHFoeHlNYnFUX043eHlhUTRidnVFenVPTUNOT2lFQk9nZQ?oc=5"
+        }
+      ],
+      "query": "원발성 경화성 담관염"
+    },
+    {
+      "id": "d91c50465f93",
+      "title": "'크리스마스의 기적' 이끈 유명 골키퍼 암 투병 끝에 54세로 영면 - 스포츠조선",
+      "published": "2026-12-24T02:24:00+00:00",
+      "summary": "'크리스마스의 기적' 이끈 유명 골키퍼 암 투병 끝에 54세로 영면&nbsp;&nbsp;스포츠조선",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLalkxNV9RcjZSbko4YWlCdTRBaTZISTItOWJRcnl5T2wxMkluR0ZVWmFieEFDWGF3TnYwNUNzMGViSXJ1OTN1ZGtMWTYxb0kzbEh0eFJ1MU1JZ0tkYk95VXBsOTI4cU1kZVpyRTN5MlYyaGNKc1FkYjhPUkJMQQ?oc=5"
+        }
+      ],
+      "query": "원발성 경화성 담관염"
+    },
+    {
+      "id": "4195c2157ba9",
+      "title": "\"건강검진서 발견된 용종, 작다고 그냥 지나치지 말아야\" - www.gukjenews.com",
+      "published": "2026-12-23T00:01:21+00:00",
+      "summary": "\"건강검진서 발견된 용종, 작다고 그냥 지나치지 말아야\"&nbsp;&nbsp;www.gukjenews.com",
+      "sources": [
+        {
+          "name": "www.gukjenews.com",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xMHpHRWtBRkFJdE41QlFjTjNSUFNUQmtwdFltQ1RhUnJWN2JENXNGZEtnYVlZVHhXUXpubVUxVW9fMW81RDB3S1l6bnAxcXIzUF9jNE1BY29xUkJqcjFIRjN6SUM3STg2c0pqZEdB?oc=5"
+        }
+      ],
+      "query": "원발성 경화성 담관염"
+    },
+    {
+      "id": "69d0f956b434",
+      "title": "[칼럼] 검진에서 발견된 작은 용종 미뤄도 될까 - 뉴스더보이스헬스케어",
+      "published": "2026-12-22T03:48:04+00:00",
+      "summary": "[칼럼] 검진에서 발견된 작은 용종 미뤄도 될까&nbsp;&nbsp;뉴스더보이스헬스케어",
+      "sources": [
+        {
+          "name": "뉴스더보이스헬스케어",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nZEZPQlltVmVkM0RlV1NEcTQzX3gyb2JZUnBRRnNPckxGWm9vNlptTklaaDhKRGI1M29wTGg1V0ozNm9NR19zNEp2X0ZzcmUwQXd6RVlTa1dLR2dmZWVNemd3OGREcVNPTUtSaGF4cw?oc=5"
+        }
+      ],
+      "query": "원발성 경화성 담관염"
+    },
+    {
+      "id": "122f3bda922b",
+      "title": "탈모약의 역사 - 브런치",
+      "published": "2026-12-27T00:17:42+00:00",
+      "summary": "탈모약의 역사&nbsp;&nbsp;브런치",
+      "sources": [
+        {
+          "name": "브런치",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "7a77e87bd34f",
+      "title": "스트레스, 영양불균형이 여성탈모의 원인? 예방은 ‘비비스칼’ - bnt뉴스",
+      "published": "2026-12-26T08:47:52+00:00",
+      "summary": "스트레스, 영양불균형이 여성탈모의 원인? 예방은 ‘비비스칼’&nbsp;&nbsp;bnt뉴스",
+      "sources": [
+        {
+          "name": "bnt뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxb2FsVExoT2EwWTRQeTZJaWtWOFVFdV9Ca1lUZ1o5WVQzaERMNDdBOUN6bkxmejFwU2xsNno0U3NGS3d1TjAzdFZrU1dWdV9HYnlxOXlCd3FsT29qU2JhNDZZcDE?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "01ace3fa9db7",
+      "title": "잠 못 드는 밤과 두근거림 뒤 생긴 빈자리, 원형탈모 자율신경 상태 살펴야 - 메디컬투데이",
+      "published": "2026-12-25T00:00:00+00:00",
+      "summary": "잠 못 드는 밤과 두근거림 뒤 생긴 빈자리, 원형탈모 자율신경 상태 살펴야&nbsp;&nbsp;메디컬투데이",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXJONnVPVUlHY3M4S01walFKTUlnbjZudjIxTU1kNFhnczh0LWgyR1ozT0lNTGFvUUk5TENFLXNKX002Z3ZsVEhlN3I4emMycHQyMENmanJRdERPcFNLSHd1UkdrM3hzTmNSSg?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "4d085e44fe74",
+      "title": "의협·병원장협의회·피부과의사회, 비급여 가격 기준 설정 법안 반대 - 메디포뉴스",
+      "published": "2026-12-24T14:41:24+00:00",
+      "summary": "의협·병원장협의회·피부과의사회, 비급여 가격 기준 설정 법안 반대&nbsp;&nbsp;메디포뉴스",
+      "sources": [
+        {
+          "name": "메디포뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9keTRxNUpYZmlERklNS19zTDdYZUFOVC1wclRxbUt5OXNicFFSLWF4cGVKTHQ2ZUJGb0NBZEJNb1IzSXFYdnZuNFFPS0JTc2tiWUZmZTI5QkwzdFZJd2MwMG5zN0k?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "6fcb52d60e69",
+      "title": "비급여 상한제·반환 의무화 충돌…“의료비 부담 완화 vs 치료 선택권·질 저하 우려” - 한국의약통신",
+      "published": "2026-12-24T05:15:28+00:00",
+      "summary": "비급여 상한제·반환 의무화 충돌…“의료비 부담 완화 vs 치료 선택권·질 저하 우려”&nbsp;&nbsp;한국의약통신",
+      "sources": [
+        {
+          "name": "한국의약통신",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qNHVIYkhyT1BRTS05cVR6VFBDSzA3MHIxdUxPdlE1WFVjYmE1ZnlqaUctRENLeUhwUzl5WUlHZUl1czlnSlNKZGJYdW9jZGNGMjB1eXVxdEVCdkdnSEhMODhKTUUtUTVkUHdN?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "c566e2476229",
+      "title": "비급여 가격 규제에 피부과의사회 반발... \"환자 치료 선택권 위축\" - 헬스이슈앤뉴스",
+      "published": "2026-12-24T05:07:53+00:00",
+      "summary": "비급여 가격 규제에 피부과의사회 반발... \"환자 치료 선택권 위축\"&nbsp;&nbsp;헬스이슈앤뉴스",
+      "sources": [
+        {
+          "name": "헬스이슈앤뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iWnZ4QVBqWnk3VDlpQmQ4d3JRZFJ2Z0hDN25YM0kwWlNrU0U3dnVZeHRDUzhqb2puS3dFYmNLcHA1M3R3ZDFVcjZZby1QWHN2c0NJTnpXbEJId3IxZTVkN0hvMjB6MlBr?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "2c4779a08f7f",
+      "title": "올루미언트, 다양한 부위 원형탈모 개선 - 의약뉴스",
+      "published": "2026-12-24T04:16:25+00:00",
+      "summary": "올루미언트, 다양한 부위 원형탈모 개선&nbsp;&nbsp;의약뉴스",
+      "sources": [
+        {
+          "name": "의약뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZmpYUXl5dG90c3R3anlVQWJMbWRzWDBJNkpQUFJnRkNtSGRUeTFsVGw0QUtnUWdCSkhOYTRveUFsd1FnZF9md3ZieDNkaklDbTdYM3djLW1YdkVhLXBFWDNXTS13bUdT?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "1dfd4b006ae8",
+      "title": "피부과의사회 “환자 선택권 침해하는 비급여 가격 통제법안 철회해야” - 팍스메디컬뉴스",
+      "published": "2026-12-24T03:54:32+00:00",
+      "summary": "피부과의사회 “환자 선택권 침해하는 비급여 가격 통제법안 철회해야”&nbsp;&nbsp;팍스메디컬뉴스",
+      "sources": [
+        {
+          "name": "팍스메디컬뉴스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96b21ldVlvZXZOWW1pa2cteXBpNlUySUtqa1hFRFY4SWFNeHJydzFIeFdDVkNjWFFNV2xFX3ROZmlZMVoxc0Vzc0E4aTRxNmFMeU5wUTVYZVB6VUo5Mm1LZjFEYUxPaUZHSkxLTlZ3aUM?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "a05890ebc5ac",
+      "title": "삼익제약의 재도약 전략…4대 성장동력에 미래 건다 - 메디파나뉴스",
+      "published": "2026-12-24T02:40:56+00:00",
+      "summary": "삼익제약의 재도약 전략…4대 성장동력에 미래 건다&nbsp;&nbsp;메디파나뉴스",
+      "sources": [
+        {
+          "name": "메디파나뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YckxoUXZxM2JESk1vU0tyWXdwbU9rTFNQZVpqRDJHbFBXRjhZejdBd202QVQtZGtZeFBoQjFWaXpqUTlqemE3cU1JdmVyR0UwZnVSTTJmTG9MUkZzZmtKS3doazZzeEZMXzd3?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "0c62a4fb078b",
+      "title": "넥타테라퓨틱스, 중증 원형탈모 치료제 3상 임상시험 시작 - Investing.com 한국어",
+      "published": "2026-12-22T13:13:00+00:00",
+      "summary": "넥타테라퓨틱스, 중증 원형탈모 치료제 3상 임상시험 시작&nbsp;&nbsp;Investing.com 한국어",
+      "sources": [
+        {
+          "name": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldkxaWGFNOC1WM0YyXzdodHRoQ0FXM1lMdFVLN3lGTmdvUFRJSW5ucHJHUzRzTVNZUmJ0TFZHcUJMNzY2WmpLbGJsQXJxbUpfQUR1ckVvcjBiSzdxQUxIUTVaQUc0N0cybTNfUGtHZVM?oc=5"
+        }
+      ],
+      "query": "원형탈모"
+    },
+    {
+      "id": "d64b8177ce4f",
+      "title": "서울두피관리 업소 이용 전, 미용업 면허와 해지 환급 기준 - 한국공공정책신문",
+      "published": "2026-12-24T01:06:59+00:00",
+      "summary": "서울두피관리 업소 이용 전, 미용업 면허와 해지 환급 기준&nbsp;&nbsp;한국공공정책신문",
+      "sources": [
+        {
+          "name": "한국공공정책신문",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VS1VBeGFWVTFDYkxwY2Z4a09FQzlPTFlXNE4zZFh3aVpVT1VPT2UySWlVZVM0X0lfaGFNYnpiWjM2MWM?oc=5"
+        }
+      ],
+      "query": "원형탈모증"
+    },
+    {
+      "id": "b1e7035f4993",
+      "title": "영화 '인생을 바꾼 콩트' 감상 | [후반부 스포일러 포함] 결말을 알고 있는데도 울었다. 하지만 울고 있는 와중에 개그에 웃어버린 116분｜けいいち|映画・オーディオ・ガジェット🎥💻🎧🍔 - note",
+      "published": "2026-12-21T10:00:00+00:00",
+      "summary": "영화 '인생을 바꾼 콩트' 감상 | [후반부 스포일러 포함] 결말을 알고 있는데도 울었다. 하지만 울고 있는 와중에 개그에 웃어버린 116분｜けいいち|映画・オーディオ・ガジェット🎥💻🎧🍔&nbsp;&nbsp;note",
+      "sources": [
+        {
+          "name": "note",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyRGNlVHNNcDlnZGlUVGlSTFdIUEFPS3JZUDU0bW5BWEJXLWZkemNZSXlWYTh1cmQyd0JHY2dkZHpiVjlKNHU3bnJoVDJydUR6R2x2UkZ1VVpLd1E?oc=5"
+        }
+      ],
+      "query": "원형탈모증"
     }
   ]
 }

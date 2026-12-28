@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Telbivudine 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/telbivudine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Telbivudine 관련 뉴스
@@ -135,9 +135,9 @@ last_modified_at: 2026-12-27
 
 ### [[송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 - ①](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
 
-2026-12-21 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span> <span class="news-indication-tag">만성 B형간염</span>
+2026-12-21 <span class="news-indication-tag">만성 B형간염</span>
 
-<span class="news-basis">연결 근거: “B형간염” → 기존 적응증; “만성 B형간염” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “만성 B형간염” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTFBja2V3QnBiTUxINldPYjdPeFhVa0hmSlNEUUViWTZhREZ0Q2pkdkIwMEFmaENvdUhUMm5lTEZnZC1mbkpXMmdUaWFXaHdwVmhzRVU0U25fUDZkN2EySGJqN3ZVeUd2S3lpWFhR?oc=5)
 
