@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Doxofylline 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [서울아산병원, 중증 심장질환 치료 성과 담은 아웃컴스북 첫 발간 | 보도자료 | 프레스센터 - 서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUjRDeWI0Vi1CQl9aOEYyNGVmZy1EVTVUcC1PMWhCVThManVKUk1GZWowa3RNVGVsLVBPVnJDOGR1Qk9NYlA1dENmbFVTRHkxLWNOOGRiUVd3TnI5aEdXSkp4aFpleWJtaGdlYzlyMWtiZ3doTnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">심장질환</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUjRDeWI0Vi1CQl9aOEYyNGVmZy1EVTVUcC1PMWhCVThManVKUk1GZWowa3RNVGVsLVBPVnJDOGR1Qk9NYlA1dENmbFVTRHkxLWNOOGRiUVd3TnI5aEdXSkp4aFpleWJtaGdlYzlyMWtiZ3doTnc?oc=5)
+
+---
 
 ### [“염증 폭발한다” 조금만 먹어도 몸에 부담인 ‘흔한 음식’](https://news.google.com/rss/articles/CBMif0FVX3lxTE56UFJFRmJHQnIwa1JrWjFCUVdqYkt1SnhBS3VESGpleFllN1lMQ3paNXBtaVVISDExejR3UUFJQkRXekU3bm81eXE4WTJPZWF2aG5hcHY3R05jMWtYYjQxaU8xZ3VDTW9wWmNGZ0ZRMW5DWWRONnJpRW9yemJFMzA?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vX1hseWM1cGVLcURVUXJlbGp0a1dvelIzS0tqaWZpQkozbHBDdDlzeFF6c0pjRFdpRGZLajlFQWJMSVloSmQ3S01RekozTkFtOEVwbWQ3WE1mRlBBX0cwV0RJRTU0dWRMSHpNWg?oc=5)
-
----
-
-### [경기도, 닭 전염성기관지염 바이러스 유전형 분석](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">기관지염</span>
-
-<span class="news-basis">연결 근거: “기관지염” → 기존 적응증</span>
-
-출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdURXVC1rMkhzWWM3dHNLSVdtT2ZTTlFneldNLVhtNnU2ME5aeUJlUlJub3dJX1loa1pTNHd2ajlvM1VINmxkZlA0UkpQRUNqUWJ2b3IwZVJHWjYybkhBX3p1Y1dWOXBQTnF3SzRn0gFwQVVfeXFMTjRXNTZZVDdlaUlqUG1tTm12UmxYM0RRRXRET1VzQkhyMGNIYkp6VGNmNjJfWmQyTVhIaXRQa0RiQVNzUklNVE1wMDk1NUVtS20xOV9Xek1IeHQ0VFlLOGI2MFAtd3FxYVNWLTFZN2lrRA?oc=5)
 
 ---
 

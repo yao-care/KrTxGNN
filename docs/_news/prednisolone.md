@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Prednisolone 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Prednisolone 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[닥터 김덕규의 건강과 재생의학] 구강 염증과 아토피 피부염, 면역이라는 하나의 연결고리](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [청년일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
+
+---
 
 ### [잠 못 드는 밤과 두근거림 뒤 생긴 빈자리, 원형탈모 자율신경 상태 살펴야](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXJONnVPVUlHY3M4S01walFKTUlnbjZudjIxTU1kNFhnczh0LWgyR1ozT0lNTGFvUUk5TENFLXNKX002Z3ZsVEhlN3I4emMycHQyMENmanJRdERPcFNLSHd1UkdrM3hzTmNSSg?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
 출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2MEpXVDhWT1c2UEF5OU5xUlIyb21MNkdsUURWTk5xdG5kNXJYbkZUZ1dtUUI4dEl6SnNPd3V4NnRiLXc2VjZFZFVFR01iN2U4Yjl0MlMyMEdDd0oyejhQYkpvM1pncWNHSWlEdTAzdmtMSkXSAXZBVV95cUxPaHFJZEFBSTFTczVGZC1YZmVXZlZ6bk0wVGk2bWt5ZWhZUDAtUmlKbEdsV0gyZ2NfR1Q3bjZDTmlpMVc3eXJoLWF2eGRUb0FlNEQxX1J1cTVpOW5ORVlsbDNXUFNXUmE0a0JfM1lFSFpKODVMd1hn?oc=5)
-
----
-
-### [중증 원형탈모증 치료 새 강자 ‘린버크’…기존 JAK 억제제와 차별화된 빠른 발모 효과 주목](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GTUk5MG50bGFvSmpLazRWT2M3UGpZajVGQ2I5eVZlM1psRDZXcTBSTUVYSkZPLU9MRnNTVDhnRWNrUjZyU2N5Qko2aDRwRkJjUUl5eWpVa2ZfYzdZU2RUeHdxZldfcTI2UGtNdEVyTkdOektiNEE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">원형탈모증</span>
-
-<span class="news-basis">연결 근거: “원형탈모증” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L2)</span>
-
-출처: [헬스오](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GTUk5MG50bGFvSmpLazRWT2M3UGpZajVGQ2I5eVZlM1psRDZXcTBSTUVYSkZPLU9MRnNTVDhnRWNrUjZyU2N5Qko2aDRwRkJjUUl5eWpVa2ZfYzdZU2RUeHdxZldfcTI2UGtNdEVyTkdOektiNEE?oc=5)
 
 ---
 

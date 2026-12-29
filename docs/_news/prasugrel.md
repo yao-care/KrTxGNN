@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Prasugrel 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Prasugrel 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Prasugrel 관련 뉴스는 무엇인가요?">
-<strong>Prasugrel</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Prasugrel</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (50건)
+
+### [의정부을지대병원 조수현 교수 편두통으로 한 달에 이틀이라도 일 못 할 정도라면…예방치료 고려 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
+
+---
+
+### [편두통인 줄 알았는데, ‘뇌척수액’ 새는 중이었다… 무슨 일?](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQWxuUmlIaWpVSUNqNm9RRVJaSWRQYTVDenFEY2dZUDg4QTNicXRHQ1NrVzdjNUl3aUVEVmtNUlZBeTg0WjdtVE9PcnZWb0R1N2VTOVBROUhZMmN4WlJhYlpCWWtTZDBBOTc4N2dXUTZhTUF6TnIzdURFZlA3VkE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQWxuUmlIaWpVSUNqNm9RRVJaSWRQYTVDenFEY2dZUDg4QTNicXRHQ1NrVzdjNUl3aUVEVmtNUlZBeTg0WjdtVE9PcnZWb0R1N2VTOVBROUhZMmN4WlJhYlpCWWtTZDBBOTc4N2dXUTZhTUF6TnIzdURFZlA3VkE?oc=5)
+
+---
 
 ### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 
@@ -53,6 +73,36 @@ last_modified_at: 2026-12-28
 
 ---
 
+### ['혼전임신' 허경환, 결혼 발표 직전 편두통…유재석 조언 "미안해하지 마"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meXl5ZFdVZUxTeWFaMWZOejZFb2xkcV9XX2dzeUI5UFR3WDFacFhreDBTOTY0VFEwdURvM2J6cFlOYURNNmVlWWF2eTNBX2VaZUZGNWFkOVY0czQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [텐아시아](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meXl5ZFdVZUxTeWFaMWZOejZFb2xkcV9XX2dzeUI5UFR3WDFacFhreDBTOTY0VFEwdURvM2J6cFlOYURNNmVlWWF2eTNBX2VaZUZGNWFkOVY0czQ?oc=5)
+
+---
+
+### [주름개선제 ‘디스포트’ 편두통 예방요법제 장착?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlvTFlNbDM0OU1DR1I0T05Ra3JleFBSSE9PRTRFa1ZjZU9LdmJ5eV9QZFd2dmlwZk1GbHNRS3JhU2tTSTZUdUgyX0N2WWdOckNJYUhJblFBMWdiUlAzYlEzZF83QnJtSjBra2x4ZU1aV0tqNzEycXV5TTVEdTduNDJ6Y0NfV3ByWjR6U0wxdTQ4QkE3T1JwZmhB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlvTFlNbDM0OU1DR1I0T05Ra3JleFBSSE9PRTRFa1ZjZU9LdmJ5eV9QZFd2dmlwZk1GbHNRS3JhU2tTSTZUdUgyX0N2WWdOckNJYUhJblFBMWdiUlAzYlEzZF83QnJtSjBra2x4ZU1aV0tqNzEycXV5TTVEdTduNDJ6Y0NfV3ByWjR6U0wxdTQ4QkE3T1JwZmhB?oc=5)
+
+---
+
+### ["단것이 유난히 당기는 날엔 일찍 쉬어보세요" 편두통이 이미 시작됐을 수 있습니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZE9NODhNelhQeWZQUUI4QnEzN2dncXJtYjVXZjNoMnFVX2RTUkNuTWNKV3I5WEhteDZrT3NvNWN0TWZNN0Y4THpHTlJaODNDdngyeUFaZ0hGWVhYT1p3RThwOWJMUm850gFsQVVfeXFMTVF3XzdYc2NsbnctUHZMd1pIVktjWlFNekhaTFliMVhlejVyU0RneHluZy1SenNyYlBocUdqaW5qeWxxUkR4ZER6Qmt2clBvbGpBRzdCUmtuUThGWEhrYjhWVWQ3aTZfUHBrM2hz?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZE9NODhNelhQeWZQUUI4QnEzN2dncXJtYjVXZjNoMnFVX2RTUkNuTWNKV3I5WEhteDZrT3NvNWN0TWZNN0Y4THpHTlJaODNDdngyeUFaZ0hGWVhYT1p3RThwOWJMUm850gFsQVVfeXFMTVF3XzdYc2NsbnctUHZMd1pIVktjWlFNekhaTFliMVhlejVyU0RneHluZy1SenNyYlBocUdqaW5qeWxxUkR4ZER6Qmt2clBvbGpBRzdCUmtuUThGWEhrYjhWVWQ3aTZfUHBrM2hz?oc=5)
+
+---
+
 ### [류마티스관절염 산정특례, '전문의 진단 의무화'로 치료 전문성 높여야 : 병원·제약](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
 
 2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
@@ -60,6 +110,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRU04RG9QUEltbkMtY0sxRkEydG9weTl2V2FSckUxbm1rZWhaZXdteF96cTgzNENDdHI0NEllQUU0RVprMmxuRTBRTzUta1Fzbjd3Ug?oc=5)
+
+---
+
+### [전조증상 있는 편두통…피임약 선택도 신중해야](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FcHc1amNrVEhVWnVsci11SzlETEZrWm5sSHFhUEVma0lQUUwyaXgxQ3o4eURTUk1oTWQ3TmpIZHhBeTN1LUVBdzVOUElwRWpLbkJoWHFxdHdhTFpzMDFPSWc4b2M3MU1GTXJR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FcHc1amNrVEhVWnVsci11SzlETEZrWm5sSHFhUEVma0lQUUwyaXgxQ3o4eURTUk1oTWQ3TmpIZHhBeTN1LUVBdzVOUElwRWpLbkJoWHFxdHdhTFpzMDFPSWc4b2M3MU1GTXJR?oc=5)
 
 ---
 
@@ -103,6 +163,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [‘바이엡티’, 국내 최초 주입형 CGRP 편두통 예방 치료제 식약처 허가](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFlYMkowVllFUmJscVhQS1FpR2xJQmxFdmRhTVZkaWxkUmJVcmxJSXRscTFTdnlmM1VGNWYwd1pEYVJ1ZkNud0lCWER2NG9jYUkxaTdubnl6cGVmTnRBTHg1UXJyTlAySkVpQzc1a09pd3B3TmlIZ3IxS1dnRjJZSXlZOW9vcE0xcVBVZkg3NHFsMllyaVlaRU9NbDZwOGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFlYMkowVllFUmJscVhQS1FpR2xJQmxFdmRhTVZkaWxkUmJVcmxJSXRscTFTdnlmM1VGNWYwd1pEYVJ1ZkNud0lCWER2NG9jYUkxaTdubnl6cGVmTnRBTHg1UXJyTlAySkVpQzc1a09pd3B3TmlIZ3IxS1dnRjJZSXlZOW9vcE0xcVBVZkg3NHFsMllyaVlaRU9NbDZwOGc?oc=5)
+
+---
+
 ### [배상철 교수, 류마티스관절염 건강강좌](https://news.google.com/rss/articles/CBMixAFBVV95cUxNLVZNSnNwbjZMcHJQSG5VZ18zSGxyWHlxSXVlcDhJdnRFOTVMampCalZvc21mMlN2eS1wRVg5MHpEM1FHOUhCUWhkVlE1OWlzaVAwN3luSkJNWU1QTUJlRmhwOVFfMjh3RHVwZ0JrXzlNUFg4M1pvbXJvV3JVakdBQzI5YWF4bnBzV0xHcXJ2TTVjcy10TWV0bHBza1ZPRW54R2swM3JIRFdZcUdNZHVaODlwQnJISnpOeE5Xbjl6OG9iZV9Q?oc=5)
 
 2026-12-24 <span class="news-indication-tag">류마티스관절염</span>
@@ -130,6 +200,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUmstcmp3ZzFoZVpINzJ5clhtTy1ZNmhCMXMxRlVwc3JQMnAyemtyWXRFUWRBU194bjMyUDQ1T0Yxc1l6NmdZV2pMdklzakpYUS01elF4emNTYVJXTms5Q1UwMGFSaWxGdThR0gFvQVVfeXFMTmI2cjBfemYzYno2WnhOcmpXUG13cFRSX09VSVIzMkRHNVNvMkYwNVc3UDVORlVXVDZpVnA1aS1na3k5MEVFSU9NUWNQNGtkVDg1N3VCbWRsV0dCXzFXYkNxQkpiZWJFY1hnN0FxUlUw?oc=5)
+
+---
+
+### [매일 먹거나 석 달에 한 번 맞거나…편두통 맞춤 치료 시대 열린다](https://news.google.com/rss/articles/CBMickFVX3lxTE1aZTBhNVg1akpwZ3F4bW1WLTlYQ1hObnFQcTAxMmxXQkt0X1FZMFVIdWRGQm9pNDBIa1FhNm1TSDE3QWkycmM3QVBPd2V6dXlJV2FWajFncW5nclY2MlpJR2dwREZjb2pCZTYySkE3T25xdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE1aZTBhNVg1akpwZ3F4bW1WLTlYQ1hObnFQcTAxMmxXQkt0X1FZMFVIdWRGQm9pNDBIa1FhNm1TSDE3QWkycmM3QVBPd2V6dXlJV2FWajFncW5nclY2MlpJR2dwREZjb2pCZTYySkE3T25xdw?oc=5)
 
 ---
 
@@ -460,26 +540,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “한센병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
 
 출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40NDlsMXdYVmFLM0hsNDYyRWFyazNHUllWVVVTcTJIdkZSa25nWjVRbEdGNmdCZXdZWkt5U1plU0MyUnVFU1BEOXpnREpQVTZMSlHSAVNBVV95cUxPUWZyR3B4RUdCLUVNRV9SWFdDRnN5MElvcUhEMTh4RHZxX19CTkI5UUFVREg5ZlpRLVUzQzZZNGFoZkdyZjVwNll6bU1Ia1VFMTM3cw?oc=5)
-
----
-
-### [올해 한센병 신규 환자 6명…8년만에 최다](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZU90M1pEdkV0ZVEzbmY2TzljSXEzU1NTQXZsNWdYeVlMN2wySlZDc3FoSWJOaE9iTnZQcWZ6clFqY2t3NkU2UVg2cy1pSjVPeVozNzZORnBlVk3SAWBBVV95cUxNWUk2SEhlTGpxcUlyaFg1SkZZXzQxOG1fNW9zREJLUDRnZmFlRHpReld3aURLWnJQVTRSbHNPNGpheGhGbVNVTXhlZjVIcG5NMFozRzlnQzIxMDZWV1Jld3M?oc=5)
-
-2026-11-30 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZU90M1pEdkV0ZVEzbmY2TzljSXEzU1NTQXZsNWdYeVlMN2wySlZDc3FoSWJOaE9iTnZQcWZ6clFqY2t3NkU2UVg2cy1pSjVPeVozNzZORnBlVk3SAWBBVV95cUxNWUk2SEhlTGpxcUlyaFg1SkZZXzQxOG1fNW9zREJLUDRnZmFlRHpReld3aURLWnJQVTRSbHNPNGpheGhGbVNVTXhlZjVIcG5NMFozRzlnQzIxMDZWV1Jld3M?oc=5)
-
----
-
-### [올해 한센병 환자 6명 발생…"지속 감시, 조기 발견 중요"](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFTlg4bVQxdVRNOUtBcVBzM3ViMW5hX1BiMHcyVWhlQmtqRGJ4LVZEQVZFU2tpWVlYZWF6LUNpMF9fUzNtUEhQSjZPRTZTdnRVbEJxcXlTNU9JZTNBbkJyWtIBeEFVX3lxTE91SWNkYjNxUHBTbmMxZk5ud0hhOTNVbHBUUVF6V2Mxc0FxcE5pUWtKWFk4cWgtMlNHTTJJZFo5Q1pjVVM1NE4zb1V3bWl3MzduVDcwMGxMSjNwN2dCaTltSmM3dzBKeW54N0R1NEJ2Y3gtbTNFaEZOLQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
-
-출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFTlg4bVQxdVRNOUtBcVBzM3ViMW5hX1BiMHcyVWhlQmtqRGJ4LVZEQVZFU2tpWVlYZWF6LUNpMF9fUzNtUEhQSjZPRTZTdnRVbEJxcXlTNU9JZTNBbkJyWtIBeEFVX3lxTE91SWNkYjNxUHBTbmMxZk5ud0hhOTNVbHBUUVF6V2Mxc0FxcE5pUWtKWFk4cWgtMlNHTTJJZFo5Q1pjVVM1NE4zb1V3bWl3MzduVDcwMGxMSjNwN2dCaTltSmM3dzBKeW54N0R1NEJ2Y3gtbTNFaEZOLQ?oc=5)
 
 ---
 

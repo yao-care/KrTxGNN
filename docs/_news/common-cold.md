@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 13개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [손 부위 피부 장벽기능 이용기술 감기 발생 ↓](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUtJV2p6TmhYcXlWdm04RUZGLUFtbFduSWNYM3lZcEYxNFluLVVaN3d2SExmTmFwTHRtTXN5dlJoMklDRDFGSkNzQ2dMQVhQUnlEQ0VWZkRjZXlUYUhyaV9HRHE5VlNpaFUyUTFJUHVUa0s0NlVDTVF0N3J5OXZqdmpBcUNwZm1hVjN6LUxyTQ?oc=5)
+
+2026-12-28
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUtJV2p6TmhYcXlWdm04RUZGLUFtbFduSWNYM3lZcEYxNFluLVVaN3d2SExmTmFwTHRtTXN5dlJoMklDRDFGSkNzQ2dMQVhQUnlEQ0VWZkRjZXlUYUhyaV9HRHE5VlNpaFUyUTFJUHVUa0s0NlVDTVF0N3J5OXZqdmpBcUNwZm1hVjN6LUxyTQ?oc=5)
+
+---
 
 ### [[건강 돋보기] 감기와 비슷한 RSV…어린 자녀 호흡 곤란·수유량 변화 살펴야](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5)
 
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-27
 2026-12-06
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5)
-
----
-
-### [CA주 독감 의심 환자 급증…감기·코로나19까지 동시 확산](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1scEVOQVA3TGhIZWxzMlFETGFUSjR2LTFhX21tbzJVcjE0T04xaUloUnVRbFE4V0d1Sldna1FsSlAyZW1pOWxCc0NidmVVaHppVmdTaWdQQWloakNNY3Zjb2FIWUE?oc=5)
-
-2026-12-05
-
-출처: [라디오코리아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1scEVOQVA3TGhIZWxzMlFETGFUSjR2LTFhX21tbzJVcjE0T04xaUloUnVRbFE4V0d1Sldna1FsSlAyZW1pOWxCc0NidmVVaHppVmdTaWdQQWloakNNY3Zjb2FIWUE?oc=5)
 
 ---
 

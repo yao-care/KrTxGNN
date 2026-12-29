@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "우울증 (depression) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -44,6 +44,22 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“부모의 심한 우울증, 자녀 치매 위험 높인다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE9scm42aEM0LXM3OGNXMnduUUhnWXdsd0RLNFRfZEJqUHpvbUJkbHd1Qk9DZWNycUh3SkFjb1JONjJGNURhWG5FSDhRcHVRYmV4STEyNmRvSGU5NTNOeUg0Q3NJTm1YWTN6Q25FMS1DVDhBcmhuNXM4VXJrazY2LTg?oc=5)
+
+2026-12-29
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9scm42aEM0LXM3OGNXMnduUUhnWXdsd0RLNFRfZEJqUHpvbUJkbHd1Qk9DZWNycUh3SkFjb1JONjJGNURhWG5FSDhRcHVRYmV4STEyNmRvSGU5NTNOeUg0Q3NJTm1YWTN6Q25FMS1DVDhBcmhuNXM4VXJrazY2LTg?oc=5)
+
+---
+
+### [“우울증 환자 뇌 들여다봤더니”… 단백질 짝짓는 방식 달랐다](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xZW1ZSjZQMXFja0xWMUhkRDFTWDF2aGlJWS1reDd4QmhvQUtGYzEwclFqVE5fbGFCZ1E4MmMtU0k0ME1halVHMVFlcl9NbmhDMk54b3FKdGMxa3Y0Zl9ueEVLc2FseS0zVUE?oc=5)
+
+2026-12-28
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xZW1ZSjZQMXFja0xWMUhkRDFTWDF2aGlJWS1reDd4QmhvQUtGYzEwclFqVE5fbGFCZ1E4MmMtU0k0ME1halVHMVFlcl9NbmhDMk54b3FKdGMxa3Y0Zl9ueEVLc2FseS0zVUE?oc=5)
+
+---
 
 ### [부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSkE3TWg2cXlpTl9aSkgtMlNGR1UyVGdUUHMtLVFGUmVyRHF5OEVuN0hRZ0RTYnNEQW1EdjVlZ2VpaEo1VmtvQ0JPNjYtN3NPcVBPR2tHNHN5Y0JEdFJHYnVvZEExOFR6RXc?oc=5)
 
@@ -426,22 +442,6 @@ last_modified_at: 2026-12-28
 2026-12-17
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
-
----
-
-### [“반년치 월급 잃으면 우울증 시작”…전문의가 조언한 최고 우량주[한탕에 빠진 나라]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xb193YVlQSXR6dnhOaFh4Z0pDV3c4UC1TeWJEOEJiSTl0ek5mSUo0YlAxWDQ4ZEtzd3JCVWQxdWxzeS14NDhSN1NUZHZIOEV3Xzl5cnV3?oc=5)
-
-2026-12-17
-
-출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xb193YVlQSXR6dnhOaFh4Z0pDV3c4UC1TeWJEOEJiSTl0ek5mSUo0YlAxWDQ4ZEtzd3JCVWQxdWxzeS14NDhSN1NUZHZIOEV3Xzl5cnV3?oc=5)
-
----
-
-### [H.C. Wainwright, Xenon Pharmaceuticals 우울증 3상 호조에 매수 의견 유지 - Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
-
-2026-12-17
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQmVwUmluNXk4aHVwcXRlV0FiVGhqMDRkbmdMT3M0WjJKazBjVFZkblNHS0QyNEdHemQ3RXdRbEhNM2tDUS0tNkQ5ZDdlQ3RGaUxZWkE2T29VWHlhc1pWUGtJMWdfNGhJdGVLWkR6b2RicFlm?oc=5)
 
 ---
 

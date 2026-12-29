@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tenoxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Tenoxicam 관련 뉴스
@@ -41,6 +41,46 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [연세사랑병원, 중증 퇴행성관절염 비수술 치료 ‘냉각 고주파 열치료술’ 시행](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">퇴행성관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
+
+출처: [퍼블릭뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5) · [파이낸셜투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE0ybDJHeE9sUkpsQldDMGFMUnVTbnAwZnUzaF8tVDhXSG9ncVY0TFFTM1JFUTA5RGNZb3hEdV8ySlRlbHZoN2VIRTRrZl9Wb0M5Nkh4UmpRSms2LV82TDhWVVg5cXRWdnQybmfSAW5BVV95cUxPbWRGaWxEMGxYLS1FdTVJRU9IU1lCRm03SUl4X2dYaXl0VFNsc1J0RUgxRWdHb1hEUlBURDZxMnNYR21jMndwQnM4NmhQOFNmcjdaUjRSbTJreld0bXFPVFBUeGxIbG01SDRmN3NjUQ?oc=5)
+
+---
+
+### [연세사랑병원 “퇴행성관절염 ‘냉각 고주파 열치료술’ 본격 시행”](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TLTdiaWtld1lkQy1rb004MFNEUTczTU5oQVljeWNnQzZFR3VHZzhJSFI3TnA0WWNENEhUZ1Z0TnNRbE1xUnI1TlBQd2VwcDJVVmxZWDVKbnhYbnM?oc=5)
+
+2026-12-28 <span class="news-indication-tag">퇴행성관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
+
+출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TLTdiaWtld1lkQy1rb004MFNEUTczTU5oQVljeWNnQzZFR3VHZzhJSFI3TnA0WWNENEhUZ1Z0TnNRbE1xUnI1TlBQd2VwcDJVVmxZWDVKbnhYbnM?oc=5)
+
+---
+
+### [연세사랑병원, 중증 무릎관절염에 냉각 고주파 열 치료술 도입](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wVmR3eDJ5TmF5N1RHWDBGOUVZekxGd1J5bUlYMV8yUGNmUFhiN05qSmgxTjd4QnM2amxNX0ZSbC11NTByS3FicHQwNmlVdEJ2YmRoV0dvRkM3RnZWNzBWRWJyUGFhSzB1MUE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [천지일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wVmR3eDJ5TmF5N1RHWDBGOUVZekxGd1J5bUlYMV8yUGNmUFhiN05qSmgxTjd4QnM2amxNX0ZSbC11NTByS3FicHQwNmlVdEJ2YmRoV0dvRkM3RnZWNzBWRWJyUGFhSzB1MUE?oc=5) · [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fYmU0dE8tQTJWczBmRV9oaXFYR1dGNGJQZE5DZjluOGZxWWVWdmMzRjQ5aTBaNmhYa1d0TFRYbERtQ3RXT004ZkJNNGxWQUc1Y0FTbUdRWGJZdnl0bUExbHBVQUs?oc=5)
+
+---
+
+### [＂인공관절 수술 부담 던다＂…연세사랑병원, 중증 무릎관절염 신의료기술 도입](https://news.google.com/rss/articles/CBMickFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpd9IBckFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpd9IBckFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpdw?oc=5)
+
+---
 
 ### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
-
----
-
-### [탈모 치료, 얼마나 받아야 효과가 나타날까?｜남성탈모·원형탈모 실제 사례](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">탈모</span> <span class="news-indication-tag">원형탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
-
----
-
-### [‘54세’ 이윤석, 충격 탈모 상태…“가발 벗으니 어머니 우셨다”](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [매일경제](https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N1E4bjQ1V19qbVZYZzBqOUhnZVNoQ2t5MWRheE84ZXJNLU1WTkczU0REV3BBd1RENUZ4cFdtVmJ3TWt2MW1FOTg1cVR0OWZ3WjJ0bk81ekdrSEVpLWl5QnBBVUFudw?oc=5)
-
----
-
-### [6개월간 빠지던 원형 탈모, ‘이 음식’ 끊었더니 1년 만에 풍성해져](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zRHZ5RVJLY21aazlDSzRscThMV0prTXBqMjlSLWtYYUFhY3NZLW43WHZkQTNWcHFUOTVPOFNXWlRuUQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zRHZ5RVJLY21aazlDSzRscThMV0prTXBqMjlSLWtYYUFhY3NZLW43WHZkQTNWcHFUOTVPOFNXWlRuUQ?oc=5)
-
----
-
-### [[BIO톡]샤페론, 탈모 완화 샴푸 ‘보엘브 가르디앙’ 출시 外 라메디텍·셀트릭스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rRFdQZ2RZTE5JNUxqRW8zaXZXUFk5eTBJTDdsOUVlNktDc254NGZxVTBJX1NPdU8xOC1BZHlNemJpOW1RY1A1QjBwNjVyek9fZ2MwMmVwMG9XZmhkYU9jT0VoajlSR21EdEs2btIBcEFVX3lxTE4tNkRGdDRmWjRWM0ctckx0ejJueTBsdFZQS1NjUjEtcmlERVZjdzlNVGZORjZpT2RJcWV3V2F0UWJ2VlpGNnBzeWRZMHF0czdVYk1ydU9ZXzF4TTZ1dlNqaVRUb3M4WnNGT3dBQmdQNHo?oc=5)
-
-2026-12-12 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [글로벌경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rRFdQZ2RZTE5JNUxqRW8zaXZXUFk5eTBJTDdsOUVlNktDc254NGZxVTBJX1NPdU8xOC1BZHlNemJpOW1RY1A1QjBwNjVyek9fZ2MwMmVwMG9XZmhkYU9jT0VoajlSR21EdEs2btIBcEFVX3lxTE4tNkRGdDRmWjRWM0ctckx0ejJueTBsdFZQS1NjUjEtcmlERVZjdzlNVGZORjZpT2RJcWV3V2F0UWJ2VlpGNnBzeWRZMHF0czdVYk1ydU9ZXzF4TTZ1dlNqaVRUb3M4WnNGT3dBQmdQNHo?oc=5)
 
 ---
 

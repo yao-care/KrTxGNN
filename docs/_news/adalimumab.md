@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Adalimumab 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/adalimumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Adalimumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Adalimumab 관련 뉴스는 무엇인가요?">
-<strong>Adalimumab</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Adalimumab</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/adalimumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (49건)
+## 관련 뉴스 (50건)
+
+### [연세사랑병원, 중증 퇴행성관절염 비수술 치료 ‘냉각 고주파 열치료술’ 시행](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">퇴행성관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
+
+출처: [퍼블릭뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5) · [파이낸셜투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE0ybDJHeE9sUkpsQldDMGFMUnVTbnAwZnUzaF8tVDhXSG9ncVY0TFFTM1JFUTA5RGNZb3hEdV8ySlRlbHZoN2VIRTRrZl9Wb0M5Nkh4UmpRSms2LV82TDhWVVg5cXRWdnQybmfSAW5BVV95cUxPbWRGaWxEMGxYLS1FdTVJRU9IU1lCRm03SUl4X2dYaXl0VFNsc1J0RUgxRWdHb1hEUlBURDZxMnNYR21jMndwQnM4NmhQOFNmcjdaUjRSbTJreld0bXFPVFBUeGxIbG01SDRmN3NjUQ?oc=5)
+
+---
+
+### [연세사랑병원 “퇴행성관절염 ‘냉각 고주파 열치료술’ 본격 시행”](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TLTdiaWtld1lkQy1rb004MFNEUTczTU5oQVljeWNnQzZFR3VHZzhJSFI3TnA0WWNENEhUZ1Z0TnNRbE1xUnI1TlBQd2VwcDJVVmxZWDVKbnhYbnM?oc=5)
+
+2026-12-28 <span class="news-indication-tag">퇴행성관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
+
+출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TLTdiaWtld1lkQy1rb004MFNEUTczTU5oQVljeWNnQzZFR3VHZzhJSFI3TnA0WWNENEhUZ1Z0TnNRbE1xUnI1TlBQd2VwcDJVVmxZWDVKbnhYbnM?oc=5)
+
+---
+
+### [연세사랑병원, 중증 무릎관절염에 냉각 고주파 열 치료술 도입](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wVmR3eDJ5TmF5N1RHWDBGOUVZekxGd1J5bUlYMV8yUGNmUFhiN05qSmgxTjd4QnM2amxNX0ZSbC11NTByS3FicHQwNmlVdEJ2YmRoV0dvRkM3RnZWNzBWRWJyUGFhSzB1MUE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [천지일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wVmR3eDJ5TmF5N1RHWDBGOUVZekxGd1J5bUlYMV8yUGNmUFhiN05qSmgxTjd4QnM2amxNX0ZSbC11NTByS3FicHQwNmlVdEJ2YmRoV0dvRkM3RnZWNzBWRWJyUGFhSzB1MUE?oc=5) · [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fYmU0dE8tQTJWczBmRV9oaXFYR1dGNGJQZE5DZjluOGZxWWVWdmMzRjQ5aTBaNmhYa1d0TFRYbERtQ3RXT004ZkJNNGxWQUc1Y0FTbUdRWGJZdnl0bUExbHBVQUs?oc=5)
+
+---
+
+### [＂인공관절 수술 부담 던다＂…연세사랑병원, 중증 무릎관절염 신의료기술 도입](https://news.google.com/rss/articles/CBMickFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpd9IBckFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpd9IBckFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpdw?oc=5)
+
+---
 
 ### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 
@@ -494,36 +534,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHBTRjdQUGRYeVRfd3Mwa1pQdnVobWhiZHNwOTRubUMwRHQwRjZZZFBpNF9rTUI4Rkt2SzNDdWNMVHdmdDBiMU1lMTFSNWM1YmRQakVyYnJOaXRDUmwzb2hVLWNObllyUk9ZR0pQb3ZKdXl2U2h0TmlXMWZsNDlDcXF3?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE54cmFjR0h3aEtQOU00VUdsMU9hR3A3VW9SSDFlZEgwU2ZBalpiVi1peVZMMi1CY1c1M0JCX1hkUFY2SGlQVGszQ2Z0T1pqZFB6RUp6YXBMVVp0Z3ZELVExZmQyY05tblhRbzZWcg?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9VckpZMkZCZDgzVDloejVFR284VXpLeXh6aXZVeGsyR2NFVWt3OXFCWHotemp1eFFELThLZVV3QUwwRXhBSF9wb3oyS0pRUnlicEQxT2kwU3NHMEdINDVsN1FlQk1DVjgxTXR3?oc=5)
-
----
-
-### [고양이수의사회, 임상 심화 강의…관절염·내분비질환 치료법 공유](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [뉴스1](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
-
----
-
-### [[베리타스알파] 한양대-경희대 공동연구팀, 류마티스 관절염 유전 영역 29곳 발견](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycFZPTHF0SzZHU1FZSjVfdmF5SDRYNUtFMXJOdEljbzZWQ3owaGtNRVJwcGM5eFNPZGtRbFp0eFhjN3ExVjdHMjQwS3FTelk0OXlvWDZLRldROFZJVUtuN012SHJKVWRJV3c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">류마티스 관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스 관절염” → 기존 적응증</span>
-
-출처: [뉴스H](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycFZPTHF0SzZHU1FZSjVfdmF5SDRYNUtFMXJOdEljbzZWQ3owaGtNRVJwcGM5eFNPZGtRbFp0eFhjN3ExVjdHMjQwS3FTelk0OXlvWDZLRldROFZJVUtuN012SHJKVWRJV3c?oc=5)
-
----
-
-### [[의료 연구 브리프] 복합 심장판막수술 최소침습 / 비후성 심근증 환자 유전자 / 관절염 치료제와 콜레스테롤](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">비후성 심근증</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
 
 ---
 

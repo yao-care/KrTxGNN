@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Denosumab 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # Denosumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Denosumab 관련 뉴스는 무엇인가요?">
-<strong>Denosumab</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Denosumab</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (14건)
+
+### [골다공증 위험 갈린 ‘가임 기간’…40년 이상이면 18% 낮아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lb1pBWEtZUi13bHpXcld2TGhQLWZEWHhtdHUwV2FDWmViQll6UVl5c085WUpxa3dSUGYzRk9QRmVpaWtyMGNyaWtjck9sSWc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lb1pBWEtZUi13bHpXcld2TGhQLWZEWHhtdHUwV2FDWmViQll6UVl5c085WUpxa3dSUGYzRk9QRmVpaWtyMGNyaWtjck9sSWc?oc=5)
+
+---
+
+### [초경 늦을수록, 폐경 이를수록 ‘골다공증’ 위험 높아](https://news.google.com/rss/articles/CBMia0FVX3lxTFBXX3JrT21ic3BpeGY5bkE4TUs2bFoyaTdiaVlQYXZWd1p1WmZweVFUeUY3NWxYcy1QTnNmNFpraXRMTmRsVjExZ09mOWZyTUxlVXg5TEZPaS0xbEE1MmdNNkxjWFBGTC1GZW9R?oc=5)
+
+2026-12-25 <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [재활뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFBXX3JrT21ic3BpeGY5bkE4TUs2bFoyaTdiaVlQYXZWd1p1WmZweVFUeUY3NWxYcy1QTnNmNFpraXRMTmRsVjExZ09mOWZyTUxlVXg5TEZPaS0xbEE1MmdNNkxjWFBGTC1GZW9R?oc=5)
+
+---
+
+### [초경 늦고 폐경 빠르면 골다공증 위험 높아](https://news.google.com/rss/articles/CBMickFVX3lxTE9PN3F3dzR0a1hjVzBjR1ZVdXVlclBBUUN5N191YTR4UFdxdEVfU1JtQTh3UXZrZFloWFlXeU94WmNZSElkTG1YVldZR3pNVzhMQ1ZVQlVWanJQRDBiNlh5UHFuTUFFWEdGbzQ3UldDNlBidw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [헬스포커스뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9PN3F3dzR0a1hjVzBjR1ZVdXVlclBBUUN5N191YTR4UFdxdEVfU1JtQTh3UXZrZFloWFlXeU94WmNZSElkTG1YVldZR3pNVzhMQ1ZVQlVWanJQRDBiNlh5UHFuTUFFWEdGbzQ3UldDNlBidw?oc=5)
+
+---
+
+### [초경 늦고 폐경 빠른 여성…골다공증 '더' 주의해야](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YS0JVdEhEWGlEMEdjNzg4cmg1R3kydXpTOXptcEp2Q1VmNEdxbUFORG5rcTZqWGxzQy1sTXhhTjhyM1Y2SDZkMDgwSms3T0pKdVlMa21LdWp4UG5tV2NQd0FBNGhCbUNOdEZB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YS0JVdEhEWGlEMEdjNzg4cmg1R3kydXpTOXptcEp2Q1VmNEdxbUFORG5rcTZqWGxzQy1sTXhhTjhyM1Y2SDZkMDgwSms3T0pKdVlMa21LdWp4UG5tV2NQd0FBNGhCbUNOdEZB?oc=5)
+
+---
+
+### [초경 늦을수록, 폐경 이를수록 골다공증 위험 높아](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YQWxHNlRGcHFpWFNZWUtjWjhaSVVnRUdwZGkwSUNqT1lpQkExRGkwWXVnSDA1dzhaMEFiMlRuS2lqWjktSEhxdHNqbnM1OVcwTWxWOUNLbVFYY21lRlJBTmVBdzYwaGR3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YQWxHNlRGcHFpWFNZWUtjWjhaSVVnRUdwZGkwSUNqT1lpQkExRGkwWXVnSDA1dzhaMEFiMlRuS2lqWjktSEhxdHNqbnM1OVcwTWxWOUNLbVFYY21lRlJBTmVBdzYwaGR3?oc=5)
+
+---
 
 ### [좋은삼정병원, 관절염·골다공증 건강강좌 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTE9pUk1uMDQ4Sl91bk83MEpXYnJRM215NWpJMm9EX2pqSzU1aWZ0Q0ZHaTh1ay10VEVtWDFwQmxROEhPR09lTmN6M3ZUQU9aaHdIMzRRY3lwOWVycnU5T1hrMG94eXEwWXdOS1FGMQ?oc=5)
 

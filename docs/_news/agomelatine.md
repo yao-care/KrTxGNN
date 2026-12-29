@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Agomelatine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/agomelatine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Agomelatine 관련 뉴스
@@ -40,6 +40,36 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“부모의 심한 우울증, 자녀 치매 위험 높인다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE9scm42aEM0LXM3OGNXMnduUUhnWXdsd0RLNFRfZEJqUHpvbUJkbHd1Qk9DZWNycUh3SkFjb1JONjJGNURhWG5FSDhRcHVRYmV4STEyNmRvSGU5NTNOeUg0Q3NJTm1YWTN6Q25FMS1DVDhBcmhuNXM4VXJrazY2LTg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9scm42aEM0LXM3OGNXMnduUUhnWXdsd0RLNFRfZEJqUHpvbUJkbHd1Qk9DZWNycUh3SkFjb1JONjJGNURhWG5FSDhRcHVRYmV4STEyNmRvSGU5NTNOeUg0Q3NJTm1YWTN6Q25FMS1DVDhBcmhuNXM4VXJrazY2LTg?oc=5)
+
+---
+
+### [“또 가슴 뛰고 어지럽다” 방치하다간 만성화… 공황장애·자율신경실조증 ‘구별이 생명’](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">강박증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안장애” → 기존 적응증; “불안” → 기존 적응증</span>
+
+출처: [스포츠동아](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
+
+---
+
+### [“우울증 환자 뇌 들여다봤더니”… 단백질 짝짓는 방식 달랐다](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xZW1ZSjZQMXFja0xWMUhkRDFTWDF2aGlJWS1reDd4QmhvQUtGYzEwclFqVE5fbGFCZ1E4MmMtU0k0ME1halVHMVFlcl9NbmhDMk54b3FKdGMxa3Y0Zl9ueEVLc2FseS0zVUE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xZW1ZSjZQMXFja0xWMUhkRDFTWDF2aGlJWS1reDd4QmhvQUtGYzEwclFqVE5fbGFCZ1E4MmMtU0k0ME1halVHMVFlcl9NbmhDMk54b3FKdGMxa3Y0Zl9ueEVLc2FseS0zVUE?oc=5)
+
+---
 
 ### [부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSkE3TWg2cXlpTl9aSkgtMlNGR1UyVGdUUHMtLVFGUmVyRHF5OEVuN0hRZ0RTYnNEQW1EdjVlZ2VpaEo1VmtvQ0JPNjYtN3NPcVBPR2tHNHN5Y0JEdFJHYnVvZEExOFR6RXc?oc=5)
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [뉴스엔](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyQ3pPM3oxX1V0YldXM2VOTG9JNEhsdVM3WmNWVnBRS0t5THZVYWNzYjFPcG92X0hLT0xveFRCbzVEZTdXVVVTZVYtbER4R01ISmtNY19ZMjc0U3NiUHBfSEFCRUhFeW1z?oc=5)
-
----
-
-### [권민아, 잇단 사건·사고 속 우울증·공황장애 치료…”무기력하고 지쳐 힘들다” [RE:스타]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWGdtT1ZDc3QyeUVoWWhEcnE1M2tKQXZReXZtUGFDd3hTbEhJMW51ME9OdjNXT3FQV2RITTNBSDZMay1LbGg4YWp4elVPLVhTbWhxVWtRcVZFSzMyblZ0NnF3UdIBaEFVX3lxTE5VeEIzcmdXWGVpTWJibHlBekNoYlJyZWxaMnk3b3o2bERGeC03VVY2MUNwdkJ2bU1VNHhZcnpEOWd6Q0FEUGp2MVVpX0w1eURpMWZrZHNERkg2NjZzZTFkcXVFdXM0Sk9u?oc=5)
-
-2026-12-21 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증; “공황장애” → 기존 적응증</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWGdtT1ZDc3QyeUVoWWhEcnE1M2tKQXZReXZtUGFDd3hTbEhJMW51ME9OdjNXT3FQV2RITTNBSDZMay1LbGg4YWp4elVPLVhTbWhxVWtRcVZFSzMyblZ0NnF3UdIBaEFVX3lxTE5VeEIzcmdXWGVpTWJibHlBekNoYlJyZWxaMnk3b3o2bERGeC03VVY2MUNwdkJ2bU1VNHhZcnpEOWd6Q0FEUGp2MVVpX0w1eURpMWZrZHNERkg2NjZzZTFkcXVFdXM0Sk9u?oc=5)
-
----
-
-### [헤이지니, 악재 연속…노동 착취 논란→우울증 고백→사기 피해까지 “너무 화가 나” [RE:뷰]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xbEZoM1JMQ1F5ejNYWDcta2FvN2l5NnppbXI0TFpiRk9LLUdJbVNpTmNuSVQ2R2d2UG4tZTV4RXdFRFpnbHdILUQxa3E0b0FVb2Z4WVFkbFZmZ001c3V2dGQtNNIBaEFVX3lxTE1oOFBJY2FMX2hMcEdZckdHT05taHNxQ3RtYmQ3U183R1RSZjQyYTYtZ0pzeHRTMHUtMXVaVXZ5N0VVMHYwT0VPcThTZ3NBNkpXV3BGUl9keUp6dnQ0R2gwUW1QMC1rRThB?oc=5)
-
-2026-12-21 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xbEZoM1JMQ1F5ejNYWDcta2FvN2l5NnppbXI0TFpiRk9LLUdJbVNpTmNuSVQ2R2d2UG4tZTV4RXdFRFpnbHdILUQxa3E0b0FVb2Z4WVFkbFZmZ001c3V2dGQtNNIBaEFVX3lxTE1oOFBJY2FMX2hMcEdZckdHT05taHNxQ3RtYmQ3U183R1RSZjQyYTYtZ0pzeHRTMHUtMXVaVXZ5N0VVMHYwT0VPcThTZ3NBNkpXV3BGUl9keUp6dnQ0R2gwUW1QMC1rRThB?oc=5)
-
----
-
-### [유명 男코미디언, 공황장애·우울증 투병 고백…"죽지 않겠다는 마음으로 버텨" [MHN:글로벌]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VY3hfNERhTkt1WG81dUlpLTNteVdpUlJYSTlvekY4bFU2OWcwS0pneWpoWG5POG1IQUVXY01fRGxTTUdfSUhhRkZtamVPaFlYeXZNYnVua3ZlZUZhRmRkNngtYw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증; “공황장애” → 기존 적응증</span>
-
-출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VY3hfNERhTkt1WG81dUlpLTNteVdpUlJYSTlvekY4bFU2OWcwS0pneWpoWG5POG1IQUVXY01fRGxTTUdfSUhhRkZtamVPaFlYeXZNYnVua3ZlZUZhRmRkNngtYw?oc=5)
 
 ---
 

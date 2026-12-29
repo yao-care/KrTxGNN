@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Travoprost 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Travoprost 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Travoprost 관련 뉴스는 무엇인가요?">
-<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Travoprost</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (22건)
 
 ### [큐라클, JP모건 연계 행사서 혈관질환 신약 기술이전 논의](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PRmNOc0FSTGZHTWVNRmgtS01aYzFJT3pvVE1XM3dFclIwUzA3NGtidnVmOVVMdURoendid09zcmxHMmNETEtXWEc0azVrVTNIcHpSTjJWNkJ1TmhGUGMydV9TdlhMQQ?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈관 질환” → 예측 적응증 ‘혈관 질환 (vascular disease)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZMNVlyd1FuYW4zZmM3aFE3M1UzUkl1TkN2c3NpZHhWbm85eWhsTGViYWFkRWhkT3VNbFFHSWZzU1NfLTB3TmRDSkVsamUzNXIxeTlkSl9qT0E5eHYxb1RMaFZqeGl0TExfUTllXzktMjA1ZS1LZ3RUZTJEUExEQ1FyTTBnV2dma2FCc1Bldnd0YnIycmNzVmVqRVlGd3lEMnRHWFpjSTRCRGFZRFFBZlBR?oc=5)
+
+---
+
+### [쇼그렌병 환자, 녹내장 위험↑…눈 표면뿐 아니라 시신경도 점검해야](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPd0FWWXdsdTBvZHFpUUNsSlh3djFXYVNQVmJWakFySnI2c3ZKOVRqcnB2WFpGV202NmR1RkkxaVk5dEx5NGtjbXdrX1MzOUE2RlI5X2cycm9RbjdZYk55WUVOYloxT0JvT0pjdg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPd0FWWXdsdTBvZHFpUUNsSlh3djFXYVNQVmJWakFySnI2c3ZKOVRqcnB2WFpGV202NmR1RkkxaVk5dEx5NGtjbXdrX1MzOUE2RlI5X2cycm9RbjdZYk55WUVOYloxT0JvT0pjdg?oc=5)
 
 ---
 

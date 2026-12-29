@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pegteograstim 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/pegteograstim/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Pegteograstim 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [서울아산병원, 중증 심장질환 치료 성과 담은 아웃컴스북 첫 발간 | 보도자료 | 프레스센터 - 서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUjRDeWI0Vi1CQl9aOEYyNGVmZy1EVTVUcC1PMWhCVThManVKUk1GZWowa3RNVGVsLVBPVnJDOGR1Qk9NYlA1dENmbFVTRHkxLWNOOGRiUVd3TnI5aEdXSkp4aFpleWJtaGdlYzlyMWtiZ3doTnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">심장질환</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUjRDeWI0Vi1CQl9aOEYyNGVmZy1EVTVUcC1PMWhCVThManVKUk1GZWowa3RNVGVsLVBPVnJDOGR1Qk9NYlA1dENmbFVTRHkxLWNOOGRiUVd3TnI5aEdXSkp4aFpleWJtaGdlYzlyMWtiZ3doTnc?oc=5)
+
+---
 
 ### [“염증 폭발한다” 조금만 먹어도 몸에 부담인 ‘흔한 음식’](https://news.google.com/rss/articles/CBMif0FVX3lxTE56UFJFRmJHQnIwa1JrWjFCUVdqYkt1SnhBS3VESGpleFllN1lMQ3paNXBtaVVISDExejR3UUFJQkRXekU3bm81eXE4WTJPZWF2aG5hcHY3R05jMWtYYjQxaU8xZ3VDTW9wWmNGZ0ZRMW5DWWRONnJpRW9yemJFMzA?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
-
----
-
-### [[스타트UP] 심전도 데이터로 심장질환 찾는다…아슬론, AI 진단 기술 개발](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGRBamtJbzdlcXdyZDVlTUgyay1mTE50R3k5UTB3NHZQNXcwRG52RnVWLW5uMklJT1hNWExibm00T1pXTU8tSkhkR01aRTVkTUFodkJQemhJN1laVV9rX1J1VTFDbkQtbkg0Tk93bHIyeGRyaEZ0WUlHaVQ0VmlYQXc5TzNMbDlPYmMzUzdrX0nSAaQBQVVfeXFMUGk3LUZHWHdNNWJNQm9JWGFacmtKbTJCXzdTODE4TDc1YkNrXzVCQ1dlN1hsbW9PNEJUbGkyVjFJSHQzZDRTQXh0SHBNcTFQa0lmS3BTZDdRbHNMVTJaLTE3YWpLRDFlbHVlZWd3WDFPWkprcGF1LXF2M25oaTNWc1RRUHg3bnZRT0dESklfZ2xfelZRUG9YQ1pOS1ByQkdISEtFbGQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">심장질환</span>
-
-<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [Chosunbiz](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGRBamtJbzdlcXdyZDVlTUgyay1mTE50R3k5UTB3NHZQNXcwRG52RnVWLW5uMklJT1hNWExibm00T1pXTU8tSkhkR01aRTVkTUFodkJQemhJN1laVV9rX1J1VTFDbkQtbkg0Tk93bHIyeGRyaEZ0WUlHaVQ0VmlYQXc5TzNMbDlPYmMzUzdrX0nSAaQBQVVfeXFMUGk3LUZHWHdNNWJNQm9JWGFacmtKbTJCXzdTODE4TDc1YkNrXzVCQ1dlN1hsbW9PNEJUbGkyVjFJSHQzZDRTQXh0SHBNcTFQa0lmS3BTZDdRbHNMVTJaLTE3YWpLRDFlbHVlZWd3WDFPWkprcGF1LXF2M25oaTNWc1RRUHg3bnZRT0dESklfZ2xfelZRUG9YQ1pOS1ByQkdISEtFbGQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Erdafitinib 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Erdafitinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Erdafitinib 관련 뉴스는 무엇인가요?">
-<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (43건)
+## 관련 뉴스 (44건)
+
+### [미국 연구진, 코 투여 나노약물로 알츠하이머 쥐 인지 저하 회복](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OQm8tb0ozcWlqQ1VGRDVxZ2dnZ0k2eDBHbGRWQ094bzRscFI5YmpHYmhXRkRoY2ZReWE2WF82SV9BVEQ4bEw3YnhPa0g4ZVhkdzFXd3lB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+
+<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OQm8tb0ozcWlqQ1VGRDVxZ2dnZ0k2eDBHbGRWQ094bzRscFI5YmpHYmhXRkRoY2ZReWE2WF82SV9BVEQ4bEw3YnhPa0g4ZVhkdzFXd3lB?oc=5)
+
+---
 
 ### [미국 유타대, 분자여권 단 파클리탁셀로 알츠하이머 인지 저하 개선](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fSmU1ZHJETU52Z2ZiTGQ0QUdtNmJpZ3hYRENNTE1kNEtYX25aUFRHY2Q4dFdFdTVRczdXbFNUYXByRGZyeXN6Y1BDRVY3QV8tNjh5cjRn?oc=5)
 

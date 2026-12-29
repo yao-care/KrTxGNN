@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nadolol 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/nadolol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nadolol 관련 뉴스
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [의정부을지대병원 조수현 교수 편두통으로 한 달에 이틀이라도 일 못 할 정도라면…예방치료 고려 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
+
+---
+
 ### [“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
 
 2026-12-28 <span class="news-indication-tag">혈압</span>
@@ -45,6 +55,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+---
+
+### [편두통인 줄 알았는데, ‘뇌척수액’ 새는 중이었다… 무슨 일?](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQWxuUmlIaWpVSUNqNm9RRVJaSWRQYTVDenFEY2dZUDg4QTNicXRHQ1NrVzdjNUl3aUVEVmtNUlZBeTg0WjdtVE9PcnZWb0R1N2VTOVBROUhZMmN4WlJhYlpCWWtTZDBBOTc4N2dXUTZhTUF6TnIzdURFZlA3VkE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQWxuUmlIaWpVSUNqNm9RRVJaSWRQYTVDenFEY2dZUDg4QTNicXRHQ1NrVzdjNUl3aUVEVmtNUlZBeTg0WjdtVE9PcnZWb0R1N2VTOVBROUhZMmN4WlJhYlpCWWtTZDBBOTc4N2dXUTZhTUF6TnIzdURFZlA3VkE?oc=5)
 
 ---
 
@@ -68,6 +88,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### ['혼전임신' 허경환, 결혼 발표 직전 편두통…유재석 조언 "미안해하지 마"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meXl5ZFdVZUxTeWFaMWZOejZFb2xkcV9XX2dzeUI5UFR3WDFacFhreDBTOTY0VFEwdURvM2J6cFlOYURNNmVlWWF2eTNBX2VaZUZGNWFkOVY0czQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
+
+출처: [텐아시아](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meXl5ZFdVZUxTeWFaMWZOejZFb2xkcV9XX2dzeUI5UFR3WDFacFhreDBTOTY0VFEwdURvM2J6cFlOYURNNmVlWWF2eTNBX2VaZUZGNWFkOVY0czQ?oc=5)
+
+---
+
 ### [베트남 북부는 혹독한 추위를 경험합니다. 추위를 이겨내기 위한 위험한 방법들을 피하세요.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
 
 2026-12-27 <span class="news-indication-tag">혈압</span>
@@ -75,6 +105,26 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
+
+---
+
+### [주름개선제 ‘디스포트’ 편두통 예방요법제 장착?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlvTFlNbDM0OU1DR1I0T05Ra3JleFBSSE9PRTRFa1ZjZU9LdmJ5eV9QZFd2dmlwZk1GbHNRS3JhU2tTSTZUdUgyX0N2WWdOckNJYUhJblFBMWdiUlAzYlEzZF83QnJtSjBra2x4ZU1aV0tqNzEycXV5TTVEdTduNDJ6Y0NfV3ByWjR6U0wxdTQ4QkE3T1JwZmhB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlvTFlNbDM0OU1DR1I0T05Ra3JleFBSSE9PRTRFa1ZjZU9LdmJ5eV9QZFd2dmlwZk1GbHNRS3JhU2tTSTZUdUgyX0N2WWdOckNJYUhJblFBMWdiUlAzYlEzZF83QnJtSjBra2x4ZU1aV0tqNzEycXV5TTVEdTduNDJ6Y0NfV3ByWjR6U0wxdTQ4QkE3T1JwZmhB?oc=5)
+
+---
+
+### ["단것이 유난히 당기는 날엔 일찍 쉬어보세요" 편두통이 이미 시작됐을 수 있습니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZE9NODhNelhQeWZQUUI4QnEzN2dncXJtYjVXZjNoMnFVX2RTUkNuTWNKV3I5WEhteDZrT3NvNWN0TWZNN0Y4THpHTlJaODNDdngyeUFaZ0hGWVhYT1p3RThwOWJMUm850gFsQVVfeXFMTVF3XzdYc2NsbnctUHZMd1pIVktjWlFNekhaTFliMVhlejVyU0RneHluZy1SenNyYlBocUdqaW5qeWxxUkR4ZER6Qmt2clBvbGpBRzdCUmtuUThGWEhrYjhWVWQ3aTZfUHBrM2hz?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZE9NODhNelhQeWZQUUI4QnEzN2dncXJtYjVXZjNoMnFVX2RTUkNuTWNKV3I5WEhteDZrT3NvNWN0TWZNN0Y4THpHTlJaODNDdngyeUFaZ0hGWVhYT1p3RThwOWJMUm850gFsQVVfeXFMTVF3XzdYc2NsbnctUHZMd1pIVktjWlFNekhaTFliMVhlejVyU0RneHluZy1SenNyYlBocUdqaW5qeWxxUkR4ZER6Qmt2clBvbGpBRzdCUmtuUThGWEhrYjhWVWQ3aTZfUHBrM2hz?oc=5)
 
 ---
 
@@ -88,6 +138,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [전조증상 있는 편두통…피임약 선택도 신중해야](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FcHc1amNrVEhVWnVsci11SzlETEZrWm5sSHFhUEVma0lQUUwyaXgxQ3o4eURTUk1oTWQ3TmpIZHhBeTN1LUVBdzVOUElwRWpLbkJoWHFxdHdhTFpzMDFPSWc4b2M3MU1GTXJR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
+
+출처: [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FcHc1amNrVEhVWnVsci11SzlETEZrWm5sSHFhUEVma0lQUUwyaXgxQ3o4eURTUk1oTWQ3TmpIZHhBeTN1LUVBdzVOUElwRWpLbkJoWHFxdHdhTFpzMDFPSWc4b2M3MU1GTXJR?oc=5)
+
+---
+
 ### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
@@ -95,6 +155,26 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+---
+
+### [‘바이엡티’, 국내 최초 주입형 CGRP 편두통 예방 치료제 식약처 허가](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFlYMkowVllFUmJscVhQS1FpR2xJQmxFdmRhTVZkaWxkUmJVcmxJSXRscTFTdnlmM1VGNWYwd1pEYVJ1ZkNud0lCWER2NG9jYUkxaTdubnl6cGVmTnRBTHg1UXJyTlAySkVpQzc1a09pd3B3TmlIZ3IxS1dnRjJZSXlZOW9vcE0xcVBVZkg3NHFsMllyaVlaRU9NbDZwOGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFlYMkowVllFUmJscVhQS1FpR2xJQmxFdmRhTVZkaWxkUmJVcmxJSXRscTFTdnlmM1VGNWYwd1pEYVJ1ZkNud0lCWER2NG9jYUkxaTdubnl6cGVmTnRBTHg1UXJyTlAySkVpQzc1a09pd3B3TmlIZ3IxS1dnRjJZSXlZOW9vcE0xcVBVZkg3NHFsMllyaVlaRU9NbDZwOGc?oc=5)
+
+---
+
+### [매일 먹거나 석 달에 한 번 맞거나…편두통 맞춤 치료 시대 열린다](https://news.google.com/rss/articles/CBMickFVX3lxTE1aZTBhNVg1akpwZ3F4bW1WLTlYQ1hObnFQcTAxMmxXQkt0X1FZMFVIdWRGQm9pNDBIa1FhNm1TSDE3QWkycmM3QVBPd2V6dXlJV2FWajFncW5nclY2MlpJR2dwREZjb2pCZTYySkE3T25xdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE1aZTBhNVg1akpwZ3F4bW1WLTlYQ1hObnFQcTAxMmxXQkt0X1FZMFVIdWRGQm9pNDBIa1FhNm1TSDE3QWkycmM3QVBPd2V6dXlJV2FWajFncW5nclY2MlpJR2dwREZjb2pCZTYySkE3T25xdw?oc=5)
 
 ---
 
@@ -455,86 +535,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
 
 출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE16NmNfeHU0SHNCSTFhUUZQZFB1bFRBV0NVRHlVeXB2UGt2Z09CS19fV1M5eVlHSDdDeGhQQ0ptbGFXMlJFM18xYTFSUjdxUS1jMm5fbTU1S2w2VnIydndZRVprb0hJNGExT3Bmc2dkLTg0dw?oc=5)
-
----
-
-### [편두통 앓는 간호사는 정말 두 배 더 자주 병가를 낼까](https://news.google.com/rss/articles/CBMia0FVX3lxTE41M09nNlF3UGozbUZFUGwyWFNuMVBsRTZ4SHhVaThlZFBhbnR3ajNhT050Q3cxTDYwTzdxcTZxYlhRMHpkdGk2ZUlaNWFhSDVCZWZyMzFRZ0tDVEt0Zk1MU25QRzJDV2U5bTBV0gFvQVVfeXFMUG41ZVdwMnN2Z0xMLU9pTVZ2ZjN1M2JqNkl1OHFkdDNZMXF1RU5tT2FUbF9zY3JCTS13UHpHZjFsLUx6d2hONTZHRFpXNkdvRjM4QlI1dHplMlRydXROS19FbTNKSUNrSndQaXBZSm5V?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
-
-출처: [사례뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE41M09nNlF3UGozbUZFUGwyWFNuMVBsRTZ4SHhVaThlZFBhbnR3ajNhT050Q3cxTDYwTzdxcTZxYlhRMHpkdGk2ZUlaNWFhSDVCZWZyMzFRZ0tDVEt0Zk1MU25QRzJDV2U5bTBV0gFvQVVfeXFMUG41ZVdwMnN2Z0xMLU9pTVZ2ZjN1M2JqNkl1OHFkdDNZMXF1RU5tT2FUbF9zY3JCTS13UHpHZjFsLUx6d2hONTZHRFpXNkdvRjM4QlI1dHplMlRydXROS19FbTNKSUNrSndQaXBZSm5V?oc=5)
-
----
-
-### [성인과 다른 '소아 편두통', 조기 진단·관리 중요… '이마·관자놀이 양쪽 통증 흔하고 지속 시간 짧아' 경희대병원 소아청소년과 이은혜 교수](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zN0MwZ0VKMGFBZUhsR19KcElFTEdiMzFDMklGbkhvSWJQNXRCaHAyZW9lZnRlam9kX2dGd0xzSjhxY1BNbXdRcWlsOVBQTElIN0ZiLXZoUzRJcFZuZnkzenhwdVZoYkloYzRR0gFvQVVfeXFMUEJoOFNPRjQ0Z0pmTUFtV2VEcm1reVdsSlVQaWk5eURFU0RmV1hrQXAxVVl5Z2c1bVd5Ul8wSHdBWFBQTzdpaE5MWWFfOC1hTEFDOWRfVXQtcUJFVmdmYlY0NElXUmZzVk9pRXBLZHc4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
-
-출처: [메디컬헤럴드](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zN0MwZ0VKMGFBZUhsR19KcElFTEdiMzFDMklGbkhvSWJQNXRCaHAyZW9lZnRlam9kX2dGd0xzSjhxY1BNbXdRcWlsOVBQTElIN0ZiLXZoUzRJcFZuZnkzenhwdVZoYkloYzRR0gFvQVVfeXFMUEJoOFNPRjQ0Z0pmTUFtV2VEcm1reVdsSlVQaWk5eURFU0RmV1hrQXAxVVl5Z2c1bVd5Ul8wSHdBWFBQTzdpaE5MWWFfOC1hTEFDOWRfVXQtcUJFVmdmYlY0NElXUmZzVk9pRXBLZHc4?oc=5)
-
----
-
-### [편두통 때문에 자퇴? ‘꾀병’ 오해받는 아이들의 ‘뇌 신호’ [건강한겨레]](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
-
-출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTFBwRG1mSWotcVU2R2pDY0NiMk5yVTZKUlJIZXJUQTJqMlNFVTkyOXJzcEI3WGc0RWMxOUt3SF9pcjNyUmlWRl84cmVuXzE4Um5zVy11T0pNeElQMGpVTVFlRHltNy1DZmNScGdxblBRZ1k2dw?oc=5)
-
----
-
-### [룬드벡, '바이엡티' 최대 매출 18억달러로 상향…편두통 2036년 23억달러 목표](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0tyOW1mU0E4RGV4VHVPN2FLby12ZkF1YzhOS0tCQ0dxWkM5YW1mNnF6Z1kwcy1adUVpeWNmWFZScm9naU1oMEJ2OWhJdW1OYXRadUFENnVtZjVFSWNOdDJkLWhiRnpjWFlfVkw2U2tKc3pjU09JV19vb3ZhUTFGUDZQa0MwR3k5WS11Z2dYNWxMT2ppS2JKYUVLVTZnYzRhZ0NzZnBhUU9SWUpzemhCRTBnUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
-
-출처: [더파마뉴스](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0tyOW1mU0E4RGV4VHVPN2FLby12ZkF1YzhOS0tCQ0dxWkM5YW1mNnF6Z1kwcy1adUVpeWNmWFZScm9naU1oMEJ2OWhJdW1OYXRadUFENnVtZjVFSWNOdDJkLWhiRnpjWFlfVkw2U2tKc3pjU09JV19vb3ZhUTFGUDZQa0MwR3k5WS11Z2dYNWxMT2ppS2JKYUVLVTZnYzRhZ0NzZnBhUU9SWUpzemhCRTBnUQ?oc=5)
-
----
-
-### [두통에 복통·구토 호소하는 아이…‘소아 편두통’ 의심](https://news.google.com/rss/articles/CBMia0FVX3lxTE92eGo1QUl2WVY4a3BiTU0taHZ6TVltdjc4eXE1QTB4cllUM0sxbzJSeXZWdExFVFFTdDJQdFlzSVU0OFY0WVU0bG9OZGtXT2lwTU52RzQwYW9GRHZ2ZUFnNU1VMW1YM0M3S1B3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
-
-출처: [서울뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE92eGo1QUl2WVY4a3BiTU0taHZ6TVltdjc4eXE1QTB4cllUM0sxbzJSeXZWdExFVFFTdDJQdFlzSVU0OFY0WVU0bG9OZGtXT2lwTU52RzQwYW9GRHZ2ZUFnNU1VMW1YM0M3S1B3?oc=5)
-
----
-
-### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
-
----
-
-### [당뇨·고혈압·심부전 아우른다…LG화학, 치료제 성장판 확대](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
-
----
-
-### [‘제24회 고혈압 주간 기념식 및 시민강좌’ 개최](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ1JnOWZiNGx2NXBoVkhEQkVEVWVYZDRlZmJqVVRlSzNTbFlWZS13eFFkcEFKOU5vY2ljQ1NXcmJ2cm1tUU8zOXZ5LUk3MTdpdnFLZ050a3pUT1BubWotbWhDSXIyVnc3V1E?oc=5)
-
-2026-12-08 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ1JnOWZiNGx2NXBoVkhEQkVEVWVYZDRlZmJqVVRlSzNTbFlWZS13eFFkcEFKOU5vY2ljQ1NXcmJ2cm1tUU8zOXZ5LUk3MTdpdnFLZ050a3pUT1BubWotbWhDSXIyVnc3V1E?oc=5)
 
 ---
 

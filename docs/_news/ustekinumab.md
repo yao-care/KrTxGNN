@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ustekinumab 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # Ustekinumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Ustekinumab 관련 뉴스는 무엇인가요?">
-<strong>Ustekinumab</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Ustekinumab</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (48건)
+## 관련 뉴스 (49건)
+
+### [[닥터 김덕규의 건강과 재생의학] 구강 염증과 아토피 피부염, 면역이라는 하나의 연결고리](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L2)</span>
+
+출처: [청년일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
+
+---
 
 ### [“재발할수록 더 심해져”… 이정재가 털어놓은 지독한 피부염](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
 

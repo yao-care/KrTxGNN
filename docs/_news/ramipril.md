@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Ramipril 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“또 가슴 뛰고 어지럽다” 방치하다간 만성화… 공황장애·자율신경실조증 ‘구별이 생명’](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">강박증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [스포츠동아](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
+
+---
 
 ### [“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTFBtMjVxRGQ0SXJXbk1TSGxLN1paazlIZUlMMkxqMUl6bVlmVjVzZVJwOGlrOE4teEpEN0xxaTZCS1hudHM1bG83X0R5cUtLQXlObkFWcTQyWldZcFNJa091YUszQTlDM29RVGlJWTdCVnEwUdIBdkFVX3lxTFBHSE8wS2FPSW9CVzR3cExxam5vc0lRbkNTUk0xdXpsVEtPVHozUS0xcHBTYzJ1aGVCSHZ0VlRhSFNTT2dfVm9PV09Ua3UxcDFDX1hTX3Y3eTlkMEVwQXdZUGlFX0t2Y3lJbXRoOTRDdFJieVFHMFE?oc=5)
-
----
-
-### [추운 날 찜질방·뜨거운 반신욕… 고혈압·당뇨 환자가 지켜야 할 온도·시간](https://news.google.com/rss/articles/CBMiT0FVX3lxTE12d21UZFN0VHc2eG90WFFMMnNyWURqM2YxVXZBX3RPbEZzV0hfalZWV2FpY21GM0t2U2c4RGNxeWRTV21vVklBbmhPT2ZMbTA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE12d21UZFN0VHc2eG90WFFMMnNyWURqM2YxVXZBX3RPbEZzV0hfalZWV2FpY21GM0t2U2c4RGNxeWRTV21vVklBbmhPT2ZMbTA?oc=5)
 
 ---
 

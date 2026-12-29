@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flunitrazepam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Flunitrazepam 관련 뉴스
@@ -42,6 +42,36 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [“또 가슴 뛰고 어지럽다” 방치하다간 만성화… 공황장애·자율신경실조증 ‘구별이 생명’](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">강박증</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5); “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [스포츠동아](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
+
+---
+
+### [의정부을지대병원 조수현 교수 편두통으로 한 달에 이틀이라도 일 못 할 정도라면…예방치료 고려 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
+
+---
+
+### [편두통인 줄 알았는데, ‘뇌척수액’ 새는 중이었다… 무슨 일?](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQWxuUmlIaWpVSUNqNm9RRVJaSWRQYTVDenFEY2dZUDg4QTNicXRHQ1NrVzdjNUl3aUVEVmtNUlZBeTg0WjdtVE9PcnZWb0R1N2VTOVBROUhZMmN4WlJhYlpCWWtTZDBBOTc4N2dXUTZhTUF6TnIzdURFZlA3VkE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQWxuUmlIaWpVSUNqNm9RRVJaSWRQYTVDenFEY2dZUDg4QTNicXRHQ1NrVzdjNUl3aUVEVmtNUlZBeTg0WjdtVE9PcnZWb0R1N2VTOVBROUhZMmN4WlJhYlpCWWtTZDBBOTc4N2dXUTZhTUF6TnIzdURFZlA3VkE?oc=5)
+
+---
+
 ### [틱장애 및 불안장애·강박증, 동반 증상과 반복 행동 원인까지 살펴서 치료해야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tOTAxNzdMWktHYy0zcTV1QjRwVXI5Qmg2enhtOWIwMjk1VEhBOGtRSHBjOGFPS3l3Qm05T1loR0lVa2lzbmltMWhRZFVjWHJlOVhFUTdnOXlQbEhjV1RhUzAzMUo?oc=5)
 
 2026-12-28 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">강박증</span> <span class="news-indication-tag">불안</span>
@@ -72,6 +102,36 @@ last_modified_at: 2026-12-28
 
 ---
 
+### ['혼전임신' 허경환, 결혼 발표 직전 편두통…유재석 조언 "미안해하지 마"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meXl5ZFdVZUxTeWFaMWZOejZFb2xkcV9XX2dzeUI5UFR3WDFacFhreDBTOTY0VFEwdURvM2J6cFlOYURNNmVlWWF2eTNBX2VaZUZGNWFkOVY0czQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [텐아시아](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meXl5ZFdVZUxTeWFaMWZOejZFb2xkcV9XX2dzeUI5UFR3WDFacFhreDBTOTY0VFEwdURvM2J6cFlOYURNNmVlWWF2eTNBX2VaZUZGNWFkOVY0czQ?oc=5)
+
+---
+
+### [주름개선제 ‘디스포트’ 편두통 예방요법제 장착?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlvTFlNbDM0OU1DR1I0T05Ra3JleFBSSE9PRTRFa1ZjZU9LdmJ5eV9QZFd2dmlwZk1GbHNRS3JhU2tTSTZUdUgyX0N2WWdOckNJYUhJblFBMWdiUlAzYlEzZF83QnJtSjBra2x4ZU1aV0tqNzEycXV5TTVEdTduNDJ6Y0NfV3ByWjR6U0wxdTQ4QkE3T1JwZmhB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlvTFlNbDM0OU1DR1I0T05Ra3JleFBSSE9PRTRFa1ZjZU9LdmJ5eV9QZFd2dmlwZk1GbHNRS3JhU2tTSTZUdUgyX0N2WWdOckNJYUhJblFBMWdiUlAzYlEzZF83QnJtSjBra2x4ZU1aV0tqNzEycXV5TTVEdTduNDJ6Y0NfV3ByWjR6U0wxdTQ4QkE3T1JwZmhB?oc=5)
+
+---
+
+### ["단것이 유난히 당기는 날엔 일찍 쉬어보세요" 편두통이 이미 시작됐을 수 있습니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZE9NODhNelhQeWZQUUI4QnEzN2dncXJtYjVXZjNoMnFVX2RTUkNuTWNKV3I5WEhteDZrT3NvNWN0TWZNN0Y4THpHTlJaODNDdngyeUFaZ0hGWVhYT1p3RThwOWJMUm850gFsQVVfeXFMTVF3XzdYc2NsbnctUHZMd1pIVktjWlFNekhaTFliMVhlejVyU0RneHluZy1SenNyYlBocUdqaW5qeWxxUkR4ZER6Qmt2clBvbGpBRzdCUmtuUThGWEhrYjhWVWQ3aTZfUHBrM2hz?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZE9NODhNelhQeWZQUUI4QnEzN2dncXJtYjVXZjNoMnFVX2RTUkNuTWNKV3I5WEhteDZrT3NvNWN0TWZNN0Y4THpHTlJaODNDdngyeUFaZ0hGWVhYT1p3RThwOWJMUm850gFsQVVfeXFMTVF3XzdYc2NsbnctUHZMd1pIVktjWlFNekhaTFliMVhlejVyU0RneHluZy1SenNyYlBocUdqaW5qeWxxUkR4ZER6Qmt2clBvbGpBRzdCUmtuUThGWEhrYjhWVWQ3aTZfUHBrM2hz?oc=5)
+
+---
+
 ### [주유소 기름값 7개월 넘게 내리막…중동발 공급 불안 변수](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
 
 2026-12-26 <span class="news-indication-tag">불안</span>
@@ -79,6 +139,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
 
 출처: [www.ebn.co.kr](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMW02c3U3cFJHMEN0OTQ5QjRaZ1ROTlZRMWdGbFk0WFN6WWFJYzZOY1lPZy1FTjVUUG5wUXNYYlBscHprMTRBcWl2Zlp0Y2JNbG44LS1Gdk9DMk1OU2lQRmpfUm9VZVlD?oc=5)
+
+---
+
+### [전조증상 있는 편두통…피임약 선택도 신중해야](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FcHc1amNrVEhVWnVsci11SzlETEZrWm5sSHFhUEVma0lQUUwyaXgxQ3o4eURTUk1oTWQ3TmpIZHhBeTN1LUVBdzVOUElwRWpLbkJoWHFxdHdhTFpzMDFPSWc4b2M3MU1GTXJR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FcHc1amNrVEhVWnVsci11SzlETEZrWm5sSHFhUEVma0lQUUwyaXgxQ3o4eURTUk1oTWQ3TmpIZHhBeTN1LUVBdzVOUElwRWpLbkJoWHFxdHdhTFpzMDFPSWc4b2M3MU1GTXJR?oc=5)
 
 ---
 
@@ -242,6 +312,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [‘바이엡티’, 국내 최초 주입형 CGRP 편두통 예방 치료제 식약처 허가](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFlYMkowVllFUmJscVhQS1FpR2xJQmxFdmRhTVZkaWxkUmJVcmxJSXRscTFTdnlmM1VGNWYwd1pEYVJ1ZkNud0lCWER2NG9jYUkxaTdubnl6cGVmTnRBTHg1UXJyTlAySkVpQzc1a09pd3B3TmlIZ3IxS1dnRjJZSXlZOW9vcE0xcVBVZkg3NHFsMllyaVlaRU9NbDZwOGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFlYMkowVllFUmJscVhQS1FpR2xJQmxFdmRhTVZkaWxkUmJVcmxJSXRscTFTdnlmM1VGNWYwd1pEYVJ1ZkNud0lCWER2NG9jYUkxaTdubnl6cGVmTnRBTHg1UXJyTlAySkVpQzc1a09pd3B3TmlIZ3IxS1dnRjJZSXlZOW9vcE0xcVBVZkg3NHFsMllyaVlaRU9NbDZwOGc?oc=5)
+
+---
+
 ### [공황장애·미주신경성실신·강박증…유사 증상 구분해 치료해야](https://news.google.com/rss/articles/CBMibEFVX3lxTE5leGFlUDJFOUhBc2s5bW44RE5iODB3SlMtZ1g5d1dRTjFGbW5EV3hPNE5EelR4SXZkdzlJVDdLckt4d1BJSWhVZTc1UzVpVU95YXZRSzlsUlVLWnFZN3NkOHN5UlVRdWxoa2EyXw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">공황장애</span> <span class="news-indication-tag">강박증</span>
@@ -249,6 +329,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5leGFlUDJFOUhBc2s5bW44RE5iODB3SlMtZ1g5d1dRTjFGbW5EV3hPNE5EelR4SXZkdzlJVDdLckt4d1BJSWhVZTc1UzVpVU95YXZRSzlsUlVLWnFZN3NkOHN5UlVRdWxoa2EyXw?oc=5)
+
+---
+
+### [매일 먹거나 석 달에 한 번 맞거나…편두통 맞춤 치료 시대 열린다](https://news.google.com/rss/articles/CBMickFVX3lxTE1aZTBhNVg1akpwZ3F4bW1WLTlYQ1hObnFQcTAxMmxXQkt0X1FZMFVIdWRGQm9pNDBIa1FhNm1TSDE3QWkycmM3QVBPd2V6dXlJV2FWajFncW5nclY2MlpJR2dwREZjb2pCZTYySkE3T25xdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE1aZTBhNVg1akpwZ3F4bW1WLTlYQ1hObnFQcTAxMmxXQkt0X1FZMFVIdWRGQm9pNDBIa1FhNm1TSDE3QWkycmM3QVBPd2V6dXlJV2FWajFncW5nclY2MlpJR2dwREZjb2pCZTYySkE3T25xdw?oc=5)
 
 ---
 
@@ -449,96 +539,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
 
 출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VnZVUG9STEFEQ1lfTUdRYnJWSndJazNfNnVYWXNEQk9hVjIwLTRJRl9MdHIxOEdZQWdRSGllejM3X2VseVNBUTFvNUhHdk1KRE1mbERKUFVRZw?oc=5)
-
----
-
-### [육중완, 무급 노동→공황장애로 힘겨웠던 7년…”김광규·윤택이 끝까지 붙잡아” (‘말자쇼’)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kSGV3b2VhUWRFemE0TUl1WGlQNC1pcElHZFlWaGRSS1BJeEQyQ1ZuMnl6VlI4cnRQUVlRaXI4QWhqdTJCLTZMUHJzQmE3ckZpUVB0ZWstbDVuTFBXdV9lTmZqVdIBaEFVX3lxTE5ISVZQdUZvMlEtdTNLdzYxakQtMWtYUERTRzlXR0N2UjJkYnQ0YlpPU0NwMEhWM05vbkQyVXRUQkpuU24wNzlVaHRud2ZaSXFhZzQ3QXh4Vnh3RFBiX25DWE90X244V2hE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kSGV3b2VhUWRFemE0TUl1WGlQNC1pcElHZFlWaGRSS1BJeEQyQ1ZuMnl6VlI4cnRQUVlRaXI4QWhqdTJCLTZMUHJzQmE3ckZpUVB0ZWstbDVuTFBXdV9lTmZqVdIBaEFVX3lxTE5ISVZQdUZvMlEtdTNLdzYxakQtMWtYUERTRzlXR0N2UjJkYnQ0YlpPU0NwMEhWM05vbkQyVXRUQkpuU24wNzlVaHRud2ZaSXFhZzQ3QXh4Vnh3RFBiX25DWE90X244V2hE?oc=5)
-
----
-
-### [육중완, 공황장애로 힘들었던 7년과 김광규 윤택 향한 감사](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ba0VsbUtkbmNYUndMRW5OV2FKb1ZqekxQWFk0RWtGNC1SUDFoejd3U3JoZWF2NWpiNU5MME9KRVkzbFg2MGdvRHZZM08tenFhb0ROMjVScGs2aHcteTJnaFRVZGdKOXZac01aajg5S0F6QQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
-
-출처: [톱스타뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ba0VsbUtkbmNYUndMRW5OV2FKb1ZqekxQWFk0RWtGNC1SUDFoejd3U3JoZWF2NWpiNU5MME9KRVkzbFg2MGdvRHZZM08tenFhb0ROMjVScGs2aHcteTJnaFRVZGdKOXZac01aajg5S0F6QQ?oc=5)
-
----
-
-### [비만약 7종 비교했더니…두 복합제서 불안·우울·수면 이상 보고 두드러져](https://news.google.com/rss/articles/CBMiakFVX3lxTE41TUpaTEdDODlCZnJFRFRTdl9oZUFLSm1YRUQzTlBULWFsTjJURGtZbU5ndEJQWmw0LVU1ck1rdjNUUlJPRVBFQmE2S1RYaXU1LVZJakpaYk1QRF9PZGN4cXdUdU1PVTZLRXc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
-
-출처: [뉴스더보이스헬스케어](https://news.google.com/rss/articles/CBMiakFVX3lxTE41TUpaTEdDODlCZnJFRFRTdl9oZUFLSm1YRUQzTlBULWFsTjJURGtZbU5ndEJQWmw0LVU1ck1rdjNUUlJPRVBFQmE2S1RYaXU1LVZJakpaYk1QRF9PZGN4cXdUdU1PVTZLRXc?oc=5)
-
----
-
-### [불안은 ‘뇌’ 아닌 ‘심장’에서 비롯된다](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
-
-2026-12-13 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXZhcm9lOVhBQkp5bWNQaW1QaFpfbk5yUW9QQmJ0QzE4UTZRQ1RkamhFaktJam9Xbmh0VVUyd0JzNERyZW51a1U3Vk5uMTYwTDg4NGZocXltLUdtdk5Sa0hhOGlWbGJFZnYyd0lNX2xTVFZLNkxvM0ZhQ0lCYVU?oc=5)
-
----
-
-### [[COMEUP 2026 Booth Tour] 태국 스마일 마이그레인, 편두통 환자 위한 무료 관리 앱 소개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [에이빙](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
-
----
-
-### [품절 겪던 '토파맥스' 얀센으로 판권 이관…수급 불안 이어지나](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
-
-2026-12-11 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
-
-출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RVDFEcmNZQjJNd0VnYTFvNGNOYzN0SGtXZk0tZFVyNmQ2WkZYQ0RPcWJIc094Mk5xUzlXTEpjY0ZrQWp6UjdTV0dabXdNY2oz?oc=5)
-
----
-
-### [반려견과 깊은 유대감, 우울·불안 관련 혈액 지표 낮았다 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
-
-출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
-
----
-
-### [잠 못 드는 밤, 이유 없이 뛰는 심장…공황장애·자율신경실조증 의심된다면?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EbkxXY0lvdVVJMjJ1ZW1oOXZPMUE1UVRyU3dtT18zU2pocUxhZW5IRmxMdk5CcVlaQlU4TWNLcjkzaGJQUXJDeWJGQ09qYy1jeHBDeDFYTW9PcHRmdV9TcUZCVWxKeWNmZmgxMg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EbkxXY0lvdVVJMjJ1ZW1oOXZPMUE1UVRyU3dtT18zU2pocUxhZW5IRmxMdk5CcVlaQlU4TWNLcjkzaGJQUXJDeWJGQ09qYy1jeHBDeDFYTW9PcHRmdV9TcUZCVWxKeWNmZmgxMg?oc=5)
-
----
-
-### [룬드벡, CGRP 넘어 PACAP으로 편두통 시장 확대](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YSEVsSjc0RDdSMjZrR09FRnBDWnAxUXotdjBsdk5qUzBYRHJfXzRuUTFwU2tSNHM2OFIwTGRVMktHazNqQktTb3I3OE5KcjBCT3hzQ19RVUFWWnVPaTc2ZjZPczZGMDNHV1pn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L5)</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YSEVsSjc0RDdSMjZrR09FRnBDWnAxUXotdjBsdk5qUzBYRHJfXzRuUTFwU2tSNHM2OFIwTGRVMktHazNqQktTb3I3OE5KcjBCT3hzQ19RVUFWWnVPaTc2ZjZPczZGMDNHV1pn?oc=5)
 
 ---
 

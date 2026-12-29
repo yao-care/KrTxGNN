@@ -3,9 +3,9 @@ layout: default
 title: "피부염 (dermatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 25개."
+description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 25개."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # 피부염 (dermatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="피부염 (dermatitis) 관련 뉴스는 무엇인가요?">
-<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 25개입니다.
+<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 25개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -58,7 +58,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [[닥터 김덕규의 건강과 재생의학] 구강 염증과 아토피 피부염, 면역이라는 하나의 연결고리](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
+
+2026-12-29
+
+출처: [청년일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
+
+---
 
 ### [“재발할수록 더 심해져”… 이정재가 털어놓은 지독한 피부염](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tRTlubEhzS0RCdm5FNGpYOFZ0UExsQktxRS1GU2s0UnluMWtQMENUN3l6Q3Nrc0tpSnpmTWcxYjktUQ?oc=5)
 

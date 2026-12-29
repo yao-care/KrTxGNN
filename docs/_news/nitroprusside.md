@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nitroprusside 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/nitroprusside/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nitroprusside 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [의정부을지대병원 조수현 교수 편두통으로 한 달에 이틀이라도 일 못 할 정도라면…예방치료 고려 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
+
+---
+
 ### [“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
 
 2026-12-28 <span class="news-indication-tag">혈압</span>
@@ -50,6 +60,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+---
+
+### [편두통인 줄 알았는데, ‘뇌척수액’ 새는 중이었다… 무슨 일?](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQWxuUmlIaWpVSUNqNm9RRVJaSWRQYTVDenFEY2dZUDg4QTNicXRHQ1NrVzdjNUl3aUVEVmtNUlZBeTg0WjdtVE9PcnZWb0R1N2VTOVBROUhZMmN4WlJhYlpCWWtTZDBBOTc4N2dXUTZhTUF6TnIzdURFZlA3VkE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQWxuUmlIaWpVSUNqNm9RRVJaSWRQYTVDenFEY2dZUDg4QTNicXRHQ1NrVzdjNUl3aUVEVmtNUlZBeTg0WjdtVE9PcnZWb0R1N2VTOVBROUhZMmN4WlJhYlpCWWtTZDBBOTc4N2dXUTZhTUF6TnIzdURFZlA3VkE?oc=5)
 
 ---
 
@@ -73,6 +93,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### ['혼전임신' 허경환, 결혼 발표 직전 편두통…유재석 조언 "미안해하지 마"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meXl5ZFdVZUxTeWFaMWZOejZFb2xkcV9XX2dzeUI5UFR3WDFacFhreDBTOTY0VFEwdURvM2J6cFlOYURNNmVlWWF2eTNBX2VaZUZGNWFkOVY0czQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
+
+출처: [텐아시아](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meXl5ZFdVZUxTeWFaMWZOejZFb2xkcV9XX2dzeUI5UFR3WDFacFhreDBTOTY0VFEwdURvM2J6cFlOYURNNmVlWWF2eTNBX2VaZUZGNWFkOVY0czQ?oc=5)
+
+---
+
 ### [베트남 북부는 혹독한 추위를 경험합니다. 추위를 이겨내기 위한 위험한 방법들을 피하세요.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
 
 2026-12-27 <span class="news-indication-tag">혈압</span>
@@ -80,6 +110,26 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
+
+---
+
+### [주름개선제 ‘디스포트’ 편두통 예방요법제 장착?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlvTFlNbDM0OU1DR1I0T05Ra3JleFBSSE9PRTRFa1ZjZU9LdmJ5eV9QZFd2dmlwZk1GbHNRS3JhU2tTSTZUdUgyX0N2WWdOckNJYUhJblFBMWdiUlAzYlEzZF83QnJtSjBra2x4ZU1aV0tqNzEycXV5TTVEdTduNDJ6Y0NfV3ByWjR6U0wxdTQ4QkE3T1JwZmhB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlvTFlNbDM0OU1DR1I0T05Ra3JleFBSSE9PRTRFa1ZjZU9LdmJ5eV9QZFd2dmlwZk1GbHNRS3JhU2tTSTZUdUgyX0N2WWdOckNJYUhJblFBMWdiUlAzYlEzZF83QnJtSjBra2x4ZU1aV0tqNzEycXV5TTVEdTduNDJ6Y0NfV3ByWjR6U0wxdTQ4QkE3T1JwZmhB?oc=5)
+
+---
+
+### ["단것이 유난히 당기는 날엔 일찍 쉬어보세요" 편두통이 이미 시작됐을 수 있습니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZE9NODhNelhQeWZQUUI4QnEzN2dncXJtYjVXZjNoMnFVX2RTUkNuTWNKV3I5WEhteDZrT3NvNWN0TWZNN0Y4THpHTlJaODNDdngyeUFaZ0hGWVhYT1p3RThwOWJMUm850gFsQVVfeXFMTVF3XzdYc2NsbnctUHZMd1pIVktjWlFNekhaTFliMVhlejVyU0RneHluZy1SenNyYlBocUdqaW5qeWxxUkR4ZER6Qmt2clBvbGpBRzdCUmtuUThGWEhrYjhWVWQ3aTZfUHBrM2hz?oc=5)
+
+2026-12-27 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
+
+출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZE9NODhNelhQeWZQUUI4QnEzN2dncXJtYjVXZjNoMnFVX2RTUkNuTWNKV3I5WEhteDZrT3NvNWN0TWZNN0Y4THpHTlJaODNDdngyeUFaZ0hGWVhYT1p3RThwOWJMUm850gFsQVVfeXFMTVF3XzdYc2NsbnctUHZMd1pIVktjWlFNekhaTFliMVhlejVyU0RneHluZy1SenNyYlBocUdqaW5qeWxxUkR4ZER6Qmt2clBvbGpBRzdCUmtuUThGWEhrYjhWVWQ3aTZfUHBrM2hz?oc=5)
 
 ---
 
@@ -110,6 +160,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+---
+
+### [전조증상 있는 편두통…피임약 선택도 신중해야](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FcHc1amNrVEhVWnVsci11SzlETEZrWm5sSHFhUEVma0lQUUwyaXgxQ3o4eURTUk1oTWQ3TmpIZHhBeTN1LUVBdzVOUElwRWpLbkJoWHFxdHdhTFpzMDFPSWc4b2M3MU1GTXJR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
+
+출처: [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FcHc1amNrVEhVWnVsci11SzlETEZrWm5sSHFhUEVma0lQUUwyaXgxQ3o4eURTUk1oTWQ3TmpIZHhBeTN1LUVBdzVOUElwRWpLbkJoWHFxdHdhTFpzMDFPSWc4b2M3MU1GTXJR?oc=5)
 
 ---
 
@@ -203,6 +263,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [‘바이엡티’, 국내 최초 주입형 CGRP 편두통 예방 치료제 식약처 허가](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFlYMkowVllFUmJscVhQS1FpR2xJQmxFdmRhTVZkaWxkUmJVcmxJSXRscTFTdnlmM1VGNWYwd1pEYVJ1ZkNud0lCWER2NG9jYUkxaTdubnl6cGVmTnRBTHg1UXJyTlAySkVpQzc1a09pd3B3TmlIZ3IxS1dnRjJZSXlZOW9vcE0xcVBVZkg3NHFsMllyaVlaRU9NbDZwOGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFlYMkowVllFUmJscVhQS1FpR2xJQmxFdmRhTVZkaWxkUmJVcmxJSXRscTFTdnlmM1VGNWYwd1pEYVJ1ZkNud0lCWER2NG9jYUkxaTdubnl6cGVmTnRBTHg1UXJyTlAySkVpQzc1a09pd3B3TmlIZ3IxS1dnRjJZSXlZOW9vcE0xcVBVZkg3NHFsMllyaVlaRU9NbDZwOGc?oc=5)
+
+---
+
 ### [[전문의 칼럼] 춥고 건조한 날씨, 두피 예민해지고 탈모증 ‘빨간불’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INlNxTUFSUWpfaHJacWttNDNudW9DZzluak5yRlVfc29rQ1p3eTJaWkNKM1R0anVfN0tEUTVER21KLVpRdmNzWWNhdGI4QWZLVDAwaXFibjF1U2JKUXFTbWR1WQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">탈모증</span>
@@ -210,6 +280,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “탈모증” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INlNxTUFSUWpfaHJacWttNDNudW9DZzluak5yRlVfc29rQ1p3eTJaWkNKM1R0anVfN0tEUTVER21KLVpRdmNzWWNhdGI4QWZLVDAwaXFibjF1U2JKUXFTbWR1WQ?oc=5)
+
+---
+
+### [매일 먹거나 석 달에 한 번 맞거나…편두통 맞춤 치료 시대 열린다](https://news.google.com/rss/articles/CBMickFVX3lxTE1aZTBhNVg1akpwZ3F4bW1WLTlYQ1hObnFQcTAxMmxXQkt0X1FZMFVIdWRGQm9pNDBIa1FhNm1TSDE3QWkycmM3QVBPd2V6dXlJV2FWajFncW5nclY2MlpJR2dwREZjb2pCZTYySkE3T25xdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">편두통</span>
+
+<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE1aZTBhNVg1akpwZ3F4bW1WLTlYQ1hObnFQcTAxMmxXQkt0X1FZMFVIdWRGQm9pNDBIa1FhNm1TSDE3QWkycmM3QVBPd2V6dXlJV2FWajFncW5nclY2MlpJR2dwREZjb2pCZTYySkE3T25xdw?oc=5)
 
 ---
 
@@ -460,86 +540,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVEd4RGF6eF9SYXdjNHlUcExpdUtaU2t2REFzcm1zNW5uWGl4TGRPV290cVZTQ2czbUJIWGJjMnN1ZEpCNmttN3dNZGppQjBxbTI4d0JhMGJBQUJFY2Fud0NUUDJpT0tlTFE?oc=5)
-
----
-
-### [24세에 탈모가 시작됐습니다.](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tbGZDU3dRd1dxaU1ZNW5RaE9uVTgyNFhqcVcySkI3TGE0RGs2YjFlMHlLNFA3SENndXBsZjdVTkgwRUVFOHlmRmV1YWR6VnZUODA1eWtB?oc=5)
-
----
-
-### [뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
-
-2026-12-17 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
-
----
-
-### [한독테바, 소아·청소년 편두통 인포그래픽 공개…학교생활 영향 안내](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNzdYVlBySE51am5xTHg5aEVEUXI0N1FyUFd4YzZUNjF5eThMMXlfOWR0eFA1MWhKWTdpSGtzZkV3NlNseWxPWG5DSkl3V3JaTFl4R2tFbTRnajdRaDJidEl5c2tXcHc2cmfSAW5BVV95cUxNbjRjWl9Sdzk3RXNWRDJWUW5VN2RLQkF4WklFS2M1R2kxaXp3M1Q4aHNqb2U0ZTNHV1I1U3pmOG56RzM3dmF1c1U5Q1NweEpiaFdRdGE1UnJQeUVzcTh3NEZKMDNMMFBZV001WUhOdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 예측 적응증 ‘편두통 (migraine disorder)’ (L4)</span>
-
-출처: [더임팩트](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNzdYVlBySE51am5xTHg5aEVEUXI0N1FyUFd4YzZUNjF5eThMMXlfOWR0eFA1MWhKWTdpSGtzZkV3NlNseWxPWG5DSkl3V3JaTFl4R2tFbTRnajdRaDJidEl5c2tXcHc2cmfSAW5BVV95cUxNbjRjWl9Sdzk3RXNWRDJWUW5VN2RLQkF4WklFS2M1R2kxaXp3M1Q4aHNqb2U0ZTNHV1I1U3pmOG56RzM3dmF1c1U5Q1NweEpiaFdRdGE1UnJQeUVzcTh3NEZKMDNMMFBZV001WUhOdw?oc=5)
-
----
-
-### [껀터 지역의 고혈압 및 당뇨병 환자는 지역 보건소에서 관리받게 됩니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
----
-
-### [탈모 급여화 지시 1년…제도는 멈추고 기술은 '붙인다'](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWm9tbTVmMVA5cmw3dTltb0ZIcUpoRXFieUdiZDRJa0RyMjZSVzN2eklaZXFnZmJwWnE4X0xBWTBXOU5rY3lBSTR6RllXYldvTmhYWG41V3hEMkc0NW43VVkycVdGZlNlUXE0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [일간투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWm9tbTVmMVA5cmw3dTltb0ZIcUpoRXFieUdiZDRJa0RyMjZSVzN2eklaZXFnZmJwWnE4X0xBWTBXOU5rY3lBSTR6RllXYldvTmhYWG41V3hEMkc0NW43VVkycVdGZlNlUXE0?oc=5)
-
----
-
-### [2030 청년층 위협하는 암·만성질환, 건강검진으로 조기 진단에 힘써야](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [K스피릿](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uWWtfS2dYQ19obm9HLWlXWDQ0emppRFBPOG5QQURDb2ZlYnltQW9pZHh4WWxubWdSOXREb1lLVVJoMTBUZTRMalVLLVNIY2k0VmFYc3ZweHMxU0d4dzdmeWthTkQ5X1h1TWZJUFg5MNIBc0FVX3lxTFBZRXJnWjNZd1hxV0FwMlp1QW16d19JZmRINUE2a0llbWVNQXNmWHVNV0RJbnR2eWd1bUh2NWNrSWxLeWJ3MkFPaURFS0otU3o1T016cEtackw3bWJEWFNONXlHUUtPMk04RTUyU1BWbUJwNlE?oc=5)
-
----
-
-### [탈모 치료, 얼마나 받아야 효과가 나타날까?｜남성탈모·원형탈모 실제 사례](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">탈모</span> <span class="news-indication-tag">원형탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zUWFyOFFyVDY2dkFidGdtdjlnTVpDMThWMjh1MFlMSi1kZnpWbmd6YWhBZ19LMEp2ZDNKVGlCOGNEdw?oc=5)
-
----
-
-### [30년 전부터 신호 온다… 심근경색·뇌졸중 막는 ‘혈압·콜레스테롤’ 관리](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2haSTJGa0VSbDE4MlF0clNQZ19RdzNWWElfSkxnZlFRTzBNSEY0NWlfMnJRWWJNdnpRczlXbVlCY3VxaFBycUFNTVRkV0RPQ0l3NG9VN1hvNDRkTmtrX1dwM0F5azgtZm1aWlhTcnhJeVlxM3o2WmIzVjBQOWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sulfasalazine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Sulfasalazine 관련 뉴스
@@ -41,6 +41,46 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [연세사랑병원, 중증 퇴행성관절염 비수술 치료 ‘냉각 고주파 열치료술’ 시행](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">퇴행성관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
+
+출처: [퍼블릭뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5) · [파이낸셜투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE0ybDJHeE9sUkpsQldDMGFMUnVTbnAwZnUzaF8tVDhXSG9ncVY0TFFTM1JFUTA5RGNZb3hEdV8ySlRlbHZoN2VIRTRrZl9Wb0M5Nkh4UmpRSms2LV82TDhWVVg5cXRWdnQybmfSAW5BVV95cUxPbWRGaWxEMGxYLS1FdTVJRU9IU1lCRm03SUl4X2dYaXl0VFNsc1J0RUgxRWdHb1hEUlBURDZxMnNYR21jMndwQnM4NmhQOFNmcjdaUjRSbTJreld0bXFPVFBUeGxIbG01SDRmN3NjUQ?oc=5)
+
+---
+
+### [연세사랑병원 “퇴행성관절염 ‘냉각 고주파 열치료술’ 본격 시행”](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TLTdiaWtld1lkQy1rb004MFNEUTczTU5oQVljeWNnQzZFR3VHZzhJSFI3TnA0WWNENEhUZ1Z0TnNRbE1xUnI1TlBQd2VwcDJVVmxZWDVKbnhYbnM?oc=5)
+
+2026-12-28 <span class="news-indication-tag">퇴행성관절염</span>
+
+<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
+
+출처: [에너지경제신문](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TLTdiaWtld1lkQy1rb004MFNEUTczTU5oQVljeWNnQzZFR3VHZzhJSFI3TnA0WWNENEhUZ1Z0TnNRbE1xUnI1TlBQd2VwcDJVVmxZWDVKbnhYbnM?oc=5)
+
+---
+
+### [연세사랑병원, 중증 무릎관절염에 냉각 고주파 열 치료술 도입](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wVmR3eDJ5TmF5N1RHWDBGOUVZekxGd1J5bUlYMV8yUGNmUFhiN05qSmgxTjd4QnM2amxNX0ZSbC11NTByS3FicHQwNmlVdEJ2YmRoV0dvRkM3RnZWNzBWRWJyUGFhSzB1MUE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [천지일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wVmR3eDJ5TmF5N1RHWDBGOUVZekxGd1J5bUlYMV8yUGNmUFhiN05qSmgxTjd4QnM2amxNX0ZSbC11NTByS3FicHQwNmlVdEJ2YmRoV0dvRkM3RnZWNzBWRWJyUGFhSzB1MUE?oc=5) · [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fYmU0dE8tQTJWczBmRV9oaXFYR1dGNGJQZE5DZjluOGZxWWVWdmMzRjQ5aTBaNmhYa1d0TFRYbERtQ3RXT004ZkJNNGxWQUc1Y0FTbUdRWGJZdnl0bUExbHBVQUs?oc=5)
+
+---
+
+### [＂인공관절 수술 부담 던다＂…연세사랑병원, 중증 무릎관절염 신의료기술 도입](https://news.google.com/rss/articles/CBMickFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpd9IBckFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpd9IBckFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpdw?oc=5)
+
+---
 
 ### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “퇴행성 관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L4)</span>
 
 출처: [미디어파인](https://news.google.com/rss/articles/CBMibkFVX3lxTE12UjljYkIzaThMWmRSSV9uQkx3OUY1b20taUd5Tm9ZdnNrcG91ck00bE9aVHJzRzVWeEhEVTg1MkZxcTJ1ZzF0WHNLa3NYN3lKdmpkcmVsTlh2djFpazB4dmNYTU5DNjdLWEtpOFhn?oc=5)
-
----
-
-### [무릎 관절염, 걸음걸이와 팔 흔들림까지 바꾼다...보행 기능 회복이 중요](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
-
-2026-12-10 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [글로벌경제신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RkZ0d0FRT20yaFBBSWRHbHRBQVIyejlkS04wTndSdEt2VlAwYzlQVWJOZkZ3M3J1Q0swQXMyWGJtLTRhb0ljX29ZZ1RCVkVDS0VHX2NvRDVNVjRkVjZjQTcya29WUzJOTk1HQlp6TGLSAXBBVV95cUxQOUZGdHdBUU9tMmhQQUlkR2x0QUFSMno5ZEtOME53UnRLdlZQMGM5UFViTmZGdzNydUNLMEFzMlhibS00YW9JY19vWWdUQlZFQ0tFR19jb0Q1TVY0ZFY2Y0E3MmtvVlMyTk5NR0Jaekxi?oc=5)
-
----
-
-### [한올 신약, 난치성 관절염 반응 확인…3상 설계가 고비](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQUZiamlaOVhrWkpoUDJOODA2WFQyakVwcHNPbzdiSndZMFBpMGJyc1U3NDNGNExhRm1hX1g3TjRQaFNuTWRGNE1EZDI0M29lX3RSeHpn?oc=5)
-
----
-
-### ["추워서 무릎 시큰한 줄 알았는데"…관절염 아닌 '이 질환'일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [매경헬스](https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYVhkUXppQ3h6NmN4SDFibEJJWENrSGNITjZWTVF1UXRQdXJjdGZycEpKSkR4b3JyUVhWVnZxcFBFOHltTkVTZFk4bnlwbkxrWk83VndGWGFpT1Q3MjN2TzhBWllVOUJ5M2hsTQ?oc=5)
-
----
-
-### [무릎 통증에 계단 오르내리기 힘들다면… 골관절염 신호일 수도](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">골관절염</span>
-
-<span class="news-basis">연결 근거: “골관절염” → 예측 적응증 ‘골관절염 (osteoarthritis)’ (L4)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KR2N2dVRKYUhCektSdmtudGJGTThidHFmZWVUTndMWXZyWVY3UkwxOU1EeEVPRUlESGdWdmFCY0Q3Ny0yVy1rNktZZFkwYmRTR21yeW9tWFhMQWRHejVtMlc5aEFCeldhVUJidg?oc=5)
 
 ---
 

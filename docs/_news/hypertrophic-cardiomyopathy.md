@@ -3,9 +3,9 @@ layout: default
 title: "비후성 심근병증 (hypertrophic cardiomyopathy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비후성 심근병증 (hypertrophic cardiomyopathy) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 1개."
+description: "비후성 심근병증 (hypertrophic cardiomyopathy) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 1개."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # 비후성 심근병증 (hypertrophic cardiomyopathy) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="비후성 심근병증 (hypertrophic cardiomyopathy) 관련 뉴스는 무엇인가요?">
-<strong>비후성 심근병증 (hypertrophic cardiomyopathy)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 1개입니다.
+<strong>비후성 심근병증 (hypertrophic cardiomyopathy)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (2건)
 
 ### [비후성 심근병증, 정밀 진단과 치료 전략의 최신 지견 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JSlFXbzlDWEdQYm5Kem1zWnpfLS1CdTlCdlR3MkpEVVd1MFNQRER0NlJrcmJBamdZQkU5V0k1Z2YtM0JORzMtZzFTYW0tQU8yU09YWg?oc=5)
 
@@ -45,14 +45,6 @@ last_modified_at: 2026-12-26
 2026-12-17
 
 출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKOWxKUEg0SzUxR293Y2hTVFFSMmtVbko0VlpvbTNXV0tfU3VrVWhoS1NUZ2hwSkhFbG9zN2N0Z3lELXJhUHFNLWRlMkd4cjNjeE5UNg?oc=5)
-
----
-
-### [[의료 연구 브리프] 복합 심장판막수술 최소침습 / 비후성 심근증 환자 유전자 / 관절염 치료제와 콜레스테롤](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
-
-2026-11-29
-
-출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
 
 ---
 

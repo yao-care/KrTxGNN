@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Benzbromarone 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/benzbromarone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Benzbromarone 관련 뉴스
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [LG화학 통풍 신약, 中 3상 모집 완료](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5)
+
+---
+
+### [LG화학 통풍신약 3상 들여다보니…200㎎ 요산 목표 달성률 55.4%](https://news.google.com/rss/articles/CBMickFVX3lxTFB0OWx5NGs2U0ZqSm9LUmZYUFNWWjQ0XzVESkFkVUtFbGpaczBlVnpQWE0zTkY3NVNDRzJzazRMSWFvXzZPMUNoTl9pVDI1VnJDaEhIM2tWdS1wN1BIckI5SzktVE1HVFVjdGJDYWE2RjVXZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTFB0OWx5NGs2U0ZqSm9LUmZYUFNWWjQ0XzVESkFkVUtFbGpaczBlVnpQWE0zTkY3NVNDRzJzazRMSWFvXzZPMUNoTl9pVDI1VnJDaEhIM2tWdS1wN1BIckI5SzktVE1HVFVjdGJDYWE2RjVXZw?oc=5)
+
+---
+
 ### [“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
 
 2026-12-28 <span class="news-indication-tag">혈압</span>
@@ -42,6 +62,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+---
+
+### [“아빠들 꿈의 차가 2천만 원대”…가죽 통풍시트까지 단 수입 세단 ‘화들짝’](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGpwRnRGbGVfRXVXazB3cFNRYk5mcEJYRjdlN2s1akQ0dHJwZl9xMWNKUlVxRXI2bkl5SWRXSUlFLWxWRlRFODFLYm0wRmNXQnpjVi0tQXM5NjB4LWdRcTBHS2dPSjNSR1ItV2Z0Tl9aaW12czlWM2pvZkVnTzc2MnJDUWx1Z9IBjgFBVV95cUxNYXo2ZzloakgycVZsakVFeGpTTGxiVFJlNlB6cHNTdkNIUkYtWXZuMGJsdjNIR2otV1ZsVjE2czJFZGZTcUJBT3dsMTNaVFlwV2xsNmVud2M2TjB0ZXlqWXQ3ZERkRVdEczMtWlpET0dFbFhpM3UwX2ZfdFd6dTJ5cUV6MVFXYXFiQ1RLMDF3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
+
+출처: [더위드카](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGpwRnRGbGVfRXVXazB3cFNRYk5mcEJYRjdlN2s1akQ0dHJwZl9xMWNKUlVxRXI2bkl5SWRXSUlFLWxWRlRFODFLYm0wRmNXQnpjVi0tQXM5NjB4LWdRcTBHS2dPSjNSR1ItV2Z0Tl9aaW12czlWM2pvZkVnTzc2MnJDUWx1Z9IBjgFBVV95cUxNYXo2ZzloakgycVZsakVFeGpTTGxiVFJlNlB6cHNTdkNIUkYtWXZuMGJsdjNIR2otV1ZsVjE2czJFZGZTcUJBT3dsMTNaVFlwV2xsNmVud2M2TjB0ZXlqWXQ3ZERkRVdEczMtWlpET0dFbFhpM3UwX2ZfdFd6dTJ5cUV6MVFXYXFiQ1RLMDF3?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQdIBckFVX3lxTFBZdjc3cVBsaC1ZdHV5NC1jamVyRDluVjJXNTIxZDl3SGF4eU9YczFvT2hRTVRvSmJlQXFLZGxfTVg4d0FHQmFFZzVJdVNPd3BQRWlsWTI2bWlhbnpsYm9ZbEJtZTBhQXIxZHB1SmQwaU5aQQ?oc=5)
-
----
-
-### [‘제24회 고혈압 주간 기념식 및 시민강좌’ 개최](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ1JnOWZiNGx2NXBoVkhEQkVEVWVYZDRlZmJqVVRlSzNTbFlWZS13eFFkcEFKOU5vY2ljQ1NXcmJ2cm1tUU8zOXZ5LUk3MTdpdnFLZ050a3pUT1BubWotbWhDSXIyVnc3V1E?oc=5)
-
-2026-12-08 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZ1JnOWZiNGx2NXBoVkhEQkVEVWVYZDRlZmJqVVRlSzNTbFlWZS13eFFkcEFKOU5vY2ljQ1NXcmJ2cm1tUU8zOXZ5LUk3MTdpdnFLZ050a3pUT1BubWotbWhDSXIyVnc3V1E?oc=5)
-
----
-
-### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBNckdEQWxpS3o0UVhkOUlUblFkd0M5YVVDUm5US3RqVkRMMXgxOFV5VUNuSkw0T0JmUG5kdkQ4QUZvZmZfa09paTg2SW1fY0oyaWpyQTUzeUF5WVQxZkh5eGhWVlkxajRYNnROSllJcG0wQQ?oc=5)
-
----
-
-### [한국고혈압관리협회, '제24회 고혈압 주간 기념식 및 시민강좌' 개최](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
-
-2026-12-08 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
 
 ---
 

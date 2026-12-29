@@ -3,9 +3,9 @@ layout: default
 title: "신장암 (renal carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 1개."
+description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 1개."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 신장암 (renal carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="신장암 (renal carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 1개입니다.
+<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (9건)
 
 ### [[GAM] 모더나 52주 신고가 ② 월가 '환호 반, 경계 반'...진짜 시험대는 신장암](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rdVo2UWRxSThHMTRVWUVKS0FiNzVScWhMMGdTeUFBcS1nU1JIek03bUxDcDdGZlhybi1zM3VGS0xDQ2F4bk1zaHRrSXBDUy1TcEZ5WXJUdV96UnVy?oc=5)
 
@@ -101,14 +101,6 @@ last_modified_at: 2026-12-28
 2026-12-01
 
 출처: [www.spressnews.com](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtd3ZHVmNSdGMzdVp3d2ZISUtxaldMUmxhUDJMeV9GRmY3ZTZoZHJCTFJ4elFJTy1mVUxoQ3lHcUEzX2Y3emozLWlRejY0WTBNRXZDSzRZVXF2Nmo5aGRvTDVIX2JaXzZFMlRWSVhn?oc=5)
-
----
-
-### [성균관대학교 강민용 교수팀, 암세포 공격하는 면역세포 ‘최종 탈진’ 신호 규명…면역항암제 효과 예측 길 열어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBuY1FDakF0dVU3M1hSRFRJNmc1a09oRDRsT09FeE1hRTUzd1pTaWNvMEZuejY4dkVCMTA4T0ZaZXd4bDRwYnFLVm9pS0tTLXo2T0RoOUFKZ3NDQ0g1VmpEc0RKWl9ObFd6YnlOUUVHa0c?oc=5)
-
-2026-11-29
-
-출처: [한국강사신문](https://news.google.com/rss/articles/CBMicEFVX3lxTFBuY1FDakF0dVU3M1hSRFRJNmc1a09oRDRsT09FeE1hRTUzd1pTaWNvMEZuejY4dkVCMTA4T0ZaZXd4bDRwYnFLVm9pS0tTLXo2T0RoOUFKZ3NDQ0g1VmpEc0RKWl9ObFd6YnlOUUVHa0c?oc=5)
 
 ---
 

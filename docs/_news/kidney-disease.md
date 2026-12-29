@@ -3,9 +3,9 @@ layout: default
 title: "신부전 (kidney disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신부전 (kidney disease) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 8개."
+description: "신부전 (kidney disease) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 8개."
 permalink: /news/kidney-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 신부전 (kidney disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="신부전 (kidney disease) 관련 뉴스는 무엇인가요?">
-<strong>신부전 (kidney disease)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 8개입니다.
+<strong>신부전 (kidney disease)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
 
@@ -49,6 +49,14 @@ last_modified_at: 2026-12-28
 2026-12-24
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
+
+---
+
+### [당뇨병 합병증으로 콩팥 나빠진 줄 알았더니··· 자세히 들여다 보면 달랐다](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUUJFOWMtSVpNZVFJaVFWZEJtNjNTSlpKaWlPMk1ZNWI1ZW5QalNqdDFlQl82OUI2akJzeTRmcERiNHl5YmFzQzJ5MVpST0JBN2ZnWHBSOURSQdIBX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV?oc=5)
+
+2026-12-23
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUUJFOWMtSVpNZVFJaVFWZEJtNjNTSlpKaWlPMk1ZNWI1ZW5QalNqdDFlQl82OUI2akJzeTRmcERiNHl5YmFzQzJ5MVpST0JBN2ZnWHBSOURSQdIBX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV?oc=5)
 
 ---
 

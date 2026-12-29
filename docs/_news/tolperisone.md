@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tolperisone 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/tolperisone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Tolperisone 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [서울아산병원, 중증 심장질환 치료 성과 담은 아웃컴스북 첫 발간 | 보도자료 | 프레스센터 - 서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUjRDeWI0Vi1CQl9aOEYyNGVmZy1EVTVUcC1PMWhCVThManVKUk1GZWowa3RNVGVsLVBPVnJDOGR1Qk9NYlA1dENmbFVTRHkxLWNOOGRiUVd3TnI5aEdXSkp4aFpleWJtaGdlYzlyMWtiZ3doTnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">심장질환</span>
+
+<span class="news-basis">연결 근거: “심장질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUjRDeWI0Vi1CQl9aOEYyNGVmZy1EVTVUcC1PMWhCVThManVKUk1GZWowa3RNVGVsLVBPVnJDOGR1Qk9NYlA1dENmbFVTRHkxLWNOOGRiUVd3TnI5aEdXSkp4aFpleWJtaGdlYzlyMWtiZ3doTnc?oc=5)
+
+---
 
 ### [“염증 폭발한다” 조금만 먹어도 몸에 부담인 ‘흔한 음식’](https://news.google.com/rss/articles/CBMif0FVX3lxTE56UFJFRmJHQnIwa1JrWjFCUVdqYkt1SnhBS3VESGpleFllN1lMQ3paNXBtaVVISDExejR3UUFJQkRXekU3bm81eXE4WTJPZWF2aG5hcHY3R05jMWtYYjQxaU8xZ3VDTW9wWmNGZ0ZRMW5DWWRONnJpRW9yemJFMzA?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [뉴스워커](https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcTBXUnExbG5ISDVXaUFHWm5DSWUweW5taVg3TWRUZVQ3SWV0VGlXdmpZcER5YnJJbEN5MGJ6MUFLV0wxSG84b19MRUswX2hDSGdiX0V4eXVYMVB3czdHUmczbjJiNUJ4SWpfeUFNU1FubF9B0gF0QVVfeXFMTWlxMFdScTFsbkhINVdpQUdabkNJZTB5bm1pWDdNZFRlVDdJZXRUaVd2allwRHlicklsQ3kwYnoxQUtXTDFIbzhvX0xFSzBfaENIZ2JfRXh5dVgxUHdzN0dSZzNuMmI1QnhJal95QU1TUW5sX0E?oc=5) · [충남일보](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqaDFrejdhRmJLZHJzODJPUnh4NUhCUnpSYWxva2lzem0yaU9nSkNIQXdJVHZFS1ktTEw3Y1M5MVlwalBiQkVuWmlzVzVwOGtXM2liN0E0UlZyUXhmUUJnYm5XaFZTUmR2bVNKT1BJZE5rRUE?oc=5)
-
----
-
-### [LG화학, 한국머크 심혈관질환 치료제 '콩코르' 국내 독점판매 계약 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
 
 ---
 

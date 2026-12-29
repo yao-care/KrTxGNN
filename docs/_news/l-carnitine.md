@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "L-Carnitine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/l-carnitine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # L-Carnitine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="L-Carnitine 관련 뉴스는 무엇인가요?">
-<strong>L-Carnitine</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 10개입니다.
+<strong>L-Carnitine</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/l-carnitine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (33건)
+## 관련 뉴스 (36건)
+
+### [LG화학 통풍 신약, 中 3상 모집 완료](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5)
+
+---
+
+### [LG화학 통풍신약 3상 들여다보니…200㎎ 요산 목표 달성률 55.4%](https://news.google.com/rss/articles/CBMickFVX3lxTFB0OWx5NGs2U0ZqSm9LUmZYUFNWWjQ0XzVESkFkVUtFbGpaczBlVnpQWE0zTkY3NVNDRzJzazRMSWFvXzZPMUNoTl9pVDI1VnJDaEhIM2tWdS1wN1BIckI5SzktVE1HVFVjdGJDYWE2RjVXZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTFB0OWx5NGs2U0ZqSm9LUmZYUFNWWjQ0XzVESkFkVUtFbGpaczBlVnpQWE0zTkY3NVNDRzJzazRMSWFvXzZPMUNoTl9pVDI1VnJDaEhIM2tWdS1wN1BIckI5SzktVE1HVFVjdGJDYWE2RjVXZw?oc=5)
+
+---
+
+### [“아빠들 꿈의 차가 2천만 원대”…가죽 통풍시트까지 단 수입 세단 ‘화들짝’](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGpwRnRGbGVfRXVXazB3cFNRYk5mcEJYRjdlN2s1akQ0dHJwZl9xMWNKUlVxRXI2bkl5SWRXSUlFLWxWRlRFODFLYm0wRmNXQnpjVi0tQXM5NjB4LWdRcTBHS2dPSjNSR1ItV2Z0Tl9aaW12czlWM2pvZkVnTzc2MnJDUWx1Z9IBjgFBVV95cUxNYXo2ZzloakgycVZsakVFeGpTTGxiVFJlNlB6cHNTdkNIUkYtWXZuMGJsdjNIR2otV1ZsVjE2czJFZGZTcUJBT3dsMTNaVFlwV2xsNmVud2M2TjB0ZXlqWXQ3ZERkRVdEczMtWlpET0dFbFhpM3UwX2ZfdFd6dTJ5cUV6MVFXYXFiQ1RLMDF3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">통풍</span>
+
+<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘gout’ (L5)</span>
+
+출처: [더위드카](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGpwRnRGbGVfRXVXazB3cFNRYk5mcEJYRjdlN2s1akQ0dHJwZl9xMWNKUlVxRXI2bkl5SWRXSUlFLWxWRlRFODFLYm0wRmNXQnpjVi0tQXM5NjB4LWdRcTBHS2dPSjNSR1ItV2Z0Tl9aaW12czlWM2pvZkVnTzc2MnJDUWx1Z9IBjgFBVV95cUxNYXo2ZzloakgycVZsakVFeGpTTGxiVFJlNlB6cHNTdkNIUkYtWXZuMGJsdjNIR2otV1ZsVjE2czJFZGZTcUJBT3dsMTNaVFlwV2xsNmVud2M2TjB0ZXlqWXQ3ZERkRVdEczMtWlpET0dFbFhpM3UwX2ZfdFd6dTJ5cUV6MVFXYXFiQ1RLMDF3?oc=5)
+
+---
 
 ### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 

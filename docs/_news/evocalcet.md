@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Evocalcet 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/evocalcet/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Evocalcet 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Evocalcet 관련 뉴스는 무엇인가요?">
-<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (17건)
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
 
@@ -59,6 +59,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
+
+---
+
+### [당뇨병 합병증으로 콩팥 나빠진 줄 알았더니··· 자세히 들여다 보면 달랐다](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUUJFOWMtSVpNZVFJaVFWZEJtNjNTSlpKaWlPMk1ZNWI1ZW5QalNqdDFlQl82OUI2akJzeTRmcERiNHl5YmFzQzJ5MVpST0JBN2ZnWHBSOURSQdIBX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUUJFOWMtSVpNZVFJaVFWZEJtNjNTSlpKaWlPMk1ZNWI1ZW5QalNqdDFlQl82OUI2akJzeTRmcERiNHl5YmFzQzJ5MVpST0JBN2ZnWHBSOURSQdIBX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV?oc=5)
 
 ---
 

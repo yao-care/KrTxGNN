@@ -3,9 +3,9 @@ layout: default
 title: "파킨슨병 (parkinson disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "파킨슨병 (parkinson disease) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 4개."
+description: "파킨슨병 (parkinson disease) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 4개."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 파킨슨병 (parkinson disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="파킨슨병 (parkinson disease) 관련 뉴스는 무엇인가요?">
-<strong>파킨슨병 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 4개입니다.
+<strong>파킨슨병 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [잔을 들 때마다 떨리는 손…단순 노화 아닌 ‘본태성 떨림’일 수 있다](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZTFDcmZsQmZSX2dMV2pJVS1hV21rNkVnSy12YVdwSzdZV193alJwd09hMUdQWXRwanlla3BsSlp0aG1VS0RqNElGdVFGcE13V3V4blBYdzBGZENqbXF0dEJWZWVwendxem9QMW9CczlBeDBVeWpzOHJ6Umk4VEg4T0VoNA?oc=5)
+
+2026-12-29
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZTFDcmZsQmZSX2dMV2pJVS1hV21rNkVnSy12YVdwSzdZV193alJwd09hMUdQWXRwanlla3BsSlp0aG1VS0RqNElGdVFGcE13V3V4blBYdzBGZENqbXF0dEJWZWVwendxem9QMW9CczlBeDBVeWpzOHJ6Umk4VEg4T0VoNA?oc=5)
+
+---
 
 ### ["혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdDlaVkJyajk0OEZQUEVfSnBMbDRxQ25icHlGVmM3VmxQMUxoN3VnSFJVdzdnSXBaRjB4X01iVGVSdktZTVU1allrRF82aGpmUVJCNFZJNmxSSHZCckdDNW1xRHVWV2puV19QRzVZZ1cxQjN6Ml81bUFQY25sRUlTUnlIRVhMa18zYkVqQ0NHNF9zNjNjQmpWZHQ1ai1Ccm5VV19PSHhyYTdmZTBrbmxDaDJCd05WeWZOYVZpWnp2ZnNtWGs?oc=5)
 

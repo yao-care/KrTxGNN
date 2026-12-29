@@ -3,9 +3,9 @@ layout: default
 title: "만성폐쇄성폐질환 (copd) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "만성폐쇄성폐질환 (copd) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 2개."
+description: "만성폐쇄성폐질환 (copd) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 2개."
 permalink: /news/copd/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # 만성폐쇄성폐질환 (copd) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="만성폐쇄성폐질환 (copd) 관련 뉴스는 무엇인가요?">
-<strong>만성폐쇄성폐질환 (copd)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 2개입니다.
+<strong>만성폐쇄성폐질환 (copd)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (16건)
+
+### [공개클리닉 웰 - 만성폐쇄성폐질환, 조기 발견과 치료로 폐 건강을 지켜라 (동아대학교병원 호흡기내과 엄수정 교수)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PQndRZm00ZW9GZ1FpNExQUDlSdllNbENPNHZnd0kzajg2S1Q1OFVkU05CQ1RkdXFuZ0twNERKTE90N292SU13?oc=5)
+
+2026-12-28
+
+출처: [www.knn.co.kr](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PQndRZm00ZW9GZ1FpNExQUDlSdllNbENPNHZnd0kzajg2S1Q1OFVkU05CQ1RkdXFuZ0twNERKTE90N292SU13?oc=5)
+
+---
+
+### ["나이 탓인 줄 알았는데…" 계단 오를 때 숨 차면 'COPD' 의심해야](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tTUZJaGM3cWR5LTJaZXJtLWRsMVlaTTMtWkZCX2wwYTlyZ3F3R2pvaUpIcHNXMjlaaFRpNlpiczh4LUhHSnZHLUVYQWxYcHRMQU1jWnk4b1U1UEJISTFaZTYxWW93Q0xGMVRHRzR0S1RSMS1aZlROTQ?oc=5)
+
+2026-12-26
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tTUZJaGM3cWR5LTJaZXJtLWRsMVlaTTMtWkZCX2wwYTlyZ3F3R2pvaUpIcHNXMjlaaFRpNlpiczh4LUhHSnZHLUVYQWxYcHRMQU1jWnk4b1U1UEJISTFaZTYxWW93Q0xGMVRHRzR0S1RSMS1aZlROTQ?oc=5)
+
+---
 
 ### [원광대병원 호흡기내과 황기은 교수, 국가폐암검진 활용 COPD 연구 논문 2편 잇따라 게재](https://news.google.com/rss/articles/CBMia0FVX3lxTE82Tzd1Ny14bDBXUXBKVFhZMUpRVXJ0bDBOSUoyNERoMFp0SFkxYjFuVkxzSFpwTlBMRzRlbnZNaW04SDhUbjBENDdwZk9MaWVWWkdlcGZodG91OG5SQ241dmhwX19lVVhHOFln?oc=5)
 

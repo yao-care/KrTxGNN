@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Captopril 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/captopril/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Captopril 관련 뉴스
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [“GLP-1 계열 비만약, 음주·과소비 문제까지 개선”](https://news.google.com/rss/articles/CBMif0FVX3lxTE56YUxZb0pRZnp3cjh4LW1jenk0aHZZd1BnS1hGTWU0MVgwMm9wVkxWUXpfNVI2bHpRN3BvcEZIR20yVDhYdHd4NWxRUVk4OS1tOWFrVnRETlFXWm1ORnVaRTNjR01vNmtieXAwT0VreFF5eXVZd19GSUxuejhrSTA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE56YUxZb0pRZnp3cjh4LW1jenk0aHZZd1BnS1hGTWU0MVgwMm9wVkxWUXpfNVI2bHpRN3BvcEZIR20yVDhYdHd4NWxRUVk4OS1tOWFrVnRETlFXWm1ORnVaRTNjR01vNmtieXAwT0VreFF5eXVZd19GSUxuejhrSTA?oc=5)
+
+---
+
 ### [지난해 사망자 10명 중 8명 암·당뇨병 등 만성질환…진료비는 97조원](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TRzB6dGN5SU9JVjFUOVdBeTZFcF9lWFhLQUZoSnRhb3ZUaHpoNkdzX0lqeEd6am4zZFRYUDZtN216MHM5eHFVcEYzbWZHUkpjdXFqcWczMDNRaHBmVmR5S2FnSXlVQQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
@@ -54,6 +64,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+---
+
+### [점심 맛있게 먹고 카페에 앉아 수다 타임?···건강 위해 식후 딱 ‘10분’만 투자하세요](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OLV80eGpfSUowa0gxRTJxTGJ5T2l1MWpnNUxuRlZNaEdaRUNwdDJFeXJfLWE5TzMxV3lKYW1hcGhnZGxGb00zVDJyMTJtVkFRelFpcWhHTkVHQdIBX0FVX3lxTFBZWkF4OHdjeVJlYVF4c3FwSkJYSGVUTTZiXzBORE9DektOZkVSWFlpREpZbmRNUXIyNlpLRllUaWc0c0FhRmwtYXEwX0U2c004aUxKSUE0R1pkNFFZWFJV?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OLV80eGpfSUowa0gxRTJxTGJ5T2l1MWpnNUxuRlZNaEdaRUNwdDJFeXJfLWE5TzMxV3lKYW1hcGhnZGxGb00zVDJyMTJtVkFRelFpcWhHTkVHQdIBX0FVX3lxTFBZWkF4OHdjeVJlYVF4c3FwSkJYSGVUTTZiXzBORE9DektOZkVSWFlpREpZbmRNUXIyNlpLRllUaWc0c0FhRmwtYXEwX0U2c004aUxKSUE0R1pkNFFZWFJV?oc=5)
 
 ---
 
@@ -447,6 +467,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [당뇨병 합병증으로 콩팥 나빠진 줄 알았더니··· 자세히 들여다 보면 달랐다](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUUJFOWMtSVpNZVFJaVFWZEJtNjNTSlpKaWlPMk1ZNWI1ZW5QalNqdDFlQl82OUI2akJzeTRmcERiNHl5YmFzQzJ5MVpST0JBN2ZnWHBSOURSQdIBX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV?oc=5)
+
+2026-12-23 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUUJFOWMtSVpNZVFJaVFWZEJtNjNTSlpKaWlPMk1ZNWI1ZW5QalNqdDFlQl82OUI2akJzeTRmcERiNHl5YmFzQzJ5MVpST0JBN2ZnWHBSOURSQdIBX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV?oc=5)
+
+---
+
 ### [당뇨병 합병증으로 콩팥 나빠진 줄 알았더니··· 자세히 들여다보면 달랐다](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV0gFfQVVfeXFMT1g5ZU9OZ3JLZHN6bktPWWlILXBrcDRPNF9PZVJpQ1N2MHp2Ny1JR1Vwa09BRHV2bm9NRlg2STk3dnV0OE9SMnoyYUpIa01JZ2hmcmI5T2dKSlJyaGdNQ1U?oc=5)
 
 2026-12-23 <span class="news-indication-tag">당뇨병</span>
@@ -504,36 +534,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QT2hUU21KQllYQ3lXM3BMdGxEQmJNdXlFNTVXNGtrTW1GSFI5SDJSWlhKdldSa3Y4TF9LTTBoeUdlRWhXdlRPNmFPdkRwTFZnOEIzMW9ydHI?oc=5)
-
----
-
-### [서울대병원, 당뇨병콩팥병 정밀의료 4단계 모델 제시 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE85TkFfenUyUVVaVlNTVS1aODRTQjNGZDdEMFhxTHdMSjJsdkZNb1p4LXl4OFVTX1hxZUxpUDlzd0pySGlzUXJPWFVydXdzc0NSbndYOUFZbw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE85TkFfenUyUVVaVlNTVS1aODRTQjNGZDdEMFhxTHdMSjJsdkZNb1p4LXl4OFVTX1hxZUxpUDlzd0pySGlzUXJPWFVydXdzc0NSbndYOUFZbw?oc=5)
-
----
-
-### [“인생에서 가장 후회하는 일” 당뇨병 방치했던 30대 여성, 결국 ‘심부전’ 진단](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZRGNfbWlRUGItcXZTM2hMcDFtejNQbmtjLU9tSmp5Q0kyOXF5eGdUcmxtRUdKVlVvYzFlM1c1eVlwNFNXenRfY2ljSmNURHZEOWIzSXRPM1BZRkptME5ZNDVxajRRRVJlODExUkNDa2tUeVRuamIwT015OGFEMDQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZRGNfbWlRUGItcXZTM2hMcDFtejNQbmtjLU9tSmp5Q0kyOXF5eGdUcmxtRUdKVlVvYzFlM1c1eVlwNFNXenRfY2ljSmNURHZEOWIzSXRPM1BZRkptME5ZNDVxajRRRVJlODExUkNDa2tUeVRuamIwT015OGFEMDQ?oc=5)
-
----
-
-### [엘리베이터 대신 하루 50계단, 심장병·뇌졸중 위험 20% 갈랐다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeE15bXphRXkwRk1sVGFkSlhVeDJPWGZ0eDUyeGJUV3ljUFBqejlON25BN0xoWXc2Sk9IV2djU19zSDNROENBS0NndTZwVnM2d2ZGejg2VmdyMmI1R2RtTy1NZW56ZUU?oc=5)
-
-2026-12-22 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeE15bXphRXkwRk1sVGFkSlhVeDJPWGZ0eDUyeGJUV3ljUFBqejlON25BN0xoWXc2Sk9IV2djU19zSDNROENBS0NndTZwVnM2d2ZGejg2VmdyMmI1R2RtTy1NZW56ZUU?oc=5)
 
 ---
 

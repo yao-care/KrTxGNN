@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetazolamide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Acetazolamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Acetazolamide 관련 뉴스는 무엇인가요?">
-<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-27
 <li><strong>근거 수준</strong>: L5</li>
 <li><strong>예측 적응증 (10개)</strong>:<ul>
 <li>운동 유발성 악성 고열증 (exercise-induced malignant hyperthermia)</li>
-<li class="indication-matched">hypertrophic cardiomyopathy<span class="indication-tag">📰 비후성 심근증</span></li>
+<li class="indication-matched">hypertrophic cardiomyopathy<span class="indication-tag">📰 비후성 심근병증</span></li>
 <li>congenital myopathy with excess of thin filaments</li>
 <li>hypertrophic cardiomyopathy due to intensive athletic training</li>
 <li>distal myopathy, Tateyama type</li>
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (41건)
+## 관련 뉴스 (43건)
+
+### [공개클리닉 웰 - 만성폐쇄성폐질환, 조기 발견과 치료로 폐 건강을 지켜라 (동아대학교병원 호흡기내과 엄수정 교수)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PQndRZm00ZW9GZ1FpNExQUDlSdllNbENPNHZnd0kzajg2S1Q1OFVkU05CQ1RkdXFuZ0twNERKTE90N292SU13?oc=5)
+
+2026-12-28 <span class="news-indication-tag">만성폐쇄성폐질환</span>
+
+<span class="news-basis">연결 근거: “만성폐쇄성폐질환” → 기존 적응증</span>
+
+출처: [www.knn.co.kr](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PQndRZm00ZW9GZ1FpNExQUDlSdllNbENPNHZnd0kzajg2S1Q1OFVkU05CQ1RkdXFuZ0twNERKTE90N292SU13?oc=5)
+
+---
+
+### ["나이 탓인 줄 알았는데…" 계단 오를 때 숨 차면 'COPD' 의심해야](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tTUZJaGM3cWR5LTJaZXJtLWRsMVlaTTMtWkZCX2wwYTlyZ3F3R2pvaUpIcHNXMjlaaFRpNlpiczh4LUhHSnZHLUVYQWxYcHRMQU1jWnk4b1U1UEJISTFaZTYxWW93Q0xGMVRHRzR0S1RSMS1aZlROTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">copd</span>
+
+<span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tTUZJaGM3cWR5LTJaZXJtLWRsMVlaTTMtWkZCX2wwYTlyZ3F3R2pvaUpIcHNXMjlaaFRpNlpiczh4LUhHSnZHLUVYQWxYcHRMQU1jWnk4b1U1UEJISTFaZTYxWW93Q0xGMVRHRzR0S1RSMS1aZlROTQ?oc=5)
+
+---
+
+### [쇼그렌병 환자, 녹내장 위험↑…눈 표면뿐 아니라 시신경도 점검해야](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPd0FWWXdsdTBvZHFpUUNsSlh3djFXYVNQVmJWakFySnI2c3ZKOVRqcnB2WFpGV202NmR1RkkxaVk5dEx5NGtjbXdrX1MzOUE2RlI5X2cycm9RbjdZYk55WUVOYloxT0JvT0pjdg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">녹내장</span>
+
+<span class="news-basis">연결 근거: “녹내장” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPd0FWWXdsdTBvZHFpUUNsSlh3djFXYVNQVmJWakFySnI2c3ZKOVRqcnB2WFpGV202NmR1RkkxaVk5dEx5NGtjbXdrX1MzOUE2RlI5X2cycm9RbjdZYk55WUVOYloxT0JvT0pjdg?oc=5)
+
+---
 
 ### [원광대병원 호흡기내과 황기은 교수, 국가폐암검진 활용 COPD 연구 논문 2편 잇따라 게재](https://news.google.com/rss/articles/CBMia0FVX3lxTE82Tzd1Ny14bDBXUXBKVFhZMUpRVXJ0bDBOSUoyNERoMFp0SFkxYjFuVkxzSFpwTlBMRzRlbnZNaW04SDhUbjBENDdwZk9MaWVWWkdlcGZodG91OG5SQ241dmhwX19lVVhHOFln?oc=5)
 
@@ -441,16 +471,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
 
 출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5) · [메디팜뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9oRFZ1R3htNkd4NmRobHBIRlJJTTYyY2NiaFJaUDh1akJ3VDB3QWkwaEFTeDZhQnNvUVBNNlhXYk5QWjV2OGNCbWdDZVFOVUsxTk5kQTNrNy1xNzBwNkZfc3dEc2FMYi05a2hoZGN5S3NpZ9IBdkFVX3lxTE1KY29UY2p0MDlwMkpTYnhiWkZxNzZ2NWJJRmZKbDZlNmx2c296MkpabUhlNkhMYTlnT3hPWnFIc1hMeG9salVfVFZwT1JTWjZZWG50cFhyLWU4UU5QNFJMcUVLM1lwMl9rOE84OGtOMGIta29zalE?oc=5) · [약업닷컴](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkRWUFVpY2RrUHc2MVpNbmdkNF91NTE1UkhnVnNCWGY5dndUeWlmUWdpYUpZb0tEUjhqNEZwZm1NMFRyWUVoXzVXOHJEQ19EeHI2TXd5OWduNXNHNWJhcVdTaWRIbHhCcDdPZmdvU3VSNnQwUTFaUGp6X3V4V2pLcE9rT0V3SUtzSjBDdGpwQWl4S0JlUEdhMQ?oc=5)
-
----
-
-### [[의료 연구 브리프] 복합 심장판막수술 최소침습 / 비후성 심근증 환자 유전자 / 관절염 치료제와 콜레스테롤](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">비후성 심근증</span>
-
-<span class="news-basis">연결 근거: “비후성 심근증” → 예측 적응증 ‘hypertrophic cardiomyopathy’ (L5)</span>
-
-출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYzM0elhhN2x0NVhFSWp5UzJHUUJpX3ZxX1FCeHc0Q2p5V2R0SXg2cG5pd2tGM2NTU0w0Uzd5Qjd3bF9sUFB3UkhzRndIN29kTHI2cVg3OGZuZzczWjR2UkVVSkpDVC1rblE?oc=5)
 
 ---
 
