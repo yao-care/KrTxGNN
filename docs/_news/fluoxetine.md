@@ -42,6 +42,16 @@ last_modified_at: 2026-12-29
 
 ## 관련 뉴스 (50건)
 
+### [[어제보다 행복하기] 규칙적인 운동](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [천지일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+---
+
 ### [“부모의 심한 우울증, 자녀 치매 위험 높인다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE9scm42aEM0LXM3OGNXMnduUUhnWXdsd0RLNFRfZEJqUHpvbUJkbHd1Qk9DZWNycUh3SkFjb1JONjJGNURhWG5FSDhRcHVRYmV4STEyNmRvSGU5NTNOeUg0Q3NJTm1YWTN6Q25FMS1DVDhBcmhuNXM4VXJrazY2LTg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">치매</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [KNEWSLA](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UR0twR19KbEFuUjd0M0EtMWJnd2k5UW9HMVVmTDI0R0IxZjdQOS1ERU0yZE44SzN2NHBlaE04ZXdNNXBXMG4wYzJoSi1sWGZsanZxWkthV0lhak90ZkE?oc=5)
-
----
-
-### [건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
 
 ---
 

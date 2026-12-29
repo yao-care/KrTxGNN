@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "심장질환 (heart disease) 관련 뉴스"
+title: "심장병 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심장질환 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 4개."
+description: "심장병 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 4개."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-29
 ---
 
-# 심장질환 (heart disease) 관련 뉴스
+# 심장병 (heart disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="심장질환 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심장질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 4개입니다.
+<p class="key-answer" data-question="심장병 (heart disease) 관련 뉴스는 무엇인가요?">
+<strong>심장병 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘심장질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘심장병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -34,6 +34,22 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [식물성 식단, 식품 구성별 혈중 대사물질 차이](https://news.google.com/rss/articles/CBMiZkFVX3lxTE94UEx5T09UVkVINTQtV0N1RkN2X1VjSGRkMmtkUFlkZzVMQUNUUHh5dkk1NmpMaUR6WWJPbFlwTjBlVHVkQ0J1THVSNVlhLUZWc1p3YUUySnB6cVFOSmlDd2o0UUxDUQ?oc=5)
+
+2026-12-29
+
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE94UEx5T09UVkVINTQtV0N1RkN2X1VjSGRkMmtkUFlkZzVMQUNUUHh5dkk1NmpMaUR6WWJPbFlwTjBlVHVkQ0J1THVSNVlhLUZWc1p3YUUySnB6cVFOSmlDd2o0UUxDUQ?oc=5)
+
+---
+
+### [“40세 전인데 벌써 고지혈증?”… ‘이 약’ 먹었더니 심장병·뇌졸중 위험 낮아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZmJZUGRmLXBCT1pMSGNQR0tNWGI5eUpCNWpJVTN6T3JKb28teE9nQUk5TGMzQnZhNjVvZmotQXZOeEJXYjRVSmtSTjY4Vkwyay1jVkZONHhYdzJOUFdvWEZIaWJqT0NQaUE?oc=5)
+
+2026-12-29
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZmJZUGRmLXBCT1pMSGNQR0tNWGI5eUpCNWpJVTN6T3JKb28teE9nQUk5TGMzQnZhNjVvZmotQXZOeEJXYjRVSmtSTjY4Vkwyay1jVkZONHhYdzJOUFdvWEZIaWJqT0NQaUE?oc=5)
+
+---
 
 ### [서울아산병원, 중증 심장질환 치료 성과 담은 아웃컴스북 첫 발간 | 보도자료 | 프레스센터 - 서울아산병원 뉴스룸](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUjRDeWI0Vi1CQl9aOEYyNGVmZy1EVTVUcC1PMWhCVThManVKUk1GZWowa3RNVGVsLVBPVnJDOGR1Qk9NYlA1dENmbFVTRHkxLWNOOGRiUVd3TnI5aEdXSkp4aFpleWJtaGdlYzlyMWtiZ3doTnc?oc=5)
 
@@ -56,14 +72,6 @@ last_modified_at: 2026-12-29
 2026-12-28
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kTGlwMnZJR19XTWl4UXE1WmFubUF2bkRnSWtwbEN5bUd4RDlrTGpCR3VXNGVYMG9yT1AtZk1wNkY4QUJlZnpTUTBYNEZvZTg4THR1bEFNQTJVVVVyWS1NRlozOTFWSDdpUFE?oc=5)
-
----
-
-### [고위험 청년, 스타틴 개입 시점을 다시 따져야 한다](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSFlyZ2xXSTdfdkdLaVBlNWZjdWszQTd5bWlsNGtMOVZIR2RMTUR0QmFJQlpXd01zUVBwdFI3dVUweThzSmMwckVHV0E4b0ozZFRn?oc=5)
-
-2026-12-28
-
-출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSFlyZ2xXSTdfdkdLaVBlNWZjdWszQTd5bWlsNGtMOVZIR2RMTUR0QmFJQlpXd01zUVBwdFI3dVUweThzSmMwckVHV0E4b0ozZFRn?oc=5)
 
 ---
 
@@ -424,14 +432,6 @@ last_modified_at: 2026-12-29
 2026-12-08
 
 출처: [뉴스워커](https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcTBXUnExbG5ISDVXaUFHWm5DSWUweW5taVg3TWRUZVQ3SWV0VGlXdmpZcER5YnJJbEN5MGJ6MUFLV0wxSG84b19MRUswX2hDSGdiX0V4eXVYMVB3czdHUmczbjJiNUJ4SWpfeUFNU1FubF9B0gF0QVVfeXFMTWlxMFdScTFsbkhINVdpQUdabkNJZTB5bm1pWDdNZFRlVDdJZXRUaVd2allwRHlicklsQ3kwYnoxQUtXTDFIbzhvX0xFSzBfaENIZ2JfRXh5dVgxUHdzN0dSZzNuMmI1QnhJal95QU1TUW5sX0E?oc=5) · [충남일보](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqaDFrejdhRmJLZHJzODJPUnh4NUhCUnpSYWxva2lzem0yaU9nSkNIQXdJVHZFS1ktTEw3Y1M5MVlwalBiQkVuWmlzVzVwOGtXM2liN0E0UlZyUXhmUUJnYm5XaFZTUmR2bVNKT1BJZE5rRUE?oc=5)
-
----
-
-### [LG화학, 한국머크 심혈관질환 치료제 '콩코르' 국내 독점판매 계약 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
-
-2026-12-08
-
-출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Olanzapine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # Olanzapine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Olanzapine 관련 뉴스는 무엇인가요?">
-<strong>Olanzapine</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Olanzapine</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (15건)
+
+### [양극성장애 임상심리사k의 일기](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hazh4bXdCcWZGY3pteXZ0QzY5TGhIU2Z4VTNWMGhyX3VrRFgtSGhUOE54U2laNnJ6a1ZYZWtSQk5KUlcwRnBfd01TUHUtTDhOd1E1Wg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">양극성장애</span>
+
+<span class="news-basis">연결 근거: “양극성장애” → 기존 적응증</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hazh4bXdCcWZGY3pteXZ0QzY5TGhIU2Z4VTNWMGhyX3VrRFgtSGhUOE54U2laNnJ6a1ZYZWtSQk5KUlcwRnBfd01TUHUtTDhOd1E1Wg?oc=5)
+
+---
+
+### [테바 조현병‧양극성 장애 초조 치료제 FDA 허가](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">조현병</span> <span class="news-indication-tag">양극성 장애</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증; “양극성 장애” → 기존 적응증</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
+
+---
 
 ### [70년 묵은 조현병 치료 공식...코로나 잡은 mRNA로 새 길 연다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
 

@@ -42,13 +42,13 @@ last_modified_at: 2026-12-29
 
 ## 관련 뉴스 (50건)
 
-### [“또 가슴 뛰고 어지럽다” 방치하다간 만성화… 공황장애·자율신경실조증 ‘구별이 생명’](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
+### [신장 건강의 숨은 조력자 칼륨…어떤 음식 먹어야 할까?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
 
-2026-12-29 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">강박증</span> <span class="news-indication-tag">불안</span>
+2026-12-29 <span class="news-indication-tag">혈압</span>
 
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
-출처: [스포츠동아](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
 
 ---
 

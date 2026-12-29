@@ -45,6 +45,14 @@ last_modified_at: 2026-12-29
 
 ## 관련 뉴스 (50건)
 
+### [[어제보다 행복하기] 규칙적인 운동](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+2026-12-29
+
+출처: [천지일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+---
+
 ### [“부모의 심한 우울증, 자녀 치매 위험 높인다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE9scm42aEM0LXM3OGNXMnduUUhnWXdsd0RLNFRfZEJqUHpvbUJkbHd1Qk9DZWNycUh3SkFjb1JONjJGNURhWG5FSDhRcHVRYmV4STEyNmRvSGU5NTNOeUg0Q3NJTm1YWTN6Q25FMS1DVDhBcmhuNXM4VXJrazY2LTg?oc=5)
 
 2026-12-29
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-29
 2026-12-18
 
 출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTFBDT0M3LWRRWl9LcFhOM3NkZTBjQzBSempMN3VmcXdJaF9zdWZxd0JaX1k4LXhQTVNZZmhOXzBtN1RyVnNoZVNaaVFkM01VajQxLUJRNWR3VTF5X0p1bndDcndXUmVBWnpLOElkaW5rN2padw?oc=5)
-
----
-
-### [임신 중 '우울증' 방치했더니 아이에게 나타난 변화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
-
-2026-12-17
-
-출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwX2VaQV9zUkJYOU54NGVjYk9pSF9LdEpudWp3X3V5bzNMZ1hMZXg5eHdaZEhMRzVua01qOXlwZWZ1V205Y1JjOGRtVVZ1YWV0OVNkZUVnTzJCcXJNOWtuVGNYanVmZkpYZ3IxVg?oc=5)
 
 ---
 

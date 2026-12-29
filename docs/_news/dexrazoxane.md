@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dexrazoxane 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (23건)
+
+### [몸에 붙이는 패치로 소변량 확인…신경인성방광 환자 방광 과팽창·요로감염 예방 기대 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sbWcxclZOSkdEcmNfcWtSeXJSb2FCcmRfanNJR2hkLVYxTXhUVFNWLUJoTnB2RWZnX203N3dRV1RLa25PeDQtTTQ5OUw3UFR0eWQ1ZVNXcw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sbWcxclZOSkdEcmNfcWtSeXJSb2FCcmRfanNJR2hkLVYxTXhUVFNWLUJoTnB2RWZnX203N3dRV1RLa25PeDQtTTQ5OUw3UFR0eWQ1ZVNXcw?oc=5)
+
+---
+
+### [붙이는 패치로 소변량 확인…신경인성방광 과팽창·요로감염 예방 기대](https://news.google.com/rss/articles/CBMiREFVX3lxTE5ObGZuakhNcHk3SlliVlJXeXg3cUt1dHNJQnlmQ1ljZ3lHMHRrQmwxZ0lNS1JsR0FRRG1DakNPUlBlanZ3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5ObGZuakhNcHk3SlliVlJXeXg3cUt1dHNJQnlmQ1ljZ3lHMHRrQmwxZ0lNS1JsR0FRRG1DakNPUlBlanZ3?oc=5)
+
+---
+
+### [건국대병원 김아람 교수-단국대 김세환 교수 연구팀, 몸에 붙이는 패치로 신경인성방광 환자 방광 과팽창·요로감염 예방 기대](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CTHlBSk5SdkEzc05DdEVjNEtxWUsxOUsyaVlWbFUwa2xieENGX1czX1I3bjZoazhpR3JJdUNxSmY0bmF0SUd1TDNYcGlKUW9kOXQzN2xKdVN4Q2VKelE3VHFoeDNSTV9MTHkzaHZKNy0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
+
+출처: [데일리메디팜](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CTHlBSk5SdkEzc05DdEVjNEtxWUsxOUsyaVlWbFUwa2xieENGX1czX1I3bjZoazhpR3JJdUNxSmY0bmF0SUd1TDNYcGlKUW9kOXQzN2xKdVN4Q2VKelE3VHFoeDNSTV9MTHkzaHZKNy0?oc=5)
+
+---
 
 ### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
 

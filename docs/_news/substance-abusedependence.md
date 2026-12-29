@@ -3,9 +3,9 @@ layout: default
 title: "약물 남용 (substance abuse/dependence) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "약물 남용 (substance abuse/dependence) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 1개."
+description: "약물 남용 (substance abuse/dependence) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 1개."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # 약물 남용 (substance abuse/dependence) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="약물 남용 (substance abuse/dependence) 관련 뉴스는 무엇인가요?">
-<strong>약물 남용 (substance abuse/dependence)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 1개입니다.
+<strong>약물 남용 (substance abuse/dependence)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [“외모·성적 압박이 약물 남용 부른다”…위험군 청소년 42% 식욕억제제 경험](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZLVdIeWxSTkd1S0FPNXNfWDlwb3lYRGZONC1jYUZibHdkMVlUd081OGxSQUNXTFJUb2phZTlMbmM3SU56NTZ2QW9jbDZTRlN1Tjc5eGdB?oc=5)
+
+2026-12-27
+
+출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZLVdIeWxSTkd1S0FPNXNfWDlwb3lYRGZONC1jYUZibHdkMVlUd081OGxSQUNXTFJUb2phZTlMbmM3SU56NTZ2QW9jbDZTRlN1Tjc5eGdB?oc=5)
+
+---
 
 ### [약물 남용을 근절하기 위해 '집집마다 방문하여 모든 집을 확인하고 모든 개인을 파악하는 것'이 필요합니다.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUdONWtZeWpzS2RwZlpiN1c0aWg3QjZ1ZkpqSUw1Z1djT1ZfT1l5NUtMYXZLRWtNeWRGYnVZQmMwWVV4NXBKM3E2ZHNJSnN2MlBQUG5LQVFqcG9VYkVhUzE1dEtzRk5aWGM5OTg2V004OTFvU3pBTGtlNnRDX0wzdG5jVWJJQU1USkxibEh4cTVfUmlxT3B5Ri13?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cilazapril 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/cilazapril/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Cilazapril 관련 뉴스
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [신장 건강의 숨은 조력자 칼륨…어떤 음식 먹어야 할까?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
+
+---
 
 ### [“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
----
-
-### [“하루 양치 3번? 횟수에 집중하지 마세요”…치주과 전문의 박정철 원장이 알려주는 치아 관리법 [의사소통]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RWUpoOHlsUHhzbnAxMERBUExlVlV0cnR0REphcWk4TVFWQzFhbnhNeHl1S1FLTGRkR0ZVWnZHbURndkZwR2U4M05UcWtCVk9jc1RPLW9n0gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RWUpoOHlsUHhzbnAxMERBUExlVlV0cnR0REphcWk4TVFWQzFhbnhNeHl1S1FLTGRkR0ZVWnZHbURndkZwR2U4M05UcWtCVk9jc1RPLW9n0gFUQVVfeXFMTU9kSkdYX09UR2VaZVdyRWtMc0ZSQkUwWXVQUUljLXI1cTk3YzlBVlFoQ25naWVjcVhUSnp5S3dyWWNFUDdzczBNeDRPMXduR2lvTXJ2?oc=5)
 
 ---
 

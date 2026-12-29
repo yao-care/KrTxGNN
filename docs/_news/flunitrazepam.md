@@ -42,11 +42,21 @@ last_modified_at: 2026-12-29
 
 ## 관련 뉴스 (50건)
 
+### [[어제보다 행복하기] 규칙적인 운동](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안장애</span>
+
+<span class="news-basis">연결 근거: “불안장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
+
+출처: [천지일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+---
+
 ### [“또 가슴 뛰고 어지럽다” 방치하다간 만성화… 공황장애·자율신경실조증 ‘구별이 생명’](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
 
-2026-12-29 <span class="news-indication-tag">불안장애</span> <span class="news-indication-tag">강박증</span> <span class="news-indication-tag">불안</span>
+2026-12-29 <span class="news-indication-tag">공황장애</span> <span class="news-indication-tag">강박증</span>
 
-<span class="news-basis">연결 근거: “불안장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5); “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
 
 출처: [스포츠동아](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
 
 출처: [인사이트](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtN2NUSEFfbzlfUjJ3RjBfZXFwZ1FaM1hoZ2RsRkFBSTZ2ekNkc0VadEFjcmhkMXFoZ052aGZXbW1QbTM5VEpMT1RnQWZrZw?oc=5)
-
----
-
-### [육중완 "7년간 공황장애로 잠적…김광규·윤택, 술 사준다고 매일 불러내 '은인'"](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VnZVUG9STEFEQ1lfTUdRYnJWSndJazNfNnVYWXNEQk9hVjIwLTRJRl9MdHIxOEdZQWdRSGllejM3X2VseVNBUTFvNUhHdk1KRE1mbERKUFVRZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
-
-출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VnZVUG9STEFEQ1lfTUdRYnJWSndJazNfNnVYWXNEQk9hVjIwLTRJRl9MdHIxOEdZQWdRSGllejM3X2VseVNBUTFvNUhHdk1KRE1mbERKUFVRZw?oc=5)
 
 ---
 

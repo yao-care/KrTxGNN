@@ -3,7 +3,7 @@ layout: default
 title: "불안장애 (anxiety disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 29건, 관련 의약품 5개."
+description: "불안장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 30건, 관련 의약품 5개."
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="불안장애 (anxiety disorder) 관련 뉴스는 무엇인가요?">
-<strong>불안장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 관련 의약품은 5개입니다.
+<strong>불안장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (30건)
+
+### [[어제보다 행복하기] 규칙적인 운동](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+2026-12-29
+
+출처: [천지일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+---
 
 ### [“또 가슴 뛰고 어지럽다” 방치하다간 만성화… 공황장애·자율신경실조증 ‘구별이 생명’](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
 

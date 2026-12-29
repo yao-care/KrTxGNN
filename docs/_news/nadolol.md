@@ -48,6 +48,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [신장 건강의 숨은 조력자 칼륨…어떤 음식 먹어야 할까?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
+
+---
+
 ### [“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
 
 2026-12-28 <span class="news-indication-tag">혈압</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
 
 출처: [약업신문](https://news.google.com/rss/articles/CBMimgFBVV95cUxOREJsdGtOelZuaXp6UUdyeDdYZnhBSTFRTUtRdVRWRjhTTEc1WG1CbGdIMUtLd0JGYU9FeDRVRU5vdU1kVVpmZVRUd3RHdENHczdzdXhtZ2g1WUVOdGZpRF94VG9oYjE5S3BkTnFTMl8tdWphU21XcVppTW1MUWN6WXMyRjBiekNqU3J4WU1MME40ejhGd0dnNWhn?oc=5)
-
----
-
-### [셀트리온, 美 CMO 품목 베일 벗다…릴리 편두통 치료제 원료 제조](https://news.google.com/rss/articles/CBMickFVX3lxTE16NmNfeHU0SHNCSTFhUUZQZFB1bFRBV0NVRHlVeXB2UGt2Z09CS19fV1M5eVlHSDdDeGhQQ0ptbGFXMlJFM18xYTFSUjdxUS1jMm5fbTU1S2w2VnIydndZRVprb0hJNGExT3Bmc2dkLTg0dw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
-
-출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE16NmNfeHU0SHNCSTFhUUZQZFB1bFRBV0NVRHlVeXB2UGt2Z09CS19fV1M5eVlHSDdDeGhQQ0ptbGFXMlJFM18xYTFSUjdxUS1jMm5fbTU1S2w2VnIydndZRVprb0hJNGExT3Bmc2dkLTg0dw?oc=5)
 
 ---
 

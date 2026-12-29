@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fulvestrant 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Fulvestrant 관련 뉴스
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-28
 
 ## 관련 뉴스 (50건)
 
+### [주름·여드름 개선하려다 화상·시력 저하까지…美 FDA, 가정용 LED 마스크 안전성 조사](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2enJlanZmanFOTnhlWlhtVkdBYmRqMlFSdDBraUlfa3RMVzZNRWg0REEzclcwOUxUTEdHWnZod0VaTm9xdmdGYUtWSDB1Mk5DdmVSVEFKS3dBU1l4UDRIR0hOQ2ZDNVBFOUNyYg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2enJlanZmanFOTnhlWlhtVkdBYmRqMlFSdDBraUlfa3RMVzZNRWg0REEzclcwOUxUTEdHWnZod0VaTm9xdmdGYUtWSDB1Mk5DdmVSVEFKS3dBU1l4UDRIR0hOQ2ZDNVBFOUNyYg?oc=5)
+
+---
+
 ### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 
 2026-12-27 <span class="news-indication-tag">류마티스관절염</span>
@@ -51,6 +61,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
+
+---
+
+### [출시 두 달 만에 오리지널 추격···GC녹십자·한미약품, 여드름약 시장 안착](https://news.google.com/rss/articles/CBMiakFVX3lxTFBYOENrRDE1dDlUcDBnOVdhY0N4ZExKRkZmQVg5WE9WQ01XcXVuSHlrQ0JMcFhaZVNKZjNRUUVxZ0NWdHlhQ2p6ZURLY2hSZmptZkFwcy10RnlvbkdMVm5lVFpUY1RVdERVelE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [뉴스웨이](https://news.google.com/rss/articles/CBMiakFVX3lxTFBYOENrRDE1dDlUcDBnOVdhY0N4ZExKRkZmQVg5WE9WQ01XcXVuSHlrQ0JMcFhaZVNKZjNRUUVxZ0NWdHlhQ2p6ZURLY2hSZmptZkFwcy10RnlvbkdMVm5lVFpUY1RVdERVelE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
 
 출처: [Hypebae](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2d0VkxTc2NLZEtKLUF6dHlzVGtmd1R2SUY2Y1FTa1I0QlhMV3dpU3hMQ3BYS2F4RXBjZkVPNGZzLXFpcWhsVlloUjZDRThGd1NoRGFFQkV1ZHNwdjhGRXVTUERudzhpTm8zXzFSbEZyWFA0M3dNbXNGT2ZmRzAxM2V2TWlCOHR4NUxPY01KT2lNUkhjWWpN?oc=5)
-
----
-
-### [[김초연의 피부밸런스] 겨울만 되면 반복되는 여드름, 홈케어만으로 해결?](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RVNaYXlWZ2ItRUVqdnFhREJyaG5fallHaG5DSkZNY2VGYkVZYTJIVW0wTk04dHplZTRzNWZXZHRXLXJUNmp2WkpIT1BJampWdngzQUM1bkRybVU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [위메이크뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE84RVNaYXlWZ2ItRUVqdnFhREJyaG5fallHaG5DSkZNY2VGYkVZYTJIVW0wTk04dHplZTRzNWZXZHRXLXJUNmp2WkpIT1BJampWdngzQUM1bkRybVU?oc=5)
-
----
-
-### [신신제약, 붉은 여드름·뾰루지 초기 케어 ‘아크덤클리어크림’ 출시](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXVwZDZwc2VlaFRuNXJpVjk2SEJmczU0THNQc0ZlUXNSMUt4MnE0S0J3OFlyYlVlWktQeldUU3JpcEIzaVRPSUd0NTR3dTlQV1BuZjNLUzhyTlVvVzM2MGpOZGRlakVmTnhSYmgzUjR4UFhGTmdvVjJmaUcxWjdmQWE2OWdCTWVpQmZsdTJySnpkbWhVMEo1YXZ3eVVzZkdub1E5NTdlQ1VLdTVTTGNBMF9tQVJYbFMtVGtiQw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXVwZDZwc2VlaFRuNXJpVjk2SEJmczU0THNQc0ZlUXNSMUt4MnE0S0J3OFlyYlVlWktQeldUU3JpcEIzaVRPSUd0NTR3dTlQV1BuZjNLUzhyTlVvVzM2MGpOZGRlakVmTnhSYmgzUjR4UFhGTmdvVjJmaUcxWjdmQWE2OWdCTWVpQmZsdTJySnpkbWhVMEo1YXZ3eVVzZkdub1E5NTdlQ1VLdTVTTGNBMF9tQVJYbFMtVGtiQw?oc=5)
 
 ---
 

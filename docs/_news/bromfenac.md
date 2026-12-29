@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bromfenac 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Bromfenac 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Bromfenac 관련 뉴스는 무엇인가요?">
-<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (14건)
+## 관련 뉴스 (16건)
 
 ### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
 
@@ -51,6 +51,26 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “결막염” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
+
+---
+
+### [하이퐁 안과협회는 전문성을 업데이트하고 안질환 치료의 질을 향상시키기 위해 노력하고 있습니다.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjBReW9TcVR4b0RiREdxNVdkNm13djRHM2s1WXdZWXhCV3lUTVNSS2t2dzRVd2ktdFRqT053dnVrVEcwdnNob3FGaUh2Uk5nVThQY05oUlRxR0VZaHdXZDhSR1B6OWRlckhJNmsyZEFZOElJZnV4RGhSM3h2VzkwYWlXNWwxdzRtUTVybkVnTU83UmxhUjJsbi1KdjFiOUxLQkFjUlJ6azAxMmtBZnFCOTZoSHp1RjloSktlX3ozZmZFQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L1)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjBReW9TcVR4b0RiREdxNVdkNm13djRHM2s1WXdZWXhCV3lUTVNSS2t2dzRVd2ktdFRqT053dnVrVEcwdnNob3FGaUh2Uk5nVThQY05oUlRxR0VZaHdXZDhSR1B6OWRlckhJNmsyZEFZOElJZnV4RGhSM3h2VzkwYWlXNWwxdzRtUTVybkVnTU83UmxhUjJsbi1KdjFiOUxLQkFjUlJ6azAxMmtBZnFCOTZoSHp1RjloSktlX3ozZmZFQQ?oc=5)
+
+---
+
+### [[CONSUMER] 겨울철 자외선 노출, 각막 손상 및 안질환 발생 위험 높여](https://news.google.com/rss/articles/CBMibEFVX3lxTE1XTG1wZi1wajBZdkFmckFEbFluZzhCT3ZxT0RjejdSZlVtem5IRFNja2Fwc3JkcGdxcjZpakd2Ui1fcXd6dUJYVDJiS0RBNWJwNnZtVWpodXlxZkRWSmtvT2lOUWpyQkdNNmUzeNIBcEFVX3lxTE5CYnlsZHNZRjJUQWJJdDBMUmFsR3d2SEpHVmcyOEo1MkVUZHRMZl9KSnJ1WE9iaDJoa0xOMEcxYS1OcDFvcDd2OEdmWWdhQ0lvN2FiS3NodFZtVWI4WFJaUlFMT0pDYlJSSmR4bHltZEU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L1)</span>
+
+출처: [한국안경신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE1XTG1wZi1wajBZdkFmckFEbFluZzhCT3ZxT0RjejdSZlVtem5IRFNja2Fwc3JkcGdxcjZpakd2Ui1fcXd6dUJYVDJiS0RBNWJwNnZtVWpodXlxZkRWSmtvT2lOUWpyQkdNNmUzeNIBcEFVX3lxTE5CYnlsZHNZRjJUQWJJdDBMUmFsR3d2SEpHVmcyOEo1MkVUZHRMZl9KSnJ1WE9iaDJoa0xOMEcxYS1OcDFvcDd2OEdmWWdhQ0lvN2FiS3NodFZtVWI4WFJaUlFMT0pDYlJSSmR4bHltZEU?oc=5)
 
 ---
 

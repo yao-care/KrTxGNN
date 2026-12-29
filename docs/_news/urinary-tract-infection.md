@@ -3,9 +3,9 @@ layout: default
 title: "요로감염 (urinary tract infection) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "요로감염 (urinary tract infection) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 5개."
+description: "요로감염 (urinary tract infection) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 5개."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 요로감염 (urinary tract infection) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="요로감염 (urinary tract infection) 관련 뉴스는 무엇인가요?">
-<strong>요로감염 (urinary tract infection)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 5개입니다.
+<strong>요로감염 (urinary tract infection)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (8건)
+
+### [몸에 붙이는 패치로 소변량 확인…신경인성방광 환자 방광 과팽창·요로감염 예방 기대 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sbWcxclZOSkdEcmNfcWtSeXJSb2FCcmRfanNJR2hkLVYxTXhUVFNWLUJoTnB2RWZnX203N3dRV1RLa25PeDQtTTQ5OUw3UFR0eWQ1ZVNXcw?oc=5)
+
+2026-12-29
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sbWcxclZOSkdEcmNfcWtSeXJSb2FCcmRfanNJR2hkLVYxTXhUVFNWLUJoTnB2RWZnX203N3dRV1RLa25PeDQtTTQ5OUw3UFR0eWQ1ZVNXcw?oc=5)
+
+---
+
+### [붙이는 패치로 소변량 확인…신경인성방광 과팽창·요로감염 예방 기대](https://news.google.com/rss/articles/CBMiREFVX3lxTE5ObGZuakhNcHk3SlliVlJXeXg3cUt1dHNJQnlmQ1ljZ3lHMHRrQmwxZ0lNS1JsR0FRRG1DakNPUlBlanZ3?oc=5)
+
+2026-12-29
+
+출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5ObGZuakhNcHk3SlliVlJXeXg3cUt1dHNJQnlmQ1ljZ3lHMHRrQmwxZ0lNS1JsR0FRRG1DakNPUlBlanZ3?oc=5)
+
+---
+
+### [건국대병원 김아람 교수-단국대 김세환 교수 연구팀, 몸에 붙이는 패치로 신경인성방광 환자 방광 과팽창·요로감염 예방 기대](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CTHlBSk5SdkEzc05DdEVjNEtxWUsxOUsyaVlWbFUwa2xieENGX1czX1I3bjZoazhpR3JJdUNxSmY0bmF0SUd1TDNYcGlKUW9kOXQzN2xKdVN4Q2VKelE3VHFoeDNSTV9MTHkzaHZKNy0?oc=5)
+
+2026-12-29
+
+출처: [데일리메디팜](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CTHlBSk5SdkEzc05DdEVjNEtxWUsxOUsyaVlWbFUwa2xieENGX1czX1I3bjZoazhpR3JJdUNxSmY0bmF0SUd1TDNYcGlKUW9kOXQzN2xKdVN4Q2VKelE3VHFoeDNSTV9MTHkzaHZKNy0?oc=5)
+
+---
 
 ### [재발 예방 수요와 전자상거래 확산에 글로벌 요로감염 치료제 시장, 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMVUwSFNkRWI3MEJXc1BEZks1MUlrZkhEand4My1pSzl4eDJJdlJqZlNoLW9DQ2JQVVhhdU5pX1NKX3ZMYXhZOVFsbGVmY3JIQXhCV0l6cDJ4MmlFQ3JWN0x1QmNQc1BRQ0JKTXpTNUVHS1A1QU10STMwZWR4SE9VRVZqQUVILUJfVjdlM25fVGlkUmlHazFTdmVwaTJLV3F4RjBUY0FDS09QWjBJUHRQVUtWcFdtV3MwN01yY3VlVlNZWUlNLUZVaDVvTm5uWGJ0anVIQkFldllXdWM4ZnFiV2JaZ3VmRnpK?oc=5)
 

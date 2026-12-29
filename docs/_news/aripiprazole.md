@@ -42,6 +42,16 @@ last_modified_at: 2026-12-29
 
 ## 관련 뉴스 (50건)
 
+### [[어제보다 행복하기] 규칙적인 운동](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안장애</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [천지일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
+
+---
+
 ### [“부모의 심한 우울증, 자녀 치매 위험 높인다”](https://news.google.com/rss/articles/CBMif0FVX3lxTE9scm42aEM0LXM3OGNXMnduUUhnWXdsd0RLNFRfZEJqUHpvbUJkbHd1Qk9DZWNycUh3SkFjb1JONjJGNURhWG5FSDhRcHVRYmV4STEyNmRvSGU5NTNOeUg0Q3NJTm1YWTN6Q25FMS1DVDhBcmhuNXM4VXJrazY2LTg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">치매</span>
@@ -132,6 +142,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [양극성장애 임상심리사k의 일기](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hazh4bXdCcWZGY3pteXZ0QzY5TGhIU2Z4VTNWMGhyX3VrRFgtSGhUOE54U2laNnJ6a1ZYZWtSQk5KUlcwRnBfd01TUHUtTDhOd1E1Wg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">양극성장애</span>
+
+<span class="news-basis">연결 근거: “양극성장애” → 기존 적응증</span>
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hazh4bXdCcWZGY3pteXZ0QzY5TGhIU2Z4VTNWMGhyX3VrRFgtSGhUOE54U2laNnJ6a1ZYZWtSQk5KUlcwRnBfd01TUHUtTDhOd1E1Wg?oc=5)
+
+---
+
 ### [우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">우울증</span>
@@ -159,6 +179,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [Chosunbiz](https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3ZZb1V5QnluejlZc3p4NlUyNXVxN3E1ZjJsU1RZdVZmRXJOUHFSTVlBSjlKamoyOW42UTVSVkRka2VoY3FJemt5dWVRZ0x1d1pLNWZ6cG42WktJSVpybDdzQ3pyMldjcTZLWUtkVVlvbURzcVp2TDF6TWFyYUJOQk1TRDBQTC1tMFJOa9IBoAFBVV95cUxORDJJT3h5aHZENEdsd3FmS0RjMXUweHZKNnFSWTBRUTkxdVJWTFhMb2k5ZWhjNW4wbW55OEFnVWJXVW1sNURoV3d2MzlpOHhLUXktd21HTVZhdG1ONmdwa0NZdG1mSi02VzBsc0ZRQlkweDdlZE1VOUI0SDdQV2x3cUVJWFVab3ktRWNuRmxac1ltZjZpeEM1ekVjQVpaUExn?oc=5)
+
+---
+
+### [테바 조현병‧양극성 장애 초조 치료제 FDA 허가](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">조현병</span> <span class="news-indication-tag">양극성 장애</span>
+
+<span class="news-basis">연결 근거: “조현병” → 기존 적응증; “양극성 장애” → 기존 적응증</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [SeattleN](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lT1piWTRvdXViVWQxXzNTTG5VX05HMnF0Nkt5RzdCSVRYNmRQMDBLVXh3S1pMYnRmYUM0UUVRNDRsd214RDdiMDZ3?oc=5)
-
----
-
-### [우울증 환자 뇌, 실제 나이보다 평균 2년 늙어… 55세 이상 격차 6.8년](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aQUo3QUZKNE9KdG5Yb3g3ZnBBU1h4U196T05QeWVrVkgxem16aTdJb2VtdHJ5d0ZqWGI4R1JuT1FOcHVZemtHaTN6RmltQTA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aQUo3QUZKNE9KdG5Yb3g3ZnBBU1h4U196T05QeWVrVkgxem16aTdJb2VtdHJ5d0ZqWGI4R1JuT1FOcHVZemtHaTN6RmltQTA?oc=5)
-
----
-
-### [생선 많이 먹는 사람, 우울증 위험 17% 낮았다](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UR0twR19KbEFuUjd0M0EtMWJnd2k5UW9HMVVmTDI0R0IxZjdQOS1ERU0yZE44SzN2NHBlaE04ZXdNNXBXMG4wYzJoSi1sWGZsanZxWkthV0lhak90ZkE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [KNEWSLA](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UR0twR19KbEFuUjd0M0EtMWJnd2k5UW9HMVVmTDI0R0IxZjdQOS1ERU0yZE44SzN2NHBlaE04ZXdNNXBXMG4wYzJoSi1sWGZsanZxWkthV0lhak90ZkE?oc=5)
-
----
-
-### [건강한 식품 많이 팔리는 동네일수록 비만·당뇨병·우울증 적다](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
 
 ---
 

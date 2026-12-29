@@ -3,9 +3,9 @@ layout: default
 title: "양극성장애 (bipolar disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "양극성장애 (bipolar disorder) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 5개."
+description: "양극성장애 (bipolar disorder) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 5개."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-29
 ---
 
 # 양극성장애 (bipolar disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="양극성장애 (bipolar disorder) 관련 뉴스는 무엇인가요?">
-<strong>양극성장애 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 5개입니다.
+<strong>양극성장애 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (7건)
+
+### [양극성장애 임상심리사k의 일기](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hazh4bXdCcWZGY3pteXZ0QzY5TGhIU2Z4VTNWMGhyX3VrRFgtSGhUOE54U2laNnJ6a1ZYZWtSQk5KUlcwRnBfd01TUHUtTDhOd1E1Wg?oc=5)
+
+2026-12-26
+
+출처: [브런치](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hazh4bXdCcWZGY3pteXZ0QzY5TGhIU2Z4VTNWMGhyX3VrRFgtSGhUOE54U2laNnJ6a1ZYZWtSQk5KUlcwRnBfd01TUHUtTDhOd1E1Wg?oc=5)
+
+---
+
+### [테바 조현병‧양극성 장애 초조 치료제 FDA 허가](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
+
+2026-12-24
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
+
+---
 
 ### [“양극성장애·조현 증상 악화”→’향년 29세’ 추락사 비보…故 진데님, 벌써 1년 [RE:멤버]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BRjhkMTc4RXI1V256MkhlNi1QSDREdDB2ZnlYZk5JUnpvM1F2LURrX1FuazFUN2NCcmYxWnZQcThfek5aMjdPVTlBb3RHSWJQd0FJSDRGUVBGU0swYUc1d0gxVdIBaEFVX3lxTE5fTXdwN2dqc28zMHlhbGhVaW5Pb0lIcFYwVXNuVUdfbGlWQVRGUUlKWnlyS3hkYkpxVE5IaWpkM3lkY1p1SUdBQmNCc0trQWFZb2ttM2hROTY0N2xYdmwxZWxmS3hSTXF3?oc=5)
 

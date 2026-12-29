@@ -39,6 +39,26 @@ last_modified_at: 2026-12-29
 
 ## 관련 뉴스 (50건)
 
+### [“40세 전인데 벌써 고지혈증?”… ‘이 약’ 먹었더니 심장병·뇌졸중 위험 낮아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZmJZUGRmLXBCT1pMSGNQR0tNWGI5eUpCNWpJVTN6T3JKb28teE9nQUk5TGMzQnZhNjVvZmotQXZOeEJXYjRVSmtSTjY4Vkwyay1jVkZONHhYdzJOUFdvWEZIaWJqT0NQaUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZmJZUGRmLXBCT1pMSGNQR0tNWGI5eUpCNWpJVTN6T3JKb28teE9nQUk5TGMzQnZhNjVvZmotQXZOeEJXYjRVSmtSTjY4Vkwyay1jVkZONHhYdzJOUFdvWEZIaWJqT0NQaUE?oc=5)
+
+---
+
+### [‘공복혈당’ 정상이라고 안심할 수 없다…당화혈색소가 던지는 ‘2~3개월의 경고’](https://news.google.com/rss/articles/CBMigwFBVV95cUxNVld5akVmYWdyYVpHZ0thUnQ2OFRKQS1iVFlhU3JwUlNNcHpONmR2a1lhSDJBOGNqYnRZQjFjWGVTNFJuTkRIWW1heURxOExSeWtqQWVCOV9GeTh1dVZQVHNBT003NjFrRktTWjJLcmw5YXZ6ajlIWHZkdm5yLUdXcmdvdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNVld5akVmYWdyYVpHZ0thUnQ2OFRKQS1iVFlhU3JwUlNNcHpONmR2a1lhSDJBOGNqYnRZQjFjWGVTNFJuTkRIWW1heURxOExSeWtqQWVCOV9GeTh1dVZQVHNBT003NjFrRktTWjJLcmw5YXZ6ajlIWHZkdm5yLUdXcmdvdw?oc=5)
+
+---
+
 ### [“GLP-1 계열 비만약, 음주·과소비 문제까지 개선”](https://news.google.com/rss/articles/CBMif0FVX3lxTE56YUxZb0pRZnp3cjh4LW1jenk0aHZZd1BnS1hGTWU0MVgwMm9wVkxWUXpfNVI2bHpRN3BvcEZIR20yVDhYdHd4NWxRUVk4OS1tOWFrVnRETlFXWm1ORnVaRTNjR01vNmtieXAwT0VreFF5eXVZd19GSUxuejhrSTA?oc=5)
 
 2026-12-29 <span class="news-indication-tag">당뇨병</span>
@@ -129,6 +149,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [서울시 혈당캐치 사업 참여자 60% 공복혈당 감소](https://news.google.com/rss/articles/CBMiS0FVX3lxTE14elJKM1ZZazFHQnlSQUJ3SHkxdzRDeVg1MTVtZjdzWkoxZ0Z5ZDUzalpwN2xpTHhWSDhwNUZZcktSMlZPcVhYZE9zSQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE14elJKM1ZZazFHQnlSQUJ3SHkxdzRDeVg1MTVtZjdzWkoxZ0Z5ZDUzalpwN2xpTHhWSDhwNUZZcktSMlZPcVhYZE9zSQ?oc=5)
+
+---
+
 ### [질병 발생 예방, 조기 발견 및 원격 제어.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlgxV01PX1B5dUNQdTZFT25FTEdsS1RUbE12RkEtRjFXTHNxakQ2X0pyMkszNUZyTjFXQ0VxMGoyTjlsbm1oR0VKeGJiTGtWb1cyZHlKeUE3bEhLY2xuUklSY2tqa25wQk8wVEV3QTl3Nk1XVjBEWTRzb2l6aDFjQndXSVRaM0Vxc29IdHNrclY?oc=5)
 
 2026-12-27 <span class="news-indication-tag">HIV 감염</span>
@@ -196,6 +226,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9zU1BZOHdhei1hVG9odnV0WjFXQXZPQUdDODJxMF9qV1pmSXhzUzNGZ1NaZkxyREZxbHJfb21DdVpBbDJWcTZVZng0anJpek9JMXBYeDNBRnVXRnpzOTI3U2YxYy1GOWozWVE?oc=5)
+
+---
+
+### [공복에 마시는 모닝커피, 괜찮다던데… ‘혈당 스파이크’의 진짜 범인은?](https://news.google.com/rss/articles/CBMiakFVX3lxTFBYYUxhUEI5aklXbDlGWl9jd29MMkJKVGY4bnczMmFPQ1BhaGhmTWFaZERrSnUtOElvSUFHME5RbXU4Yld5WVFxSEdmcm5hTk0zMVRaQVJLNzJnTk9FNjhReVdlLXNnXzVqd3fSAW5BVV95cUxQbENIbXhsYkxibEVuZ29vblRUZ0dacm9vYXdTTHAxMkMxdThhcGU0Uzc0X1dITWt1RjFtVHM2UWl1RVRRbDhUT004MXc2bWY0dTVMbkM2WjRDOVNuS0ZkWnY2UDhmMEJHMlBneURjQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [한국인터넷뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTFBYYUxhUEI5aklXbDlGWl9jd29MMkJKVGY4bnczMmFPQ1BhaGhmTWFaZERrSnUtOElvSUFHME5RbXU4Yld5WVFxSEdmcm5hTk0zMVRaQVJLNzJnTk9FNjhReVdlLXNnXzVqd3fSAW5BVV95cUxQbENIbXhsYkxibEVuZ29vblRUZ0dacm9vYXdTTHAxMkMxdThhcGU0Uzc0X1dITWt1RjFtVHM2UWl1RVRRbDhUT004MXc2bWY0dTVMbkM2WjRDOVNuS0ZkWnY2UDhmMEJHMlBneURjQQ?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
-
----
-
-### [[기획① 환자단체의 오늘과 내일] 한국1형당뇨병환우회 “영화 ‘슈가’ 개봉·췌장장애 신설, 올해 가장 큰 성과”](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xMTJXdEFRSUV1Y29CWHJLUXVRcERBaEVBOU9mX0VNelBUUmFsQTQxckNHV1luQ2RFdFlYS19uS3hobW5vRnVsaWY5dmo2YlViMTc4MmNB?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xMTJXdEFRSUV1Y29CWHJLUXVRcERBaEVBOU9mX0VNelBUUmFsQTQxckNHV1luQ2RFdFlYS19uS3hobW5vRnVsaWY5dmo2YlViMTc4MmNB?oc=5)
-
----
-
-### [[논문읽기] 당뇨병 합병증 ‘위마비’, 날숨으로 치료 효과 확인 가능성 열렸다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QT2hUU21KQllYQ3lXM3BMdGxEQmJNdXlFNTVXNGtrTW1GSFI5SDJSWlhKdldSa3Y4TF9LTTBoeUdlRWhXdlRPNmFPdkRwTFZnOEIzMW9ydHI?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QT2hUU21KQllYQ3lXM3BMdGxEQmJNdXlFNTVXNGtrTW1GSFI5SDJSWlhKdldSa3Y4TF9LTTBoeUdlRWhXdlRPNmFPdkRwTFZnOEIzMW9ydHI?oc=5)
-
----
-
-### [서울대병원, 당뇨병콩팥병 정밀의료 4단계 모델 제시 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE85TkFfenUyUVVaVlNTVS1aODRTQjNGZDdEMFhxTHdMSjJsdkZNb1p4LXl4OFVTX1hxZUxpUDlzd0pySGlzUXJPWFVydXdzc0NSbndYOUFZbw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE85TkFfenUyUVVaVlNTVS1aODRTQjNGZDdEMFhxTHdMSjJsdkZNb1p4LXl4OFVTX1hxZUxpUDlzd0pySGlzUXJPWFVydXdzc0NSbndYOUFZbw?oc=5)
-
----
-
-### [“인생에서 가장 후회하는 일” 당뇨병 방치했던 30대 여성, 결국 ‘심부전’ 진단](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZRGNfbWlRUGItcXZTM2hMcDFtejNQbmtjLU9tSmp5Q0kyOXF5eGdUcmxtRUdKVlVvYzFlM1c1eVlwNFNXenRfY2ljSmNURHZEOWIzSXRPM1BZRkptME5ZNDVxajRRRVJlODExUkNDa2tUeVRuamIwT015OGFEMDQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZRGNfbWlRUGItcXZTM2hMcDFtejNQbmtjLU9tSmp5Q0kyOXF5eGdUcmxtRUdKVlVvYzFlM1c1eVlwNFNXenRfY2ljSmNURHZEOWIzSXRPM1BZRkptME5ZNDVxajRRRVJlODExUkNDa2tUeVRuamIwT015OGFEMDQ?oc=5)
 
 ---
 

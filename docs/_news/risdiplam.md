@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risdiplam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/risdiplam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # Risdiplam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Risdiplam 관련 뉴스는 무엇인가요?">
-<strong>Risdiplam</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Risdiplam</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/risdiplam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (33건)
+## 관련 뉴스 (35건)
+
+### [주름·여드름 개선하려다 화상·시력 저하까지…美 FDA, 가정용 LED 마스크 안전성 조사](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2enJlanZmanFOTnhlWlhtVkdBYmRqMlFSdDBraUlfa3RMVzZNRWg0REEzclcwOUxUTEdHWnZod0VaTm9xdmdGYUtWSDB1Mk5DdmVSVEFKS3dBU1l4UDRIR0hOQ2ZDNVBFOUNyYg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2enJlanZmanFOTnhlWlhtVkdBYmRqMlFSdDBraUlfa3RMVzZNRWg0REEzclcwOUxUTEdHWnZod0VaTm9xdmdGYUtWSDB1Mk5DdmVSVEFKS3dBU1l4UDRIR0hOQ2ZDNVBFOUNyYg?oc=5)
+
+---
+
+### [출시 두 달 만에 오리지널 추격···GC녹십자·한미약품, 여드름약 시장 안착](https://news.google.com/rss/articles/CBMiakFVX3lxTFBYOENrRDE1dDlUcDBnOVdhY0N4ZExKRkZmQVg5WE9WQ01XcXVuSHlrQ0JMcFhaZVNKZjNRUUVxZ0NWdHlhQ2p6ZURLY2hSZmptZkFwcy10RnlvbkdMVm5lVFpUY1RVdERVelE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [뉴스웨이](https://news.google.com/rss/articles/CBMiakFVX3lxTFBYOENrRDE1dDlUcDBnOVdhY0N4ZExKRkZmQVg5WE9WQ01XcXVuSHlrQ0JMcFhaZVNKZjNRUUVxZ0NWdHlhQ2p6ZURLY2hSZmptZkFwcy10RnlvbkdMVm5lVFpUY1RVdERVelE?oc=5)
+
+---
 
 ### [비대면진료 처방 규제 강화…여드름약 초진 처방 금지](https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZ3VYWGJlSVdPdjY5NVlVeWZiQThBR2d2Q2NzSjV5Sk5xeXVLZEZnMG96dk9BVlY0T0tYOFpWS3RHMnlRckJ6NFE1bXVpWld6Nk9Wek9oOUxXRnNteUg1dVdoWllvS0dkUTNhdw?oc=5)
 

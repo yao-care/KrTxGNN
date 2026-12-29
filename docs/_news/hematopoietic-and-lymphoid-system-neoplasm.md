@@ -3,9 +3,9 @@ layout: default
 title: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 45건, 관련 의약품 1개."
+description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스는 무엇인가요?">
-<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 관련 의약품은 1개입니다.
+<strong>혈액암 (hematopoietic and lymphoid system neoplasm)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (45건)
+## 관련 뉴스 (50건)
+
+### [셀트리온 혈액암 치료제 '트룩시마' 일본 허가…항암제 제품군 확대](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82d21WUkZ4cVRFNDJDNUpNR292RkQyX1lZb0VBeDZlZWF0WDQwQjVjMUNmWG5lTXAyQTUyd2JIdl9Wd2hVM3FOTmxjeUdNUVpzcEx6QmFn?oc=5)
+
+2026-12-28
+
+출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82d21WUkZ4cVRFNDJDNUpNR292RkQyX1lZb0VBeDZlZWF0WDQwQjVjMUNmWG5lTXAyQTUyd2JIdl9Wd2hVM3FOTmxjeUdNUVpzcEx6QmFn?oc=5)
+
+---
+
+### [셀트리온 혈액암 치료제 '트룩시마' 일본 품목허가 획득](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VUlRLVDhydXFtb0hZYW5WdVZZWHFmWGJvanRrcDJFYW02OWdCeTdwN2x6QUxJNnhPdXRQRVZBVW1lS2I0aGR4THROR1RLRTZDYXFZc3pkbDNGd1nSAWBBVV95cUxQZjJSQ1BidWpfX0lQeGRmaGUwb3BlaHJaRE04Z3NxQklOelFLZVNoSE9tMmlpN2JvNVdtTzNFQWZJYl9kQnNXWXJhV3pDXzMwYk01ZkNrSlBHcUFTRXVOSUE?oc=5)
+
+2026-12-28
+
+출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VUlRLVDhydXFtb0hZYW5WdVZZWHFmWGJvanRrcDJFYW02OWdCeTdwN2x6QUxJNnhPdXRQRVZBVW1lS2I0aGR4THROR1RLRTZDYXFZc3pkbDNGd1nSAWBBVV95cUxQZjJSQ1BidWpfX0lQeGRmaGUwb3BlaHJaRE04Z3NxQklOelFLZVNoSE9tMmlpN2JvNVdtTzNFQWZJYl9kQnNXWXJhV3pDXzMwYk01ZkNrSlBHcUFTRXVOSUE?oc=5)
+
+---
+
+### [셀트리온 ‘트룩시마’, 日 품목허가… 고형암 이어 혈액암까지 라인업 확대](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVGRQNHVMN1BvQW93VVBETWVCeDZ5ZHZTUWVWdlRPTHBMZVU5SnBndGdVak9URzRkdDZkdHYwUjNBU1N3ODdCdGNjejVYbEp0N080d3hiRkhTN05qM1FWN0ppaFRId1k?oc=5)
+
+2026-12-28
+
+출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVGRQNHVMN1BvQW93VVBETWVCeDZ5ZHZTUWVWdlRPTHBMZVU5SnBndGdVak9URzRkdDZkdHYwUjNBU1N3ODdCdGNjejVYbEp0N080d3hiRkhTN05qM1FWN0ppaFRId1k?oc=5)
+
+---
+
+### [셀트리온, 일본서 혈액암 치료제 ‘트룩시마’ 품목허가](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BTEVFRDhKdFVaRFhwZHVQNnJmUTZnYmt6Vml3WjMtUk9JOWJyZUFkZ1h0NUpIdGVMN05IYXZOZDhxUG53WF80VUhLUW8tRi1ZVEZ4RmFGQ2pWbUs0aEtpQWxiektBOXIycmdKRjJR?oc=5)
+
+2026-12-28
+
+출처: [아시아투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BTEVFRDhKdFVaRFhwZHVQNnJmUTZnYmt6Vml3WjMtUk9JOWJyZUFkZ1h0NUpIdGVMN05IYXZOZDhxUG53WF80VUhLUW8tRi1ZVEZ4RmFGQ2pWbUs0aEtpQWxiektBOXIycmdKRjJR?oc=5) · [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeThVcXV2d21kbHZlb3NBd181YjVIX3JvTi1ETE5WS1F3eGFvczdnVzVyZmVkOEdmVXRDcHZqQ1pzSDlQY3NsQ2lKSW5oWVpTamlXbXBKTWpsMVZHVzJWZtIBeEFVX3lxTE4wZm90c3A5c3NRRFZaRVRid0hxR2RMS0FiZW5YY2p3aDFsTDFqWUlFQng5TmZmb2g0Tm1DS3J6YnVZekJqZlU0bjUzY3JtOE9SN1FEV0YycW9ERUJoQVFUUTdsanNqNFUwMHRzcVlRMUs2RXpBQU8xaw?oc=5)
+
+---
+
+### [셀트리온, 트룩시마 日 허가…혈액암 시장 진출](https://news.google.com/rss/articles/CBMiZkFVX3lxTE15UkNwQWp2OUEyVlZzaUVRbGE5R0pvZTlJTFJjcEExbTZsT2tVbkRQcnZzTVRiMmVZN19jT1pVOVhaTlF6TklENzZoU2JfWUxzX1hhZVdLaTFYUE00SlBJWFhGaWN5UQ?oc=5)
+
+2026-12-28
+
+출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE15UkNwQWp2OUEyVlZzaUVRbGE5R0pvZTlJTFJjcEExbTZsT2tVbkRQcnZzTVRiMmVZN19jT1pVOVhaTlF6TklENzZoU2JfWUxzX1hhZVdLaTFYUE00SlBJWFhGaWN5UQ?oc=5)
+
+---
 
 ### [‘혈액암서 자가면역질환으로’ 영역 넓히는 TCE…빅파마, 잇단 인수·기술도입](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WFlDTkItYmx4VExzdHM4N2FNQkpjUDZOczhhb3BIUHVKeVpLZjJHOEd1TERSWnZHVU10cEw4NUFxMUxhX1lYc29BbzhhRHRNNjZpdFFPTnlnaHlDUmNKNWNBRzB6bzB2TmVqeNIBcEFVX3lxTE03QWRTWE9CSHJkODlKYVZRYlA4TW9Bak1fa3ZOTHNPZnBDZDhfWFZwTnFrMDRZQ0V2M0d0WEJpdDlnaXRiX1Zhc1RfV1JJVkZDUzktblotekRScmlxUklfN0dadHRaUE1QMDRDMXZCd0s?oc=5)
 

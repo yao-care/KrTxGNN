@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Estramustine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/estramustine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Estramustine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Estramustine 관련 뉴스는 무엇인가요?">
-<strong>Estramustine</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Estramustine</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/estramustine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (11건)
+
+### [남성 전립선암·여성 유방암 1위…20년새 달라진 암 발생 지형](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yY2RxWk9TX0w4T3U4UDlpazBhX1MyRnpzM2hfSW5xRGVrXzlIM001ZHpudS1WZ3B0VjdmbEVLZUR6Z25lUjRsLS1xTVVWZk01WUZpSDFEREJRX3pBYnViQlRGS19GR2M0RXlr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여성 유방암</span>
+
+<span class="news-basis">연결 근거: “여성 유방암” → 예측 적응증 ‘여성 유방암 (female breast carcinoma)’ (L5)</span>
+
+출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yY2RxWk9TX0w4T3U4UDlpazBhX1MyRnpzM2hfSW5xRGVrXzlIM001ZHpudS1WZ3B0VjdmbEVLZUR6Z25lUjRsLS1xTVVWZk01WUZpSDFEREJRX3pBYnViQlRGS19GR2M0RXlr?oc=5)
+
+---
 
 ### [질병 발생 예방, 조기 발견 및 원격 제어.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlgxV01PX1B5dUNQdTZFT25FTEdsS1RUbE12RkEtRjFXTHNxakQ2X0pyMkszNUZyTjFXQ0VxMGoyTjlsbm1oR0VKeGJiTGtWb1cyZHlKeUE3bEhLY2xuUklSY2tqa25wQk8wVEV3QTl3Nk1XVjBEWTRzb2l6aDFjQndXSVRaM0Vxc29IdHNrclY?oc=5)
 

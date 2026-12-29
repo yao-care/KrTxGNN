@@ -3,9 +3,9 @@ layout: default
 title: "조현병 (schizophrenia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "조현병 (schizophrenia) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 15개."
+description: "조현병 (schizophrenia) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 15개."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # 조현병 (schizophrenia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="조현병 (schizophrenia) 관련 뉴스는 무엇인가요?">
-<strong>조현병 (schizophrenia)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 15개입니다.
+<strong>조현병 (schizophrenia)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 15개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [테바 조현병‧양극성 장애 초조 치료제 FDA 허가](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
+
+2026-12-24
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
+
+---
 
 ### [70년 묵은 조현병 치료 공식...코로나 잡은 mRNA로 새 길 연다](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
 
