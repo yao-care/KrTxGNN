@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Balsalazide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/balsalazide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Balsalazide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Balsalazide 관련 뉴스는 무엇인가요?">
-<strong>Balsalazide</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Balsalazide</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/balsalazide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (48건)
+## 관련 뉴스 (49건)
 
 ### [LG화학 통풍 신약, 中 3상 모집 완료](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5)
 
@@ -131,6 +131,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9XME5kTXZSX1ZEdzNRdHJnVm1MSU00WlBwZm1iMV9WVjlrUUJBUFdaejBBdTZsZVp2LXFwS2U1YWItcThFUGc0NjhlS3ZReEhtd3AzZ0F2dDlLbjBVdDJzM0hlU3BiVXlvb1E?oc=5)
+
+---
+
+### [[송년특집] 축성척추관절염 치료 권고안 3년 만에 개정 ②](https://news.google.com/rss/articles/CBMia0FVX3lxTE5saTlYS25mdUwxbnlKdnViVnN2V0ZvckNuSW1EdE1SNHlTSWxxNzZHTG9jNmx3S3dYSkZSTUFjMFRZdi1sZEpUajF2S3paT1U5ZjQtbDZLaU5nOWNzNXpTbFVtMmxaZVhZcThZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5saTlYS25mdUwxbnlKdnViVnN2V0ZvckNuSW1EdE1SNHlTSWxxNzZHTG9jNmx3S3dYSkZSTUFjMFRZdi1sZEpUajF2S3paT1U5ZjQtbDZLaU5nOWNzNXpTbFVtMmxaZVhZcThZ?oc=5)
 
 ---
 

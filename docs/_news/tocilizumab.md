@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tocilizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Tocilizumab 관련 뉴스
@@ -146,6 +146,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
 
 출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Z0lfT0JCczE4dzB6ZVVJVmdsMjhMUEhEVUVVYmswc0pNRlhjZjVSUE5XTmhHMGxzcU1lSTlIRzFOZ0hETHhoNVZiUHYxYUJOMHFxTFlYdjhFLUswVjRpbUNfaTdwQQ?oc=5)
+
+---
+
+### [[송년특집] 축성척추관절염 치료 권고안 3년 만에 개정 ②](https://news.google.com/rss/articles/CBMia0FVX3lxTE5saTlYS25mdUwxbnlKdnViVnN2V0ZvckNuSW1EdE1SNHlTSWxxNzZHTG9jNmx3S3dYSkZSTUFjMFRZdi1sZEpUajF2S3paT1U5ZjQtbDZLaU5nOWNzNXpTbFVtMmxaZVhZcThZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">척추관절염</span>
+
+<span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5saTlYS25mdUwxbnlKdnViVnN2V0ZvckNuSW1EdE1SNHlTSWxxNzZHTG9jNmx3S3dYSkZSTUFjMFRZdi1sZEpUajF2S3paT1U5ZjQtbDZLaU5nOWNzNXpTbFVtMmxaZVhZcThZ?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
 
 출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdEdvcHhSVnZhbnlDU2JVSmE3TDZtNFNDVW82Y0FnTzZXSXU2Y3p2MmlfWmw5MHJwRUxlWEtaM1dHRmowQXB2WHdRQXZCM2dOM3F0a0psc3BsazVweGRBSGprU0FXQVIwc1BOVmxn?oc=5)
-
----
-
-### ['O다리' 방치땐 관절염·척추질환까지 부른다](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cc3NacmNNMFY1YXh0V0c1cDIwMTA3MzFudGp0VElnV1JaSXpCNE91RWN2MFRqZXQ3NnBlc0FOTm9WLTlUZWNNeWl6N2hudEhBeG5MQzBzN3djdw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">척추질환</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증; “척추질환” → 예측 적응증 ‘vertebral disease’ (L5)</span>
-
-출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cc3NacmNNMFY1YXh0V0c1cDIwMTA3MzFudGp0VElnV1JaSXpCNE91RWN2MFRqZXQ3NnBlc0FOTm9WLTlUZWNNeWl6N2hudEhBeG5MQzBzN3djdw?oc=5)
 
 ---
 

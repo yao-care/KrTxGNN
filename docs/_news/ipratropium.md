@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ipratropium 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Ipratropium 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Ipratropium 관련 뉴스는 무엇인가요?">
-<strong>Ipratropium</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ipratropium</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (19건)
+
+### [수술해도 또 재발하는 축농증💧 원인은 방치한 비염?!😱](https://news.google.com/rss/articles/CBMickFVX3lxTE41UTdhaU93dkE1b2dQaWJXU3FJZXdFRUFibkdnZnotX3Y3ZUZmeTA1UEdYMUhNbmNORV9ReUVhWEZrWnNxZTZUeGZ4dzYxQnNNR2VtdlZhUVhFcE9tMHR2OUw3S1lOTk9ZZEh1QVkzbEg0QQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">축농증</span> <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMickFVX3lxTE41UTdhaU93dkE1b2dQaWJXU3FJZXdFRUFibkdnZnotX3Y3ZUZmeTA1UEdYMUhNbmNORV9ReUVhWEZrWnNxZTZUeGZ4dzYxQnNNR2VtdlZhUVhFcE9tMHR2OUw3S1lOTk9ZZEh1QVkzbEg0QQ?oc=5)
+
+---
 
 ### [[전문의 칼럼] 알레르기 비염, 증상별 약물 선택 중요해](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmU3NXNwTk5aX1pMVUtfWGpsU25YZklFSlVGYmRKbExZZFBqamhLQ2ZQQWd0TkVGaG9wZFNmQzdwRHFTOEZlTXJWMmNFU3J0bzc5eHZNcGN2QTBuYlhWMHJPQnY2cGxrb2NNSnNvdXQyQmlLZlR3dzh0OGNpbUtmeA?oc=5)
 

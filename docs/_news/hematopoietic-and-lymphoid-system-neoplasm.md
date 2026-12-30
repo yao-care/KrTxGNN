@@ -32,6 +32,14 @@ last_modified_at: 2026-12-30
 
 ## 관련 뉴스 (50건)
 
+### [림프종 진단 후 뇌졸중 겪으면 암 사망 위험 2배 이상 높아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43YXNYb0RzaWotNXE0bS1vZ2F3VlM3UDhnX1U5NnYyNmJRZDF2anFJbW56YUtMWXczdEhNWDBpVXI0Sy1sWndGMVljTVNCQUVXZ3dteC1JTzFIeFZVeElXc3pNT3Q?oc=5)
+
+2026-12-30
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43YXNYb0RzaWotNXE0bS1vZ2F3VlM3UDhnX1U5NnYyNmJRZDF2anFJbW56YUtMWXczdEhNWDBpVXI0Sy1sWndGMVljTVNCQUVXZ3dteC1JTzFIeFZVeElXc3pNT3Q?oc=5)
+
+---
+
 ### ["혈액암에 뇌졸중까지 겹치면"…사망 위험 2배](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VTW1SRzhPdy1Ob2ZwbjJxcXk4aUZWNHIybTdkRTNSaXBhdy1feVZHa3BzX3E3SXpOWTkyUXhyQjlCVVRMUHpVNkZscnVwdUFjcEhBNVctVUkxNEdJWVl1VtIBeEFVX3lxTE1vVmpBclZMMGlBc0VhLVJMVkZGcE5GVjhSZlkyY2VHa1NGZWZqUEFqSS1ya3hTZ000dXFDUHU2ZFFBc1h6cE1kS3liVVdPVG9LQ3dQM1ZPVkVPb3ZRcDFzby1mMi1TaUlSY3JMVXZ4azB4WkN5TVVHaw?oc=5)
 
 2026-12-30
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-30
 2026-12-04
 
 출처: [일간스포츠](https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Zld0MHFpV29PZFphSnhjdVZjRF9ESDNfSTJEOXhSR2ZQbTZ2cU1WeG1GTDhHNklHd2ZuM3pWREJmMG1VckQtRE8way1INGZqcFdrZmJHUHJIT0E?oc=5)
-
----
-
-### [대한혈액학회, 급여 평가 개편 촉구 “고형암 잣대로는 혈액암 신약 제때 못 쓴다”](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWjF1ZmFONGpud1doeGJQOUoyYzBxaVhKU3N3eDFNRmF1R0FPZno1MkhSd0ItNjIteWVwVWxFcDQ1MDlkUHgxQVRrUzRBOXpKVHhGNi1GOWcxbUtMbW5Fc3dXdEFqd3pfZVBDTjAwejU?oc=5)
-
-2026-12-04
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWjF1ZmFONGpud1doeGJQOUoyYzBxaVhKU3N3eDFNRmF1R0FPZno1MkhSd0ItNjIteWVwVWxFcDQ1MDlkUHgxQVRrUzRBOXpKVHhGNi1GOWcxbUtMbW5Fc3dXdEFqd3pfZVBDTjAwejU?oc=5)
 
 ---
 

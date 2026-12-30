@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Imipenem 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Imipenem 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Imipenem 관련 뉴스는 무엇인가요?">
-<strong>Imipenem</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Imipenem</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (17건)
+
+### [감기일까 축농증일까, ‘기간’과 ‘안면 압박감’ 살펴야](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSUMxeXdBNDBqQ0R4WlJIX3FCS2hqWXdnTllVTzZtZ2pvYV9lQ0xVMVR3ZnFjX3UwMERyX1h3UTNWbVVFcGZjeERVVnc4VFRNYmZmX3dpZ05fb0hvRE9zY29JWQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">축농증</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “축농증” → 예측 적응증 ‘sinusitis’ (L5)</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSUMxeXdBNDBqQ0R4WlJIX3FCS2hqWXdnTllVTzZtZ2pvYV9lQ0xVMVR3ZnFjX3UwMERyX1h3UTNWbVVFcGZjeERVVnc4VFRNYmZmX3dpZ05fb0hvRE9zY29JWQ?oc=5)
+
+---
+
+### [수술해도 또 재발하는 축농증💧 원인은 방치한 비염?!😱](https://news.google.com/rss/articles/CBMickFVX3lxTE41UTdhaU93dkE1b2dQaWJXU3FJZXdFRUFibkdnZnotX3Y3ZUZmeTA1UEdYMUhNbmNORV9ReUVhWEZrWnNxZTZUeGZ4dzYxQnNNR2VtdlZhUVhFcE9tMHR2OUw3S1lOTk9ZZEh1QVkzbEg0QQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">축농증</span> <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “축농증” → 예측 적응증 ‘sinusitis’ (L5)</span>
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMickFVX3lxTE41UTdhaU93dkE1b2dQaWJXU3FJZXdFRUFibkdnZnotX3Y3ZUZmeTA1UEdYMUhNbmNORV9ReUVhWEZrWnNxZTZUeGZ4dzYxQnNNR2VtdlZhUVhFcE9tMHR2OUw3S1lOTk9ZZEh1QVkzbEg0QQ?oc=5)
+
+---
 
 ### [일산백병원 최익수 교수 “축농증 수술 후에도 꾸준한 관리 중요”](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nd1BaVFM1ZVljd3FxeVU4SlROTFB6alJ5eW9BWm5FMmRzZERQdmdTdDY4NndDVFZVVHZ5cXpybnNPUmZBdW40dmswdlpyVkVBSExDM0hyanBrOHZVRVRXd3JONGc?oc=5)
 

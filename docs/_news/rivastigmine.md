@@ -65,6 +65,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### ["술 마시면 자꾸 필름이 끊기네"…알코올성 치매 위험 신호](https://news.google.com/rss/articles/CBMieEFVX3lxTE82UllUUll4RlZqV2RzTFNWTFJEcHJ2SGVFcm94QjkzMlp3bWlBRmNZMVJWb3BiU3g0SkhlaXhGODVJM2VwbkFDZnU4WGRWT2EtREhZUERheXJBRmhYQ1MxdDJFNHpHYUNyaFVmbVJuWjdfd1pjN3lHYg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE82UllUUll4RlZqV2RzTFNWTFJEcHJ2SGVFcm94QjkzMlp3bWlBRmNZMVJWb3BiU3g0SkhlaXhGODVJM2VwbkFDZnU4WGRWT2EtREhZUERheXJBRmhYQ1MxdDJFNHpHYUNyaFVmbVJuWjdfd1pjN3lHYg?oc=5)
+
+---
+
 ### [[뉴로카운슬링] 노화인가, 우울인가, 치매인가](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VcEI4N3RPa1BSSWpRbGZMMGNnUUpvTi1Gc0ozMC15VVNOM1ZmMDQwdDhpY082ZHFWN212TXA0aWtDMWdra1lZOWFXQTA1eFB6MW5QNg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">치매</span>
@@ -445,6 +455,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### ["혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속"](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5)
+
+---
+
 ### [“같은 뇌 손상에도 남녀 기억력은 다르다?”… 알츠하이머 연구서 뜻밖의 발견](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRkJ2MUtpVzlYNC1tM1lvb2JHclVFYS1WMkhFbzNwMEpjS29VbVB3WTBGTjBlX3JmWFdwNWhvRzdYbGtncXJDdC0yX1lyNU1sZnc2TVJsZVdLTVRIemUybk1vVHNYNkFZUVE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">알츠하이머</span>
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
-
----
-
-### [쇼그렌병 환자, 녹내장 위험↑…눈 표면뿐 아니라 시신경도 점검해야](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPd0FWWXdsdTBvZHFpUUNsSlh3djFXYVNQVmJWakFySnI2c3ZKOVRqcnB2WFpGV202NmR1RkkxaVk5dEx5NGtjbXdrX1MzOUE2RlI5X2cycm9RbjdZYk55WUVOYloxT0JvT0pjdg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">녹내장</span>
-
-<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPd0FWWXdsdTBvZHFpUUNsSlh3djFXYVNQVmJWakFySnI2c3ZKOVRqcnB2WFpGV202NmR1RkkxaVk5dEx5NGtjbXdrX1MzOUE2RlI5X2cycm9RbjdZYk55WUVOYloxT0JvT0pjdg?oc=5)
-
----
-
-### [[건강포커스] "혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYjE3Rl9XN1ZBRmE3UTJqSUxkZWhyVzNtOEFxUEQ1bTJjTERHSWJpdUNVdFhXNFBybzVFM01WU3pnRTlrVWlSRUN3dzlNYkhKdU9JM1VGWWlzaW_SAWBBVV95cUxNRUpyTFRRLTM0bWpfN0lwR3VGd1R1bm9ydTI5b0NlbmJ2TWNnSGFDNkRYVGxoT2R6cFptNktaU0ZBcnI1Z2xsd29HUXRKZERvb0hPSVBsYk9XY2ptaWt1bGo?oc=5)
-
-2026-12-23 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증; “파킨슨병” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYjE3Rl9XN1ZBRmE3UTJqSUxkZWhyVzNtOEFxUEQ1bTJjTERHSWJpdUNVdFhXNFBybzVFM01WU3pnRTlrVWlSRUN3dzlNYkhKdU9JM1VGWWlzaW_SAWBBVV95cUxNRUpyTFRRLTM0bWpfN0lwR3VGd1R1bm9ydTI5b0NlbmJ2TWNnSGFDNkRYVGxoT2R6cFptNktaU0ZBcnI1Z2xsd29HUXRKZERvb0hPSVBsYk9XY2ptaWt1bGo?oc=5)
 
 ---
 

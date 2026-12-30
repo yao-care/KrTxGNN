@@ -48,6 +48,14 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [감기일까 축농증일까, ‘기간’과 ‘안면 압박감’ 살펴야](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSUMxeXdBNDBqQ0R4WlJIX3FCS2hqWXdnTllVTzZtZ2pvYV9lQ0xVMVR3ZnFjX3UwMERyX1h3UTNWbVVFcGZjeERVVnc4VFRNYmZmX3dpZ05fb0hvRE9zY29JWQ?oc=5)
+
+2026-12-29
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSUMxeXdBNDBqQ0R4WlJIX3FCS2hqWXdnTllVTzZtZ2pvYV9lQ0xVMVR3ZnFjX3UwMERyX1h3UTNWbVVFcGZjeERVVnc4VFRNYmZmX3dpZ05fb0hvRE9zY29JWQ?oc=5)
+
+---
+
 ### [손 부위 피부 장벽기능 이용기술 감기 발생 ↓](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUtJV2p6TmhYcXlWdm04RUZGLUFtbFduSWNYM3lZcEYxNFluLVVaN3d2SExmTmFwTHRtTXN5dlJoMklDRDFGSkNzQ2dMQVhQUnlEQ0VWZkRjZXlUYUhyaV9HRHE5VlNpaFUyUTFJUHVUa0s0NlVDTVF0N3J5OXZqdmpBcUNwZm1hVjN6LUxyTQ?oc=5)
 
 2026-12-28
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-30
 2026-12-12
 
 출처: [한국의약통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMUR6Um16emRWd0lWWDlNNGtBX1ZKUF9WTnU5UXVUSWdzQnoyaDc0dE5pazg4Y2daVkZrV3ZSOUpIcXhZYzRQVUNXYjBwb3FJdWN6TnJMZERiYXBmUThXSnZEYWhiUVlkckxZ?oc=5)
-
----
-
-### [“감기인 줄 알았는데 석 달째”…축농증 급성·만성 가르는 12주 기준](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNXdVb05fNEU0aW1lbXZ0Rnh4LVF2WU5EUURSc2wzZ1Y1dmFULUg2UFlfeDZfWEhrOUswRmx5UnJqaGdCcnBzWU11bm5HcnZReUg4dUVKVGNGN2Q0ZzRiaG4zdll4WW1fTndreEJQRjdQM09MM3Z0SA?oc=5)
-
-2026-12-10
-
-출처: [뉴스와](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNXdVb05fNEU0aW1lbXZ0Rnh4LVF2WU5EUURSc2wzZ1Y1dmFULUg2UFlfeDZfWEhrOUswRmx5UnJqaGdCcnBzWU11bm5HcnZReUg4dUVKVGNGN2Q0ZzRiaG4zdll4WW1fTndreEJQRjdQM09MM3Z0SA?oc=5)
 
 ---
 

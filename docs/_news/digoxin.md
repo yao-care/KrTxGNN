@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Digoxin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Digoxin 관련 뉴스
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [41세에 발생하는 심근경색: 이상지질혈증으로 인한 위험성은 종종 간과됩니다.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlMtR2tjS2NNMnY5ZnpjT2p0NVZhOWdlcl9WOVNCeF9qcFRrMW1VSjU5dDRqMlpHc1RnWGE1VEM4WnlkSEhKdGxYOUpWYWs2RDdlY3g0Wl9CRV9UQlZnRkQ3SnF6c0poRUZidVVmdUJXMTVyOTU4N3B3UEtWNWw4M3prVDdGVUNmektKdURndXZRQ2FHNzFr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlMtR2tjS2NNMnY5ZnpjT2p0NVZhOWdlcl9WOVNCeF9qcFRrMW1VSjU5dDRqMlpHc1RnWGE1VEM4WnlkSEhKdGxYOUpWYWs2RDdlY3g0Wl9CRV9UQlZnRkQ3SnF6c0poRUZidVVmdUJXMTVyOTU4N3B3UEtWNWw4M3prVDdGVUNmektKdURndXZRQ2FHNzFr?oc=5)
+
+---
 
 ### [신장 건강의 숨은 조력자 칼륨…어떤 음식 먹어야 할까?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
-
----
-
-### [[위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
-
-2026-12-17 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
 
 ---
 

@@ -278,16 +278,6 @@ last_modified_at: 2026-12-30
 
 ---
 
-### [장수마을 오키나와 노인들 장내세균 분석했더니…특정 균 많을수록 인지기능 우수](https://news.google.com/rss/articles/CBMibEFVX3lxTE45T1lMQnljemVXYXV6U2RJR0RpSXJHSmZsSVZMLUVPM0F4b0M1TUVuMlVnODhRQmdPZjRBZkpnRUZqaVR3czdwelhNaFN5WVZkUW5vUElKTF9RY0ktNnlDYUxKaVFYbmNEcS1GSw?oc=5)
-
-2026-12-25 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE45T1lMQnljemVXYXV6U2RJR0RpSXJHSmZsSVZMLUVPM0F4b0M1TUVuMlVnODhRQmdPZjRBZkpnRUZqaVR3czdwelhNaFN5WVZkUW5vUElKTF9RY0ktNnlDYUxKaVFYbmNEcS1GSw?oc=5)
-
----
-
 ### [이 `장수 식단`에 두가지 더했더니…당뇨병 위험 31% `뚝` [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S0hZU3RVQWJvLWVCc2xuX2JYM1NvXzh1elhtVTVHM09tZUdaYUhVcFV2ZHFibnFqdWt3SDhfUUJwUXVyX1pmbWdfZEVIVWQ2S3YydGxQczM0Y1lCWHlVMnBR?oc=5)
 
 2026-12-25 <span class="news-indication-tag">당뇨병</span>
@@ -535,6 +525,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xMTJXdEFRSUV1Y29CWHJLUXVRcERBaEVBOU9mX0VNelBUUmFsQTQxckNHV1luQ2RFdFlYS19uS3hobW5vRnVsaWY5dmo2YlViMTc4MmNB?oc=5)
+
+---
+
+### [[논문읽기] 당뇨병 합병증 ‘위마비’, 날숨으로 치료 효과 확인 가능성 열렸다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QT2hUU21KQllYQ3lXM3BMdGxEQmJNdXlFNTVXNGtrTW1GSFI5SDJSWlhKdldSa3Y4TF9LTTBoeUdlRWhXdlRPNmFPdkRwTFZnOEIzMW9ydHI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QT2hUU21KQllYQ3lXM3BMdGxEQmJNdXlFNTVXNGtrTW1GSFI5SDJSWlhKdldSa3Y4TF9LTTBoeUdlRWhXdlRPNmFPdkRwTFZnOEIzMW9ydHI?oc=5)
 
 ---
 

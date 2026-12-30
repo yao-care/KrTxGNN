@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 관련 뉴스는 무엇인가요?">
-<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Trihexyphenidyl</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (26건)
 
 ### [규칙적으로 운동하는 사람들에게 또 다른 좋은 소식입니다.](https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ob0NlcFhIRzFOb2paTmp2MmRTaERmRWJqR0ltT3JsVC1JMFNRTEZJSHhSWFVrS3FLNXFYM2pWdmw5WXZOQmNiRENMbXdtVlpydDl0cUc4QXlRcTJKTHFZSWZwRXJMUWFYZ0JhcThYV25fZjFm?oc=5)
 
@@ -301,26 +301,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
 
 출처: [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BZVRzN29JLWtkc2lSdkI2UGtib1AtZjdEQ3RfY1hTZklBNzBya2ZrUDI0YXJjajFiamsybzRIRlZNb00yYS0wUlFHcWFLQQ?oc=5)
-
----
-
-### [국산 CAR-T ‘림카토’ 건보 적용…시신경척수염은 첫 치료부터 리툭시맙 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oV1BzUnVaS01MVkxnb3pyUEdSQ291Skhrem5ycUF6VmxxQUpkUTRDVzRTN3dhbU00NUN5U1pCUHRUY1V0SU53V3RRbHJTVVVDLUVsbVd1aw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">척수염</span>
-
-<span class="news-basis">연결 근거: “척수염” → 예측 적응증 ‘척수염 (myelitis)’ (L5)</span>
-
-출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oV1BzUnVaS01MVkxnb3pyUEdSQ291Skhrem5ycUF6VmxxQUpkUTRDVzRTN3dhbU00NUN5U1pCUHRUY1V0SU53V3RRbHJTVVVDLUVsbVd1aw?oc=5)
-
----
-
-### [12월부터 림프종 CAR-T·혈우병·시신경척수염 치료제 건강보험 확대 적용](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PV29sZldLMmRSdEJPRHNGSmVLYXBZSTF5RFI2M2hOQ054Z1o0SFJKTFpOcUhoREVLM1lMRndjZy1LR0RiYjc5am02VWtHbzNkNndLTkJybFZ3SHNpNlV4MEJDSDA0TUdYVk9B?oc=5)
-
-2026-11-30 <span class="news-indication-tag">척수염</span> <span class="news-indication-tag">혈우병</span>
-
-<span class="news-basis">연결 근거: “척수염” → 예측 적응증 ‘척수염 (myelitis)’ (L5)</span>
-
-출처: [농어업경제귀농신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PV29sZldLMmRSdEJPRHNGSmVLYXBZSTF5RFI2M2hOQ054Z1o0SFJKTFpOcUhoREVLM1lMRndjZy1LR0RiYjc5am02VWtHbzNkNndLTkJybFZ3SHNpNlV4MEJDSDA0TUdYVk9B?oc=5)
 
 ---
 

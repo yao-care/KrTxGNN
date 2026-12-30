@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Norepinephrine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Norepinephrine 관련 뉴스
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [41세에 발생하는 심근경색: 이상지질혈증으로 인한 위험성은 종종 간과됩니다.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlMtR2tjS2NNMnY5ZnpjT2p0NVZhOWdlcl9WOVNCeF9qcFRrMW1VSjU5dDRqMlpHc1RnWGE1VEM4WnlkSEhKdGxYOUpWYWs2RDdlY3g0Wl9CRV9UQlZnRkQ3SnF6c0poRUZidVVmdUJXMTVyOTU4N3B3UEtWNWw4M3prVDdGVUNmektKdURndXZRQ2FHNzFr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlMtR2tjS2NNMnY5ZnpjT2p0NVZhOWdlcl9WOVNCeF9qcFRrMW1VSjU5dDRqMlpHc1RnWGE1VEM4WnlkSEhKdGxYOUpWYWs2RDdlY3g0Wl9CRV9UQlZnRkQ3SnF6c0poRUZidVVmdUJXMTVyOTU4N3B3UEtWNWw4M3prVDdGVUNmektKdURndXZRQ2FHNzFr?oc=5)
+
+---
 
 ### [신장 건강의 숨은 조력자 칼륨…어떤 음식 먹어야 할까?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [디지털포커스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
-
----
-
-### [심근경색 입원 중 독감백신 접종, 1년 사망 위험 47%↓](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ObXdzS0JtTldJcF9HakNzLUNid01sUmw3RXlYcjhpUDNwWU5GT0NwcUk4dHBta2lPNWRkdTB4OGEwckNPNXBpRmpKdVRtWDE4UFVoTTNWSjlkX1ZRZ1FKWWZvSmNDeERROWVNcVpBaDBzWlJJSGc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [메디칼트리뷴](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ObXdzS0JtTldJcF9HakNzLUNid01sUmw3RXlYcjhpUDNwWU5GT0NwcUk4dHBta2lPNWRkdTB4OGEwckNPNXBpRmpKdVRtWDE4UFVoTTNWSjlkX1ZRZ1FKWWZvSmNDeERROWVNcVpBaDBzWlJJSGc?oc=5)
 
 ---
 

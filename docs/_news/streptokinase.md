@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Streptokinase 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Streptokinase 관련 뉴스
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [41세에 발생하는 심근경색: 이상지질혈증으로 인한 위험성은 종종 간과됩니다.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlMtR2tjS2NNMnY5ZnpjT2p0NVZhOWdlcl9WOVNCeF9qcFRrMW1VSjU5dDRqMlpHc1RnWGE1VEM4WnlkSEhKdGxYOUpWYWs2RDdlY3g0Wl9CRV9UQlZnRkQ3SnF6c0poRUZidVVmdUJXMTVyOTU4N3B3UEtWNWw4M3prVDdGVUNmektKdURndXZRQ2FHNzFr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlMtR2tjS2NNMnY5ZnpjT2p0NVZhOWdlcl9WOVNCeF9qcFRrMW1VSjU5dDRqMlpHc1RnWGE1VEM4WnlkSEhKdGxYOUpWYWs2RDdlY3g0Wl9CRV9UQlZnRkQ3SnF6c0poRUZidVVmdUJXMTVyOTU4N3B3UEtWNWw4M3prVDdGVUNmektKdURndXZRQ2FHNzFr?oc=5)
+
+---
 
 ### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JbkdvdXVnTmpvcVVQbVpVbFB5alFDVXhzSXAwS2xMUERMa2FWd21KWm1zbjV1V1JjcEtQaG1ya3FfNzNvd1dKcW5URVNMcTduSmJQeHJSWHhnQ0ljMDA3MkJYN2NnQi0yU29ZcTE3aklrc3c?oc=5)
-
----
-
-### [대상포진 백신 '싱그릭스', 심근경색·뇌졸중 예방 도전장](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SYWhzWDZ5MlVqelZ0MjNTV1lva1NtaHdSbndKdW1ZdGxFd1RzSy1IamVCbzUxUW9VcWltanpWVkIxeHdFWmszYkNBY25zUG9q?oc=5)
-
-2026-12-05 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SYWhzWDZ5MlVqelZ0MjNTV1lva1NtaHdSbndKdW1ZdGxFd1RzSy1IamVCbzUxUW9VcWltanpWVkIxeHdFWmszYkNBY25zUG9q?oc=5)
 
 ---
 

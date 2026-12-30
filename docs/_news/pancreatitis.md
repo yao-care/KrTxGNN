@@ -3,9 +3,9 @@ layout: default
 title: "췌장염 (pancreatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 3개."
+description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 3개."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-30
 ---
 
 # 췌장염 (pancreatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="췌장염 (pancreatitis) 관련 뉴스는 무엇인가요?">
-<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 3개입니다.
+<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (11건)
+
+### [췌장염으로 30kg 급감…개그맨 송필근, ‘미스터트롯4’ 무대 선다](https://news.google.com/rss/articles/CBMia0FVX3lxTE4zczd4dTdqMThNTi1EWjFZOTZwbGZkdTFhcFNuVmptRUk4eFZyS2pjMTZWOUZTVnNueUtFVFFMSHZpWWY2MVJyaGlGN1BjSG5ITjJhZHN6d1FvNmk2U2dzZXZyOG5jRmJNT0pB?oc=5)
+
+2026-12-30
+
+출처: [https://www.diarypoint.com/](https://news.google.com/rss/articles/CBMia0FVX3lxTE4zczd4dTdqMThNTi1EWjFZOTZwbGZkdTFhcFNuVmptRUk4eFZyS2pjMTZWOUZTVnNueUtFVFFMSHZpWWY2MVJyaGlGN1BjSG5ITjJhZHN6d1FvNmk2U2dzZXZyOG5jRmJNT0pB?oc=5)
+
+---
+
+### [개그맨 송필근, 췌장염 극복하고 ‘미스터트롯4’ 무대 도전 - Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCY0dSamFLNkhoVzB4M01lT0NSQVIwQnpLY0E3YS1mb3otWDBoUnF6Q2gybTF2cHFvWXVtdVBtcWp4cGdPb3ZYZ2ZxZUdnalRObXVNMFNvcXVvODJLaWdyQUpfSjA?oc=5)
+
+2026-12-30
+
+출처: [Dosya Haber](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCY0dSamFLNkhoVzB4M01lT0NSQVIwQnpLY0E3YS1mb3otWDBoUnF6Q2gybTF2cHFvWXVtdVBtcWp4cGdPb3ZYZ2ZxZUdnalRObXVNMFNvcXVvODJLaWdyQUpfSjA?oc=5)
+
+---
+
+### [연말 잦은 음주가 부르는 위험, 알코올성 췌장염 가장 확실한 재발 예방법은 ‘이것’](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZR3NYZDRHZnBiZXdKVVVSLVdnLUlEMGExQ1lCRlZkMHRZNXI4VzhTSnpINVZ3VnRXMmpmRW5yak9Ga19URW5MeG1hTDdobU1wWDV4Z2pUaC1mRGszaGltNDJWOHRZQQ?oc=5)
+
+2026-12-30
+
+출처: [중앙매일](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZR3NYZDRHZnBiZXdKVVVSLVdnLUlEMGExQ1lCRlZkMHRZNXI4VzhTSnpINVZ3VnRXMmpmRW5yak9Ga19URW5MeG1hTDdobU1wWDV4Z2pUaC1mRGszaGltNDJWOHRZQQ?oc=5)
+
+---
+
+### [송필근, 괴사성 췌장염→생사의 고비 넘겼다…’미트4’로 트로트 도전](https://news.google.com/rss/articles/CBMiY0FVX3lxTE84S2ZMVllhREVkMFNWWlpyQ1p1X3pONUIzRjNTS09meHJGWFdrVXpwRGN2UExGRHZQSGRhT0ZLdVExWnlsX3dzOU40bDkzTVZYcVBtOE9MallTdjY3TVQtY2I4bw?oc=5)
+
+2026-12-30
+
+출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE84S2ZMVllhREVkMFNWWlpyQ1p1X3pONUIzRjNTS09meHJGWFdrVXpwRGN2UExGRHZQSGRhT0ZLdVExWnlsX3dzOU40bDkzTVZYcVBtOE9MallTdjY3TVQtY2I4bw?oc=5)
+
+---
+
+### [‘미스터트롯4’ 송필근, 괴사성 췌장염 딛고 도전…예심 진선미 공개](https://news.google.com/rss/articles/CBMiZkFVX3lxTE51dEJGcE1YekFNNVlEcTIzM0wwMUlodkt0V2VXLS1hYmRFMWp2TzFfM0pDelVDeW5GVkpSVWxwSTNLQ3kyczNJbWhkZzd2WFlpZ0xTcmFSTEppRzhGUVVMMUF4N01oZw?oc=5)
+
+2026-12-30
+
+출처: [싱글리스트](https://news.google.com/rss/articles/CBMiZkFVX3lxTE51dEJGcE1YekFNNVlEcTIzM0wwMUlodkt0V2VXLS1hYmRFMWp2TzFfM0pDelVDeW5GVkpSVWxwSTNLQ3kyczNJbWhkZzd2WFlpZ0xTcmFSTEppRzhGUVVMMUF4N01oZw?oc=5)
+
+---
+
+### [술자리 후 명치·등 '찌르는 통증'…단순 숙취? '알코올성 췌장염' 경고등](https://news.google.com/rss/articles/CBMieEFVX3lxTE96c2ZxemEyOC16cW8yZEctbzlLMEZVSzlRSFQwMWFhZVRMN1RUQzdXSDd3RjAzYVBQRG5lOWZuc1BGWlVPaFg2TlZ2SXRqX1VjRVhid2Y1YndUUjVMY1Jad1dodFk1b0NTMjN6YzFGUHI4REpodmJuRw?oc=5)
+
+2026-12-29
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE96c2ZxemEyOC16cW8yZEctbzlLMEZVSzlRSFQwMWFhZVRMN1RUQzdXSDd3RjAzYVBQRG5lOWZuc1BGWlVPaFg2TlZ2SXRqX1VjRVhid2Y1YndUUjVMY1Jad1dodFk1b0NTMjN6YzFGUHI4REpodmJuRw?oc=5)
+
+---
+
+### [“급성 췌장염 진단 후 17일 만 사망”… 50대 남성이 겪은 일](https://news.google.com/rss/articles/CBMif0FVX3lxTE50TDdMVVRESHJ1YXdJM25FX1g0bmMyYWwxeHVPVWZLdGVqMzRkQzYwaG9xbDMwR2NyaHZ1VGV3YnZhVnBCV1A0M2p1aENkUFdWczM2cENPOFRhYXhIcjJ1dEMySG1DNnN3MUJ4dnd4SzZjTEFaY3llYUlCbENDUlE?oc=5)
+
+2026-12-28
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE50TDdMVVRESHJ1YXdJM25FX1g0bmMyYWwxeHVPVWZLdGVqMzRkQzYwaG9xbDMwR2NyaHZ1VGV3YnZhVnBCV1A0M2p1aENkUFdWczM2cENPOFRhYXhIcjJ1dEMySG1DNnN3MUJ4dnd4SzZjTEFaY3llYUlCbENDUlE?oc=5)
+
+---
 
 ### [구토·설사부터 췌장염까지… 비만치료제 잘못 쓰면 독 된다 [건강+]](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUtIBVEFVX3lxTFBtckloYnMyVEFYU09DbENCMDBwYTNpOGhPOWk1VU5LVWgxNFpzYnRYVlVqTlljaGJTd1ZTQ0k4dUR3bmhCM1BQeVpyWXRVLU11RU9vUg?oc=5)
 

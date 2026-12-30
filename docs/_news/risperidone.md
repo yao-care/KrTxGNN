@@ -58,6 +58,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### ["술 마시면 자꾸 필름이 끊기네"…알코올성 치매 위험 신호](https://news.google.com/rss/articles/CBMieEFVX3lxTE82UllUUll4RlZqV2RzTFNWTFJEcHJ2SGVFcm94QjkzMlp3bWlBRmNZMVJWb3BiU3g0SkhlaXhGODVJM2VwbkFDZnU4WGRWT2EtREhZUERheXJBRmhYQ1MxdDJFNHpHYUNyaFVmbVJuWjdfd1pjN3lHYg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE82UllUUll4RlZqV2RzTFNWTFJEcHJ2SGVFcm94QjkzMlp3bWlBRmNZMVJWb3BiU3g0SkhlaXhGODVJM2VwbkFDZnU4WGRWT2EtREhZUERheXJBRmhYQ1MxdDJFNHpHYUNyaFVmbVJuWjdfd1pjN3lHYg?oc=5)
+
+---
+
 ### [대마 사용 관련 정신증, 일반 조현병과 다른 증상 양상 보여](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOWJMeF8xako3THhqb295a3ZFNHdIQjBpN1MwZXk4a1ZoXzBpZmRFX09tbU94YWZiSk1KOXI5ak90dG9IeTY4VnIzNkZ2REhDNk9DMWd6UkpOaG5ocXllblVNaTQ5TWNLSXRzcQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">조현병</span> <span class="news-indication-tag">정신증</span>
@@ -378,6 +388,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### ["혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속"](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5)
+
+---
+
 ### [“같은 뇌 손상에도 남녀 기억력은 다르다?”… 알츠하이머 연구서 뜻밖의 발견](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRkJ2MUtpVzlYNC1tM1lvb2JHclVFYS1WMkhFbzNwMEpjS29VbVB3WTBGTjBlX3JmWFdwNWhvRzdYbGtncXJDdC0yX1lyNU1sZnc2TVJsZVdLTVRIemUybk1vVHNYNkFZUVE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">알츠하이머</span>
@@ -468,6 +488,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [알츠하이머병 원인 단백질, 근감소증의 새로운 원인으로 주목](https://news.google.com/rss/articles/CBMiaEFVX3lxTE84bS16Nm5KcHlFblNLQV80VVl1TFpaaE5QLU51QlV5N1RRclc1RExEMW5tSFpfdGhhR3hUVldocXlQR0JUbE9jUnZITmpJRmhWWXc2MWpXb3ZpTzZTcUo2N2tDcENlT0M1?oc=5)
+
+2026-12-24 <span class="news-indication-tag">알츠하이머병</span>
+
+<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+
+출처: [매일경제TV](https://news.google.com/rss/articles/CBMiaEFVX3lxTE84bS16Nm5KcHlFblNLQV80VVl1TFpaaE5QLU51QlV5N1RRclc1RExEMW5tSFpfdGhhR3hUVldocXlQR0JUbE9jUnZITmpJRmhWWXc2MWpXb3ZpTzZTcUo2N2tDcENlT0M1?oc=5)
+
+---
+
 ### [[건강포커스] "혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYjE3Rl9XN1ZBRmE3UTJqSUxkZWhyVzNtOEFxUEQ1bTJjTERHSWJpdUNVdFhXNFBybzVFM01WU3pnRTlrVWlSRUN3dzlNYkhKdU9JM1VGWWlzaW_SAWBBVV95cUxNRUpyTFRRLTM0bWpfN0lwR3VGd1R1bm9ydTI5b0NlbmJ2TWNnSGFDNkRYVGxoT2R6cFptNktaU0ZBcnI1Z2xsd29HUXRKZERvb0hPSVBsYk9XY2ptaWt1bGo?oc=5)
 
 2026-12-23 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">파킨슨병</span>
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
 
 출처: [자유일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMkx1dWhUanFZdUk2ZXVfRXlrVXRmX3ZQRUhTLWN6MXF4LU5VQ1R0STQ1TmlVbTRCaGFfSllUbHR4QnZWQmNSMUt0b3UtdnR0R29vOFB6ZWhXem5pZEItVE91M2xfNDlqWG5j0gFvQVVfeXFMTjk2MmJod3RXekRtZGhqTlpxelVQLWlrNXlFai1qNEpFQXlncjlXeHd2cDZhcGJ5N0tmd2FsZXUwSmZLTDg3bzUzcVRaemdkX3F1VUVwaTB3bWFLVUlQQW54Xy1mbERwU3VQSU5ueVJn?oc=5)
-
----
-
-### [“낮잠·수면 부족, 정말 뇌가 늙을까?”… 2만 3,000명 MRI가 지목한 3가지 수면 습관](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWjY2N285ODlfZHIxeGQycWszVVpJZW0ySXNMVkFIbkZKR2JKY1kwTVR6MHcyYjdETWpRTldONjNFbS1ZMm5oalJvd0xFdVk?oc=5)
-
-2026-12-23 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWjY2N285ODlfZHIxeGQycWszVVpJZW0ySXNMVkFIbkZKR2JKY1kwTVR6MHcyYjdETWpRTldONjNFbS1ZMm5oalJvd0xFdVk?oc=5)
-
----
-
-### [나이 들어서일까? '노화'와 '병의 신호' 구분법](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [조세일보](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
-
----
-
-### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
 
 ---
 

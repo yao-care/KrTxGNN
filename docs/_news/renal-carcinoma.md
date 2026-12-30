@@ -3,9 +3,9 @@ layout: default
 title: "신장암 (renal carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 1개."
+description: "신장암 (renal carcinoma) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 1개."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 신장암 (renal carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="신장암 (renal carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 1개입니다.
+<strong>신장암 (renal carcinoma)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [집중탐구 기획기사 제21편 신장암과 방광암, 함께 비교해 보는 비뇨기계 암](https://news.google.com/rss/articles/CBMickFVX3lxTE5PVkdnNDdSRkdaNllvSXhSWTVzOVlCbGFRb0JPaXB4d2VfNk5sZ3cyUC1vQVRQTnJmSE1sTG0xcUlfeTJReUtrMUdlczJSZS1kVmM3czdDTFBJd2NjUGh1Q3FnZWl1V2oxZDF2eTFXNGt1dw?oc=5)
+
+2026-12-30
+
+출처: [고령자주택신문](https://news.google.com/rss/articles/CBMickFVX3lxTE5PVkdnNDdSRkdaNllvSXhSWTVzOVlCbGFRb0JPaXB4d2VfNk5sZ3cyUC1vQVRQTnJmSE1sTG0xcUlfeTJReUtrMUdlczJSZS1kVmM3czdDTFBJd2NjUGh1Q3FnZWl1V2oxZDF2eTFXNGt1dw?oc=5)
+
+---
 
 ### [[GAM] 모더나 52주 신고가 ② 월가 '환호 반, 경계 반'...진짜 시험대는 신장암](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rdVo2UWRxSThHMTRVWUVKS0FiNzVScWhMMGdTeUFBcS1nU1JIek03bUxDcDdGZlhybi1zM3VGS0xDQ2F4bk1zaHRrSXBDUy1TcEZ5WXJUdV96UnVy?oc=5)
 

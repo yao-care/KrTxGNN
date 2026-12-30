@@ -3,9 +3,9 @@ layout: default
 title: "척추관절염 (inflammatory spondylopathy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "척추관절염 (inflammatory spondylopathy) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 4개."
+description: "척추관절염 (inflammatory spondylopathy) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 4개."
 permalink: /news/inflammatory-spondylopathy/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # 척추관절염 (inflammatory spondylopathy) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="척추관절염 (inflammatory spondylopathy) 관련 뉴스는 무엇인가요?">
-<strong>척추관절염 (inflammatory spondylopathy)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 4개입니다.
+<strong>척추관절염 (inflammatory spondylopathy)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
+
+### [[송년특집] 축성척추관절염 치료 권고안 3년 만에 개정 ②](https://news.google.com/rss/articles/CBMia0FVX3lxTE5saTlYS25mdUwxbnlKdnViVnN2V0ZvckNuSW1EdE1SNHlTSWxxNzZHTG9jNmx3S3dYSkZSTUFjMFRZdi1sZEpUajF2S3paT1U5ZjQtbDZLaU5nOWNzNXpTbFVtMmxaZVhZcThZ?oc=5)
+
+2026-12-24
+
+출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5saTlYS25mdUwxbnlKdnViVnN2V0ZvckNuSW1EdE1SNHlTSWxxNzZHTG9jNmx3S3dYSkZSTUFjMFRZdi1sZEpUajF2S3paT1U5ZjQtbDZLaU5nOWNzNXpTbFVtMmxaZVhZcThZ?oc=5)
+
+---
 
 ### [축성 척추관절염 치료 지형 변화…'빔젤릭스' 입지 강화](https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWkVhWkFqQy1COEdqV0J2QjMzYVRXeFpVMkQ4MV91YVUyOUwwaEJBX2lpRUJkYVVvejFSclA5SGZIbVhBdDRHQ1doUVlhb2lFU2x4eFQ1ODl4cVJKYzFVekJWMnM2X1dEeDdv?oc=5)
 

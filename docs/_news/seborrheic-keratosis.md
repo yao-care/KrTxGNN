@@ -3,9 +3,9 @@ layout: default
 title: "검버섯 (seborrheic keratosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "검버섯 (seborrheic keratosis) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 9개."
+description: "검버섯 (seborrheic keratosis) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 9개."
 permalink: /news/seborrheic-keratosis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # 검버섯 (seborrheic keratosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="검버섯 (seborrheic keratosis) 관련 뉴스는 무엇인가요?">
-<strong>검버섯 (seborrheic keratosis)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 9개입니다.
+<strong>검버섯 (seborrheic keratosis)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (5건)
 
 ### [연말 앞두고 늘어난 ‘흑자·검버섯’ 고민… ‘리팟레이저’ 효과ㆍ만족도 높이려면?](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2QjNuSlhJanBoazVsY09hbVdQU3FkUWZ4UVRDX3FMZ25UMVJqWi1NTUtKNU5mUnVFVjFiVm0zd3o1RUhzODVvWndIUkE1ZFFJWDJwUzBCQ01xMHN1clZMa3dDRmRPV0RUajNtZw?oc=5)
 
@@ -75,14 +75,6 @@ last_modified_at: 2026-12-23
 2026-12-04
 
 출처: [브런치](https://news.google.com/rss/articles/CBMiTEFVX3lxTE11RGEyVDVMQmt2dGhpZFVMSkF1ME5HcUoxblpLVDhMMGpZeGR3NmpDR2RKTWdMTnd4eTBnRXRNYTNSd1M1OHd1eDlFd0Y?oc=5)
-
----
-
-### [80대 백발 할머니 된 김유정, AI 아닌 특수분장..주름→검버섯까지 표현](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WanhSOHdud1p3SnB2NkotZHRtVHZtdVN0NkhGYUk3dVhZb0JQeHJPTDVOWHk0akFhcjdXa2pPdGdfWkxMSkgwams3NHNwd29pUERwOTZ0dnU3Q2J2c0Y3NDBOdGpITVFWYXc1d0lFc1B4blk?oc=5)
-
-2026-11-30
-
-출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WanhSOHdud1p3SnB2NkotZHRtVHZtdVN0NkhGYUk3dVhZb0JQeHJPTDVOWHk0akFhcjdXa2pPdGdfWkxMSkgwams3NHNwd29pUERwOTZ0dnU3Q2J2c0Y3NDBOdGpITVFWYXc1d0lFc1B4blk?oc=5)
 
 ---
 

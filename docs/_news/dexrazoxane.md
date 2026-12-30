@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Dexrazoxane 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (22건)
 
 ### [몸에 붙이는 패치로 소변량 확인…신경인성방광 환자 방광 과팽창·요로감염 예방 기대 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sbWcxclZOSkdEcmNfcWtSeXJSb2FCcmRfanNJR2hkLVYxTXhUVFNWLUJoTnB2RWZnX203N3dRV1RLa25PeDQtTTQ5OUw3UFR0eWQ1ZVNXcw?oc=5)
 
@@ -261,16 +261,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
 
 출처: [강원신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCMWdmaG1jZ2NGVEFzRXlob0txa3plRUt0WHZGYWpfWVc2bWtyZTFMRkYtYy1XMnRiTklZQ2lDNzlzTlVqX0xJUEo0RjBUWFpTNkhMb3VPOGNQSkNnLWwzdERyWlNQTUpH?oc=5)
-
----
-
-### [[의료/건강] 급성 신우신염](https://news.google.com/rss/articles/CBMibEFVX3lxTE85SVdnTlg4aU9TRUJvMmt5VUdIdzdkdllYdkg5QjVFeVhzcmlkYlczN0hCc1U1Ql9EMHg2SVpneXFJVUY3QmgyNzJKcV91ek5PYzZHa19QQkZjQ21saUwwM1dSM2dpM1JyTUNqS9IBcEFVX3lxTFBjZXR1Z0I0bktSenZzQ0VqRmU4X0V3R2oySDRZUVVOV3BLcnZfZGhkYzU1TnFFZXFDUkVSdng2SnFMTXh5M0c4cnJ3ZF9LUm1GS2trQml4a0Yzc18zczB3WVFYLVNHVkl2akdrVXZBdFQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">급성 신우신염</span>
-
-<span class="news-basis">연결 근거: “급성 신우신염” → 예측 적응증 ‘신우신염 (pyelonephritis)’ (L5)</span>
-
-출처: [내외뉴스통신](https://news.google.com/rss/articles/CBMibEFVX3lxTE85SVdnTlg4aU9TRUJvMmt5VUdIdzdkdllYdkg5QjVFeVhzcmlkYlczN0hCc1U1Ql9EMHg2SVpneXFJVUY3QmgyNzJKcV91ek5PYzZHa19QQkZjQ21saUwwM1dSM2dpM1JyTUNqS9IBcEFVX3lxTFBjZXR1Z0I0bktSenZzQ0VqRmU4X0V3R2oySDRZUVVOV3BLcnZfZGhkYzU1TnFFZXFDUkVSdng2SnFMTXh5M0c4cnJ3ZF9LUm1GS2trQml4a0Yzc18zczB3WVFYLVNHVkl2akdrVXZBdFQ?oc=5)
 
 ---
 

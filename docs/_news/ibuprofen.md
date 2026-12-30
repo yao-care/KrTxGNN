@@ -51,6 +51,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [감기일까 축농증일까, ‘기간’과 ‘안면 압박감’ 살펴야](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSUMxeXdBNDBqQ0R4WlJIX3FCS2hqWXdnTllVTzZtZ2pvYV9lQ0xVMVR3ZnFjX3UwMERyX1h3UTNWbVVFcGZjeERVVnc4VFRNYmZmX3dpZ05fb0hvRE9zY29JWQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">축농증</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSUMxeXdBNDBqQ0R4WlJIX3FCS2hqWXdnTllVTzZtZ2pvYV9lQ0xVMVR3ZnFjX3UwMERyX1h3UTNWbVVFcGZjeERVVnc4VFRNYmZmX3dpZ05fb0hvRE9zY29JWQ?oc=5)
+
+---
+
 ### [연세사랑병원, 중증 퇴행성관절염 비수술 치료 ‘냉각 고주파 열치료술’ 시행](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">퇴행성관절염</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [뉴스엔](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kSDd4N2JSY0JLbFlfdmpxRU54bDJLdWl3VTZLZDBRQnFhdUVPQ2MxWnNET2llYjVvLVNoVXB2emowS2F6a05Ma3U1bWJqYnM4dWV6Ri1qaTNRdDV4VXJ5SURtMkdSM0Jweld2TWFLRzRudzliTDByWFE4WQ?oc=5)
-
----
-
-### ['역주행 아이돌' 리센느 원이, 감기·발열 증세로 팬사인회 불참](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1FxdEFTOXpxc3RtOHcxLUpQZmxlOEpBR2prdUJSd2YyeU93Y1FIMjdnZG8yTDgzTnVsVGYtdWlzWGVUakVFaXJwNGxxdV9HVUhKLW5MZ0NzUlBLczlqZjNxdnJ6MzlCOVF2eG5tbDg5NUE5SUt0V0xNZUR5UzdJRw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1FxdEFTOXpxc3RtOHcxLUpQZmxlOEpBR2prdUJSd2YyeU93Y1FIMjdnZG8yTDgzTnVsVGYtdWlzWGVUakVFaXJwNGxxdV9HVUhKLW5MZ0NzUlBLczlqZjNxdnJ6MzlCOVF2eG5tbDg5NUE5SUt0V0xNZUR5UzdJRw?oc=5)
 
 ---
 

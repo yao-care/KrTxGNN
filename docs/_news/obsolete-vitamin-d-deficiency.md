@@ -3,9 +3,9 @@ layout: default
 title: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 4개."
+description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 4개."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # 비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
-<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 4개입니다.
+<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
+
+2026-12-30
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
+
+---
 
 ### [韓 성인 43% 비타민D 결핍…흡연·고위험 음주는 더 심각](https://news.google.com/rss/articles/CBMiUkFVX3lxTE52WDI5bVRSa0dNWEYzV0dUZ0REekN1MTJQN2kwd192bU9fRFZvalo3c3BPTndGTUNWMWVVM1hRaFhVOGJYeV9DZjR0X1dqaFEyY0E?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pranlukast 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/pranlukast/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Pranlukast 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Pranlukast 관련 뉴스는 무엇인가요?">
-<strong>Pranlukast</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Pranlukast</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/pranlukast/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (45건)
+
+### [수술해도 또 재발하는 축농증💧 원인은 방치한 비염?!😱](https://news.google.com/rss/articles/CBMickFVX3lxTE41UTdhaU93dkE1b2dQaWJXU3FJZXdFRUFibkdnZnotX3Y3ZUZmeTA1UEdYMUhNbmNORV9ReUVhWEZrWnNxZTZUeGZ4dzYxQnNNR2VtdlZhUVhFcE9tMHR2OUw3S1lOTk9ZZEh1QVkzbEg0QQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">축농증</span> <span class="news-indication-tag">비염</span>
+
+<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
+
+출처: [JTBC](https://news.google.com/rss/articles/CBMickFVX3lxTE41UTdhaU93dkE1b2dQaWJXU3FJZXdFRUFibkdnZnotX3Y3ZUZmeTA1UEdYMUhNbmNORV9ReUVhWEZrWnNxZTZUeGZ4dzYxQnNNR2VtdlZhUVhFcE9tMHR2OUw3S1lOTk9ZZEh1QVkzbEg0QQ?oc=5)
+
+---
 
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 

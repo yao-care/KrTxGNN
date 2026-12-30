@@ -1,993 +1,655 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-30T07:02:20.750770+00:00",
-  "count": 71,
+  "fetched_at": "2026-12-30T19:50:32.405361+00:00",
+  "count": 45,
   "queries": [
-    "급성 신우신염",
-    "급성 요산 신병증",
-    "급성 위확장",
-    "급성 전염성 결막염",
-    "급성 출혈성 결막염",
-    "급성 태선양 비강진",
-    "급성 폐성심",
-    "급성 후두개염",
-    "급성 후두인두염",
-    "기관 협착",
-    "기관지 선종",
-    "기관지 지방종",
-    "기관지 평활근종",
-    "기관지내 지방종",
-    "기관지내 평활근종",
-    "기관지선종",
-    "기관지염",
-    "기관협착증",
-    "기능성 운동장애",
-    "기립성 빈맥 증후군",
-    "기분부전장애",
-    "기분장애",
-    "기생충성 결막염",
-    "기저형 편두통",
-    "꼬리뼈 통증",
-    "나르시시스트",
-    "나병",
-    "난소 경계성 종양",
-    "난소 기형종",
-    "난소 미분화세포종",
-    "난소 유피낭종",
-    "난소 투명세포암",
-    "난소암",
-    "난치성 아토피피부염",
-    "난치성 조현병",
-    "낭성 기형종",
-    "낭포성 포충증",
-    "내반성 유두종",
-    "내번성 유두종",
-    "내사시",
-    "내이염",
-    "내인성 천식",
-    "내장 석회화 방어",
-    "내장 칼시필락시스",
-    "네프로제 증후군",
-    "노이로제",
-    "노인성 백내장",
-    "노출성 각막염",
-    "노카르디아증",
-    "녹내장",
-    "농흉",
-    "뇌간 경색",
-    "뇌간 조짐 편두통",
-    "뇌간경색",
-    "뇌경색",
-    "뇌내출혈",
-    "뇌동맥 폐색",
-    "뇌동맥류",
-    "뇌실질내출혈",
-    "뇌졸중"
+    "지방육종",
+    "지속발기증",
+    "지속성 우울장애",
+    "지치주위염",
+    "직장 점액성 선암",
+    "직장염",
+    "진전섬망",
+    "질의 포도상 배아형 횡문근육종",
+    "질중격",
+    "질칸디다증",
+    "참호구강",
+    "척수소뇌변성증",
+    "척수소뇌실조증",
+    "척수염",
+    "척추 이상 및 가변적 내분비·T세포 기능장애",
+    "척추관절염",
+    "척추질환",
+    "청색 발가락 증후군",
+    "체부백선",
+    "체위성 기립성 빈맥 증후군",
+    "추위 알레르기",
+    "추체외로 장애",
+    "추체외로 질환",
+    "축농증",
+    "출혈성 십이지장염",
+    "출혈을 동반한 식도 정맥류",
+    "췌관내유두점액종양",
+    "췌장 고형 가성유두암",
+    "췌장 고형 가성유두종양",
+    "췌장 관내유두상점액종양",
+    "췌장 외분비 기능부전",
+    "췌장염",
+    "췌장외분비부전",
+    "취약 X 증후군 여성 보인자의 증상형",
+    "층판어린선",
+    "치료 저항성 조현병",
+    "치료불응성 조현병",
+    "치료저항성 조현병",
+    "치성낭종",
+    "치아·치주 요소를 동반한 기형 증후군",
+    "치은 섬유종증",
+    "치은염",
+    "치은종",
+    "침샘종양",
+    "침습성 칸디다증",
+    "카니 복합체",
+    "카테콜아민성 다형성 심실빈맥",
+    "칸디다 글라브라타",
+    "칸디다 질염",
+    "칸디다증",
+    "칼륨 결핍",
+    "칼륨 결핍 질환",
+    "칼륨 결핍증",
+    "칼슘-알칼리 증후군",
+    "칼슘알칼리 증후군",
+    "켈로이드성 여드름",
+    "코감기",
+    "코로나 후유증",
+    "코로나19 후유증",
+    "코로이데레미아"
   ],
   "failed": 5,
   "news": [
     {
-      "id": "9ed1dde890c4",
-      "title": "기침약은 어떻게 1000억원짜리 브랜드가 되는가 - 매경헬스",
-      "published": "2026-12-29T06:00:00+00:00",
-      "summary": "기침약은 어떻게 1000억원짜리 브랜드가 되는가&nbsp;&nbsp;매경헬스",
+      "id": "5af9f1749ef2",
+      "title": "알코올 사용장애 환자 10명 중 7명 매일 음주…주 평균 6.2일 - 이데일리",
+      "published": "2026-12-30T07:39:20+00:00",
+      "summary": "알코올 사용장애 환자 10명 중 7명 매일 음주…주 평균 6.2일&nbsp;&nbsp;이데일리",
       "sources": [
         {
-          "name": "매경헬스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zaUVxd1lhTDdFOElYbTNEdVVrTVBRRldENTdiMmFOTWU5dGpLRTJwVmVweWVaLU5GUlVHV09feTI2RUVGNHlRMG94TlQ2MHRlMmladWY4bTlzSmxOR0prTldfUXJvenJHU1libw?oc=5"
+          "name": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR1hQUTVkTkJjOW4xR0xJZk1MeUxleHQwdU5XSHJ5aGlsYk02Q1ZFbE5vMWhGX1hVcVZiOG1Pb2ZRMko5eDdXUzJIbTV3Z3JTQUxsLWRvU1ZBMDlvcDIzd3MyNmFCZFVob2N6QWdFekdybXZFNnE5SWdxcEtHUmcxVA?oc=5"
         }
       ],
-      "query": "기관지염"
+      "query": "진전섬망"
     },
     {
-      "id": "2a3390cd5fb3",
-      "title": "[건강한 삶] 올겨울 기승부리는 RSV, 우리 아이는 괜찮을까? - 인천일보",
-      "published": "2026-12-28T07:07:00+00:00",
-      "summary": "[건강한 삶] 올겨울 기승부리는 RSV, 우리 아이는 괜찮을까?&nbsp;&nbsp;인천일보",
+      "id": "ae381667f642",
+      "title": "\"술 마시면 자꾸 필름이 끊기네\"…알코올성 치매 위험 신호 - 스포츠조선",
+      "published": "2026-12-30T00:55:14+00:00",
+      "summary": "\"술 마시면 자꾸 필름이 끊기네\"…알코올성 치매 위험 신호&nbsp;&nbsp;스포츠조선",
       "sources": [
         {
-          "name": "인천일보",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfM0ZyWDlGYm9VeV9MZmZidks0a2h2czF4UDV3QkpBLVRTLVZoYlN5WXZ3aF9HRTA2MmdXdWItbWdZS2RtR3FSNlhWXzVxeWRUSGZyM29TN3I3R1AtenpvdXVXSWtIR2NyUThKb2FRWXo?oc=5"
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82UllUUll4RlZqV2RzTFNWTFJEcHJ2SGVFcm94QjkzMlp3bWlBRmNZMVJWb3BiU3g0SkhlaXhGODVJM2VwbkFDZnU4WGRWT2EtREhZUERheXJBRmhYQ1MxdDJFNHpHYUNyaFVmbVJuWjdfd1pjN3lHYg?oc=5"
         }
       ],
-      "query": "기관지염"
+      "query": "진전섬망"
     },
     {
-      "id": "a59a8ea18971",
-      "title": "[최신 예측] 불활성화 가금류 백신 시장 규모, 2027년 15억 1,700만 달러 전망｜연평균 성장률 4.6% 예측｜QYResearch - note",
-      "published": "2026-12-24T02:30:00+00:00",
-      "summary": "[최신 예측] 불활성화 가금류 백신 시장 규모, 2027년 15억 1,700만 달러 전망｜연평균 성장률 4.6% 예측｜QYResearch&nbsp;&nbsp;note",
+      "id": "d1933ee8bbf7",
+      "title": "경북대 김상룡 교수팀 '척수소뇌실조증' 최신 유전자 치료 연구 동향/치료 전략 종합 분석.. 차세대 치료 방향 제안 - 베리타스알파",
+      "published": "2026-12-24T12:14:00+00:00",
+      "summary": "경북대 김상룡 교수팀 '척수소뇌실조증' 최신 유전자 치료 연구 동향/치료 전략 종합 분석.. 차세대 치료 방향 제안&nbsp;&nbsp;베리타스알파",
       "sources": [
         {
-          "name": "note",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uanFKMHZackx4aXg1SnlwQmYxRVVNU3lIME1LcE1mWGhkNmxQVVZRM1R0cWZIRWxJTnowS09FQXB5cUtlZll5SHdtSTN3SmFQMElvbjhxaE5uUEpmV2hN?oc=5"
+          "name": "베리타스알파",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QWElHQkxiRmtVTkVucVBaREExZ1pvYjNTLWRGcnkxLUt2WWZRUV9vMlMtNnZRVUdMWVF4bS1razVYejhnYmcwUUNOMUNPQ09JX1lUSmcxdi1kcHJ0WXl4N3hLTm1nZzNOMW5IOA?oc=5"
         }
       ],
-      "query": "기관지염"
+      "query": "척수소뇌실조증"
     },
     {
-      "id": "c1d82ee2b207",
-      "title": "[건강 돋보기] 감기와 비슷한 RSV…어린 자녀 호흡 곤란·수유량 변화 살펴야 - 뉴스에이",
-      "published": "2026-12-23T18:12:56+00:00",
-      "summary": "[건강 돋보기] 감기와 비슷한 RSV…어린 자녀 호흡 곤란·수유량 변화 살펴야&nbsp;&nbsp;뉴스에이",
+      "id": "7cc4d98a4121",
+      "title": "'엔스프링', 치료영역 확장 지속…희귀 면역질환 시장 선점 - 데일리팜",
+      "published": "2026-12-30T17:00:19+00:00",
+      "summary": "'엔스프링', 치료영역 확장 지속…희귀 면역질환 시장 선점&nbsp;&nbsp;데일리팜",
       "sources": [
         {
-          "name": "뉴스에이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xLWZnbzRqRDRscC1wWS14MFhUcldtaF9QWkljRmtfQ0VMeUlCX2N2N2x2X0E3amg2WnczdWVUYWk5NWdMMm90aWVoQ25VODRfNmwyS2JwLU1DT3VHZEY2NDJKbnd4VkZOSVE?oc=5"
+          "name": "데일리팜",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FOHRaa2RwVlZ2Zm1LNGUyemhCbWExYXJoeXNObVAwUHZpOC1CbHBhOEtCQ25WOGM5TkFHZjNvaW5zaTA1eldCWHFGUHpmWk9h?oc=5"
         }
       ],
-      "query": "기관지염"
+      "query": "척수염"
     },
     {
-      "id": "1c4dc7a31ee3",
-      "title": "대원제약, 코대원플러스정 출시 1년 만에 처방액 205억원 달성 - 비즈트리뷴",
-      "published": "2026-12-23T09:39:19+00:00",
-      "summary": "대원제약, 코대원플러스정 출시 1년 만에 처방액 205억원 달성&nbsp;&nbsp;비즈트리뷴",
+      "id": "6f01324abdcb",
+      "title": "‘엔스프링’ 日 최초 MOG 항체 연관질환 플러스 - 약업신문",
+      "published": "2026-12-29T02:56:00+00:00",
+      "summary": "‘엔스프링’ 日 최초 MOG 항체 연관질환 플러스&nbsp;&nbsp;약업신문",
       "sources": [
         {
-          "name": "비즈트리뷴",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wZVZXUXYxWkpOQW5lVzY1M2RrN1BHakl6TlFLR0lJTk1kV3FJMWcxYXNaMDNsc1l5X3VGazVFcHI4WlFqV1FlaDBVSmwtMUozc3Jva1pJM29wVHZEdHVwZG43RkdpMC0zNDlMRG53d1Q?oc=5"
+          "name": "약업신문",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qdTlTRDE0UE1McEl0NEJqbXhia0U0MTZQdDZJR0Y2UVJCS3AxcFBBM095Wk15Nks1WTlhRTZEekIyWnYwZmNrZFprbi1XRERva1phTFR1aThaZkNmb1pDSUdqSHMxWXRzYkRQYndZanllQkU?oc=5"
         }
       ],
-      "query": "기관지염"
+      "query": "척수염"
     },
     {
-      "id": "364b8f742388",
-      "title": "대원 \"코대원플러스정, 출시 1년만에 처방 205억\" - 뉴시스",
-      "published": "2026-12-23T08:12:16+00:00",
-      "summary": "대원 \"코대원플러스정, 출시 1년만에 처방 205억\"&nbsp;&nbsp;뉴시스",
-      "sources": [
-        {
-          "name": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FZkx5eUtsVTN1MzU0MEkzR1k2eGVHZjloSmNOZFVEb3gzdWE5Y1BldmEtVjExTDMzS3BpdEp4bkRxSkpkLXQzN1VXMGlfSm9qM0Vib1JOSV9YSHUyX3dSd9IBeEFVX3lxTE9mZDEyRTRQTWJkdEY1THpBc29sM3BacXZPbnljS1hQNmQ2amJKQ1pqcVQ2YXU0SnNZREg1OTVtelVHejA5R2IyZ3RjeGQ4WVN1MGlzd1lkUVlnZzhfRV9YZWdCRU1mc1pSV3paaVlIWV9nWURWb2dkbQ?oc=5"
-        }
-      ],
-      "query": "기관지염"
-    },
-    {
-      "id": "2c397d1789ee",
-      "title": "대원제약, '코대원플러스정' 출시 1년 만에 처방액 205억 원 달성 - 헬스이슈앤뉴스",
-      "published": "2026-12-23T07:19:47+00:00",
-      "summary": "대원제약, '코대원플러스정' 출시 1년 만에 처방액 205억 원 달성&nbsp;&nbsp;헬스이슈앤뉴스",
-      "sources": [
-        {
-          "name": "헬스이슈앤뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80Q1FEN0M0X25JcGsyWUlSMC1TZk1NOFpfS0tjRlE4T2ZJN1JXOFplUEJyVXBILVhIZ1pyTjdQRUlWMmNyLXRobURVaXhVRkZKYkZiWGNQRUpqNGVwWVQwZFlrbzhZd3Y0?oc=5"
-        }
-      ],
-      "query": "기관지염"
-    },
-    {
-      "id": "e4d07238651c",
-      "title": "대원제약 “기침약 코대원플러스정 누적 처방 205억” - Chosunbiz",
-      "published": "2026-12-23T07:12:00+00:00",
-      "summary": "대원제약 “기침약 코대원플러스정 누적 처방 205억”&nbsp;&nbsp;Chosunbiz",
-      "sources": [
-        {
-          "name": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmlGLTdTZVpYYjlueE5lTGZVYmVZRUR6Y1N0ejRoTmpnWVVMclBBWFYyQ0FlMS1GZHNHS3V4d1BOQjBGUGNTSWNlWng3anhOcm9fS3M3bWtQaVBBbVVwQWtNZXR1aUpJM1pTUjFfQVc2LVJNRFpBZjhoQVlJZ25fdkxVOFFjdGfSAZsBQVVfeXFMT3JJR0xGNDRTOC0zRVdsaHV1Q3FzQkJNaFFlR2hKdHFjd0VudzhIZGtJQnRGUTN2NzVQTGtDQXc2OHhHR0ZvUld1UlVkYXlGOVlRWEQybTVwdUotRThacU9ScnczWWxDMGdxVnd2NUNTYlZ6T1U0VWtqbkRPVTdSYTZYQ01FZTF1dG84QlpwWnpIeV9rcG94TndPYkE?oc=5"
-        }
-      ],
-      "query": "기관지염"
-    },
-    {
-      "id": "7b5790632bbc",
-      "title": "대원제약 ‘코대원플러스정’, 출시 1년 만에 처방액 205억원 - 아시아투데이",
-      "published": "2026-12-23T07:08:35+00:00",
-      "summary": "대원제약 ‘코대원플러스정’, 출시 1년 만에 처방액 205억원&nbsp;&nbsp;아시아투데이",
-      "sources": [
-        {
-          "name": "아시아투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5QmVzV0J5NDRyT1ZmYXIzelU2TTAzellWZml3YXdFNmlfa2c5NnBtRHh6d1ZoWE43RlZudDMyR1YyanZiZjBTQ3E3dlBuTlVpaVhEOTZsTHR3aS1LZ1BLZWpaU0RyXzBJTHlpZG9B?oc=5"
-        }
-      ],
-      "query": "기관지염"
-    },
-    {
-      "id": "f968a42a4966",
-      "title": "식단이 정신건강에 미치는 영향은? 의학계, 상관관계 주목 : 학술 - 의약일보",
-      "published": "2026-12-27T07:24:22+00:00",
-      "summary": "식단이 정신건강에 미치는 영향은? 의학계, 상관관계 주목 : 학술&nbsp;&nbsp;의약일보",
-      "sources": [
-        {
-          "name": "의약일보",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ESUVjR09EZnJrMnNfVnZmbm9qTFU5NVh0N09ieTNpZ1NZMkJTbkdmTGJ3UVBQZ3hPb29URXd1QUJxWmxmSVozMzRnRHpEbUdTOG1RMw?oc=5"
-        }
-      ],
-      "query": "기분장애"
-    },
-    {
-      "id": "9f9889b0fe2f",
-      "title": "한국보건산업진흥원 2026년 창업도약패키지 선정기업 서카디안 리듬 기반 우울증·수면 질환 처방형 디지털치료기기 개발하는 기업 휴서카디안 - 한경매거진",
-      "published": "2026-12-26T08:00:00+00:00",
-      "summary": "한국보건산업진흥원 2026년 창업도약패키지 선정기업 서카디안 리듬 기반 우울증·수면 질환 처방형 디지털치료기기 개발하는 기업 휴서카디안&nbsp;&nbsp;한경매거진",
-      "sources": [
-        {
-          "name": "한경매거진",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRR01HQWVhQ0NaaUdMUWFYd19qWGg0XzZoOG9EMy1Td2xPeE1rcVVhak9GZEREUURvUGVXc3libWJfNFFSenNkM3Q4UHU5aFlPRS1GdGhnRmRSc2ZFTGJ0UEZzeHpuUzB5MkI0?oc=5"
-        }
-      ],
-      "query": "기분장애"
-    },
-    {
-      "id": "0dee1b8d8d6c",
-      "title": "사칭범들 구경해보고 있었어 - 네이트 판",
-      "published": "2026-12-23T16:14:56+00:00",
-      "summary": "사칭범들 구경해보고 있었어&nbsp;&nbsp;네이트 판",
-      "sources": [
-        {
-          "name": "네이트 판",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xa3ZGMF94VFpxZ21KM3RKZTVPY3M1MG9YY2dCdXNQSVBiSl8zMGhRZTJTVkZFSDRwSWcwbHBteVEzaURnSEE3SVNBZjQ?oc=5"
-        }
-      ],
-      "query": "나르시시스트"
-    },
-    {
-      "id": "a66663b9f3f1",
-      "title": "112 거짓신고 5년간 2.4만건…경찰, 손해배상금 1370만원 회수 - 뉴스핌",
-      "published": "2026-12-30T06:32:00+00:00",
-      "summary": "112 거짓신고 5년간 2.4만건…경찰, 손해배상금 1370만원 회수&nbsp;&nbsp;뉴스핌",
-      "sources": [
-        {
-          "name": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mVkVDSGktQUhKVWt5bWhESUU2MVpsMk15UFhITUwzMGRoMlA3VEdReXdORF83ZksxY3pUN21DTVpPRnVjSVI0dDV3Um1iajNnYmlza0Y1cEFzNmtI?oc=5"
-        }
-      ],
-      "query": "나병"
-    },
-    {
-      "id": "dde7f29c9f19",
-      "title": "경찰, 연세대 편입시험서 AI로 문제 푼 20대 男 구속영장 신청 - 뉴스핌",
-      "published": "2026-12-30T00:58:00+00:00",
-      "summary": "경찰, 연세대 편입시험서 AI로 문제 푼 20대 男 구속영장 신청&nbsp;&nbsp;뉴스핌",
-      "sources": [
-        {
-          "name": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xMWd5SXd0aVB5bzRQdHFOV2Q3THdCSnotbkNSSXFaWmdfTnpjMHpwTE5qMVFpQVo2c2FuTlpUck51Xzgxa0ZXUEY5MW9mYjZNeWFlbWU5QzVpajlT?oc=5"
-        }
-      ],
-      "query": "나병"
-    },
-    {
-      "id": "bebccbbbbc10",
-      "title": "[연결이 끊긴 경제](1) 돈이 있어도 쓸 수 없는 날이 온다면 - 금융소비자뉴스",
-      "published": "2026-12-27T23:34:00+00:00",
-      "summary": "[연결이 끊긴 경제](1) 돈이 있어도 쓸 수 없는 날이 온다면&nbsp;&nbsp;금융소비자뉴스",
-      "sources": [
-        {
-          "name": "금융소비자뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90amVXV1k4VndTcW15bTFlaFhpbE9RU2dxWmkyT3Vscmd6eFhDRnZlbjdpTXgtY1pvR1FiWjhKWFJ5WWhrOURqU3pmb0hTbzVfT3B1WmNJXzFUNk1Ud2lXdnNWUVR3RHdLbnc?oc=5"
-        }
-      ],
-      "query": "나병"
-    },
-    {
-      "id": "5ef7f9c2b160",
-      "title": "나병촌 - 추억이 오래도록 남는 곳. - Vietnam.vn",
-      "published": "2026-12-27T06:54:40+00:00",
-      "summary": "나병촌 - 추억이 오래도록 남는 곳.&nbsp;&nbsp;Vietnam.vn",
+      "id": "cf6b211941d3",
+      "title": "일론 머스크의 직원이 과도한 업무 일정으로 인해 24세의 나이로 사망했습니다. - Vietnam.vn",
+      "published": "2026-12-27T16:06:46+00:00",
+      "summary": "일론 머스크의 직원이 과도한 업무 일정으로 인해 24세의 나이로 사망했습니다.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sZElneUdka2dncHhPMVJJRkNDWUpyQnV1dk9sei1BVjExUU9aemlRbXAxYk11UHowU2QxNEFWaVp3czR1N2dOSmlpRkhaUUVxUmFnRS1RMjRvQ3JBUi1MWTdDWXNmR2Z3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaWtQdFhjQlNVaUZPWldXd2lsbkNaOUp4TzhMOGxNdkdpY1FkUndmaE1LTzZhdWZ1elpQeXdwLVdMc0tIWHpuakRiRzFURGotWnBncTdCUjJwOEFPNUpMallraHY2TUxxaXZ4aFlmVnpUSHhVa0Z5YzRPdGR2SDQtNUlweWNOTlVtVFpvSGhaT0p4Q1lHSUlIUlIwMGM?oc=5"
         }
       ],
-      "query": "나병"
+      "query": "척추관절염"
     },
     {
-      "id": "cd9c8733cf01",
-      "title": "총궐기 대학생들 국회로 행진…\"사법부 독립, 어느 정치세력과도 결탁 안해\" - 뉴스핌",
-      "published": "2026-12-23T15:43:59+00:00",
-      "summary": "총궐기 대학생들 국회로 행진…\"사법부 독립, 어느 정치세력과도 결탁 안해\"&nbsp;&nbsp;뉴스핌",
+      "id": "0c15c3d10c00",
+      "title": "\"주 80시간 근무·병원도 못 가\"…스페이스X, 직원 사망에 피소 - 아시아경제",
+      "published": "2026-12-24T10:19:11+00:00",
+      "summary": "\"주 80시간 근무·병원도 못 가\"…스페이스X, 직원 사망에 피소&nbsp;&nbsp;아시아경제",
       "sources": [
         {
-          "name": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KZkgxV21Bek1YamFYejZqTlFKcjY2ZENpN1JHUjhJU1RnWFk4cHJRLUFOczNUVjRFMkxhaS1fQzN4MUU1SXd6UFZxODVwNzRNX3l6ajc1QVM4SFdI?oc=5"
+          "name": "아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84alotdTBRU1Y5WmVmY21yMFQzTmFUSlhBRk9WdDhqd0xOZE9nUVVaRWFSSy1aMEF2ZWVTaWt4LUo1aUhxMGl5ZWotSGpoUlc1M25wRDc1a3JrRkRLU0JpTg?oc=5"
         }
       ],
-      "query": "나병"
+      "query": "척추관절염"
     },
     {
-      "id": "eda0d576bd23",
-      "title": "\"학잠 입고 거리로\" 총궐기…전국 대학생 5000명 신촌 집결 - 뉴스핌",
-      "published": "2026-12-23T14:18:37+00:00",
-      "summary": "\"학잠 입고 거리로\" 총궐기…전국 대학생 5000명 신촌 집결&nbsp;&nbsp;뉴스핌",
+      "id": "ba038587d994",
+      "title": "“아픈 아들, 주 80시간 일하다 치료도 못 받아”…美 유족, 스페이스X에 소송 - 전자신문",
+      "published": "2026-12-24T06:38:59+00:00",
+      "summary": "“아픈 아들, 주 80시간 일하다 치료도 못 받아”…美 유족, 스페이스X에 소송&nbsp;&nbsp;전자신문",
       "sources": [
         {
-          "name": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wc1oxVndWZVRvMUlUd0xIa2s0SGRzU1FoWkNqSDRYbGFOLU9KU3dsUEdrNmdoa1FzcDNZV0FOZ1hIR3FtMmVTXzZ1dmp4b1VHeTdBbGluNlN3aUdz?oc=5"
+          "name": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vWGRObWRMSXdoR2hzRVRaNkNFcG5ZbnJxWlJqY0c5R3BKeThzUEZrb19oMi13YjhqS09leTVXSUNtSUljV1c0ZXpBU01RQQ?oc=5"
         }
       ],
-      "query": "나병"
+      "query": "척추관절염"
     },
     {
-      "id": "7a1e71a4d978",
-      "title": "[전문가 칼럼] 난소암 진단에도 CI보험금 지급 유예한 이유는? - 조세금융신문",
-      "published": "2026-12-26T05:00:00+00:00",
-      "summary": "[전문가 칼럼] 난소암 진단에도 CI보험금 지급 유예한 이유는?&nbsp;&nbsp;조세금융신문",
+      "id": "9464928ccd94",
+      "title": "\"주 80시간 일하다 병원도 못 가\"…스페이스X, 직원 사망에 피소 - 한국경제",
+      "published": "2026-12-24T05:58:43+00:00",
+      "summary": "\"주 80시간 일하다 병원도 못 가\"…스페이스X, 직원 사망에 피소&nbsp;&nbsp;한국경제",
       "sources": [
         {
-          "name": "조세금융신문",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43a0hjclAxQ3AzYWhuZ1pkMUIza09ObFJVcjVhWUswMVFHelBIcWtMUElzNHVEb2UyTmJ3UjdaWjlfcWJaVVEyWDRmZU1uMXFneXdVTlNWZXZKc3c3bHlPMTRzbDZmUQ?oc=5"
+          "name": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TclNzRExDRDlSZDN5QTNHWGk4cVhONmJiWTZjX25zVnlHOWdHcjN4LWZYeTZobWNyWjg2bDVzd2FVU1RoS09vTjF0NEdoc1gzX2JtN1doZHRsZw?oc=5"
         }
       ],
-      "query": "난소 경계성 종양"
+      "query": "척추관절염"
     },
     {
-      "id": "c951bd378102",
-      "title": "J&J, 베이비파우더 난소암 소송 7조원대 합의 - Chosunbiz",
-      "published": "2026-12-30T05:18:00+00:00",
-      "summary": "J&amp;J, 베이비파우더 난소암 소송 7조원대 합의&nbsp;&nbsp;Chosunbiz",
+      "id": "d9eb33ec28b1",
+      "title": "스페이스X 직원 사망에 유족 소송‥\"주 80시간 근무에 진료도 못 받아\" - MBC 뉴스",
+      "published": "2026-12-24T05:04:23+00:00",
+      "summary": "스페이스X 직원 사망에 유족 소송‥\"주 80시간 근무에 진료도 못 받아\"&nbsp;&nbsp;MBC 뉴스",
       "sources": [
         {
-          "name": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVCejBoaDNMbjJtUy1qUE1qbkRoZVZUdzN3RjQ1SjJRLTVFYmdxYWdIZkNrcDBDS19DaGZzZlJaVTlLMnRIMWM2QVZETGJqVGZpaXVtcmY2eUFkQmh6V25JZV9OTzI2bzh4RVF5V0Nvc2VDNjZpMlZTbmlLdGo1NjByUXlUbTdTOUpnStIBoAFBVV95cUxOdXg2NkZ3d0NJTHhRenkzNjJSOEZveURacnZDOEt2dzBWT3kzLUo0T3FfaWk3al9TV3J0WDlxT2RseTROWjlncGk5MGRic2hfSDJnWTFhMlMxVWk3djNvWFNVWG42TXhHcGlhRjFzOFhfcVNZWGROX0xqWWtCYlZ0OEI0cjdJaThjVUhBdGNJTklxQnloOU92aHhQR2UyQXM4?oc=5"
+          "name": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93UDdrNzZnVVhEMWJTZXlUS3dVc09hM2FrRTJ5MW1rUGoxTFIzTkdsOUlPeWNZYnpYT1EwTl9LN2dVM0VJVGVmTjBVNUVTQVV0X3pCQkNtYkdvWDRMMGVuWXN3RWF6OE05Zi1wci1PcU5mX3R5X3fSAXZBVV95cUxQTEdHWnp5TGFkd3E0bTdVak54dlJYbUFHczRsN21xSEt4TEREdjBFOE5yVV9VbUk0OUhqNFJheGgwTkRjNWdYeHJmVjJGUEVHRHp0ZE1XaDRpVHJPeUhRSnNWd29pS0tSajdzNTZxMlZrZU1xbFpn?oc=5"
         }
       ],
-      "query": "난소암"
+      "query": "척추관절염"
     },
     {
-      "id": "fac7d999f5a1",
-      "title": "J&J, 베이비파우더 발암 논란 55억달러 합의 본격화…내년 1분기 30억달러 지급 - 메디컬투데이",
-      "published": "2026-12-29T23:40:02+00:00",
-      "summary": "J&amp;J, 베이비파우더 발암 논란 55억달러 합의 본격화…내년 1분기 30억달러 지급&nbsp;&nbsp;메디컬투데이",
+      "id": "912dcc8bb1eb",
+      "title": "스페이스X, 직원 사망에 피소…\"주 80시간 근무·휴가도 무시\" - SBS 뉴스",
+      "published": "2026-12-24T04:47:00+00:00",
+      "summary": "스페이스X, 직원 사망에 피소…\"주 80시간 근무·휴가도 무시\"&nbsp;&nbsp;SBS 뉴스",
       "sources": [
         {
-          "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2ajI1b0RNaHV5NE9WeGg3a2RoUndIaWpfODJXczRVVS00MDFTNHpwcWZuT3JmRWJMZUVBLVlPZ0ViNFRkUWY5cUhJYzFZSEd2blB0QklPRFVrYldiRmdoTFR1amc1Q29aRVYtNg?oc=5"
+          "name": "SBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zb1FvNUJMZWlIeTNtRUUyX0o1SkU0YW9LRVE1aGZQX3plcmhlWlRybnROS2xCRXd0azlaQmtrV0YxUE1WRDVXbFBtYjRyRWN4Y2R3M0U0TUF5OW1JU3lZZ2JxeGo2Q2RNT0E?oc=5"
         }
       ],
-      "query": "난소암"
+      "query": "척추관절염"
     },
     {
-      "id": "c9f5dd56e002",
-      "title": "프레스티지바이오파마, 아바스틴 시밀러 美 상업화 시동…FDA 품목허가 신청 - 팜이데일리",
-      "published": "2026-12-29T23:38:43+00:00",
-      "summary": "프레스티지바이오파마, 아바스틴 시밀러 美 상업화 시동…FDA 품목허가 신청&nbsp;&nbsp;팜이데일리",
+      "id": "e146fe440050",
+      "title": "\"주 80시간 근무·휴가도 무시\"…스페이스X, 직원 사망에 피소 - 연합뉴스",
+      "published": "2026-12-24T04:18:46+00:00",
+      "summary": "\"주 80시간 근무·휴가도 무시\"…스페이스X, 직원 사망에 피소&nbsp;&nbsp;연합뉴스",
       "sources": [
         {
-          "name": "팜이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1pLWU1makg3WTVpS3VxZlVibnd6anBMay13cmxZelpHU3VrX2w4emNHcW5JdjlYYmZpMDV2dzRGTHQzb05paHh0VUlSZHBackl4cl9NSTBNN2F0RmhsanZRbzBjengzbWJvcjRnR080ZFJSMmFfWU53djFIUlZIVm1yVQ?oc=5"
+          "name": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qTF9XMDc4YWQyT0k2YXlnUndybUFUemRIRUJGaWhtb3RuNW9xN3E0NUJxM3RSRktxaDU5UFpiRE5aeG9OMERxLVVqQVJ3QmlNVFV4bTJLc3Q0X0XSAWBBVV95cUxQOWpBdVFFcThWX0dNODZ6TzFJZmd4WjQyMjJuXzIyT2o4eElNbHZSWHhObzFNNmpTOVV0WFdLbUpldldzc1B1U08tLTJ6eDFVZjQ5bTYxTE9fX2lhdHpjTzU?oc=5"
         }
       ],
-      "query": "난소암"
+      "query": "척추관절염"
     },
     {
-      "id": "5cdcbdce6598",
-      "title": "프레스티지바이오파마, 아바스틴 바이오시밀러 미국 FDA 허가 신청 - 바이오북미디어",
-      "published": "2026-12-29T22:47:00+00:00",
-      "summary": "프레스티지바이오파마, 아바스틴 바이오시밀러 미국 FDA 허가 신청&nbsp;&nbsp;바이오북미디어",
+      "id": "2bd008bbd749",
+      "title": "[송년특집] 축성척추관절염 치료 권고안 3년 만에 개정 ② - 메디칼업저버",
+      "published": "2026-12-24T03:15:15+00:00",
+      "summary": "[송년특집] 축성척추관절염 치료 권고안 3년 만에 개정 ②&nbsp;&nbsp;메디칼업저버",
       "sources": [
         {
-          "name": "바이오북미디어",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrbUJIQ0M4RUYzOTlFS0JOMXJMSnc1U1ZRbTBzeDdzVW9nZjRTZ296R1lTWUlZbDItYVhVNTY1VlhYQ0U1aXJXVHFvNVJNQ245TGp2cmVR?oc=5"
+          "name": "메디칼업저버",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5saTlYS25mdUwxbnlKdnViVnN2V0ZvckNuSW1EdE1SNHlTSWxxNzZHTG9jNmx3S3dYSkZSTUFjMFRZdi1sZEpUajF2S3paT1U5ZjQtbDZLaU5nOWNzNXpTbFVtMmxaZVhZcThZ?oc=5"
         }
       ],
-      "query": "난소암"
+      "query": "척추관절염"
     },
     {
-      "id": "470a7ef8ca7e",
-      "title": "XtalPi, AI 설계 SIGX1094에서 난소암 초기 신호 보고 - Unite.AI",
-      "published": "2026-12-29T14:07:04+00:00",
-      "summary": "XtalPi, AI 설계 SIGX1094에서 난소암 초기 신호 보고&nbsp;&nbsp;Unite.AI",
+      "id": "4ec3754f2f34",
+      "title": "허리 수술, 근육 손상‧회복 부담 줄이는 ‘양방향 척추내시경’ 주목 - 코리아헬스로그",
+      "published": "2026-12-30T08:15:07+00:00",
+      "summary": "허리 수술, 근육 손상‧회복 부담 줄이는 ‘양방향 척추내시경’ 주목&nbsp;&nbsp;코리아헬스로그",
       "sources": [
         {
-          "name": "Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2w2REp2dFJOVlVJcnVmdUlnWXZSUUNVRlBWdVozTmdZZDV1MVY4aGtUdlNEMFlQRERCMjVrMmhtZUlmdms5TXUySFBka0hYVHpZR1BQbkpzRFVxdl9mZlRySmk5SE5LNVl1dUhUQlduSWVoMGxURXlxN005d3VrNUlyRWtpbnNsVG8xeExmWjA2ZUJydmNV?oc=5"
+          "name": "코리아헬스로그",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3MlhkbmNEQ1pjNHI2ZW1lSzN3VThPZkNhc1VjMk9jeHBQdnpBUDVBZERzZE9IWWRTUTNjQ0RyUmhZak5SV2NVZHlpS0tDSTVCSi1PdTFZeXFsT1JZbTRUMVRKQ0RXQ0wzeWY3UnkzYzJQZ9IBdkFVX3lxTE1sZ1FGZXlmVTVGMjBTWDlSamhULXlDRXlkX1hveE5NaldQcHI0NUpham5saHJ0Z19ob25XczNvOFdxMm9Sa1JUS25mMUVIYmROMmhtWXFualpDdlR0N2Z6SWZRcjdmNDhMaVVWUzFuSy1fckZSeWc?oc=5"
         }
       ],
-      "query": "난소암"
+      "query": "척추질환"
     },
     {
-      "id": "0f87851940d5",
-      "title": "킵스파마, '난소암 치료' 사각지대 겨냥…신약 적용 범위 넓힌다 - 파이낸셜뉴스",
-      "published": "2026-12-28T06:12:44+00:00",
-      "summary": "킵스파마, '난소암 치료' 사각지대 겨냥…신약 적용 범위 넓힌다&nbsp;&nbsp;파이낸셜뉴스",
-      "sources": [
-        {
-          "name": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwT0R6Y0Q4VEpheHdra1l5OG1Qby1zRVRYeVliMUNEUGsweUZSNmp2bUxNQkZWRU5mYlhGaExWRmRCVnlHLU9GVUU4aFllNE0tbks5d2JrQXY3QQ?oc=5"
-        }
-      ],
-      "query": "난소암"
-    },
-    {
-      "id": "d2b9d0acddd9",
-      "title": "주력 항암제 흔들리는 다케다…'프루자클라' 반전 카드될까 - 메디칼타임즈",
-      "published": "2026-12-28T03:03:19+00:00",
-      "summary": "주력 항암제 흔들리는 다케다…'프루자클라' 반전 카드될까&nbsp;&nbsp;메디칼타임즈",
-      "sources": [
-        {
-          "name": "메디칼타임즈",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMSlp1bFlDc0FjMEVaS1IxempadXg1YlFKTEs0ODRzTDdZejd0YnlvM2wxUXk2d2Q2dWtjV1VwSC1lWmJWN1hHeEYwQk9rMi01T2NDeGY2WV84YlJQT2VtWWtybkw1d2s?oc=5"
-        }
-      ],
-      "query": "난소암"
-    },
-    {
-      "id": "fc347e698f03",
-      "title": "임영웅 팬클럽 영웅시대, 나주 영아원에 김장김치 기부 - 톱스타뉴스",
-      "published": "2026-12-24T23:31:03+00:00",
-      "summary": "임영웅 팬클럽 영웅시대, 나주 영아원에 김장김치 기부&nbsp;&nbsp;톱스타뉴스",
-      "sources": [
-        {
-          "name": "톱스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YZHI2WUMwQUdYYlJXWXdwWXdEQjR5VTh2bVItMnZyb3dYQW5vTzhXQXRhMlZvOGNMZmlzeVJoSUF2eGpEcWcyRVBoRFN2NnJid243VzhhWmxuZ25STXoyMEExZUJIdWtTRDl0aXk2TlJYUQ?oc=5"
-        }
-      ],
-      "query": "난소암"
-    },
-    {
-      "id": "d90735759426",
-      "title": "3년째 이어온 연말 나눔..임영웅 팬클럽 '영웅시대 광주전남', 아동 위한 맞춤형 김장김치 200만원 상당 전달 - 스타뉴스",
-      "published": "2026-12-24T23:30:00+00:00",
-      "summary": "3년째 이어온 연말 나눔..임영웅 팬클럽 '영웅시대 광주전남', 아동 위한 맞춤형 김장김치 200만원 상당 전달&nbsp;&nbsp;스타뉴스",
-      "sources": [
-        {
-          "name": "스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrMFNya0VTc05tSVFZTndJWWpmUU9IT0M3SFpqZTJCbF9VUXF2cVNPeElXZDNxdWNVTWhxTjBRaW5BZVNfTWxkcWxBMThUWEY4c01ETi1uRkFZczRJSExldDRVQ2xpc0FLcGtMWUljSE9OSVk?oc=5"
-        }
-      ],
-      "query": "난소암"
-    },
-    {
-      "id": "dede2a3fbfa3",
-      "title": "녹내장 의심 소견, 그냥 넘기면 안 돼… 정밀검사로 진행 여부 확인 - 바이오타임즈",
-      "published": "2026-12-29T04:21:43+00:00",
-      "summary": "녹내장 의심 소견, 그냥 넘기면 안 돼… 정밀검사로 진행 여부 확인&nbsp;&nbsp;바이오타임즈",
-      "sources": [
-        {
-          "name": "바이오타임즈",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sbWp4dTQxMVE0UDFFZXM1N21TVGtwSHZMamF1a3FmdnpzQV9xTmFJbzMxQ0FLLXhIbmZXemo3X1ZNLXQ3SmFtRDRiRlg1V1VDdmxHX0pKdndVVzlmSDFzMUpkb1ZDZVdXZE8xUA?oc=5"
-        }
-      ],
-      "query": "녹내장"
-    },
-    {
-      "id": "f519102049e6",
-      "title": "약국서 산 감기약 먹고 눈이 욱신… ‘이 증상’ 놓치면 녹내장 응급상황 - 메디컬투데이",
-      "published": "2026-12-28T00:00:00+00:00",
-      "summary": "약국서 산 감기약 먹고 눈이 욱신… ‘이 증상’ 놓치면 녹내장 응급상황&nbsp;&nbsp;메디컬투데이",
-      "sources": [
-        {
-          "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZeXRuemFQZWxraWFTRFlsNW1hSEg3LWwzdmYtTEZ3cTRlMG5pUmJrYmllS215SFROT1Y0bXRrdDhWbzVHaThwZ3haTHp2LVppcnMxU1BlZ2RiUnplM013MlREem5NQXpma3hBdQ?oc=5"
-        }
-      ],
-      "query": "녹내장"
-    },
-    {
-      "id": "773684c07b0e",
-      "title": "'안약 두 방울' 효과와 눈 건강 관리법 3가지 - 톱클래스",
-      "published": "2026-12-27T08:00:00+00:00",
-      "summary": "'안약 두 방울' 효과와 눈 건강 관리법 3가지&nbsp;&nbsp;톱클래스",
-      "sources": [
-        {
-          "name": "톱클래스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55bW1Vd1hLV1dubDF6dXJpQUFTUHEtdVVOeXF5NkZDT3lReWF4TXFfS0kzcm1rWkFIR3dEY0k3cHhaYVllSXRibWhIbGxoTzA2WWxyZ295QUlsYU9aN2swdEJ2UVhkZEVRN2FPadIBcEFVX3lxTE10Rkh4RVh5U1VyVUNkWGd4RC1qNmVDMUttTGhHWTlnX2FUYlJEVUhaamZzNVZQckhkSjBSb1JfcTZKcDF2NWFQbmtBbzI1aWxsMTdFU095cERUSy05VWFmOElDRTdUZ25SdlF6enJrZmQ?oc=5"
-        }
-      ],
-      "query": "녹내장"
-    },
-    {
-      "id": "a16a7da85df9",
-      "title": "하루 한 방울로 돋보기 탈출? ‘노안 안약’ 효과 어디까지 - 시사저널",
-      "published": "2026-12-26T23:00:00+00:00",
-      "summary": "하루 한 방울로 돋보기 탈출? ‘노안 안약’ 효과 어디까지&nbsp;&nbsp;시사저널",
-      "sources": [
-        {
-          "name": "시사저널",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1menFhX2YxcFNrblc0eEl4SzNyTnRNM1RlNmZMUW9zZG5PZVdsel9iQWtRdWRVUXRhYmVZU3UxQ1FoQ05fLVZ5R3ctdkFLdUF2cHFkZ3FGWE5xTFBCU1duazNaTFo3dkVfdUNWM2V3QdIBc0FVX3lxTFBOUjExcnpFcXJ3YTg2bGRIbWFucVQtYVVZWm1BNTdtWGdpajlUWlY2N1pnd0hRSS1IdTBISnA1Tjhnb3pkZVA0QWtCdjNJU0V6RnFKcjdpRVRpVklZTHJnLXpCTzc3anhlbXNLOGpmNnRRVnM?oc=5"
-        }
-      ],
-      "query": "녹내장"
-    },
-    {
-      "id": "4a9aa247f17d",
-      "title": "[K바이오 신약대전] '항생제 명가' 국제약품, 안과로 체질 전환…555억 증설·개량신약 '쌍끌이' - 더구루",
-      "published": "2026-12-26T22:30:00+00:00",
-      "summary": "[K바이오 신약대전] '항생제 명가' 국제약품, 안과로 체질 전환…555억 증설·개량신약 '쌍끌이'&nbsp;&nbsp;더구루",
-      "sources": [
-        {
-          "name": "더구루",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpaVE0Yi1pS1dESTdJbEVqT3dZUWo4OHhRZzM2MXNtSEFhOHBpTHNQc1h0WjBmc2RjLTlsbXNtaVVIQVUtcDZRZVZlUkRtRXVKb3pRdFdIdFh5NUxRVmp6NmZRcw?oc=5"
-        }
-      ],
-      "query": "녹내장"
-    },
-    {
-      "id": "d670208c64ad",
-      "title": "하이퐁 안과협회는 전문성을 업데이트하고 안질환 치료의 질을 향상시키기 위해 노력하고 있습니다. - Vietnam.vn",
-      "published": "2026-12-26T17:47:49+00:00",
-      "summary": "하이퐁 안과협회는 전문성을 업데이트하고 안질환 치료의 질을 향상시키기 위해 노력하고 있습니다.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjBReW9TcVR4b0RiREdxNVdkNm13djRHM2s1WXdZWXhCV3lUTVNSS2t2dzRVd2ktdFRqT053dnVrVEcwdnNob3FGaUh2Uk5nVThQY05oUlRxR0VZaHdXZDhSR1B6OWRlckhJNmsyZEFZOElJZnV4RGhSM3h2VzkwYWlXNWwxdzRtUTVybkVnTU83UmxhUjJsbi1KdjFiOUxLQkFjUlJ6azAxMmtBZnFCOTZoSHp1RjloSktlX3ozZmZFQQ?oc=5"
-        }
-      ],
-      "query": "녹내장"
-    },
-    {
-      "id": "1d6b720294ee",
-      "title": "[약손+] 녹내장이 보내는 신호 ⑥오해와 진실 - 대구MBC",
-      "published": "2026-12-26T01:00:00+00:00",
-      "summary": "[약손+] 녹내장이 보내는 신호 ⑥오해와 진실&nbsp;&nbsp;대구MBC",
-      "sources": [
-        {
-          "name": "대구MBC",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fN2pDTjhReXEzd3BEZjRGbmFCZlVNU1dPMVhfVVhxRk0xUWtobWFQS3NDbXJFWUhCTXNzdElPY190ajBWSWRLc0RSU1E?oc=5"
-        }
-      ],
-      "query": "녹내장"
-    },
-    {
-      "id": "9554958faa99",
-      "title": "(23) 젊음을 되돌리려는 인류의 첫 도전 - 주간경향",
-      "published": "2026-12-26T00:00:00+00:00",
-      "summary": "(23) 젊음을 되돌리려는 인류의 첫 도전&nbsp;&nbsp;주간경향",
-      "sources": [
-        {
-          "name": "주간경향",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzelhIemtFZDZrRWo2aE5qVG9oc1A0LTR0STRjWHQxa040NEhlRFl0RFlVcDFiRGFVai1acGtuOUFYYXRITFNVRXZMYVpUR3NLdGJkN1RQaTdRUGNUaGc?oc=5"
-        }
-      ],
-      "query": "녹내장"
-    },
-    {
-      "id": "2911bfbe84e7",
-      "title": "쇼그렌병 환자, 녹내장 위험↑…눈 표면뿐 아니라 시신경도 점검해야 - 메디컬투데이",
-      "published": "2026-12-24T05:19:07+00:00",
-      "summary": "쇼그렌병 환자, 녹내장 위험↑…눈 표면뿐 아니라 시신경도 점검해야&nbsp;&nbsp;메디컬투데이",
-      "sources": [
-        {
-          "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPd0FWWXdsdTBvZHFpUUNsSlh3djFXYVNQVmJWakFySnI2c3ZKOVRqcnB2WFpGV202NmR1RkkxaVk5dEx5NGtjbXdrX1MzOUE2RlI5X2cycm9RbjdZYk55WUVOYloxT0JvT0pjdg?oc=5"
-        }
-      ],
-      "query": "녹내장"
-    },
-    {
-      "id": "eaaf9e3d53a2",
-      "title": "[칼럼] 갑자기 찾아오는 뇌졸중, 초기 대응이 후유증 좌우 - 메드월드뉴스",
-      "published": "2026-12-29T23:15:54+00:00",
-      "summary": "[칼럼] 갑자기 찾아오는 뇌졸중, 초기 대응이 후유증 좌우&nbsp;&nbsp;메드월드뉴스",
-      "sources": [
-        {
-          "name": "메드월드뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UeGhnZXlNRVRNbFFxeGZKcTFuS1VPT3RyemdIU2RCME5DVmp4bHpxeGdwZlBNeE93YXFrY0ZISWZTaU5KOUE1TnFsM1FKbFZBNVRKR0Vfd2EtMENMLXZ6T01JUGJHeVE?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "10eb8ae2e38f",
-      "title": "뇌경색 진단받고도 보험금 2000만원 거절…'깜깜이 의료자문' 제동 - 뉴스1",
-      "published": "2026-12-29T21:20:00+00:00",
-      "summary": "뇌경색 진단받고도 보험금 2000만원 거절…'깜깜이 의료자문' 제동&nbsp;&nbsp;뉴스1",
-      "sources": [
-        {
-          "name": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OdkNTRzc1NGJGNG1BelBfN1d1eENYdnI2MEJIYWFJWXpnTHktQk9kSElkU0NMN1FvRTFJLVRnUklBSi11Q2paUzZpV29rZl9yZ1c4QWdSYkNRMjdwMXJXZg?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "338846b71a18",
-      "title": "우호걸 경희대병원 교수, 신경중재치료의학회 최우수 학술상 수상 - 서울경제TV",
-      "published": "2026-12-29T07:45:16+00:00",
-      "summary": "우호걸 경희대병원 교수, 신경중재치료의학회 최우수 학술상 수상&nbsp;&nbsp;서울경제TV",
-      "sources": [
-        {
-          "name": "서울경제TV",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yZy1MY19zMmdtUnZ3M0cwYVozY2NNanlIX3ZGaHpiWk54N3dDSlAwMWg0OVdNX2VGT25QQVJKdUw5X2FNdEwxbExDS2t5Y1FGU3R3a3gxc24wTW1BZnczX1lWV1M5N0I0dEtF?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "866bc86c8df2",
-      "title": "우호걸 경희대 교수, 뇌경색 치료 패러다임 전환…최우수 학술상 - 한스경제",
-      "published": "2026-12-29T05:19:44+00:00",
-      "summary": "우호걸 경희대 교수, 뇌경색 치료 패러다임 전환…최우수 학술상&nbsp;&nbsp;한스경제",
-      "sources": [
-        {
-          "name": "한스경제",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lOU5Veld2Vy10bFVQTnBQTjFKRnVoelEwa3NHYURrTHFUYzJRS2lsMXF4bHQyZXA3MFQyV1YxNTFnODJZUUtTVXVsTVNBa04xN3BISC1VZmRDOE1WM3RJWWdsZEYzUVhpOWtj?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "f498c49348e6",
-      "title": "뇌경색 시술 뒤 콜레스테롤약 3종 쓴 환자, 초기 악화 가능성 낮아 - 간호사신문",
-      "published": "2026-12-29T05:12:59+00:00",
-      "summary": "뇌경색 시술 뒤 콜레스테롤약 3종 쓴 환자, 초기 악화 가능성 낮아&nbsp;&nbsp;간호사신문",
-      "sources": [
-        {
-          "name": "간호사신문",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nX2VoX1dmVmx6TXcwaVhkdFBMXzFfTDQxVUh6WllnZWl4ZnZtY1dYZnZoSDVuWENKQlh0dkJPcFMxVmoxMnpKbkdQSURVd2JLNExPMFlvWmVsWExOeGV2aFdjUGVvenVnNlpRVWtn?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "ffe554e03643",
-      "title": "경희대병원 우호걸 교수, 뇌경색 치료 전략 연구로 최우수 학술상 - 메디컬투데이",
-      "published": "2026-12-29T02:02:28+00:00",
-      "summary": "경희대병원 우호걸 교수, 뇌경색 치료 전략 연구로 최우수 학술상&nbsp;&nbsp;메디컬투데이",
-      "sources": [
-        {
-          "name": "메디컬투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xYkVXekhnN1lINkhmcDVZdHpmM0tTQlkyWldiVm5zUlZ2TU9zNldPclM1MlVuOFJyWVA3MUhSYkJZSExycG9TNWl6d1lBaVEwdjRncGhNbDJlS3FFUUpRZDJOQmlPaG5iSE9WbA?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "91fcb66573b0",
-      "title": "“20대에 뇌졸중” 156kg 여성이 2년 만에 70kg 뺀 비결 - 헬스조선",
-      "published": "2026-12-29T02:00:00+00:00",
-      "summary": "“20대에 뇌졸중” 156kg 여성이 2년 만에 70kg 뺀 비결&nbsp;&nbsp;헬스조선",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hb2wtVW5wUW1YNkEwbUxqbEFOVlotOF9PZU93S1hlZ3YwUkNWU3ZHQXphTDA2QmtxNVlWZVpMZ2w3MUJTRVhjV0RCOElZNzVFaXI5SC03S3BIbENJT0FXMWZ6WlBYZF9VU21rM0JSS0ZVNlZDQXdUWVZQYWNJb3M?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "41fc6eeb36df",
-      "title": "경희대병원 우호걸 교수, 뇌경색 병용 약물치료 연구로 최우수 학술상 - m.thepowernews.co.kr",
-      "published": "2026-12-29T01:45:36+00:00",
-      "summary": "경희대병원 우호걸 교수, 뇌경색 병용 약물치료 연구로 최우수 학술상&nbsp;&nbsp;m.thepowernews.co.kr",
-      "sources": [
-        {
-          "name": "m.thepowernews.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iaUNLVzFDUDNERzdpVnBOMm5HdXhkVkF1OFpTWGxBQ0hqak9NMmNPM0FGdkdGZ3BhSDZoUUltRmp4MEx4UGdISlRBam8yRW9aSnpoQWR3cS1lMFpmTG8zQllETWd4UlhMRDhQVktWMW1NQXRvUWNYeUZBdG1kZw?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "d6f871a06c7f",
-      "title": "[동정]신경중재치료학회 최우수 학술상 - 병원신문",
-      "published": "2026-12-29T01:23:17+00:00",
-      "summary": "[동정]신경중재치료학회 최우수 학술상&nbsp;&nbsp;병원신문",
-      "sources": [
-        {
-          "name": "병원신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sZmFDZDU1RHd3Z2o2UU8zcFV6V3V4OGc0UmhLekxkM2toWWhwSkR0SEI0ZkFlSVJkT0Z3ODVmOGZ4bGNZdW9mc3NaeDc3UUxNNjFCa2l5Y3ZZOUZtNVJDRGdFekVteDBrOWc?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "a2c4da21712e",
-      "title": "경희대병원 우호걸 교수, '대한신경중재치료의학회 최우수 학술상' 수상…급성 뇌경색 혈전제거술 후 '복합 약물치료'로 증상 악화 위험 감소 - 메디컬헤럴드",
-      "published": "2026-12-29T01:03:53+00:00",
-      "summary": "경희대병원 우호걸 교수, '대한신경중재치료의학회 최우수 학술상' 수상…급성 뇌경색 혈전제거술 후 '복합 약물치료'로 증상 악화 위험 감소&nbsp;&nbsp;메디컬헤럴드",
-      "sources": [
-        {
-          "name": "메디컬헤럴드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uXzcwMUtLNFZkV1J4T3JvNlZmOEt6QTNGeGFlWG14aW94TklHaTN2VXFmSTk5WkI2bHU5aEV1b3N5eGEySnRtQV9vbGhjWDMyMzRwbjlBa3JqMi1OVFJLV3pES0JiSmN2RlBJ0gFvQVVfeXFMT0lmaFNnN0NxY3Q2VFpqT2V6Um9UWlg3RHRTT2liY2tLVEVRemM1T1ZzSVkwbGZMTmVkWHdueW9fV2dvWk5lWWRVdE1vWXJMd0RmUnFTeTNSbGZaSUpOd3R4OW5Kd3o1VlFGejk1N1RR?oc=5"
-        }
-      ],
-      "query": "뇌경색"
-    },
-    {
-      "id": "1eb1e9c3512b",
-      "title": "“아침에 물 대신 마셔”…‘55세’ 강주은 저속노화 비결? 함부로 따라 하면 안 되는 이유 [헬시타임] - 서울경제",
-      "published": "2026-12-27T23:04:47+00:00",
-      "summary": "“아침에 물 대신 마셔”…‘55세’ 강주은 저속노화 비결? 함부로 따라 하면 안 되는 이유 [헬시타임]&nbsp;&nbsp;서울경제",
-      "sources": [
-        {
-          "name": "서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ob3RDbTZmLXRtZ3lOZFBRbzlvZWJSS3JHUXNEd2c4eV9KajRmZXhaOE1VM2FLdktRT2UyNlRkSnFfRzEyTEFWODRvWVdTQVlVemfSAVNBVV95cUxNSVozbnM4RllkQWxjdkhGRVdBYVFHSnBtdENtMHAtcFlrbHgzOHhUNko4RlZHc2JDd2hJSEVUQm5EaTY1Qk9rWk5ZOGk1SGdiOEkxSQ?oc=5"
-        }
-      ],
-      "query": "뇌내출혈"
-    },
-    {
-      "id": "932c71f169d2",
-      "title": "변기에 앉아 무심코 ‘힘’ 줬다간 큰일…1시간 동안 뇌내출혈 위험 37.6배 높아진다는데 [헬시타임] - 서울경제",
-      "published": "2026-12-27T04:46:27+00:00",
-      "summary": "변기에 앉아 무심코 ‘힘’ 줬다간 큰일…1시간 동안 뇌내출혈 위험 37.6배 높아진다는데 [헬시타임]&nbsp;&nbsp;서울경제",
-      "sources": [
-        {
-          "name": "서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rOFJLVXhsTlJTX29Ja2RzM0ZXdTNBZWtNQXNDcjBpRlVLcmJBd2hMMG1YeHRrVkNCTGJsSkpuV3hWWEVVdU9Xd0JQM0JxR3B5LVHSAVNBVV95cUxObEkxSXRudXJMc0s0M18tY1ItNTNZOThnQ000c01TbzlfRmJXWnBsUDlYREhqVFp5eUF5OUVaWnZ6STNxYlVnekhPNjNKZHl4OFJJdw?oc=5"
-        }
-      ],
-      "query": "뇌내출혈"
-    },
-    {
-      "id": "3c641099921c",
-      "title": "한국 기대수명 84년인데 건강수명 65.5년… 세계 노화 격차 35.4년으로 벌어졌다 - 이뉴스코리아",
-      "published": "2026-12-26T00:03:00+00:00",
-      "summary": "한국 기대수명 84년인데 건강수명 65.5년… 세계 노화 격차 35.4년으로 벌어졌다&nbsp;&nbsp;이뉴스코리아",
-      "sources": [
-        {
-          "name": "이뉴스코리아",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lcktEM0wtNVd5U0lqUy1rc1NnNmVEY1RuMXAtbmQ4aTZEZE9EX3dnbmRmRlFBa095NFJvSXdSYUtwNU1kV2VTbWQtOG5ZajA?oc=5"
-        }
-      ],
-      "query": "뇌내출혈"
-    },
-    {
-      "id": "53473fc423b9",
-      "title": "티엔랑 의료센터는 뇌졸중 환자들에게 신속하게 병원 전 응급 처치를 제공했습니다. - Vietnam.vn",
-      "published": "2026-12-25T10:22:22+00:00",
-      "summary": "티엔랑 의료센터는 뇌졸중 환자들에게 신속하게 병원 전 응급 처치를 제공했습니다.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZDFDaWZKWm1pdUJvNXBiOC1qUjlqSTFZNlVvcmpXTkpNS1RieDg0d1VOS21zUE9MeG4zUmdRUmxMSVNPQ0Z0djlVQ3B5YjRoaXVsQnluX3dfdDR5TEFfa3BBMUJ5TTBPTUNmT3E2d2tSaTgyaHUtMW9KbGZMSkdSNGFLM2swTnVscUNxdlVnaUpxalA0UVo1cV9sTGw?oc=5"
-        }
-      ],
-      "query": "뇌동맥 폐색"
-    },
-    {
-      "id": "673291a0a21c",
-      "title": "빈롱종합병원에서 첫 뇌혈전제거술을 시행했습니다. - Vietnam.vn",
-      "published": "2026-12-23T11:02:24+00:00",
-      "summary": "빈롱종합병원에서 첫 뇌혈전제거술을 시행했습니다.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa053T3Z6cHMxQzc2RHlfT2NZTl80aUk3YXItMzBuR0w1aWV5LXVIb2xrNE16MkJfZFVONHhrbXdhZXpyOUJtY0lWbW9wM3lZQ0dDWXNmQjBXRU0wYlN5SjVxU1ZPYm9YYzU0ekVoaXdmY3N4ajhpbDdNaEVIWVk5TGNGWVJ2R09Md1E1djk3bGdCLUlSUS13cXRXRQ?oc=5"
-        }
-      ],
-      "query": "뇌동맥 폐색"
-    },
-    {
-      "id": "ae1300d7070a",
-      "title": "세종병원, 건강검진에 AI 뇌동맥류 위험도 분석 추가 - 메드월드뉴스",
-      "published": "2026-12-28T08:45:25+00:00",
-      "summary": "세종병원, 건강검진에 AI 뇌동맥류 위험도 분석 추가&nbsp;&nbsp;메드월드뉴스",
-      "sources": [
-        {
-          "name": "메드월드뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGM0MwQjNkRzFUWkc4a25xYTc0UW0tM3RSaFFzN1YtT2VaYXNRcmJVbFk4RlVJQWN0UWRnTVVUek1sMmpzV29JNGVZU29ibXRPR1JzLVBJZElvNGkxc0czODZza1BsRTByR1lCMg?oc=5"
-        }
-      ],
-      "query": "뇌동맥류"
-    },
-    {
-      "id": "f08ad67c33ca",
-      "title": "세종병원, 건강검진에 AI 더해 뇌동맥류 위험도 살핀다 - 헬스경향",
-      "published": "2026-12-28T08:34:31+00:00",
-      "summary": "세종병원, 건강검진에 AI 더해 뇌동맥류 위험도 살핀다&nbsp;&nbsp;헬스경향",
-      "sources": [
-        {
-          "name": "헬스경향",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lZjNBWmEwczFUTlk3NENqdDZfT0NacHE4dU9BVGJfb1pTcEZBSkhzTGExUHlxSmJPYmZHTlFkc0FzcWgzNzlTOTI2Ql9BQzVWRzFEaWgtOENjeTNBRkZyY3h3ZEdGYXBxVlRN?oc=5"
-        }
-      ],
-      "query": "뇌동맥류"
-    },
-    {
-      "id": "4bc8a4f26f01",
-      "title": "세종병원, AI 기반 뇌동맥류 위험도 평가 프로그램 도입 - 경기일보",
-      "published": "2026-12-28T06:50:32+00:00",
-      "summary": "세종병원, AI 기반 뇌동맥류 위험도 평가 프로그램 도입&nbsp;&nbsp;경기일보",
-      "sources": [
-        {
-          "name": "경기일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1c01UWUd6MWVkLUh2cHVlM0g4ZEV6YjBvRjM4WW9RZjZHN3J5c3pPZnpfdDNJZTRKX3Bja2hGRXExQmpuRGdUaXMxdFdLcjB4QW04WlF3V3FrTDA?oc=5"
-        }
-      ],
-      "query": "뇌동맥류"
-    },
-    {
-      "id": "e8dc98ea112f",
-      "title": "세종병원, AI 기반 뇌동맥류 위험도 평가 도입 - 경기매일",
-      "published": "2026-12-28T06:08:53+00:00",
-      "summary": "세종병원, AI 기반 뇌동맥류 위험도 평가 도입&nbsp;&nbsp;경기매일",
+      "id": "992205028851",
+      "title": "분당차병원 신경외과 한인보 교수, 한국줄기세포학회장 선출 - 경기매일",
+      "published": "2026-12-30T08:11:00+00:00",
+      "summary": "분당차병원 신경외과 한인보 교수, 한국줄기세포학회장 선출&nbsp;&nbsp;경기매일",
       "sources": [
         {
           "name": "경기매일",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ySzBHSGRqZVp4Z1dzVUIybURncHh2RXhPS3NFWlJTeUlzNVFRZTV5RV9ObER4WEZHeF9VV0ZtOE9CZGxLSUR1SXlWUHZyV0MyOVhGVldoVTBId0tqelItTWtnUlBGZjg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hQklCR3VEbWVjZG9rVnFmcVF6VkVWSFZMdjRnTm9WZU5qTzRqZDVkNW9jVERJS3d0U0NzdUFOLVp6akdDUi1XNjEteWlsRmR0RXN1SzFyUnNRbHRNZGdMLWlSeS1XSjQ?oc=5"
         }
       ],
-      "query": "뇌동맥류"
+      "query": "척추질환"
     },
     {
-      "id": "58921ab866d4",
-      "title": "세종병원, AI로 뇌동맥류 위험도 분석…건강검진서 조기 발견·치료까지 - 브릿지경제",
-      "published": "2026-12-28T05:17:00+00:00",
-      "summary": "세종병원, AI로 뇌동맥류 위험도 분석…건강검진서 조기 발견·치료까지&nbsp;&nbsp;브릿지경제",
+      "id": "91b96618152d",
+      "title": "천안우리병원 ‘충청권 유일’ 복지부 척추 전문병원 지정 - 충청투데이",
+      "published": "2026-12-30T07:30:00+00:00",
+      "summary": "천안우리병원 ‘충청권 유일’ 복지부 척추 전문병원 지정&nbsp;&nbsp;충청투데이",
       "sources": [
         {
-          "name": "브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pMFFSbUJ1eUl5RGkxV3ZJWUtHTG41elBLb3JSUXg3YlVQdndLclozT1dkX2xMQkVvMFJ5MXhjdDh4TVJOX1FFRWU1b0RURDJLVXdrbExoZ0JZUQ?oc=5"
+          "name": "충청투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zTXhjWV9LTEFxeTNNeTBSWk40OG9kQnkwcktjcHFkdHo1ekpKRnVvVnJjRXh0QTIwUXVPekxyNjN2c0t3SV9UeExKel9NbS1tSUdfb2NIV010eS1MWGRkYU9ERG5nLTFYZVhlNE5R?oc=5"
         }
       ],
-      "query": "뇌동맥류"
+      "query": "척추질환"
     },
     {
-      "id": "0849c969613f",
-      "title": "세종병원, 건강검진에 AI 뇌동맥류 위험도 평가 ‘안리스크’ 도입 - MEDI:GATE NEWS",
-      "published": "2026-12-28T05:09:00+00:00",
-      "summary": "세종병원, 건강검진에 AI 뇌동맥류 위험도 평가 ‘안리스크’ 도입&nbsp;&nbsp;MEDI:GATE NEWS",
+      "id": "7207b87f40ee",
+      "title": "힘찬병원, 허리 수술 부담 줄이는 양방향 척추내시경 '주목' - 현대경제신문",
+      "published": "2026-12-30T07:06:21+00:00",
+      "summary": "힘찬병원, 허리 수술 부담 줄이는 양방향 척추내시경 '주목'&nbsp;&nbsp;현대경제신문",
+      "sources": [
+        {
+          "name": "현대경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHRXBhcDBsRkVZclhsR2s0czFJWnM1WUgzMmVGUVIycHE2T1hXNklKLXZNY1pKRFFQSFJsMkt0X2ZmWHF6eGliSkpqVVFRZGNRRjRtT2ZQQWEtRllPWURCVTA1Ym02Skl30gFrQVVfeXFMUDRlLTdURWhpOVFMLWJEcE5ULUx2VlFGX1p2TFRHdDY2RE56RkMtc290c3hfdWdNWTlNUF8wRnZieVBoTGxlM2xPREJMMWdlTS1VR1o1N0ZuWEJXYkxDZXFoT0QyVzU4WktnRUU?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "eb58d34012c7",
+      "title": "청담 우리들병원, 마취 적정성 평가 1등급 획득 - e-의료정보",
+      "published": "2026-12-30T07:00:06+00:00",
+      "summary": "청담 우리들병원, 마취 적정성 평가 1등급 획득&nbsp;&nbsp;e-의료정보",
+      "sources": [
+        {
+          "name": "e-의료정보",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zalJ2YnhmaFVfZ1NUSEJRcjBqZnlZcHc1ODI4SktKMExRN0wxM3ZwT0dnNldjUlRmYTNFTC1GTzluaUhmajdkWUJjbUEwQ1Q3TmxPUkQ1elBUY04zalJpcFZoR2xGUUNqVkVV0gFvQVVfeXFMTTZ3NTl6U3g3VGM2ZWh1YkszLVhiTndhRjV5bGg1SkVUakhZR3FVT210X0t0dEdVZGQ3ckJDMm1Uelozcmd2amt6THhfNFE0ZERzSWRUemVua3NJR1hxeXFUamFCdm1TUG5DZExwV1RJ?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "0b9699d164e4",
+      "title": "[동정] 보라매병원 강태훈 교수, 2026 대한바이오스파인학회서 ‘최우수상’ 수상 - 재활뉴스",
+      "published": "2026-12-30T06:36:08+00:00",
+      "summary": "[동정] 보라매병원 강태훈 교수, 2026 대한바이오스파인학회서 ‘최우수상’ 수상&nbsp;&nbsp;재활뉴스",
+      "sources": [
+        {
+          "name": "재활뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vVzFGUW14MzBJU0xDZkNLbG5rbGlGcE1RQVZyLTdBeHl4aF9jWEthR3hqNjA0ZkNpaGR1dVgyUERyTnBSWWpxSUtGaDc1SzRVQkJPQWFZVTZvN2tWWEQ5SWZLRkZwbzFmOGRJ?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "6eb528b0f176",
+      "title": "우리들외과동물의료센터 배민지 과장, 미국 AO VET 소동물 척추 수술 전문 교육 과정 수료 - 메디컬투데이",
+      "published": "2026-12-30T03:58:02+00:00",
+      "summary": "우리들외과동물의료센터 배민지 과장, 미국 AO VET 소동물 척추 수술 전문 교육 과정 수료&nbsp;&nbsp;메디컬투데이",
+      "sources": [
+        {
+          "name": "메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mMlpTRDBMdldxbXlPOHQwajctQ2JVOTFPMW1IR1dKVUpPTWJtT0RkS19XWHN2bmQ5V1NFajU2Nk11NFN0UjZxZGM0OVZ0OXU2WlJNb3FnZDBhZHdCa2JjRzV3OV9IVGRoRFh5YQ?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "06112f3b1442",
+      "title": "걷다 보면 다리 저리고 앉으면 편해진다?…척추관협착증·허리디스크 의심 - 미디어인뉴스",
+      "published": "2026-12-30T01:51:20+00:00",
+      "summary": "걷다 보면 다리 저리고 앉으면 편해진다?…척추관협착증·허리디스크 의심&nbsp;&nbsp;미디어인뉴스",
+      "sources": [
+        {
+          "name": "미디어인뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lQm5YZVVRekN2enJ0X3kxMVFENDJianl0ajFSa1RKV0k2SXoxaE5vWTRZWFNwS2xGRkFndHJzeXgwQ2tLb2ROTTNzY280dExNZk9MaVBpaFVoMnlzLXRrTGZwQ3FRWGR6X0JadlR3?oc=5"
+        }
+      ],
+      "query": "척추질환"
+    },
+    {
+      "id": "2c6e02eeb4b3",
+      "title": "보라매병원 강태훈 교수, 뼈 이식재 없는 경추 유합술 연구로 최우수상 - MEDI:GATE NEWS",
+      "published": "2026-12-30T00:50:00+00:00",
+      "summary": "보라매병원 강태훈 교수, 뼈 이식재 없는 경추 유합술 연구로 최우수상&nbsp;&nbsp;MEDI:GATE NEWS",
       "sources": [
         {
           "name": "MEDI:GATE NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YNTlNX1g1ME1Yby1hTXU0VE9IUVdWMmZxSHJUMmZ3cWlOcmhSb29nRGlSR3FKV281UldpWWRHWjc0eF9LNkdTeHp4emNjZHprZ1ZSdW5HSQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ieXBXMlB1QWlYaENIMmhCYUZZOXBEY051QWdtOVk5QzZneVBqQUVtSWhFMHFDX3V4LVVvVnIzX292cm9EZ1JXNGk3T3VMSEhvSDhSdW5Rcw?oc=5"
         }
       ],
-      "query": "뇌동맥류"
+      "query": "척추질환"
     },
     {
-      "id": "86007abf27d5",
-      "title": "부천·인천세종병원, AI 뇌혈관질환 평가부터 전문 진료·치료까지 연계 - 경인매일",
-      "published": "2026-12-28T04:26:03+00:00",
-      "summary": "부천·인천세종병원, AI 뇌혈관질환 평가부터 전문 진료·치료까지 연계&nbsp;&nbsp;경인매일",
-      "sources": [
-        {
-          "name": "경인매일",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SWFQamhOVFBwSEdHUEN6T2dzTEhFM2lDRnFJNlFidnFSbjJvRGVOX0RwdXlvMHFXbmp4U3J5RkVoTHByQl9wLXFnRVNXZGVKM3ZIRGw1U0ktYS13eFBrQ204Qks0MFhh?oc=5"
-        }
-      ],
-      "query": "뇌동맥류"
-    },
-    {
-      "id": "17dece5e38a2",
-      "title": "동양칼럼/ 재발한 뇌동맥류와 뇌지주막하출혈 - 동양일보",
-      "published": "2026-12-27T05:29:30+00:00",
-      "summary": "동양칼럼/ 재발한 뇌동맥류와 뇌지주막하출혈&nbsp;&nbsp;동양일보",
-      "sources": [
-        {
-          "name": "동양일보",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sa2Q3Rnh4OXpUbzFpemlUX2VaaHI4S1h0ejJ1bmdzeVpyLXlxU1JDWl9FclJ3a1ExUGlRbnE5bG4yaXZKbEdXOXBqN3gzRkpsTzBkbGxZaVZ1eU84UWVhQUhTb1VBWWx4WjQ0?oc=5"
-        }
-      ],
-      "query": "뇌동맥류"
-    },
-    {
-      "id": "9a102fcc3cd7",
-      "title": "[법률정보] 대법원, 호텔 근로자 산재 범위에 근로환경 고려되어야 - 숙박매거진",
-      "published": "2026-12-30T05:49:24+00:00",
-      "summary": "[법률정보] 대법원, 호텔 근로자 산재 범위에 근로환경 고려되어야&nbsp;&nbsp;숙박매거진",
-      "sources": [
-        {
-          "name": "숙박매거진",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QNlBIU3NYRmRQWFQ3ZVZmeDZ4Z1k4ZTZ1TmE1NFRhY1h0ZVR5cVJRN0RmVDQ2c29xMVVjaUNrLWdBR1hQU1h5YmxOU21Bc3NWZEdIUDVkR3BRNEdWTkZxcVVEVC1YalNnZllCLU5STks?oc=5"
-        }
-      ],
-      "query": "뇌실질내출혈"
-    },
-    {
-      "id": "20cb95668267",
-      "title": "\"림프종 진단 후 뇌졸중, 암 사망 위험 2배 이상 높아\" - 의협신문",
-      "published": "2026-12-30T06:51:14+00:00",
-      "summary": "\"림프종 진단 후 뇌졸중, 암 사망 위험 2배 이상 높아\"&nbsp;&nbsp;의협신문",
-      "sources": [
-        {
-          "name": "의협신문",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZU91a2hxcU10SVcyUHZtN1lxZWtELUNjSUtMaUtGRDFtQ0tkSmVTb01YbVRmMGpGb0dRaDdYVWs4WjJRbzdMMmVVUWhMSERZMGQ3TWRGRWVWbnJUT3NzYlFXUDZPenZmaXAzVGs5bDRsNWxiM2pkUG5zRldSazJtNHZJb2VfQWNvb0JV?oc=5"
-        }
-      ],
-      "query": "뇌졸중"
-    },
-    {
-      "id": "2887645a8b2e",
-      "title": "림프종 진단 후 뇌졸중 발생하면 사망 위험 2배 이상 높아…삼성서울병원 연구 - 로이슈",
-      "published": "2026-12-30T05:58:27+00:00",
-      "summary": "림프종 진단 후 뇌졸중 발생하면 사망 위험 2배 이상 높아…삼성서울병원 연구&nbsp;&nbsp;로이슈",
-      "sources": [
-        {
-          "name": "로이슈",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuLVJJOGp2bWN6ZnI2MXp6VTk1RXcxX0hHMmRnWWJ1X1lhMThBUnNETUtaTTd2WWN0d1ZWZVpvTHdzSG53ckZQa3lIWFMzZXNXVFBRR0RzWTg4Q1pCV215X2ZzUXZybzM3cmhsbFkzZGQ3M3dMempESFBR?oc=5"
-        }
-      ],
-      "query": "뇌졸중"
-    },
-    {
-      "id": "fcc1675ac145",
-      "title": "은행엽 복합제 급여 축소에 의료계 반발…“환자·건보 부담 오히려 늘어” - 매일경제",
-      "published": "2026-12-30T05:55:01+00:00",
-      "summary": "은행엽 복합제 급여 축소에 의료계 반발…“환자·건보 부담 오히려 늘어”&nbsp;&nbsp;매일경제",
-      "sources": [
-        {
-          "name": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zeHo3bjlnSEV6aVp1YzlCdGV0UGk0TzVwektYSEdKY29YemR4cEZJOTJTZlVlWWxvWkRBUDJxdXFQS00zdnVCc0ctQmRVQQ?oc=5"
-        }
-      ],
-      "query": "뇌졸중"
-    },
-    {
-      "id": "f91f1381f263",
-      "title": "삼성서울병원 연구진 “림프종 진단 뒤 뇌졸중 오면 사망 위험 2.28배” - 이투데이",
-      "published": "2026-12-30T05:47:00+00:00",
-      "summary": "삼성서울병원 연구진 “림프종 진단 뒤 뇌졸중 오면 사망 위험 2.28배”&nbsp;&nbsp;이투데이",
-      "sources": [
-        {
-          "name": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WdnRXQ2lRZDVCUmRreVNwaGU3RnltVDViUkh0RUd1TXNGZ2NrTDNnUmdpc3d4b2liSm95S2pucVFsNnVRZlFzdWFFeUhIOFBwakFROQ?oc=5"
-        }
-      ],
-      "query": "뇌졸중"
-    },
-    {
-      "id": "79b43129db2d",
-      "title": "\"혈액암에 뇌졸중까지 겹치면\"…사망 위험 2배 - 뉴시스",
-      "published": "2026-12-30T04:53:05+00:00",
-      "summary": "\"혈액암에 뇌졸중까지 겹치면\"…사망 위험 2배&nbsp;&nbsp;뉴시스",
-      "sources": [
-        {
-          "name": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VTW1SRzhPdy1Ob2ZwbjJxcXk4aUZWNHIybTdkRTNSaXBhdy1feVZHa3BzX3E3SXpOWTkyUXhyQjlCVVRMUHpVNkZscnVwdUFjcEhBNVctVUkxNEdJWVl1VtIBeEFVX3lxTE1vVmpBclZMMGlBc0VhLVJMVkZGcE5GVjhSZlkyY2VHa1NGZWZqUEFqSS1ya3hTZ000dXFDUHU2ZFFBc1h6cE1kS3liVVdPVG9LQ3dQM1ZPVkVPb3ZRcDFzby1mMi1TaUlSY3JMVXZ4azB4WkN5TVVHaw?oc=5"
-        }
-      ],
-      "query": "뇌졸중"
-    },
-    {
-      "id": "20b7108df5e0",
-      "title": "갑자기 찾아오는 뇌졸중... 초기 대응이 후유증 좌우한다 - 헬스이슈앤뉴스",
-      "published": "2026-12-30T04:47:42+00:00",
-      "summary": "갑자기 찾아오는 뇌졸중... 초기 대응이 후유증 좌우한다&nbsp;&nbsp;헬스이슈앤뉴스",
-      "sources": [
-        {
-          "name": "헬스이슈앤뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWTVkwR1U4NzdYQ04xWDB0bjJZMGtSNlA5ekI1d0xNc3VDQjhaX09DbURYZjZ6Q3ByTjk0YVBCY1AxcDdKNkFvcmFEMlp3MWVhZmdiS0ZWUDZuaUs0S2ZTczZyWFVxSnFq?oc=5"
-        }
-      ],
-      "query": "뇌졸중"
-    },
-    {
-      "id": "84dbac4e7c2e",
-      "title": "림프종 진단 후 뇌졸중 발생시, 사망 위험 껑충 - 후생신보",
-      "published": "2026-12-30T04:27:00+00:00",
-      "summary": "림프종 진단 후 뇌졸중 발생시, 사망 위험 껑충&nbsp;&nbsp;후생신보",
-      "sources": [
-        {
-          "name": "후생신보",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9RTkRDc2lmWmk3SjBUNXRzRnhmU2J6ZHJyaHR6RkRVa1hBVUpQT21oUjBjMlpyYnRyb1h0eHpxanE1LVRI?oc=5"
-        }
-      ],
-      "query": "뇌졸중"
-    },
-    {
-      "id": "59c965ebf336",
-      "title": "부천성모병원, 지역 뇌혈관질환자 곁 지켜온 30년 회고 - 의학신문",
-      "published": "2026-12-30T04:20:29+00:00",
-      "summary": "부천성모병원, 지역 뇌혈관질환자 곁 지켜온 30년 회고&nbsp;&nbsp;의학신문",
-      "sources": [
-        {
-          "name": "의학신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBULTFESG5lN29hRnlfQ0FNa0RVdGdfcUw1U0hZMm9JYkU4MGVuLWI2SVRwT19sU0RySVpRUGNIbzB6UEpYX2YyZ1RVQW4yYVFORFUxekd4bi1uamlndWFyYzQ5U2hPemNYUmc?oc=5"
-        }
-      ],
-      "query": "뇌졸중"
-    },
-    {
-      "id": "4373db08e5ec",
-      "title": "‘가장 흔한 혈액암’ 진단 후 뇌졸중 덮치면⋯사망 위험 2.3배 - 코메디닷컴",
-      "published": "2026-12-30T04:12:00+00:00",
-      "summary": "‘가장 흔한 혈액암’ 진단 후 뇌졸중 덮치면⋯사망 위험 2.3배&nbsp;&nbsp;코메디닷컴",
-      "sources": [
-        {
-          "name": "코메디닷컴",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BS2hWVldTcEh6MkViVTh5V2Flbk5HT2VhUDNmUlE3RENWMXlnQWlIemNVaGFyaGc4Y04yQ1UtS3hRUQ?oc=5"
-        }
-      ],
-      "query": "뇌졸중"
-    },
-    {
-      "id": "ac19b2ffab33",
-      "title": "1998년 두개내 스텐트 시술…부천성모병원 뇌혈관 치료 30년 - 간호사신문",
-      "published": "2026-12-30T01:13:56+00:00",
-      "summary": "1998년 두개내 스텐트 시술…부천성모병원 뇌혈관 치료 30년&nbsp;&nbsp;간호사신문",
+      "id": "6c9c2b10c2bf",
+      "title": "[건강톡톡] 다리 저림, 척추 질환 신호 - 간호사신문",
+      "published": "2026-12-29T23:53:26+00:00",
+      "summary": "[건강톡톡] 다리 저림, 척추 질환 신호&nbsp;&nbsp;간호사신문",
       "sources": [
         {
           "name": "간호사신문",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qeHBrbmRjQ3FMY0s5ZTZvYVZPemN5Q2oxeW1YaW5YWE5zRDYwNlJZTkZNTlBBWUZCWTRNSFhfbkdxN1dqSlA0N0g2YTRYaWZ4TWNESXZfSXdhRkhmQThIbjMxaGlNRUNDbDRHcXZR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EYjQ0N3dzNFNyekllQmd4SC1wVTBPbHoxZnhUU1JuWGdkSVk4V0hQMHN5c0N3ZzVmS3l2NnlfQmkxU0JmNk5wMHoxTGVKV3l1WHVpMWMxWF85MlloVjlKeG82LWtnZGlCcWU1aW53?oc=5"
         }
       ],
-      "query": "뇌졸중"
+      "query": "척추질환"
+    },
+    {
+      "id": "8ce2ea3626fb",
+      "title": "감기일까 축농증일까, ‘기간’과 ‘안면 압박감’ 살펴야 - 쿠키뉴스",
+      "published": "2026-12-29T21:00:13+00:00",
+      "summary": "감기일까 축농증일까, ‘기간’과 ‘안면 압박감’ 살펴야&nbsp;&nbsp;쿠키뉴스",
+      "sources": [
+        {
+          "name": "쿠키뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSUMxeXdBNDBqQ0R4WlJIX3FCS2hqWXdnTllVTzZtZ2pvYV9lQ0xVMVR3ZnFjX3UwMERyX1h3UTNWbVVFcGZjeERVVnc4VFRNYmZmX3dpZ05fb0hvRE9zY29JWQ?oc=5"
+        }
+      ],
+      "query": "축농증"
+    },
+    {
+      "id": "7922da06c519",
+      "title": "수술해도 또 재발하는 축농증💧 원인은 방치한 비염?!😱 - JTBC",
+      "published": "2026-12-27T02:38:45+00:00",
+      "summary": "수술해도 또 재발하는 축농증💧 원인은 방치한 비염?!😱&nbsp;&nbsp;JTBC",
+      "sources": [
+        {
+          "name": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41UTdhaU93dkE1b2dQaWJXU3FJZXdFRUFibkdnZnotX3Y3ZUZmeTA1UEdYMUhNbmNORV9ReUVhWEZrWnNxZTZUeGZ4dzYxQnNNR2VtdlZhUVhFcE9tMHR2OUw3S1lOTk9ZZEh1QVkzbEg0QQ?oc=5"
+        }
+      ],
+      "query": "축농증"
+    },
+    {
+      "id": "0d45e289a33f",
+      "title": "일산백병원 최익수 교수 “축농증 수술 후에도 꾸준한 관리 중요” - 메디포뉴스",
+      "published": "2026-12-24T16:19:39+00:00",
+      "summary": "일산백병원 최익수 교수 “축농증 수술 후에도 꾸준한 관리 중요”&nbsp;&nbsp;메디포뉴스",
+      "sources": [
+        {
+          "name": "메디포뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nd1BaVFM1ZVljd3FxeVU4SlROTFB6alJ5eW9BWm5FMmRzZERQdmdTdDY4NndDVFZVVHZ5cXpybnNPUmZBdW40dmswdlpyVkVBSExDM0hyanBrOHZVRVRXd3JONGc?oc=5"
+        }
+      ],
+      "query": "축농증"
+    },
+    {
+      "id": "edbf6f0ecd75",
+      "title": "췌장염으로 30kg 급감…개그맨 송필근, ‘미스터트롯4’ 무대 선다 - https://www.diarypoint.com/",
+      "published": "2026-12-30T10:11:00+00:00",
+      "summary": "췌장염으로 30kg 급감…개그맨 송필근, ‘미스터트롯4’ 무대 선다&nbsp;&nbsp;https://www.diarypoint.com/",
+      "sources": [
+        {
+          "name": "https://www.diarypoint.com/",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zczd4dTdqMThNTi1EWjFZOTZwbGZkdTFhcFNuVmptRUk4eFZyS2pjMTZWOUZTVnNueUtFVFFMSHZpWWY2MVJyaGlGN1BjSG5ITjJhZHN6d1FvNmk2U2dzZXZyOG5jRmJNT0pB?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "495927c57738",
+      "title": "개그맨 송필근, 췌장염 극복하고 ‘미스터트롯4’ 무대 도전 - Dosya Haber",
+      "published": "2026-12-30T09:50:00+00:00",
+      "summary": "개그맨 송필근, 췌장염 극복하고 ‘미스터트롯4’ 무대 도전&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCY0dSamFLNkhoVzB4M01lT0NSQVIwQnpLY0E3YS1mb3otWDBoUnF6Q2gybTF2cHFvWXVtdVBtcWp4cGdPb3ZYZ2ZxZUdnalRObXVNMFNvcXVvODJLaWdyQUpfSjA?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "1050db1f0197",
+      "title": "'미스터트롯4' 예심 막바지, 진선미 주인공과 눈물의 무대 공개 - Dosya Haber",
+      "published": "2026-12-30T09:18:00+00:00",
+      "summary": "'미스터트롯4' 예심 막바지, 진선미 주인공과 눈물의 무대 공개&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fLVA4dF9pZlIySXpNUE01aGtmZHNwY0s4Ry1yZXJNZGpvS1dfOXJ5cDByY2RiNEdwbWJOTGZwWGVfeTdRelk3OUIyZ1BUTjZJNXRjbV9NUktRT19wbk84UzJNWl8?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "a5a20786224e",
+      "title": "“피가 흰색으로 변했다”… 20대 남성, 대체 무슨 일? - 헬스조선",
+      "published": "2026-12-30T09:00:00+00:00",
+      "summary": "“피가 흰색으로 변했다”… 20대 남성, 대체 무슨 일?&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQOTc2a0VlbFY1ZlF0a1g1THhYUnc5RmJXNXlrVy1hTmFTRF9uQlVWOWVrb1JnLTZZaTM3T0FmR001VDN0eEFKc19ZeGlyT1RubHMzejVJOHNRanJwWG9abzZ1OGtZN0FxQVd4a1VJZVdpUExXcFB0N21qM2J6Y3M?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "08dce1c6b257",
+      "title": "TV조선 ‘미스터트롯4’ 김용빈 눈물 쏟았다…예심 진선미 31일 공개 - 뉴스인스타",
+      "published": "2026-12-30T07:25:27+00:00",
+      "summary": "TV조선 ‘미스터트롯4’ 김용빈 눈물 쏟았다…예심 진선미 31일 공개&nbsp;&nbsp;뉴스인스타",
+      "sources": [
+        {
+          "name": "뉴스인스타",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uNWhGMWtFU3BFV19sX1hpT19EcDFXWVhjeTV5VGpBQkg5TW5semdIZGJmbW5Ia3pTQlVFUnpzTTBGSGhhV2NZN2FvTkNOMDlXRFR0bXJTanRWTTVKVTEtYzltdw?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "aa167070b7de",
+      "title": "연말 잦은 음주가 부르는 위험, 알코올성 췌장염 가장 확실한 재발 예방법은 ‘이것’ - 중앙매일",
+      "published": "2026-12-30T05:38:14+00:00",
+      "summary": "연말 잦은 음주가 부르는 위험, 알코올성 췌장염 가장 확실한 재발 예방법은 ‘이것’&nbsp;&nbsp;중앙매일",
+      "sources": [
+        {
+          "name": "중앙매일",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZR3NYZDRHZnBiZXdKVVVSLVdnLUlEMGExQ1lCRlZkMHRZNXI4VzhTSnpINVZ3VnRXMmpmRW5yak9Ga19URW5MeG1hTDdobU1wWDV4Z2pUaC1mRGszaGltNDJWOHRZQQ?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "ba09b8bc6642",
+      "title": "송필근, 괴사성 췌장염→생사의 고비 넘겼다…’미트4’로 트로트 도전 - MHN스포츠",
+      "published": "2026-12-30T03:21:20+00:00",
+      "summary": "송필근, 괴사성 췌장염→생사의 고비 넘겼다…’미트4’로 트로트 도전&nbsp;&nbsp;MHN스포츠",
+      "sources": [
+        {
+          "name": "MHN스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84S2ZMVllhREVkMFNWWlpyQ1p1X3pONUIzRjNTS09meHJGWFdrVXpwRGN2UExGRHZQSGRhT0ZLdVExWnlsX3dzOU40bDkzTVZYcVBtOE9MallTdjY3TVQtY2I4bw?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "d545e1e8cc40",
+      "title": "‘미스터트롯4’ 송필근, 괴사성 췌장염 딛고 도전…예심 진선미 공개 - 싱글리스트",
+      "published": "2026-12-30T00:08:55+00:00",
+      "summary": "‘미스터트롯4’ 송필근, 괴사성 췌장염 딛고 도전…예심 진선미 공개&nbsp;&nbsp;싱글리스트",
+      "sources": [
+        {
+          "name": "싱글리스트",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51dEJGcE1YekFNNVlEcTIzM0wwMUlodkt0V2VXLS1hYmRFMWp2TzFfM0pDelVDeW5GVkpSVWxwSTNLQ3kyczNJbWhkZzd2WFlpZ0xTcmFSTEppRzhGUVVMMUF4N01oZw?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "9b00d1ed3339",
+      "title": "술자리 후 명치·등 '찌르는 통증'…단순 숙취? '알코올성 췌장염' 경고등 - 스포츠조선",
+      "published": "2026-12-29T02:50:34+00:00",
+      "summary": "술자리 후 명치·등 '찌르는 통증'…단순 숙취? '알코올성 췌장염' 경고등&nbsp;&nbsp;스포츠조선",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96c2ZxemEyOC16cW8yZEctbzlLMEZVSzlRSFQwMWFhZVRMN1RUQzdXSDd3RjAzYVBQRG5lOWZuc1BGWlVPaFg2TlZ2SXRqX1VjRVhid2Y1YndUUjVMY1Jad1dodFk1b0NTMjN6YzFGUHI4REpodmJuRw?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "dd1c00fb4f06",
+      "title": "“급성 췌장염 진단 후 17일 만 사망”… 50대 남성이 겪은 일 - 헬스조선",
+      "published": "2026-12-28T15:30:00+00:00",
+      "summary": "“급성 췌장염 진단 후 17일 만 사망”… 50대 남성이 겪은 일&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50TDdMVVRESHJ1YXdJM25FX1g0bmMyYWwxeHVPVWZLdGVqMzRkQzYwaG9xbDMwR2NyaHZ1VGV3YnZhVnBCV1A0M2p1aENkUFdWczM2cENPOFRhYXhIcjJ1dEMySG1DNnN3MUJ4dnd4SzZjTEFaY3llYUlCbENDUlE?oc=5"
+        }
+      ],
+      "query": "췌장염"
+    },
+    {
+      "id": "898db6ccfee3",
+      "title": "명인제약 파트너 뉴론, 550만유로 추가 조달…누적 2600만유로 확보 - 메디코파마",
+      "published": "2026-12-29T23:37:23+00:00",
+      "summary": "명인제약 파트너 뉴론, 550만유로 추가 조달…누적 2600만유로 확보&nbsp;&nbsp;메디코파마",
+      "sources": [
+        {
+          "name": "메디코파마",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTjY3NmJIZ2JCYXJHaHRackJOOTV1azB4cnpvd2lvS1NJbl85TkE4dGtxQ1J2OTc3MzlzaGFXVEpRWU11VzI2TDcxUjl6TDBfbTh1ODZpUjFENzV6SE4xbFdEemhpa0pLN1FrWVFoVll3UQ?oc=5"
+        }
+      ],
+      "query": "치료저항성 조현병"
+    },
+    {
+      "id": "50246bbea5e8",
+      "title": "[기고] 양치할 때 반복되는 잇몸 출혈, 칫솔질보다 염증 관리가 우선 - 공감신문",
+      "published": "2026-12-30T05:15:00+00:00",
+      "summary": "[기고] 양치할 때 반복되는 잇몸 출혈, 칫솔질보다 염증 관리가 우선&nbsp;&nbsp;공감신문",
+      "sources": [
+        {
+          "name": "공감신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpTHBRc0pWZHJXM2lUT1NZeEZzNWh5UDZNNmx2YjY1RzNBU0VzWGpOYWVjQXI5enpBamNrN3NoamRrSGxMMTBfS0pJZ1lsU2FCQndYbjdzeThOemQzR29xNUU3VlVNNmE5?oc=5"
+        }
+      ],
+      "query": "치은염"
+    },
+    {
+      "id": "d3799064ac44",
+      "title": "[건강 칼럼] 강아지 입 냄새 심해졌다면? 치주질환 의심 증상과 치과 방사선 검사의 중요성 - 더페어",
+      "published": "2026-12-30T05:00:50+00:00",
+      "summary": "[건강 칼럼] 강아지 입 냄새 심해졌다면? 치주질환 의심 증상과 치과 방사선 검사의 중요성&nbsp;&nbsp;더페어",
+      "sources": [
+        {
+          "name": "더페어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aV2tqcTR2NTU3S1Qyb3BmQV9WYlg4Q2dUMV9pMnVaUkJfWjRoMjFxYVV0czZOZzRMZENNOW1mOWt3VVhoQVROdzViTllBYTExMFhfYmxzYlVGRk5BVWNCQUljUnBxNzBEMlNlS19uamHSAXRBVV95cUxQNTVzMGJJMDE3cnpranRjc01WdEhwTzRFLUVCZjdBSW1qVVRGYjBpSTVOazJ3WXVLR2dDYVVpY3RfMTd2NldTWi1oVWFGX1U4U2xfNWotWmRxUFU2Y2ZrQWNnREdvVWNFSHJNQzhQaE1zNVNiUw?oc=5"
+        }
+      ],
+      "query": "치은염"
+    },
+    {
+      "id": "b6b9b76b4eca",
+      "title": "턱 주변에 혹 만져지는데… 통증 없어도 암 신호일까? - 헬스조선",
+      "published": "2026-12-27T19:00:00+00:00",
+      "summary": "턱 주변에 혹 만져지는데… 통증 없어도 암 신호일까?&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NXlzSlNPc0JycUtsMUl0QW14V2d4RV83Y2xxamJ4ekRKTWttY2FSVm1jUmxjWXFNbUs1TE1WbzNFbG5JSUgtUVQ0M0pJOWZvODgxRUJ5UzYtTjB4bWd4eDRIX1NIWlBOUGI5ZDIyTVZ0MFhRc3JaaVBfRFdQbUk?oc=5"
+        }
+      ],
+      "query": "침샘종양"
+    },
+    {
+      "id": "258ceb5c79e6",
+      "title": "고려대 안암병원 백승국 교수 “귀밑·턱 주변 혹, 조직학적 진단 중요” - 메디포뉴스",
+      "published": "2026-12-24T16:54:02+00:00",
+      "summary": "고려대 안암병원 백승국 교수 “귀밑·턱 주변 혹, 조직학적 진단 중요”&nbsp;&nbsp;메디포뉴스",
+      "sources": [
+        {
+          "name": "메디포뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Ub0RPSTV6N2VVYnFVenR5LVVKdjhuRlUzdTJOeTQ5bUJJeEtPRm1BbVJCUG5oS19FcFhyQ0dwNWtoZUM0MjRaMXE5aWlPaTNHMF91MUwyVUJqRGJaRnJ1bVh4Mkk?oc=5"
+        }
+      ],
+      "query": "침샘종양"
+    },
+    {
+      "id": "a5750036052f",
+      "title": "광명시, 국제 공모서 대한민국 유일 참가도시 선정… 10주간 정책역량 강화과정 이수 - 베이비뉴스",
+      "published": "2026-12-30T06:59:27+00:00",
+      "summary": "광명시, 국제 공모서 대한민국 유일 참가도시 선정… 10주간 정책역량 강화과정 이수&nbsp;&nbsp;베이비뉴스",
+      "sources": [
+        {
+          "name": "베이비뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92X04xemExU3JWYmJZSm5pLXAtbEtlWVk3R0VHX19lQnI0eTk2dk0zcmRLTW5wSmY3VnlWMHprOF9xa2lUcmtfUmNtMkpTeGZRUnk0dHVVT2doTG1GSHlIUU82RVZhdzJVVXRRNg?oc=5"
+        }
+      ],
+      "query": "코감기"
+    },
+    {
+      "id": "045acad9721f",
+      "title": "광고가 아니라 작품이네…에스파·리센느·소지섭 내세운 제약·바이오 ‘B2C 대전’ - 헤럴드경제",
+      "published": "2026-12-24T23:07:00+00:00",
+      "summary": "광고가 아니라 작품이네…에스파·리센느·소지섭 내세운 제약·바이오 ‘B2C 대전’&nbsp;&nbsp;헤럴드경제",
+      "sources": [
+        {
+          "name": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNHVOWkdWajJSV2R6R3A2MVFEcU5EQnFHX2FBLWFjZFdHVXF5MVN4MHNZWUhBcUFSSmVOcG1EM25CZnBXajZIQzdzZzkyRjBVUmZDM2x3?oc=5"
+        }
+      ],
+      "query": "코감기"
+    },
+    {
+      "id": "8bdbac5ab752",
+      "title": "송년회 잦은 연말, 호흡기 감염 피하려면?… “콧속 방어력 높여야” - 하이닥",
+      "published": "2026-12-24T09:10:00+00:00",
+      "summary": "송년회 잦은 연말, 호흡기 감염 피하려면?… “콧속 방어력 높여야”&nbsp;&nbsp;하이닥",
+      "sources": [
+        {
+          "name": "하이닥",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQS1zRmJRaU9vQVVOOXNnVU0yc0c1SkkxWE8wVUlvN21zZFk1Q3A1Vm10YmZpR2hGcVhpNnE2MUVlcUd2ZDVwaWZOaXhyRDRWMFdfXzlmVEdLTkNjTUozVWVnb2dxVEhfMlE?oc=5"
+        }
+      ],
+      "query": "코감기"
+    },
+    {
+      "id": "e1bbf9214e51",
+      "title": "동아제약, 일반의약품이 이끈 성장…사업지주회사 체제 안착 - 리버티코리아포스트",
+      "published": "2026-12-24T06:27:08+00:00",
+      "summary": "동아제약, 일반의약품이 이끈 성장…사업지주회사 체제 안착&nbsp;&nbsp;리버티코리아포스트",
+      "sources": [
+        {
+          "name": "리버티코리아포스트",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16anRiZDdfVFJ4SWVQNTFINHlLcXhLLWJudkVFWjg4N1hVX0I4Slh5dnVhQ3ZYOFlVQ190eDBNNnJ6WkJYMVpPV2lHbmgtT3BUcExTTWhSWEU5ZTlmRzZOOGVqONIBZ0FVX3lxTE1DbTFIODhqREllVXpsY0FmY0ZCYVIwb05vaERoMUVkTkFPTUtCMGcwTFVrRlVDZEdjU2laWVItTmlYdmlYYi1mTUVDUFliQlQxUl9pYmRpQmdwZHpzam1NcWtKNDN5Y3M?oc=5"
+        }
+      ],
+      "query": "코감기"
     }
   ]
 }

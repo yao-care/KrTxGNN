@@ -36,6 +36,126 @@ last_modified_at: 2026-12-30
 
 ## 관련 뉴스 (50건)
 
+### [일리노이주, AI 활용해 대장암 고위험군 선별…조기 검진 지원 - Korea Times Chicago](https://news.google.com/rss/articles/CBMirANBVV95cUxOM3lDclBjVUI5VzdxVWs5UTNtSGFRN3lEeVdFXzJXWHJpUFN5dUhvREZTZ2Q3SjFHRFhGOFZsSE9pYWNZXzBSaUJpRFZwMVFScDdJNzZVQ096UXBIdVRLbUhDcG4yZHY3MUU4SE9EVDFMVmJCanFoTnF5TlNOdHVVMmlIMWQ1UGQzQ2F2NzdxX0k1Wkw3aTdKWU5ZYjA4X0ZIdi1CVFNEY0NLMXdsWllyMEVfbzRpZklNOTZRZUVZMW5JeDViRGtmay1FUldqSXN2b3VlNmRLZW9pR3pkNGJ5QUljaXF4RF9wRUh3Q1ZmelpQb1BEeGhLMGZTaHBfaXh0dWM3Y0ptamhyM3k2UkJDZjlMUlBuRnNyR3U3MUZBbnIzM2RsMkI2RWh4cS00M2VoSEp2UU51U1FmQUlGT0h6VWJSVkJkSl9HSGM5QkNlMTRwMEMxZDRaeFVnZHJYZ1FVYktFSThYblJESTd1VGhWZGdTb0dreHFaVmp3aDR1WE51blFqZUVHYUdGMGtvVFF2N2xReUtnUlI5STBSUEc2Mm9kQXdNREhHMFkyNw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [Korea Times Chicago](https://news.google.com/rss/articles/CBMirANBVV95cUxOM3lDclBjVUI5VzdxVWs5UTNtSGFRN3lEeVdFXzJXWHJpUFN5dUhvREZTZ2Q3SjFHRFhGOFZsSE9pYWNZXzBSaUJpRFZwMVFScDdJNzZVQ096UXBIdVRLbUhDcG4yZHY3MUU4SE9EVDFMVmJCanFoTnF5TlNOdHVVMmlIMWQ1UGQzQ2F2NzdxX0k1Wkw3aTdKWU5ZYjA4X0ZIdi1CVFNEY0NLMXdsWllyMEVfbzRpZklNOTZRZUVZMW5JeDViRGtmay1FUldqSXN2b3VlNmRLZW9pR3pkNGJ5QUljaXF4RF9wRUh3Q1ZmelpQb1BEeGhLMGZTaHBfaXh0dWM3Y0ptamhyM3k2UkJDZjlMUlBuRnNyR3U3MUZBbnIzM2RsMkI2RWh4cS00M2VoSEp2UU51U1FmQUlGT0h6VWJSVkJkSl9HSGM5QkNlMTRwMEMxZDRaeFVnZHJYZ1FVYktFSThYblJESTd1VGhWZGdTb0dreHFaVmp3aDR1WE51blFqZUVHYUdGMGtvVFF2N2xReUtnUlI5STBSUEc2Mm9kQXdNREhHMFkyNw?oc=5)
+
+---
+
+### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">비타민D 결핍</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
+
+---
+
+### [“찌개 하나에 다 같이 숟가락 넣어 먹는데”…한국인들 ‘이 암’ 위험 특히 높았다 - Korea Times Chicago](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOVkVJVklsSUFCWkJSR21GM3NNVy1xdllOeExscnZPaHBFdW0weUNzTG1yX2dib2VrTzEzSFR3bTU5S2o1VHdGUHRtRXdNT2JYMGR0cG1OWThLSF9JRU9QamRyejFkMkc2eDhwcmFDamdac29ncnFzN0JIaEZ0cWJzZ3NWZHhnYXAtUWU5OHBPUWNLYkNfZEo5V1g2UGdka0NWbFRTNU5HQTRwM05EUGNoT3BQTmhNZzZHMlZ4NHhMTmx5WjdLckNSb2szU0hfTW9BTWZfRC1hN0hYLTJPMm9uWS00Y1Q2ZXlSSmRESWI5YXdtc3RGSnJlUnFDOGtWZ1hyVnB4MUdENG5GVnQ0V1E5cVc2a2tqazNmMmhHM2lnQmRwQVYweFFjSFFiUU9uT1pWcC1MaFJ6YlBqX0lPelR6bndrU1lneXNwNjhuVUw2V1JhZHZHN2NIb2RwcEdBV2NWLTBXenY5YVFvYWRNN3Q2TUNtbDdMdFFMZFE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [Korea Times Chicago](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOVkVJVklsSUFCWkJSR21GM3NNVy1xdllOeExscnZPaHBFdW0weUNzTG1yX2dib2VrTzEzSFR3bTU5S2o1VHdGUHRtRXdNT2JYMGR0cG1OWThLSF9JRU9QamRyejFkMkc2eDhwcmFDamdac29ncnFzN0JIaEZ0cWJzZ3NWZHhnYXAtUWU5OHBPUWNLYkNfZEo5V1g2UGdka0NWbFRTNU5HQTRwM05EUGNoT3BQTmhNZzZHMlZ4NHhMTmx5WjdLckNSb2szU0hfTW9BTWZfRC1hN0hYLTJPMm9uWS00Y1Q2ZXlSSmRESWI5YXdtc3RGSnJlUnFDOGtWZ1hyVnB4MUdENG5GVnQ0V1E5cVc2a2tqazNmMmhHM2lnQmRwQVYweFFjSFFiUU9uT1pWcC1MaFJ6YlBqX0lPelR6bndrU1lneXNwNjhuVUw2V1JhZHZHN2NIb2RwcEdBV2NWLTBXenY5YVFvYWRNN3Q2TUNtbDdMdFFMZFE?oc=5)
+
+---
+
+### [초고령사회 한국과 일본, 암관리정책의 새로운 패러다임](https://news.google.com/rss/articles/CBMickFVX3lxTE1oRTlIbnhDaHZONE9XV1dhdTNId1ZZek1KQ1BMeURJSEg1MkdSZUEwdzlvanZwMlVxdVExYXRkN2MwcllKX1hDc09uUDVlTDlVRFU1ZmRNT2hwSHlfMDVBNnlkVkdITGJFRzZuRnp4RHJpUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [고령자주택신문](https://news.google.com/rss/articles/CBMickFVX3lxTE1oRTlIbnhDaHZONE9XV1dhdTNId1ZZek1KQ1BMeURJSEg1MkdSZUEwdzlvanZwMlVxdVExYXRkN2MwcllKX1hDc09uUDVlTDlVRFU1ZmRNT2hwSHlfMDVBNnlkVkdITGJFRzZuRnp4RHJpUQ?oc=5)
+
+---
+
+### [집중탐구 기획기사 제21편 신장암과 방광암, 함께 비교해 보는 비뇨기계 암](https://news.google.com/rss/articles/CBMickFVX3lxTE5PVkdnNDdSRkdaNllvSXhSWTVzOVlCbGFRb0JPaXB4d2VfNk5sZ3cyUC1vQVRQTnJmSE1sTG0xcUlfeTJReUtrMUdlczJSZS1kVmM3czdDTFBJd2NjUGh1Q3FnZWl1V2oxZDF2eTFXNGt1dw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">방광암</span> <span class="news-indication-tag">신장암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [고령자주택신문](https://news.google.com/rss/articles/CBMickFVX3lxTE5PVkdnNDdSRkdaNllvSXhSWTVzOVlCbGFRb0JPaXB4d2VfNk5sZ3cyUC1vQVRQTnJmSE1sTG0xcUlfeTJReUtrMUdlczJSZS1kVmM3czdDTFBJd2NjUGh1Q3FnZWl1V2oxZDF2eTFXNGt1dw?oc=5)
+
+---
+
+### [손가락이 하나 더 생기면 내 손처럼 느껴질까…로봇 손가락 일주일 달아줬더니 [후암동 논문 연구소]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WR3Jaa2xHWUJ0QzQyNi12V01yTmhNdHhPUDVXWUhXU1RPZTZZTVYxdkZRWGp5cDlnU0U4aUpRWnktbkdCR3VqWnNCLXU5dmJNUmZTQmJR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WR3Jaa2xHWUJ0QzQyNi12V01yTmhNdHhPUDVXWUhXU1RPZTZZTVYxdkZRWGp5cDlnU0U4aUpRWnktbkdCR3VqWnNCLXU5dmJNUmZTQmJR?oc=5)
+
+---
+
+### [금연에 도움이 되는 더 많은 무료 도구들을 소개합니다.](https://news.google.com/rss/articles/CBMifEFVX3lxTE5PeGUtUzVIWFFTcFp2RFFZWFRSNmpHaW9HMHM1YzJXRDdjazBacTBWckp1bW5idnpnNlFDSjlidDJtSmVPeWpDNnEzSm5FZVd0X3Z0eXM5TVp3TlVXY0hTTk9GV1dKcjhMaVlQN0o5eHhkX1ZtclBua01Ob2Q?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE5PeGUtUzVIWFFTcFp2RFFZWFRSNmpHaW9HMHM1YzJXRDdjazBacTBWckp1bW5idnpnNlFDSjlidDJtSmVPeWpDNnEzSm5FZVd0X3Z0eXM5TVp3TlVXY0hTTk9GV1dKcjhMaVlQN0o5eHhkX1ZtclBua01Ob2Q?oc=5)
+
+---
+
+### ["같은 단백질인데 결과는 딴판"… 대사증후군 키운 '이 음식'](https://news.google.com/rss/articles/CBMiakFVX3lxTE1nd3pVM3ZYZVYzWlFBOFlyanU5b1F4OHZEYWFpVUhRa2lvRVRlSTdycHNfV3doN1V4WkZLamFYRkJELWRjZl84QkNGbF9MdlZrSlVNSHFxNE0zN3NxWTBhcm1oLTg2cEZSbFE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1nd3pVM3ZYZVYzWlFBOFlyanU5b1F4OHZEYWFpVUhRa2lvRVRlSTdycHNfV3doN1V4WkZLamFYRkJELWRjZl84QkNGbF9MdlZrSlVNSHFxNE0zN3NxWTBhcm1oLTg2cEZSbFE?oc=5)
+
+---
+
+### [임신부의 난소에서 2.5kg 크기의 종양을 제거하는 수술이 성공적으로 진행되었습니다.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcEViUEkxR0l4ZmtlRFZfYjFmVllKQUMzNDJVMDU4cVFQal80RkViRFAtUFhqQ2FXbk9EOW1kS3hhbU1vT0tYbFNLUjg1RnlVQkpNS19YRnNzSUhwZHRQSDhvU0cybzdSNk5PdjhzRXR2TjFOczdnTEtyTXd6U1c0YW5IcVBfeFY0THh4aEFDMXhGTG8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">종양</span>
+
+<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcEViUEkxR0l4ZmtlRFZfYjFmVllKQUMzNDJVMDU4cVFQal80RkViRFAtUFhqQ2FXbk9EOW1kS3hhbU1vT0tYbFNLUjg1RnlVQkpNS19YRnNzSUhwZHRQSDhvU0cybzdSNk5PdjhzRXR2TjFOczdnTEtyTXd6U1c0YW5IcVBfeFY0THh4aEFDMXhGTG8?oc=5)
+
+---
+
+### [몸무게의 절반이 넘는 거대한 종양을 가진 생후 4일 된 아기에게 놀라운 수술이 시행되었습니다.](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdUpRMFBtNjE2UEFWaGd6U0d6N2VpNnllZDU4WFFyOUtfakZxczNzbUFPMUZLZnZQZnU5R3lxNi00ZTB0US1zbGZGNS1EbFJ0Y0pJckZJY0xJTEsweEJwOFdQaGo3RE8yaTFlXzlpclVWZ2RlWGV4UTlrZjFLRkpya25RNURoYjN4aHk1Y2hZYy1VenZCNkNLMFkybThFcER6WHpMT2VVcGpBcFVFajZZR3RPbGM3akJWcUNRTkFZSzdSYWVw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">종양</span>
+
+<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdUpRMFBtNjE2UEFWaGd6U0d6N2VpNnllZDU4WFFyOUtfakZxczNzbUFPMUZLZnZQZnU5R3lxNi00ZTB0US1zbGZGNS1EbFJ0Y0pJckZJY0xJTEsweEJwOFdQaGo3RE8yaTFlXzlpclVWZ2RlWGV4UTlrZjFLRkpya25RNURoYjN4aHk1Y2hZYy1VenZCNkNLMFkybThFcER6WHpMT2VVcGpBcFVFajZZR3RPbGM3akJWcUNRTkFZSzdSYWVw?oc=5)
+
+---
+
+### [림프종 진단 후 뇌졸중 겪으면 암 사망 위험 2배 이상 높아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43YXNYb0RzaWotNXE0bS1vZ2F3VlM3UDhnX1U5NnYyNmJRZDF2anFJbW56YUtMWXczdEhNWDBpVXI0Sy1sWndGMVljTVNCQUVXZ3dteC1JTzFIeFZVeElXc3pNT3Q?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43YXNYb0RzaWotNXE0bS1vZ2F3VlM3UDhnX1U5NnYyNmJRZDF2anFJbW56YUtMWXczdEhNWDBpVXI0Sy1sWndGMVljTVNCQUVXZ3dteC1JTzFIeFZVeElXc3pNT3Q?oc=5)
+
+---
+
+### [매일 1㎞ 수영한 서울대 의사…암 걸리고 바꾼 ‘20분 운동’](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5URVB6ZGpfRlZuYTVQWUl6MHQtSTFnTG5WSVJfS2twMENZLW9fekVPZ3BLQUg2Z1VyZ016MGYxd0Jlanc4ekdxd1ExaHRHWG1tc2ZVaklfY282Ni1qY1lkQzZn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5URVB6ZGpfRlZuYTVQWUl6MHQtSTFnTG5WSVJfS2twMENZLW9fekVPZ3BLQUg2Z1VyZ016MGYxd0Jlanc4ekdxd1ExaHRHWG1tc2ZVaklfY282Ni1qY1lkQzZn?oc=5)
+
+---
+
 ### ["림프종 진단 후 뇌졸중, 암 사망 위험 2배 이상 높아"](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZU91a2hxcU10SVcyUHZtN1lxZWtELUNjSUtMaUtGRDFtQ0tkSmVTb01YbVRmMGpGb0dRaDdYVWs4WjJRbzdMMmVVUWhMSERZMGQ3TWRGRWVWbnJUT3NzYlFXUDZPenZmaXAzVGs5bDRsNWxiM2pkUG5zRldSazJtNHZJb2VfQWNvb0JV?oc=5)
 
 2026-12-30 <span class="news-indication-tag">암</span>
@@ -413,126 +533,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUF9MeDdqQXJoM0l0bTdJTGdoNHE4b1NjZFctSGlobmdTTXFrZ1dTMURINzcwdzBjVkg3TEpLRE83MmhkcnJnVDRYWUVad1RLLTNITTc2bHBWcXlEOWVRem9MVjA?oc=5)
-
----
-
-### [“위암 예방 백신 나오나”…헬리코박터균, 위 점막에 못 붙게 했더니 암 발생 막아](https://news.google.com/rss/articles/CBMiQkFVX3lxTFA4R25LclZOQVJQSmpQTzVpNHdrM0R6VmdjTVZPcTBWc2ozSWpnTXlyMnd2ZTJQY2hBcHFaaTVlemk0Zw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFA4R25LclZOQVJQSmpQTzVpNHdrM0R6VmdjTVZPcTBWc2ozSWpnTXlyMnd2ZTJQY2hBcHFaaTVlemk0Zw?oc=5)
-
----
-
-### [대마초 발암? IARC, 대마초 연기를 2A군으로 분류 - Hanf Magazin](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU4zV0xxU3RvdzE4ck42M3ZLT1hrNVBNZ0lZTFl5MEs0VGw5RDJHU0ppenpqVXR5MWMycWRlZ3Z5QXVzVjJhMFZndzVYbUY1Z2hWTFowNWZLdWNHTEMwQ1ZFZUkzZmN0NkdJSkU5dkY1UkdzR1FDNHdYMUJCS3k2RTBSdEFVektJTEdTaWx0a0RNRTlrY25lZzNiQ0VvS2o2OGVTYW9PQ3g5UGt3dWJiQnJpUHpXZGJYNlE?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [Hanf Magazin](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU4zV0xxU3RvdzE4ck42M3ZLT1hrNVBNZ0lZTFl5MEs0VGw5RDJHU0ppenpqVXR5MWMycWRlZ3Z5QXVzVjJhMFZndzVYbUY1Z2hWTFowNWZLdWNHTEMwQ1ZFZUkzZmN0NkdJSkU5dkY1UkdzR1FDNHdYMUJCS3k2RTBSdEFVektJTEdTaWx0a0RNRTlrY25lZzNiQ0VvS2o2OGVTYW9PQ3g5UGt3dWJiQnJpUHpXZGJYNlE?oc=5)
-
----
-
-### [“면역세포 깨워 癌 공격”…KIST·하버드, DNA 암백신 상용화 도전 - 헤럴드경제 미주판](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHLXEwd09GU1k5M1NXT0JFSzMweXgxa29WczU4em81djQ5Y0RYRGVqV1lkQ09CWkRka0R5SHZ4U2xfMTU3c201enM0b3VpcmNQQ0FqUnZuQXhjUmpuV0pYVg?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [헤럴드경제 미주판](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHLXEwd09GU1k5M1NXT0JFSzMweXgxa29WczU4em81djQ5Y0RYRGVqV1lkQ09CWkRka0R5SHZ4U2xfMTU3c201enM0b3VpcmNQQ0FqUnZuQXhjUmpuV0pYVg?oc=5)
-
----
-
-### [20년 전 가장 많던 위암, 지금은?…달라진 '한국인의 암 지도'](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vTmp3aVkzS1J3b2RGY2h3OXpkTUpNUk84bnV5cEp0QmVOby1vX2c1WFc4QzNwVjVVak9mNXkwM3h4Z3hveUxlUXh5Yw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [시애틀N](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vTmp3aVkzS1J3b2RGY2h3OXpkTUpNUk84bnV5cEp0QmVOby1vX2c1WFc4QzNwVjVVak9mNXkwM3h4Z3hveUxlUXh5Yw?oc=5)
-
----
-
-### [남성 전립선암·여성 유방암 1위…20년새 달라진 암 발생 지형](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yY2RxWk9TX0w4T3U4UDlpazBhX1MyRnpzM2hfSW5xRGVrXzlIM001ZHpudS1WZ3B0VjdmbEVLZUR6Z25lUjRsLS1xTVVWZk01WUZpSDFEREJRX3pBYnViQlRGS19GR2M0RXlr?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여성 유방암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yY2RxWk9TX0w4T3U4UDlpazBhX1MyRnpzM2hfSW5xRGVrXzlIM001ZHpudS1WZ3B0VjdmbEVLZUR6Z25lUjRsLS1xTVVWZk01WUZpSDFEREJRX3pBYnViQlRGS19GR2M0RXlr?oc=5)
-
----
-
-### [폐암은 심장을 압박하는 위험한 합병증을 조용히 유발할 수 있습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGM2TVM0YTlyQjZoTFBOM3YyaEhCeHlrOWt0aFV2TG80dmxTblpyMVk2RDNZaGhrcFJYYUJ5Y3VWUVZiYlZ4RnViRkYxZEMwYndKZnh6SGU1dDVESExTeExiaWFDb2xCZnUyeVFYZFg5ZUhJRHZWSjRVeWtodTdKZXZzYmJZTGFxaXpJ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGM2TVM0YTlyQjZoTFBOM3YyaEhCeHlrOWt0aFV2TG80dmxTblpyMVk2RDNZaGhrcFJYYUJ5Y3VWUVZiYlZ4RnViRkYxZEMwYndKZnh6SGU1dDVESExTeExiaWFDb2xCZnUyeVFYZFg5ZUhJRHZWSjRVeWtodTdKZXZzYmJZTGFxaXpJ?oc=5)
-
----
-
-### [암 환자 10명 중 7명은 5년 이상 산다…생존율 가장 낮은 암은](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xMlh5dWFJSDVOa2F3am5GNTBYVFFQUjJyeldNVThqdmVfVG9oLUVRZXhXc3VtY3M3QkJWV0xWeXNILUZONXB2OUZfeHVDVlJzaDZPSnFn?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xMlh5dWFJSDVOa2F3am5GNTBYVFFQUjJyeldNVThqdmVfVG9oLUVRZXhXc3VtY3M3QkJWV0xWeXNILUZONXB2OUZfeHVDVlJzaDZPSnFn?oc=5)
-
----
-
-### [암 환자 10명 중 7명 5년 이상 산다…사망률 선진국 중 최저](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWDlhdTZacEIyZWZVZ3M0Um96Vm5TeUEtS2tJZmwzbkJ1ZzR6UmVmRXk5MG5WeHg3TnQ0NEI5OXR6d1A0ZzZOdVVjSjlsRzZTalBqUEVWaDFkSWfSAWBBVV95cUxPWVJJbzYydVdSQlRvQkplR3hqRUEzUmsycnU0X21LWmx3VjhWNUY1WktyZ1dDbjRtN0c3NnFCSGVncFJrRFJNMXh5VTFqTFVteWtwUWkxSFZXSVI5WThjSFA?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWDlhdTZacEIyZWZVZ3M0Um96Vm5TeUEtS2tJZmwzbkJ1ZzR6UmVmRXk5MG5WeHg3TnQ0NEI5OXR6d1A0ZzZOdVVjSjlsRzZTalBqUEVWaDFkSWfSAWBBVV95cUxPWVJJbzYydVdSQlRvQkplR3hqRUEzUmsycnU0X21LWmx3VjhWNUY1WktyZ1dDbjRtN0c3NnFCSGVncFJrRFJNMXh5VTFqTFVteWtwUWkxSFZXSVI5WThjSFA?oc=5)
-
----
-
-### [대도시는 유방암, 농어촌은 간암…5년 만에 나온 대한민국 암 지도](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnNSSi1fZ0FTZUlYTlhMVlM2TnY0ckwwNmU1UzNneC05Mk8wc01fSGtIY2trMGhIN3FrV2w2UmVxeGNZLVFJZGExTC1xNmZYTGY5dVVncHd3R1MtendyVG10aHU0ZHZQUHJsTzFvWWp3MWN5UzIwbTdMU2VkWkZuVg?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnNSSi1fZ0FTZUlYTlhMVlM2TnY0ckwwNmU1UzNneC05Mk8wc01fSGtIY2trMGhIN3FrV2w2UmVxeGNZLVFJZGExTC1xNmZYTGY5dVVncHd3R1MtendyVG10aHU0ZHZQUHJsTzFvWWp3MWN5UzIwbTdMU2VkWkZuVg?oc=5)
-
----
-
-### [‘남성 5명 중 2명, 여성 3명 중 1명’ 평생 암 걸릴 확률···한국 암 사망률 선진국 최저](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4Q2FJcGFST1lab1R3Uk1jTzBpZ0k4dUYtVnhSdkYwZmtsYnVxRF9pVUJKRnl5MmpxN3BpdllJcDF5SmpPOE5TQlA4TWVmOGJ1bS1sbzdUTG9xWXpwX2dN0gFfQVVfeXFMUHhDYUlwYVJPWVpvVHdSTWNPMGlnSTh1Ri1WeFJ2RjBma2xidXFEX2lVQkpGeXkyanE3cGl2WUlwMXlKak84TlNCUDhNZWY4YnVtLWxvN1RMb3FZenBfZ00?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4Q2FJcGFST1lab1R3Uk1jTzBpZ0k4dUYtVnhSdkYwZmtsYnVxRF9pVUJKRnl5MmpxN3BpdllJcDF5SmpPOE5TQlA4TWVmOGJ1bS1sbzdUTG9xWXpwX2dN0gFfQVVfeXFMUHhDYUlwYVJPWVpvVHdSTWNPMGlnSTh1Ri1WeFJ2RjBma2xidXFEX2lVQkpGeXkyanE3cGl2WUlwMXlKak84TlNCUDhNZWY4YnVtLWxvN1RMb3FZenBfZ00?oc=5)
-
----
-
-### [[싱귤래리티헙] 세포가 신체가 종양과 싸우도록 훈련시키는 데 성공했다. 소규모 임상 시험에서 수십 년 된 방법을 이용해 암세포를 재발 방지용 "백신"으로 변환하는 기술을 시험하고 있다.](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5DaGRRVW55QnhKclp0ZU5odmVxTTBxWnRvaTJ2LXptZ0ZPdTlkSFBnZ3NWdTZvM1VBRFE5Rnd2UDg?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5DaGRRVW55QnhKclp0ZU5odmVxTTBxWnRvaTJ2LXptZ0ZPdTlkSFBnZ3NWdTZvM1VBRFE5Rnd2UDg?oc=5)
-
----
-
-### [[송금희의 알수록 더 맛있는 반찬이야기] 명란 달걀찜, 부드러운 달걀에 바다의 감칠맛을 담다](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmWFZ0YmtKNFBHNWtUUjljMU5abjlKSDZJc2NnX2piRHpWT1VCcUQ3SDk4SlkxQ3QzbGZGOWZNSzU5Y2JJSDd5QVJpYWlic2lTZW1tLUZsVXIxMktIOHZoZzU2SzFxZkF4bkx6VldB?oc=5)
-
-2026-12-27 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘HER2 양성 유방암 (HER2 positive breast carcinoma)’ (L4)</span>
-
-출처: [전국매일신문](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmWFZ0YmtKNFBHNWtUUjljMU5abjlKSDZJc2NnX2piRHpWT1VCcUQ3SDk4SlkxQ3QzbGZGOWZNSzU5Y2JJSDd5QVJpYWlic2lTZW1tLUZsVXIxMktIOHZoZzU2SzFxZkF4bkx6VldB?oc=5)
 
 ---
 
