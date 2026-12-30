@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etizolam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/etizolam/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Etizolam 관련 뉴스
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [박병운칼럼 치매·우울증, 증상 나타나기 전에 잡는다: AI와 뇌 기반 인지 건강 조기 예측의 핵심 원리](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JTEJkdWw5VFk1dVh3d0hwN3lVWDJLNUtNd3VSWHhFU250dW1LamRta0RYWk96bVliWEdoVG9lWnFBRHRnaUxUcE9iRkJLMTB0ZWlV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JTEJkdWw5VFk1dVh3d0hwN3lVWDJLNUtNd3VSWHhFU250dW1LamRta0RYWk96bVliWEdoVG9lWnFBRHRnaUxUcE9iRkJLMTB0ZWlV?oc=5)
+
+---
 
 ### [[어제보다 행복하기] 규칙적인 운동](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
 
@@ -152,6 +162,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [조선일보](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSXVBWGdtLW9XZlUyUmk0SFFKaHcxMEpsOHM3X1g3dG82ZTltTVFrRTFuNXRxd3FUelh3Nl9BOExNcW1VdTZDcmpyNFZkcExUY0FoZC1ueXhuWDdFTXNYSWdrUXVBbXZXdC1ndi1kNDVZbmRkM0wtX2MyNThMWUlQYy0tMkRyR1dPQmFr?oc=5) · [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LRU9UaWVKdkEzUHRHN1BCZUJkdk5HbEVkQWFHZ3I2bGxXOTlRTWJsbGRRWnI0SlZLUE54ZlBuTHZGR3YxaVgxR0lxMHBzOE1ISXdB?oc=5) · [Chosunbiz](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUG5WcXUwcmN2S0gyWnFCUHBDOFdxNkIwdEhvNXVwS0kzTFFoWUVOY0VuRlZJWmJ1Vlk0R1c5QWlUWjZkbHoxZkxnZzBpMTN6a1pmNWp3RWlfMk52TDVDS3c3T3F1QmQ4Z3dPRlNDMkV1LVJrcFZKXzJVb2t0Z1BWTEY2RHVMVW1pR0VKdHdhRi0yZnFrY1lvbWhOa1dFU2fSAZ8BQVVfeXFMUFBuVnF1MHJjdktIMlpxQlBwQzhXcTZCMHRIbzV1cEtJM0xRaFlFTmNFbkZWSVpidVZZNEdXOUFpVFo2ZGx6MWZMZ2cwaTEzemtaZjVqd0VpXzJOdkw1Q0t3N09xdUJkOGd3T0ZTQzJFdS1Sa3BWSl8yVW9rdGdQVkxGNkR1TFVtaUdFSnR3YUYtMmZxa2NZb21oTmtXRVNn?oc=5)
+
+---
+
+### [한국보건산업진흥원 2026년 창업도약패키지 선정기업 서카디안 리듬 기반 우울증·수면 질환 처방형 디지털치료기기 개발하는 기업 휴서카디안](https://news.google.com/rss/articles/CBMia0FVX3lxTFBRR01HQWVhQ0NaaUdMUWFYd19qWGg0XzZoOG9EMy1Td2xPeE1rcVVhak9GZEREUURvUGVXc3libWJfNFFSenNkM3Q4UHU5aFlPRS1GdGhnRmRSc2ZFTGJ0UEZzeHpuUzB5MkI0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [한경매거진](https://news.google.com/rss/articles/CBMia0FVX3lxTFBRR01HQWVhQ0NaaUdMUWFYd19qWGg0XzZoOG9EMy1Td2xPeE1rcVVhak9GZEREUURvUGVXc3libWJfNFFSenNkM3Q4UHU5aFlPRS1GdGhnRmRSc2ZFTGJ0UEZzeHpuUzB5MkI0?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [MHN스포츠](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VY3hfNERhTkt1WG81dUlpLTNteVdpUlJYSTlvekY4bFU2OWcwS0pneWpoWG5POG1IQUVXY01fRGxTTUdfSUhhRkZtamVPaFlYeXZNYnVua3ZlZUZhRmRkNngtYw?oc=5)
-
----
-
-### [권민아, 장기간 우울증 약 복용 고백](https://news.google.com/rss/articles/CBMickFVX3lxTE9YLURKX1ZNeGpNMHVWZURLNjdWVHFnUlZScDRqbTJvTWNZcGhXZGNxakJ0azMySUhxWllaT1BlZlNHZjVnMUZILXB3Y18xN2tQMVRWT18walVsVTJPRkIyLVYxWWNhVDJnU3NLVzlROWx0UQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [톱스타뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9YLURKX1ZNeGpNMHVWZURLNjdWVHFnUlZScDRqbTJvTWNZcGhXZGNxakJ0azMySUhxWllaT1BlZlNHZjVnMUZILXB3Y18xN2tQMVRWT18walVsVTJPRkIyLVYxWWNhVDJnU3NLVzlROWx0UQ?oc=5)
-
----
-
-### ["우울증 완치 판정 받았다"…7호선 안내방송에 '울컥' - SBS 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE50TWZUbDRHSndUaGFEcHdfdm8wR09tT3ZnLWhSMVJLOUtoZGZYdUFYdVh0MXVDNlYtc0wtUVMyLTgzQUttYkgwZFR2cmRHVlpIdnE0TDQzTHZoTFpxRXNfSGhsR241SjI5cnfSAWZBVV95cUxQNmo2VmpGZXJxTW9rX1F2TkdlaXNzb3VQdy05Y0J6N0RVTkpvNUkzbjVMVndqVUVyRzFYSHRacHlzY3MtWFVhN0NMUzBFa2NHVTVMT09GQkJ3aUZiVEppczkyRjRwY2c?oc=5)
-
-2026-12-20 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [SBS 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE50TWZUbDRHSndUaGFEcHdfdm8wR09tT3ZnLWhSMVJLOUtoZGZYdUFYdVh0MXVDNlYtc0wtUVMyLTgzQUttYkgwZFR2cmRHVlpIdnE0TDQzTHZoTFpxRXNfSGhsR241SjI5cnfSAWZBVV95cUxQNmo2VmpGZXJxTW9rX1F2TkdlaXNzb3VQdy05Y0J6N0RVTkpvNUkzbjVMVndqVUVyRzFYSHRacHlzY3MtWFVhN0NMUzBFa2NHVTVMT09GQkJ3aUZiVEppczkyRjRwY2c?oc=5)
 
 ---
 

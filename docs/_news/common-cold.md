@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 13개."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -40,11 +40,27 @@ last_modified_at: 2026-12-29
 
 ## 관련 뉴스 (50건)
 
+### [[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 필요](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1S0JjMU9kZGN1YzZuamlyWkNpaXB6YmxLem90VDI0UUpvdTBUYkVUVkhOdFVLRXlERGMxS0NwRlhwUGlKTHhUYnh6cmVfTlYxbE9nUXlJeWtESGI4cHVjMHJOV1MyaE4t?oc=5)
+
+2026-12-30
+
+출처: [공감신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1S0JjMU9kZGN1YzZuamlyWkNpaXB6YmxLem90VDI0UUpvdTBUYkVUVkhOdFVLRXlERGMxS0NwRlhwUGlKTHhUYnh6cmVfTlYxbE9nUXlJeWtESGI4cHVjMHJOV1MyaE4t?oc=5)
+
+---
+
 ### [손 부위 피부 장벽기능 이용기술 감기 발생 ↓](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUtJV2p6TmhYcXlWdm04RUZGLUFtbFduSWNYM3lZcEYxNFluLVVaN3d2SExmTmFwTHRtTXN5dlJoMklDRDFGSkNzQ2dMQVhQUnlEQ0VWZkRjZXlUYUhyaV9HRHE5VlNpaFUyUTFJUHVUa0s0NlVDTVF0N3J5OXZqdmpBcUNwZm1hVjN6LUxyTQ?oc=5)
 
 2026-12-28
 
 출처: [약업신문](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUtJV2p6TmhYcXlWdm04RUZGLUFtbFduSWNYM3lZcEYxNFluLVVaN3d2SExmTmFwTHRtTXN5dlJoMklDRDFGSkNzQ2dMQVhQUnlEQ0VWZkRjZXlUYUhyaV9HRHE5VlNpaFUyUTFJUHVUa0s0NlVDTVF0N3J5OXZqdmpBcUNwZm1hVjN6LUxyTQ?oc=5)
+
+---
+
+### [약국서 산 감기약 먹고 눈이 욱신… ‘이 증상’ 놓치면 녹내장 응급상황](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZeXRuemFQZWxraWFTRFlsNW1hSEg3LWwzdmYtTEZ3cTRlMG5pUmJrYmllS215SFROT1Y0bXRrdDhWbzVHaThwZ3haTHp2LVppcnMxU1BlZ2RiUnplM013MlREem5NQXpma3hBdQ?oc=5)
+
+2026-12-28
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZeXRuemFQZWxraWFTRFlsNW1hSEg3LWwzdmYtTEZ3cTRlMG5pUmJrYmllS215SFROT1Y0bXRrdDhWbzVHaThwZ3haTHp2LVppcnMxU1BlZ2RiUnplM013MlREem5NQXpma3hBdQ?oc=5)
 
 ---
 
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-29
 2026-12-10
 
 출처: [뉴스와](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNXdVb05fNEU0aW1lbXZ0Rnh4LVF2WU5EUURSc2wzZ1Y1dmFULUg2UFlfeDZfWEhrOUswRmx5UnJqaGdCcnBzWU11bm5HcnZReUg4dUVKVGNGN2Q0ZzRiaG4zdll4WW1fTndreEJQRjdQM09MM3Z0SA?oc=5)
-
----
-
-### [해열제에도 고열이 지속되면 독감일까요?](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVl9GdWJSWllzQVhNTnpQRUp2N0d2Tmg0bXhIMm1WRlNORXFHT1NrRU5LdHZGTU54dk9YcHZ0cTdVRy1LQ2k2cU1qLUl3d0tIVzZ4cDBRQV8zd2t2M1Z4ZVZtREQ3b0RqSGlQaFYtMXp4cjdnY05J?oc=5)
-
-2026-12-06
-
-출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVl9GdWJSWllzQVhNTnpQRUp2N0d2Tmg0bXhIMm1WRlNORXFHT1NrRU5LdHZGTU54dk9YcHZ0cTdVRy1LQ2k2cU1qLUl3d0tIVzZ4cDBRQV8zd2t2M1Z4ZVZtREQ3b0RqSGlQaFYtMXp4cjdnY05J?oc=5)
-
----
-
-### [노인의 계절성 독감 합병증 위험](https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5)
-
-2026-12-06
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5SaTZ4S0hqbTcwd2k0LUxkbS13RGtOeG5hM19FMkZMbEZZQ1l1S2w0NmhteEVEYkFCT0RuVzh3Q2JLZmNCUVE5QkhJeGlaUkhvM0Y4bjB1TlNab3VSRGZEdndwQThubXMzeU5LeXdlbjI2Z1lWQVVzTw?oc=5)
 
 ---
 

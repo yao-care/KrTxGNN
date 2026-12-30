@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "정신병 (psychotic disorder) 관련 뉴스"
+title: "정신증 (psychotic disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "정신병 (psychotic disorder) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 5개."
+description: "정신증 (psychotic disorder) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 5개."
 permalink: /news/psychotic-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
-# 정신병 (psychotic disorder) 관련 뉴스
+# 정신증 (psychotic disorder) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="정신병 (psychotic disorder) 관련 뉴스는 무엇인가요?">
-<strong>정신병 (psychotic disorder)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 5개입니다.
+<p class="key-answer" data-question="정신증 (psychotic disorder) 관련 뉴스는 무엇인가요?">
+<strong>정신증 (psychotic disorder)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘정신병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘정신증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [대마 사용 관련 정신증, 일반 조현병과 다른 증상 양상 보여](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOWJMeF8xako3THhqb295a3ZFNHdIQjBpN1MwZXk4a1ZoXzBpZmRFX09tbU94YWZiSk1KOXI5ak90dG9IeTY4VnIzNkZ2REhDNk9DMWd6UkpOaG5ocXllblVNaTQ5TWNLSXRzcQ?oc=5)
+
+2026-12-29
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOWJMeF8xako3THhqb295a3ZFNHdIQjBpN1MwZXk4a1ZoXzBpZmRFX09tbU94YWZiSk1KOXI5ak90dG9IeTY4VnIzNkZ2REhDNk9DMWd6UkpOaG5ocXllblVNaTQ5TWNLSXRzcQ?oc=5)
+
+---
 
 ### [[유머] 종합 정신병 치료제](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wWGlRSEh4NVpQVTNzVXBYcHRRR1ZQeVVTV2VEU2tHTHdHeXVJX24yc2dMRk82YUZBYXBOXzVOY1RKRFV6TTVmaDhfZ3NRcG9ZSkhmNFZwSDg0SlBaQU04?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Moxifloxacin 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Moxifloxacin 관련 뉴스
@@ -42,6 +42,36 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (50건)
+
+### ["혈액암에 뇌졸중까지 겹치면"…사망 위험 2배](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VTW1SRzhPdy1Ob2ZwbjJxcXk4aUZWNHIybTdkRTNSaXBhdy1feVZHa3BzX3E3SXpOWTkyUXhyQjlCVVRMUHpVNkZscnVwdUFjcEhBNVctVUkxNEdJWVl1VtIBeEFVX3lxTE1vVmpBclZMMGlBc0VhLVJMVkZGcE5GVjhSZlkyY2VHa1NGZWZqUEFqSS1ya3hTZ000dXFDUHU2ZFFBc1h6cE1kS3liVVdPVG9LQ3dQM1ZPVkVPb3ZRcDFzby1mMi1TaUlSY3JMVXZ4azB4WkN5TVVHaw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VTW1SRzhPdy1Ob2ZwbjJxcXk4aUZWNHIybTdkRTNSaXBhdy1feVZHa3BzX3E3SXpOWTkyUXhyQjlCVVRMUHpVNkZscnVwdUFjcEhBNVctVUkxNEdJWVl1VtIBeEFVX3lxTE1vVmpBclZMMGlBc0VhLVJMVkZGcE5GVjhSZlkyY2VHa1NGZWZqUEFqSS1ya3hTZ000dXFDUHU2ZFFBc1h6cE1kS3liVVdPVG9LQ3dQM1ZPVkVPb3ZRcDFzby1mMi1TaUlSY3JMVXZ4azB4WkN5TVVHaw?oc=5)
+
+---
+
+### [‘가장 흔한 혈액암’ 진단 후 뇌졸중 덮치면⋯사망 위험 2.3배](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BS2hWVldTcEh6MkViVTh5V2Flbk5HT2VhUDNmUlE3RENWMXlnQWlIemNVaGFyaGc4Y04yQ1UtS3hRUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BS2hWVldTcEh6MkViVTh5V2Flbk5HT2VhUDNmUlE3RENWMXlnQWlIemNVaGFyaGc4Y04yQ1UtS3hRUQ?oc=5)
+
+---
+
+### [림프종 진단 후 뇌졸중 발생하면 암 사망 위험 2.28배](https://news.google.com/rss/articles/CBMia0FVX3lxTE5idXBwdmZzVG03RWlnUVFMX21kY25OcGNCakQ0eUlYZnQ5cmQ0MTg1VVB1dUVCRW1RaEcxQVlOWGd2Zy1XM3QzSy1iOFhta3BLWlFZWVJ4dzJjMC1vNDJ1SDdEckNEZEo1QjB3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [재활뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE5idXBwdmZzVG03RWlnUVFMX21kY25OcGNCakQ0eUlYZnQ5cmQ0MTg1VVB1dUVCRW1RaEcxQVlOWGd2Zy1XM3QzSy1iOFhta3BLWlFZWVJ4dzJjMC1vNDJ1SDdEckNEZEo1QjB3?oc=5)
+
+---
 
 ### [셀트리온 혈액암 치료제 '트룩시마' 일본 허가…항암제 제품군 확대](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82d21WUkZ4cVRFNDJDNUpNR292RkQyX1lZb0VBeDZlZWF0WDQwQjVjMUNmWG5lTXAyQTUyd2JIdl9Wd2hVM3FOTmxjeUdNUVpzcEx6QmFn?oc=5)
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
 
 출처: [TV리포트](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxZ2RtOFp6VVBIY2tGOGFaSGJGZVlHZVJSSzVicTJtbWJwV1otSmFxSFBqWFNmc0pfRUtTZDNmbm91VDJwR1lGM3RaMW81QkNRZ0Z6OWR4YzRSbUJydUHSAWNBVV95cUxPRWFDSHNBWHYxcl9rcTUzOWI2cHA0emhTZ2hiM09RZ05HZUtxWk1JUWhKUFByTjlrbXFobWNiTk4wdHJ6Uk5WaXE4RXNPRGFzeml0dU9ObFJKV3BBbTFEOHpvLWM?oc=5)
-
----
-
-### [진성, 혈액암 투병 중 아내까지 추락 사고…"머리 6바늘 꿰매, 둘이 붙잡고 울었다" (전현무계획4)](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIcWdOTVNzUG5xLW5vaG4zRzRqckg3VEx0anY0eGRkVmhoU010X05ocnRDR3c5akNNQ2Y5N3lTVk1FTTNYMEQ1emtNV244amJYS3pkNXVR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">혈액암</span>
-
-<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
-
-출처: [www.xportsnews.com](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIcWdOTVNzUG5xLW5vaG4zRzRqckg3VEx0anY0eGRkVmhoU010X05ocnRDR3c5akNNQ2Y5N3lTVk1FTTNYMEQ1emtNV244amJYS3pkNXVR?oc=5)
-
----
-
-### [[TVis] 진성, 혈액암 투병 당시 아내 산에서 굴러떨어져… “많이 울었다” (전현무계획4)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Zld0MHFpV29PZFphSnhjdVZjRF9ESDNfSTJEOXhSR2ZQbTZ2cU1WeG1GTDhHNklHd2ZuM3pWREJmMG1VckQtRE8way1INGZqcFdrZmJHUHJIT0E?oc=5)
-
-2026-12-04 <span class="news-indication-tag">혈액암</span>
-
-<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
-
-출처: [일간스포츠](https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Zld0MHFpV29PZFphSnhjdVZjRF9ESDNfSTJEOXhSR2ZQbTZ2cU1WeG1GTDhHNklHd2ZuM3pWREJmMG1VckQtRE8way1INGZqcFdrZmJHUHJIT0E?oc=5)
-
----
-
-### [대한혈액학회, 급여 평가 개편 촉구 “고형암 잣대로는 혈액암 신약 제때 못 쓴다”](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWjF1ZmFONGpud1doeGJQOUoyYzBxaVhKU3N3eDFNRmF1R0FPZno1MkhSd0ItNjIteWVwVWxFcDQ1MDlkUHgxQVRrUzRBOXpKVHhGNi1GOWcxbUtMbW5Fc3dXdEFqd3pfZVBDTjAwejU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
-
-<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
-
-출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWjF1ZmFONGpud1doeGJQOUoyYzBxaVhKU3N3eDFNRmF1R0FPZno1MkhSd0ItNjIteWVwVWxFcDQ1MDlkUHgxQVRrUzRBOXpKVHhGNi1GOWcxbUtMbW5Fc3dXdEFqd3pfZVBDTjAwejU?oc=5)
 
 ---
 

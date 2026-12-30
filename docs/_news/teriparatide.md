@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Teriparatide 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Teriparatide 관련 뉴스
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-29
 <li>비증후군성 식도 기형 (non-syndromic esophageal malformation)</li>
 <li>십이지장 폐색 (duodenal obstruction)</li>
 <li>십이지장위 역류 (duodenogastric reflux)</li>
-<li class="indication-matched">esophageal disease<span class="indication-tag">📰 식도질환</span></li>
+<li>esophageal disease</li>
 <li>Worth syndrome</li>
 <li>autosomal dominant neovascular inflammatory vitreoretinopathy</li>
 <li>succinyl-CoA:3-ketoacid CoA transferase deficiency</li>
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (14건)
+
+### ["골다공증 위험 가른 요소는?"... 초경 늦고 폐경 빠른 여성, 골다공증 위험 더 높았다](https://news.google.com/rss/articles/CBMiakFVX3lxTE8zdkxvUlJQWGRHZVFmOEJGcWh2RmlfY3lxbXdnTmJabjNvRnIxd3V3VGE2Z3prS1RJc1VRQjVkX0Q5QWpTMnRQNV9IbTlvRF9hQTZEOFhnSktGSGE4RHEtd0J2X2s0UllTZWc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE8zdkxvUlJQWGRHZVFmOEJGcWh2RmlfY3lxbXdnTmJabjNvRnIxd3V3VGE2Z3prS1RJc1VRQjVkX0Q5QWpTMnRQNV9IbTlvRF9hQTZEOFhnSktGSGE4RHEtd0J2X2s0UllTZWc?oc=5)
+
+---
 
 ### [골다공증 위험 갈린 ‘가임 기간’…40년 이상이면 18% 낮아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lb1pBWEtZUi13bHpXcld2TGhQLWZEWHhtdHUwV2FDWmViQll6UVl5c085WUpxa3dSUGYzRk9QRmVpaWtyMGNyaWtjck9sSWc?oc=5)
 
@@ -170,16 +180,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “골밀도” → 기존 적응증</span>
 
 출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTFA5bE9FNFBEWENmUl85M005QVRualVWMGd5bFV2dlVzeGMzcUprZTNxaU9VX2lReUtoa1BpSjhGdmpYWGcwVkxwa0RaWE9ocXdqSzU5b1NfSE9nNWRLby1oWEtORzFob0NqV1RSdV9nZUEwRjl4dWdyVg?oc=5)
-
----
-
-### [온코닉 ‘자큐보’, 中 품목허가 승인…6조원 위식도질환 시장 진출 초읽기](https://news.google.com/rss/articles/CBMibEFVX3lxTFBIMEtCaEdhNjZOVmhCQVpjSDVCM1BrZFRiMDZMb2tMMVB5OUVyU3QwLVBSYkVibklCRWpaZ1dZbmtMeVR6MXhoWFB1bUc2M1h1ZHM2MmQ3OG5icFFEVkkzYVhJZWRkRVE5UHhld9IBcEFVX3lxTE5LS2dPREgtZlA4dUxIWEVaQWRHdm4zcmNOSzI3NENhS2czTWhzUWFJT1FEVGJKQmc2dDgtOV9QUDJhNEZkS19pYk5Xby05d3p2bkt0eUxFMFpwWHByUHJvR0tDc29WNy1MZmZkbmsxZkc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">식도질환</span>
-
-<span class="news-basis">연결 근거: “식도질환” → 예측 적응증 ‘esophageal disease’ (L5)</span>
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTFBIMEtCaEdhNjZOVmhCQVpjSDVCM1BrZFRiMDZMb2tMMVB5OUVyU3QwLVBSYkVibklCRWpaZ1dZbmtMeVR6MXhoWFB1bUc2M1h1ZHM2MmQ3OG5icFFEVkkzYVhJZWRkRVE5UHhld9IBcEFVX3lxTE5LS2dPREgtZlA4dUxIWEVaQWRHdm4zcmNOSzI3NENhS2czTWhzUWFJT1FEVGJKQmc2dDgtOV9QUDJhNEZkS19pYk5Xby05d3p2bkt0eUxFMFpwWHByUHJvR0tDc29WNy1MZmZkbmsxZkc?oc=5)
 
 ---
 

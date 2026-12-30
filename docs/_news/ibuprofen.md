@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ibuprofen 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ibuprofen 관련 뉴스
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 필요](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1S0JjMU9kZGN1YzZuamlyWkNpaXB6YmxLem90VDI0UUpvdTBUYkVUVkhOdFVLRXlERGMxS0NwRlhwUGlKTHhUYnh6cmVfTlYxbE9nUXlJeWtESGI4cHVjMHJOV1MyaE4t?oc=5)
+
+2026-12-30 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [공감신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1S0JjMU9kZGN1YzZuamlyWkNpaXB6YmxLem90VDI0UUpvdTBUYkVUVkhOdFVLRXlERGMxS0NwRlhwUGlKTHhUYnh6cmVfTlYxbE9nUXlJeWtESGI4cHVjMHJOV1MyaE4t?oc=5)
+
+---
 
 ### [연세사랑병원, 중증 퇴행성관절염 비수술 치료 ‘냉각 고주파 열치료술’ 시행](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5)
 
@@ -88,6 +98,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpd9IBckFVX3lxTFBBWUMyV01Va1RzWU9HcGZXSmpWY3hQMENOQThpWWFDVkZ4SG5pVjJ4Q0dVZ1BfSmxJX3dlOU4zcmdZNThTdFpSc1JGVDBldjYtRW5yM1ZQcFpvN1BmOVNNOHJROEJ3S251NVdJajk4Njdpdw?oc=5)
+
+---
+
+### [약국서 산 감기약 먹고 눈이 욱신… ‘이 증상’ 놓치면 녹내장 응급상황](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZeXRuemFQZWxraWFTRFlsNW1hSEg3LWwzdmYtTEZ3cTRlMG5pUmJrYmllS215SFROT1Y0bXRrdDhWbzVHaThwZ3haTHp2LVppcnMxU1BlZ2RiUnplM013MlREem5NQXpma3hBdQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">녹내장</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZeXRuemFQZWxraWFTRFlsNW1hSEg3LWwzdmYtTEZ3cTRlMG5pUmJrYmllS215SFROT1Y0bXRrdDhWbzVHaThwZ3haTHp2LVppcnMxU1BlZ2RiUnplM013MlREem5NQXpma3hBdQ?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
 
 출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1FxdEFTOXpxc3RtOHcxLUpQZmxlOEpBR2prdUJSd2YyeU93Y1FIMjdnZG8yTDgzTnVsVGYtdWlzWGVUakVFaXJwNGxxdV9HVUhKLW5MZ0NzUlBLczlqZjNxdnJ6MzlCOVF2eG5tbDg5NUE5SUt0V0xNZUR5UzdJRw?oc=5)
-
----
-
-### [[공식] 리센느 원이, 건강 이상으로 스케줄 불참 "감기·발열 증세"](https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUHItOUFaSXg2N3QyVVJ1MFg2T2NqVlVKVzJDRTczN096Njg3WHBEZjRfV1RXMVVkenlDMm9UMmxkYmE3V1FIVVRVbWsxY25pT0FvejNvWktDWWRaaVA0ZWdIRGcycFBrVVhSczlvQjlfZ0U?oc=5)
-
-2026-12-19 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUHItOUFaSXg2N3QyVVJ1MFg2T2NqVlVKVzJDRTczN096Njg3WHBEZjRfV1RXMVVkenlDMm9UMmxkYmE3V1FIVVRVbWsxY25pT0FvejNvWktDWWRaaVA0ZWdIRGcycFBrVVhSczlvQjlfZ0U?oc=5)
-
----
-
-### [리센느 원이, 활동 무리했나…"감기·발열 증세, 팬사인회 불참"](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVGpDeFBXUFR2YnJySGdoRGlZYUxwQXZfSXIwY19zWmo0QnlfYmJycUhEdWd6UTVjc25wNTZvS0Q4eUZmRkRNY2R2YjlpUFAta0Fsa2xLOWV0R05ub1RXUHpR?oc=5)
-
-2026-12-19 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [스포츠월드](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVGpDeFBXUFR2YnJySGdoRGlZYUxwQXZfSXIwY19zWmo0QnlfYmJycUhEdWd6UTVjc25wNTZvS0Q4eUZmRkRNY2R2YjlpUFAta0Fsa2xLOWV0R05ub1RXUHpR?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "골다공증 (osteoporosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 2개."
+description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 2개."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 골다공증 (osteoporosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="골다공증 (osteoporosis) 관련 뉴스는 무엇인가요?">
-<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 2개입니다.
+<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (14건)
+
+### ["골다공증 위험 가른 요소는?"... 초경 늦고 폐경 빠른 여성, 골다공증 위험 더 높았다](https://news.google.com/rss/articles/CBMiakFVX3lxTE8zdkxvUlJQWGRHZVFmOEJGcWh2RmlfY3lxbXdnTmJabjNvRnIxd3V3VGE2Z3prS1RJc1VRQjVkX0Q5QWpTMnRQNV9IbTlvRF9hQTZEOFhnSktGSGE4RHEtd0J2X2s0UllTZWc?oc=5)
+
+2026-12-29
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE8zdkxvUlJQWGRHZVFmOEJGcWh2RmlfY3lxbXdnTmJabjNvRnIxd3V3VGE2Z3prS1RJc1VRQjVkX0Q5QWpTMnRQNV9IbTlvRF9hQTZEOFhnSktGSGE4RHEtd0J2X2s0UllTZWc?oc=5)
+
+---
 
 ### [골다공증 위험 갈린 ‘가임 기간’…40년 이상이면 18% 낮아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lb1pBWEtZUi13bHpXcld2TGhQLWZEWHhtdHUwV2FDWmViQll6UVl5c085WUpxa3dSUGYzRk9QRmVpaWtyMGNyaWtjck9sSWc?oc=5)
 

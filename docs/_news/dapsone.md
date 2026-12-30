@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dapsone 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Dapsone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Dapsone 관련 뉴스는 무엇인가요?">
-<strong>Dapsone</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Dapsone</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/dapsone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (22건)
 
 ### [[닥터 김덕규의 건강과 재생의학] 구강 염증과 아토피 피부염, 면역이라는 하나의 연결고리](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [청년일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
+
+---
+
+### [나병촌 - 추억이 오래도록 남는 곳.](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sZElneUdka2dncHhPMVJJRkNDWUpyQnV1dk9sei1BVjExUU9aemlRbXAxYk11UHowU2QxNEFWaVp3czR1N2dOSmlpRkhaUUVxUmFnRS1RMjRvQ3JBUi1MWTdDWXNmR2Z3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">나병</span>
+
+<span class="news-basis">연결 근거: “나병” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sZElneUdka2dncHhPMVJJRkNDWUpyQnV1dk9sei1BVjExUU9aemlRbXAxYk11UHowU2QxNEFWaVp3czR1N2dOSmlpRkhaUUVxUmFnRS1RMjRvQ3JBUi1MWTdDWXNmR2Z3?oc=5)
 
 ---
 
@@ -242,86 +252,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tYzlGNnE2al9kWmdVYkU5VHI4R2Vlc3ZJV0RxTnV5b2dxUk90MzY1TjZqLTdkOHZLUm1Dd09BdFRRdXJwMnBYUi1NMEo1bnBMMkxlMkV6OHFESHFXajhwWlZTQzhINTRkRVItWU43REE?oc=5)
-
----
-
-### [한센병 조기 발견 총력…10억 들여 이동검진차 교체](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Eckt4Z0IyRm8zQ0dMNWlaNHBFemlCWU11LTNXS0d6Z05reDgzYWJvSTNVSjRfMjVYVDNjZGpDZE8?oc=5)
-
-2026-11-30 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 기존 적응증</span>
-
-출처: [식약일보](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Eckt4Z0IyRm8zQ0dMNWlaNHBFemlCWU11LTNXS0d6Z05reDgzYWJvSTNVSjRfMjVYVDNjZGpDZE8?oc=5)
-
----
-
-### [올해 한센병 신환자 6명 발생…질병청, '이동진료검진차량' 출범](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wdHZFWWFlWU1Ld09HS0RjakdNMWR4Rm5oSjVVUmhFVC1BTlBTblZfRU00UTNWWHV6dm9ia045SjVleGlmNkU2SG1PblNzNHJrSm1HWk9VV1J1bDdX?oc=5)
-
-2026-11-30 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 기존 적응증</span>
-
-출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wdHZFWWFlWU1Ld09HS0RjakdNMWR4Rm5oSjVVUmhFVC1BTlBTblZfRU00UTNWWHV6dm9ia045SjVleGlmNkU2SG1PblNzNHJrSm1HWk9VV1J1bDdX?oc=5)
-
----
-
-### [한센병 이동검진차량 도입⋯당일 진단ㆍ암 검사까지](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ha0FlYnhWb212OUV2Ui16S2tEM2w1TzU3Wl9HTHpmV3prME45RzFzUEpqT0pzd3poUUo3SlE0dFZvODhKdFdPdWF0SFFrYVNOLUJEYQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 기존 적응증</span>
-
-출처: [이투데이](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ha0FlYnhWb212OUV2Ui16S2tEM2w1TzU3Wl9HTHpmV3prME45RzFzUEpqT0pzd3poUUo3SlE0dFZvODhKdFdPdWF0SFFrYVNOLUJEYQ?oc=5)
-
----
-
-### [질병청, 한센병 찾아가는 의료서비스 강화](https://news.google.com/rss/articles/CBMickFVX3lxTE52Nl9WVU1ZbFZkbnRGTXBKQmJXWld3ZVF6QjNkZkNIRTRfbnBSQ09ZU25wNnptSzNJemNTSWctWHhLZEVLVy1ua3VqaEpyRXdFUWs5cFlyelBFNFZxNmVQNm8xOW50a3BoVHpCeGhZdndtUdIBdkFVX3lxTFB1MFFVQkswWFRMQ1NEWEJ1ZlVGdGJiTnUwcGFuV2ZkZG1qMzBwc2xvcTJXamlBTjhHdnRwbjYxNnN5bWZwOXBNdEJqeWNVYjJDY01Ib3F6dk1GYVZHZTdZRXhVeWktdVF3TkkwTUpjZVdFdEVXOWc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 기존 적응증</span>
-
-출처: [메디팜뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE52Nl9WVU1ZbFZkbnRGTXBKQmJXWld3ZVF6QjNkZkNIRTRfbnBSQ09ZU25wNnptSzNJemNTSWctWHhLZEVLVy1ua3VqaEpyRXdFUWs5cFlyelBFNFZxNmVQNm8xOW50a3BoVHpCeGhZdndtUdIBdkFVX3lxTFB1MFFVQkswWFRMQ1NEWEJ1ZlVGdGJiTnUwcGFuV2ZkZG1qMzBwc2xvcTJXamlBTjhHdnRwbjYxNnN5bWZwOXBNdEJqeWNVYjJDY01Ib3F6dk1GYVZHZTdZRXhVeWktdVF3TkkwTUpjZVdFdEVXOWc?oc=5)
-
----
-
-### [한센병 신규 환자 6명, 8년 만에 최다…5명은 외국인](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DZ1FOWjNYNXlObHR3UDJkZ2NsTEprQVJQMkg5aUJXbHpsS0t3NWE4cGIwNnJDVExiRGViQkxveUJGbFM2NmdmemhKTTFOQXMtQnNKSDAyQTJEVi1Y?oc=5)
-
-2026-11-30 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 기존 적응증</span>
-
-출처: [뉴스1](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DZ1FOWjNYNXlObHR3UDJkZ2NsTEprQVJQMkg5aUJXbHpsS0t3NWE4cGIwNnJDVExiRGViQkxveUJGbFM2NmdmemhKTTFOQXMtQnNKSDAyQTJEVi1Y?oc=5)
-
----
-
-### [올해 한센병 신규 환자 10년 만에 최대…6명 중 5명 외국인 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40NDlsMXdYVmFLM0hsNDYyRWFyazNHUllWVVVTcTJIdkZSa25nWjVRbEdGNmdCZXdZWkt5U1plU0MyUnVFU1BEOXpnREpQVTZMSlHSAVNBVV95cUxPUWZyR3B4RUdCLUVNRV9SWFdDRnN5MElvcUhEMTh4RHZxX19CTkI5UUFVREg5ZlpRLVUzQzZZNGFoZkdyZjVwNll6bU1Ia1VFMTM3cw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40NDlsMXdYVmFLM0hsNDYyRWFyazNHUllWVVVTcTJIdkZSa25nWjVRbEdGNmdCZXdZWkt5U1plU0MyUnVFU1BEOXpnREpQVTZMSlHSAVNBVV95cUxPUWZyR3B4RUdCLUVNRV9SWFdDRnN5MElvcUhEMTh4RHZxX19CTkI5UUFVREg5ZlpRLVUzQzZZNGFoZkdyZjVwNll6bU1Ia1VFMTM3cw?oc=5)
-
----
-
-### [올해 한센병 신규 환자 6명…8년만에 최다](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZU90M1pEdkV0ZVEzbmY2TzljSXEzU1NTQXZsNWdYeVlMN2wySlZDc3FoSWJOaE9iTnZQcWZ6clFqY2t3NkU2UVg2cy1pSjVPeVozNzZORnBlVk3SAWBBVV95cUxNWUk2SEhlTGpxcUlyaFg1SkZZXzQxOG1fNW9zREJLUDRnZmFlRHpReld3aURLWnJQVTRSbHNPNGpheGhGbVNVTXhlZjVIcG5NMFozRzlnQzIxMDZWV1Jld3M?oc=5)
-
-2026-11-30 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZU90M1pEdkV0ZVEzbmY2TzljSXEzU1NTQXZsNWdYeVlMN2wySlZDc3FoSWJOaE9iTnZQcWZ6clFqY2t3NkU2UVg2cy1pSjVPeVozNzZORnBlVk3SAWBBVV95cUxNWUk2SEhlTGpxcUlyaFg1SkZZXzQxOG1fNW9zREJLUDRnZmFlRHpReld3aURLWnJQVTRSbHNPNGpheGhGbVNVTXhlZjVIcG5NMFozRzlnQzIxMDZWV1Jld3M?oc=5)
-
----
-
-### [올해 한센병 환자 6명 발생…"지속 감시, 조기 발견 중요"](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFTlg4bVQxdVRNOUtBcVBzM3ViMW5hX1BiMHcyVWhlQmtqRGJ4LVZEQVZFU2tpWVlYZWF6LUNpMF9fUzNtUEhQSjZPRTZTdnRVbEJxcXlTNU9JZTNBbkJyWtIBeEFVX3lxTE91SWNkYjNxUHBTbmMxZk5ud0hhOTNVbHBUUVF6V2Mxc0FxcE5pUWtKWFk4cWgtMlNHTTJJZFo5Q1pjVVM1NE4zb1V3bWl3MzduVDcwMGxMSjNwN2dCaTltSmM3dzBKeW54N0R1NEJ2Y3gtbTNFaEZOLQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 기존 적응증</span>
-
-출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFTlg4bVQxdVRNOUtBcVBzM3ViMW5hX1BiMHcyVWhlQmtqRGJ4LVZEQVZFU2tpWVlYZWF6LUNpMF9fUzNtUEhQSjZPRTZTdnRVbEJxcXlTNU9JZTNBbkJyWtIBeEFVX3lxTE91SWNkYjNxUHBTbmMxZk5ud0hhOTNVbHBUUVF6V2Mxc0FxcE5pUWtKWFk4cWgtMlNHTTJJZFo5Q1pjVVM1NE4zb1V3bWl3MzduVDcwMGxMSjNwN2dCaTltSmM3dzBKeW54N0R1NEJ2Y3gtbTNFaEZOLQ?oc=5)
 
 ---
 

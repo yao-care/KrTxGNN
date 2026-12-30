@@ -3,9 +3,9 @@ layout: default
 title: "혈우병 (hemophilia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈우병 (hemophilia) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 5개."
+description: "혈우병 (hemophilia) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 5개."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-30
 ---
 
 # 혈우병 (hemophilia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="혈우병 (hemophilia) 관련 뉴스는 무엇인가요?">
-<strong>혈우병 (hemophilia)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 5개입니다.
+<strong>혈우병 (hemophilia)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (12건)
 
 ### ["출혈없는 일상 원하지만"…혈우병 환자 73% "신약 급여 시급"](https://news.google.com/rss/articles/CBMiXEFVX3lxTE42MTJQTEhFZ3FUa2NyV005TkFWWWNDV0JDX2hycm5jNFZkbG56T3NVWG1TNWhXdG5CUTlqS2VmZEwyaHZmUEZWS0twOFZEbmdLMjd3YjYwNWRjVmM4?oc=5)
 
@@ -133,14 +133,6 @@ last_modified_at: 2026-12-12
 2026-11-30
 
 출처: [농어업경제귀농신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PV29sZldLMmRSdEJPRHNGSmVLYXBZSTF5RFI2M2hOQ054Z1o0SFJKTFpOcUhoREVLM1lMRndjZy1LR0RiYjc5am02VWtHbzNkNndLTkJybFZ3SHNpNlV4MEJDSDA0TUdYVk9B?oc=5)
-
----
-
-### [희귀·난치질환자 136만명 의료비 부담 준다···중증당뇨·혈우병 등 지원](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTjg1Yk1fZndJWEs4bmc2UUtKRDBOS2pTa1JpVkNqZ0NzeDQwV1B6S1p4UmxOckJMeWVCNHVqV1VHUS12aHFwWTgzWC1ZMTVZZ0FZNTlaUUtIQVF6UnVCZW13WEVOLUFLbFE5U0pMSG_SAXRBVV95cUxPdVF2cFhxbXdnOEhqZDFKQTE0YmVTMFNnTW4za2M0WmhiSW9EQ0RMUDRkcmdjLTZ0TVUwWnFhTXJWVnRsUTkxd1l1OEhEcHZ0b3Z3c2R0dzEwX1kwblUzNS1FVVU5VEgwdG9EdExwSWxjLTJMZQ?oc=5)
-
-2026-11-30
-
-출처: [이뉴스투데이](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTjg1Yk1fZndJWEs4bmc2UUtKRDBOS2pTa1JpVkNqZ0NzeDQwV1B6S1p4UmxOckJMeWVCNHVqV1VHUS12aHFwWTgzWC1ZMTVZZ0FZNTlaUUtIQVF6UnVCZW13WEVOLUFLbFE5U0pMSG_SAXRBVV95cUxPdVF2cFhxbXdnOEhqZDFKQTE0YmVTMFNnTW4za2M0WmhiSW9EQ0RMUDRkcmdjLTZ0TVUwWnFhTXJWVnRsUTkxd1l1OEhEcHZ0b3Z3c2R0dzEwX1kwblUzNS1FVVU5VEgwdG9EdExwSWxjLTJMZQ?oc=5)
 
 ---
 

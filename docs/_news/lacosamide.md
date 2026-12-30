@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lacosamide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Lacosamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Lacosamide 관련 뉴스는 무엇인가요?">
-<strong>Lacosamide</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Lacosamide</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,17 +42,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (39건)
-
-### [“또 가슴 뛰고 어지럽다” 방치하다간 만성화… 공황장애·자율신경실조증 ‘구별이 생명’](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
-
-2026-12-29 <span class="news-indication-tag">공황장애</span> <span class="news-indication-tag">강박증</span>
-
-<span class="news-basis">연결 근거: “강박증” → 예측 적응증 ‘강박장애 (obsessive-compulsive disorder)’ (L5)</span>
-
-출처: [스포츠동아](https://news.google.com/rss/articles/CBMickFVX3lxTFA2Tl92QVk4VXdGaXBJa1FrLTNLMTJ0UWJWMEFHUktPRTdSVV9TVTZVb0xHMWVXcE5MbjkzT0p1N3R1a3pBMC1Ua09RT2s0eVFYSHFlYXR4LU0zaTVtdnhHYjhmUUNfUTFvWWRmaGJVM214Zw?oc=5)
-
----
+## 관련 뉴스 (38건)
 
 ### [의정부을지대병원 조수현 교수 편두통으로 한 달에 이틀이라도 일 못 할 정도라면…예방치료 고려 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
 

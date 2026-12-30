@@ -3,9 +3,9 @@ layout: default
 title: "불안장애 (anxiety disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "불안장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 30건, 관련 의약품 5개."
+description: "불안장애 (anxiety disorder) 관련 건강 뉴스. 뉴스 29건, 관련 의약품 5개."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 불안장애 (anxiety disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="불안장애 (anxiety disorder) 관련 뉴스는 무엇인가요?">
-<strong>불안장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 관련 의약품은 5개입니다.
+<strong>불안장애 (anxiety disorder)</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 관련 뉴스 (30건)
+## 관련 뉴스 (29건)
 
 ### [[어제보다 행복하기] 규칙적인 운동](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
 
@@ -270,14 +270,6 @@ last_modified_at: 2026-12-29
 2026-12-08
 
 출처: [OSEN](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GSXNYYVFmZVgxQl9DdThLbnhCakhweF9DcEF4MDQwYWlWNXJRNkE0Z0dqaXdCVjV2SEFsMkYyWU5uTklPaEUwWVpUQlVDbWVqSHZJ?oc=5)
-
----
-
-### [공황장애·미주신경성실신, 불면증 동반 시 원인별 치료 중요](https://news.google.com/rss/articles/CBMibEFVX3lxTFBORmV1UkR1ajAyWVhnSkluZjh3RWhhcTdwWno4MDVpTGEyRWRJc2p1eTdub3lGQTlpWXZmZDYxdmZFcXVTd1VnNHpCX3FFUGtNTE80UjVZX2cxLWNJeUVWZnFDNmpZWGs5T1ZuQg?oc=5)
-
-2026-11-30
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBORmV1UkR1ajAyWVhnSkluZjh3RWhhcTdwWno4MDVpTGEyRWRJc2p1eTdub3lGQTlpWXZmZDYxdmZFcXVTd1VnNHpCX3FFUGtNTE80UjVZX2cxLWNJeUVWZnFDNmpZWGs5T1ZuQg?oc=5)
 
 ---
 

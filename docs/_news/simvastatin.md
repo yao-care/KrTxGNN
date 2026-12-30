@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Simvastatin 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Simvastatin 관련 뉴스
@@ -39,6 +39,26 @@ last_modified_at: 2026-12-29
 
 ## 관련 뉴스 (50건)
 
+### [당뇨병약 2가지 ‘이렇게’ 조합했더니, 심장 건강도 지킨다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWUxqRi1hNlpkdzRYOUZEYkhDVGJLSndaVEtDZkE1dEZSOFlURVhmZ2gtb2t2dTZOcFZBM1RVcVY0d2FQS1VqVFdiN2tTalljUzRkSFNaQ0NPQjV2R1E3YWFzdlpvYXNsLXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWUxqRi1hNlpkdzRYOUZEYkhDVGJLSndaVEtDZkE1dEZSOFlURVhmZ2gtb2t2dTZOcFZBM1RVcVY0d2FQS1VqVFdiN2tTalljUzRkSFNaQ0NPQjV2R1E3YWFzdlpvYXNsLXc?oc=5)
+
+---
+
+### [위험 요인 가진 18~39세, 스타틴 꾸준히 먹으면 5년 심혈관질환 위험 26% 낮아져](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mc1RFWjBQQy0zajlwUXQ4NnRIdmdzLVNVYTN5MVFFVWpiSm9fa3o0NGJLcXdzbExRbXUzREkwVlpOZ0hLc3FrZmpUTHltam9jczRV?oc=5)
+
+2026-12-29 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심장병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mc1RFWjBQQy0zajlwUXQ4NnRIdmdzLVNVYTN5MVFFVWpiSm9fa3o0NGJLcXdzbExRbXUzREkwVlpOZ0hLc3FrZmpUTHltam9jczRV?oc=5)
+
+---
+
 ### [“40세 전인데 벌써 고지혈증?”… ‘이 약’ 먹었더니 심장병·뇌졸중 위험 낮아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZmJZUGRmLXBCT1pMSGNQR0tNWGI5eUpCNWpJVTN6T3JKb28teE9nQUk5TGMzQnZhNjVvZmotQXZOeEJXYjRVSmtSTjY4Vkwyay1jVkZONHhYdzJOUFdvWEZIaWJqT0NQaUE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심장병</span>
@@ -46,6 +66,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZmJZUGRmLXBCT1pMSGNQR0tNWGI5eUpCNWpJVTN6T3JKb28teE9nQUk5TGMzQnZhNjVvZmotQXZOeEJXYjRVSmtSTjY4Vkwyay1jVkZONHhYdzJOUFdvWEZIaWJqT0NQaUE?oc=5)
+
+---
+
+### [당화혈색소 5.9%라면 혈당 관리해야...식후 10분 걷기 도움](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBocXhKLTBhaFhVc3g3Y2NYRnVYcUVTbkhWTUo3OW42RFVMNXdROUEydHlOMmtnNEYzeXVyemVYV29yRmxTNTdRVTVkcDUwTm5O?oc=5)
+
+2026-12-29 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [현대건강신문](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBocXhKLTBhaFhVc3g3Y2NYRnVYcUVTbkhWTUo3OW42RFVMNXdROUEydHlOMmtnNEYzeXVyemVYV29yRmxTNTdRVTVkcDUwTm5O?oc=5)
 
 ---
 
@@ -349,6 +379,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [[논문읽기] 같은 당뇨병인데 왜 누구는 신부전으로 진행할까…유전체에서 찾은 해답](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11OGh6Y0NoNE80UFZPaEp6OERxVlB5anFoblN3OWVuT21zR0RkaVdwUkt5endjTUdWa3ZfQmI5TGdJV2tBSEtrSC1Ia0hGRWVlMW0tbkJWSHI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11OGh6Y0NoNE80UFZPaEp6OERxVlB5anFoblN3OWVuT21zR0RkaVdwUkt5endjTUdWa3ZfQmI5TGdJV2tBSEtrSC1Ia0hGRWVlMW0tbkJWSHI?oc=5)
+
+---
+
 ### [설탕, 그 불편한 동거에 대하여…](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUy0yYUw4V2t4MHh1N1ZYbWtxTTFnbFkzQnlKSWNuRmYwQ2xBNjRfVGU3ckRxczI3eFd4d1BTZkdJSDVBR2hxcGltZ0NKak4xR3czQWVsVzdIWmh3cEN2TndiX3BaMEZvTk5jZVhQQQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">불안</span>
@@ -496,46 +536,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUUJFOWMtSVpNZVFJaVFWZEJtNjNTSlpKaWlPMk1ZNWI1ZW5QalNqdDFlQl82OUI2akJzeTRmcERiNHl5YmFzQzJ5MVpST0JBN2ZnWHBSOURSQdIBX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV?oc=5)
-
----
-
-### [당뇨병 합병증으로 콩팥 나빠진 줄 알았더니··· 자세히 들여다보면 달랐다](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV0gFfQVVfeXFMT1g5ZU9OZ3JLZHN6bktPWWlILXBrcDRPNF9PZVJpQ1N2MHp2Ny1JR1Vwa09BRHV2bm9NRlg2STk3dnV0OE9SMnoyYUpIa01JZ2hmcmI5T2dKSlJyaGdNQ1U?oc=5)
-
-2026-12-23 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YOWVPTmdyS2Rzem5LT1lpSC1wa3A0TzRfT2VSaUNTdjB6djctSUdVcGtPQUR1dm5vTUZYNkk5N3Z1dDhPUjJ6MmFKSGtNSWdoZnJiOU9nSkpScmhnTUNV0gFfQVVfeXFMT1g5ZU9OZ3JLZHN6bktPWWlILXBrcDRPNF9PZVJpQ1N2MHp2Ny1JR1Vwa09BRHV2bm9NRlg2STk3dnV0OE9SMnoyYUpIa01JZ2hmcmI5T2dKSlJyaGdNQ1U?oc=5)
-
----
-
-### [서울대병원, 당뇨병콩팥병 환자별 정밀의료 모델 제시](https://news.google.com/rss/articles/CBMiakFVX3lxTE5wR0Y5TlUxLTZHblJvV3k4Vkd4ZkFkQ19RUFkydENWdWV4ZUlyYnBMTWRhM2ZQQktTaDFvcVpRZnp0dkVOOFZLcl9zSlpvYmJlR2RzZ0Z6elpqbW9aY1EzRDZ2OWtmQjdhRWc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5wR0Y5TlUxLTZHblJvV3k4Vkd4ZkFkQ19RUFkydENWdWV4ZUlyYnBMTWRhM2ZQQktTaDFvcVpRZnp0dkVOOFZLcl9zSlpvYmJlR2RzZ0Z6elpqbW9aY1EzRDZ2OWtmQjdhRWc?oc=5)
-
----
-
-### [당뇨병콩팥병, 한 가지 병 아니야...환자별 맞춤 치료 필요](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UTWJ4aDN2RUJGZWxuSjhkLThOTHlKZkNzWmlxOGV3MjNITjhNQW95SWsxV2ZYZzZUTTZCTEF2b2RndV9fN1VMOE5TMGZPckVBVlhj?oc=5)
-
-2026-12-23 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [현대건강신문](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UTWJ4aDN2RUJGZWxuSjhkLThOTHlKZkNzWmlxOGV3MjNITjhNQW95SWsxV2ZYZzZUTTZCTEF2b2RndV9fN1VMOE5TMGZPckVBVlhj?oc=5)
-
----
-
-### [“혈당·혈압만 잘 관리하면 될까?”… 만성질환자가 놓치기 쉬운 예방접종](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZlRZRENGcXpoSERJUjRVeEQ3a1YtY2paaWhTU0xRUDEtdHdWcUs5Y1FJNU44T1dlWTJwRFZtTWZQMFlQVXlPSTNCZVRKUkRMaWY2WWdSbXo3NWQ0c2R3M2lhRXZBWmpfTWc?oc=5)
 
 ---
 

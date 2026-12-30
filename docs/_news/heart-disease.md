@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "심장병 (heart disease) 관련 뉴스"
+title: "심혈관질환 (heart disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "심장병 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 4개."
+description: "심혈관질환 (heart disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 4개."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
-# 심장병 (heart disease) 관련 뉴스
+# 심혈관질환 (heart disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="심장병 (heart disease) 관련 뉴스는 무엇인가요?">
-<strong>심장병 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 4개입니다.
+<p class="key-answer" data-question="심혈관질환 (heart disease) 관련 뉴스는 무엇인가요?">
+<strong>심혈관질환 (heart disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘심장병’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘심혈관질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -34,6 +34,22 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [美 심혈관질환 예방지침 개정…위험평가 30세부터, 소아 선별검사도 포함](https://news.google.com/rss/articles/CBMibEFVX3lxTE5MWTBoalRqOEdPRzhOdmQ4Tms2c3ItUGh0OXlMaXc3bEZrRHRDak1JR3VqTzRqaWFKeHNRbEdhbUd0QjF0c1JUSjNlNUlCUWkwaE9rSnB5R2Mza0J3cktDdlc1QmctdXVxOUZsTQ?oc=5)
+
+2026-12-30
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5MWTBoalRqOEdPRzhOdmQ4Tms2c3ItUGh0OXlMaXc3bEZrRHRDak1JR3VqTzRqaWFKeHNRbEdhbUd0QjF0c1JUSjNlNUlCUWkwaE9rSnB5R2Mza0J3cktDdlc1QmctdXVxOUZsTQ?oc=5)
+
+---
+
+### [위험 요인 가진 18~39세, 스타틴 꾸준히 먹으면 5년 심혈관질환 위험 26% 낮아져](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mc1RFWjBQQy0zajlwUXQ4NnRIdmdzLVNVYTN5MVFFVWpiSm9fa3o0NGJLcXdzbExRbXUzREkwVlpOZ0hLc3FrZmpUTHltam9jczRV?oc=5)
+
+2026-12-29
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mc1RFWjBQQy0zajlwUXQ4NnRIdmdzLVNVYTN5MVFFVWpiSm9fa3o0NGJLcXdzbExRbXUzREkwVlpOZ0hLc3FrZmpUTHltam9jczRV?oc=5)
+
+---
 
 ### [식물성 식단, 식품 구성별 혈중 대사물질 차이](https://news.google.com/rss/articles/CBMiZkFVX3lxTE94UEx5T09UVkVINTQtV0N1RkN2X1VjSGRkMmtkUFlkZzVMQUNUUHh5dkk1NmpMaUR6WWJPbFlwTjBlVHVkQ0J1THVSNVlhLUZWc1p3YUUySnB6cVFOSmlDd2o0UUxDUQ?oc=5)
 
@@ -416,22 +432,6 @@ last_modified_at: 2026-12-29
 2026-12-10
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWnEyc0piRGU2MjdxMmRQVVc5ejIwQm5uWEthSjVzLTdVaDVLcXo4bVEyZV9yckRwdFhuRW4xeHluT1ZzSWhJeUhnbVNSU2xtT3otTmlzUm8zWVQyLXhHTXFZOHg0SmNEb21MTQ?oc=5)
-
----
-
-### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
-
-2026-12-08
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
-
----
-
-### [천안도시공사, 임직원 대상 동절기 뇌심혈관질환 예방교육 실시](https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcTBXUnExbG5ISDVXaUFHWm5DSWUweW5taVg3TWRUZVQ3SWV0VGlXdmpZcER5YnJJbEN5MGJ6MUFLV0wxSG84b19MRUswX2hDSGdiX0V4eXVYMVB3czdHUmczbjJiNUJ4SWpfeUFNU1FubF9B0gF0QVVfeXFMTWlxMFdScTFsbkhINVdpQUdabkNJZTB5bm1pWDdNZFRlVDdJZXRUaVd2allwRHlicklsQ3kwYnoxQUtXTDFIbzhvX0xFSzBfaENIZ2JfRXh5dVgxUHdzN0dSZzNuMmI1QnhJal95QU1TUW5sX0E?oc=5)
-
-2026-12-08
-
-출처: [뉴스워커](https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcTBXUnExbG5ISDVXaUFHWm5DSWUweW5taVg3TWRUZVQ3SWV0VGlXdmpZcER5YnJJbEN5MGJ6MUFLV0wxSG84b19MRUswX2hDSGdiX0V4eXVYMVB3czdHUmczbjJiNUJ4SWpfeUFNU1FubF9B0gF0QVVfeXFMTWlxMFdScTFsbkhINVdpQUdabkNJZTB5bm1pWDdNZFRlVDdJZXRUaVd2allwRHlicklsQ3kwYnoxQUtXTDFIbzhvX0xFSzBfaENIZ2JfRXh5dVgxUHdzN0dSZzNuMmI1QnhJal95QU1TUW5sX0E?oc=5) · [충남일보](https://news.google.com/rss/articles/CBMic0FVX3lxTFBqaDFrejdhRmJLZHJzODJPUnh4NUhCUnpSYWxva2lzem0yaU9nSkNIQXdJVHZFS1ktTEw3Y1M5MVlwalBiQkVuWmlzVzVwOGtXM2liN0E0UlZyUXhmUUJnYm5XaFZTUmR2bVNKT1BJZE5rRUE?oc=5)
 
 ---
 

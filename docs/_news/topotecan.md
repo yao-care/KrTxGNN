@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Topotecan 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Topotecan 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Topotecan 관련 뉴스는 무엇인가요?">
-<strong>Topotecan</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Topotecan</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (28건)
+
+### [J&J, 베이비파우더 난소암 소송 7조원대 합의](https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVCejBoaDNMbjJtUy1qUE1qbkRoZVZUdzN3RjQ1SjJRLTVFYmdxYWdIZkNrcDBDS19DaGZzZlJaVTlLMnRIMWM2QVZETGJqVGZpaXVtcmY2eUFkQmh6V25JZV9OTzI2bzh4RVF5V0Nvc2VDNjZpMlZTbmlLdGo1NjByUXlUbTdTOUpnStIBoAFBVV95cUxOdXg2NkZ3d0NJTHhRenkzNjJSOEZveURacnZDOEt2dzBWT3kzLUo0T3FfaWk3al9TV3J0WDlxT2RseTROWjlncGk5MGRic2hfSDJnWTFhMlMxVWk3djNvWFNVWG42TXhHcGlhRjFzOFhfcVNZWGROX0xqWWtCYlZ0OEI0cjdJaThjVUhBdGNJTklxQnloOU92aHhQR2UyQXM4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVCejBoaDNMbjJtUy1qUE1qbkRoZVZUdzN3RjQ1SjJRLTVFYmdxYWdIZkNrcDBDS19DaGZzZlJaVTlLMnRIMWM2QVZETGJqVGZpaXVtcmY2eUFkQmh6V25JZV9OTzI2bzh4RVF5V0Nvc2VDNjZpMlZTbmlLdGo1NjByUXlUbTdTOUpnStIBoAFBVV95cUxOdXg2NkZ3d0NJTHhRenkzNjJSOEZveURacnZDOEt2dzBWT3kzLUo0T3FfaWk3al9TV3J0WDlxT2RseTROWjlncGk5MGRic2hfSDJnWTFhMlMxVWk3djNvWFNVWG42TXhHcGlhRjFzOFhfcVNZWGROX0xqWWtCYlZ0OEI0cjdJaThjVUhBdGNJTklxQnloOU92aHhQR2UyQXM4?oc=5)
+
+---
+
+### [XtalPi, AI 설계 SIGX1094에서 난소암 초기 신호 보고](https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2w2REp2dFJOVlVJcnVmdUlnWXZSUUNVRlBWdVozTmdZZDV1MVY4aGtUdlNEMFlQRERCMjVrMmhtZUlmdms5TXUySFBka0hYVHpZR1BQbkpzRFVxdl9mZlRySmk5SE5LNVl1dUhUQlduSWVoMGxURXlxN005d3VrNUlyRWtpbnNsVG8xeExmWjA2ZUJydmNV?oc=5)
+
+2026-12-29 <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2w2REp2dFJOVlVJcnVmdUlnWXZSUUNVRlBWdVozTmdZZDV1MVY4aGtUdlNEMFlQRERCMjVrMmhtZUlmdms5TXUySFBka0hYVHpZR1BQbkpzRFVxdl9mZlRySmk5SE5LNVl1dUhUQlduSWVoMGxURXlxN005d3VrNUlyRWtpbnNsVG8xeExmWjA2ZUJydmNV?oc=5)
+
+---
+
+### [킵스파마, '난소암 치료' 사각지대 겨냥…신약 적용 범위 넓힌다](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwT0R6Y0Q4VEpheHdra1l5OG1Qby1zRVRYeVliMUNEUGsweUZSNmp2bUxNQkZWRU5mYlhGaExWRmRCVnlHLU9GVUU4aFllNE0tbks5d2JrQXY3QQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwT0R6Y0Q4VEpheHdra1l5OG1Qby1zRVRYeVliMUNEUGsweUZSNmp2bUxNQkZWRU5mYlhGaExWRmRCVnlHLU9GVUU4aFllNE0tbks5d2JrQXY3QQ?oc=5)
+
+---
 
 ### [남성 전립선암·여성 유방암 1위…20년새 달라진 암 발생 지형](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yY2RxWk9TX0w4T3U4UDlpazBhX1MyRnpzM2hfSW5xRGVrXzlIM001ZHpudS1WZ3B0VjdmbEVLZUR6Z25lUjRsLS1xTVVWZk01WUZpSDFEREJRX3pBYnViQlRGS19GR2M0RXlr?oc=5)
 
@@ -43,6 +73,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “여성 유방암” → 예측 적응증 ‘여성 유방암 (female breast carcinoma)’ (L5)</span>
 
 출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yY2RxWk9TX0w4T3U4UDlpazBhX1MyRnpzM2hfSW5xRGVrXzlIM001ZHpudS1WZ3B0VjdmbEVLZUR6Z25lUjRsLS1xTVVWZk01WUZpSDFEREJRX3pBYnViQlRGS19GR2M0RXlr?oc=5)
+
+---
+
+### [[전문가 칼럼] 난소암 진단에도 CI보험금 지급 유예한 이유는?](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43a0hjclAxQ3AzYWhuZ1pkMUIza09ObFJVcjVhWUswMVFHelBIcWtMUElzNHVEb2UyTmJ3UjdaWjlfcWJaVVEyWDRmZU1uMXFneXdVTlNWZXZKc3c3bHlPMTRzbDZmUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [조세금융신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTE43a0hjclAxQ3AzYWhuZ1pkMUIza09ObFJVcjVhWUswMVFHelBIcWtMUElzNHVEb2UyTmJ3UjdaWjlfcWJaVVEyWDRmZU1uMXFneXdVTlNWZXZKc3c3bHlPMTRzbDZmUQ?oc=5)
 
 ---
 

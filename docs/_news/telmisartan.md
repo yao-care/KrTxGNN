@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Telmisartan 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Telmisartan 관련 뉴스
@@ -90,6 +90,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEdmVmV2V214VW56UURad0d2RDFfY2xBRVh0elRwRm5JTVdLNmlsSlFlemFyZm16TkZRUHJPZVFCX2ctX0x6MWhUbDF1bmRMTzlCQkpzc1RBcFF6Mkl1SUllMUVKZERfc0dWVHBIYUFtYU0tTzZIMWJnZXMzc0pzcUVnM3ZWTWJWMmNCZWhuTWlNbllScGo0?oc=5)
+
+---
+
+### [변기에 앉아 무심코 ‘힘’ 줬다간 큰일…1시간 동안 뇌내출혈 위험 37.6배 높아진다는데 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rOFJLVXhsTlJTX29Ja2RzM0ZXdTNBZWtNQXNDcjBpRlVLcmJBd2hMMG1YeHRrVkNCTGJsSkpuV3hWWEVVdU9Xd0JQM0JxR3B5LVHSAVNBVV95cUxObEkxSXRudXJMc0s0M18tY1ItNTNZOThnQ000c01TbzlfRmJXWnBsUDlYREhqVFp5eUF5OUVaWnZ6STNxYlVnekhPNjNKZHl4OFJJdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">뇌내출혈</span>
+
+<span class="news-basis">연결 근거: “뇌내출혈” → 예측 적응증 ‘intracerebral hemorrhage’ (L5)</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rOFJLVXhsTlJTX29Ja2RzM0ZXdTNBZWtNQXNDcjBpRlVLcmJBd2hMMG1YeHRrVkNCTGJsSkpuV3hWWEVVdU9Xd0JQM0JxR3B5LVHSAVNBVV95cUxObEkxSXRudXJMc0s0M18tY1ItNTNZOThnQ000c01TbzlfRmJXWnBsUDlYREhqVFp5eUF5OUVaWnZ6STNxYlVnekhPNjNKZHl4OFJJdw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dF84S2NsZWhlUFhKbHlNcktQTUlTQmZ1OUpjN0F2REozS3RiVTNwTkpzdGFXS0RfUEQ0bzRPWUJpUllYblVWVUhSU3o5bFVxSmxoUFY3OWZsRG5IMGVMbXRncFBvRjRRanVRLQ?oc=5)
-
----
-
-### [[건강 돋보기] 식사 특히 아침 자주 거르면 우울증 위험 높아져](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQnhaRGlQUTBuQ2tpNHhicVhqTUk4VnBaUFRtTkQxSHVXVXJ0T1pEblFKZ29LaUJ4aUllejNVM0V2Rl93ZzZHazdJcjlsbzhuZi1kVEpGX1hBeVVKVV9MXzNpczVONUdKWFE?oc=5)
 
 ---
 

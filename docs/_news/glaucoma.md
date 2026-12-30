@@ -3,9 +3,9 @@ layout: default
 title: "녹내장 (glaucoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "녹내장 (glaucoma) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 8개."
+description: "녹내장 (glaucoma) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 8개."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 녹내장 (glaucoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="녹내장 (glaucoma) 관련 뉴스는 무엇인가요?">
-<strong>녹내장 (glaucoma)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 8개입니다.
+<strong>녹내장 (glaucoma)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,31 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (15건)
+
+### [녹내장 의심 소견, 그냥 넘기면 안 돼… 정밀검사로 진행 여부 확인](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sbWp4dTQxMVE0UDFFZXM1N21TVGtwSHZMamF1a3FmdnpzQV9xTmFJbzMxQ0FLLXhIbmZXemo3X1ZNLXQ3SmFtRDRiRlg1V1VDdmxHX0pKdndVVzlmSDFzMUpkb1ZDZVdXZE8xUA?oc=5)
+
+2026-12-29
+
+출처: [바이오타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sbWp4dTQxMVE0UDFFZXM1N21TVGtwSHZMamF1a3FmdnpzQV9xTmFJbzMxQ0FLLXhIbmZXemo3X1ZNLXQ3SmFtRDRiRlg1V1VDdmxHX0pKdndVVzlmSDFzMUpkb1ZDZVdXZE8xUA?oc=5)
+
+---
+
+### [약국서 산 감기약 먹고 눈이 욱신… ‘이 증상’ 놓치면 녹내장 응급상황](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZeXRuemFQZWxraWFTRFlsNW1hSEg3LWwzdmYtTEZ3cTRlMG5pUmJrYmllS215SFROT1Y0bXRrdDhWbzVHaThwZ3haTHp2LVppcnMxU1BlZ2RiUnplM013MlREem5NQXpma3hBdQ?oc=5)
+
+2026-12-28
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZeXRuemFQZWxraWFTRFlsNW1hSEg3LWwzdmYtTEZ3cTRlMG5pUmJrYmllS215SFROT1Y0bXRrdDhWbzVHaThwZ3haTHp2LVppcnMxU1BlZ2RiUnplM013MlREem5NQXpma3hBdQ?oc=5)
+
+---
+
+### [[약손+] 녹내장이 보내는 신호 ⑥오해와 진실](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fN2pDTjhReXEzd3BEZjRGbmFCZlVNU1dPMVhfVVhxRk0xUWtobWFQS3NDbXJFWUhCTXNzdElPY190ajBWSWRLc0RSU1E?oc=5)
+
+2026-12-26
+
+출처: [대구MBC](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fN2pDTjhReXEzd3BEZjRGbmFCZlVNU1dPMVhfVVhxRk0xUWtobWFQS3NDbXJFWUhCTXNzdElPY190ajBWSWRLc0RSU1E?oc=5)
+
+---
 
 ### [쇼그렌병 환자, 녹내장 위험↑…눈 표면뿐 아니라 시신경도 점검해야](https://news.google.com/rss/articles/CBMibEFVX3lxTFBPd0FWWXdsdTBvZHFpUUNsSlh3djFXYVNQVmJWakFySnI2c3ZKOVRqcnB2WFpGV202NmR1RkkxaVk5dEx5NGtjbXdrX1MzOUE2RlI5X2cycm9RbjdZYk55WUVOYloxT0JvT0pjdg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "소아당뇨 (iddm 1) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "소아당뇨 (iddm 1) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 1개."
+description: "소아당뇨 (iddm 1) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 1개."
 permalink: /news/iddm-1/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-30
 ---
 
 # 소아당뇨 (iddm 1) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="소아당뇨 (iddm 1) 관련 뉴스는 무엇인가요?">
-<strong>소아당뇨 (iddm 1)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 1개입니다.
+<strong>소아당뇨 (iddm 1)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (6건)
 
 ### [퓨젠바이오 세포랩, 1형 소아당뇨 환아 지원 기부 캠페인 전개](https://news.google.com/rss/articles/CBMiekFVX3lxTE5TS09Lb0Q0OVh5blU4MEprU0JoZVUwbHVaNzYxOEE1SVZMT2YtNXBCV0ZHRnpwQkhEM2QwWDk2bXRVaTh1OXRjVTNqX3dVcjdqS0E1YzBUdlhBM3lYS0RHeUVtWGNoR3BnNy1WQ0l0NE1UUkVvUEpQVHRn?oc=5)
 
@@ -77,22 +77,6 @@ last_modified_at: 2026-12-07
 2026-12-05
 
 출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFBfa0JfRkhYTE9OMlJ4Ujd1emJzLVcyVU8tUXk4TEdlWXNwbl9reE9HYmJvQzJnMHBNS0ZPVnNzUllnOTQxalkxSVdsbnBicTJNZjh5aFlOV0k2a2RuUGNUVjBZWTBRbkVSTXNv?oc=5)
-
----
-
-### [인천서 제1형 당뇨병 맞춤형 컨설팅 열려...허종식 의원 “패치형펌프 등 건보 적용 추진”](https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRjBOV21ERXhMWEhSYzA4NmY1LWZOVlFZdEpVNXhMYW9kX016OXkwQ2pGOUo3Qm9IWFNuaHp4d2poVk1IbGNLM0p0R2tzaTd5TVB5RERpdVluZGNPVXZSVmlDdGpGUGhoNFRZ?oc=5)
-
-2026-11-30
-
-출처: [미디어인천신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRjBOV21ERXhMWEhSYzA4NmY1LWZOVlFZdEpVNXhMYW9kX016OXkwQ2pGOUo3Qm9IWFNuaHp4d2poVk1IbGNLM0p0R2tzaTd5TVB5RERpdVluZGNPVXZSVmlDdGpGUGhoNFRZ?oc=5)
-
----
-
-### [인천시, 제1형 당뇨병 환자·가족 맞춤형 컨설팅 개최](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwLWZ1aVh3TTR3VENWdWVhcHhVemJWN2lxdkloSUgxWjN1aTZ3Z1hiT0hjUFRQSkJJb0p4aVlhZzlPX29NbEF5c2xPVXY0a0xTTmgxWXFvU2hRd2hqZ3BLa25Bc2dyVzdxV3hFctIBcEFVX3lxTE5iZl9YVHZXOEtSNjRWQldQekZucXpTRmhRb19JRkhTNTNvYnZIVXk5RkpTZXYySWhlWnVmS0MzVUdVUDkxVG9xSnJSdTVHenFCNWpya1lIT2hRUHl1cE9nZV9GSDZqa3Z1bzRleG5PS2U?oc=5)
-
-2026-11-30
-
-출처: [시민의소리](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwLWZ1aVh3TTR3VENWdWVhcHhVemJWN2lxdkloSUgxWjN1aTZ3Z1hiT0hjUFRQSkJJb0p4aVlhZzlPX29NbEF5c2xPVXY0a0xTTmgxWXFvU2hRd2hqZ3BLa25Bc2dyVzdxV3hFctIBcEFVX3lxTE5iZl9YVHZXOEtSNjRWQldQekZucXpTRmhRb19JRkhTNTNvYnZIVXk5RkpTZXYySWhlWnVmS0MzVUdVUDkxVG9xSnJSdTVHenFCNWpya1lIT2hRUHl1cE9nZV9GSDZqa3Z1bzRleG5PS2U?oc=5)
 
 ---
 

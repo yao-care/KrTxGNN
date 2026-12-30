@@ -3,9 +3,9 @@ layout: default
 title: "조현병 (schizophrenia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "조현병 (schizophrenia) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 15개."
+description: "조현병 (schizophrenia) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 15개."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 조현병 (schizophrenia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="조현병 (schizophrenia) 관련 뉴스는 무엇인가요?">
-<strong>조현병 (schizophrenia)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 15개입니다.
+<strong>조현병 (schizophrenia)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 15개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [대마 사용 관련 정신증, 일반 조현병과 다른 증상 양상 보여](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOWJMeF8xako3THhqb295a3ZFNHdIQjBpN1MwZXk4a1ZoXzBpZmRFX09tbU94YWZiSk1KOXI5ak90dG9IeTY4VnIzNkZ2REhDNk9DMWd6UkpOaG5ocXllblVNaTQ5TWNLSXRzcQ?oc=5)
+
+2026-12-29
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOWJMeF8xako3THhqb295a3ZFNHdIQjBpN1MwZXk4a1ZoXzBpZmRFX09tbU94YWZiSk1KOXI5ak90dG9IeTY4VnIzNkZ2REhDNk9DMWd6UkpOaG5ocXllblVNaTQ5TWNLSXRzcQ?oc=5)
+
+---
 
 ### [테바 조현병‧양극성 장애 초조 치료제 FDA 허가](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
 

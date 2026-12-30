@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cyclosporine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-30
 ---
 
 # Cyclosporine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Cyclosporine 관련 뉴스는 무엇인가요?">
-<strong>Cyclosporine</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Cyclosporine</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,57 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (8건)
+
+### [세종병원, 건강검진에 AI 뇌동맥류 위험도 분석 추가](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGM0MwQjNkRzFUWkc4a25xYTc0UW0tM3RSaFFzN1YtT2VaYXNRcmJVbFk4RlVJQWN0UWRnTVVUek1sMmpzV29JNGVZU29ibXRPR1JzLVBJZElvNGkxc0czODZza1BsRTByR1lCMg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">뇌동맥류</span>
+
+<span class="news-basis">연결 근거: “뇌동맥류” → 예측 적응증 ‘brain aneurysm’ (L5)</span>
+
+출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGM0MwQjNkRzFUWkc4a25xYTc0UW0tM3RSaFFzN1YtT2VaYXNRcmJVbFk4RlVJQWN0UWRnTVVUek1sMmpzV29JNGVZU29ibXRPR1JzLVBJZElvNGkxc0czODZza1BsRTByR1lCMg?oc=5) · [헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTE9lZjNBWmEwczFUTlk3NENqdDZfT0NacHE4dU9BVGJfb1pTcEZBSkhzTGExUHlxSmJPYmZHTlFkc0FzcWgzNzlTOTI2Ql9BQzVWRzFEaWgtOENjeTNBRkZyY3h3ZEdGYXBxVlRN?oc=5)
+
+---
+
+### [세종병원, AI 기반 뇌동맥류 위험도 평가 프로그램 도입](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1c01UWUd6MWVkLUh2cHVlM0g4ZEV6YjBvRjM4WW9RZjZHN3J5c3pPZnpfdDNJZTRKX3Bja2hGRXExQmpuRGdUaXMxdFdLcjB4QW04WlF3V3FrTDA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">뇌동맥류</span>
+
+<span class="news-basis">연결 근거: “뇌동맥류” → 예측 적응증 ‘brain aneurysm’ (L5)</span>
+
+출처: [경기일보](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1c01UWUd6MWVkLUh2cHVlM0g4ZEV6YjBvRjM4WW9RZjZHN3J5c3pPZnpfdDNJZTRKX3Bja2hGRXExQmpuRGdUaXMxdFdLcjB4QW04WlF3V3FrTDA?oc=5) · [경기매일](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ySzBHSGRqZVp4Z1dzVUIybURncHh2RXhPS3NFWlJTeUlzNVFRZTV5RV9ObER4WEZHeF9VV0ZtOE9CZGxLSUR1SXlWUHZyV0MyOVhGVldoVTBId0tqelItTWtnUlBGZjg?oc=5)
+
+---
+
+### [세종병원, AI로 뇌동맥류 위험도 분석…건강검진서 조기 발견·치료까지](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pMFFSbUJ1eUl5RGkxV3ZJWUtHTG41elBLb3JSUXg3YlVQdndLclozT1dkX2xMQkVvMFJ5MXhjdDh4TVJOX1FFRWU1b0RURDJLVXdrbExoZ0JZUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">뇌동맥류</span>
+
+<span class="news-basis">연결 근거: “뇌동맥류” → 예측 적응증 ‘brain aneurysm’ (L5)</span>
+
+출처: [브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pMFFSbUJ1eUl5RGkxV3ZJWUtHTG41elBLb3JSUXg3YlVQdndLclozT1dkX2xMQkVvMFJ5MXhjdDh4TVJOX1FFRWU1b0RURDJLVXdrbExoZ0JZUQ?oc=5)
+
+---
+
+### [세종병원, 건강검진에 AI 뇌동맥류 위험도 평가 ‘안리스크’ 도입 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YNTlNX1g1ME1Yby1hTXU0VE9IUVdWMmZxSHJUMmZ3cWlOcmhSb29nRGlSR3FKV281UldpWWRHWjc0eF9LNkdTeHp4emNjZHprZ1ZSdW5HSQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">뇌동맥류</span>
+
+<span class="news-basis">연결 근거: “뇌동맥류” → 예측 적응증 ‘brain aneurysm’ (L5)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YNTlNX1g1ME1Yby1hTXU0VE9IUVdWMmZxSHJUMmZ3cWlOcmhSb29nRGlSR3FKV281UldpWWRHWjc0eF9LNkdTeHp4emNjZHprZ1ZSdW5HSQ?oc=5)
+
+---
+
+### [동양칼럼/ 재발한 뇌동맥류와 뇌지주막하출혈](https://news.google.com/rss/articles/CBMia0FVX3lxTE1sa2Q3Rnh4OXpUbzFpemlUX2VaaHI4S1h0ejJ1bmdzeVpyLXlxU1JDWl9FclJ3a1ExUGlRbnE5bG4yaXZKbEdXOXBqN3gzRkpsTzBkbGxZaVZ1eU84UWVhQUhTb1VBWWx4WjQ0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">뇌동맥류</span>
+
+<span class="news-basis">연결 근거: “뇌동맥류” → 예측 적응증 ‘brain aneurysm’ (L5)</span>
+
+출처: [동양일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE1sa2Q3Rnh4OXpUbzFpemlUX2VaaHI4S1h0ejJ1bmdzeVpyLXlxU1JDWl9FclJ3a1ExUGlRbnE5bG4yaXZKbEdXOXBqN3gzRkpsTzBkbGxZaVZ1eU84UWVhQUhTb1VBWWx4WjQ0?oc=5)
+
+---
 
 ### [5분 만에 풀렸다고? 시한폭탄 터집니다](https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yZEstQU01eW1faDF0MHFoakwyaHplLWRKOTBJckJtZm9SanBJN29GUUVPMUhMV1BNeDF3SmRNS0JOU01zU1RRQTJR?oc=5)
 
