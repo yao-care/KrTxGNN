@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Erdafitinib 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Erdafitinib 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Erdafitinib 관련 뉴스는 무엇인가요?">
-<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Erdafitinib</strong> 관련 뉴스는 현재 <strong>43건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (43건)
 
 ### [미국 연구진, 코 투여 나노약물로 알츠하이머 쥐 인지 저하 회복](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OQm8tb0ozcWlqQ1VGRDVxZ2dnZ0k2eDBHbGRWQ094bzRscFI5YmpHYmhXRkRoY2ZReWE2WF82SV9BVEQ4bEw3YnhPa0g4ZVhkdzFXd3lB?oc=5)
 
@@ -112,7 +112,7 @@ last_modified_at: 2026-12-29
 
 ### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
-2026-12-25 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+2026-12-25 <span class="news-indication-tag">알츠하이머</span> <span class="news-indication-tag">항암</span> <span class="news-indication-tag">루게릭병</span>
 
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
@@ -467,16 +467,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [BRIC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
-
----
-
-### [[베리타스알파] 한양대-경희대 공동연구팀, 류마티스 관절염 유전 영역 29곳 발견](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycFZPTHF0SzZHU1FZSjVfdmF5SDRYNUtFMXJOdEljbzZWQ3owaGtNRVJwcGM5eFNPZGtRbFp0eFhjN3ExVjdHMjQwS3FTelk0OXlvWDZLRldROFZJVUtuN012SHJKVWRJV3c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">류마티스 관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
-
-출처: [뉴스H](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycFZPTHF0SzZHU1FZSjVfdmF5SDRYNUtFMXJOdEljbzZWQ3owaGtNRVJwcGM5eFNPZGtRbFp0eFhjN3ExVjdHMjQwS3FTelk0OXlvWDZLRldROFZJVUtuN012SHJKVWRJV3c?oc=5)
 
 ---
 

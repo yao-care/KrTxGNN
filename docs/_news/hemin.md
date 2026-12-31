@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Hemin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/hemin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Hemin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hemin 관련 뉴스는 무엇인가요?">
-<strong>Hemin</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Hemin</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (9건)
 
 ### ["출혈없는 일상 원하지만"…혈우병 환자 73% "신약 급여 시급"](https://news.google.com/rss/articles/CBMiXEFVX3lxTE42MTJQTEhFZ3FUa2NyV005TkFWWWNDV0JDX2hycm5jNFZkbG56T3NVWG1TNWhXdG5CUTlqS2VmZEwyaHZmUEZWS0twOFZEbmdLMjd3YjYwNWRjVmM4?oc=5)
 
@@ -131,16 +131,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “혈우병” → 예측 적응증 ‘혈우병 (hemophilia)’ (L5)</span>
 
 출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE8yMldqUVNfZVRSd3VVTktiQmJtYVlYODlJZU9Zd0NiNE5GTWxLdGsyc3lfVjN1eU00dzZZVk8xUi1kNEJSLW5XQ19tdHZtRHZ0aHU5WXZyekV5WEVvMEZhQzc4QWtKVzhIUDFmdA?oc=5)
-
----
-
-### [혈우병 예방약 ‘하임파지’ 12월 1일 급여…허가 10개월 만](https://news.google.com/rss/articles/CBMib0FVX3lxTE54OHdzWFZxejdMRnE4VFZGR0pKWnZsQ0tZTk5CSENfdUI1amJZNzZQWi0yWlk5eHRxdTlRVE1lX3hrVnd2Rmh0MVktdnZoZlVjVGItN2N1N2hxdFlvSm11RGJIWEpCR1Y3VmJKaHk1bw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">혈우병</span>
-
-<span class="news-basis">연결 근거: “혈우병” → 예측 적응증 ‘혈우병 (hemophilia)’ (L5)</span>
-
-출처: [뉴스더보이스헬스케어](https://news.google.com/rss/articles/CBMib0FVX3lxTE54OHdzWFZxejdMRnE4VFZGR0pKWnZsQ0tZTk5CSENfdUI1amJZNzZQWi0yWlk5eHRxdTlRVE1lX3hrVnd2Rmh0MVktdnZoZlVjVGItN2N1N2hxdFlvSm11RGJIWEpCR1Y3VmJKaHk1bw?oc=5)
 
 ---
 

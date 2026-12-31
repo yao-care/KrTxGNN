@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bosentan 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Bosentan 관련 뉴스
@@ -79,6 +79,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+---
+
+### [벽에 기대 2분 버텼더니 혈압이 8.2 떨어졌다…270개 연구가 뒤집은 운동 순위](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZG9FWERNakJLcDBZZlFrUkl2OFhzNVVGV3J2ZXk4azZ0T0hKS0h0UHRmMHo0Tm9zNlFVTHRhdFZBcEViUzhEZHdEV1BXSnFjMUNwU1oyVnNKNTAxMU5UbUpESlA3ajg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZG9FWERNakJLcDBZZlFrUkl2OFhzNVVGV3J2ZXk4azZ0T0hKS0h0UHRmMHo0Tm9zNlFVTHRhdFZBcEViUzhEZHdEV1BXSnFjMUNwU1oyVnNKNTAxMU5UbUpESlA3ajg?oc=5)
 
 ---
 
@@ -159,6 +169,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+---
+
+### [고양이 스트레스 줄이면 혈압·혈당 수치 정확해진다 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjT0tCVUlWWU4xWmI3VjR0cEtCSTRmYzBXblFCNXItYTJHdUM2ZmZRQWxxaHNZV3NQSENTWFdDeFFQNUt3M3FoNEVjZDM4bVFValBzdVlxQTJDNHVFSm04c0RSbW5XaEhMdFRJd0tB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjT0tCVUlWWU4xWmI3VjR0cEtCSTRmYzBXblFCNXItYTJHdUM2ZmZRQWxxaHNZV3NQSENTWFdDeFFQNUt3M3FoNEVjZDM4bVFValBzdVlxQTJDNHVFSm04c0RSbW5XaEhMdFRJd0tB?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
-
----
-
-### [껀터 지역의 고혈압 및 당뇨병 환자는 지역 보건소에서 관리받게 됩니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenlNYV9OZllLWWVRVmt3ZmptcU1oNWZ4TllXel9EQW00OXJhQ0JjVnNsRGR5U1Y2YWxyMzI3TnAzUWtQbi1FSUxJZUEwS2hBWGJCMlV2YV9mclMzYnZZNnVKZGdTdU11YXdaYU1zcFhQeUZ1c185MU5BemozT3FqWTZnWDVTQ1FvemFqQllTcWRQbm11NkE4aC1yRVdjMVhuVjlDTnY2VVc?oc=5)
-
----
-
-### [MSD 툴리소키바트, 궤양성 대장염 3상서 관해율 높여…류마티스관절염 2상은 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">류마티스관절염</span>
-
-<span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE0xR0VscWRYMkVwWlNzdTBVTEZUVmNaelZ2ZDEwVlBRM0cwdDJHZEY1b3RFcXdzaTNxMk84TGZRelRSVlBOYlFWN3hSWUtkRjFwbWgxalFycm41aTlpQ0V0bzlZQWREeXRTbWRiNA?oc=5)
 
 ---
 

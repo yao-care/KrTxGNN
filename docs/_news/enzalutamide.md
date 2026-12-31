@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Enzalutamide 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/enzalutamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # Enzalutamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Enzalutamide 관련 뉴스는 무엇인가요?">
-<strong>Enzalutamide</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Enzalutamide</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/enzalutamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [수막구균성 질환: 무증상 감염원을 조심하세요.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZMR3hzRnFxS05JM3lOTHFiWWx0ZlNoYUM4OHJJM2lPSUhHX0ZMMzlVZGlGYWdla3J3UFJaRmRTQnlkT0YtSEZ1ZUhIc0ZqWGtaZ3ZqVU1fNUtwaUJ1RkltRXNURWRiNGRlMFVCWnRDaWZhZGM2MGluVHdUdl9mYkE5dHZmdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">무증상</span>
+
+<span class="news-basis">연결 근거: “무증상” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZMR3hzRnFxS05JM3lOTHFiWWx0ZlNoYUM4OHJJM2lPSUhHX0ZMMzlVZGlGYWdla3J3UFJaRmRTQnlkT0YtSEZ1ZUhIc0ZqWGtaZ3ZqVU1fNUtwaUJ1RkltRXNURWRiNGRlMFVCWnRDaWZhZGM2MGluVHdUdl9mYkE5dHZmdw?oc=5)
+
+---
 
 ### [집에서 발생하는 무증상 저체온증: 많은 사람들이 쉽게 간과하는 위험한 경고 신호.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZm1FOW51NmJFVnA4c05lZTNyV2hUQ2FfSUQ4YUpVOGQ3dDROZEVGQkhUeFV4Sjl1RUZNQXdFUUx3TTcwT0N1SmZ3RlV5akZadjhpdVRTMmk3ZVR0N0RWd3hqU2RPNjgxMWE3cTJDNHhleTZrb0xxdE1tLVRHdmZPd1RqelZSV1VqalRIc25jcTVyM3dVVlNPSTJwLVhEaU8tWWItMFFKRlpCQUU?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pancreatin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/pancreatin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # Pancreatin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Pancreatin 관련 뉴스는 무엇인가요?">
-<strong>Pancreatin</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Pancreatin</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/pancreatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (8건)
+
+### [나비한의원 최무환 원장, 기능성 소화불량 치료용 첩약 보험 적용 범위 조언](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VWkI4MnNtM1ZpcXRqVE1tc1daQ2huM255UVV3ZmpaUEZRQ2pPZWRXM1V5SFpiM3ZUZmYwNThmTFdIVEpsdGpnMzVmMmttSktxVEFfajlMWTdOcER4cWhmR1BOcjNXdjk2MnJrOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
+
+출처: [한국인포맥스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VWkI4MnNtM1ZpcXRqVE1tc1daQ2huM255UVV3ZmpaUEZRQ2pPZWRXM1V5SFpiM3ZUZmYwNThmTFdIVEpsdGpnMzVmMmttSktxVEFfajlMWTdOcER4cWhmR1BOcjNXdjk2MnJrOA?oc=5)
+
+---
+
+### [“추워지니 속도 더부룩”…한파에 소화불량, 왜?](https://news.google.com/rss/articles/CBMidkFVX3lxTE51SldJVm8zSFltZzNsRm5BTk8xb2lfSE00b3FZd3dFVjV4andPWVJSclRHYjg3a2lUVHhIUmxlbWpVdzV4UlJUQUFvYUtLeHBiQ0h4ekNWN0RjTUF6LTlKLVdJRzJYckFIVlBjV0Z0YmlSYk40WEHSAWZBVV95cUxPVkI5VjJHcmpqMTE4aFZuVTdKd0Z1dDdmSFZYVU9OdXoxd193cE0xNHlPR1F2d0xjRjc0dDZsbTI2Q005dkVFdklQYWJKRWtZX1VEa0xIVE9qLXctaFoxQUlPQ2txcEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE51SldJVm8zSFltZzNsRm5BTk8xb2lfSE00b3FZd3dFVjV4andPWVJSclRHYjg3a2lUVHhIUmxlbWpVdzV4UlJUQUFvYUtLeHBiQ0h4ekNWN0RjTUF6LTlKLVdJRzJYckFIVlBjV0Z0YmlSYk40WEHSAWZBVV95cUxPVkI5VjJHcmpqMTE4aFZuVTdKd0Z1dDdmSFZYVU9OdXoxd193cE0xNHlPR1F2d0xjRjc0dDZsbTI2Q005dkVFdklQYWJKRWtZX1VEa0xIVE9qLXctaFoxQUlPQ2txcEE?oc=5)
+
+---
+
+### ['10명 중 7명 생존' 한국 암 치료 성적표…오래 가는 소화불량은 주의 [수민이가 궁금해요]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tYmxvTlkxOUJyY280ekZoalVsNnh3OVE5SkI4ZVo2QWJucmJZUE1aZWJUOU9TZE45WWlKM2pvRktBQndNOU5id2dvT0ZNcVl0VGctT196bVLSAVdBVV95cUxOS3ItcXQtZmdKVHo0dUxKRXI4ZHN5WS1WMUhJZXNtX19vV2tra1FjVzJSMjBxVDdILTU4OFRTYm92RnV3bkdld0wyZDk5VlRhU0lZXzU3MGs?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tYmxvTlkxOUJyY280ekZoalVsNnh3OVE5SkI4ZVo2QWJucmJZUE1aZWJUOU9TZE45WWlKM2pvRktBQndNOU5id2dvT0ZNcVl0VGctT196bVLSAVdBVV95cUxOS3ItcXQtZmdKVHo0dUxKRXI4ZHN5WS1WMUhJZXNtX19vV2tra1FjVzJSMjBxVDdILTU4OFRTYm92RnV3bkdld0wyZDk5VlRhU0lZXzU3MGs?oc=5)
+
+---
 
 ### [소화불량 이후 당뇨병도 진단받았다?](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
 

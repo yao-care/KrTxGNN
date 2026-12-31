@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bicalutamide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Bicalutamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Bicalutamide 관련 뉴스는 무엇인가요?">
-<strong>Bicalutamide</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bicalutamide</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (9건)
 
 ### [나병촌 - 추억이 오래도록 남는 곳.](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sZElneUdka2dncHhPMVJJRkNDWUpyQnV1dk9sei1BVjExUU9aemlRbXAxYk11UHowU2QxNEFWaVp3czR1N2dOSmlpRkhaUUVxUmFnRS1RMjRvQ3JBUi1MWTdDWXNmR2Z3?oc=5)
 
@@ -131,16 +131,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “나병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZU5yMGZkclY0dGU2UE05ajhTeVRpXzBsX3lFVG5uUXBPemVWRExoZnBlVzA0NjE5UTRzSTAwbWxKdk9YQTRzR1dJMy1McDY3MW80eHdyVlczY2dMd1VVY0V5Y2hXWlNnNWs3eG95NlZpd1paWWdBTUpjaU0yMXVtb2h1RjZkQVlKVTBN?oc=5)
-
----
-
-### [한센병 조기 발견 위해 전국 순회 이동검진 강화](https://news.google.com/rss/articles/CBMib0FVX3lxTFBVNUtETzk3OHA2Y2s3ZzJWTkVuMWx1MkFqM2pwaEZRbUlObE9IdXE2SnM5bk54OGF4RldjNUVrUUhoekFhX2pvYTVweTlqclhDLWRDbjNQbXZ5T19nOWx5UU83RU5fbWhJYTNtdXlHWdIBc0FVX3lxTFB4VDhna2pnSU5wN3hhdjlOaHJ2Qm5iXzV1dEJWUmpVcU5pZnNnYldKZll6a21qMTFjWXdmVGM2UnBnQ3dGd1Q0N25hUjV5dEJNalBKRE5teDRpRnF6MHpmdTVjWDBpWnVXMU01SFBIMkhCUUU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">한센병</span>
-
-<span class="news-basis">연결 근거: “한센병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
-
-출처: [시사저널](https://news.google.com/rss/articles/CBMib0FVX3lxTFBVNUtETzk3OHA2Y2s3ZzJWTkVuMWx1MkFqM2pwaEZRbUlObE9IdXE2SnM5bk54OGF4RldjNUVrUUhoekFhX2pvYTVweTlqclhDLWRDbjNQbXZ5T19nOWx5UU83RU5fbWhJYTNtdXlHWdIBc0FVX3lxTFB4VDhna2pnSU5wN3hhdjlOaHJ2Qm5iXzV1dEJWUmpVcU5pZnNnYldKZll6a21qMTFjWXdmVGM2UnBnQ3dGd1Q0N25hUjV5dEJNalBKRE5teDRpRnF6MHpmdTVjWDBpWnVXMU01SFBIMkhCUUU?oc=5)
 
 ---
 

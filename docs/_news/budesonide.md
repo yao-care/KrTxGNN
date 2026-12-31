@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Budesonide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # Budesonide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Budesonide 관련 뉴스는 무엇인가요?">
-<strong>Budesonide</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Budesonide</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (12건)
 
 ### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
 
@@ -161,16 +161,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
 
 출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
-
----
-
-### [존슨앤드존슨 아토피피부염 신약, 임상 2상서 유의한 치료 효과 입증](https://news.google.com/rss/articles/CBMibEFVX3lxTE11TWRJNTFEREtvbExDaDRMQy0zRTU0Y1ZFOEFpZEdNNmczRnJRYTBFOWlOQklKb1phdGpvUHdFd0ZrbWx3UUMxOGFtWXpkSDRBM3NINGhwSFEtVkI2MFJpWExfbVhKYmx6V1RHeQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">아토피피부염</span>
-
-<span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE11TWRJNTFEREtvbExDaDRMQy0zRTU0Y1ZFOEFpZEdNNmczRnJRYTBFOWlOQklKb1phdGpvUHdFd0ZrbWx3UUMxOGFtWXpkSDRBM3NINGhwSFEtVkI2MFJpWExfbVhKYmx6V1RHeQ?oc=5)
 
 ---
 

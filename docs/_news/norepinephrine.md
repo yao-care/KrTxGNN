@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Norepinephrine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Norepinephrine 관련 뉴스
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-30
 
 ## 관련 뉴스 (50건)
 
+### [​당뇨병약 두 종류 함께 사용했더니… 심장 주변 지방 23% 줄어](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hbVMySFVkV2J5Qy1yeDlyZC1JY19yMUJWZi11VFMyTExSMjZRSWVvX0NkcTczUFNGdWU3Z1lOa2FqeHBYU05yRDdQeTc3RmtxZWVQZm1ZSC1XQVd4TlM4VXJIOGRXb2k4Q1RzczZRTmdDdG02Q0cySWx5Z1VtSlU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hbVMySFVkV2J5Qy1yeDlyZC1JY19yMUJWZi11VFMyTExSMjZRSWVvX0NkcTczUFNGdWU3Z1lOa2FqeHBYU05yRDdQeTc3RmtxZWVQZm1ZSC1XQVd4TlM4VXJIOGRXb2k4Q1RzczZRTmdDdG02Q0cySWx5Z1VtSlU?oc=5)
+
+---
+
 ### [41세에 발생하는 심근경색: 이상지질혈증으로 인한 위험성은 종종 간과됩니다.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlMtR2tjS2NNMnY5ZnpjT2p0NVZhOWdlcl9WOVNCeF9qcFRrMW1VSjU5dDRqMlpHc1RnWGE1VEM4WnlkSEhKdGxYOUpWYWs2RDdlY3g0Wl9CRV9UQlZnRkQ3SnF6c0poRUZidVVmdUJXMTVyOTU4N3B3UEtWNWw4M3prVDdGVUNmektKdURndXZRQ2FHNzFr?oc=5)
 
 2026-12-30 <span class="news-indication-tag">심근경색</span>
@@ -64,6 +74,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE42anRlM0RGVFM4MUZrcHNIalZtVFNyMHdaSmhzMFhKTFc2SUZGeFFwaDJ2NjBUNnBvblNYRHFFT09KUzhfM1FuWkFHX1hXZzNGa0h0SFJhaXZmMG96RlM4Ri1LandoVGhJVkc4SDFEa3VOdFNJSWZFSHdlOTM4WE0?oc=5)
+
+---
+
+### [벽에 기대 2분 버텼더니 혈압이 8.2 떨어졌다…270개 연구가 뒤집은 운동 순위](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZG9FWERNakJLcDBZZlFrUkl2OFhzNVVGV3J2ZXk4azZ0T0hKS0h0UHRmMHo0Tm9zNlFVTHRhdFZBcEViUzhEZHdEV1BXSnFjMUNwU1oyVnNKNTAxMU5UbUpESlA3ajg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZG9FWERNakJLcDBZZlFrUkl2OFhzNVVGV3J2ZXk4azZ0T0hKS0h0UHRmMHo0Tm9zNlFVTHRhdFZBcEViUzhEZHdEV1BXSnFjMUNwU1oyVnNKNTAxMU5UbUpESlA3ajg?oc=5)
 
 ---
 
@@ -114,6 +134,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
+
+---
+
+### [고양이 스트레스 줄이면 혈압·혈당 수치 정확해진다 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjT0tCVUlWWU4xWmI3VjR0cEtCSTRmYzBXblFCNXItYTJHdUM2ZmZRQWxxaHNZV3NQSENTWFdDeFFQNUt3M3FoNEVjZDM4bVFValBzdVlxQTJDNHVFSm04c0RSbW5XaEhMdFRJd0tB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjT0tCVUlWWU4xWmI3VjR0cEtCSTRmYzBXblFCNXItYTJHdUM2ZmZRQWxxaHNZV3NQSENTWFdDeFFQNUt3M3FoNEVjZDM4bVFValBzdVlxQTJDNHVFSm04c0RSbW5XaEhMdFRJd0tB?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6QXVKTWFrQTBfa2xPcHdNY2xrT1NPdmphZkplWHRseEVqQS1UdWNmdzNRQlRxcGYxSkRXWGdxdlZ1VjFmQVdpTkRBZDk4Z3dta1l0RndTbW9kZU9MMWhBUGYtQkR4Tkc2WUFWQ3I4cGtBZHhrV0ZUdUxDUVRNMHJ1LWt2dHJEVjByN2JYUnZlWjk1b1MxTWRTN3NtYTYxWnNmYUlRQVNhdw?oc=5)
-
----
-
-### [베타카로틴, 커큐민, 루테인의 배신?... 천연 색소도 고혈압 위험 높인다](https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVEd4RGF6eF9SYXdjNHlUcExpdUtaU2t2REFzcm1zNW5uWGl4TGRPV290cVZTQ2czbUJIWGJjMnN1ZEpCNmttN3dNZGppQjBxbTI4d0JhMGJBQUJFY2Fud0NUUDJpT0tlTFE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVEd4RGF6eF9SYXdjNHlUcExpdUtaU2t2REFzcm1zNW5uWGl4TGRPV290cVZTQ2czbUJIWGJjMnN1ZEpCNmttN3dNZGppQjBxbTI4d0JhMGJBQUJFY2Fud0NUUDJpT0tlTFE?oc=5)
-
----
-
-### [뇌졸중 예방하는 혈압 관리전략 '초기·저용량·병용'에 무게](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
-
-2026-12-17 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN21ERDYzYmZmY2NYOHJhS1FqTjROejNKbE9hRXhHSlZ4SjlVUlVqaXdmcFY4d0l0VGQ4SXpiNmJ6Z2c0b1MxcHE3QnloeExod2szN2ZPc3JLZVk0YkJaZDRTSEJRQXJlQjhv?oc=5)
-
----
-
-### [AHA·ACC, 발기부전을 심장질환 조기 경고 신호로 지정](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
-
-2026-12-17 <span class="news-indication-tag">심장질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [디지털포커스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EbExIenZBaDM1N1FORlhvaHMyUElZOF9qeU5zZGFkU3ZKam5pUUdpM1JKOWRfTFJ1MjZORG5WdkZVZnduS191MWhZTzlZU1FYSk4zbUVLMjdabE1nZlQ2dXpqU1hkNHFfQjdoUEczb3M?oc=5)
 
 ---
 

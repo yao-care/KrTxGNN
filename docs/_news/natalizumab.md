@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Natalizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # Natalizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Natalizumab 관련 뉴스는 무엇인가요?">
-<strong>Natalizumab</strong> 관련 뉴스는 현재 <strong>49건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Natalizumab</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (49건)
+## 관련 뉴스 (48건)
 
 ### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
 
@@ -516,16 +516,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
 
 출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jUFNkYVZvQzBzZnNuenFpUFMzNG5BYk43Sk9hUlNFUWo0UEVLdEhFTkJoVGd1RXV6aGxtX00xa3RFcExKb3A4UTVVYUlWenRUcGJQVC10clM4LUJOX2hMYkJyQnBpMVk?oc=5)
-
----
-
-### [지성 피부염과 건선을 구별하는 몇 가지 방법을 알려드립니다. 간과해서는 안 됩니다](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
-
-2026-12-01 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “건선” → 예측 적응증 ‘건선 (psoriasis)’ (L5)</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
 
 ---
 

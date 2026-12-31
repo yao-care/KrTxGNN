@@ -3,9 +3,9 @@ layout: default
 title: "HIV 감염 (hiv infectious disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 27개."
+description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 27개."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # HIV 감염 (hiv infectious disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="HIV 감염 (hiv infectious disease) 관련 뉴스는 무엇인가요?">
-<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 27개입니다.
+<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 27개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (9건)
 
 ### [질병 발생 예방, 조기 발견 및 원격 제어.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlgxV01PX1B5dUNQdTZFT25FTEdsS1RUbE12RkEtRjFXTHNxakQ2X0pyMkszNUZyTjFXQ0VxMGoyTjlsbm1oR0VKeGJiTGtWb1cyZHlKeUE3bEhLY2xuUklSY2tqa25wQk8wVEV3QTl3Nk1XVjBEWTRzb2l6aDFjQndXSVRaM0Vxc29IdHNrclY?oc=5)
 
@@ -120,14 +120,6 @@ last_modified_at: 2026-12-27
 2026-12-01
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
-
----
-
-### ['후천성면역결핍증 예방법→HIV 감염·관리 및 지원법' 변경 추진](https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGlvS0xJVzZLVURvYU9tOUFLVHRfZGh5YktKemM1NUVzSktsLTR5OXpmT1NCa1dVaFZhSkppanpibV9uTGZxUmlpNTBRRlhaN0NiSzNRNDNyZDNHek5yemRRcXVsSld0b1Roek1wa1NxUdIBdkFVX3lxTE1CUk9yenUzRHNqNlZLSWp0a2QzRk9kVUg3V3hIMzhkZzkzaHZkaWhWQ2puWjVhVnp1R2ppSUlZQ1BjOUc3WUswRkxXdnJwNFRJdG5hbkpDTTduRnVzS1A1VGVNWU1lcUktSkJTaWlSWjloTzRwRWc?oc=5)
-
-2026-12-01
-
-출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGlvS0xJVzZLVURvYU9tOUFLVHRfZGh5YktKemM1NUVzSktsLTR5OXpmT1NCa1dVaFZhSkppanpibV9uTGZxUmlpNTBRRlhaN0NiSzNRNDNyZDNHek5yemRRcXVsSld0b1Roek1wa1NxUdIBdkFVX3lxTE1CUk9yenUzRHNqNlZLSWp0a2QzRk9kVUg3V3hIMzhkZzkzaHZkaWhWQ2puWjVhVnp1R2ppSUlZQ1BjOUc3WUswRkxXdnJwNFRJdG5hbkpDTTduRnVzS1A1VGVNWU1lcUktSkJTaWlSWjloTzRwRWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Calcipotriol 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Calcipotriol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Calcipotriol 관련 뉴스는 무엇인가요?">
-<strong>Calcipotriol</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Calcipotriol</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (38건)
+## 관련 뉴스 (37건)
 
 ### [연말 앞두고 늘어난 ‘흑자·검버섯’ 고민… ‘리팟레이저’ 효과ㆍ만족도 높이려면?](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2QjNuSlhJanBoazVsY09hbVdQU3FkUWZ4UVRDX3FMZ25UMVJqWi1NTUtKNU5mUnVFVjFiVm0zd3o1RUhzODVvWndIUkE1ZFFJWDJwUzBCQ01xMHN1clZMa3dDRmRPV0RUajNtZw?oc=5)
 
@@ -411,16 +411,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHBTRjdQUGRYeVRfd3Mwa1pQdnVobWhiZHNwOTRubUMwRHQwRjZZZFBpNF9rTUI4Rkt2SzNDdWNMVHdmdDBiMU1lMTFSNWM1YmRQakVyYnJOaXRDUmwzb2hVLWNObllyUk9ZR0pQb3ZKdXl2U2h0TmlXMWZsNDlDcXF3?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE54cmFjR0h3aEtQOU00VUdsMU9hR3A3VW9SSDFlZEgwU2ZBalpiVi1peVZMMi1CY1c1M0JCX1hkUFY2SGlQVGszQ2Z0T1pqZFB6RUp6YXBMVVp0Z3ZELVExZmQyY05tblhRbzZWcg?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9VckpZMkZCZDgzVDloejVFR284VXpLeXh6aXZVeGsyR2NFVWt3OXFCWHotemp1eFFELThLZVV3QUwwRXhBSF9wb3oyS0pRUnlicEQxT2kwU3NHMEdINDVsN1FlQk1DVjgxTXR3?oc=5)
-
----
-
-### [지성 피부염과 건선을 구별하는 몇 가지 방법을 알려드립니다. 간과해서는 안 됩니다](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
-
-2026-12-01 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “건선” → 기존 적응증</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
 
 ---
 

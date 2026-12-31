@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etoposide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/etoposide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Etoposide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Etoposide 관련 뉴스는 무엇인가요?">
-<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Etoposide</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (47건)
+## 관련 뉴스 (50건)
 
 ### [집중탐구 기획기사 제21편 신장암과 방광암, 함께 비교해 보는 비뇨기계 암](https://news.google.com/rss/articles/CBMickFVX3lxTE5PVkdnNDdSRkdaNllvSXhSWTVzOVlCbGFRb0JPaXB4d2VfNk5sZ3cyUC1vQVRQTnJmSE1sTG0xcUlfeTJReUtrMUdlczJSZS1kVmM3czdDTFBJd2NjUGh1Q3FnZWl1V2oxZDF2eTFXNGt1dw?oc=5)
 
@@ -54,6 +54,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [임핀지, 소세포폐암 급여 확대 첫 관문 통과…플루빅토·다잘렉스 고배](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnZPNFk4VEZPa0tzOTVNZkpLZllOSEstLWoyOTI4Qk9Ccnk3UUpad01CLTNBc1BxQUM5SV9GbkVja1V2MkNkOEdXRzVRcEs5dG4yV2I3XzdxN1BHQzZlaGlkR3d4b1NXS1B2ZmxGX0ZKNDFrd0VhQ0NfWi1EcWNLeTAzTHRFeTBIdUVIRkd2dzJFX1NIU2dHZ05EX24?oc=5)
+
+2026-12-29 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnZPNFk4VEZPa0tzOTVNZkpLZllOSEstLWoyOTI4Qk9Ccnk3UUpad01CLTNBc1BxQUM5SV9GbkVja1V2MkNkOEdXRzVRcEs5dG4yV2I3XzdxN1BHQzZlaGlkR3d4b1NXS1B2ZmxGX0ZKNDFrd0VhQ0NfWi1EcWNLeTAzTHRFeTBIdUVIRkd2dzJFX1NIU2dHZ05EX24?oc=5)
+
+---
+
 ### [일본 후생노동성, 애스텔라스 방광암 병용요법 승인](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXljZHY4ZjBuVlpLT09ZVk1PUzVFVEc2LWlKMjhieS1oNGtSeWRYbVVXNnF6Nk55TXBYbHlvTnR6alNVSl9NZ01zNjhPcWV2bXBzVlJTTlVSZE5mV3dzV2xFeWV5YURzM21IMjd6TS0xTE5ab3FUZFM4WTQtZVExdTR1dndjZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">방광암</span>
@@ -61,6 +71,36 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
 
 출처: [데일리바이트](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXljZHY4ZjBuVlpLT09ZVk1PUzVFVEc2LWlKMjhieS1oNGtSeWRYbVVXNnF6Nk55TXBYbHlvTnR6alNVSl9NZ01zNjhPcWV2bXBzVlJTTlVSZE5mV3dzV2xFeWV5YURzM21IMjd6TS0xTE5ab3FUZFM4WTQtZVExdTR1dndjZw?oc=5)
+
+---
+
+### [임핀지, 소세포폐암 급여 확대 청신호…플루빅토는 암질심 고배](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KNzBCY3R3dXZGZ3R4UmdJaHFDY2FTclcxVzRlT2xpbUpBZWJqa3pPa1VhOGpfc3lpenlnZTBLd3NCNkV5bkFJLVRKUTBMdF9MbkVndjFGSlk1MEVZWV9fbkp0a2dtckZkUlpjcA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KNzBCY3R3dXZGZ3R4UmdJaHFDY2FTclcxVzRlT2xpbUpBZWJqa3pPa1VhOGpfc3lpenlnZTBLd3NCNkV5bkFJLVRKUTBMdF9MbkVndjFGSlk1MEVZWV9fbkp0a2dtckZkUlpjcA?oc=5)
+
+---
+
+### [임핀지 소세포폐암 급여 확대…플루빅토·다잘렉스는 고배](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pdnhKOHg2NWhLeHNTMEk2d3NuUzh3akRfYUpXNUZaUTI1WXBqRWNPNE9jcVNwbWpNNHlrWTY5dDdtM040cUl3b0JtR2JiUk1lbFpRT0VwbFpqd2dtM0dkdE13X05LUDVrbEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pdnhKOHg2NWhLeHNTMEk2d3NuUzh3akRfYUpXNUZaUTI1WXBqRWNPNE9jcVNwbWpNNHlrWTY5dDdtM040cUl3b0JtR2JiUk1lbFpRT0VwbFpqd2dtM0dkdE13X05LUDVrbEE?oc=5)
+
+---
+
+### [암질심, 임핀지 제한병기 소세포폐암 급여기준 설정](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5UGF0ZTdFNFRyUFVpSllRbF82R19POWwwalJNc211cHdQRXdXX19QSko0eGp5anVVRmtEQ200aXROOUZ3M3JqTFhhdnNkY05KcGxvak5qRUkxTkpTQ1B4MGE2LU0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5UGF0ZTdFNFRyUFVpSllRbF82R19POWwwalJNc211cHdQRXdXX19QSko0eGp5anVVRmtEQ200aXROOUZ3M3JqTFhhdnNkY05KcGxvak5qRUkxTkpTQ1B4MGE2LU0?oc=5)
 
 ---
 
@@ -501,16 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
 
 출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNUxIYW9nV0VVNk5QMW12MTFnczVTZ3FGUXROd1JSWGNVckY3ekRhdTJPY0JKblZzZjY3dXhRQldObjVvd2pFa041ZVpMNUF3aVQwRGxDQXgza3RDcjZVMTM2Mi1IQmZ6?oc=5)
-
----
-
-### [[단독] 지아이이노 'GI-101A', 방광암 2상서도 ORR 50% 재현…키트루다 불응 환자 종양 100% 소실도](https://news.google.com/rss/articles/CBMibEFVX3lxTE56a05yNzBWV3pEYm9Vb3lOejBXcHlwV2hMZzYxWTU1UUhoRmZfdFdWaEF2a3RrTks2MzJzdXk4cmpUN1VHa2xiS19iUGxsUl9aWWtid2xYQ21ZUkJIVnMwdm4zYkg1YTF1cUgwb9IBcEFVX3lxTE9mMzRlWHY5SjdxVHhGLVJLT0RnQzBuYmhURW1sUzN4QUxoVmJIOVF5OWcxWlJvZm1ZTlgyamtDWXE4bW9STjlBVGFyWktGVmw2TmZIQTdMV0U4YjJLSzNTSE9ISFR0ZG1WOUh6OFBxeEU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">종양</span> <span class="news-indication-tag">방광암</span>
-
-<span class="news-basis">연결 근거: “방광암” → 기존 적응증</span>
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE56a05yNzBWV3pEYm9Vb3lOejBXcHlwV2hMZzYxWTU1UUhoRmZfdFdWaEF2a3RrTks2MzJzdXk4cmpUN1VHa2xiS19iUGxsUl9aWWtid2xYQ21ZUkJIVnMwdm4zYkg1YTF1cUgwb9IBcEFVX3lxTE9mMzRlWHY5SjdxVHhGLVJLT0RnQzBuYmhURW1sUzN4QUxoVmJIOVF5OWcxWlJvZm1ZTlgyamtDWXE4bW9STjlBVGFyWktGVmw2TmZIQTdMV0U4YjJLSzNTSE9ISFR0ZG1WOUh6OFBxeEU?oc=5)
 
 ---
 

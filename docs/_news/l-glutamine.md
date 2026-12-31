@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "L-Glutamine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/l-glutamine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # L-Glutamine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="L-Glutamine 관련 뉴스는 무엇인가요?">
-<strong>L-Glutamine</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
+<strong>L-Glutamine</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/l-glutamine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
+
+### [나비한의원 최무환 원장, 기능성 소화불량 치료용 첩약 보험 적용 범위 조언](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VWkI4MnNtM1ZpcXRqVE1tc1daQ2huM255UVV3ZmpaUEZRQ2pPZWRXM1V5SFpiM3ZUZmYwNThmTFdIVEpsdGpnMzVmMmttSktxVEFfajlMWTdOcER4cWhmR1BOcjNXdjk2MnJrOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
+
+출처: [한국인포맥스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VWkI4MnNtM1ZpcXRqVE1tc1daQ2huM255UVV3ZmpaUEZRQ2pPZWRXM1V5SFpiM3ZUZmYwNThmTFdIVEpsdGpnMzVmMmttSktxVEFfajlMWTdOcER4cWhmR1BOcjNXdjk2MnJrOA?oc=5)
+
+---
+
+### [“추워지니 속도 더부룩”…한파에 소화불량, 왜?](https://news.google.com/rss/articles/CBMidkFVX3lxTE51SldJVm8zSFltZzNsRm5BTk8xb2lfSE00b3FZd3dFVjV4andPWVJSclRHYjg3a2lUVHhIUmxlbWpVdzV4UlJUQUFvYUtLeHBiQ0h4ekNWN0RjTUF6LTlKLVdJRzJYckFIVlBjV0Z0YmlSYk40WEHSAWZBVV95cUxPVkI5VjJHcmpqMTE4aFZuVTdKd0Z1dDdmSFZYVU9OdXoxd193cE0xNHlPR1F2d0xjRjc0dDZsbTI2Q005dkVFdklQYWJKRWtZX1VEa0xIVE9qLXctaFoxQUlPQ2txcEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE51SldJVm8zSFltZzNsRm5BTk8xb2lfSE00b3FZd3dFVjV4andPWVJSclRHYjg3a2lUVHhIUmxlbWpVdzV4UlJUQUFvYUtLeHBiQ0h4ekNWN0RjTUF6LTlKLVdJRzJYckFIVlBjV0Z0YmlSYk40WEHSAWZBVV95cUxPVkI5VjJHcmpqMTE4aFZuVTdKd0Z1dDdmSFZYVU9OdXoxd193cE0xNHlPR1F2d0xjRjc0dDZsbTI2Q005dkVFdklQYWJKRWtZX1VEa0xIVE9qLXctaFoxQUlPQ2txcEE?oc=5)
+
+---
 
 ### [[닥터 김덕규의 건강과 재생의학] 구강 염증과 아토피 피부염, 면역이라는 하나의 연결고리](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
 
@@ -51,6 +71,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
 
 출처: [청년일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
+
+---
+
+### ['10명 중 7명 생존' 한국 암 치료 성적표…오래 가는 소화불량은 주의 [수민이가 궁금해요]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tYmxvTlkxOUJyY280ekZoalVsNnh3OVE5SkI4ZVo2QWJucmJZUE1aZWJUOU9TZE45WWlKM2pvRktBQndNOU5id2dvT0ZNcVl0VGctT196bVLSAVdBVV95cUxOS3ItcXQtZmdKVHo0dUxKRXI4ZHN5WS1WMUhJZXNtX19vV2tra1FjVzJSMjBxVDdILTU4OFRTYm92RnV3bkdld0wyZDk5VlRhU0lZXzU3MGs?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tYmxvTlkxOUJyY280ekZoalVsNnh3OVE5SkI4ZVo2QWJucmJZUE1aZWJUOU9TZE45WWlKM2pvRktBQndNOU5id2dvT0ZNcVl0VGctT196bVLSAVdBVV95cUxOS3ItcXQtZmdKVHo0dUxKRXI4ZHN5WS1WMUhJZXNtX19vV2tra1FjVzJSMjBxVDdILTU4OFRTYm92RnV3bkdld0wyZDk5VlRhU0lZXzU3MGs?oc=5)
 
 ---
 
@@ -241,26 +271,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
-
----
-
-### [J&J, 아토피 피부염 이중항체 ‘JNJ-7528’ 임상2b상 성공…임상3상 추진](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE84ZGJxZ0NGeXV6aDZWNGxwOU1neE5XUEFsbmlvaUJtRVloOGZzaTVvRkFJU1NjNnR1REViRkFDUXQxRWxxQ0gzWmFZdnczUm5NSHhJeVRjMWJWd2dJS1hiV1VJMG1pbHFuZUxkS9IBcEFVX3lxTE9ZWHNTOFN0bHRSdjFGcFhFS2hVT1R6a3NCa0p4X0VGeGllRVpLWm9NUkhfQlJ0MkFpUDhySUJYekNuVVBDNXpsdXdaUUx1NHhlSXcxb3dHSF9LS1NkSnliV21sSmdWRVBoTE1oOGtYRUY?oc=5)
-
----
-
-### [지성 피부염과 건선을 구별하는 몇 가지 방법을 알려드립니다. 간과해서는 안 됩니다](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
-
-2026-12-01 <span class="news-indication-tag">건선</span> <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09vZGxsZnVrS2VNcDVUOHhickd4bVJydF9UTE8tdFhydGlSZ1BkSzJZaG1EcU5lLUt6Wnp4QWZfWDRZZFpvS2dia25sUk9xeUU3YUl2TktxZFFwakNqOUQ1NkFBSmhFcHBiTnFOOWh1OGlHLUJpYmlGQndpaEs4eUtEaTE5SGVRaUw3ZGIxME5BV3locjhtc0ItVF9XclBRR0xSNF9xY2pXNUVsemJReWVFZ18?oc=5)
 
 ---
 

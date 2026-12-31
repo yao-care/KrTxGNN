@@ -3,9 +3,9 @@ layout: default
 title: "류마티스관절염 (rheumatoid arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "류마티스관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 19건, 관련 의약품 49개."
+description: "류마티스관절염 (rheumatoid arthritis) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 49개."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # 류마티스관절염 (rheumatoid arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="류마티스관절염 (rheumatoid arthritis) 관련 뉴스는 무엇인가요?">
-<strong>류마티스관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 관련 의약품은 49개입니다.
+<strong>류마티스관절염 (rheumatoid arthritis)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 49개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -75,7 +75,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (19건)
+## 관련 뉴스 (18건)
 
 ### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 
@@ -218,14 +218,6 @@ last_modified_at: 2026-12-28
 2026-12-04
 
 출처: [BRIC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
-
----
-
-### [[베리타스알파] 한양대-경희대 공동연구팀, 류마티스 관절염 유전 영역 29곳 발견](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycFZPTHF0SzZHU1FZSjVfdmF5SDRYNUtFMXJOdEljbzZWQ3owaGtNRVJwcGM5eFNPZGtRbFp0eFhjN3ExVjdHMjQwS3FTelk0OXlvWDZLRldROFZJVUtuN012SHJKVWRJV3c?oc=5)
-
-2026-12-01
-
-출처: [뉴스H](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycFZPTHF0SzZHU1FZSjVfdmF5SDRYNUtFMXJOdEljbzZWQ3owaGtNRVJwcGM5eFNPZGtRbFp0eFhjN3ExVjdHMjQwS3FTelk0OXlvWDZLRldROFZJVUtuN012SHJKVWRJV3c?oc=5)
 
 ---
 

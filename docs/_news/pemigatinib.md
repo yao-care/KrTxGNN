@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pemigatinib 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/pemigatinib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Pemigatinib 관련 뉴스
@@ -95,7 +95,7 @@ last_modified_at: 2026-12-29
 
 ### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
-2026-12-25 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+2026-12-25 <span class="news-indication-tag">알츠하이머</span> <span class="news-indication-tag">항암</span> <span class="news-indication-tag">루게릭병</span>
 
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 

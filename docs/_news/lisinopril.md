@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lisinopril 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Lisinopril 관련 뉴스
@@ -39,6 +39,46 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [스마트폰이 운동 목표 자동 안내…당뇨병 환자 혈당 조절에 도움](https://news.google.com/rss/articles/CBMibkFVX3lxTFBna1JVOUtKOVg3MENMSjA3M1R0OHdBdVdhSDVWcEttWXFScTExNHc4R3h4YlNWdllIVGZoc0E2TmJyMnNGZnFDT2FMbTVIaGhhczMzNlctazJoTlRDSjU4ZGRlUVYtOS1YZHNLaWpn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTFBna1JVOUtKOVg3MENMSjA3M1R0OHdBdVdhSDVWcEttWXFScTExNHc4R3h4YlNWdllIVGZoc0E2TmJyMnNGZnFDT2FMbTVIaGhhczMzNlctazJoTlRDSjU4ZGRlUVYtOS1YZHNLaWpn?oc=5)
+
+---
+
+### ["한 번에 걷기" vs "나눠 걷기"…혈당 잡는 승자는?](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4ekdscGJRb3R6U0h2TVA1S0R2d0FRYVI5Ry13bHF5TGxtNWJNMGZTRkRCcWFLRVVET0xUU0M0WWd5YlVKR0ZtejM3X1NXdXBRLWlKd253?oc=5)
+
+2026-12-31 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4ekdscGJRb3R6U0h2TVA1S0R2d0FRYVI5Ry13bHF5TGxtNWJNMGZTRkRCcWFLRVVET0xUU0M0WWd5YlVKR0ZtejM3X1NXdXBRLWlKd253?oc=5)
+
+---
+
+### [​당뇨병약 두 종류 함께 사용했더니… 심장 주변 지방 23% 줄어](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hbVMySFVkV2J5Qy1yeDlyZC1JY19yMUJWZi11VFMyTExSMjZRSWVvX0NkcTczUFNGdWU3Z1lOa2FqeHBYU05yRDdQeTc3RmtxZWVQZm1ZSC1XQVd4TlM4VXJIOGRXb2k4Q1RzczZRTmdDdG02Q0cySWx5Z1VtSlU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hbVMySFVkV2J5Qy1yeDlyZC1JY19yMUJWZi11VFMyTExSMjZRSWVvX0NkcTczUFNGdWU3Z1lOa2FqeHBYU05yRDdQeTc3RmtxZWVQZm1ZSC1XQVd4TlM4VXJIOGRXb2k4Q1RzczZRTmdDdG02Q0cySWx5Z1VtSlU?oc=5)
+
+---
+
+### [나이 들면 떨어지는 기억력, 장내 세균이 원인일까](https://news.google.com/rss/articles/CBMibEFVX3lxTE9UTlgtVVdWaXRqeUp4dC1FQ3B5VWo5NGxpTHZ6NEdPcTRDWkN5cy1pRjNKU1ZmV3MzdldrbTlxdjR3a2ROQnhoM1A3ZUQtNFFmV2JzcTU2WVRZa09GTVVtN0dCajRzZEIzc0d5LQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">혈당</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE9UTlgtVVdWaXRqeUp4dC1FQ3B5VWo5NGxpTHZ6NEdPcTRDWkN5cy1pRjNKU1ZmV3MzdldrbTlxdjR3a2ROQnhoM1A3ZUQtNFFmV2JzcTU2WVRZa09GTVVtN0dCajRzZEIzc0d5LQ?oc=5)
+
+---
 
 ### [당뇨병약 2가지 ‘이렇게’ 조합했더니, 심장 건강도 지킨다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWUxqRi1hNlpkdzRYOUZEYkhDVGJLSndaVEtDZkE1dEZSOFlURVhmZ2gtb2t2dTZOcFZBM1RVcVY0d2FQS1VqVFdiN2tTalljUzRkSFNaQ0NPQjV2R1E3YWFzdlpvYXNsLXc?oc=5)
 
@@ -77,6 +117,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [현대건강신문](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBocXhKLTBhaFhVc3g3Y2NYRnVYcUVTbkhWTUo3OW42RFVMNXdROUEydHlOMmtnNEYzeXVyemVYV29yRmxTNTdRVTVkcDUwTm5O?oc=5)
+
+---
+
+### [건강검진의 ‘숨은 경고’ 당화혈색소…공복혈당 정상인데 당뇨병 전단계?](https://news.google.com/rss/articles/CBMiaEFVX3lxTE41THZSblBNa3U1UXJOSHBtZ2RNX284bzIxaVdKeFlseU85amx4RFdNeXI2a0RObnFSbldfMWdPNEtEZDE0T3N6SGI2U3cyZmFMSThyRHRyQUtCVnlxS25ab0libmRuc0p00gFsQVVfeXFMTm1OU0NXTGkwVngwbmF4UWdKWnBSbXpfSmlGeThaNG9fQ1UtZlNsT18tcjl6a1p3QzRoSURtbmI2VEVqU19VMUlCMFdfWGxJX1ZHeko5bnNqaGdULXJ5MXFRaWJqNXFVS1BHOVZZ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [이모작뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE41THZSblBNa3U1UXJOSHBtZ2RNX284bzIxaVdKeFlseU85amx4RFdNeXI2a0RObnFSbldfMWdPNEtEZDE0T3N6SGI2U3cyZmFMSThyRHRyQUtCVnlxS25ab0libmRuc0p00gFsQVVfeXFMTm1OU0NXTGkwVngwbmF4UWdKWnBSbXpfSmlGeThaNG9fQ1UtZlNsT18tcjl6a1p3QzRoSURtbmI2VEVqU19VMUlCMFdfWGxJX1ZHeko5bnNqaGdULXJ5MXFRaWJqNXFVS1BHOVZZ?oc=5)
 
 ---
 
@@ -130,6 +180,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [벽에 기대 2분 버텼더니 혈압이 8.2 떨어졌다…270개 연구가 뒤집은 운동 순위](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZG9FWERNakJLcDBZZlFrUkl2OFhzNVVGV3J2ZXk4azZ0T0hKS0h0UHRmMHo0Tm9zNlFVTHRhdFZBcEViUzhEZHdEV1BXSnFjMUNwU1oyVnNKNTAxMU5UbUpESlA3ajg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZG9FWERNakJLcDBZZlFrUkl2OFhzNVVGV3J2ZXk4azZ0T0hKS0h0UHRmMHo0Tm9zNlFVTHRhdFZBcEViUzhEZHdEV1BXSnFjMUNwU1oyVnNKNTAxMU5UbUpESlA3ajg?oc=5)
+
+---
+
 ### [점심 맛있게 먹고 카페에 앉아 수다 타임?···건강 위해 식후 딱 ‘10분’만 투자하세요](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OLV80eGpfSUowa0gxRTJxTGJ5T2l1MWpnNUxuRlZNaEdaRUNwdDJFeXJfLWE5TzMxV3lKYW1hcGhnZGxGb00zVDJyMTJtVkFRelFpcWhHTkVHQdIBX0FVX3lxTFBZWkF4OHdjeVJlYVF4c3FwSkJYSGVUTTZiXzBORE9DektOZkVSWFlpREpZbmRNUXIyNlpLRllUaWc0c0FhRmwtYXEwX0U2c004aUxKSUE0R1pkNFFZWFJV?oc=5)
 
 2026-12-28 <span class="news-indication-tag">혈당</span>
@@ -147,6 +207,26 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
 
 출처: [스포츠동아](https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dk5XNWR6b0hMRkl1VS1NQXVrRmplSWhnaUFwdFVZSlllMFp1OEJvQW1CbjZHcDFRaTNvbE1Pb0w1UlpLNnVKSzNNM2JFcm9IckhqN1hrdl8yYnNBLU92Y2txSk5oMW12ei1EN0xLaw?oc=5)
+
+---
+
+### [지역 소아 당뇨 진료 강화…튼튼어린이병원, 협력 진료체계 도입](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuY1lYdWNDVk5zUnQtb3dGWkoxVXlzV2VxdENFNjBBYjlQWlZHYVcwM0N6dkxLN1dwYkxnVWEzenMyWDVCanktMjMyZmpnWFplRjdhRHdGVDc3QlE1RnVSRjRsWTZyNjF1?oc=5)
+
+2026-12-28 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuY1lYdWNDVk5zUnQtb3dGWkoxVXlzV2VxdENFNjBBYjlQWlZHYVcwM0N6dkxLN1dwYkxnVWEzenMyWDVCanktMjMyZmpnWFplRjdhRHdGVDc3QlE1RnVSRjRsWTZyNjF1?oc=5)
+
+---
+
+### [튼튼어린이병원, 소아 당뇨 진료에 다직종 협력체계 적용](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByaDhyWDlsUEVZLXpFRUE3S2JwTzBpWEhyNTluMjEwdHZaa3h0NV9ibm54eE1saEdNUWNqOC1ZdVY0aFhFd3JtWm1SSlVpenJBWnVFbkozVEpzb1A2V0Ntd0RoQnE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">당뇨</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByaDhyWDlsUEVZLXpFRUE3S2JwTzBpWEhyNTluMjEwdHZaa3h0NV9ibm54eE1saEdNUWNqOC1ZdVY0aFhFd3JtWm1SSlVpenJBWnVFbkozVEpzb1A2V0Ntd0RoQnE?oc=5)
 
 ---
 
@@ -310,6 +390,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [고양이 스트레스 줄이면 혈압·혈당 수치 정확해진다 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjT0tCVUlWWU4xWmI3VjR0cEtCSTRmYzBXblFCNXItYTJHdUM2ZmZRQWxxaHNZV3NQSENTWFdDeFFQNUt3M3FoNEVjZDM4bVFValBzdVlxQTJDNHVFSm04c0RSbW5XaEhMdFRJd0tB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈당” → 기존 적응증; “혈압” → 기존 적응증</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjT0tCVUlWWU4xWmI3VjR0cEtCSTRmYzBXblFCNXItYTJHdUM2ZmZRQWxxaHNZV3NQSENTWFdDeFFQNUt3M3FoNEVjZDM4bVFValBzdVlxQTJDNHVFSm04c0RSbW5XaEhMdFRJd0tB?oc=5)
+
+---
+
 ### [발톱 깎다 작은 상처…대수롭지 않게 넘겼다가 ‘발 절단’ 위기](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nOGZ5cE9DZWNSVlNMRllHZ3BQczZqRC1IZmVsYUlwblNNbzVPVl8yckRHbXhVbmtHd0h4dXVvd211S0hRT2g5dno4bkFyMVBjMFNhbmFMNmtCSHNYWnhXQ0tR?oc=5)
 
 2026-12-25 <span class="news-indication-tag">당뇨</span>
@@ -447,96 +537,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UHFCMTMzN2NoMHBvUnFCYkRzS1kwckNTbGlnai1NQkxDX0d2RWhwRElRWEd2V09wUjdVNHpIY1VCcS03SVduSjJnc3BpeGMxOTdSNGxEVjBYZl9DUXJqeWdWQlc?oc=5)
-
----
-
-### [“밥, 보온모드로 절대 보관하지 마세요”…귀찮아도 식혀 먹어야 하는 이유 [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KaFBvazNqQ0pmWmZtZ3VWcmg1aDRjZWZ2dkdMd0R2QkFYZkdnbnlyTDJOUmtuVk5VQmxadWlrbW5rZC1YNFBVazk2T0RIMGZRWmfSAVNBVV95cUxNNjBnMzRhcUdxOEoxY0RaSVQ4MXFPYkIxTVNDanJTX1lIaHV0WnN5ZldMc2tiaUpJQ1NHMHJlcUZFZHJpNTVLbWttdHFUMS1Pb1p2dw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KaFBvazNqQ0pmWmZtZ3VWcmg1aDRjZWZ2dkdMd0R2QkFYZkdnbnlyTDJOUmtuVk5VQmxadWlrbW5rZC1YNFBVazk2T0RIMGZRWmfSAVNBVV95cUxNNjBnMzRhcUdxOEoxY0RaSVQ4MXFPYkIxTVNDanJTX1lIaHV0WnN5ZldMc2tiaUpJQ1NHMHJlcUZFZHJpNTVLbWttdHFUMS1Pb1p2dw?oc=5)
-
----
-
-### [겨울철 발 시리다고 온열기구 썼다가…당뇨발, 작은 상처도 주의](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IckNlTVdvVW9hQmxOdHFKd0kwcUo2eVlrbVMxaF9uZHVWVFR1dW80OVdGc3h6VWxmYjZSVk95NE9BREUtVGZvdWV2anhuRDRBZm1rNnhpZjBQakZwNWNCR2l5SQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">당뇨</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [쿠키메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IckNlTVdvVW9hQmxOdHFKd0kwcUo2eVlrbVMxaF9uZHVWVFR1dW80OVdGc3h6VWxmYjZSVk95NE9BREUtVGZvdWV2anhuRDRBZm1rNnhpZjBQakZwNWNCR2l5SQ?oc=5)
-
----
-
-### [서울대병원, 감각신경 활성화로 당뇨병성 위마비 개선 가능성 확인](https://news.google.com/rss/articles/CBMiakFVX3lxTE1aeDU0Q0JNeXllZTdCV2t6U2VBMXZUQWZ2cWxkNV9LMVJLdUFJNkdqVFRTcllmN1BjUUNkZ2VzXzEzc1p0UzZOR3RrQURXSmllU2w5YkRBWmM0UWZlVUwwWWlSMS14N2FFQXc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE1aeDU0Q0JNeXllZTdCV2t6U2VBMXZUQWZ2cWxkNV9LMVJLdUFJNkdqVFRTcllmN1BjUUNkZ2VzXzEzc1p0UzZOR3RrQURXSmllU2w5YkRBWmM0UWZlVUwwWWlSMS14N2FFQXc?oc=5)
-
----
-
-### [당뇨병 환자 538만명 넘어…경기 107만·서울 69만 최다](https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMjAzT1BZTWRHRkVJV191RjlSQlpZUnFZZ092WWt3WGs3RzZ0aUtxQm5Ob3FONE0xaGgzRnNoTDdGTE44RDV3ck5PQWpMSEE1RnUyaVFrbGRtQnZzWmZoRmdkcnJyeUc1UGJwU2JB?oc=5)
-
-2026-12-24 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMjAzT1BZTWRHRkVJV191RjlSQlpZUnFZZ092WWt3WGs3RzZ0aUtxQm5Ob3FONE0xaGgzRnNoTDdGTE44RDV3ck5PQWpMSEE1RnUyaVFrbGRtQnZzWmZoRmdkcnJyeUc1UGJwU2JB?oc=5)
-
----
-
-### [지중해식 식단에 열량 제한·운동을 더했더니 당뇨 발생 위험 31% 낮아졌다](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzNWlPaVpNVGVuck50eHJwbG5PajNUVlVHX0VoZFd6N1JtYzltUkROa2lnaUdra2YtSndDMEx5VktaTjQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">당뇨</span>
-
-<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzNWlPaVpNVGVuck50eHJwbG5PajNUVlVHX0VoZFd6N1JtYzltUkROa2lnaUdra2YtSndDMEx5VktaTjQ?oc=5)
-
----
-
-### [[건강 돋보기] 2형 당뇨병 환자, 저체중이면 비만보다 위장관암 사망 위험↑](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DTGV3NDlmZGFPYTh1UDRsRUdmRF9OZHdCcVdFYjRnTEdQTWRNOGdEN0hzS0ZMQlpieGxMS2toWkE2Q2lObXU3MTNrb2pjSjFFZW9DX3lpVzQyMkI2WFNITHoyMGlTUGpFNmc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5DTGV3NDlmZGFPYTh1UDRsRUdmRF9OZHdCcVdFYjRnTEdQTWRNOGdEN0hzS0ZMQlpieGxMS2toWkE2Q2lObXU3MTNrb2pjSjFFZW9DX3lpVzQyMkI2WFNITHoyMGlTUGpFNmc?oc=5)
-
----
-
-### [“당뇨병 시작됐다는 신호”… 의사 경고한 ‘위험한 식후 증상’](https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5)
-
----
-
-### [20대인데 벌써 고혈압약이라니⋯내 딸도 혹시 자가면역병?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51bVVWc2h0YmZBbmg3VnhUSlIyQ1IyRFpUMHphYUpWS0xVa3JibXN3emQzVFRsbmR6NThQemIyMHBCdw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51bVVWc2h0YmZBbmg3VnhUSlIyQ1IyRFpUMHphYUpWS0xVa3JibXN3emQzVFRsbmR6NThQemIyMHBCdw?oc=5)
-
----
-
-### [소화불량 이후 당뇨병도 진단받았다?](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
-
-2026-12-23 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">소화불량</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
 
 ---
 

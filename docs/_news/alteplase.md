@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Alteplase 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/alteplase/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Alteplase 관련 뉴스
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [​당뇨병약 두 종류 함께 사용했더니… 심장 주변 지방 23% 줄어](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hbVMySFVkV2J5Qy1yeDlyZC1JY19yMUJWZi11VFMyTExSMjZRSWVvX0NkcTczUFNGdWU3Z1lOa2FqeHBYU05yRDdQeTc3RmtxZWVQZm1ZSC1XQVd4TlM4VXJIOGRXb2k4Q1RzczZRTmdDdG02Q0cySWx5Z1VtSlU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hbVMySFVkV2J5Qy1yeDlyZC1JY19yMUJWZi11VFMyTExSMjZRSWVvX0NkcTczUFNGdWU3Z1lOa2FqeHBYU05yRDdQeTc3RmtxZWVQZm1ZSC1XQVd4TlM4VXJIOGRXb2k4Q1RzczZRTmdDdG02Q0cySWx5Z1VtSlU?oc=5)
+
+---
 
 ### [41세에 발생하는 심근경색: 이상지질혈증으로 인한 위험성은 종종 간과됩니다.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlMtR2tjS2NNMnY5ZnpjT2p0NVZhOWdlcl9WOVNCeF9qcFRrMW1VSjU5dDRqMlpHc1RnWGE1VEM4WnlkSEhKdGxYOUpWYWs2RDdlY3g0Wl9CRV9UQlZnRkQ3SnF6c0poRUZidVVmdUJXMTVyOTU4N3B3UEtWNWw4M3prVDdGVUNmektKdURndXZRQ2FHNzFr?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SbFJva2VoLUZxZlRWUnZsSTIwM3ZJMThkRWtwS1NkZXR2QWNOYV83V3JhQzd6WF8yVG91dWFMQmE3MXl4MDF6QmcwTnFzUHQybDk0?oc=5)
-
----
-
-### [독감 확진 후 일주일…심근경색 위험 6배 상승 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RRnBiaXhXR01YV0dORmpnUkRlNDE5M0FucHM4WUxmUkJsNF95X3RMZ0I2NHJONjJaSjN1SlpEdjZVS0stMU10U3FMRWJ3RWdaZHFv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RRnBiaXhXR01YV0dORmpnUkRlNDE5M0FucHM4WUxmUkJsNF95X3RMZ0I2NHJONjJaSjN1SlpEdjZVS0stMU10U3FMRWJ3RWdaZHFv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Famciclovir 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Famciclovir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Famciclovir 관련 뉴스는 무엇인가요?">
-<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (26건)
+## 관련 뉴스 (34건)
+
+### [수두 면역 공백, 영유아 넘어 학령기까지…예방접종 전략 재점검해야](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFRSR0ZSUTdvZzFHQy1mdlZ2TDdTZ2NraUFMQzZQSWd6WjhlTWhjcUd4ZDBtWExoeGhSRFlGSG8td24tMGQtNmRuZG1oaE9seGlYMlNTV2g0aW85MGI3dVZwRVZYeWdBWGpVZXdkb2k0c0hYYnczOTdhWGNLRi12UUtQUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFRSR0ZSUTdvZzFHQy1mdlZ2TDdTZ2NraUFMQzZQSWd6WjhlTWhjcUd4ZDBtWExoeGhSRFlGSG8td24tMGQtNmRuZG1oaE9seGlYMlNTV2g0aW85MGI3dVZwRVZYeWdBWGpVZXdkb2k0c0hYYnczOTdhWGNLRi12UUtQUQ?oc=5)
+
+---
+
+### [1~4세 아동 절반 가까이 수두 항체 없어⋯“2회 접종 검토해야”](https://news.google.com/rss/articles/CBMiQkFVX3lxTE95WU9Tand6ai1hWHpxUEctajZsQlAyM3Btcy1FVXEwNjhsZEprR3RVTDJlTWRsWjBFdUxNbGQ2d0F1dw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE95WU9Tand6ai1hWHpxUEctajZsQlAyM3Btcy1FVXEwNjhsZEprR3RVTDJlTWRsWjBFdUxNbGQ2d0F1dw?oc=5)
+
+---
+
+### [수두 항체 없는 아이들…1~4세 절반만 면역, 학령기로 공백 이동](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PUmxXRkV2cFU2Q3ZnS3dFa3dPSllNeVN4Z3FoZVFkMkRCdXBRVUVabzY1MjFlblp5NXhsVHM2bVBCbDlUT1JDY3YwMGhwVERLQXJvei1JZXFpZ3VL?oc=5)
+
+2026-12-30 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [뉴스1](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PUmxXRkV2cFU2Q3ZnS3dFa3dPSllNeVN4Z3FoZVFkMkRCdXBRVUVabzY1MjFlblp5NXhsVHM2bVBCbDlUT1JDY3YwMGhwVERLQXJvei1JZXFpZ3VL?oc=5)
+
+---
+
+### [국내 영유이·학령기 아동에 수두-대상포진 바이러스 '면역 공백' 확인](https://news.google.com/rss/articles/CBMickFVX3lxTE8zWExDbFJQWnVZNVBVc18tTF9DbVJoQWZSZDBqSkFzUGJydTI1RnNCaGRCZWRqZkNMSlM0c0M3endJUkh2UkdKNW1GTTZPY0kyazVQWEVpdnhqZVp1MGZmaXc4V2lIamx1dnl5UDVnSk9Ld9IBdkFVX3lxTE8tVlNPdjZGc3NMcVJSeDZ4SUR4Z1RsX3RyNkEyYnNUQXpTY1ZvWGstbk45UlZSTTEtTE5kVXVkOGc0RHBnXzF1VjRRUmJHcDVReVhfTFJHZy1wbVExOGE1UjQzRVNuVV93UUJzakFWUkpFdHNrekE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE8zWExDbFJQWnVZNVBVc18tTF9DbVJoQWZSZDBqSkFzUGJydTI1RnNCaGRCZWRqZkNMSlM0c0M3endJUkh2UkdKNW1GTTZPY0kyazVQWEVpdnhqZVp1MGZmaXc4V2lIamx1dnl5UDVnSk9Ld9IBdkFVX3lxTE8tVlNPdjZGc3NMcVJSeDZ4SUR4Z1RsX3RyNkEyYnNUQXpTY1ZvWGstbk45UlZSTTEtTE5kVXVkOGc0RHBnXzF1VjRRUmJHcDVReVhfTFJHZy1wbVExOGE1UjQzRVNuVV93UUJzakFWUkpFdHNrekE?oc=5)
+
+---
+
+### ["1~4세 절반은 수두 항체 없다"…코로나19 이후 면역 공백 '5~9세'로 이동](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uX0dBTWtIUWJvV1NxWTZ3UEtkemVKck52OTNKX1dnZG1TSmgyYTRMUDhZTmg2SnpDUjVKcGNMT0RCUDdyOHFRYmRZRy1lb3VIUjd3U3pCNURmcDUyRFV0bTdnQ1hxZ19PZmQzaFNtaU11UnlzcFpCTw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uX0dBTWtIUWJvV1NxWTZ3UEtkemVKck52OTNKX1dnZG1TSmgyYTRMUDhZTmg2SnpDUjVKcGNMT0RCUDdyOHFRYmRZRy1lb3VIUjd3U3pCNURmcDUyRFV0bTdnQ1hxZ19PZmQzaFNtaU11UnlzcFpCTw?oc=5) · [헬스오](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rSXFvRTM0bHVXeXJ4U0JiYWk2ejZ0eWpqR3FLRHhueWMwdUVNMVB1aV9jSktRMHlYZ19DOFdsVjNWbnQxWXc2SjByVzBRM0JVLW1JdWM1WVo?oc=5)
+
+---
+
+### [1~4세 아이 절반 수두 항체 없어…학령기 아동 면역 공백 발생](https://news.google.com/rss/articles/CBMiakFVX3lxTE5fV2VqWU5LeGlQaFJiYWMxV01qd2k4M19vNlRqdDRyZF9FS0xSMGhKTDJYZmw3QlNweTZWb00td18tRmdkRUFrUGVMdzRBRkhfcGI0azFsZ0RyTHE3b2FsWnlvR3dqQnJJa3c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5fV2VqWU5LeGlQaFJiYWMxV01qd2k4M19vNlRqdDRyZF9FS0xSMGhKTDJYZmw3QlNweTZWb00td18tRmdkRUFrUGVMdzRBRkhfcGI0azFsZ0RyTHE3b2FsWnlvR3dqQnJJa3c?oc=5)
+
+---
+
+### [11~1월은 수두가 느는 때, 물집이 모두 딱지가 될 때까지 등원을 쉬어요](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OaU1tcmVjZjBuU0ZnZ1VMaGp2bjBKT3ZsRGxLWWxjb0FVRFFINDZfZlVoVVFaYzF4eElPVUVVc3R4a1prZlhUTzFLNlk4YWFsMmFPcmMzNEhScU1sSVIzSW05dmpVYkY5V0ZaVw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [베이비뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OaU1tcmVjZjBuU0ZnZ1VMaGp2bjBKT3ZsRGxLWWxjb0FVRFFINDZfZlVoVVFaYzF4eElPVUVVc3R4a1prZlhUTzFLNlk4YWFsMmFPcmMzNEhScU1sSVIzSW05dmpVYkY5V0ZaVw?oc=5)
+
+---
+
+### [1~4세 아동 절반 ‘수두 항체’ 없다…5~9세 ‘면역 사각지대’](https://news.google.com/rss/articles/CBMickFVX3lxTE1sVWlNZ0NOZmVtcHpWcmNTU1I2WC12cy1YYkt5bVdFc0kyUk5IMGg3dEJTbTk4TWt3SjJmZkNudGZUelZvcTg2UUdvX0FUMzdXQnF0Z3hhdGFhcDhra19GVDhuUmktSDVPUFBsZDA1bHJpUdIBckFVX3lxTE1sVWlNZ0NOZmVtcHpWcmNTU1I2WC12cy1YYkt5bVdFc0kyUk5IMGg3dEJTbTk4TWt3SjJmZkNudGZUelZvcTg2UUdvX0FUMzdXQnF0Z3hhdGFhcDhra19GVDhuUmktSDVPUFBsZDA1bHJpUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">수두</span>
+
+<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
+
+출처: [메가경제](https://news.google.com/rss/articles/CBMickFVX3lxTE1sVWlNZ0NOZmVtcHpWcmNTU1I2WC12cy1YYkt5bVdFc0kyUk5IMGg3dEJTbTk4TWt3SjJmZkNudGZUelZvcTg2UUdvX0FUMzdXQnF0Z3hhdGFhcDhra19GVDhuUmktSDVPUFBsZDA1bHJpUdIBckFVX3lxTE1sVWlNZ0NOZmVtcHpWcmNTU1I2WC12cy1YYkt5bVdFc0kyUk5IMGg3dEJTbTk4TWt3SjJmZkNudGZUelZvcTg2UUdvX0FUMzdXQnF0Z3hhdGFhcDhra19GVDhuUmktSDVPUFBsZDA1bHJpUQ?oc=5)
+
+---
 
 ### [롱코비드 환자, 16주 원격 집단치료 후 우울·불안 완화](https://news.google.com/rss/articles/CBMibEFVX3lxTE5HZWZSeWVxeWtDSjF4Qm84LTlZNzQzZ1VfYnd0MnRhdVhFX25XcWt4QmFtcmdRZ0VsV25XOXRhZnoxOUI0QmlTQmY5SXdaejE1Y0JSdUVUMlNPREJFeTQ5YjE2OThjbWhzaDNGaw?oc=5)
 

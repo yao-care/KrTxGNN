@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Atezolizumab 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/atezolizumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Atezolizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Atezolizumab 관련 뉴스는 무엇인가요?">
-<strong>Atezolizumab</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Atezolizumab</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/atezolizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (13건)
+## 관련 뉴스 (17건)
+
+### [임핀지, 소세포폐암 급여 확대 첫 관문 통과…플루빅토·다잘렉스 고배](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnZPNFk4VEZPa0tzOTVNZkpLZllOSEstLWoyOTI4Qk9Ccnk3UUpad01CLTNBc1BxQUM5SV9GbkVja1V2MkNkOEdXRzVRcEs5dG4yV2I3XzdxN1BHQzZlaGlkR3d4b1NXS1B2ZmxGX0ZKNDFrd0VhQ0NfWi1EcWNLeTAzTHRFeTBIdUVIRkd2dzJFX1NIU2dHZ05EX24?oc=5)
+
+2026-12-29 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnZPNFk4VEZPa0tzOTVNZkpLZllOSEstLWoyOTI4Qk9Ccnk3UUpad01CLTNBc1BxQUM5SV9GbkVja1V2MkNkOEdXRzVRcEs5dG4yV2I3XzdxN1BHQzZlaGlkR3d4b1NXS1B2ZmxGX0ZKNDFrd0VhQ0NfWi1EcWNLeTAzTHRFeTBIdUVIRkd2dzJFX1NIU2dHZ05EX24?oc=5)
+
+---
+
+### [임핀지, 소세포폐암 급여 확대 청신호…플루빅토는 암질심 고배](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KNzBCY3R3dXZGZ3R4UmdJaHFDY2FTclcxVzRlT2xpbUpBZWJqa3pPa1VhOGpfc3lpenlnZTBLd3NCNkV5bkFJLVRKUTBMdF9MbkVndjFGSlk1MEVZWV9fbkp0a2dtckZkUlpjcA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KNzBCY3R3dXZGZ3R4UmdJaHFDY2FTclcxVzRlT2xpbUpBZWJqa3pPa1VhOGpfc3lpenlnZTBLd3NCNkV5bkFJLVRKUTBMdF9MbkVndjFGSlk1MEVZWV9fbkp0a2dtckZkUlpjcA?oc=5)
+
+---
+
+### [임핀지 소세포폐암 급여 확대…플루빅토·다잘렉스는 고배](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pdnhKOHg2NWhLeHNTMEk2d3NuUzh3akRfYUpXNUZaUTI1WXBqRWNPNE9jcVNwbWpNNHlrWTY5dDdtM040cUl3b0JtR2JiUk1lbFpRT0VwbFpqd2dtM0dkdE13X05LUDVrbEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pdnhKOHg2NWhLeHNTMEk2d3NuUzh3akRfYUpXNUZaUTI1WXBqRWNPNE9jcVNwbWpNNHlrWTY5dDdtM040cUl3b0JtR2JiUk1lbFpRT0VwbFpqd2dtM0dkdE13X05LUDVrbEE?oc=5)
+
+---
+
+### [암질심, 임핀지 제한병기 소세포폐암 급여기준 설정](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5UGF0ZTdFNFRyUFVpSllRbF82R19POWwwalJNc211cHdQRXdXX19QSko0eGp5anVVRmtEQ200aXROOUZ3M3JqTFhhdnNkY05KcGxvak5qRUkxTkpTQ1B4MGE2LU0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5UGF0ZTdFNFRyUFVpSllRbF82R19POWwwalJNc211cHdQRXdXX19QSko0eGp5anVVRmtEQ200aXROOUZ3M3JqTFhhdnNkY05KcGxvak5qRUkxTkpTQ1B4MGE2LU0?oc=5)
+
+---
 
 ### [임핀지, 소세포폐암 급여기준 설정…삼중음성 유방암 항암요법도 포함](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcEx2bEZPNXlJazB5MEtzU09KdHB0emNQdURqVWpZYnJfeUxKZFlyUVc5Ny00cmFHbzVycnJ5dkpvelBlaTItaGhhTzJLZjdhaEdaQlphZm5qVkdXbkxIUFgtSV9MMTd0?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fludrocortisone 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Fludrocortisone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Fludrocortisone 관련 뉴스는 무엇인가요?">
-<strong>Fludrocortisone</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Fludrocortisone</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-29
 <li>원발성 피부 T세포 림프종 (primary cutaneous T-cell lymphoma)</li>
 <li>cystic teratoma</li>
 <li>spinal cord dermoid cyst</li>
-<li>dermoid cyst of ovary</li>
+<li class="indication-matched">dermoid cyst of ovary<span class="indication-tag">📰 난소 기형종</span></li>
 <li>disease of orbital part of eye adnexa</li>
 <li>안질환 (eye disease)</li>
 <li>disease of orbital region</li>
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [2.5kg 크기의 난소 기형종 제거 수술이 성공적으로 완료되었습니다.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMlo4VUgzSVBmOGc0Sk8zMk9BVTJaeV8wTHVCT0NaUTh6d0FTaEFTdnVpUlNQZllzemdDXzZJQmZBajE4alN2dXJCQ0M1WTBLb1d4VU9vdEV5ZlhBNnlpcUVzdE81cGppY1pscHQySkZvU1ZfbHFybjdVcHN6VmJOOFJaMjQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">난소 기형종</span>
+
+<span class="news-basis">연결 근거: “난소 기형종” → 예측 적응증 ‘dermoid cyst of ovary’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMlo4VUgzSVBmOGc0Sk8zMk9BVTJaeV8wTHVCT0NaUTh6d0FTaEFTdnVpUlNQZllzemdDXzZJQmZBajE4alN2dXJCQ0M1WTBLb1d4VU9vdEV5ZlhBNnlpcUVzdE81cGppY1pscHQySkZvU1ZfbHFybjdVcHN6VmJOOFJaMjQ?oc=5)
+
+---
 
 ### [하이퐁 안과협회는 전문성을 업데이트하고 안질환 치료의 질을 향상시키기 위해 노력하고 있습니다.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjBReW9TcVR4b0RiREdxNVdkNm13djRHM2s1WXdZWXhCV3lUTVNSS2t2dzRVd2ktdFRqT053dnVrVEcwdnNob3FGaUh2Uk5nVThQY05oUlRxR0VZaHdXZDhSR1B6OWRlckhJNmsyZEFZOElJZnV4RGhSM3h2VzkwYWlXNWwxdzRtUTVybkVnTU83UmxhUjJsbi1KdjFiOUxLQkFjUlJ6azAxMmtBZnFCOTZoSHp1RjloSktlX3ozZmZFQQ?oc=5)
 

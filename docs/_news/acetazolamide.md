@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetazolamide 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Acetazolamide 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Acetazolamide 관련 뉴스는 무엇인가요?">
-<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Acetazolamide</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (46건)
+## 관련 뉴스 (44건)
 
 ### [녹내장 의심 소견, 그냥 넘기면 안 돼… 정밀검사로 진행 여부 확인](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sbWp4dTQxMVE0UDFFZXM1N21TVGtwSHZMamF1a3FmdnpzQV9xTmFJbzMxQ0FLLXhIbmZXemo3X1ZNLXQ3SmFtRDRiRlg1V1VDdmxHX0pKdndVVzlmSDFzMUpkb1ZDZVdXZE8xUA?oc=5)
 
@@ -481,26 +481,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
 
 출처: [스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
-
----
-
-### [감 많이 먹은 뒤 복통·구토 반복되면 장폐색 확인해야](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVg5a0FZS0RRTEl6anJFc0hMdm1IU3RKall3aS02ajNZbGJWdko5RTg0cVVWelM1ZXY0RDQ5TWNueEFkekQ2VXlXMDJQRTJHcEdZdlBuZnpVdXVEV2xtT3V1Qld3bDFkRDIzMnU0b2JVN3lubEVkTWF5SWxGbEVwdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">장폐색</span>
-
-<span class="news-basis">연결 근거: “장폐색” → 예측 적응증 ‘intestinal obstruction’ (L5)</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVg5a0FZS0RRTEl6anJFc0hMdm1IU3RKall3aS02ajNZbGJWdko5RTg0cVVWelM1ZXY0RDQ5TWNueEFkekQ2VXlXMDJQRTJHcEdZdlBuZnpVdXVEV2xtT3V1Qld3bDFkRDIzMnU0b2JVN3lubEVkTWF5SWxGbEVwdw?oc=5)
-
----
-
-### [환인제약, 뇌전증치료제 '프리렙톨' 50mg 출시](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5)
-
-2026-12-01 <span class="news-indication-tag">뇌전증</span>
-
-<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
-
-출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5) · [메디팜뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9oRFZ1R3htNkd4NmRobHBIRlJJTTYyY2NiaFJaUDh1akJ3VDB3QWkwaEFTeDZhQnNvUVBNNlhXYk5QWjV2OGNCbWdDZVFOVUsxTk5kQTNrNy1xNzBwNkZfc3dEc2FMYi05a2hoZGN5S3NpZ9IBdkFVX3lxTE1KY29UY2p0MDlwMkpTYnhiWkZxNzZ2NWJJRmZKbDZlNmx2c296MkpabUhlNkhMYTlnT3hPWnFIc1hMeG9salVfVFZwT1JTWjZZWG50cFhyLWU4UU5QNFJMcUVLM1lwMl9rOE84OGtOMGIta29zalE?oc=5) · [약업닷컴](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkRWUFVpY2RrUHc2MVpNbmdkNF91NTE1UkhnVnNCWGY5dndUeWlmUWdpYUpZb0tEUjhqNEZwZm1NMFRyWUVoXzVXOHJEQ19EeHI2TXd5OWduNXNHNWJhcVdTaWRIbHhCcDdPZmdvU3VSNnQwUTFaUGp6X3V4V2pLcE9rT0V3SUtzSjBDdGpwQWl4S0JlUEdhMQ?oc=5)
 
 ---
 

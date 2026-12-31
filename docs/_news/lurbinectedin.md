@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lurbinectedin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Lurbinectedin 관련 뉴스
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-29
 
 ## 관련 뉴스 (50건)
 
+### [임핀지, 소세포폐암 급여 확대 첫 관문 통과…플루빅토·다잘렉스 고배](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnZPNFk4VEZPa0tzOTVNZkpLZllOSEstLWoyOTI4Qk9Ccnk3UUpad01CLTNBc1BxQUM5SV9GbkVja1V2MkNkOEdXRzVRcEs5dG4yV2I3XzdxN1BHQzZlaGlkR3d4b1NXS1B2ZmxGX0ZKNDFrd0VhQ0NfWi1EcWNLeTAzTHRFeTBIdUVIRkd2dzJFX1NIU2dHZ05EX24?oc=5)
+
+2026-12-29 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnZPNFk4VEZPa0tzOTVNZkpLZllOSEstLWoyOTI4Qk9Ccnk3UUpad01CLTNBc1BxQUM5SV9GbkVja1V2MkNkOEdXRzVRcEs5dG4yV2I3XzdxN1BHQzZlaGlkR3d4b1NXS1B2ZmxGX0ZKNDFrd0VhQ0NfWi1EcWNLeTAzTHRFeTBIdUVIRkd2dzJFX1NIU2dHZ05EX24?oc=5)
+
+---
+
 ### [미국 연구진, 코 투여 나노약물로 알츠하이머 쥐 인지 저하 회복](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OQm8tb0ozcWlqQ1VGRDVxZ2dnZ0k2eDBHbGRWQ094bzRscFI5YmpHYmhXRkRoY2ZReWE2WF82SV9BVEQ4bEw3YnhPa0g4ZVhkdzFXd3lB?oc=5)
 
 2026-12-29 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6dzRnZGg5c0xfQ01jWFJfdDM3T3dKOWZOV1pLeGM4UGNleE8wcFl3ZU83Ujgwc3BFeEtfMmxMNGY0QQ?oc=5)
+
+---
+
+### [임핀지, 소세포폐암 급여 확대 청신호…플루빅토는 암질심 고배](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KNzBCY3R3dXZGZ3R4UmdJaHFDY2FTclcxVzRlT2xpbUpBZWJqa3pPa1VhOGpfc3lpenlnZTBLd3NCNkV5bkFJLVRKUTBMdF9MbkVndjFGSlk1MEVZWV9fbkp0a2dtckZkUlpjcA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KNzBCY3R3dXZGZ3R4UmdJaHFDY2FTclcxVzRlT2xpbUpBZWJqa3pPa1VhOGpfc3lpenlnZTBLd3NCNkV5bkFJLVRKUTBMdF9MbkVndjFGSlk1MEVZWV9fbkp0a2dtckZkUlpjcA?oc=5)
 
 ---
 
@@ -126,7 +146,7 @@ last_modified_at: 2026-12-29
 
 ### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
-2026-12-25 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+2026-12-25 <span class="news-indication-tag">알츠하이머</span> <span class="news-indication-tag">항암</span> <span class="news-indication-tag">루게릭병</span>
 
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
@@ -171,6 +191,26 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZTU9lNElkU1dvUXF1b3Y0TzNVU1dsd204SC1hZ0NpOFc5cVpPbjdXYTUzR0pWNm1lRkRTM09hVXdQRWx6Q09fck9tSFZhdnUweGdFX2dQUU5aaVRDN09VaElNQ3R1aURoX1MyYVRsTWxBSEwtLUhn?oc=5)
+
+---
+
+### [임핀지 소세포폐암 급여 확대…플루빅토·다잘렉스는 고배](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pdnhKOHg2NWhLeHNTMEk2d3NuUzh3akRfYUpXNUZaUTI1WXBqRWNPNE9jcVNwbWpNNHlrWTY5dDdtM040cUl3b0JtR2JiUk1lbFpRT0VwbFpqd2dtM0dkdE13X05LUDVrbEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pdnhKOHg2NWhLeHNTMEk2d3NuUzh3akRfYUpXNUZaUTI1WXBqRWNPNE9jcVNwbWpNNHlrWTY5dDdtM040cUl3b0JtR2JiUk1lbFpRT0VwbFpqd2dtM0dkdE13X05LUDVrbEE?oc=5)
+
+---
+
+### [암질심, 임핀지 제한병기 소세포폐암 급여기준 설정](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5UGF0ZTdFNFRyUFVpSllRbF82R19POWwwalJNc211cHdQRXdXX19QSko0eGp5anVVRmtEQ200aXROOUZ3M3JqTFhhdnNkY05KcGxvak5qRUkxTkpTQ1B4MGE2LU0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">암</span> <span class="news-indication-tag">소세포폐암</span>
+
+<span class="news-basis">연결 근거: “소세포폐암” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5UGF0ZTdFNFRyUFVpSllRbF82R19POWwwalJNc211cHdQRXdXX19QSko0eGp5anVVRmtEQ200aXROOUZ3M3JqTFhhdnNkY05KcGxvak5qRUkxTkpTQ1B4MGE2LU0?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
 
 출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TWlZYXzVHa2JOWHRBZFRJZVNFdTVkX25Lc2RsVEtaWC13ZndsQU1hTTZNOFlma0wzQzl2SEoxT2E5ZlN1c0s2ZEhPamE2RTBpQXBjc3g3OGRHR3lYQURvLTAxOTRncHM?oc=5)
-
----
-
-### [전국적으로 19만 2천 명 이상의 HIV 감염자가 항레트로바이러스 치료를 받고 있습니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">HIV 감염</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYndsX3FqVkY5YWxIQUYtTFFob2VlSnFYVTB3T2pENFhQc3lBR2REcWxfenExYmRvQm9FaExwZ2czWDlSclE1U3l3dlV3aExQa0Zkc3ZlR3dmTkl2S0tlVEFGRmN6Z3J0aFNfRl9KaXFVOTc4RVdiN2ppNS1IOWMzcUc4YjVneEduOXc?oc=5)
-
----
-
-### [루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
-
-2026-12-13 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">루게릭병</span>
-
-<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
-
-출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5)
-
----
-
-### [루게릭병 치료제와 RNA 기술의 만남… 실렉시온-뉴로센스, ‘난공불락’ 교모세포종 정복 나서](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nZFNmN29RNG1ralA1d3JMOUI5VlNYX1VmYUo2S0k5Z01HUEF2Vm5xWEFnODF3SFd6OXdwRm1Wcy1aSUM1ZTdlbVJfVjhtendpR21yZDI2Z2NlbjQ2TGxsNExJWjBEZVk?oc=5)
-
-2026-12-11 <span class="news-indication-tag">루게릭병</span>
-
-<span class="news-basis">연결 근거: “루게릭병” → 예측 적응증 ‘amyotrophic lateral sclerosis’ (L5)</span>
-
-출처: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nZFNmN29RNG1ralA1d3JMOUI5VlNYX1VmYUo2S0k5Z01HUEF2Vm5xWEFnODF3SFd6OXdwRm1Wcy1aSUM1ZTdlbVJfVjhtendpR21yZDI2Z2NlbjQ2TGxsNExJWjBEZVk?oc=5)
-
----
-
-### [“20~30대 젊은 층에 집중된 국내 신규 HIV 감염”](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tVmtDUm4yME44WHdHeVprbkNEcXVLcXFvN3o4ZExObFJIeEZYQ3M0LXJyV1RZeVZxSkMtdU50SkF3NWJvb1JPRFNlTTBmb3VTSGw1Wm90RdIBXEFVX3lxTE1zaFVXSTVyNS14UlNHbDhNQjlpbmxWVWV1Z2w4VVc2SWtrQ3dEeGQtVXdtV3pKZjlmZTc4YTZmcTh3RkJaZ2JNb0otV2JzSW12aUhCQzZ4VXE1ZTRY?oc=5)
-
-2026-12-10 <span class="news-indication-tag">HIV 감염</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [기독일보](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tVmtDUm4yME44WHdHeVprbkNEcXVLcXFvN3o4ZExObFJIeEZYQ3M0LXJyV1RZeVZxSkMtdU50SkF3NWJvb1JPRFNlTTBmb3VTSGw1Wm90RdIBXEFVX3lxTE1zaFVXSTVyNS14UlNHbDhNQjlpbmxWVWV1Z2w4VVc2SWtrQ3dEeGQtVXdtV3pKZjlmZTc4YTZmcTh3RkJaZ2JNb0otV2JzSW12aUhCQzZ4VXE1ZTRY?oc=5)
 
 ---
 

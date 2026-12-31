@@ -3,9 +3,9 @@ layout: default
 title: "소화성궤양 (peptic ulcer disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "소화성궤양 (peptic ulcer disease) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 3개."
+description: "소화성궤양 (peptic ulcer disease) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 3개."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # 소화성궤양 (peptic ulcer disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="소화성궤양 (peptic ulcer disease) 관련 뉴스는 무엇인가요?">
-<strong>소화성궤양 (peptic ulcer disease)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 3개입니다.
+<strong>소화성궤양 (peptic ulcer disease)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [일동제약, 소화성궤양치료제 ‘큐라잔’ 식약처 품목허가 신청 外](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwbGE1OUNDeGNaM2JvYjVlZFJ5SWNqRjNGZGN1Y1NSdncxWnh0ck94UHExbmkxV1dacEM4OEh3alhsYURxcThLVS0ycEE2ZTdFRkFBcmZTQ21OWi1zT1RJdFowNml4LWZE?oc=5)
+
+2026-12-24
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwbGE1OUNDeGNaM2JvYjVlZFJ5SWNqRjNGZGN1Y1NSdncxWnh0ck94UHExbmkxV1dacEM4OEh3alhsYURxcThLVS0ycEE2ZTdFRkFBcmZTQ21OWi1zT1RJdFowNml4LWZE?oc=5)
+
+---
 
 ### [일동제약, 소화성궤양 치료제 ‘큐라잔’ 품목허가 신청...글로벌 상용화 추진](https://news.google.com/rss/articles/CBMiakFVX3lxTFA5TWpkM29fUjNIY0tQOXhzVzRuc0lFb0dBTExaQktTbVgwY2FTNi1jNGNjdnhjMGJhV3lzdk5TY0MzdlpjNm5haGkyTklWS0R5VU9BbUt6czdNSDhBXzNPVUFNRHFUOHhETXc?oc=5)
 

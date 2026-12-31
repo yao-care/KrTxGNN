@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Oxcarbazepine 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/oxcarbazepine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # Oxcarbazepine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Oxcarbazepine 관련 뉴스는 무엇인가요?">
-<strong>Oxcarbazepine</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Oxcarbazepine</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/oxcarbazepine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (8건)
 
 ### [환인제약, 뇌전증치료제 ‘프리렙톨캡슐 50mg’ 출시](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
 
@@ -112,16 +112,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
 
 출처: [스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
-
----
-
-### [환인제약, 뇌전증치료제 '프리렙톨' 50mg 출시](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5)
-
-2026-12-01 <span class="news-indication-tag">뇌전증</span>
-
-<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
-
-출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5) · [메디팜뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9oRFZ1R3htNkd4NmRobHBIRlJJTTYyY2NiaFJaUDh1akJ3VDB3QWkwaEFTeDZhQnNvUVBNNlhXYk5QWjV2OGNCbWdDZVFOVUsxTk5kQTNrNy1xNzBwNkZfc3dEc2FMYi05a2hoZGN5S3NpZ9IBdkFVX3lxTE1KY29UY2p0MDlwMkpTYnhiWkZxNzZ2NWJJRmZKbDZlNmx2c296MkpabUhlNkhMYTlnT3hPWnFIc1hMeG9salVfVFZwT1JTWjZZWG50cFhyLWU4UU5QNFJMcUVLM1lwMl9rOE84OGtOMGIta29zalE?oc=5) · [약업닷컴](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkRWUFVpY2RrUHc2MVpNbmdkNF91NTE1UkhnVnNCWGY5dndUeWlmUWdpYUpZb0tEUjhqNEZwZm1NMFRyWUVoXzVXOHJEQ19EeHI2TXd5OWduNXNHNWJhcVdTaWRIbHhCcDdPZmdvU3VSNnQwUTFaUGp6X3V4V2pLcE9rT0V3SUtzSjBDdGpwQWl4S0JlUEdhMQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Donepezil 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Donepezil 관련 뉴스
@@ -41,6 +41,56 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [커피 하루 2~3잔, 치매 위험 18% 낮아…13만명 최장 43년 추적 연구](https://news.google.com/rss/articles/CBMicEFVX3lxTE91YkFNN1pRVjIxZ0x2ZkxhMi1GLTNlYjhWY1BFZ2dCOXpFdEdqa1BBR3dJeWxGNXhyX0pLWGhNN25nbDZNMnpZREZPU2JPUHBhOHRFQzVrTVVjVm1ibVFCa2FScUhhTHdudDctdlNESWI?oc=5)
+
+2026-12-31 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [캔서앤서](https://news.google.com/rss/articles/CBMicEFVX3lxTE91YkFNN1pRVjIxZ0x2ZkxhMi1GLTNlYjhWY1BFZ2dCOXpFdEdqa1BBR3dJeWxGNXhyX0pLWGhNN25nbDZNMnpZREZPU2JPUHBhOHRFQzVrTVVjVm1ibVFCa2FScUhhTHdudDctdlNESWI?oc=5)
+
+---
+
+### [치매 당사자의 식사, 영양과 안전만으로 충분할까…美 연구진, 새로운 식사 돌봄 모델 제시](https://news.google.com/rss/articles/CBMickFVX3lxTE5fYl8tUEdBOEZGcGNmV2tTdGZqU19qLUJ4dXVFdmNjYXVMamhvZTdUck5nazBWV29NYkhQU2VTc2pkRi1hczh3NVpBSW5PUHNJMlU2WEFsUTVPSkxDV2p3dENRb2R1M0FuUHpoNXR1V0dhQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5fYl8tUEdBOEZGcGNmV2tTdGZqU19qLUJ4dXVFdmNjYXVMamhvZTdUck5nazBWV29NYkhQU2VTc2pkRi1hczh3NVpBSW5PUHNJMlU2WEFsUTVPSkxDV2p3dENRb2R1M0FuUHpoNXR1V0dhQQ?oc=5)
+
+---
+
+### [치매 유발 물질 배출을 도왔다고 보고된, 차 소음 속에도 있는 소리는 무엇일까요?](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZWlBuaVBrWlhhT254MjBYMTZJWnFxLV9CempUUmtiWFdZXy0yMDNpWmgwTGZ1WXllT1RhY25CSnZRZUk4QUpGQUE3ZUNCTFdkUTlrMmRDQ1ZYM1l4OHZoWGtBdUtQZTZDMFZwYnBR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [스브스프리미엄](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZWlBuaVBrWlhhT254MjBYMTZJWnFxLV9CempUUmtiWFdZXy0yMDNpWmgwTGZ1WXllT1RhY25CSnZRZUk4QUpGQUE3ZUNCTFdkUTlrMmRDQ1ZYM1l4OHZoWGtBdUtQZTZDMFZwYnBR?oc=5)
+
+---
+
+### ["'이곳'에선 스마트폰 보지 마라"…뇌과학자가 꼽은 의외의 치매 예방법 [스프] - SBS 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE16Q1ByTkVsa252WVhwNXpIWURnWWxkbFI3eXoyeEs2MUNRN0dSbTNZMnJiWU8wdjBjcmdNajh0ZVBud0xHNGJHNHhXUjk4dGVMX2VvSjYyVmlURDB2Z012bXROQ1FmYXNrUFE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [SBS 뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE16Q1ByTkVsa252WVhwNXpIWURnWWxkbFI3eXoyeEs2MUNRN0dSbTNZMnJiWU8wdjBjcmdNajh0ZVBud0xHNGJHNHhXUjk4dGVMX2VvSjYyVmlURDB2Z012bXROQ1FmYXNrUFE?oc=5)
+
+---
+
+### [알츠하이머 혈액검사, 임상 판단의 사각지대를 93% 정확도로 채우다—3,300명 국제 연구](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wcjVNX0tlSHIyT0EzRGRzVzRLd3VvTGdtUVg3U1RfU0h5Nnc2dVoyY1k4b1FDeE5uaG5neFJCbnRveHJjWjFmMXNmZnZkMmx3eVVF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wcjVNX0tlSHIyT0EzRGRzVzRLd3VvTGdtUVg3U1RfU0h5Nnc2dVoyY1k4b1FDeE5uaG5neFJCbnRveHJjWjFmMXNmZnZkMmx3eVVF?oc=5)
+
+---
 
 ### [박병운칼럼 치매·우울증, 증상 나타나기 전에 잡는다: AI와 뇌 기반 인지 건강 조기 예측의 핵심 원리](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JTEJkdWw5VFk1dVh3d0hwN3lVWDJLNUtNd3VSWHhFU250dW1LamRta0RYWk96bVliWEdoVG9lWnFBRHRnaUxUcE9iRkJLMTB0ZWlV?oc=5)
 
@@ -232,6 +282,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### ["혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXFUQlNlLVFMUmJnOTR6WVNZR3lzYlRrbUNzQlk0c2tXMTRES3pnWjlDZmVRLVdwOWx2bzdUMnEtRkpVaTljalZKbkhtNGhjbW4wS2pING9IV1p2Wk5EZzA5TnNYQUV1WlVqTWVhc1d6ZG1GUEN1NG9sXzN3ampXbnNfaFdqb2lxaVJoblVVSQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">파킨슨병</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXFUQlNlLVFMUmJnOTR6WVNZR3lzYlRrbUNzQlk0c2tXMTRES3pnWjlDZmVRLVdwOWx2bzdUMnEtRkpVaTljalZKbkhtNGhjbW4wS2pING9IV1p2Wk5EZzA5TnNYQUV1WlVqTWVhc1d6ZG1GUEN1NG9sXzN3ampXbnNfaFdqb2lxaVJoblVVSQ?oc=5)
+
+---
+
 ### [[미용칼럼] 치매, 건강한 노년을 위해 지금부터 준비하자](https://news.google.com/rss/articles/CBMiakFVX3lxTE13M0VFbWRTUHVfOGlxSlRxVGV5VHlNNWFzQ2x1dU5jampTVTdxTkdTMnFxX28zX1NmdC04LWZKZjhVMFFkdE5yX2hqUDltb3hfY0VVTkYzanFUdDE0YVEzOVNyQ1d0UV8zTEHSAW5BVV95cUxOVzZmWEp6U21sSHFEbVByQ3J5ZG13ckV2TmEyRWxuc0F5ck9KaWJNRVAxVlVhWkxiZWdYZTQxUXI3aExwOGhUZG1QaDduMUtaRUtydTI0bjI4WUhlRTlKcFlrd0xtVjJkTnVYYzVmZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">치매</span>
@@ -324,9 +384,9 @@ last_modified_at: 2026-12-30
 
 ### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
-2026-12-25 <span class="news-indication-tag">항암</span> <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
+2026-12-25 <span class="news-indication-tag">알츠하이머</span> <span class="news-indication-tag">항암</span> <span class="news-indication-tag">루게릭병</span>
 
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
 
 출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
@@ -479,66 +539,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5NWVV0RFNsc0d1VjhBdzdvVy10akw1VTVXaXl1WWEyZnlMbWhjczk4dFR3bVgxZm8xRTBldTdLRnI3QmpPaC1Xd2Q4ZnJpREI1WWhLcUIzeUtXRmt5aEtfQVFhdm5SUDlFNEVNT3FNQjhhQQ?oc=5)
-
----
-
-### [“낮잠·수면 부족, 정말 뇌가 늙을까?”… 2만 3,000명 MRI가 지목한 3가지 수면 습관](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWjY2N285ODlfZHIxeGQycWszVVpJZW0ySXNMVkFIbkZKR2JKY1kwTVR6MHcyYjdETWpRTldONjNFbS1ZMm5oalJvd0xFdVk?oc=5)
-
-2026-12-23 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWjY2N285ODlfZHIxeGQycWszVVpJZW0ySXNMVkFIbkZKR2JKY1kwTVR6MHcyYjdETWpRTldONjNFbS1ZMm5oalJvd0xFdVk?oc=5)
-
----
-
-### [나이 들어서일까? '노화'와 '병의 신호' 구분법](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [조세일보](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRmgyU1g0YXZXRG1KZnhEZ2VmeFBSNEdMcmFNckNTNWhLT1AybWNDWjJaNFRackJRZ0pDX2ZPLVhzOHRDWXlDQ1B4cFZfbXdkZVFFN0JSYWo1dFM5OTBJ?oc=5)
-
----
-
-### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPY1NiRjJNU3RGcFdHVXZ3ZlhGdmlZUXZOVGRsTE90djhJaFg4dUxNbGg5VlN2by1IWm1mRjd0SXR1MHBlSHRwTnNTNUJVMlp6X1BMZA?oc=5)
-
----
-
-### [여성 뇌, 초기 손상 잘 버텨…치매 진단 놓칠 수도 - DongA Science](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xR3Vqc0JQUVhoX2xWYV9rRXJKNGp3UUxHUUUyVVF0YzVkaXpzdUtTclVfelk5aGppVUVjWTk0SE1rY0xhalBUaGpMczFRVjg?oc=5)
-
-2026-12-22 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [DongA Science](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xR3Vqc0JQUVhoX2xWYV9rRXJKNGp3UUxHUUUyVVF0YzVkaXpzdUtTclVfelk5aGppVUVjWTk0SE1rY0xhalBUaGpMczFRVjg?oc=5)
-
----
-
-### [초고령사회, 치매 연구개발의 패러다임 전환 [한림원의 목소리 제125호]](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3FtdVk2U0xGZHpVRjM2dWRXMU9FaTdrSXB6dTNFamRNaHFxVlQyOW1JNm02bGMxRFFSOFloQzJlV09xRVdJYnYzTmwxcThPSDRxXzdtQmxDUTFCSlJGYzYwc0dNQ0dKM0FuNzJVQ2NCMXBkQjY1d2hXTjZ6dlBGNw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [BRIC](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3FtdVk2U0xGZHpVRjM2dWRXMU9FaTdrSXB6dTNFamRNaHFxVlQyOW1JNm02bGMxRFFSOFloQzJlV09xRVdJYnYzTmwxcThPSDRxXzdtQmxDUTFCSlJGYzYwc0dNQ0dKM0FuNzJVQ2NCMXBkQjY1d2hXTjZ6dlBGNw?oc=5)
-
----
-
-### [“귀만 봐도 치매 압니다” 30년 명의가 경고한 위험 신호 5](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mbWROb3RkYlM3Z09GSlBfRFAwYV83TmhDQkltcl9PdXlTcVFyZHpUZFY1b1pUN2JzbWJ3cFZkRTJYbDhDVk1uZXBjVmRhc2NoNl96NnJabjNoemhhekxDaTJR?oc=5)
-
-2026-12-22 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mbWROb3RkYlM3Z09GSlBfRFAwYV83TmhDQkltcl9PdXlTcVFyZHpUZFY1b1pUN2JzbWJ3cFZkRTJYbDhDVk1uZXBjVmRhc2NoNl96NnJabjNoemhhekxDaTJR?oc=5)
 
 ---
 

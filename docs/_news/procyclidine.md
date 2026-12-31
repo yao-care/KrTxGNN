@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Procyclidine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/procyclidine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Procyclidine 관련 뉴스
@@ -86,7 +86,7 @@ last_modified_at: 2026-12-30
 
 ### ["혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXFUQlNlLVFMUmJnOTR6WVNZR3lzYlRrbUNzQlk0c2tXMTRES3pnWjlDZmVRLVdwOWx2bzdUMnEtRkpVaTljalZKbkhtNGhjbW4wS2pING9IV1p2Wk5EZzA5TnNYQUV1WlVqTWVhc1d6ZG1GUEN1NG9sXzN3ampXbnNfaFdqb2lxaVJoblVVSQ?oc=5)
 
-2026-12-27 <span class="news-indication-tag">파킨슨병</span>
+2026-12-27 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">파킨슨병</span>
 
 <span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
 

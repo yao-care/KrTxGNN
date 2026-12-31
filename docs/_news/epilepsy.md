@@ -3,9 +3,9 @@ layout: default
 title: "뇌전증 (epilepsy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "뇌전증 (epilepsy) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 24개."
+description: "뇌전증 (epilepsy) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 24개."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # 뇌전증 (epilepsy) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="뇌전증 (epilepsy) 관련 뉴스는 무엇인가요?">
-<strong>뇌전증 (epilepsy)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 24개입니다.
+<strong>뇌전증 (epilepsy)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 24개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,7 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (7건)
 
 ### [환인제약, 뇌전증치료제 ‘프리렙톨캡슐 50mg’ 출시](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
 
@@ -103,14 +103,6 @@ last_modified_at: 2026-12-24
 2026-12-01
 
 출처: [스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
-
----
-
-### [환인제약, 뇌전증치료제 '프리렙톨' 50mg 출시](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5)
-
-2026-12-01
-
-출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SjJuVXc2ZlByT09PcEM4dVh3b3hzdjN0OVBzajg3MTB2blZUbWFiT2I2a1RUSEstMEQ1cmVzQXhLRURzTC1fTWR1TE5nbk9N?oc=5) · [메디팜뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE9oRFZ1R3htNkd4NmRobHBIRlJJTTYyY2NiaFJaUDh1akJ3VDB3QWkwaEFTeDZhQnNvUVBNNlhXYk5QWjV2OGNCbWdDZVFOVUsxTk5kQTNrNy1xNzBwNkZfc3dEc2FMYi05a2hoZGN5S3NpZ9IBdkFVX3lxTE1KY29UY2p0MDlwMkpTYnhiWkZxNzZ2NWJJRmZKbDZlNmx2c296MkpabUhlNkhMYTlnT3hPWnFIc1hMeG9salVfVFZwT1JTWjZZWG50cFhyLWU4UU5QNFJMcUVLM1lwMl9rOE84OGtOMGIta29zalE?oc=5) · [약업닷컴](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkRWUFVpY2RrUHc2MVpNbmdkNF91NTE1UkhnVnNCWGY5dndUeWlmUWdpYUpZb0tEUjhqNEZwZm1NMFRyWUVoXzVXOHJEQ19EeHI2TXd5OWduNXNHNWJhcVdTaWRIbHhCcDdPZmdvU3VSNnQwUTFaUGp6X3V4V2pLcE9rT0V3SUtzSjBDdGpwQWl4S0JlUEdhMQ?oc=5)
 
 ---
 

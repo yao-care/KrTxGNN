@@ -3,9 +3,9 @@ layout: default
 title: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 4개."
+description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 4개."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
-<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 4개입니다.
+<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (9건)
 
 ### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
 
@@ -109,14 +109,6 @@ last_modified_at: 2026-12-30
 2026-12-02
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1keGNNOUxVNzduc3o2SjZaR1ItQUxBbHVnWk9Kdk1yZFpXTG5TUFp3ZVo3WVp1YmJlbkRYcFRzVmhoYjFIelhuei1YbnRTVDVNSDBBSzJxZG51NDY5UmxOZEdZUlBKMTlBcEFLeg?oc=5)
-
----
-
-### [비타민D 결핍, 겨울엔 흔하지만 '여름'엔 골절·사망 경고](https://news.google.com/rss/articles/CBMia0FVX3lxTE8xZm1CM1dvM3VkS0hPU3B6S1BOaVVXOUtyTkl3TVpOazBfbVhaYXNCVDFBcjNSNmx3eVg4ZjJwbEk1cHFrbnk5OVU3ZC16clBycVdjVEh2ak9BMVVkUFBKbGMxLW9nbzNvNGc00gFrQVVfeXFMTzFmbUIzV28zdWRLSE9TcHpLUE5pVVc5S3JOSXdNWk5rMF9tWFphc0JUMUFyM1I2bHd5WDhmMnBsSTVwcWtueTk5VTdkLXpyUHJxV2NUSHZqT0ExVWRQUEpsYzEtb2dvM280ZzQ?oc=5)
-
-2026-12-01
-
-출처: [경제투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE8xZm1CM1dvM3VkS0hPU3B6S1BOaVVXOUtyTkl3TVpOazBfbVhaYXNCVDFBcjNSNmx3eVg4ZjJwbEk1cHFrbnk5OVU3ZC16clBycVdjVEh2ak9BMVVkUFBKbGMxLW9nbzNvNGc00gFrQVVfeXFMTzFmbUIzV28zdWRLSE9TcHpLUE5pVVc5S3JOSXdNWk5rMF9tWFphc0JUMUFyM1I2bHd5WDhmMnBsSTVwcWtueTk5VTdkLXpyUHJxV2NUSHZqT0ExVWRQUEpsYzEtb2dvM280ZzQ?oc=5)
 
 ---
 

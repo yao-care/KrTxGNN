@@ -3,9 +3,9 @@ layout: default
 title: "나병 (leprosy) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "나병 (leprosy) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 10개."
+description: "나병 (leprosy) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 10개."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 나병 (leprosy) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="나병 (leprosy) 관련 뉴스는 무엇인가요?">
-<strong>나병 (leprosy)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 10개입니다.
+<strong>나병 (leprosy)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 관련 뉴스 (5건)
+## 관련 뉴스 (4건)
 
 ### [나병촌 - 추억이 오래도록 남는 곳.](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sZElneUdka2dncHhPMVJJRkNDWUpyQnV1dk9sei1BVjExUU9aemlRbXAxYk11UHowU2QxNEFWaVp3czR1N2dOSmlpRkhaUUVxUmFnRS1RMjRvQ3JBUi1MWTdDWXNmR2Z3?oc=5)
 
@@ -75,14 +75,6 @@ last_modified_at: 2026-12-30
 2026-12-03
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZU5yMGZkclY0dGU2UE05ajhTeVRpXzBsX3lFVG5uUXBPemVWRExoZnBlVzA0NjE5UTRzSTAwbWxKdk9YQTRzR1dJMy1McDY3MW80eHdyVlczY2dMd1VVY0V5Y2hXWlNnNWs3eG95NlZpd1paWWdBTUpjaU0yMXVtb2h1RjZkQVlKVTBN?oc=5)
-
----
-
-### [한센병 조기 발견 위해 전국 순회 이동검진 강화](https://news.google.com/rss/articles/CBMib0FVX3lxTFBVNUtETzk3OHA2Y2s3ZzJWTkVuMWx1MkFqM2pwaEZRbUlObE9IdXE2SnM5bk54OGF4RldjNUVrUUhoekFhX2pvYTVweTlqclhDLWRDbjNQbXZ5T19nOWx5UU83RU5fbWhJYTNtdXlHWdIBc0FVX3lxTFB4VDhna2pnSU5wN3hhdjlOaHJ2Qm5iXzV1dEJWUmpVcU5pZnNnYldKZll6a21qMTFjWXdmVGM2UnBnQ3dGd1Q0N25hUjV5dEJNalBKRE5teDRpRnF6MHpmdTVjWDBpWnVXMU01SFBIMkhCUUU?oc=5)
-
-2026-12-01
-
-출처: [시사저널](https://news.google.com/rss/articles/CBMib0FVX3lxTFBVNUtETzk3OHA2Y2s3ZzJWTkVuMWx1MkFqM2pwaEZRbUlObE9IdXE2SnM5bk54OGF4RldjNUVrUUhoekFhX2pvYTVweTlqclhDLWRDbjNQbXZ5T19nOWx5UU83RU5fbWhJYTNtdXlHWdIBc0FVX3lxTFB4VDhna2pnSU5wN3hhdjlOaHJ2Qm5iXzV1dEJWUmpVcU5pZnNnYldKZll6a21qMTFjWXdmVGM2UnBnQ3dGd1Q0N25hUjV5dEJNalBKRE5teDRpRnF6MHpmdTVjWDBpWnVXMU01SFBIMkhCUUU?oc=5)
 
 ---
 

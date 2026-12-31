@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Oxybutynin 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Oxybutynin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Oxybutynin 관련 뉴스는 무엇인가요?">
-<strong>Oxybutynin</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Oxybutynin</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (37건)
+## 관련 뉴스 (38건)
 
 ### [틱장애 및 불안장애·강박증, 동반 증상과 반복 행동 원인까지 살펴서 치료해야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tOTAxNzdMWktHYy0zcTV1QjRwVXI5Qmg2enhtOWIwMjk1VEhBOGtRSHBjOGFPS3l3Qm05T1loR0lVa2lzbmltMWhRZFVjWHJlOVhFUTdnOXlQbEhjV1RhUzAzMUo?oc=5)
 
@@ -154,6 +154,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENHdjVadlJoRmN5YmFwanB1a1VpdkVuMWpDUUNuMWtaUU9ST1dPNXY1V0FGVmpKUzZhbGN3dEJldDFVSFhEN1hrS3REazRrc1JMM2YyQUZDN3NpZmduQ2NfLVV4SVl6ZEpUYWwtNE5VMWxmQ1I1c0NkM0wxM0pHR2Y3Tm0tWVdi?oc=5)
+
+---
+
+### [일동제약, 소화성궤양치료제 ‘큐라잔’ 식약처 품목허가 신청 外](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwbGE1OUNDeGNaM2JvYjVlZFJ5SWNqRjNGZGN1Y1NSdncxWnh0ck94UHExbmkxV1dacEM4OEh3alhsYURxcThLVS0ycEE2ZTdFRkFBcmZTQ21OWi1zT1RJdFowNml4LWZE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">소화성궤양</span>
+
+<span class="news-basis">연결 근거: “소화성궤양” → 예측 적응증 ‘소화성 궤양 질환 (peptic ulcer disease)’ (L5)</span>
+
+출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwbGE1OUNDeGNaM2JvYjVlZFJ5SWNqRjNGZGN1Y1NSdncxWnh0ck94UHExbmkxV1dacEM4OEh3alhsYURxcThLVS0ycEE2ZTdFRkFBcmZTQ21OWi1zT1RJdFowNml4LWZE?oc=5)
 
 ---
 
