@@ -3,9 +3,9 @@ layout: default
 title: "루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "루게릭병 (amyotrophic lateral sclerosis) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 6개."
+description: "루게릭병 (amyotrophic lateral sclerosis) 관련 건강 뉴스. 뉴스 21건, 관련 의약품 6개."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # 루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="루게릭병 (amyotrophic lateral sclerosis) 관련 뉴스는 무엇인가요?">
-<strong>루게릭병 (amyotrophic lateral sclerosis)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 6개입니다.
+<strong>루게릭병 (amyotrophic lateral sclerosis)</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (21건)
 
 ### [미국 연구진, 코 투여 나노약물로 알츠하이머 쥐 인지 저하 회복](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OQm8tb0ozcWlqQ1VGRDVxZ2dnZ0k2eDBHbGRWQ094bzRscFI5YmpHYmhXRkRoY2ZReWE2WF82SV9BVEQ4bEw3YnhPa0g4ZVhkdzFXd3lB?oc=5)
 
@@ -81,14 +81,6 @@ last_modified_at: 2026-12-29
 2026-12-26
 
 출처: [약업닷컴](https://news.google.com/rss/articles/CBMingFBVV95cUxPaURQV1NfZjhvR3REZmR1NTRqdVlPT2JUaktNLXRsU09oVEZqVnBLa3BHVFpIb0JJc00xQk9vME4wa0JXeGxoUjRhRjRDb0V5aHh1dVUza0l4bnVYM2tQMHpjRzVjWWdSZm45ZVlHbFlaZU9ZZjJ4ZW53dEVKTzhEQVNpSHJ5MWp5SmtkVzBsSGs1eUlXRHc5aVJCN05HQQ?oc=5)
-
----
-
-### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
-
-2026-12-25
-
-출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Fluocinonide 관련 뉴스는 무엇인가요?">
-<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>30건</strong>이며, 예측 적응증은 7개입니다.
+<strong>Fluocinonide</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/fluocinonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (30건)
+## 관련 뉴스 (29건)
 
 ### [[닥터 김덕규의 건강과 재생의학] 구강 염증과 아토피 피부염, 면역이라는 하나의 연결고리](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
 
@@ -328,16 +328,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “원형탈모” → 예측 적응증 ‘원형탈모증 (alopecia areata)’ (L5)</span>
 
 출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mXzdoU0dQeV9JWThxZFlXYjVhMHNNS0FWR3puLXlXcVloR3VNXzg4bGFDdERMbnpZbkJlbTctV2NJZjlLSmNfVFpFeHVoM1Z0eks0SWlxNzVENDVfUS1XMWxhRHpsWWZselZ3?oc=5)
-
----
-
-### [J&J, 아토피피부염 이중항체 임상 2상에서 긍정적 결과 확보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
-
-2026-12-01 <span class="news-indication-tag">아토피피부염</span>
-
-<span class="news-basis">연결 근거: “아토피피부염” → 기존 적응증</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
 
 ---
 

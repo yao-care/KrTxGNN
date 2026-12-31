@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "우울증 (depression) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증·비타민 부족 의심](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+2026-12-30
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+---
 
 ### [박병운칼럼 치매·우울증, 증상 나타나기 전에 잡는다: AI와 뇌 기반 인지 건강 조기 예측의 핵심 원리](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JTEJkdWw5VFk1dVh3d0hwN3lVWDJLNUtNd3VSWHhFU250dW1LamRta0RYWk96bVliWEdoVG9lWnFBRHRnaUxUcE9iRkJLMTB0ZWlV?oc=5)
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-30
 2026-12-18
 
 출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiREFVX3lxTE1kRkpKYVkwM0RhRkRXRl85VDI2NUpYdzE5M2V5NGI0UXZ5OXk1WnlQWEJZVmJza2RReG5jaEFnblhJaFhT?oc=5)
-
----
-
-### [고기 종류 따라 달랐다…생선 먹으면 우울증 위험 17% 감소](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
-
-2026-12-18
-
-출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5)
 
 ---
 

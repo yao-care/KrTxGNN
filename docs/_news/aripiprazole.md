@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Aripiprazole 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/aripiprazole/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Aripiprazole 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증·비타민 부족 의심](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+---
 
 ### [박병운칼럼 치매·우울증, 증상 나타나기 전에 잡는다: AI와 뇌 기반 인지 건강 조기 예측의 핵심 원리](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JTEJkdWw5VFk1dVh3d0hwN3lVWDJLNUtNd3VSWHhFU250dW1LamRta0RYWk96bVliWEdoVG9lWnFBRHRnaUxUcE9iRkJLMTB0ZWlV?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
-
----
-
-### [[논문 읽기]우울증 치료 결심, 질환의 심각성보다 ‘치료 효과에 대한 믿음’이 중요](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MR2x3NVN3QkF3TmptUkF3cUFaYm5uZnVXUzV6NWxUaUpGLWl1SnFaaXVxY2xQMGtTdFB5cmx6TkdkOTF0S0tsM2laa1JhZ0F3cndyUEFHUU4?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MR2x3NVN3QkF3TmptUkF3cUFaYm5uZnVXUzV6NWxUaUpGLWl1SnFaaXVxY2xQMGtTdFB5cmx6TkdkOTF0S0tsM2laa1JhZ0F3cndyUEFHUU4?oc=5)
 
 ---
 

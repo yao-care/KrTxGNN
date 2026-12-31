@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Rivaroxaban 관련 뉴스는 무엇인가요?">
-<strong>Rivaroxaban</strong> 관련 뉴스는 현재 <strong>44건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Rivaroxaban</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (44건)
+## 관련 뉴스 (42건)
 
 ### [LG화학 통풍 신약, 中 3상 모집 완료](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5)
 
@@ -455,26 +455,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [Mezha.net](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdXWjMwWWxZbVF2WFJaeERjYUVpZks1cWF4MVk5SXNUS0Utd2VSaGpycU1VWWEyNS1naXd3ajB5N0lCUlVMWDJHOWhDLW11eExEQ0xLQUNDMU82bnNZRDBrVTV3YWpCcHRMQkdaVGxnYUdhMTJUUllCdEt1LXFPdkRhNWJTa1ZZd1g5ejcyeXFVXy1jYUwwSm5fMXQ4TUxFaVE?oc=5)
-
----
-
-### [[건강] 통풍 식단, 맥주·고기·해산물은 어떻게 먹어야 할까](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQ203UF9IU3c0XzZXZGVkR3JuUVVtVHdlbFJ6UkE5dE5rMm54WlBHRHc0UlRIRjF3V2ZGZUF2REtPZktuMGItbWNHRW9BRDNmTkVxS3p0UU1YQTdvd0VIMWNLTGQ5bjlwalN5OHQ0SQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">통풍</span>
-
-<span class="news-basis">연결 근거: “통풍” → 예측 적응증 ‘통풍 (gout)’ (L5)</span>
-
-출처: [강릉뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQ203UF9IU3c0XzZXZGVkR3JuUVVtVHdlbFJ6UkE5dE5rMm54WlBHRHc0UlRIRjF3V2ZGZUF2REtPZktuMGItbWNHRW9BRDNmTkVxS3p0UU1YQTdvd0VIMWNLTGQ5bjlwalN5OHQ0SQ?oc=5)
-
----
-
-### [논미에서는 올해 첫 9개월 동안 7건의 새로운 HIV 감염 사례가 기록되었습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Budesonide 관련 뉴스는 무엇인가요?">
-<strong>Budesonide</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Budesonide</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (11건)
 
 ### [급성기관지염 치료제 '코대원플러스정' 처방액 205억 달성](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdzB0RFRsTXF0VlFxTmZPaUgwZXRQekJyWkdsb0ZkTWxvc0wyai00eldiUFozOHpNQUtDMTJHWWJZYXktUzlzbkVnWVNwMnVwV0xfeGlIQll2MWVIWEYzRlJNcjJuT185?oc=5)
 
@@ -151,16 +151,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
 
 출처: [여성종합뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE81TlF6dXo0czhoUVRuUzA1RFAtaWxuTDN3MFVrbkNOMlNESDQzZHMwa0VZNDJ0Z3c0UkxnLUxjR29pT2ZkMWo0ZFpSNGNTODhQZ2xKRngxQ0ZwUQ?oc=5)
-
----
-
-### [J&J, 아토피피부염 이중항체 임상 2상에서 긍정적 결과 확보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
-
-2026-12-01 <span class="news-indication-tag">아토피피부염</span>
-
-<span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
 
 ---
 

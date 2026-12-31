@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ocrelizumab 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-31
 ---
 
 # Ocrelizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Ocrelizumab 관련 뉴스는 무엇인가요?">
-<strong>Ocrelizumab</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Ocrelizumab</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (11건)
 
 ### [한국로슈 다발성경화증 치료제 오크레부스②](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RcVNydG5sd01ZeDZOWjVOU0NuSnlxLVZGTjcwOTZ1eElkQ19nYnpVUVJSOVZ3T2ZnLW1HalpBNjhmSEdqVzlzSVJxVUo2UDRlZFhpNFh0ekFvVVh0Y0pBS2ZoWFFnM1Z1d0E?oc=5)
 
@@ -146,16 +146,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">연결 근거: “재발완화형 다발성경화증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hVFViVmFqOTFYaGtqMGZyWFNleFpzdXdRbWlZRWxPYjFLZGNzRGVCaFBSUXc3NmRXdExkTVo5dW5QVmNKZXExUERVcWN4bU9iX0ZRNUpjNFBiTFNYd3VQWmNNRkh0WTJ6Q1FhSA?oc=5)
-
----
-
-### [다발성경화증 치료제 감염 위험 천차만별…‘오크렐리주맙’ 투여군, 감염으로 입원할 위험 2.9배](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jUFNkYVZvQzBzZnNuenFpUFMzNG5BYk43Sk9hUlNFUWo0UEVLdEhFTkJoVGd1RXV6aGxtX00xa3RFcExKb3A4UTVVYUlWenRUcGJQVC10clM4LUJOX2hMYkJyQnBpMVk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">다발성경화증</span>
-
-<span class="news-basis">연결 근거: “다발성경화증” → 기존 적응증</span>
-
-출처: [헬스코리아뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jUFNkYVZvQzBzZnNuenFpUFMzNG5BYk43Sk9hUlNFUWo0UEVLdEhFTkJoVGd1RXV6aGxtX00xa3RFcExKb3A4UTVVYUlWenRUcGJQVC10clM4LUJOX2hMYkJyQnBpMVk?oc=5)
 
 ---
 

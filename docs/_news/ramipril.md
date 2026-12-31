@@ -62,6 +62,36 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [심근경색 환자, 빈혈 여부 따라 혈관 시술 시점별 예후 차이 '뚜렷'](https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTI3elUxc0Q5eE94b3VKVmdUZXN4ZFRmV1VUbDRrRkVMal9BOHVldkR1SU9PN0xXUmgxVGhjZ1IyNXp1eWE2bzBldlh5cFVObDJaT2VhYkhyQlVTN2tHdzBBWkoyMHBiQlVCTmNjejFJQdIBdkFVX3lxTE4zOERJT1FCRHFpR3dVb0ljR0RaTUV5NGFiN1hna250dTlWaHNmUTZSOWxRU3ptUVFTeFFYRkg2UG9JMnBuemdkWGRITmttbmVuTzdwN0JiZWRuQjdEWjdxaUs4SUwxSENINV9CYU13T3lSU2J6QWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTI3elUxc0Q5eE94b3VKVmdUZXN4ZFRmV1VUbDRrRkVMal9BOHVldkR1SU9PN0xXUmgxVGhjZ1IyNXp1eWE2bzBldlh5cFVObDJaT2VhYkhyQlVTN2tHdzBBWkoyMHBiQlVCTmNjejFJQdIBdkFVX3lxTE4zOERJT1FCRHFpR3dVb0ljR0RaTUV5NGFiN1hna250dTlWaHNmUTZSOWxRU3ptUVFTeFFYRkg2UG9JMnBuemdkWGRITmttbmVuTzdwN0JiZWRuQjdEWjdxaUs4SUwxSENINV9CYU13T3lSU2J6QWc?oc=5)
+
+---
+
+### [심근경색 시술 시점, 빈혈 있으면 갈린다](https://news.google.com/rss/articles/CBMibkFVX3lxTE95ako2bTlIbnhNQnplT2RIVE03YWk3YlNVMG9pZHRTaHNnanRqODJuQVhlZmtWeV91cF84NjFVYk44OW1BTldjempTMjlGN3NvZ2o3dzlUbVNMUjhlaUlWWWhZVkJ5TERMMTRfSjZR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE95ako2bTlIbnhNQnplT2RIVE03YWk3YlNVMG9pZHRTaHNnanRqODJuQVhlZmtWeV91cF84NjFVYk44OW1BTldjempTMjlGN3NvZ2o3dzlUbVNMUjhlaUlWWWhZVkJ5TERMMTRfSjZR?oc=5)
+
+---
+
+### [심근경색 오기 수년 전…AI, 심장 CT서 숨은 위험 신호 찾아냈다](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQmhLY3d2ckZxOFhPc29RWGwwcmd0M3BaRkVkcHNHOFpuTG1HeldPaTBJZDMwbmdIT21sN0VWOXZNel9jRWdkcVM0VGZra21LMHg1RU5fZWl3clhxVDUxdtIBeEFVX3lxTE1LQ3JsZmliZUxFcWp1WmZyUENZZXdDek9KUVFyUFlkMlNlUUhLNk1vZDZQZVNYTFVINUYwS0x2UmtYR0QyN1BUYmp0dlZyLTNjTXBmVkhhN285b05xNnk0aGVJWHBDQktBUUtUNm9LWlh4LVk5UW1BTw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQmhLY3d2ckZxOFhPc29RWGwwcmd0M3BaRkVkcHNHOFpuTG1HeldPaTBJZDMwbmdIT21sN0VWOXZNel9jRWdkcVM0VGZra21LMHg1RU5fZWl3clhxVDUxdtIBeEFVX3lxTE1LQ3JsZmliZUxFcWp1WmZyUENZZXdDek9KUVFyUFlkMlNlUUhLNk1vZDZQZVNYTFVINUYwS0x2UmtYR0QyN1BUYmp0dlZyLTNjTXBmVkhhN285b05xNnk0aGVJWHBDQktBUUtUNm9LWlh4LVk5UW1BTw?oc=5)
+
+---
+
 ### [신장 건강의 숨은 조력자 칼륨…어떤 음식 먹어야 할까?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">혈압</span>
@@ -89,6 +119,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZG9FWERNakJLcDBZZlFrUkl2OFhzNVVGV3J2ZXk4azZ0T0hKS0h0UHRmMHo0Tm9zNlFVTHRhdFZBcEViUzhEZHdEV1BXSnFjMUNwU1oyVnNKNTAxMU5UbUpESlA3ajg?oc=5)
+
+---
+
+### [가슴 조이고 답답하다… 협심증이나 심근경색일 수도](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUVNhRE9ETTBSamNEX00wQ090Nk55dDI3WndQdURoWEFMNHdQaDI2Tjl4RkVxbUhIU2VKQTJaRVIyWHRoU19naFM2TUdqZElyWGRVVWVDbWRMRi1GcExSZjNUaUJiQUhIWkJN?oc=5)
+
+2026-12-28 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [백세시대](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUVNhRE9ETTBSamNEX00wQ090Nk55dDI3WndQdURoWEFMNHdQaDI2Tjl4RkVxbUhIU2VKQTJaRVIyWHRoU19naFM2TUdqZElyWGRVVWVDbWRMRi1GcExSZjNUaUJiQUhIWkJN?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [데일리안](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tVF85UC03LXZhbTc4SEhWMFJzYTh1QzhvZnZXOE52YTVlMm80dy15VkxDS3VidFhSeFo2S0hBRVNGaWc4YU9nUVdDdEVURmhDS1I5aA?oc=5)
-
----
-
-### ["하루 8시간 자도 안심 못 한다?"… 심장 건강에 중요한 두 가지](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TeTZrNjZ6VFYyWExxek5RTE5hYkJUaE00akdKb014OVQ2NFc3azRZVXhqVUJVaHN4UWluTDVJTGpiVHdxanlRSnYtcWx5OEVvS3VqbWtzVE1OS1JTTjlRTVBOSno4QUJ6TFE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TeTZrNjZ6VFYyWExxek5RTE5hYkJUaE00akdKb014OVQ2NFc3azRZVXhqVUJVaHN4UWluTDVJTGpiVHdxanlRSnYtcWx5OEVvS3VqbWtzVE1OS1JTTjlRTVBOSno4QUJ6TFE?oc=5)
-
----
-
-### ["혈압·콜레스테롤보다 더 무섭잖아"…노년 건강 좌우하는 뜻밖의 복병](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [아시아경제](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iV1BETk5nWFJpNkI3cmxPWE91bVU3OFo5aHRYTkprTXdQWlkwM1VJQjRrd1dMWV9aUUtyT0k0d2hfWW91QVJUbVV4UkZlWTcyNldjYThJQ0ZFbGFnTE9XQg?oc=5)
-
----
-
-### [[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮아](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
-
-2026-12-20 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcnhjcGgweWJXamVFS0wzZGVRWVRBcWxIeEY5RDNfVUM2U3U5czlicEROalRHTFM4am5NaWFLcVdVUVRpNXYwNlRrcHhpUUdPUnRNY1RnUnQ1TDVjaW54a0JB?oc=5)
-
----
-
-### [변기에서 힘줬을 뿐인데…1시간 내 ‘뇌내출혈’ 위험 37.6배](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOR1Jtd2Y5RDB0VXd0YmZhWkFBbEJZaUs0ZC1mRTE4SlNqYUdieVItbndhNHhUbnVRa05kSDIzVjcxRjZxeWdOMmhiS2x3bmdYWFdkamk1MmM?oc=5)
-
-2026-12-20 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">뇌내출혈</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “뇌내출혈” → 예측 적응증 ‘intracerebral hemorrhage’ (L5)</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOR1Jtd2Y5RDB0VXd0YmZhWkFBbEJZaUs0ZC1mRTE4SlNqYUdieVItbndhNHhUbnVRa05kSDIzVjcxRjZxeWdOMmhiS2x3bmdYWFdkamk1MmM?oc=5)
 
 ---
 

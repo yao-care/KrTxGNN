@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Clonazepam 관련 뉴스는 무엇인가요?">
-<strong>Clonazepam</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Clonazepam</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (7건)
 
 ### [환인제약, 뇌전증치료제 ‘프리렙톨캡슐 50mg’ 출시](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk5zZWFILVVpTXVsdVBuMzlnZXlkeURWNlgxeEVSNExJQnlyb0hMVFF2NkpvcEtwTjg5RUlub1V0WUVHNGotdlBjemNjUUZMWmNyZVJoWWZZTmswN1JCV25qa2ZyUFJzWUxPNFJ1eTkzMGJXSk5zNERpYW50S1NiaHlQWUVBd0Ntd3JOcmRWeXpXTmNQTHdQVzN1NmVnN00?oc=5)
 
@@ -104,16 +104,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “하지불안증후군” → 예측 적응증 ‘하지불안증후군 (restless legs syndrome)’ (L3)</span>
 
 출처: [헬스오](https://news.google.com/rss/articles/CBMidkFVX3lxTE5nVnNwZ3ljV0loQWJCVDQ2Qk51YTFYZnNkR3F2TkUwT1BpY3NqVldiRTF5T2VyZEp5SU9ZWmFHNTdFaHNyNEZwcml5ajN0dTRvX0RRR2tLMkFmZWxXWHVUamFWRHhvd1BKWXZwYlM3VnItcElmT0E?oc=5)
-
----
-
-### [[산업ESG]환인제약, 뇌전증치료제 프리렙톨® 캡슐 50mg 발매 - 스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
-
-2026-12-01 <span class="news-indication-tag">뇌전증</span>
-
-<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
-
-출처: [스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
 
 ---
 

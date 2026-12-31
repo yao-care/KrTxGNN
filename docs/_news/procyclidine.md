@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Procyclidine 관련 뉴스는 무엇인가요?">
-<strong>Procyclidine</strong> 관련 뉴스는 현재 <strong>21건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Procyclidine</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/procyclidine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (21건)
+## 관련 뉴스 (20건)
 
 ### [규칙적으로 운동하는 사람들에게 또 다른 좋은 소식입니다.](https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ob0NlcFhIRzFOb2paTmp2MmRTaERmRWJqR0ltT3JsVC1JMFNRTEZJSHhSWFVrS3FLNXFYM2pWdmw5WXZOQmNiRENMbXdtVlpydDl0cUc4QXlRcTJKTHFZSWZwRXJMUWFYZ0JhcThYV25fZjFm?oc=5)
 
@@ -81,16 +81,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
 
 출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdDlaVkJyajk0OEZQUEVfSnBMbDRxQ25icHlGVmM3VmxQMUxoN3VnSFJVdzdnSXBaRjB4X01iVGVSdktZTVU1allrRF82aGpmUVJCNFZJNmxSSHZCckdDNW1xRHVWV2puV19QRzVZZ1cxQjN6Ml81bUFQY25sRUlTUnlIRVhMa18zYkVqQ0NHNF9zNjNjQmpWZHQ1ai1Ccm5VV19PSHhyYTdmZTBrbmxDaDJCd05WeWZOYVZpWnp2ZnNtWGs?oc=5)
-
----
-
-### ["혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXFUQlNlLVFMUmJnOTR6WVNZR3lzYlRrbUNzQlk0c2tXMTRES3pnWjlDZmVRLVdwOWx2bzdUMnEtRkpVaTljalZKbkhtNGhjbW4wS2pING9IV1p2Wk5EZzA5TnNYQUV1WlVqTWVhc1d6ZG1GUEN1NG9sXzN3ampXbnNfaFdqb2lxaVJoblVVSQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">치매</span> <span class="news-indication-tag">파킨슨병</span>
-
-<span class="news-basis">연결 근거: “파킨슨병” → 기존 적응증</span>
-
-출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXFUQlNlLVFMUmJnOTR6WVNZR3lzYlRrbUNzQlk0c2tXMTRES3pnWjlDZmVRLVdwOWx2bzdUMnEtRkpVaTljalZKbkhtNGhjbW4wS2pING9IV1p2Wk5EZzA5TnNYQUV1WlVqTWVhc1d6ZG1GUEN1NG9sXzN3ampXbnNfaFdqb2lxaVJoblVVSQ?oc=5)
 
 ---
 

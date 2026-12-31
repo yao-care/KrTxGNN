@@ -57,6 +57,36 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [심근경색 환자, 빈혈 여부 따라 혈관 시술 시점별 예후 차이 '뚜렷'](https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTI3elUxc0Q5eE94b3VKVmdUZXN4ZFRmV1VUbDRrRkVMal9BOHVldkR1SU9PN0xXUmgxVGhjZ1IyNXp1eWE2bzBldlh5cFVObDJaT2VhYkhyQlVTN2tHdzBBWkoyMHBiQlVCTmNjejFJQdIBdkFVX3lxTE4zOERJT1FCRHFpR3dVb0ljR0RaTUV5NGFiN1hna250dTlWaHNmUTZSOWxRU3ptUVFTeFFYRkg2UG9JMnBuemdkWGRITmttbmVuTzdwN0JiZWRuQjdEWjdxaUs4SUwxSENINV9CYU13T3lSU2J6QWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTI3elUxc0Q5eE94b3VKVmdUZXN4ZFRmV1VUbDRrRkVMal9BOHVldkR1SU9PN0xXUmgxVGhjZ1IyNXp1eWE2bzBldlh5cFVObDJaT2VhYkhyQlVTN2tHdzBBWkoyMHBiQlVCTmNjejFJQdIBdkFVX3lxTE4zOERJT1FCRHFpR3dVb0ljR0RaTUV5NGFiN1hna250dTlWaHNmUTZSOWxRU3ptUVFTeFFYRkg2UG9JMnBuemdkWGRITmttbmVuTzdwN0JiZWRuQjdEWjdxaUs4SUwxSENINV9CYU13T3lSU2J6QWc?oc=5)
+
+---
+
+### [심근경색 시술 시점, 빈혈 있으면 갈린다](https://news.google.com/rss/articles/CBMibkFVX3lxTE95ako2bTlIbnhNQnplT2RIVE03YWk3YlNVMG9pZHRTaHNnanRqODJuQVhlZmtWeV91cF84NjFVYk44OW1BTldjempTMjlGN3NvZ2o3dzlUbVNMUjhlaUlWWWhZVkJ5TERMMTRfSjZR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE95ako2bTlIbnhNQnplT2RIVE03YWk3YlNVMG9pZHRTaHNnanRqODJuQVhlZmtWeV91cF84NjFVYk44OW1BTldjempTMjlGN3NvZ2o3dzlUbVNMUjhlaUlWWWhZVkJ5TERMMTRfSjZR?oc=5)
+
+---
+
+### [심근경색 오기 수년 전…AI, 심장 CT서 숨은 위험 신호 찾아냈다](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQmhLY3d2ckZxOFhPc29RWGwwcmd0M3BaRkVkcHNHOFpuTG1HeldPaTBJZDMwbmdIT21sN0VWOXZNel9jRWdkcVM0VGZra21LMHg1RU5fZWl3clhxVDUxdtIBeEFVX3lxTE1LQ3JsZmliZUxFcWp1WmZyUENZZXdDek9KUVFyUFlkMlNlUUhLNk1vZDZQZVNYTFVINUYwS0x2UmtYR0QyN1BUYmp0dlZyLTNjTXBmVkhhN285b05xNnk0aGVJWHBDQktBUUtUNm9LWlh4LVk5UW1BTw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQmhLY3d2ckZxOFhPc29RWGwwcmd0M3BaRkVkcHNHOFpuTG1HeldPaTBJZDMwbmdIT21sN0VWOXZNel9jRWdkcVM0VGZra21LMHg1RU5fZWl3clhxVDUxdtIBeEFVX3lxTE1LQ3JsZmliZUxFcWp1WmZyUENZZXdDek9KUVFyUFlkMlNlUUhLNk1vZDZQZVNYTFVINUYwS0x2UmtYR0QyN1BUYmp0dlZyLTNjTXBmVkhhN285b05xNnk0aGVJWHBDQktBUUtUNm9LWlh4LVk5UW1BTw?oc=5)
+
+---
+
 ### [신장 건강의 숨은 조력자 칼륨…어떤 음식 먹어야 할까?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lSFdoa1Zpc1Y3UmxPTmN0dENYR1dNcnQxa2llUEZTMzRPdTZxS2RqYU5kNWxZYzgxdnRmYmdMTnl0UQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">혈압</span>
@@ -84,6 +114,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZG9FWERNakJLcDBZZlFrUkl2OFhzNVVGV3J2ZXk4azZ0T0hKS0h0UHRmMHo0Tm9zNlFVTHRhdFZBcEViUzhEZHdEV1BXSnFjMUNwU1oyVnNKNTAxMU5UbUpESlA3ajg?oc=5)
+
+---
+
+### [가슴 조이고 답답하다… 협심증이나 심근경색일 수도](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUVNhRE9ETTBSamNEX00wQ090Nk55dDI3WndQdURoWEFMNHdQaDI2Tjl4RkVxbUhIU2VKQTJaRVIyWHRoU19naFM2TUdqZElyWGRVVWVDbWRMRi1GcExSZjNUaUJiQUhIWkJN?oc=5)
+
+2026-12-28 <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
+
+출처: [백세시대](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUVNhRE9ETTBSamNEX00wQ090Nk55dDI3WndQdURoWEFMNHdQaDI2Tjl4RkVxbUhIU2VKQTJaRVIyWHRoU19naFM2TUdqZElyWGRVVWVDbWRMRi1GcExSZjNUaUJiQUhIWkJN?oc=5)
 
 ---
 
@@ -494,46 +534,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHlKb3o0RDIxVmlpLWtoNWx4QXNyeUR5SUdUU3gyQTNPWDJsWlV4M2pfWVhzOTd3MFFOLVdQWUNLc2JRVnpaSVNjRm1KMzYzVE5HUVI3U25EOWh3Sk8xMnRFVXM3VFBNbHc?oc=5)
-
----
-
-### [‘파프리카서 추출했으니 안심?’ 천연 색소도 혈압 높인다](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
-
-2026-12-18 <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE94cXBncXExWWFhbXdlYkNUalh0aUVaMGtQVE5YQi1GN214cDJoOTQwb2FvbWQwOWFoNkFRX3gzOXRlenZyT0tibDdyLWxaRktMaUlPTmI4djlpRUhTeHhQcWhtMFRKWHFfa2NyNnhKaVJLVWJwSnR2R041VEpJYms?oc=5)
-
----
-
-### [만성기침, 혈압약 변경·귀지 제거로도 멈춘다?…'만성기침' 오해와 진실](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE51MG9YUU5OVmJzbktyWnVsYW4waUNzTzh5VTdVemZFempfVHlfUXV2d2lhb0JGYzJGbGg2QzZLWFhlcGxHV3BLc1hpenF0a1psbF9aZmJmUkVIX2hueTZselc5bFlhdU1XTUduUm00VnJXUdIBdkFVX3lxTE1GWFRfWTBtR09YcWY0U0JLR2MtNXR3dlFWczBIZXpqaTBRc2pnM0p4TVZYTGRZOVdmRHlOcnJRQjhLa01kQ3FRM05zMjJVRHkwZ2p6SUJlSUpLTjZqYWRIRmtwQlp6ZHM2WHJTYWJsWlU3QWNKOHc?oc=5)
-
----
-
-### [[위클리 건강] "심장에 좋은 술은 없다"…美 심장학계의 새로운 경고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
-
-2026-12-17 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">심근경색</span> <span class="news-indication-tag">조기폐경</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증; “심근경색” → 기존 적응증</span>
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYkRZaWp1bEJ2RDAxNTc1eS1uUXFyb01NdWg3anU5ZHcwcnNPV0dqWUwxVG5Gb1AwMWh3czNyTXVZZW5jRm5pNmlOM0QtcnBhWUlVcllEWkd6bXfSAWBBVV95cUxNRWYxaTJIYVhneGlqZ2FCNjI4UDlONndMcFNSOXdGNlNhQ2xUbXVOQW1jNDktaGpCQWkzbV9ObUVCTk9HOThWa29BTXhYcThQRWZfOHhMVU9nRjRUeldDVlY?oc=5)
-
----
-
-### [아스트라제네카, 고혈압 신약 박스펜디 국내 파트너 물색 - Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6QXVKTWFrQTBfa2xPcHdNY2xrT1NPdmphZkplWHRseEVqQS1UdWNmdzNRQlRxcGYxSkRXWGdxdlZ1VjFmQVdpTkRBZDk4Z3dta1l0RndTbW9kZU9MMWhBUGYtQkR4Tkc2WUFWQ3I4cGtBZHhrV0ZUdUxDUVRNMHJ1LWt2dHJEVjByN2JYUnZlWjk1b1MxTWRTN3NtYTYxWnNmYUlRQVNhdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [Traders Union](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6QXVKTWFrQTBfa2xPcHdNY2xrT1NPdmphZkplWHRseEVqQS1UdWNmdzNRQlRxcGYxSkRXWGdxdlZ1VjFmQVdpTkRBZDk4Z3dta1l0RndTbW9kZU9MMWhBUGYtQkR4Tkc2WUFWQ3I4cGtBZHhrV0ZUdUxDUVRNMHJ1LWt2dHJEVjByN2JYUnZlWjk1b1MxTWRTN3NtYTYxWnNmYUlRQVNhdw?oc=5)
 
 ---
 

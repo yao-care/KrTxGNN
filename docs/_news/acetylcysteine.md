@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Acetylcysteine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Acetylcysteine 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [천식 앓는 중년, '치매 위험' 높을까...조절 안 될수록 ‘인지저하’ 많아](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+---
 
 ### [감기일까 축농증일까, ‘기간’과 ‘안면 압박감’ 살펴야](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSUMxeXdBNDBqQ0R4WlJIX3FCS2hqWXdnTllVTzZtZ2pvYV9lQ0xVMVR3ZnFjX3UwMERyX1h3UTNWbVVFcGZjeERVVnc4VFRNYmZmX3dpZ05fb0hvRE9zY29JWQ?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “안구건조증” → 예측 적응증 ‘dry eye syndrome’ (L5)</span>
 
 출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE85bkVGNXlZZC1NME5LX3ZueV9YcDZHS21Ob09LdXpwMklmWlAzZjF6TTRWSUZ2Y0laamZiREJneGJ4WTZ3UlVnYjRRcGtBT2IzZHMteTJOcTQ0VFBTamY3M082a3lXX0ZnTzZYU1h4M1VGZ0k?oc=5)
-
----
-
-### [전문가들은 중증 천식 치료를 위한 생물학적 제제가 건강 보험 적용 대상이 되기를 기대하고 있다.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVGZEVrTzQ3SHFhWVJOSUV3TGhDb2xHRkZJZHdKSGxjaGhVQUdFV0c2SVZrSDhsdnlMQy1Jajh6YXNtM0RMNF9oWExzZnhQbGRRRWN1TWxKVkxrY2hiREpWNDZDRlg4MmxNQUk5a2REOEdxbmJ0U2xiTWFzdlJXYjZhSC1XN1p0bElFcXhWVUhsUU9FMmU3S2RwWUhMYVFWRk1FcQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVGZEVrTzQ3SHFhWVJOSUV3TGhDb2xHRkZJZHdKSGxjaGhVQUdFV0c2SVZrSDhsdnlMQy1Jajh6YXNtM0RMNF9oWExzZnhQbGRRRWN1TWxKVkxrY2hiREpWNDZDRlg4MmxNQUk5a2REOEdxbmJ0U2xiTWFzdlJXYjZhSC1XN1p0bElFcXhWVUhsUU9FMmU3S2RwWUhMYVFWRk1FcQ?oc=5)
 
 ---
 

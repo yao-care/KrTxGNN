@@ -3,9 +3,9 @@ layout: default
 title: "골다공증 (osteoporosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 2개."
+description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 2개."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 골다공증 (osteoporosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="골다공증 (osteoporosis) 관련 뉴스는 무엇인가요?">
-<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 2개입니다.
+<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
+
+### [새해 건강관리, 뼈 건강부터... 50세 이상 10명 중 6명 골감소증·골다공증](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoMG5lYk5SaFFzZmE3ZktPUDZXTE9wVl96a2l0SDNQZUNUcmtRdkRtY3RyaGUwRE9pU01mUlpWLWR5c3hwZzRXTWlyNGp1OUJRckVvVlB0QkNVNDlVcmtZTkhNMjFXeDVF?oc=5)
+
+2026-12-30
+
+출처: [헬스이슈앤뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoMG5lYk5SaFFzZmE3ZktPUDZXTE9wVl96a2l0SDNQZUNUcmtRdkRtY3RyaGUwRE9pU01mUlpWLWR5c3hwZzRXTWlyNGp1OUJRckVvVlB0QkNVNDlVcmtZTkhNMjFXeDVF?oc=5)
+
+---
 
 ### [[건강톡톡] 다친 적 없는데 키 줄고 등 굽는다면…척추 압박골절 살펴야](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BSm40ZkhQYkNUZGdhOWxrRWxfZ2NMVTBmOVNYM2E2WXZrem91OUFMVmF6Y3REYlhxeEg1UEQwdmVGSnA2QzROZkowMkNWalFrazI4V1hZWUtPRFk3eVY4WVJUaEktNnl3aHpzS0RB?oc=5)
 

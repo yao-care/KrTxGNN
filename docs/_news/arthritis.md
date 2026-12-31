@@ -3,9 +3,9 @@ layout: default
 title: "퇴행성관절염 (arthritis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "퇴행성관절염 (arthritis) 관련 건강 뉴스. 뉴스 35건, 관련 의약품 29개."
+description: "퇴행성관절염 (arthritis) 관련 건강 뉴스. 뉴스 34건, 관련 의약품 29개."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # 퇴행성관절염 (arthritis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="퇴행성관절염 (arthritis) 관련 뉴스는 무엇인가요?">
-<strong>퇴행성관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 관련 의약품은 29개입니다.
+<strong>퇴행성관절염 (arthritis)</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 관련 의약품은 29개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -56,7 +56,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (34건)
 
 ### [연세사랑병원, 중증 퇴행성관절염 비수술 치료 ‘냉각 고주파 열치료술’ 시행](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5)
 
@@ -327,14 +327,6 @@ last_modified_at: 2026-12-29
 2026-12-02
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE1zblVMNkYtNlkzb2xhbXRmVDZiaXZpeXg0dm1fc051OWNvTGI4LXNvOGdPQ2JpU3NLOTVvSHJxREJvbjV0WEw1MWNTSHQ3NEQ1V3psTm10RnRhdElTY0lQZHctRDZZZ0xDWS1ORnBSZmZZd9IBdkFVX3lxTFBDWWpTZlp3QnZhVjJqaDBMUTVkalFheHItVmJYb2R0clRvcjdaLUFORVVzZC1NSFZfT2VWQU9BR1N6ZlR2WkgzTHFrd1R2QXNzSWlhX2ExRnJUMFNEV25EbkFiZkJPS0FicmM4YWNuWlBmMDZ5V1E?oc=5) · [더파마뉴스](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHBTRjdQUGRYeVRfd3Mwa1pQdnVobWhiZHNwOTRubUMwRHQwRjZZZFBpNF9rTUI4Rkt2SzNDdWNMVHdmdDBiMU1lMTFSNWM1YmRQakVyYnJOaXRDUmwzb2hVLWNObllyUk9ZR0pQb3ZKdXl2U2h0TmlXMWZsNDlDcXF3?oc=5) · [라포르시안](https://news.google.com/rss/articles/CBMibEFVX3lxTE54cmFjR0h3aEtQOU00VUdsMU9hR3A3VW9SSDFlZEgwU2ZBalpiVi1peVZMMi1CY1c1M0JCX1hkUFY2SGlQVGszQ2Z0T1pqZFB6RUp6YXBMVVp0Z3ZELVExZmQyY05tblhRbzZWcg?oc=5) · [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE9VckpZMkZCZDgzVDloejVFR284VXpLeXh6aXZVeGsyR2NFVWt3OXFCWHotemp1eFFELThLZVV3QUwwRXhBSF9wb3oyS0pRUnlicEQxT2kwU3NHMEdINDVsN1FlQk1DVjgxTXR3?oc=5)
-
----
-
-### [고양이수의사회, 임상 심화 강의…관절염·내분비질환 치료법 공유](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
-
-2026-12-01
-
-출처: [뉴스1](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUDNIUUVKWWdtNGlpZVhyOXc5aWNDWDgyb3A2ZWRLUWRQb0ZOalBremszTmE3cmhYTUU3SlpnRDJOdTlIOExhVGRqSE9rc3puRjNHVUhPVldCMkx3SG8zWHk0bHc?oc=5)
 
 ---
 

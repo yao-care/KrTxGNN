@@ -34,6 +34,22 @@ last_modified_at: 2026-12-31
 
 ## 관련 뉴스 (50건)
 
+### [박언휘 원장 “치매 예방은 일상 속 작은 생활습관 실천부터”](https://news.google.com/rss/articles/CBMib0FVX3lxTE03c1E2eWZIY2VRRkJRTkM1RjcxYU0xTnEzOTgxeTJhQWZTX1ppZndoN25KYWVlRGF5VXREUXRqMGZNSDg4b1llbVd2X2VXemNaNTdkQWVoQ0xkeThLZU5yQjlOUEhFVmhvQ2c3NGFkRQ?oc=5)
+
+2026-12-31
+
+출처: [경북일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE03c1E2eWZIY2VRRkJRTkM1RjcxYU0xTnEzOTgxeTJhQWZTX1ppZndoN25KYWVlRGF5VXREUXRqMGZNSDg4b1llbVd2X2VXemNaNTdkQWVoQ0xkeThLZU5yQjlOUEhFVmhvQ2c3NGFkRQ?oc=5)
+
+---
+
+### [천식 앓는 중년, '치매 위험' 높을까...조절 안 될수록 ‘인지저하’ 많아](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+2026-12-31
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+---
+
 ### [커피 하루 2~3잔, 치매 위험 18% 낮아…13만명 최장 43년 추적 연구](https://news.google.com/rss/articles/CBMicEFVX3lxTE91YkFNN1pRVjIxZ0x2ZkxhMi1GLTNlYjhWY1BFZ2dCOXpFdEdqa1BBR3dJeWxGNXhyX0pLWGhNN25nbDZNMnpZREZPU2JPUHBhOHRFQzVrTVVjVm1ibVFCa2FScUhhTHdudDctdlNESWI?oc=5)
 
 2026-12-31
@@ -71,6 +87,14 @@ last_modified_at: 2026-12-31
 2026-12-30
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wcjVNX0tlSHIyT0EzRGRzVzRLd3VvTGdtUVg3U1RfU0h5Nnc2dVoyY1k4b1FDeE5uaG5neFJCbnRveHJjWjFmMXNmZnZkMmx3eVVF?oc=5)
+
+---
+
+### [국가 치매 등록부, 치료제 개발의 길 열 수 있을까 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrVmo0dl9FclVqVjY4VGJvYmRxU2ZtaDBYQVAyV2U5UEdlVWc3MEhsZnFyMjlTV2dRTmxKRmc2eW1pYlBqZXNILXpKbWp3d3V6ay1sRlByUXZITjZhTktMblByYnIwbjhGeWt3VGJ3?oc=5)
+
+2026-12-30
+
+출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrVmo0dl9FclVqVjY4VGJvYmRxU2ZtaDBYQVAyV2U5UEdlVWc3MEhsZnFyMjlTV2dRTmxKRmc2eW1pYlBqZXNILXpKbWp3d3V6ay1sRlByUXZITjZhTktMblByYnIwbjhGeWt3VGJ3?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ last_modified_at: 2026-12-31
 2026-12-24
 
 출처: [매일경제TV](https://news.google.com/rss/articles/CBMiaEFVX3lxTE84bS16Nm5KcHlFblNLQV80VVl1TFpaaE5QLU51QlV5N1RRclc1RExEMW5tSFpfdGhhR3hUVldocXlQR0JUbE9jUnZITmpJRmhWWXc2MWpXb3ZpTzZTcUo2N2tDcENlT0M1?oc=5)
-
----
-
-### [[건강포커스] "혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYjE3Rl9XN1ZBRmE3UTJqSUxkZWhyVzNtOEFxUEQ1bTJjTERHSWJpdUNVdFhXNFBybzVFM01WU3pnRTlrVWlSRUN3dzlNYkhKdU9JM1VGWWlzaW_SAWBBVV95cUxNRUpyTFRRLTM0bWpfN0lwR3VGd1R1bm9ydTI5b0NlbmJ2TWNnSGFDNkRYVGxoT2R6cFptNktaU0ZBcnI1Z2xsd29HUXRKZERvb0hPSVBsYk9XY2ptaWt1bGo?oc=5)
-
-2026-12-23
-
-출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYjE3Rl9XN1ZBRmE3UTJqSUxkZWhyVzNtOEFxUEQ1bTJjTERHSWJpdUNVdFhXNFBybzVFM01WU3pnRTlrVWlSRUN3dzlNYkhKdU9JM1VGWWlzaW_SAWBBVV95cUxNRUpyTFRRLTM0bWpfN0lwR3VGd1R1bm9ydTI5b0NlbmJ2TWNnSGFDNkRYVGxoT2R6cFptNktaU0ZBcnI1Z2xsd29HUXRKZERvb0hPSVBsYk9XY2ptaWt1bGo?oc=5)
-
----
-
-### [50대 치매 위험 높으면...20년 뒤 뇌혈류 조절 기능 낮아](https://news.google.com/rss/articles/CBMickFVX3lxTE1zbkRPOHh4cTBka0pWNjhvSGlrbzk0UnM2dm9Jc2Y0VUthVzZEQk9RZU9TRUhkT0RPaURkSmJWVGRyR3gyQ3BQd290T1pDVWZ1bHVoWGdhdmR4RkdSdGxDVnRMR2JQUzVJeGI3SDU0ZDNhZw?oc=5)
-
-2026-12-23
-
-출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE1zbkRPOHh4cTBka0pWNjhvSGlrbzk0UnM2dm9Jc2Y0VUthVzZEQk9RZU9TRUhkT0RPaURkSmJWVGRyR3gyQ3BQd290T1pDVWZ1bHVoWGdhdmR4RkdSdGxDVnRMR2JQUzVJeGI3SDU0ZDNhZw?oc=5)
-
----
-
-### [[유명인의 치매] ⑲ “같은 이야기를 또 하더라도 웃어 주세요”…찰턴 헤스턴의 용기 있는 고백](https://news.google.com/rss/articles/CBMickFVX3lxTE5NWVV0RFNsc0d1VjhBdzdvVy10akw1VTVXaXl1WWEyZnlMbWhjczk4dFR3bVgxZm8xRTBldTdLRnI3QmpPaC1Xd2Q4ZnJpREI1WWhLcUIzeUtXRmt5aEtfQVFhdm5SUDlFNEVNT3FNQjhhQQ?oc=5)
-
-2026-12-23
-
-출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5NWVV0RFNsc0d1VjhBdzdvVy10akw1VTVXaXl1WWEyZnlMbWhjczk4dFR3bVgxZm8xRTBldTdLRnI3QmpPaC1Xd2Q4ZnJpREI1WWhLcUIzeUtXRmt5aEtfQVFhdm5SUDlFNEVNT3FNQjhhQQ?oc=5)
 
 ---
 

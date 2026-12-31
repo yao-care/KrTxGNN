@@ -39,6 +39,16 @@ last_modified_at: 2026-12-31
 
 ## 관련 뉴스 (35건)
 
+### [천식 앓는 중년, '치매 위험' 높을까...조절 안 될수록 ‘인지저하’ 많아](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+---
+
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
@@ -376,16 +386,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [www.hidomin.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVUxpSWRiNGJIUVNTc1oxdGxveWt6bGRQWTVqaXRVUW40X0hOSl80eWtsY1c0UUdkRmQ0SjFjT1UwMmd4S3FzVklqOEhlYnVyZmE2OUZOdnVya0VQWUZGcl9KQkgtZDlzR2c?oc=5)
-
----
-
-### [J&J, 아토피피부염 이중항체 임상 2상에서 긍정적 결과 확보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
-
-2026-12-01 <span class="news-indication-tag">아토피피부염</span>
-
-<span class="news-basis">연결 근거: “아토피피부염” → 예측 적응증 ‘dermatitis, atopic’ (L5)</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
 
 ---
 

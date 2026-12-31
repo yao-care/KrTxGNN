@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Doxofylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Doxofylline 관련 뉴스
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [천식 앓는 중년, '치매 위험' 높을까...조절 안 될수록 ‘인지저하’ 많아](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+---
+
+### [숙취해소제·사우나 믿다 간 망가진다…'최소 2~3일 금주' 필수](https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVHJuUVNsdFlGeEVNZEJFazJCMU5Ma09CN2F3OEhaVzEyS01CbVJXRE1idjZxamQ1NkNMcnQzSm0xLTRJSGpwREdMcFU2ZkRJLXJHM1paSURJSFdwVlk1NVZsZ3hSemdYMXNEd3dfcUtHYjB5SExIaw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVHJuUVNsdFlGeEVNZEJFazJCMU5Ma09CN2F3OEhaVzEyS01CbVJXRE1idjZxamQ1NkNMcnQzSm0xLTRJSGpwREdMcFU2ZkRJLXJHM1paSURJSFdwVlk1NVZsZ3hSemdYMXNEd3dfcUtHYjB5SExIaw?oc=5)
+
+---
 
 ### [美 심혈관질환 예방지침 개정…위험평가 30세부터, 소아 선별검사도 포함](https://news.google.com/rss/articles/CBMibEFVX3lxTE5MWTBoalRqOEdPRzhOdmQ4Tms2c3ItUGh0OXlMaXc3bEZrRHRDak1JR3VqTzRqaWFKeHNRbEdhbUd0QjF0c1JUSjNlNUlCUWkwaE9rSnB5R2Mza0J3cktDdlc1QmctdXVxOUZsTQ?oc=5)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
 
 출처: [닥터나우](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fbTdFZnpibE12UXZ5RmdrWUJfZ2lTSnpqWmMyY09wY29QVkVrd0NtdVFmcm0xNTdhYWpLcWJUb05JeDV3bnF4cFJyOHR3S1RVNVdoV3AxSWlkUU8wXy01N0dBQlViNmpsMzhzT3VXakthWVIwdTJz?oc=5)
-
----
-
-### [심장병 증상 없었는데…목·다리 5분 검사로 위험 신호 포착](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSmNDRnlldkFwQk1PMXBWZE1hQmVXVl9ybHZ3WnNZX0ZIX05DcTRWMXgwbXUzZ3Z0WWVDUVE3VHlYbF9Ea0gyV2dSTXN6VnozdnZYaWRn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “심장병” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSmNDRnlldkFwQk1PMXBWZE1hQmVXVl9ybHZ3WnNZX0ZIX05DcTRWMXgwbXUzZ3Z0WWVDUVE3VHlYbF9Ea0gyV2dSTXN6VnozdnZYaWRn?oc=5)
-
----
-
-### [[건강 365] 독감 열 내린 지 며칠 만에 또 고열? 기침과 누런 가래 동반된다면](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">천식</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [교수신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waG51ZWxiZnRkT2hOWGx6YWctd2xJUWlDdFY5N3A3SmNvd3RSdzRGek03cG5wWWtOZ0hrNWtaSzVfak0wXzJVd2dSMkUxTnp6R1lRTHppYjU5S25ROUJrQ1AtMzhvUHM?oc=5)
 
 ---
 

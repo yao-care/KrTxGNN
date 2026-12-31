@@ -3,7 +3,7 @@ layout: default
 title: "아토피피부염 (dermatitis, atopic) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "아토피피부염 (dermatitis, atopic) 관련 건강 뉴스. 뉴스 6건, 관련 의약품 6개."
+description: "아토피피부염 (dermatitis, atopic) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 6개."
 permalink: /news/dermatitis-atopic/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="아토피피부염 (dermatitis, atopic) 관련 뉴스는 무엇인가요?">
-<strong>아토피피부염 (dermatitis, atopic)</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 관련 의약품은 6개입니다.
+<strong>아토피피부염 (dermatitis, atopic)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (5건)
 
 ### [보손바이오사이언스, 재조합 단백질 기반 신약 개발 역량 강화… 아토피피부염 치료제 개발 본격화](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ1d3SEd0Z2swcXZLeU1rT2JZaXNoZF9rNUxMb3B3Und0SlllR2F6TEFBM3BlZ2djeVQ2N3ZKeFdIbEM1a0pBbUk1STZOa2ZsU1UyUE9IN1ExYnZ3a3pyNTNHdWpLaWVlSUJ6UA?oc=5)
 
@@ -81,14 +81,6 @@ last_modified_at: 2026-12-31
 2026-12-07
 
 출처: [여성종합뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE81TlF6dXo0czhoUVRuUzA1RFAtaWxuTDN3MFVrbkNOMlNESDQzZHMwa0VZNDJ0Z3c0UkxnLUxjR29pT2ZkMWo0ZFpSNGNTODhQZ2xKRngxQ0ZwUQ?oc=5)
-
----
-
-### [J&J, 아토피피부염 이중항체 임상 2상에서 긍정적 결과 확보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
-
-2026-12-01
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfclhHYnBUeWtPUjFRbEQyMGVhYy13UnNmMlhIdU9PUVdnTkVVc1praWVYLUpyd3RhbFdRLWxjVW91M2FGRU9sNTViSG9GdWhnY1k2WXlSWFVSN01kZ1FDejFlY1FnRjRm?oc=5)
 
 ---
 

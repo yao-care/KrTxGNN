@@ -3,7 +3,7 @@ layout: default
 title: "난소암 (ovarian cancer) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 7개."
+description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 7개."
 permalink: /news/ovarian-cancer/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="난소암 (ovarian cancer) 관련 뉴스는 무엇인가요?">
-<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 7개입니다.
+<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
+
+### [BRCA1·BRCA2 검사만으론 부족…“유전성 암 유전자 검사 확대해야”](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvYWF3RnNkejA0eTM2MnVjeW50a2JvUlk0Sml3OXFremhzaGdlUm5RMGlkOG9SRmRUc1pwQjZ1VG1zd2VvVXdGbWprZzhvOFRMQmYzUXNtQl9tQW0yZncxQXlhTmFIallTMk1OMFJn?oc=5)
+
+2026-12-31
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvYWF3RnNkejA0eTM2MnVjeW50a2JvUlk0Sml3OXFremhzaGdlUm5RMGlkOG9SRmRUc1pwQjZ1VG1zd2VvVXdGbWprZzhvOFRMQmYzUXNtQl9tQW0yZncxQXlhTmFIallTMk1OMFJn?oc=5)
+
+---
 
 ### [국립암센터, 암 환자 6명 중 1명에게서 유전성 암 관련 유전자 변이 확인](https://news.google.com/rss/articles/CBMickFVX3lxTE9fSTVmSk5WdTJnREJGQmlWRHV4dV9DdHdXOWdHaTVRYzA3b19wS3dBZ05wNXRTSFJ1RjR5cFlrUGlaRXZjcVR1SFFKeXlDaEk3aGQzRFJOU0RUc2IyeS1pWUVGcHRKLTFDdGR0WG55NmRLQQ?oc=5)
 

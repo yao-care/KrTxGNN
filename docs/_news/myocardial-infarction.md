@@ -53,6 +53,38 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [심근경색 환자, 빈혈 여부 따라 혈관 시술 시점별 예후 차이 '뚜렷'](https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTI3elUxc0Q5eE94b3VKVmdUZXN4ZFRmV1VUbDRrRkVMal9BOHVldkR1SU9PN0xXUmgxVGhjZ1IyNXp1eWE2bzBldlh5cFVObDJaT2VhYkhyQlVTN2tHdzBBWkoyMHBiQlVCTmNjejFJQdIBdkFVX3lxTE4zOERJT1FCRHFpR3dVb0ljR0RaTUV5NGFiN1hna250dTlWaHNmUTZSOWxRU3ptUVFTeFFYRkg2UG9JMnBuemdkWGRITmttbmVuTzdwN0JiZWRuQjdEWjdxaUs4SUwxSENINV9CYU13T3lSU2J6QWc?oc=5)
+
+2026-12-30
+
+출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTI3elUxc0Q5eE94b3VKVmdUZXN4ZFRmV1VUbDRrRkVMal9BOHVldkR1SU9PN0xXUmgxVGhjZ1IyNXp1eWE2bzBldlh5cFVObDJaT2VhYkhyQlVTN2tHdzBBWkoyMHBiQlVCTmNjejFJQdIBdkFVX3lxTE4zOERJT1FCRHFpR3dVb0ljR0RaTUV5NGFiN1hna250dTlWaHNmUTZSOWxRU3ptUVFTeFFYRkg2UG9JMnBuemdkWGRITmttbmVuTzdwN0JiZWRuQjdEWjdxaUs4SUwxSENINV9CYU13T3lSU2J6QWc?oc=5)
+
+---
+
+### [심근경색 시술 시점, 빈혈 있으면 갈린다](https://news.google.com/rss/articles/CBMibkFVX3lxTE95ako2bTlIbnhNQnplT2RIVE03YWk3YlNVMG9pZHRTaHNnanRqODJuQVhlZmtWeV91cF84NjFVYk44OW1BTldjempTMjlGN3NvZ2o3dzlUbVNMUjhlaUlWWWhZVkJ5TERMMTRfSjZR?oc=5)
+
+2026-12-30
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE95ako2bTlIbnhNQnplT2RIVE03YWk3YlNVMG9pZHRTaHNnanRqODJuQVhlZmtWeV91cF84NjFVYk44OW1BTldjempTMjlGN3NvZ2o3dzlUbVNMUjhlaUlWWWhZVkJ5TERMMTRfSjZR?oc=5)
+
+---
+
+### [심근경색 오기 수년 전…AI, 심장 CT서 숨은 위험 신호 찾아냈다](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQmhLY3d2ckZxOFhPc29RWGwwcmd0M3BaRkVkcHNHOFpuTG1HeldPaTBJZDMwbmdIT21sN0VWOXZNel9jRWdkcVM0VGZra21LMHg1RU5fZWl3clhxVDUxdtIBeEFVX3lxTE1LQ3JsZmliZUxFcWp1WmZyUENZZXdDek9KUVFyUFlkMlNlUUhLNk1vZDZQZVNYTFVINUYwS0x2UmtYR0QyN1BUYmp0dlZyLTNjTXBmVkhhN285b05xNnk0aGVJWHBDQktBUUtUNm9LWlh4LVk5UW1BTw?oc=5)
+
+2026-12-30
+
+출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQmhLY3d2ckZxOFhPc29RWGwwcmd0M3BaRkVkcHNHOFpuTG1HeldPaTBJZDMwbmdIT21sN0VWOXZNel9jRWdkcVM0VGZra21LMHg1RU5fZWl3clhxVDUxdtIBeEFVX3lxTE1LQ3JsZmliZUxFcWp1WmZyUENZZXdDek9KUVFyUFlkMlNlUUhLNk1vZDZQZVNYTFVINUYwS0x2UmtYR0QyN1BUYmp0dlZyLTNjTXBmVkhhN285b05xNnk0aGVJWHBDQktBUUtUNm9LWlh4LVk5UW1BTw?oc=5)
+
+---
+
+### [가슴 조이고 답답하다… 협심증이나 심근경색일 수도](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUVNhRE9ETTBSamNEX00wQ090Nk55dDI3WndQdURoWEFMNHdQaDI2Tjl4RkVxbUhIU2VKQTJaRVIyWHRoU19naFM2TUdqZElyWGRVVWVDbWRMRi1GcExSZjNUaUJiQUhIWkJN?oc=5)
+
+2026-12-28
+
+출처: [백세시대](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jUVNhRE9ETTBSamNEX00wQ090Nk55dDI3WndQdURoWEFMNHdQaDI2Tjl4RkVxbUhIU2VKQTJaRVIyWHRoU19naFM2TUdqZElyWGRVVWVDbWRMRi1GcExSZjNUaUJiQUhIWkJN?oc=5)
+
+---
+
 ### [논산시, 겨울 불청객 '뇌졸중·심근경색증' 주의 당부](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qS092d09mSlFUZ19zeHYyNDJXU3kyMUFVQkY5LU1LcmNrOTZhQUltbEdhamQ4T2hWbDFOUnZKX0VPWHFmb0U4NjhpMEFobF9mNlJoTWFBQnBhTUNoOUlzVFlRck4zN3Y2?oc=5)
 
 2026-12-28
@@ -402,38 +434,6 @@ last_modified_at: 2026-12-31
 2026-12-05
 
 출처: [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HQS1JWGtBVkVsNExkNWJFaTNqN3I2TXJZZ0NpNTVHU1hoRGF4dmFiMEd1YTI2Yy1UdWQwT0c2MHlqVjlRS3NkSUZEMkZGSWRpNS1lcA?oc=5)
-
----
-
-### [독감 걸리면 심근경색 위험 6배…심혈관질환도 주의해야](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
-
-2026-12-05
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xOTkwM3VpYVBkTFBKYTJuelRDemFfLTM4c3E4dGx2a2FhV2RFdzhuRWNMVzdYMDRiS2MwMElhZ1RuWm9QYnZIbGNFQVJfUkd40gFUQVVfeXFMT2c0cDBzZEZJXzR2dU9sejZEeTR0MUtCVG9FTDlUQUpQeVNjMnRzQmZBdm5jU0hrVW5USlpBSnlleW91NXA1ZDk3N1hkRm1EZjdRRVp6?oc=5)
-
----
-
-### [30세에 급성심근경색으로 세상 떠난 친오빠..진재영, 여전한 그리움 "꿈속에 와줘"](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JbkdvdXVnTmpvcVVQbVpVbFB5alFDVXhzSXAwS2xMUERMa2FWd21KWm1zbjV1V1JjcEtQaG1ya3FfNzNvd1dKcW5URVNMcTduSmJQeHJSWHhnQ0ljMDA3MkJYN2NnQi0yU29ZcTE3aklrc3c?oc=5)
-
-2026-12-05
-
-출처: [스타뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JbkdvdXVnTmpvcVVQbVpVbFB5alFDVXhzSXAwS2xMUERMa2FWd21KWm1zbjV1V1JjcEtQaG1ya3FfNzNvd1dKcW5URVNMcTduSmJQeHJSWHhnQ0ljMDA3MkJYN2NnQi0yU29ZcTE3aklrc3c?oc=5)
-
----
-
-### [대상포진 백신 '싱그릭스', 심근경색·뇌졸중 예방 도전장](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SYWhzWDZ5MlVqelZ0MjNTV1lva1NtaHdSbndKdW1ZdGxFd1RzSy1IamVCbzUxUW9VcWltanpWVkIxeHdFWmszYkNBY25zUG9q?oc=5)
-
-2026-12-05
-
-출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SYWhzWDZ5MlVqelZ0MjNTV1lva1NtaHdSbndKdW1ZdGxFd1RzSy1IamVCbzUxUW9VcWltanpWVkIxeHdFWmszYkNBY25zUG9q?oc=5)
-
----
-
-### [독감 뒤 일주일, 심근경색 위험 평소보다 6배 높아 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SbFJva2VoLUZxZlRWUnZsSTIwM3ZJMThkRWtwS1NkZXR2QWNOYV83V3JhQzd6WF8yVG91dWFMQmE3MXl4MDF6QmcwTnFzUHQybDk0?oc=5)
-
-2026-12-04
-
-출처: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SbFJva2VoLUZxZlRWUnZsSTIwM3ZJMThkRWtwS1NkZXR2QWNOYV83V3JhQzd6WF8yVG91dWFMQmE3MXl4MDF6QmcwTnFzUHQybDk0?oc=5)
 
 ---
 

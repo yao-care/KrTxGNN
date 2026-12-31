@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Tinidazole 관련 뉴스는 무엇인가요?">
-<strong>Tinidazole</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Tinidazole</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (7건)
 
 ### [타이닌: 2026년 세계기금 HIV/AIDS 예방 및 통제 기술 지원 프로젝트 활동 요약](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSjJseENxZU5sT3QwTEJfdjVZMGxHYXdlM24xeFY0aXdBX2lLMkN4T1cwOTdUUkRpc1dSSFg3YW5UeW9kSmJZR3BhakhLVXJwOWx2dlhxX3E5NzNaVVprZDVsYmlQZDlJX1VWWnJuM00wdEYyVi1zY2w1ci1qLUF1OEo1dWROd2VBX2hyZ3BfUXNGcUxycTQ1cUYzUWdQWmJEU1BqaWdhWEhLRjVKcm0yZVpxcmVIZzNMb3c?oc=5)
 
@@ -111,16 +111,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “aids” → 예측 적응증 ‘AIDS’ (L5)</span>
 
 출처: [약업닷컴](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
-
----
-
-### [논미에서는 올해 첫 9개월 동안 7건의 새로운 HIV 감염 사례가 기록되었습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">연결 근거: “aids” → 예측 적응증 ‘AIDS’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1kwdkE2LVI3OVBxODY2YUNWeHhaaUFuOVg2QzM5NE1mYVI2b09DT0lKb2pjVmpWYTRLY21lTlRxZDdhcThIVVFOaWlUYm1oelYxNi1BUF9NbVl0Qk14X0FWb2ZLdDlPc0xlVG9yMUhyRDlLWnZoODdLUnFsbW96aDQzUGZzblBWVlVJ?oc=5)
 
 ---
 

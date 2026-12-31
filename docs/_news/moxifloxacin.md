@@ -43,6 +43,16 @@ last_modified_at: 2026-12-31
 
 ## 관련 뉴스 (50건)
 
+### [림프종 진단 후 뇌졸중 겹치면 암 사망 위험 2배 이상 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTFBmM25TaThPM2liOGt5dFNRUGJQOWVKaHYyV0paY0h3MnpYNm1RWlVwb1BhMlNQOGdoQnczVnRWYTd3UTMwZWtMYXoyMHIyR2ZnZ29FekpCU3RhejQzQkhBaWFWMHRGU3d3clE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBmM25TaThPM2liOGt5dFNRUGJQOWVKaHYyV0paY0h3MnpYNm1RWlVwb1BhMlNQOGdoQnczVnRWYTd3UTMwZWtMYXoyMHIyR2ZnZ29FekpCU3RhejQzQkhBaWFWMHRGU3d3clE?oc=5)
+
+---
+
 ### [림프종 진단 후 6개월 내 ‘이 합병증’ 주의··· 사망 위험 2배 이상 높았다](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGTG0wbDQzczRQZXctTVdfWG5HdW44bjRwWHpIRmVSSjhlMklWTERfcUxUTWtaZkwzOER6eDRSdGdOX3c3SkpabjNfZnkzVUtBZm9sVHJUXzEzZ9IBX0FVX3lxTFB6NE1lSDMtMUFBeDE5M2k5eTFVQmh3UkpKNEhSMWp3dHo3NXlvaVI2bVI5QWdUdWpGRFJ6cnMyVVpnMWR1LWR1dU9TeVg5eU1HWEdpSFNvUl9PX1hXV3dv?oc=5)
 
 2026-12-31 <span class="news-indication-tag">혈액암</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uU0E2NFhmcUVGUEU4MGtwWmNCUVN1dk1DREIxQU13ZDJJQU1xMXc0eFFKSEdFVGlaZlFpajZsMHpCUQ?oc=5)
-
----
-
-### ['혈액암 투병' 진성, 아내 추락 사고 뒤늦게 알았다 "머리 6바늘 꿰매" [전현무계획4][★밤TV]](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1RlaG5RYXgzbWxZbGZHczF6ZW9jdF9MWU5oNVpHYkx3MzdKd1pva0pndXljY0d2V0JhUWowcDZFeVpRem1kdVJ2WW1COUFidWxUN3FiU2pmRmd2SGI3M2xlVTBrb2pqOXNuMDlrUWxFQ250QWh3Ui15TFdaUjhlMw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">혈액암</span>
-
-<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
-
-출처: [스타뉴스](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1RlaG5RYXgzbWxZbGZHczF6ZW9jdF9MWU5oNVpHYkx3MzdKd1pva0pndXljY0d2V0JhUWowcDZFeVpRem1kdVJ2WW1COUFidWxUN3FiU2pmRmd2SGI3M2xlVTBrb2pqOXNuMDlrUWxFQ250QWh3Ui15TFdaUjhlMw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "떨림 (parkinson disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "떨림 (parkinson disease) 관련 건강 뉴스. 뉴스 20건, 관련 의약품 4개."
+description: "떨림 (parkinson disease) 관련 건강 뉴스. 뉴스 19건, 관련 의약품 4개."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 떨림 (parkinson disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="떨림 (parkinson disease) 관련 뉴스는 무엇인가요?">
-<strong>떨림 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 관련 의약품은 4개입니다.
+<strong>떨림 (parkinson disease)</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (19건)
 
 ### [규칙적으로 운동하는 사람들에게 또 다른 좋은 소식입니다.](https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ob0NlcFhIRzFOb2paTmp2MmRTaERmRWJqR0ltT3JsVC1JMFNRTEZJSHhSWFVrS3FLNXFYM2pWdmw5WXZOQmNiRENMbXdtVlpydDl0cUc4QXlRcTJKTHFZSWZwRXJMUWFYZ0JhcThYV25fZjFm?oc=5)
 
@@ -64,14 +64,6 @@ last_modified_at: 2026-12-30
 2026-12-28
 
 출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdDlaVkJyajk0OEZQUEVfSnBMbDRxQ25icHlGVmM3VmxQMUxoN3VnSFJVdzdnSXBaRjB4X01iVGVSdktZTVU1allrRF82aGpmUVJCNFZJNmxSSHZCckdDNW1xRHVWV2puV19QRzVZZ1cxQjN6Ml81bUFQY25sRUlTUnlIRVhMa18zYkVqQ0NHNF9zNjNjQmpWZHQ1ai1Ccm5VV19PSHhyYTdmZTBrbmxDaDJCd05WeWZOYVZpWnp2ZnNtWGs?oc=5)
-
----
-
-### ["혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라"](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXFUQlNlLVFMUmJnOTR6WVNZR3lzYlRrbUNzQlk0c2tXMTRES3pnWjlDZmVRLVdwOWx2bzdUMnEtRkpVaTljalZKbkhtNGhjbW4wS2pING9IV1p2Wk5EZzA5TnNYQUV1WlVqTWVhc1d6ZG1GUEN1NG9sXzN3ampXbnNfaFdqb2lxaVJoblVVSQ?oc=5)
-
-2026-12-27
-
-출처: [사이언스타임즈](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXFUQlNlLVFMUmJnOTR6WVNZR3lzYlRrbUNzQlk0c2tXMTRES3pnWjlDZmVRLVdwOWx2bzdUMnEtRkpVaTljalZKbkhtNGhjbW4wS2pING9IV1p2Wk5EZzA5TnNYQUV1WlVqTWVhc1d6ZG1GUEN1NG9sXzN3ampXbnNfaFdqb2lxaVJoblVVSQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "B형간염 (hepatitis) 관련 뉴스"
+title: "간질환 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "B형간염 (hepatitis) 관련 건강 뉴스. 뉴스 25건, 관련 의약품 9개."
+description: "간질환 (hepatitis) 관련 건강 뉴스. 뉴스 26건, 관련 의약품 9개."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
-# B형간염 (hepatitis) 관련 뉴스
+# 간질환 (hepatitis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="B형간염 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>B형간염 (hepatitis)</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 관련 의약품은 9개입니다.
+<p class="key-answer" data-question="간질환 (hepatitis) 관련 뉴스는 무엇인가요?">
+<strong>간질환 (hepatitis)</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘B형간염’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘간질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (26건)
+
+### [숙취해소제·사우나 믿다 간 망가진다…'최소 2~3일 금주' 필수](https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVHJuUVNsdFlGeEVNZEJFazJCMU5Ma09CN2F3OEhaVzEyS01CbVJXRE1idjZxamQ1NkNMcnQzSm0xLTRJSGpwREdMcFU2ZkRJLXJHM1paSURJSFdwVlk1NVZsZ3hSemdYMXNEd3dfcUtHYjB5SExIaw?oc=5)
+
+2026-12-31
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVHJuUVNsdFlGeEVNZEJFazJCMU5Ma09CN2F3OEhaVzEyS01CbVJXRE1idjZxamQ1NkNMcnQzSm0xLTRJSGpwREdMcFU2ZkRJLXJHM1paSURJSFdwVlk1NVZsZ3hSemdYMXNEd3dfcUtHYjB5SExIaw?oc=5)
+
+---
 
 ### [[진료실에서] 간암 고위험군, 효소 수치 관계없이 B형간염 항바이러스제 권고](https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2hGNUdWVGJtcV9Ob01feTh4UnRQOWozQ0lqTnNVZFdFV0JtYVYtRmlSOTB2WjZlZkh3Nm1sT0NwVml0a0d3OG5rMGpFekRkdUpobW5PZnpJUmZGNTVQT05yS1lMYlF2bmdZTVREN2NnTm9FUGRsaEJaWmhCWU13WWFEeHJFZGR6YlVPT0tn?oc=5)
 

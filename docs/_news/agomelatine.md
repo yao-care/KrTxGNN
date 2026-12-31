@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Agomelatine 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/agomelatine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Agomelatine 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-30
 
 ## 관련 뉴스 (50건)
 
+### [10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증·비타민 부족 의심](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+---
+
 ### [박병운칼럼 치매·우울증, 증상 나타나기 전에 잡는다: AI와 뇌 기반 인지 건강 조기 예측의 핵심 원리](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JTEJkdWw5VFk1dVh3d0hwN3lVWDJLNUtNd3VSWHhFU250dW1LamRta0RYWk96bVliWEdoVG9lWnFBRHRnaUxUcE9iRkJLMTB0ZWlV?oc=5)
 
 2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">치매</span>
@@ -68,6 +78,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9scm42aEM0LXM3OGNXMnduUUhnWXdsd0RLNFRfZEJqUHpvbUJkbHd1Qk9DZWNycUh3SkFjb1JONjJGNURhWG5FSDhRcHVRYmV4STEyNmRvSGU5NTNOeUg0Q3NJTm1YWTN6Q25FMS1DVDhBcmhuNXM4VXJrazY2LTg?oc=5)
+
+---
+
+### [“가슴 두근거리고 어지럽다면”…공황장애·자율신경계 장애 구별해야](https://news.google.com/rss/articles/CBMickFVX3lxTE91SWU1MTRlY2pkcW5VUVBwVlF1VUkwNF9nU2N0RzdNcFh4MkVDdnJhU0VXV0t5aXN3cDRXT3lhVUVIdWlSdk1qaXpSakdzRFBTWEdWRDFPcjBVX3N5cFNKWWVCd2MxY2tnU1lWakk5TnRxQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">공황장애</span>
+
+<span class="news-basis">연결 근거: “공황장애” → 기존 적응증</span>
+
+출처: [인더스트리뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE91SWU1MTRlY2pkcW5VUVBwVlF1VUkwNF9nU2N0RzdNcFh4MkVDdnJhU0VXV0t5aXN3cDRXT3lhVUVIdWlSdk1qaXpSakdzRFBTWEdWRDFPcjBVX3N5cFNKWWVCd2MxY2tnU1lWakk5TnRxQQ?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [데일리안](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tVF85UC03LXZhbTc4SEhWMFJzYTh1QzhvZnZXOE52YTVlMm80dy15VkxDS3VidFhSeFo2S0hBRVNGaWc4YU9nUVdDdEVURmhDS1I5aA?oc=5)
-
----
-
-### [겨울만 되면 무기력하고 단 음식만 당긴다면, 게으름이 아니라 '계절성 우울' 신호다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
-
-2026-12-21 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYTFhQkI0Yll5NmVYNGhzajRxcTZGeDhnVTBVUHExb05nN3huazIxd3Q1c1FfaDgxUmxOTG42SVp2QkJVQUdlTG54aFI5bXp2N2ZaMm10bE9GQ1Y0NHdKM1lCTUhPQWs?oc=5)
-
----
-
-### [집 세 채 날리고 공황장애까지…한기범 아내, 이혼 결심 “이제 그만 살려고” (‘동치미’)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IbEZ3am5MY3I5Q2dDTl85U2QwN2xOMFJpRUhKSkt6eWNpanZoX3ZfZjcyUExudTVKQTk5RU9TZEtSY0F3eTlMOVZNejI5WGJsRndobmlKOUgtZl96UVh3OUNlWdIBaEFVX3lxTFBzNDEyaUxhSVhqYXVvTVg5VEVVQzQxb2U5aUJwT05udUlKelFCN0gzR20tSTVISjNWOXF2SzBCLUxRanQxNVBmdk5VVXV0VWotazJHTk1PVmFTLTgyajBVRERycnptWk1j?oc=5)
-
-2026-12-21 <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 기존 적응증</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IbEZ3am5MY3I5Q2dDTl85U2QwN2xOMFJpRUhKSkt6eWNpanZoX3ZfZjcyUExudTVKQTk5RU9TZEtSY0F3eTlMOVZNejI5WGJsRndobmlKOUgtZl96UVh3OUNlWdIBaEFVX3lxTFBzNDEyaUxhSVhqYXVvTVg5VEVVQzQxb2U5aUJwT05udUlKelFCN0gzR20tSTVISjNWOXF2SzBCLUxRanQxNVBmdk5VVXV0VWotazJHTk1PVmFTLTgyajBVRERycnptWk1j?oc=5)
 
 ---
 

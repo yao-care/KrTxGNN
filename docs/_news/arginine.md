@@ -35,6 +35,16 @@ last_modified_at: 2026-12-31
 
 ## 관련 뉴스 (42건)
 
+### [숙취해소제·사우나 믿다 간 망가진다…'최소 2~3일 금주' 필수](https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVHJuUVNsdFlGeEVNZEJFazJCMU5Ma09CN2F3OEhaVzEyS01CbVJXRE1idjZxamQ1NkNMcnQzSm0xLTRJSGpwREdMcFU2ZkRJLXJHM1paSURJSFdwVlk1NVZsZ3hSemdYMXNEd3dfcUtHYjB5SExIaw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVHJuUVNsdFlGeEVNZEJFazJCMU5Ma09CN2F3OEhaVzEyS01CbVJXRE1idjZxamQ1NkNMcnQzSm0xLTRJSGpwREdMcFU2ZkRJLXJHM1paSURJSFdwVlk1NVZsZ3hSemdYMXNEd3dfcUtHYjB5SExIaw?oc=5)
+
+---
+
 ### [[진료실에서] 간암 고위험군, 효소 수치 관계없이 B형간염 항바이러스제 권고](https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2hGNUdWVGJtcV9Ob01feTh4UnRQOWozQ0lqTnNVZFdFV0JtYVYtRmlSOTB2WjZlZkh3Nm1sT0NwVml0a0d3OG5rMGpFekRkdUpobW5PZnpJUmZGNTVQT05yS1lMYlF2bmdZTVREN2NnTm9FUGRsaEJaWmhCWU13WWFEeHJFZGR6YlVPT0tn?oc=5)
 
 2026-12-28 <span class="news-indication-tag">암</span> <span class="news-indication-tag">B형간염</span>
@@ -442,16 +452,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1adkdiZVdkaGhGbFk3Mmx1M19PSE5CTHhodDNNaTNxblVlcUtoaENXZjNTU0xzamxCZUdxeGFuNmRTZEVjeFNNUGJ6b1FXRnNVR29QMFFjczFhTEhnVlJSem1ZejRiR1kwN190d19URdIBZkFVX3lxTE0zUkdZTWRxZV96UkxDRzJUZGJEN2tSTVpzUmUxbXhTdk9GR1d2eXJjSFpSYlZENm9IUDFKalo5OW1zeHF2QklqZWx1Yk9iemdkMDU4TDZrN3lSRVdZVzlPRHNfMEpVdw?oc=5)
-
----
-
-### [[산업ESG]환인제약, 뇌전증치료제 프리렙톨® 캡슐 50mg 발매 - 스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
-
-2026-12-01 <span class="news-indication-tag">뇌전증</span>
-
-<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
-
-출처: [스포츠 피플 타임즈](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUWluSTAtTi1panhvTHhpOGtxQmpRS0ZVbVJzMTNXYm16LUVBNi1HeWU1U3NfLVNrOUF5R3lsQjFGSno5ZVJ3V3ZpZE95b29OR3dyTU1DNEFvXzFjQnd4SWd6MGh4YlBibHRpcGNVeE8xV1U?oc=5)
 
 ---
 

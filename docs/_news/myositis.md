@@ -3,9 +3,9 @@ layout: default
 title: "근염 (myositis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "근염 (myositis) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 3개."
+description: "근염 (myositis) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 3개."
 permalink: /news/myositis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # 근염 (myositis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="근염 (myositis) 관련 뉴스는 무엇인가요?">
-<strong>근염 (myositis)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 3개입니다.
+<strong>근염 (myositis)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [위 분문부 선암종 동반 피부근염, 수술적 치료와 다학제 관리의 중요성 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tZHhQMHJYM29td2I0NDJGQ1lTNDZZajdheFhiQ1hwbmhGYzN6MkphQ245RjEwcEtsQ0xIN3BfenBqa3hqTTFEZGhfcVRSeUR0UGJncg?oc=5)
+
+2026-12-29
+
+출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tZHhQMHJYM29td2I0NDJGQ1lTNDZZajdheFhiQ1hwbmhGYzN6MkphQ245RjEwcEtsQ0xIN3BfenBqa3hqTTFEZGhfcVRSeUR0UGJncg?oc=5)
+
+---
 
 ### [폐 손상까지 일으키는 중증 피부근염…면역반응 폭주하는 원인 규명](https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbUZzckpKa2Q3MEc2LUJpWGFDRkRVMDJhSVlzRm15a1djbTc3UHJOczRKdUd5WkVDOTNlclhDNmdhbV9PQ3I4RXpmQXRDS2xIRGY4eDdfQWNZQ0dmdG5vRjB2cEpJRU1Vb2pCVQ?oc=5)
 

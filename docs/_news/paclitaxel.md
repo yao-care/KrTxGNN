@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Paclitaxel 관련 뉴스는 무엇인가요?">
-<strong>Paclitaxel</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Paclitaxel</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (16건)
+
+### [BRCA1·BRCA2 검사만으론 부족…“유전성 암 유전자 검사 확대해야”](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvYWF3RnNkejA0eTM2MnVjeW50a2JvUlk0Sml3OXFremhzaGdlUm5RMGlkOG9SRmRUc1pwQjZ1VG1zd2VvVXdGbWprZzhvOFRMQmYzUXNtQl9tQW0yZncxQXlhTmFIallTMk1OMFJn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">암</span> <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvYWF3RnNkejA0eTM2MnVjeW50a2JvUlk0Sml3OXFremhzaGdlUm5RMGlkOG9SRmRUc1pwQjZ1VG1zd2VvVXdGbWprZzhvOFRMQmYzUXNtQl9tQW0yZncxQXlhTmFIallTMk1OMFJn?oc=5)
+
+---
 
 ### [국립암센터, 암 환자 6명 중 1명에게서 유전성 암 관련 유전자 변이 확인](https://news.google.com/rss/articles/CBMickFVX3lxTE9fSTVmSk5WdTJnREJGQmlWRHV4dV9DdHdXOWdHaTVRYzA3b19wS3dBZ05wNXRTSFJ1RjR5cFlrUGlaRXZjcVR1SFFKeXlDaEk3aGQzRFJOU0RUc2IyeS1pWUVGcHRKLTFDdGR0WG55NmRLQQ?oc=5)
 

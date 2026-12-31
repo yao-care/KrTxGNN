@@ -43,6 +43,16 @@ last_modified_at: 2026-12-31
 
 ## 관련 뉴스 (50건)
 
+### [[언저리뉴스⑩] 위고비·마운자로가 바꾼 살 빼는 공식](https://news.google.com/rss/articles/CBMicEFVX3lxTE1NSzFWU0UzNFdQNkFEdWJTNGZLTF9HSGFHNE5PNGFmejFzamo4Um90aFgyVjV1MTEwRzAxSlJ1VWw2ZWJzX3pKNmk5Qm9jeU1XU1doWlY2T19BUmQ2Yy1YQU0xWXBXRVd4VmFEUlduclfSAXRBVV95cUxPZklHUUJKRnNMczdoTW9oNF9tb0pIejRudWZIeWpuczU0VkxmTkF5c3FKeWh6bkR6Sl9HUEV3b3RadVVLdWJ5Y1R3dUo3VFc5TnZFTHJuOF9fbUpZdUhhcVNlNWpfclJpYXkycUlCNkJ5LXZDVQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [청년의사](https://news.google.com/rss/articles/CBMicEFVX3lxTE1NSzFWU0UzNFdQNkFEdWJTNGZLTF9HSGFHNE5PNGFmejFzamo4Um90aFgyVjV1MTEwRzAxSlJ1VWw2ZWJzX3pKNmk5Qm9jeU1XU1doWlY2T19BUmQ2Yy1YQU0xWXBXRVd4VmFEUlduclfSAXRBVV95cUxPZklHUUJKRnNMczdoTW9oNF9tb0pIejRudWZIeWpuczU0VkxmTkF5c3FKeWh6bkR6Sl9HUEV3b3RadVVLdWJ5Y1R3dUo3VFc5TnZFTHJuOF9fbUpZdUhhcVNlNWpfclJpYXkycUlCNkJ5LXZDVQ?oc=5)
+
+---
+
 ### [스마트폰이 운동 목표 자동 안내…당뇨병 환자 혈당 조절에 도움](https://news.google.com/rss/articles/CBMibkFVX3lxTFBna1JVOUtKOVg3MENMSjA3M1R0OHdBdVdhSDVWcEttWXFScTExNHc4R3h4YlNWdllIVGZoc0E2TmJyMnNGZnFDT2FMbTVIaGhhczMzNlctazJoTlRDSjU4ZGRlUVYtOS1YZHNLaWpn?oc=5)
 
 2026-12-31 <span class="news-indication-tag">당뇨병</span>
@@ -143,6 +153,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [공복혈당 정상인데 당화혈색소는 전단계? 서울대병원이 짚은 혈당 관리법](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wTjNuQVpSV3B0LVRkLTlDM2dDTHVDZkxtVkYyNDUtRlVySndkcHBnU2tfZV9fdXdwRnhQTHRKckxXVi1icWFlVHRaTVBvSGpEcENyNEpWSnVwY1BQLU1zQXdjazc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wTjNuQVpSV3B0LVRkLTlDM2dDTHVDZkxtVkYyNDUtRlVySndkcHBnU2tfZV9fdXdwRnhQTHRKckxXVi1icWFlVHRaTVBvSGpEcENyNEpWSnVwY1BQLU1zQXdjazc?oc=5)
+
+---
+
 ### [“GLP-1 계열 비만약, 음주·과소비 문제까지 개선”](https://news.google.com/rss/articles/CBMif0FVX3lxTE56YUxZb0pRZnp3cjh4LW1jenk0aHZZd1BnS1hGTWU0MVgwMm9wVkxWUXpfNVI2bHpRN3BvcEZIR20yVDhYdHd4NWxRUVk4OS1tOWFrVnRETlFXWm1ORnVaRTNjR01vNmtieXAwT0VreFF5eXVZd19GSUxuejhrSTA?oc=5)
 
 2026-12-29 <span class="news-indication-tag">당뇨병</span>
@@ -150,16 +170,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE56YUxZb0pRZnp3cjh4LW1jenk0aHZZd1BnS1hGTWU0MVgwMm9wVkxWUXpfNVI2bHpRN3BvcEZIR20yVDhYdHd4NWxRUVk4OS1tOWFrVnRETlFXWm1ORnVaRTNjR01vNmtieXAwT0VreFF5eXVZd19GSUxuejhrSTA?oc=5)
-
----
-
-### [지난해 사망자 10명 중 8명 암·당뇨병 등 만성질환…진료비는 97조원](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TRzB6dGN5SU9JVjFUOVdBeTZFcF9lWFhLQUZoSnRhb3ZUaHpoNkdzX0lqeEd6am4zZFRYUDZtN216MHM5eHFVcEYzbWZHUkpjdXFqcWczMDNRaHBmVmR5S2FnSXlVQQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [한겨레](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TRzB6dGN5SU9JVjFUOVdBeTZFcF9lWFhLQUZoSnRhb3ZUaHpoNkdzX0lqeEd6am4zZFRYUDZtN216MHM5eHFVcEYzbWZHUkpjdXFqcWczMDNRaHBmVmR5S2FnSXlVQQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE11SnRwMG9IV1l3X3pYVUEyWHlQQ0I2Y0g1aFRGWDBQNE1JanZjeWZMdWtZazJsTnNDc3VMUkN3SDhYQ3Ryd2xhYnluUUppaDQwaVB2aWpUbVJ1Y0M2Z3ZnaTA3eC1NNjhGT1dpa0hWdUM4SnpiUW9rVlViemRqTnc?oc=5)
-
----
-
-### [소화불량 이후 당뇨병도 진단받았다?](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
-
-2026-12-23 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">소화불량</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMWRhRFFHUHVZYzhabWViTDdvOXFSLVVEQmUxaHdIR21oLW5SaUFIVzctWWptM1RaSHFuSV9jWlBPZzh5RlVTQXJobS1pTjJhUDhXZU5ESk9YU2dCWVNF?oc=5)
 
 ---
 

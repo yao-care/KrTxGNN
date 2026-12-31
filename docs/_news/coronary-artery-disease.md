@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "관상동맥질환 (coronary artery disease) 관련 뉴스"
+title: "관상동맥 질환 (coronary artery disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "관상동맥질환 (coronary artery disease) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 3개."
+description: "관상동맥 질환 (coronary artery disease) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 3개."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
-# 관상동맥질환 (coronary artery disease) 관련 뉴스
+# 관상동맥 질환 (coronary artery disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="관상동맥질환 (coronary artery disease) 관련 뉴스는 무엇인가요?">
-<strong>관상동맥질환 (coronary artery disease)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 3개입니다.
+<p class="key-answer" data-question="관상동맥 질환 (coronary artery disease) 관련 뉴스는 무엇인가요?">
+<strong>관상동맥 질환 (coronary artery disease)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘관상동맥질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘관상동맥 질환’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (8건)
+
+### [혈관내 초음파(IVUS) 기법을 숙달하여 복잡한 관상동맥 질환 사례에 성공적으로 개입했습니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxONGhzOFBmMV9BNFpYdnJKX1MtdVhHbVBlZFNjak5PSjhsNFp2TnhMUHdzOF82UUNTdlYza3U3X05ZbXZVVk0tSDVEcXc2QWUwdEdSb0pvT1ZJN1Z6by1ra2JOY2t5ajRSMXZ1ZS15UHdMS1JfRklnR1otLVZ6UHJQZjEyUlhzTkJaeGpSSzkzSW45NG5MWG40aVlORQ?oc=5)
+
+2026-12-29
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxONGhzOFBmMV9BNFpYdnJKX1MtdVhHbVBlZFNjak5PSjhsNFp2TnhMUHdzOF82UUNTdlYza3U3X05ZbXZVVk0tSDVEcXc2QWUwdEdSb0pvT1ZJN1Z6by1ra2JOY2t5ajRSMXZ1ZS15UHdMS1JfRklnR1otLVZ6UHJQZjEyUlhzTkJaeGpSSzkzSW45NG5MWG40aVlORQ?oc=5)
+
+---
 
 ### [관상동맥질환 바로 스텐트 시술, 11년 추적해 보니 약물치료와 생존율 차이 없었다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IWjhkbnF2cGZnb2hqb0dUdUZwSGR3ZDFDdzI3RWt3NTZnVjJ3NGx4b0lDUnlrZ1d6djBmdjd0ZlJUX0x2NklTU3oxb29BNUU?oc=5)
 

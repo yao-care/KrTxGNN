@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Ebastine 관련 뉴스는 무엇인가요?">
-<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (40건)
+## 관련 뉴스 (41건)
+
+### [혈관내 초음파(IVUS) 기법을 숙달하여 복잡한 관상동맥 질환 사례에 성공적으로 개입했습니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxONGhzOFBmMV9BNFpYdnJKX1MtdVhHbVBlZFNjak5PSjhsNFp2TnhMUHdzOF82UUNTdlYza3U3X05ZbXZVVk0tSDVEcXc2QWUwdEdSb0pvT1ZJN1Z6by1ra2JOY2t5ajRSMXZ1ZS15UHdMS1JfRklnR1otLVZ6UHJQZjEyUlhzTkJaeGpSSzkzSW45NG5MWG40aVlORQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">관상동맥 질환</span>
+
+<span class="news-basis">연결 근거: “관상동맥 질환” → 예측 적응증 ‘관상동맥질환 (coronary artery disease)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxONGhzOFBmMV9BNFpYdnJKX1MtdVhHbVBlZFNjak5PSjhsNFp2TnhMUHdzOF82UUNTdlYza3U3X05ZbXZVVk0tSDVEcXc2QWUwdEdSb0pvT1ZJN1Z6by1ra2JOY2t5ajRSMXZ1ZS15UHdMS1JfRklnR1otLVZ6UHJQZjEyUlhzTkJaeGpSSzkzSW45NG5MWG40aVlORQ?oc=5)
+
+---
 
 ### [[닥터 김덕규의 건강과 재생의학] 구강 염증과 아토피 피부염, 면역이라는 하나의 연결고리](https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb3RpZWZvd2tMc0k1VkNpZkNSR1hCV1dmZ1JkcEE3VHc3QnhmTENUV1F5Z2NpUXRPMm9mal83UHRvNDNXai1fZF96bGlJdlVNUXFvZjk1YlM0aUc2eHdtajVwWndpdThYZ0E?oc=5)
 

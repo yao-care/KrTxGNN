@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "호흡곤란 (asthma) 관련 뉴스"
+title: "천식 (asthma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "호흡곤란 (asthma) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 21개."
+description: "천식 (asthma) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 21개."
 permalink: /news/asthma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
-# 호흡곤란 (asthma) 관련 뉴스
+# 천식 (asthma) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="호흡곤란 (asthma) 관련 뉴스는 무엇인가요?">
-<strong>호흡곤란 (asthma)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 21개입니다.
+<p class="key-answer" data-question="천식 (asthma) 관련 뉴스는 무엇인가요?">
+<strong>천식 (asthma)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 21개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘호흡곤란’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘천식’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (24건)
+
+### [천식 앓는 중년, '치매 위험' 높을까...조절 안 될수록 ‘인지저하’ 많아](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+2026-12-31
+
+출처: [디멘시아뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
+
+---
 
 ### [겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFUyTzVLRzN5REFQLXVnSzhwZVNWYTJYYmZPVXYyOXQxTl9jcW9vR1hvZ3ZiS1N0X0szaUZya0JlelNueXFncklBeWFpS3FGeTk5RFQ0Rm9VQ3RFTVAyUDFBRWw?oc=5)
 
