@@ -32,7 +32,7 @@ for _p in (ROOT / "tools" / "txgnn" / ".claude", Path("/home/user/txgnn/.claude"
 import local_facts_table_lib as L  # noqa: E402
 
 HEADING = "## 국내 품목허가 사실 요약"
-BEFORE = [r"^## 안전성 고려사항\b", r"^## 결론 및 다음 단계\b", r"^## 검토 기록\b", r"^## 면책 조항\b"]
+BEFORE = [r"^## 안전성 고려사항\b", r"^## 결론 및 다음 단계\b", r"^## 면책 조항\b"]
 FIELDS = [("main_ingredients", "주성분 (MFDS 원문)", 6),
           ("license_holder", "업체", 5),
           ("mfds_kind", "제형 구성", 2)]

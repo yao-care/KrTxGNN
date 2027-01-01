@@ -28,8 +28,7 @@ import local_trials_lib as L  # noqa: E402
 
 COUNTRY = "South Korea"        # 查詢與比對都用這個字串（見檔頭）
 HEADING = "## 국내에 등록된 임상시험"
-BEFORE = [r"^## 한국 시판 정보\b", r"^## 안전성 고려사항\b",
-          r"^## 결론 및 다음 단계\b", r"^## 검토 기록\b", r"^## 면책 조항\b"]
+BEFORE = [r"^## 한국 시판 정보\b", r"^## 안전성 고려사항\b", r"^## 결론 및 다음 단계\b", r"^## 면책 조항\b"]
 
 TEXT = {
     "country": "한국",
