@@ -5,7 +5,7 @@ parent: 모델 예측만 (L5)
 nav_order: 493
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2027-01-01
 description: "Magnesium Lactate: 예측 신규 적응증 무통성 전신 비만세포증 (Smouldering systemic mastocytosis) (근거 수준 L5). 기존 적응증: ○ 마그네슘 결핍으로 인한 근육 경련 ○ 불안에 의한 경련 증상"
 monitor_inn: "MAGNESIUM LACTATE"
 predicted_indications: ["Smouldering systemic mastocytosis", "systemic mastocytosis", "lymphoadenopathic mastocytosis with eosinophilia", "bacterial arthritis", "peptic esophagitis", "ankylosing spondylitis", "gout", "gastrin secretion abnormality", "rheumatoid vasculitis", "inflammatory spondylopathy"]
@@ -50,8 +50,8 @@ TxGNN 모델은 **무통성 전신 비만세포증(Smouldering Systemic Mastocyt
 | 예측 신규 적응증 | 무통성 전신 비만세포증 (Smouldering systemic mastocytosis) |
 | TxGNN 예측 점수 | 0.9978 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 16건 / 전체 17건) |
-| 허가증 수 | 17건 (유효 16건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 15건 / 전체 17건) |
+| 허가증 수 | 17건 (유효 15건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -92,11 +92,11 @@ TxGNN 모델은 **무통성 전신 비만세포증(Smouldering Systemic Mastocyt
 
 ## 국내 품목허가 사실 요약
 
-이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Magnesium Lactate의 자료에는 허가 17건이 있고, 그중 16건이 유효하며 1건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Magnesium Lactate의 자료에는 허가 17건이 있고, 그중 15건이 유효하며 2건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
 
 | 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
 |------|------|------|
-| 주성분 (MFDS 원문) | [M204304]피리독신염산염\|[M255050]락트산마그네슘수화물 | 6 |
+| 주성분 (MFDS 원문) | [M204304]피리독신염산염\|[M255050]락트산마그네슘수화물 | 5 |
 | 주성분 (MFDS 원문) | 락트산마그네슘수화물/피리독신염산염/티아민질산염 | 2 |
 | 주성분 (MFDS 원문) | 락트산마그네슘수화물/피리독신염산염/산화아연/판토텐산칼슘 | 2 |
 | 주성분 (MFDS 원문) | [M051324]젖산마그네슘\|[M240075]염산피리독신 | 1 |
@@ -108,10 +108,10 @@ TxGNN 모델은 **무통성 전신 비만세포증(Smouldering Systemic Mastocyt
 | 업체 | 메딕스제약(주) | 2 |
 | 업체 | 한국프라임제약(주) | 2 |
 | 업체 | 대한뉴팜(주) | 1 |
-| 업체 | 그 밖에 5종 | 5 |
-| 제형 구성 | 복합제 | 16 |
+| 업체 | 그 밖에 4종 | 4 |
+| 제형 구성 | 복합제 | 15 |
 
-출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 16건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 15건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2027-01-01.
 
 <!-- review:end kr-lf-20261225-magnesium_lactate-1 -->
 
@@ -143,7 +143,7 @@ TxGNN 모델은 **무통성 전신 비만세포증(Smouldering Systemic Mastocyt
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
-| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 16건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2027-01-01 | 한국 품목허가 사실 요약 (유효 허가 15건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

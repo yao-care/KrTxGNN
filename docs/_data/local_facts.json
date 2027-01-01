@@ -12,24 +12,24 @@
  "public_pages": 908,
  "licence_snapshot": "kr_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 633,
-  "drugs_with_current": 630,
-  "drugs_none_current": 3,
-  "drugs_without_data": 275,
+  "drugs_with_data": 632,
+  "drugs_with_current": 628,
+  "drugs_none_current": 4,
+  "drugs_without_data": 276,
   "drugs_partial": 0,
-  "items_total": 3163,
-  "items_current": 2809
+  "items_total": 3157,
+  "items_current": 2799
  },
  "reviews": {
-  "records": 2748,
-  "pages": 1009,
-  "public_pages_with_records": 908,
+  "records": 2747,
+  "pages": 1008,
+  "public_pages_with_records": 907,
   "by_action": {
    "correct": 550,
    "mechanism": 695,
    "rereview": 1,
    "rereview_result": 1,
-   "section": 1501
+   "section": 1500
   }
  },
  "fhir": {
@@ -45,15 +45,6 @@
    "lv": 20,
    "r": 5,
    "i": "chronic hepatitis B virus infection"
-  },
-  {
-   "t": "Atropine",
-   "u": "/drugs/atropine/",
-   "l": "L4",
-   "lt": 20,
-   "lv": 19,
-   "r": 3,
-   "i": "migraine disorder"
   },
   {
    "t": "Leflunomide",
@@ -108,6 +99,15 @@
    "lv": 18,
    "r": 3,
    "i": "eye disease"
+  },
+  {
+   "t": "Dorzolamide Hydrochloride",
+   "u": "/drugs/dorzolamide-hydrochloride/",
+   "l": "L5",
+   "lt": 19,
+   "lv": 18,
+   "r": 3,
+   "i": "두피 단순 저모발증"
   }
  ],
  "no_current": [
@@ -128,6 +128,15 @@
    "lv": 0,
    "r": 1,
    "i": "cervical neuroblastoma"
+  },
+  {
+   "t": "Pexidartinib",
+   "u": "/drugs/pexidartinib/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 0,
+   "r": 0,
+   "i": "HER2 양성 유방암"
   },
   {
    "t": "Ranolazine",
@@ -213,142 +222,142 @@
    "d": "2027-01-01"
   },
   {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zanubrutinib",
-   "u": "/drugs/zanubrutinib/",
-   "s": "한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Zanamivir",
-   "u": "/drugs/zanamivir/",
-   "s": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Warfarin Sodium",
-   "u": "/drugs/warfarin-sodium/",
-   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
-  },
-  {
    "t": "Vortioxetine Hydrobromide",
    "u": "/drugs/vortioxetine-hydrobromide/",
-   "s": "한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vonoprazan Fumarate",
-   "u": "/drugs/vonoprazan-fumarate/",
-   "s": "한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 14건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Voglibose",
-   "u": "/drugs/voglibose/",
-   "s": "한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Tocopherol",
+   "u": "/drugs/tocopherol/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Thiamine Nitrate",
+   "u": "/drugs/thiamine-nitrate/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vinorelbine",
-   "u": "/drugs/vinorelbine/",
-   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Thiamine Hydrochloride",
+   "u": "/drugs/thiamine-hydrochloride/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vincristine Sulfate",
-   "u": "/drugs/vincristine-sulfate/",
-   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Soybean Oil",
+   "u": "/drugs/soybean-oil/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 10건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vinblastine Sulfate",
-   "u": "/drugs/vinblastine-sulfate/",
-   "s": "한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 13건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vildagliptin",
-   "u": "/drugs/vildagliptin/",
-   "s": "한국에 등록된 임상시험 9건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Ranitidine Hydrochloride",
+   "u": "/drugs/ranitidine-hydrochloride/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 15건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Verteporfin",
-   "u": "/drugs/verteporfin/",
-   "s": "한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Propylene Glycol",
+   "u": "/drugs/propylene-glycol/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 8건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Verapamil Hydrochloride",
-   "u": "/drugs/verapamil-hydrochloride/",
-   "s": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Potassium Iodide",
+   "u": "/drugs/potassium-iodide/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Polyethylene Glycol 400",
+   "u": "/drugs/polyethylene-glycol-400/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 12건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vecuronium",
-   "u": "/drugs/vecuronium/",
-   "s": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Pilocarpine Hydrochloride",
+   "u": "/drugs/pilocarpine-hydrochloride/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 9건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vasopressin",
-   "u": "/drugs/vasopressin/",
-   "s": "한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Pentosan Polysulfate Sodium",
+   "u": "/drugs/pentosan-polysulfate-sodium/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 10건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Moxifloxacin",
+   "u": "/drugs/moxifloxacin/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 19건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vandetanib",
-   "u": "/drugs/vandetanib/",
-   "s": "한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Methionine",
+   "u": "/drugs/methionine/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Vancomycin Hydrochloride",
-   "u": "/drugs/vancomycin-hydrochloride/",
-   "s": "한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Megestrol Acetate",
+   "u": "/drugs/megestrol-acetate/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 17건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "Magnesium Lactate",
+   "u": "/drugs/magnesium-lactate/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 15건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Valproic Acid",
-   "u": "/drugs/valproic-acid/",
-   "s": "한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "L-Serine",
+   "u": "/drugs/l-serine/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 13건 기준)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Ustekinumab",
-   "u": "/drugs/ustekinumab/",
-   "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
+   "t": "L-Lysine Hydrochloride",
+   "u": "/drugs/l-lysine-hydrochloride/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "L-Lysine Acetate",
+   "u": "/drugs/l-lysine-acetate/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "L-Isoleucine",
+   "u": "/drugs/l-isoleucine/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "L-Cysteine",
+   "u": "/drugs/l-cysteine/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 19건 기준)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "L-Alanine",
+   "u": "/drugs/l-alanine/",
+   "s": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+   "d": "2027-01-01"
   }
  ],
  "recent_licence_reviews": [
@@ -382,7 +391,7 @@
   },
   "L5": {
    "n": 758,
-   "current": 755
+   "current": 754
   }
  },
  "cross": {

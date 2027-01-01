@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ENZALUTAMIDE"
 predicted_indications: ["prostate leiomyoma", "Brenner tumor", "fibroma of prostate", "benign reproductive system neoplasm", "benign prostate phyllodes tumor"]
-last_modified_at: 2026-11-25
+last_modified_at: 2027-01-01
 description: "Enzalutamide: 예측 신규 적응증 전립선 평활근종 (prostate leiomyoma) (근거 수준 L5). 기존 적응증: 1. 무증상 또는 경미한 증상의 전이성 거세저항성 전립선암 환자의 치료 2. 이전에 도세탁셀로 치료받았던…"
 ---
 
@@ -50,8 +50,8 @@ TxGNN 모델은 **전립선 평활근종(prostate leiomyoma)**에 효과가 있�
 | 예측 신규 적응증 | 전립선 평활근종 (prostate leiomyoma) |
 | TxGNN 예측 점수 | 0.9957 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 13건 / 전체 13건) |
-| 허가증 수 | 13건 (유효 13건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 16건 / 전체 16건) |
+| 허가증 수 | 16건 (유효 16건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -97,7 +97,7 @@ TxGNN 모델은 **전립선 평활근종(prostate leiomyoma)**에 효과가 있�
 | 202402842 | 엑스탄디정40밀리그램(엔잘루타마이드) | 노란색의 원형 필름코팅정 | 한국아스텔라스제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202402842/EE) | 유효 |
 | 201307883 | 엑스탄디연질캡슐40mg(엔잘루타마이드) | 맑은 노란색의 액체가 든 흰색 내지 미백색의 장방형의 연질캡슐 | 한국아스텔라스제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/201307883/EE) | 유효 |
 
-위 표는 허가 13건 중 5건입니다.
+위 표는 허가 16건 중 5건입니다.
 
 <!-- licenses:end -->
 
@@ -115,23 +115,23 @@ TxGNN 모델은 **전립선 평활근종(prostate leiomyoma)**에 효과가 있�
 
 ## 국내 품목허가 사실 요약
 
-이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Enzalutamide의 자료에는 허가 13건이 있고, 그중 13건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Enzalutamide의 자료에는 허가 16건이 있고, 그중 16건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
 
 | 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
 |------|------|------|
 | 주성분 (MFDS 원문) | 엔잘루타미드 | 5 |
 | 주성분 (MFDS 원문) | [M115674]엔잘루타미드 | 4 |
+| 주성분 (MFDS 원문) | 엔잘루타마이드 | 4 |
 | 주성분 (MFDS 원문) | [M257255]엔잘루타마이드 | 3 |
-| 주성분 (MFDS 원문) | 엔잘루타마이드 | 1 |
+| 업체 | 한미약품(주) | 4 |
 | 업체 | 한국아스텔라스제약(주) | 3 |
 | 업체 | 한국메나리니(주) | 1 |
 | 업체 | 알보젠코리아(주) | 1 |
 | 업체 | 한올바이오파마(주) | 1 |
-| 업체 | 대원제약(주) | 1 |
 | 업체 | 그 밖에 6종 | 6 |
-| 제형 구성 | 단일제 | 13 |
+| 제형 구성 | 단일제 | 16 |
 
-출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 13건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 16건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2027-01-01.
 
 <!-- review:end kr-lf-20261225-enzalutamide-1 -->
 
@@ -165,7 +165,7 @@ TxGNN 모델은 **전립선 평활근종(prostate leiomyoma)**에 효과가 있�
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Xtandi (enzalutamide) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf) |
-| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 13건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2027-01-01 | 한국 품목허가 사실 요약 (유효 허가 16건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

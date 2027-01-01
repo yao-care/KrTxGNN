@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Hyaluronidase"
 predicted_indications: ["esotropia", "amenorrhea (disease)", "severe nonproliferative diabetic retinopathy", "renal tubular acidosis", "dermatitis", "diabetic retinopathy", "acrodermatitis chronica atrophicans", "diabetic cataract", "neonatal dermatomyositis", "non-syndromic esophageal malformation"]
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Hyaluronidase: 예측 신규 적응증 내사시 (esotropia) (근거 수준 L5). 기존 적응증: ○ 피하주사나 근육주사, 국소마취제 및 피하주입 시 침투력 증가 ○ 조직 내에 과다하게 존재하는 체액 및…"
 ---
 
@@ -48,7 +48,7 @@ Hyaluronidase는 히알루론산을 분해하는 효소 약물로, 한국에서 
 | 예측 신규 적응증 | 내사시 (esotropia) |
 | TxGNN 예측 점수 | 0.9989 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 최소 20건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 19건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
@@ -107,21 +107,21 @@ Hyaluronidase는 히알루론산을 분해하는 효소 약물로, 한국에서 
 
 ## 국내 품목허가 사실 요약
 
-이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Hyaluronidase의 자료에는 허가 20건이 있고, 그중 20건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Hyaluronidase의 자료에는 허가 20건이 있고, 그중 19건이 유효하며 1건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
 
 | 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
 |------|------|------|
 | 주성분 (MFDS 원문) | [M209056]히알루로니다제 | 15 |
-| 주성분 (MFDS 원문) | [M052002]히알우로니다제 | 5 |
+| 주성분 (MFDS 원문) | [M052002]히알우로니다제 | 4 |
 | 업체 | 한국코러스(주) | 2 |
 | 업체 | 알보젠코리아(주) | 1 |
 | 업체 | 한화제약(주) | 1 |
 | 업체 | 광동제약(주) | 1 |
 | 업체 | (주)휴온스 | 1 |
-| 업체 | 그 밖에 14종 | 14 |
-| 제형 구성 | 단일제 | 20 |
+| 업체 | 그 밖에 13종 | 13 |
+| 제형 구성 | 단일제 | 19 |
 
-출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 20건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 19건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2027-01-01.
 
 <!-- review:end kr-lf-20261225-hyaluronidase-1 -->
 
@@ -154,7 +154,7 @@ Hyaluronidase는 히알루론산을 분해하는 효소 약물로, 한국에서 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-11-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Hylenex Recombinant (hyaluronidase) prescribing information, Antares Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3023cc56-ed4b-4e87-b3a1-81b20943f658) |
-| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 20건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2027-01-01 | 한국 품목허가 사실 요약 (유효 허가 19건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

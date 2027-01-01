@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB00863
 monitor_inn: "Ranitidine"
 predicted_indications: ["peptic ulcer perforation", "duodenal obstruction", "gastroduodenitis", "Smouldering systemic mastocytosis", "abnormality of glucagon secretion", "lymphoadenopathic mastocytosis with eosinophilia"]
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-01
 description: "Ranitidine Hydrochloride: 예측 신규 적응증 소화성 궤양 천공 (peptic ulcer perforation) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
 ---
 
@@ -50,7 +50,7 @@ TxGNN 모델은 **소화성 궤양 천공(peptic ulcer perforation)**에 효과�
 | 예측 신규 적응증 | 소화성 궤양 천공 (peptic ulcer perforation) |
 | TxGNN 예측 점수 | 0.9988 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 최소 16건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 최소 15건) |
 | 허가증 수 | 최소 20건 |
 | 권장 결정 | Hold |
 
@@ -117,13 +117,13 @@ TxGNN 모델은 **소화성 궤양 천공(peptic ulcer perforation)**에 효과�
 
 ## 국내 품목허가 사실 요약
 
-이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Ranitidine Hydrochloride의 자료에는 허가 20건이 있고, 그중 16건이 유효하며 4건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Ranitidine Hydrochloride의 자료에는 허가 20건이 있고, 그중 15건이 유효하며 5건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
 
 | 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
 |------|------|------|
 | 주성분 (MFDS 원문) | [M223077]수크랄페이트수화물\|[M251061]비스무트시트르산염칼륨\|[M222983]라니티딘염산염 | 8 |
 | 주성분 (MFDS 원문) | [M080549]염산라니티딘 | 4 |
-| 주성분 (MFDS 원문) | [M222983]라니티딘염산염 | 2 |
+| 주성분 (MFDS 원문) | [M222983]라니티딘염산염 | 1 |
 | 주성분 (MFDS 원문) | [M080549]염산라니티딘\|[M223077]수크랄페이트수화물\|[M080503]구연산비스마스칼륨 | 1 |
 | 주성분 (MFDS 원문) | [M223077]수크랄페이트수화물\|[M222983]라니티딘염산염\|[M080503]구연산비스마스칼륨 | 1 |
 | 업체 | 한국유니온제약(주) | 2 |
@@ -131,11 +131,11 @@ TxGNN 모델은 **소화성 궤양 천공(peptic ulcer perforation)**에 효과�
 | 업체 | (주)다산제약 | 1 |
 | 업체 | (주)화이트생명과학 | 1 |
 | 업체 | 대우제약(주) | 1 |
-| 업체 | 그 밖에 10종 | 10 |
+| 업체 | 그 밖에 9종 | 9 |
 | 제형 구성 | 복합제 | 10 |
-| 제형 구성 | 단일제 | 6 |
+| 제형 구성 | 단일제 | 5 |
 
-출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 16건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 15건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2027-01-01.
 
 <!-- review:end kr-lf-20261225-ranitidine_hydrochloride-1 -->
 
@@ -164,7 +164,7 @@ TxGNN 모델은 **소화성 궤양 천공(peptic ulcer perforation)**에 효과�
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
-| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 16건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2027-01-01 | 한국 품목허가 사실 요약 (유효 허가 15건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

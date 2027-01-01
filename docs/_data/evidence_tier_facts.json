@@ -448,7 +448,7 @@
   },
   "with_current": 73,
   "none_current": 0,
-  "without_data": 21,
+  "without_data": 22,
   "with_reviews": 73,
   "rows": [
    {
@@ -754,9 +754,9 @@
     "l": "L3",
     "i": "restless legs syndrome",
     "lt": 0,
-    "lv": 20,
+    "lv": 14,
     "r": 1,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
+    "rs": "한국 품목허가 사실 요약 (유효 허가 14건 기준)",
     "x": 0
    },
    {
@@ -830,7 +830,7 @@
     "u": "/drugs/atropine/",
     "l": "L4",
     "i": "migraine disorder",
-    "lt": 20,
+    "lt": 0,
     "lv": 19,
     "r": 3,
     "rs": "한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
@@ -1051,9 +1051,9 @@
     "l": "L4",
     "i": "폐경 후 골다공증",
     "lt": 0,
-    "lv": 20,
+    "lv": 18,
     "r": 3,
-    "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+    "rs": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
     "x": 0
    },
    {
@@ -1161,9 +1161,9 @@
     "l": "L4",
     "i": "nasal cavity disease",
     "lt": 0,
-    "lv": 20,
+    "lv": 16,
     "r": 5,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
+    "rs": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
     "x": 0
    },
    {
@@ -1270,10 +1270,10 @@
   "by_level": {
    "L5": 758
   },
-  "with_current": 755,
-  "none_current": 3,
+  "with_current": 754,
+  "none_current": 4,
   "without_data": 236,
-  "with_reviews": 758,
+  "with_reviews": 757,
   "rows": [
    {
     "t": "Acetylsalicylic Acid",
@@ -1417,17 +1417,6 @@
     "r": 3,
     "rs": "한국에 등록된 임상시험 3건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
     "x": null
-   },
-   {
-    "t": "Calcium Citrate",
-    "u": "/drugs/calcium-citrate/",
-    "l": "L5",
-    "i": "hemoglobinopathy",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
-    "x": 0
    },
    {
     "t": "Calcium Pantothenate",
@@ -1859,17 +1848,6 @@
     "x": 0
    },
    {
-    "t": "Ferrous Fumarate",
-    "u": "/drugs/ferrous-fumarate/",
-    "l": "L5",
-    "i": "비증후군성 식도 기형",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
-    "x": 0
-   },
-   {
     "t": "Fexofenadine Hydrochloride",
     "u": "/drugs/fexofenadine-hydrochloride/",
     "l": "L5",
@@ -1947,17 +1925,6 @@
     "x": 0
    },
    {
-    "t": "Glycine",
-    "u": "/drugs/glycine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 0,
-    "lv": 20,
-    "r": 4,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
-    "x": 0
-   },
-   {
     "t": "Guaifenesin",
     "u": "/drugs/guaifenesin/",
     "l": "L5",
@@ -1966,17 +1933,6 @@
     "lv": 20,
     "r": 3,
     "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
-    "x": 0
-   },
-   {
-    "t": "Hyaluronidase",
-    "u": "/drugs/hyaluronidase/",
-    "l": "L5",
-    "i": "내사시",
-    "lt": 0,
-    "lv": 20,
-    "r": 3,
-    "rs": "한국에 등록된 임상시험 6건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
     "x": 0
    },
    {
@@ -2046,17 +2002,6 @@
     "x": 0
    },
    {
-    "t": "L-Alanine",
-    "u": "/drugs/l-alanine/",
-    "l": "L5",
-    "i": "위마비",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": null
-   },
-   {
     "t": "L-Carnitine",
     "u": "/drugs/l-carnitine/",
     "l": "L5",
@@ -2065,61 +2010,6 @@
     "lv": 20,
     "r": 1,
     "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
-    "x": null
-   },
-   {
-    "t": "L-Cysteine",
-    "u": "/drugs/l-cysteine/",
-    "l": "L5",
-    "i": "안구건조증",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
-    "x": null
-   },
-   {
-    "t": "L-Histidine",
-    "u": "/drugs/l-histidine/",
-    "l": "L5",
-    "i": "위마비",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "「목록에 제시된 허가는 모두 복합제 허가이며 유효 상태입니다.」 → 유효 상태 단정을 빼고 빠른 개요와 허가 표를 가리킴",
-    "x": null
-   },
-   {
-    "t": "L-Lysine Acetate",
-    "u": "/drugs/l-lysine-acetate/",
-    "l": "L5",
-    "i": "위마비",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 3
-   },
-   {
-    "t": "L-Lysine Hydrochloride",
-    "u": "/drugs/l-lysine-hydrochloride/",
-    "l": "L5",
-    "i": "위마비",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 3
-   },
-   {
-    "t": "L-Serine",
-    "u": "/drugs/l-serine/",
-    "l": "L5",
-    "i": "가족성 내장 근병증",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
     "x": null
    },
    {
@@ -2255,17 +2145,6 @@
     "x": 0
    },
    {
-    "t": "Methionine",
-    "u": "/drugs/methionine/",
-    "l": "L5",
-    "i": "acne (disease)",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
-    "x": 0
-   },
-   {
     "t": "Methotrexate",
     "u": "/drugs/methotrexate/",
     "l": "L5",
@@ -2329,17 +2208,6 @@
     "lv": 20,
     "r": 2,
     "rs": "한국에 등록된 임상시험 8건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 0
-   },
-   {
-    "t": "Moxifloxacin",
-    "u": "/drugs/moxifloxacin/",
-    "l": "L5",
-    "i": "polyclonal hyperviscosity syndrome",
-    "lt": 0,
-    "lv": 20,
-    "r": 4,
-    "rs": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
     "x": 0
    },
    {
@@ -2659,17 +2527,6 @@
     "lv": 20,
     "r": 3,
     "rs": "한국 품목허가 사실 요약 (유효 허가 20건 기준)",
-    "x": 0
-   },
-   {
-    "t": "Serine",
-    "u": "/drugs/serine/",
-    "l": "L5",
-    "i": "familial visceral myopathy",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
     "x": 0
    },
    {
@@ -3069,6 +2926,17 @@
     "x": 0
    },
    {
+    "t": "Ferrous Fumarate",
+    "u": "/drugs/ferrous-fumarate/",
+    "l": "L5",
+    "i": "비증후군성 식도 기형",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 19건 기준)",
+    "x": 0
+   },
+   {
     "t": "Glycyrrhizic Acid",
     "u": "/drugs/glycyrrhizic-acid/",
     "l": "L5",
@@ -3091,6 +2959,17 @@
     "x": 0
    },
    {
+    "t": "Hyaluronidase",
+    "u": "/drugs/hyaluronidase/",
+    "l": "L5",
+    "i": "내사시",
+    "lt": 0,
+    "lv": 19,
+    "r": 3,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 19건 기준)",
+    "x": 0
+   },
+   {
     "t": "Hydroquinone",
     "u": "/drugs/hydroquinone/",
     "l": "L5",
@@ -3099,17 +2978,6 @@
     "lv": 19,
     "r": 2,
     "rs": "한국 품목허가 사실 요약 (유효 허가 19건 기준)",
-    "x": 0
-   },
-   {
-    "t": "Inositol",
-    "u": "/drugs/inositol/",
-    "l": "L5",
-    "i": "early-onset familial noncirrhotic portal hypertension",
-    "lt": 0,
-    "lv": 19,
-    "r": 5,
-    "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
     "x": 0
    },
    {
@@ -3124,13 +2992,13 @@
     "x": 0
    },
    {
-    "t": "L-Isoleucine",
-    "u": "/drugs/l-isoleucine/",
+    "t": "L-Cysteine",
+    "u": "/drugs/l-cysteine/",
     "l": "L5",
-    "i": "위마비",
+    "i": "안구건조증",
     "lt": 0,
     "lv": 19,
-    "r": 1,
+    "r": 2,
     "rs": "한국 품목허가 사실 요약 (유효 허가 19건 기준)",
     "x": null
    },
@@ -3165,6 +3033,17 @@
     "lv": 19,
     "r": 3,
     "rs": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+    "x": 0
+   },
+   {
+    "t": "Moxifloxacin",
+    "u": "/drugs/moxifloxacin/",
+    "l": "L5",
+    "i": "polyclonal hyperviscosity syndrome",
+    "lt": 0,
+    "lv": 19,
+    "r": 4,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 19건 기준)",
     "x": 0
    },
    {
@@ -3333,28 +3212,6 @@
     "x": 10
    },
    {
-    "t": "Thiamine Hydrochloride",
-    "u": "/drugs/thiamine-hydrochloride/",
-    "l": "L5",
-    "i": "갑상선 호르몬 수용체 베타 돌연변이에 의한 갑상선 호르몬 저항성",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 0
-   },
-   {
-    "t": "Thiamine Nitrate",
-    "u": "/drugs/thiamine-nitrate/",
-    "l": "L5",
-    "i": "갑상선호르몬 수용체 베타 변이로 인한 갑상선호르몬 저항성",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "한국에 등록된 임상시험 4건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 0
-   },
-   {
     "t": "Triamcinolone",
     "u": "/drugs/triamcinolone/",
     "l": "L5",
@@ -3520,17 +3377,6 @@
     "x": 0
    },
    {
-    "t": "Ginseng",
-    "u": "/drugs/ginseng/",
-    "l": "L5",
-    "i": "drug-induced osteoporosis",
-    "lt": 0,
-    "lv": 18,
-    "r": 3,
-    "rs": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 1
-   },
-   {
     "t": "Itopride",
     "u": "/drugs/itopride/",
     "l": "L5",
@@ -3551,6 +3397,28 @@
     "r": 2,
     "rs": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
     "x": 0
+   },
+   {
+    "t": "L-Alanine",
+    "u": "/drugs/l-alanine/",
+    "l": "L5",
+    "i": "위마비",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+    "x": null
+   },
+   {
+    "t": "L-Isoleucine",
+    "u": "/drugs/l-isoleucine/",
+    "l": "L5",
+    "i": "위마비",
+    "lt": 0,
+    "lv": 18,
+    "r": 1,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+    "x": null
    },
    {
     "t": "Lacosamide",
@@ -3663,6 +3531,28 @@
     "x": 0
    },
    {
+    "t": "Thiamine Hydrochloride",
+    "u": "/drugs/thiamine-hydrochloride/",
+    "l": "L5",
+    "i": "갑상선 호르몬 수용체 베타 돌연변이에 의한 갑상선 호르몬 저항성",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+    "x": 0
+   },
+   {
+    "t": "Thiamine Nitrate",
+    "u": "/drugs/thiamine-nitrate/",
+    "l": "L5",
+    "i": "갑상선호르몬 수용체 베타 변이로 인한 갑상선호르몬 저항성",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+    "x": 0
+   },
+   {
     "t": "Ticagrelor",
     "u": "/drugs/ticagrelor/",
     "l": "L5",
@@ -3718,6 +3608,17 @@
     "x": 8
    },
    {
+    "t": "Vortioxetine Hydrobromide",
+    "u": "/drugs/vortioxetine-hydrobromide/",
+    "l": "L5",
+    "i": "신경증성 장애",
+    "lt": 19,
+    "lv": 18,
+    "r": 3,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 18건 기준)",
+    "x": 0
+   },
+   {
     "t": "Zolpidem Tartrate",
     "u": "/drugs/zolpidem-tartrate/",
     "l": "L5",
@@ -3748,6 +3649,17 @@
     "lv": 17,
     "r": 4,
     "rs": "한국에 등록된 임상시험 11건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+    "x": 0
+   },
+   {
+    "t": "Calcium Citrate",
+    "u": "/drugs/calcium-citrate/",
+    "l": "L5",
+    "i": "hemoglobinopathy",
+    "lt": 0,
+    "lv": 17,
+    "r": 1,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 17건 기준)",
     "x": 0
    },
    {
@@ -3795,6 +3707,17 @@
     "x": 0
    },
    {
+    "t": "Inositol",
+    "u": "/drugs/inositol/",
+    "l": "L5",
+    "i": "early-onset familial noncirrhotic portal hypertension",
+    "lt": 0,
+    "lv": 17,
+    "r": 5,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 17건 기준)",
+    "x": 0
+   },
+   {
     "t": "Lamotrigine",
     "u": "/drugs/lamotrigine/",
     "l": "L5",
@@ -3813,7 +3736,7 @@
     "lt": 18,
     "lv": 17,
     "r": 4,
-    "rs": "한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+    "rs": "한국 품목허가 사실 요약 (유효 허가 17건 기준)",
     "x": 0
    },
    {
@@ -3905,6 +3828,39 @@
     "x": 0
    },
    {
+    "t": "Enzalutamide",
+    "u": "/drugs/enzalutamide/",
+    "l": "L5",
+    "i": "전립선 평활근종",
+    "lt": 16,
+    "lv": 16,
+    "r": 3,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
+    "x": 0
+   },
+   {
+    "t": "L-Lysine Acetate",
+    "u": "/drugs/l-lysine-acetate/",
+    "l": "L5",
+    "i": "위마비",
+    "lt": 0,
+    "lv": 16,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
+    "x": 3
+   },
+   {
+    "t": "L-Lysine Hydrochloride",
+    "u": "/drugs/l-lysine-hydrochloride/",
+    "l": "L5",
+    "i": "위마비",
+    "lt": 0,
+    "lv": 16,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
+    "x": 3
+   },
+   {
     "t": "Lobeglitazone Sulfate",
     "u": "/drugs/lobeglitazone-sulfate/",
     "l": "L5",
@@ -3916,15 +3872,15 @@
     "x": 0
    },
    {
-    "t": "Magnesium Lactate",
-    "u": "/drugs/magnesium-lactate/",
+    "t": "Methionine",
+    "u": "/drugs/methionine/",
     "l": "L5",
-    "i": "무통성 전신 비만세포증",
-    "lt": 17,
+    "i": "acne (disease)",
+    "lt": 0,
     "lv": 16,
     "r": 2,
-    "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 10
+    "rs": "한국 품목허가 사실 요약 (유효 허가 16건 기준)",
+    "x": 0
    },
    {
     "t": "Nefopam",
@@ -3935,17 +3891,6 @@
     "lv": 16,
     "r": 3,
     "rs": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 0
-   },
-   {
-    "t": "Ranitidine Hydrochloride",
-    "u": "/drugs/ranitidine-hydrochloride/",
-    "l": "L5",
-    "i": "소화성 궤양 천공",
-    "lt": 0,
-    "lv": 16,
-    "r": 2,
-    "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
     "x": 0
    },
    {
@@ -4004,6 +3949,28 @@
     "x": 0
    },
    {
+    "t": "Ginseng",
+    "u": "/drugs/ginseng/",
+    "l": "L5",
+    "i": "drug-induced osteoporosis",
+    "lt": 0,
+    "lv": 15,
+    "r": 3,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 15건 기준)",
+    "x": 1
+   },
+   {
+    "t": "Magnesium Lactate",
+    "u": "/drugs/magnesium-lactate/",
+    "l": "L5",
+    "i": "무통성 전신 비만세포증",
+    "lt": 17,
+    "lv": 15,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 15건 기준)",
+    "x": 10
+   },
+   {
     "t": "Nitrous Oxide",
     "u": "/drugs/nitrous-oxide/",
     "l": "L5",
@@ -4023,6 +3990,17 @@
     "lv": 15,
     "r": 3,
     "rs": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
+    "x": 0
+   },
+   {
+    "t": "Ranitidine Hydrochloride",
+    "u": "/drugs/ranitidine-hydrochloride/",
+    "l": "L5",
+    "i": "소화성 궤양 천공",
+    "lt": 0,
+    "lv": 15,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 15건 기준)",
     "x": 0
    },
    {
@@ -4103,17 +4081,6 @@
     "x": 0
    },
    {
-    "t": "Vortioxetine Hydrobromide",
-    "u": "/drugs/vortioxetine-hydrobromide/",
-    "l": "L5",
-    "i": "신경증성 장애",
-    "lt": 15,
-    "lv": 14,
-    "r": 3,
-    "rs": "한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 0
-   },
-   {
     "t": "Carbamazepine",
     "u": "/drugs/carbamazepine/",
     "l": "L5",
@@ -4136,15 +4103,26 @@
     "x": 0
    },
    {
-    "t": "Enzalutamide",
-    "u": "/drugs/enzalutamide/",
+    "t": "L-Histidine",
+    "u": "/drugs/l-histidine/",
     "l": "L5",
-    "i": "전립선 평활근종",
-    "lt": 13,
+    "i": "위마비",
+    "lt": 0,
     "lv": 13,
-    "r": 3,
-    "rs": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 0
+    "r": 2,
+    "rs": "「목록에 제시된 허가는 모두 복합제 허가이며 유효 상태입니다.」 → 유효 상태 단정을 빼고 빠른 개요와 허가 표를 가리킴",
+    "x": null
+   },
+   {
+    "t": "L-Serine",
+    "u": "/drugs/l-serine/",
+    "l": "L5",
+    "i": "가족성 내장 근병증",
+    "lt": 0,
+    "lv": 13,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 13건 기준)",
+    "x": null
    },
    {
     "t": "Loperamide Hydrochloride",
@@ -4180,6 +4158,17 @@
     "x": 0
    },
    {
+    "t": "Serine",
+    "u": "/drugs/serine/",
+    "l": "L5",
+    "i": "familial visceral myopathy",
+    "lt": 0,
+    "lv": 13,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 13건 기준)",
+    "x": 0
+   },
+   {
     "t": "Sodium Fluoride",
     "u": "/drugs/sodium-fluoride/",
     "l": "L5",
@@ -4188,17 +4177,6 @@
     "lv": 13,
     "r": 4,
     "rs": "한국에 등록된 임상시험 1건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 0
-   },
-   {
-    "t": "Soybean Oil",
-    "u": "/drugs/soybean-oil/",
-    "l": "L5",
-    "i": "amenorrhea (disease)",
-    "lt": 13,
-    "lv": 13,
-    "r": 2,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 13건 기준)",
     "x": 0
    },
    {
@@ -4279,6 +4257,17 @@
     "x": 0
    },
    {
+    "t": "Glycine",
+    "u": "/drugs/glycine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 0,
+    "lv": 12,
+    "r": 4,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 12건 기준)",
+    "x": 0
+   },
+   {
     "t": "Haloperidol",
     "u": "/drugs/haloperidol/",
     "l": "L5",
@@ -4345,6 +4334,17 @@
     "x": 0
    },
    {
+    "t": "Polyethylene Glycol 400",
+    "u": "/drugs/polyethylene-glycol-400/",
+    "l": "L5",
+    "i": "bronchitis",
+    "lt": 12,
+    "lv": 12,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 12건 기준)",
+    "x": 0
+   },
+   {
     "t": "Silodosin",
     "u": "/drugs/silodosin/",
     "l": "L5",
@@ -4408,17 +4408,6 @@
     "lv": 11,
     "r": 4,
     "rs": "한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-    "x": 0
-   },
-   {
-    "t": "Polyethylene Glycol 400",
-    "u": "/drugs/polyethylene-glycol-400/",
-    "l": "L5",
-    "i": "bronchitis",
-    "lt": 11,
-    "lv": 11,
-    "r": 2,
-    "rs": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
     "x": 0
    },
    {
@@ -4565,6 +4554,17 @@
     "x": 0
    },
    {
+    "t": "Pentosan Polysulfate Sodium",
+    "u": "/drugs/pentosan-polysulfate-sodium/",
+    "l": "L5",
+    "i": "혈소판 분비 장애",
+    "lt": 10,
+    "lv": 10,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 10건 기준)",
+    "x": 3
+   },
+   {
     "t": "Polmacoxib",
     "u": "/drugs/polmacoxib/",
     "l": "L5",
@@ -4574,6 +4574,17 @@
     "r": 3,
     "rs": "한국에 등록된 임상시험 2건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
     "x": 9
+   },
+   {
+    "t": "Soybean Oil",
+    "u": "/drugs/soybean-oil/",
+    "l": "L5",
+    "i": "amenorrhea (disease)",
+    "lt": 13,
+    "lv": 10,
+    "r": 2,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 10건 기준)",
+    "x": 0
    },
    {
     "t": "Adefovir Dipivoxil",
@@ -4895,6 +4906,17 @@
     "x": 0
    },
    {
+    "t": "Propylene Glycol",
+    "u": "/drugs/propylene-glycol/",
+    "l": "L5",
+    "i": "bronchitis",
+    "lt": 8,
+    "lv": 8,
+    "r": 1,
+    "rs": "한국 품목허가 사실 요약 (유효 허가 8건 기준)",
+    "x": 0
+   },
+   {
     "t": "Pyridostigmine Bromide",
     "u": "/drugs/pyridostigmine-bromide/",
     "l": "L5",
@@ -5115,17 +5137,6 @@
     "x": 0
    },
    {
-    "t": "Pentosan Polysulfate Sodium",
-    "u": "/drugs/pentosan-polysulfate-sodium/",
-    "l": "L5",
-    "i": "혈소판 분비 장애",
-    "lt": 7,
-    "lv": 7,
-    "r": 2,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 6건 기준)",
-    "x": 3
-   },
-   {
     "t": "Phenobarbital",
     "u": "/drugs/phenobarbital/",
     "l": "L5",
@@ -5141,17 +5152,6 @@
     "u": "/drugs/phenytoin/",
     "l": "L5",
     "i": "삼차신경 신생물",
-    "lt": 7,
-    "lv": 7,
-    "r": 1,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 7건 기준)",
-    "x": 0
-   },
-   {
-    "t": "Propylene Glycol",
-    "u": "/drugs/propylene-glycol/",
-    "l": "L5",
-    "i": "bronchitis",
     "lt": 7,
     "lv": 7,
     "r": 1,
@@ -5210,7 +5210,7 @@
     "lt": 6,
     "lv": 6,
     "r": 3,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 5건 기준)",
+    "rs": "한국 품목허가 사실 요약 (유효 허가 6건 기준)",
     "x": 0
    },
    {
@@ -9075,17 +9075,6 @@
     "x": 0
    },
    {
-    "t": "Pexidartinib",
-    "u": "/drugs/pexidartinib/",
-    "l": "L5",
-    "i": "HER2 양성 유방암",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "한국 품목허가 사실 요약 (유효 허가 1건 기준)",
-    "x": 0
-   },
-   {
     "t": "Phenol",
     "u": "/drugs/phenol/",
     "l": "L5",
@@ -9603,6 +9592,17 @@
     "x": 0
    },
    {
+    "t": "Pexidartinib",
+    "u": "/drugs/pexidartinib/",
+    "l": "L5",
+    "i": "HER2 양성 유방암",
+    "lt": 1,
+    "lv": 0,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Ranolazine",
     "u": "/drugs/ranolazine/",
     "l": "L5",
@@ -9622,6 +9622,10 @@
    {
     "t": "Lindane",
     "u": "/drugs/lindane/"
+   },
+   {
+    "t": "Pexidartinib",
+    "u": "/drugs/pexidartinib/"
    },
    {
     "t": "Ranolazine",

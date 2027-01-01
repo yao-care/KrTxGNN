@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00686
 monitor_inn: "Pentosan polysulfate"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease"]
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 description: "Pentosan Polysulfate Sodium: 예측 신규 적응증 혈소판 분비 장애 (primary release disorder of platelets) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
 ---
 
@@ -50,8 +50,8 @@ TxGNN 모델은 **혈소판 분비 장애(primary release disorder of platelets)
 | 예측 신규 적응증 | 혈소판 분비 장애 (primary release disorder of platelets) |
 | TxGNN 예측 점수 | 0.9971 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 7건 / 전체 7건) |
-| 허가증 수 | 7건 (유효 7건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 10건 / 전체 10건) |
+| 허가증 수 | 10건 (유효 10건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -72,31 +72,31 @@ TxGNN 모델은 **혈소판 분비 장애(primary release disorder of platelets)
 | 202600777 | 한미펜토산캡슐(펜토산폴리설페이트나트륨) | — | 한미약품(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202600777/EE) | 유효 |
 | 202602164 | 폴미론캡슐(펜토산폴리설페이트나트륨) | — | 동국제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202602164/EE) | 유효 |
 
-위 표는 허가 7건 중 5건입니다.
+위 표는 허가 10건 중 5건입니다.
 
 <!-- licenses:end -->
 
-허가증은 총 7건이며 모두 단일 성분 제제로 유효합니다. 위 표에는 주요 5건만 나열했습니다.
+허가증은 총 10건이며 모두 단일 성분 제제로 유효합니다. 위 표에는 주요 5건만 나열했습니다.
 
 <!-- review:begin kr-lf-20261225-pentosan_polysulfate_sodium-1 -->
 
 ## 국내 품목허가 사실 요약
 
-이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Pentosan Polysulfate Sodium의 자료에는 허가 6건이 있고, 그중 6건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Pentosan Polysulfate Sodium의 자료에는 허가 10건이 있고, 그중 10건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
 
 | 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
 |------|------|------|
+| 주성분 (MFDS 원문) | 펜토산폴리설페이트나트륨 | 7 |
 | 주성분 (MFDS 원문) | [M099554]펜토산폴리설페이트나트륨 | 3 |
-| 주성분 (MFDS 원문) | 펜토산폴리설페이트나트륨 | 3 |
 | 업체 | 제이텍바이오팜 | 1 |
 | 업체 | (주)한국팜비오 | 1 |
 | 업체 | (주)종근당 | 1 |
 | 업체 | 한미약품(주) | 1 |
 | 업체 | 동국제약(주) | 1 |
-| 업체 | 그 밖에 1종 | 1 |
-| 제형 구성 | 단일제 | 6 |
+| 업체 | 그 밖에 5종 | 5 |
+| 제형 구성 | 단일제 | 10 |
 
-출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 6건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 10건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2027-01-01.
 
 <!-- review:end kr-lf-20261225-pentosan_polysulfate_sodium-1 -->
 
@@ -126,7 +126,7 @@ TxGNN 모델은 **혈소판 분비 장애(primary release disorder of platelets)
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Elmiron (pentosan polysulfate sodium) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ba651e-3d8a-11df-8fbe-119855d89593) |
-| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 6건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2027-01-01 | 한국 품목허가 사실 요약 (유효 허가 10건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 

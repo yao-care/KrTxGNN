@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB09068
 monitor_inn: "Vortioxetine"
 predicted_indications: ["neurotic disorder", "benign paroxysmal torticollis of infancy"]
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-01
 description: "Vortioxetine Hydrobromide: 예측 신규 적응증 신경증성 장애 (neurotic disorder) (근거 수준 L5). 기존 적응증: MFDS 허가사항(PDF) 참조"
 ---
 
@@ -50,8 +50,8 @@ TxGNN 모델은 **신경증성 장애(neurotic disorder)**에 효과가 있을 �
 | 예측 신규 적응증 | 신경증성 장애 (neurotic disorder) |
 | TxGNN 예측 점수 | 0.9924 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 14건 / 전체 15건) |
-| 허가증 수 | 15건 (유효 14건) |
+| 한국 시판 현황 | 시판 중 (유효 허가 18건 / 전체 19건) |
+| 허가증 수 | 19건 (유효 18건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -105,7 +105,7 @@ TxGNN 모델은 **신경증성 장애(neurotic disorder)**에 효과가 있을 �
 | 202301253 | 보세틴정5밀리그램(보티옥세틴브롬화수소산염) | 분홍색의 장방형 필름코팅정 | 명인제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202301253/EE) | 유효 |
 | 202301254 | 보세틴정10밀리그램(보티옥세틴브롬화수소산염) | 노란색의 장방형 필름코팅정 | 명인제약(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202301254/EE) | 유효 |
 
-위 표는 허가 15건 중 5건입니다.
+위 표는 허가 19건 중 5건입니다.
 
 <!-- licenses:end -->
 
@@ -115,18 +115,19 @@ TxGNN 모델은 **신경증성 장애(neurotic disorder)**에 효과가 있을 �
 
 ## 국내 품목허가 사실 요약
 
-이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Vortioxetine Hydrobromide의 자료에는 허가 15건이 있고, 그중 14건이 유효하며 1건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
+이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Vortioxetine Hydrobromide의 자료에는 허가 19건이 있고, 그중 18건이 유효하며 1건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
 
 | 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
 |------|------|------|
 | 주성분 (MFDS 원문) | [M260128]보티옥세틴브롬화수소산염 | 14 |
+| 주성분 (MFDS 원문) | 보티옥세틴염산염 | 4 |
+| 업체 | 환인제약(주) | 7 |
 | 업체 | 명인제약(주) | 4 |
 | 업체 | 유니메드제약(주) | 4 |
 | 업체 | 한국룬드벡(주) | 3 |
-| 업체 | 환인제약(주) | 3 |
-| 제형 구성 | 단일제 | 14 |
+| 제형 구성 | 단일제 | 18 |
 
-출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 14건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
+출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 18건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2027-01-01.
 
 <!-- review:end kr-lf-20261225-vortioxetine_hydrobromide-1 -->
 
@@ -156,7 +157,7 @@ TxGNN 모델은 **신경증성 장애(neurotic disorder)**에 효과가 있을 �
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
 | 2026-12-19 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: Trintellix (vortioxetine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=239215eb-be32-4286-9677-1e5556c6cccf) |
-| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 14건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2027-01-01 | 한국 품목허가 사실 요약 (유효 허가 18건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 | 2026-12-25 | 한국에 등록된 임상시험 10건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별) | 출처가 있는 단락 추가 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->

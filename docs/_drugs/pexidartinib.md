@@ -5,7 +5,7 @@ parent: 모델 예측만 (L5)
 nav_order: 596
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2027-01-01
 description: "Pexidartinib: 예측 신규 적응증 HER2 양성 유방암 (HER2 positive breast carcinoma) (근거 수준 L5). 기존 적응증: 증상을 동반하고 수술로는 개선이 어려운, 중증 이환 상태이거나 기능적 제한이 있는 건활막 거대세포종…"
 monitor_inn: "Pexidartinib"
 predicted_indications: ["HER2 positive breast carcinoma", "normal breast-like subtype of breast carcinoma", "progesterone-receptor positive breast cancer", "progesterone-receptor negative breast cancer", "breast tumor luminal A or B", "synovium cancer", "synovium disease", "dermatofibrosarcoma protuberans", "multifocal choroiditis", "malignant giant cell tumor"]
@@ -49,8 +49,8 @@ TxGNN 모델은 **HER2 양성 유방암(HER2 positive breast carcinoma)**에 효
 | 예측 신규 적응증 | HER2 양성 유방암 (HER2 positive breast carcinoma) |
 | TxGNN 예측 점수 | 0.9998 |
 | 근거 수준 | L5 |
-| 한국 시판 현황 | 시판 중 (유효 허가 1건 / 전체 1건) |
-| 허가증 수 | 1건 (유효 1건) |
+| 한국 시판 현황 | 미시판 (취소된 허가 1건 / 전체 1건) |
+| 허가증 수 | 1건 (유효 0건) |
 | 권장 결정 | Hold |
 
 ## 이 예측이 타당한 이유는?
@@ -75,7 +75,7 @@ TxGNN 모델은 **HER2 양성 유방암(HER2 positive breast carcinoma)**에 효
 
 | 허가번호 | 제품명 | 성상 | 업체명 | 허가사항 | 상태 |
 |------|------|------|------|------|------|
-| 202108140 | 투랄리오캡슐200밀리그램(펙시다티닙염산염) | 흰색 내지 거의 흰색 분말이 들어있는 흰색으로 ’T10’이 인쇄된 상부… | 한국다이이찌산쿄(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202108140/EE) | 유효 |
+| 202108140 | 투랄리오캡슐200밀리그램(펙시다티닙염산염) | 흰색 내지 거의 흰색 분말이 들어있는 흰색으로 ’T10’이 인쇄된 상부… | 한국다이이찌산쿄(주) | [허가사항 문서](https://nedrug.mfds.go.kr/pbp/cmn/pdfDownload/202108140/EE) | 유효기간만료 |
 
 <!-- licenses:end -->
 
@@ -88,22 +88,6 @@ TxGNN 모델은 **HER2 양성 유방암(HER2 positive breast carcinoma)**에 효
 | 구토 유발성 등급 | 허가사항의 경고 및 주의사항을 참조하세요 |
 | 모니터링 항목 | 간기능 (문헌상 장기 간독성 안전성 분석이 보고됨, PMID 33289960). 그 외 항목은 허가사항 참조 |
 | 취급 방호 | 허가사항의 경고 및 주의사항을 참조하세요 |
-
-<!-- review:begin kr-lf-20261225-pexidartinib-1 -->
-
-## 국내 품목허가 사실 요약
-
-이 표는 이 보고서에 쓴 식품의약품안전처 품목허가 자료에서 프로그램이 집계한 것입니다. Pexidartinib의 자료에는 허가 1건이 있고, 그중 1건이 유효하며 0건은 취소·만료되었습니다. 표의 숫자는 유효한 허가만 센 것이고, 항목 열의 문구는 MFDS 원문을 그대로 옮긴 것입니다.
-
-| 구분 | 항목 (MFDS 원문) | 유효 허가 건수 |
-|------|------|------|
-| 주성분 (MFDS 원문) | [M281892]펙시다티닙염산염 | 1 |
-| 업체 | 한국다이이찌산쿄(주) | 1 |
-| 제형 구성 | 단일제 | 1 |
-
-출처: 식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료(이 보고서에 쓴 자료 기준), 유효 허가 1건을 대상으로 집계했습니다. 자료가 바뀌면 프로그램이 다시 집계합니다. 확인일 2026-12-25.
-
-<!-- review:end kr-lf-20261225-pexidartinib-1 -->
 
 ## 안전성 고려사항
 
@@ -137,7 +121,7 @@ HER2 양성 유방암에 대한 예측은 모델 점수에만 의존하며, 임�
 
 | 검토일 | 항목 | 처리 | 근거 |
 |------|------|------|------|
-| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 1건 기준) | 검토 철회(2027-01-01: 快照已經沒有可列的在地事實（本藥在本站資料裡沒有現行有效的登記），區塊撤下。; 원래: 출처가 있는 단락 추가) | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
 
 <!-- review:end log -->
 
