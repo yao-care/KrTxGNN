@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Talniflumate 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/talniflumate/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Talniflumate 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTFBEQ2dvXzdWTUtEUEdoSnd0Z0FOTFNMaDA0cXZreDEtNGp0Q0xoQU1rS2JUUDhBM1ppbGs3ODlaamZ5RGdnQklSVWtjMzRrTkxYZFJjc0cyZWlTMmE5VWdJV2pTWjZyZWNiYVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBEQ2dvXzdWTUtEUEdoSnd0Z0FOTFNMaDA0cXZreDEtNGp0Q0xoQU1rS2JUUDhBM1ppbGs3ODlaamZ5RGdnQklSVWtjMzRrTkxYZFJjc0cyZWlTMmE5VWdJV2pTWjZyZWNiYVE?oc=5)
+
+---
 
 ### [연세사랑병원, 중증 퇴행성관절염 비수술 치료 ‘냉각 고주파 열치료술’ 시행](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE90UF96Y3ZLX2JOamxsRjgwSzJ4eDVRc3VyaUlUdUxjMXgxc0pVY2lFeVVWOGN2RzRMbEx1clZ6V1N3S29haWhtTzFKUFhNV2FidjExNjZONGlnLWlEM2VueWFRcWl2VWxaVGlFck1GQdIBZkFVX3lxTE5aNU1Ddzg1QUNVQzkyX1hGWXNHdFVTMzZYTkNIUVAyWVAyYWpXSDJiWnRwU0RNV21vQlQ5ejBGRXB1eklXMWNMaXVKczNBeGtxQXpQeUNXT2hjcEItUXY2NDhqX2tfZw?oc=5)
-
----
-
-### [“관절염 초기 신호”…걸음 수 살펴봐야 하는 이유](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hanVSSFRPcGF4Rm1TY1B4czhNSTZ6cF9JWkg5dE1yMVI1MWIxTGNCeFhiTldwc0JyMDdXNC1zeWRYdzlEVVR2SFkyZXl1cEFJR29fMzN2REYyWl9mbS05WtIBeEFVX3lxTFBIUGVrcmtPZVg2TlN5Uk1ZSE96LVdsWmptMVByZzFEclJHZVpXQWdJd2JNbnVjQUhMUkgtLWlacFJiZmFzMTA5b21fY2w3WllTaHJEaWpDY3lHbllOcjNxcExzeTAzazNlb3VQcW5vc0hDN3NsQ0oxWg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">관절염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hanVSSFRPcGF4Rm1TY1B4czhNSTZ6cF9JWkg5dE1yMVI1MWIxTGNCeFhiTldwc0JyMDdXNC1zeWRYdzlEVVR2SFkyZXl1cEFJR29fMzN2REYyWl9mbS05WtIBeEFVX3lxTFBIUGVrcmtPZVg2TlN5Uk1ZSE96LVdsWmptMVByZzFEclJHZVpXQWdJd2JNbnVjQUhMUkgtLWlacFJiZmFzMTA5b21fY2w3WllTaHJEaWpDY3lHbllOcjNxcExzeTAzazNlb3VQcW5vc0hDN3NsQ0oxWg?oc=5)
 
 ---
 

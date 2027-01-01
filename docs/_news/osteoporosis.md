@@ -3,9 +3,9 @@ layout: default
 title: "골다공증 (osteoporosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 2개."
+description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 2개."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 골다공증 (osteoporosis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="골다공증 (osteoporosis) 관련 뉴스는 무엇인가요?">
-<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 2개입니다.
+<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (18건)
+
+### [새해 건강관리, 뼈 건강부터… 50세 이상 10명 중 6명 골감소](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkRMWnItU1ppVmZDZTFSTmNCT3h5MlFudFFOOUsweVlLdGh3TzdMY1ZqNjNUWGEyRGNPVXZ1Qy1tX3dNdEp4ZHdORVA3RDE2bFJ3X29NSEFVY243TUprUTNvMDBPT3h2TG9GMnVEU1RhMVVkY08wOTFnRXR5bXhSZg?oc=5)
+
+2027-01-01
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkRMWnItU1ppVmZDZTFSTmNCT3h5MlFudFFOOUsweVlLdGh3TzdMY1ZqNjNUWGEyRGNPVXZ1Qy1tX3dNdEp4ZHdORVA3RDE2bFJ3X29NSEFVY243TUprUTNvMDBPT3h2TG9GMnVEU1RhMVVkY08wOTFnRXR5bXhSZg?oc=5)
+
+---
 
 ### [새해 건강관리, 뼈 건강부터... 50세 이상 10명 중 6명 골감소증·골다공증](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoMG5lYk5SaFFzZmE3ZktPUDZXTE9wVl96a2l0SDNQZUNUcmtRdkRtY3RyaGUwRE9pU01mUlpWLWR5c3hwZzRXTWlyNGp1OUJRckVvVlB0QkNVNDlVcmtZTkhNMjFXeDVF?oc=5)
 
@@ -62,6 +70,14 @@ last_modified_at: 2026-12-31
 2026-12-28
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lb1pBWEtZUi13bHpXcld2TGhQLWZEWHhtdHUwV2FDWmViQll6UVl5c085WUpxa3dSUGYzRk9QRmVpaWtyMGNyaWtjck9sSWc?oc=5)
+
+---
+
+### [초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓](https://news.google.com/rss/articles/CBMieEFVX3lxTE04X1N1Qm1uZkpyVl8wZUk2d0dacnp2VVVwMVZQLUZfQnc0dmVRV0lCT3FoOGMtdjR3LVhqOVZQaEE0UEZxVm1HblhGLXh5eXRULVFCTmFTZTBaSHl0anVnSUJfdFpHM0I3LWNwaTFGOW5lT2IyVnJYNA?oc=5)
+
+2026-12-27
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE04X1N1Qm1uZkpyVl8wZUk2d0dacnp2VVVwMVZQLUZfQnc0dmVRV0lCT3FoOGMtdjR3LVhqOVZQaEE0UEZxVm1HblhGLXh5eXRULVFCTmFTZTBaSHl0anVnSUJfdFpHM0I3LWNwaTFGOW5lT2IyVnJYNA?oc=5)
 
 ---
 

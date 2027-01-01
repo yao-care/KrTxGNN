@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nadolol 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/nadolol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nadolol 관련 뉴스
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [신년 건강한 출산 가이드…임신 중 뛰는 혈압, 임신 방법과 관계 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
+
+---
 
 ### [의정부을지대병원 조수현 교수 편두통으로 한 달에 이틀이라도 일 못 할 정도라면…예방치료 고려 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
 
@@ -115,6 +125,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
 
 출처: [텐아시아](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meXl5ZFdVZUxTeWFaMWZOejZFb2xkcV9XX2dzeUI5UFR3WDFacFhreDBTOTY0VFEwdURvM2J6cFlOYURNNmVlWWF2eTNBX2VaZUZGNWFkOVY0czQ?oc=5)
+
+---
+
+### [[60초 보건정책] 고혈압·당뇨부터 감기까지…비면진료 이용법은?](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNTdGb01fNGVNYzN4RjNrVTFCNnlEV3BjMkh3cktrZlA1VzdEa1U4NE44eTJycE5rcnM4Z0IxeWZLVVJ2MUVmbWhmb3dJSG1EWFVfMEkxYWpDQlpu?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNTdGb01fNGVNYzN4RjNrVTFCNnlEV3BjMkh3cktrZlA1VzdEa1U4NE44eTJycE5rcnM4Z0IxeWZLVVJ2MUVmbWhmb3dJSG1EWFVfMEkxYWpDQlpu?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [위클리코리아](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
-
----
-
-### [고혈압·이상지질혈증 복합제 '네비로스타' 허가 손본다](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNnRQRUdVYWZNS3ZYbHctSWlkbnVNN3JkM0Z0N2I3eGotcUFxT3htSzJDT1Jsel9WaTg2eDRadE1CQ3RlQXlLX3pZU1hoR2JCTU9IUnl3clBFTEpmYWVmZGRLQk9WeVd3b3p3Xw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNnRQRUdVYWZNS3ZYbHctSWlkbnVNN3JkM0Z0N2I3eGotcUFxT3htSzJDT1Jsel9WaTg2eDRadE1CQ3RlQXlLX3pZU1hoR2JCTU9IUnl3clBFTEpmYWVmZGRLQk9WeVd3b3p3Xw?oc=5)
-
----
-
-### [룬드벡, CGRP 넘어 PACAP으로 편두통 시장 확대](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YSEVsSjc0RDdSMjZrR09FRnBDWnAxUXotdjBsdk5qUzBYRHJfXzRuUTFwU2tSNHM2OFIwTGRVMktHazNqQktTb3I3OE5KcjBCT3hzQ19RVUFWWnVPaTc2ZjZPczZGMDNHV1pn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
-
-출처: [메디칼업저버](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YSEVsSjc0RDdSMjZrR09FRnBDWnAxUXotdjBsdk5qUzBYRHJfXzRuUTFwU2tSNHM2OFIwTGRVMktHazNqQktTb3I3OE5KcjBCT3hzQ19RVUFWWnVPaTc2ZjZPczZGMDNHV1pn?oc=5)
 
 ---
 

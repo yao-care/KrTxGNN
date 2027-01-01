@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Donepezil 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Donepezil 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연결고리 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNlBhMFNBOVB4VE9tdGlIcHVpX3RUOEM2YWxuYnpwcVhZbUxwZ2JNV1ZGY1hiUmxZdVVVeEYxWDNVOXloY01udThvc25XaHdkWnhEcVR0Yy1GNlcyN1prbklodw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNlBhMFNBOVB4VE9tdGlIcHVpX3RUOEM2YWxuYnpwcVhZbUxwZ2JNV1ZGY1hiUmxZdVVVeEYxWDNVOXloY01udThvc25XaHdkWnhEcVR0Yy1GNlcyN1prbklodw?oc=5)
+
+---
 
 ### [박언휘 원장 “치매 예방은 일상 속 작은 생활습관 실천부터”](https://news.google.com/rss/articles/CBMib0FVX3lxTE03c1E2eWZIY2VRRkJRTkM1RjcxYU0xTnEzOTgxeTJhQWZTX1ppZndoN25KYWVlRGF5VXREUXRqMGZNSDg4b1llbVd2X2VXemNaNTdkQWVoQ0xkeThLZU5yQjlOUEhFVmhvQ2c3NGFkRQ?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
-
----
-
-### [알츠하이머병 원인 단백질, 근감소증의 새로운 원인으로 주목](https://news.google.com/rss/articles/CBMiaEFVX3lxTE84bS16Nm5KcHlFblNLQV80VVl1TFpaaE5QLU51QlV5N1RRclc1RExEMW5tSFpfdGhhR3hUVldocXlQR0JUbE9jUnZITmpJRmhWWXc2MWpXb3ZpTzZTcUo2N2tDcENlT0M1?oc=5)
-
-2026-12-24 <span class="news-indication-tag">알츠하이머병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [매일경제TV](https://news.google.com/rss/articles/CBMiaEFVX3lxTE84bS16Nm5KcHlFblNLQV80VVl1TFpaaE5QLU51QlV5N1RRclc1RExEMW5tSFpfdGhhR3hUVldocXlQR0JUbE9jUnZITmpJRmhWWXc2MWpXb3ZpTzZTcUo2N2tDcENlT0M1?oc=5)
 
 ---
 

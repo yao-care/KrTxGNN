@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "우울증 (depression) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 7개."
 permalink: /news/depression/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 우울증 (depression) 관련 뉴스
@@ -50,6 +50,14 @@ last_modified_at: 2026-12-31
 2026-12-30
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+---
+
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
+
+2026-12-30
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
 
 ---
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-31
 2026-12-18
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE02cHIwSG1pRGhkSUhlNHlDREdLM294T0pQd0lmWHVlcU1KTi1VMDVhZTVDLXo3aGJJcEtDMUtwd2pnQnE4ZHYwc0ZvNDZ5NkFRTGZnZEM3ajZOQjN5VUFZakxpWGZnaU5Kb1ZGcQ?oc=5)
-
----
-
-### [[메디컬·노인의학] 매일 온천하는 고령자 우울증 63% 급감… 심부 체온 조절 뒤에 숨은 ‘혈관·정신건강’의 경고](https://news.google.com/rss/articles/CBMiREFVX3lxTE1kRkpKYVkwM0RhRkRXRl85VDI2NUpYdzE5M2V5NGI0UXZ5OXk1WnlQWEJZVmJza2RReG5jaEFnblhJaFhT?oc=5)
-
-2026-12-18
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiREFVX3lxTE1kRkpKYVkwM0RhRkRXRl85VDI2NUpYdzE5M2V5NGI0UXZ5OXk1WnlQWEJZVmJza2RReG5jaEFnblhJaFhT?oc=5)
 
 ---
 

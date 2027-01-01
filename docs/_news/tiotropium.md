@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tiotropium 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/tiotropium/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Tiotropium 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Tiotropium 관련 뉴스는 무엇인가요?">
-<strong>Tiotropium</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Tiotropium</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/tiotropium/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (15건)
 
 ### [공개클리닉 웰 - 만성폐쇄성폐질환, 조기 발견과 치료로 폐 건강을 지켜라 (동아대학교병원 호흡기내과 엄수정 교수)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PQndRZm00ZW9GZ1FpNExQUDlSdllNbENPNHZnd0kzajg2S1Q1OFVkU05CQ1RkdXFuZ0twNERKTE90N292SU13?oc=5)
 
@@ -185,16 +185,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
 
 출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHhpUE4xMHRZMVVmRExRNTZWMkxLc2g4YzJGLVJGSklWVnhVU0laQkZwSWdxTlQxQWNNbXhFVUlWUEFra2hmOS14MEpWUXRLczV1Tg?oc=5)
-
----
-
-### [50m도 못 걷던 COPD 환자, 20년 치료 끝에 산에 오르고 야간 경비까지](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EMTlGVGxRUy10N1J6UC1aQ2g4eHpfR0pveS0xR1VtN01RXzRiVElEemRwOS1zejVkblhvcTF1LWh4M1FUOE1RM2xMU1JiWTdDRFR0MkE3XzM3LUtkRU9pU3pMbnZHSVRwcnc2WnJBbEcyVlhPTlk4Q3Y4eVgwRUk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">copd</span>
-
-<span class="news-basis">연결 근거: “copd” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EMTlGVGxRUy10N1J6UC1aQ2g4eHpfR0pveS0xR1VtN01RXzRiVElEemRwOS1zejVkblhvcTF1LWh4M1FUOE1RM2xMU1JiWTdDRFR0MkE3XzM3LUtkRU9pU3pMbnZHSVRwcnc2WnJBbEcyVlhPTlk4Q3Y4eVgwRUk?oc=5)
 
 ---
 

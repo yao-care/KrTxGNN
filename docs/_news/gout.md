@@ -3,9 +3,9 @@ layout: default
 title: "통풍 (gout) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "통풍 (gout) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 17개."
+description: "통풍 (gout) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 17개."
 permalink: /news/gout/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 통풍 (gout) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="통풍 (gout) 관련 뉴스는 무엇인가요?">
-<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 17개입니다.
+<strong>통풍 (gout)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 17개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (11건)
 
 ### [LG화학 통풍 신약, 中 3상 모집 완료](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5)
 
@@ -137,14 +137,6 @@ last_modified_at: 2026-12-31
 2026-12-10
 
 출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Uy1IOWlpZkFLcWlaNk9DdUtrZllSU2hVV2lSTm44VGdwdTVUNEs2bTBqWWtKc2hHRngzZnJpbnkzWEs5YkliamVJWDlSUDVvejRZNERlQjVWaDg0S1hIbmh3eW1ndw?oc=5)
-
----
-
-### [20년 공들인 통풍·안질환 선회 아토피…JW중외제약의 신약 집념](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
-
-2026-12-02
-
-출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
 
 ---
 

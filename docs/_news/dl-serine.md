@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dl-Serine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/dl-serine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Dl-Serine 관련 뉴스
@@ -42,13 +42,13 @@ last_modified_at: 2026-12-31
 
 ## 관련 뉴스 (1건)
 
-### [울릉도서 70대 장폐색 환자 소방헬기로 긴급 이송…예천군 한천서 80대 여성 심정지](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EeVV3WjhMZDhtTDgtbXJOS25oZEtXR1gyR01OMy0wSk8tVWRmOG9CLWNtdGtIN05faXVZaUJPRkctR1RBOWNLRUFjTnE0amhiMVg3QVN2TzU1REHSAVZBVV95cUxQd2JPSVFKZXhUTTN4Y0xEM2IyYWEwbzlvVnFvdVdCcUdtUDJiMlRTczJ1NzVCaHhreGwwMWs3UFE3NGFuZ0NLZm1Id1FaRWNlS2h2Q01uQQ?oc=5)
+### [페럿 청소 전 은신처 확인해야…천 조각 삼키면 장폐색 우려](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DMXF3eU82RFkydGZQT0lKYkpPN05VanZoSWVnUEQ4UDZrUVZwd3E0YUhJWFRoUVJ1SEduOWJ2VXFwOXBLbG93ZzIzVUxnbWNycHhieWZ1dWx6dVlUTUxlZjBGdmlfUQ?oc=5)
 
-2026-12-02 <span class="news-indication-tag">장폐색</span>
+2026-12-31 <span class="news-indication-tag">장폐색</span>
 
 <span class="news-basis">연결 근거: “장폐색” → 예측 적응증 ‘intestinal obstruction’ (L5)</span>
 
-출처: [더팩트](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EeVV3WjhMZDhtTDgtbXJOS25oZEtXR1gyR01OMy0wSk8tVWRmOG9CLWNtdGtIN05faXVZaUJPRkctR1RBOWNLRUFjTnE0amhiMVg3QVN2TzU1REHSAVZBVV95cUxQd2JPSVFKZXhUTTN4Y0xEM2IyYWEwbzlvVnFvdVdCcUdtUDJiMlRTczJ1NzVCaHhreGwwMWs3UFE3NGFuZ0NLZm1Id1FaRWNlS2h2Q01uQQ?oc=5)
+출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DMXF3eU82RFkydGZQT0lKYkpPN05VanZoSWVnUEQ4UDZrUVZwd3E0YUhJWFRoUVJ1SEduOWJ2VXFwOXBLbG93ZzIzVUxnbWNycHhieWZ1dWx6dVlUTUxlZjBGdmlfUQ?oc=5)
 
 ---
 

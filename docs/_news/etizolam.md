@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Etizolam 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/etizolam/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Etizolam 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+---
+
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWGdtT1ZDc3QyeUVoWWhEcnE1M2tKQXZReXZtUGFDd3hTbEhJMW51ME9OdjNXT3FQV2RITTNBSDZMay1LbGg4YWp4elVPLVhTbWhxVWtRcVZFSzMyblZ0NnF3UdIBaEFVX3lxTE5VeEIzcmdXWGVpTWJibHlBekNoYlJyZWxaMnk3b3o2bERGeC03VVY2MUNwdkJ2bU1VNHhZcnpEOWd6Q0FEUGp2MVVpX0w1eURpMWZrZHNERkg2NjZzZTFkcXVFdXM0Sk9u?oc=5)
-
----
-
-### [헤이지니, 악재 연속…노동 착취 논란→우울증 고백→사기 피해까지 “너무 화가 나” [RE:뷰]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xbEZoM1JMQ1F5ejNYWDcta2FvN2l5NnppbXI0TFpiRk9LLUdJbVNpTmNuSVQ2R2d2UG4tZTV4RXdFRFpnbHdILUQxa3E0b0FVb2Z4WVFkbFZmZ001c3V2dGQtNNIBaEFVX3lxTE1oOFBJY2FMX2hMcEdZckdHT05taHNxQ3RtYmQ3U183R1RSZjQyYTYtZ0pzeHRTMHUtMXVaVXZ5N0VVMHYwT0VPcThTZ3NBNkpXV3BGUl9keUp6dnQ0R2gwUW1QMC1rRThB?oc=5)
-
-2026-12-21 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xbEZoM1JMQ1F5ejNYWDcta2FvN2l5NnppbXI0TFpiRk9LLUdJbVNpTmNuSVQ2R2d2UG4tZTV4RXdFRFpnbHdILUQxa3E0b0FVb2Z4WVFkbFZmZ001c3V2dGQtNNIBaEFVX3lxTE1oOFBJY2FMX2hMcEdZckdHT05taHNxQ3RtYmQ3U183R1RSZjQyYTYtZ0pzeHRTMHUtMXVaVXZ5N0VVMHYwT0VPcThTZ3NBNkpXV3BGUl9keUp6dnQ0R2gwUW1QMC1rRThB?oc=5)
 
 ---
 

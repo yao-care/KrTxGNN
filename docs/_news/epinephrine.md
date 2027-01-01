@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Epinephrine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Epinephrine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Epinephrine 관련 뉴스는 무엇인가요?">
-<strong>Epinephrine</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 3개입니다.
+<strong>Epinephrine</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [특수 요리로 인한 아나필락시스 위험에 대한 경고.](https://news.google.com/rss/articles/CBMid0FVX3lxTE51X0psa3JJVC1XTmdYWlRYcC1ZMndETzZSeGhEdzY4aXA2MmZLZ3VBa19OaHlaMmg5RVBoZENvUGJUQzlEX0VfLVNsREJfSm1RbndTaFZKT2VYdXE3Ty1Ya1Y1WkUyU0RJN21YZENGaEM2TzZELU04?oc=5)
+
+2026-12-29 <span class="news-indication-tag">아나필락시스</span>
+
+<span class="news-basis">연결 근거: “아나필락시스” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE51X0psa3JJVC1XTmdYWlRYcC1ZMndETzZSeGhEdzY4aXA2MmZLZ3VBa19OaHlaMmg5RVBoZENvUGJUQzlEX0VfLVNsREJfSm1RbndTaFZKT2VYdXE3Ty1Ya1Y1WkUyU0RJN21YZENGaEM2TzZELU04?oc=5)
+
+---
 
 ### [91세 남성이 벌에 쏘여 아나필락시스 쇼크를 일으켰다.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01eFJrVzZ3M0hLTkRfaVlfU242ckJLQzF2Uy13SlJIRkk0Y05NLU41NjVBV1A0QjFQM0R2TTdGNHkzRUxCbEtUVG5RU1RyaktrZTlPNjJYMjJHRXFrNm5yN1EzSWotNVFKLUpnSVVvdjZDWm1kZTdIZV8wSUxQNjQ?oc=5)
 

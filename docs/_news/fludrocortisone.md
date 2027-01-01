@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fludrocortisone 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Fludrocortisone 관련 뉴스
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “난소 기형종” → 예측 적응증 ‘dermoid cyst of ovary’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMlo4VUgzSVBmOGc0Sk8zMk9BVTJaeV8wTHVCT0NaUTh6d0FTaEFTdnVpUlNQZllzemdDXzZJQmZBajE4alN2dXJCQ0M1WTBLb1d4VU9vdEV5ZlhBNnlpcUVzdE81cGppY1pscHQySkZvU1ZfbHFybjdVcHN6VmJOOFJaMjQ?oc=5)
+
+---
+
+### [만성질환 진료비 97조 원 시대…한국인의 질병과 의료비 부담은 어떻게 달라졌나](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L5)</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
 
 ---
 
@@ -119,16 +129,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L5)</span>
 
 출처: [데일리메디](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JeDQwTWE4ak01N25rd09tZkswMXNQdzZ1T1ZHdlFmQVREVzJ0bnZ4azBsUS01MWJVOXNOVzRJcGl4azQ1aE8yTFZGc0ZZZlZ6a3hZR1Rzc0tKQ2JpcHhyZ0Q3NVVaelFE?oc=5)
-
----
-
-### [20년 공들인 통풍·안질환 선회 아토피…JW중외제약의 신약 집념](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
-
-2026-12-02 <span class="news-indication-tag">통풍</span> <span class="news-indication-tag">안질환</span>
-
-<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L5)</span>
-
-출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tranilast 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/tranilast/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Tranilast 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“접촉피부염인 줄 알았는데”… 온몸에 붉은 반점 생긴 여성, 희귀질환 진단](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XeHFyNUg4YUpxR0F4MkxiWUsyc081cVcxMExoWjM0LUJKMDNxOWJPQkpRQjk2WkpTZ194Z18telE3c0pRS29HSzV4TVpSVmJ2QmVCTFVjbmhkcWloQWNtMjJuWHVqbUZtY0R0aXhneWJ1ckVkNXBGeHZPdG5IczQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XeHFyNUg4YUpxR0F4MkxiWUsyc081cVcxMExoWjM0LUJKMDNxOWJPQkpRQjk2WkpTZ194Z18telE3c0pRS29HSzV4TVpSVmJ2QmVCTFVjbmhkcWloQWNtMjJuWHVqbUZtY0R0aXhneWJ1ckVkNXBGeHZPdG5IczQ?oc=5)
+
+---
 
 ### [천식 앓는 중년, '치매 위험' 높을까...조절 안 될수록 ‘인지저하’ 많아](https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
 
 출처: [쿠키메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdGZSQ09YekM4aGdQVDdnZDZROHNocVBPa1hGdFhTNEg1dXZpUjBhekFoa1J1Q1RTUWdfUXhMbV9LTEQ3SXJPcmZIY2N2WU1objNvdWtVb0hYX3hHZmV3UndKOA?oc=5)
-
----
-
-### [중증 천식약 효과 예측 임상연구 실시](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">천식</span>
-
-<span class="news-basis">연결 근거: “천식” → 기존 적응증</span>
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xQ2owNml0X1g3T3ZsajY0XzhRdjBxOUFpeE4tY2Q0bkNoTHA1U2pGRGM3MnFCajVrbllqSWlDX0tISG5LREUtd2JoU3hXM2FhUmlBSnZYUkJMOEd4YjhZbnZ3MXA5SHd5enc?oc=5)
 
 ---
 

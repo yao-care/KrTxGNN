@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Tenoxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Tenoxicam 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTFBEQ2dvXzdWTUtEUEdoSnd0Z0FOTFNMaDA0cXZreDEtNGp0Q0xoQU1rS2JUUDhBM1ppbGs3ODlaamZ5RGdnQklSVWtjMzRrTkxYZFJjc0cyZWlTMmE5VWdJV2pTWjZyZWNiYVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBEQ2dvXzdWTUtEUEdoSnd0Z0FOTFNMaDA0cXZreDEtNGp0Q0xoQU1rS2JUUDhBM1ppbGs3ODlaamZ5RGdnQklSVWtjMzRrTkxYZFJjc0cyZWlTMmE5VWdJV2pTWjZyZWNiYVE?oc=5)
+
+---
 
 ### [연세사랑병원, 중증 퇴행성관절염 비수술 치료 ‘냉각 고주파 열치료술’ 시행](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [일간투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWm9tbTVmMVA5cmw3dTltb0ZIcUpoRXFieUdiZDRJa0RyMjZSVzN2eklaZXFnZmJwWnE4X0xBWTBXOU5rY3lBSTR6RllXYldvTmhYWG41V3hEMkc0NW43VVkycVdGZlNlUXE0?oc=5)
-
----
-
-### [건선성 관절염 환자, 표적치료 받아도 10명 중 8명 치료 목표 미달](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE91ZVgzbDdiXzZMOWp3Qkl1Zi11bnlyVGN3eTFiOHc1UHVmVGgxRnRZN0c5VUU0QkVpeXRXN3JrMmhoRzBYNDdQVExNOVpCZXNHWGNIanJBdTJycUlzWmZQSU5Gd2ZtMjR1b0ZrTg?oc=5)
 
 ---
 

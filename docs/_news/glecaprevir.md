@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Glecaprevir 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Glecaprevir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Glecaprevir 관련 뉴스는 무엇인가요?">
-<strong>Glecaprevir</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Glecaprevir</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (36건)
+
+### [HIV 감염인 689명 분석, 염증 지표와 임상 결과는 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1qY2RzdTlKSTFsOE85V2xhWDdGT2tTTlpydHhmM0JxZHdVSUJNdHhSSllxOFFFTE4zUnhIakFfUHh6OG5rVGdLTVY2Q2F2ZThDbmRXZ0hBY3ptdE9LRHd0ZEVlTWNNd21HUUdoaGlR?oc=5)
+
+2027-01-01 <span class="news-indication-tag">HIV 감염</span>
+
+<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
+
+출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1qY2RzdTlKSTFsOE85V2xhWDdGT2tTTlpydHhmM0JxZHdVSUJNdHhSSllxOFFFTE4zUnhIakFfUHh6OG5rVGdLTVY2Q2F2ZThDbmRXZ0hBY3ptdE9LRHd0ZEVlTWNNd21HUUdoaGlR?oc=5)
+
+---
+
+### [“몰아서 마신 술 괜찮다?”…간 딱딱해질 가능성 매일 한 잔보다 2.8배 높았다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaHJjTXZWc1dBLXk4TnRpNEM1aFk0V0Q4R0N0aHBtMDktUXFfLVJYZU93NVpYZTNZc1pDX0p3bDdqUm11SklfLUdyOXNiZ091VE5nYm94LULSAVdBVV95cUxPVXhZOVdFM01ZMHVncmRwWDlDcnhNOGp4aFlEN1dMbHRTTlE3Z2ZNMDBsTEpYMXFSYWZXNmhHb2FLeHNfMFViTW1XNWtoV0VUUWlUYkJtSVk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaHJjTXZWc1dBLXk4TnRpNEM1aFk0V0Q4R0N0aHBtMDktUXFfLVJYZU93NVpYZTNZc1pDX0p3bDdqUm11SklfLUdyOXNiZ091VE5nYm94LULSAVdBVV95cUxPVXhZOVdFM01ZMHVncmRwWDlDcnhNOGp4aFlEN1dMbHRTTlE3Z2ZNMDBsTEpYMXFSYWZXNmhHb2FLeHNfMFViTW1XNWtoV0VUUWlUYkJtSVk?oc=5)
+
+---
 
 ### [숙취해소제·사우나 믿다 간 망가진다…'최소 2~3일 금주' 필수](https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVHJuUVNsdFlGeEVNZEJFazJCMU5Ma09CN2F3OEhaVzEyS01CbVJXRE1idjZxamQ1NkNMcnQzSm0xLTRJSGpwREdMcFU2ZkRJLXJHM1paSURJSFdwVlk1NVZsZ3hSemdYMXNEd3dfcUtHYjB5SExIaw?oc=5)
 
@@ -381,16 +401,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
 
 출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1adkdiZVdkaGhGbFk3Mmx1M19PSE5CTHhodDNNaTNxblVlcUtoaENXZjNTU0xzamxCZUdxeGFuNmRTZEVjeFNNUGJ6b1FXRnNVR29QMFFjczFhTEhnVlJSem1ZejRiR1kwN190d19URdIBZkFVX3lxTE0zUkdZTWRxZV96UkxDRzJUZGJEN2tSTVpzUmUxbXhTdk9GR1d2eXJjSFpSYlZENm9IUDFKalo5OW1zeHF2QklqZWx1Yk9iemdkMDU4TDZrN3lSRVdZVzlPRHNfMEpVdw?oc=5)
-
----
-
-### [영국, HIV 전파 종식 목표 연도 2030 - 자문관은 유럽이 통제력을 잃을 위험이 있다고 경고](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdXWjMwWWxZbVF2WFJaeERjYUVpZks1cWF4MVk5SXNUS0Utd2VSaGpycU1VWWEyNS1naXd3ajB5N0lCUlVMWDJHOWhDLW11eExEQ0xLQUNDMU82bnNZRDBrVTV3YWpCcHRMQkdaVGxnYUdhMTJUUllCdEt1LXFPdkRhNWJTa1ZZd1g5ejcyeXFVXy1jYUwwSm5fMXQ4TUxFaVE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">HIV 감염</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [Mezha.net](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmdXWjMwWWxZbVF2WFJaeERjYUVpZks1cWF4MVk5SXNUS0Utd2VSaGpycU1VWWEyNS1naXd3ajB5N0lCUlVMWDJHOWhDLW11eExEQ0xLQUNDMU82bnNZRDBrVTV3YWpCcHRMQkdaVGxnYUdhMTJUUllCdEt1LXFPdkRhNWJTa1ZZd1g5ejcyeXFVXy1jYUwwSm5fMXQ4TUxFaVE?oc=5)
 
 ---
 

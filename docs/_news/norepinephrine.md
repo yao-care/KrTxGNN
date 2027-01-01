@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Norepinephrine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Norepinephrine 관련 뉴스
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [신년 건강한 출산 가이드…임신 중 뛰는 혈압, 임신 방법과 관계 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
+
+---
 
 ### [​당뇨병약 두 종류 함께 사용했더니… 심장 주변 지방 23% 줄어](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hbVMySFVkV2J5Qy1yeDlyZC1JY19yMUJWZi11VFMyTExSMjZRSWVvX0NkcTczUFNGdWU3Z1lOa2FqeHBYU05yRDdQeTc3RmtxZWVQZm1ZSC1XQVd4TlM4VXJIOGRXb2k4Q1RzczZRTmdDdG02Q0cySWx5Z1VtSlU?oc=5)
 
@@ -144,6 +154,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc0I1SzdVLU1Ec0taVGhsbFZhQk5EWmxBUnlZbF9BZzhVaFpSelp2Z3dERng2UVJaaTJuSS1yY3hXZkhxbXpPb3pjejM2YWc?oc=5)
+
+---
+
+### [[60초 보건정책] 고혈압·당뇨부터 감기까지…비면진료 이용법은?](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNTdGb01fNGVNYzN4RjNrVTFCNnlEV3BjMkh3cktrZlA1VzdEa1U4NE44eTJycE5rcnM4Z0IxeWZLVVJ2MUVmbWhmb3dJSG1EWFVfMEkxYWpDQlpu?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNTdGb01fNGVNYzN4RjNrVTFCNnlEV3BjMkh3cktrZlA1VzdEa1U4NE44eTJycE5rcnM4Z0IxeWZLVVJ2MUVmbWhmb3dJSG1EWFVfMEkxYWpDQlpu?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [경기연합신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1p3Zml3UkVPMXJyR1ZTOHVsM1UtTTdTX0NJREFuM0l6VEFrOGVld0FSMVNZY0k1VjZzdjhZbVVTa3ZnQ1lmaEI0cmNDX0t1TV9vNWo4aWtBcERTSmgxcDRENVNGZw?oc=5)
-
----
-
-### [심근경색 환자 14년 새 51% 늘었다… 고령화에, 재발도 2.2배](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ob1JBS0RIanoxWGZ0cE5jWllrTEIzZFBpQUk5QzNDYnVueldjcXY0YThURjg2eXVfSUlIMVhaOE5jSE5zUjViaXhNMHBSeng3X0VUOF9CVUZmVnl2RFRFbTAtdk1CVzIzSktQc3FuTFFKUllGb3ZFcXFmYnNWSzg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ob1JBS0RIanoxWGZ0cE5jWllrTEIzZFBpQUk5QzNDYnVueldjcXY0YThURjg2eXVfSUlIMVhaOE5jSE5zUjViaXhNMHBSeng3X0VUOF9CVUZmVnl2RFRFbTAtdk1CVzIzSktQc3FuTFFKUllGb3ZFcXFmYnNWSzg?oc=5)
-
----
-
-### [대한심근경색학회 출범…한국인 데이터로 진료지침 만든다](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHlKb3o0RDIxVmlpLWtoNWx4QXNyeUR5SUdUU3gyQTNPWDJsWlV4M2pfWVhzOTd3MFFOLVdQWUNLc2JRVnpaSVNjRm1KMzYzVE5HUVI3U25EOWh3Sk8xMnRFVXM3VFBNbHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOHlKb3o0RDIxVmlpLWtoNWx4QXNyeUR5SUdUU3gyQTNPWDJsWlV4M2pfWVhzOTd3MFFOLVdQWUNLc2JRVnpaSVNjRm1KMzYzVE5HUVI3U25EOWh3Sk8xMnRFVXM3VFBNbHc?oc=5)
 
 ---
 

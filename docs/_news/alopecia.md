@@ -3,9 +3,9 @@ layout: default
 title: "탈모 (alopecia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 48건, 관련 의약품 23개."
+description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 46건, 관련 의약품 23개."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # 탈모 (alopecia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="탈모 (alopecia) 관련 뉴스는 무엇인가요?">
-<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>48건</strong>이며, 관련 의약품은 23개입니다.
+<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 관련 의약품은 23개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 관련 뉴스 (48건)
+## 관련 뉴스 (46건)
 
 ### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
 
@@ -419,22 +419,6 @@ last_modified_at: 2026-12-27
 2026-12-02
 
 출처: [조선일보](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0daQ3Y3VEpnbFJtZ1U0V2hXRXJtc1JfRTVkeEg5eE1fNWEwczQ3OC1mUkxyRXRiLTVuMFVtUm85dmNPTmpsZDUxTkRLeEo4bUVOSlQ1RTR3Y1B4X0NtMVpMLUdUeEJrakc2NFhTb19XZENsdUtCNTVNS1c2Z2hqaTJkVQ?oc=5)
-
----
-
-### [전기빗으로 탈모 치료? 생쥐 실험선 거의 100% 효과](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
-
-2026-12-01
-
-출처: [한겨레](https://news.google.com/rss/articles/CBMickFVX3lxTE5BeGxxRzd5TDZiMFlqSWM0ZU5ZbmVxRHg3OWhfUkJuNUliWEZjZXhXQ0s1bVBMOVpQZzl2Z3pmSXFwYTZ0RVo1RU5ERWkzQVJKYzR2UnJGazF6ZU8xaUU2N0Y2M1U2VmxoTENmUjNqTUM2dw?oc=5)
-
----
-
-### [“다들 잘못 알고 있다”…의사가 말하는 탈모 예방하는 데 가장 중요한 습관](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
-
-2026-12-01
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lTWZEdy10MHpMNFhlQnZoTzRObUgtLTVSU3BtbmRHZTRkN1MtWkxIa2RKTlhnNS1ncVppeFRHWUgxZw?oc=5)
 
 ---
 

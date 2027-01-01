@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Abatacept 관련 건강 뉴스. 예측 적응증 7개."
 permalink: /news/abatacept/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Abatacept 관련 뉴스
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTFBEQ2dvXzdWTUtEUEdoSnd0Z0FOTFNMaDA0cXZreDEtNGp0Q0xoQU1rS2JUUDhBM1ppbGs3ODlaamZ5RGdnQklSVWtjMzRrTkxYZFJjc0cyZWlTMmE5VWdJV2pTWjZyZWNiYVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">관절염</span>
+
+<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
+
+출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTFBEQ2dvXzdWTUtEUEdoSnd0Z0FOTFNMaDA0cXZreDEtNGp0Q0xoQU1rS2JUUDhBM1ppbGs3ODlaamZ5RGdnQklSVWtjMzRrTkxYZFJjc0cyZWlTMmE5VWdJV2pTWjZyZWNiYVE?oc=5)
+
+---
 
 ### [연세사랑병원, 중증 퇴행성관절염 비수술 치료 ‘냉각 고주파 열치료술’ 시행](https://news.google.com/rss/articles/CBMia0FVX3lxTE52a1ZDSHcxdG04OEl3SmV3QmJPRGtwUC03S0FQZzgyQ0FDbjA0b2FjaElucHN0VDBmX2V5WnpEOFpTbUt5Y204a2ZDTVdaZzVvemJudFI5dHpNRHRjbmhhZTFybGFmbWtiaXRJ?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “척추관절염” → 예측 적응증 ‘inflammatory spondylopathy’ (L5)</span>
 
 출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBOZHNtVnZzRjd2aHRxRmJXYlVpcU1sTmYzdVQtWThCamczckJ3dnB1YjMyaTVaUGRUaTlxSkV6dTQyZk5pZDRIWTlDUkJDZFFvVWNvVTl4SzJVRlhGblh1R0tHa3prVDQxQS1ILW9femVNdw?oc=5)
-
----
-
-### [[칼람] O자로 휜 무릎, ‘퇴행성관절염’이 문제?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdEdvcHhSVnZhbnlDU2JVSmE3TDZtNFNDVW82Y0FnTzZXSXU2Y3p2MmlfWmw5MHJwRUxlWEtaM1dHRmowQXB2WHdRQXZCM2dOM3F0a0psc3BsazVweGRBSGprU0FXQVIwc1BOVmxn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">퇴행성관절염</span>
-
-<span class="news-basis">연결 근거: “퇴행성관절염” → 기존 적응증</span>
-
-출처: [메드월드뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdEdvcHhSVnZhbnlDU2JVSmE3TDZtNFNDVW82Y0FnTzZXSXU2Y3p2MmlfWmw5MHJwRUxlWEtaM1dHRmowQXB2WHdRQXZCM2dOM3F0a0psc3BsazVweGRBSGprU0FXQVIwc1BOVmxn?oc=5)
 
 ---
 

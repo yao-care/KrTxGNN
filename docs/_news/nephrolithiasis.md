@@ -3,9 +3,9 @@ layout: default
 title: "신장결석 (nephrolithiasis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신장결석 (nephrolithiasis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 1개."
+description: "신장결석 (nephrolithiasis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 1개."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-01
 ---
 
 # 신장결석 (nephrolithiasis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="신장결석 (nephrolithiasis) 관련 뉴스는 무엇인가요?">
-<strong>신장결석 (nephrolithiasis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 1개입니다.
+<strong>신장결석 (nephrolithiasis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (3건)
 
 ### [하루 물 3리터 못 채워도…두어 잔만 더 마시면 신장결석 재발 24% 줄어](https://news.google.com/rss/articles/CBMib0FVX3lxTE5BMDVKbEdHbUFFVFo2Z2F1dXdlXzRoeHFGMnZUeXI3NnFOSmNQWTVZaVNCYjBPR0kyWFpJM1dySmgtcFFUcTJfMjdTc2lhSWpTNzRMQk9GSFBfUkRTem1SV3pEbmZ4bktSM2VXV1d6SdIBc0FVX3lxTE13amlDM1FMYmpzbkxBdlNONGxyc3B6cjNqN1FJQTFCbXNTM3dPOF96cW5PR2lndDhSRDZYQmJfcWFMVkdMVG9CODhiS2xGME9aRGxnQ3JRMmRIcG42OC1IYW9rbng0YzZockx3bGc4VURraEk?oc=5)
 
@@ -53,14 +53,6 @@ last_modified_at: 2026-12-19
 2026-12-12
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZk5FbTdxMm5GMEZNaGY1QWZzc2IxcmFLUDVWZDM2OThUVTJVYTF1Q2JscTdWMFdGdTU1YXNPYmFNRjM2UVR5bVdHaDRFX1pQSkVLX3JlSkJpOE9UaEN3dVVsa2ZPSGVjc3ZKbQ?oc=5)
-
----
-
-### [[굿클리닉] 2cm 신장결석도 AI로봇이 제거…환자 안전성·회복 속도 높인다](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHI2dmszczJvdGpoM1NlazhuV2lqR3JzYmcxTFc3VEVnSkQ5ZFRVbV9JNmE3ekxqd1VyRkhPVXE0YUV4NDNza2tjZlljQ1NtZl9mSUtDMXdxQ0M2OTNxU2Z2VnVNVUFHM0p2SDNWY2ttU0daNzlwRHpXMkZaMTVGYw?oc=5)
-
-2026-12-01
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHI2dmszczJvdGpoM1NlazhuV2lqR3JzYmcxTFc3VEVnSkQ5ZFRVbV9JNmE3ekxqd1VyRkhPVXE0YUV4NDNza2tjZlljQ1NtZl9mSUtDMXdxQ0M2OTNxU2Z2VnVNVUFHM0p2SDNWY2ttU0daNzlwRHpXMkZaMTVGYw?oc=5)
 
 ---
 

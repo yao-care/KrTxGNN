@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluoxetine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Fluoxetine 관련 뉴스
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+---
+
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdGs4VXMzNW5ncG9qblRGTHJlQjYzX0E5Z3gzQS1BZW1TYkJqV0dTUk5VaGN1OHJaQ19meHZ5WEpjTUJxay1FLTVSS1BsMzJrZDV4bWppNVZpUQ?oc=5)
-
----
-
-### [죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZnE5RWRkR2lHREFUaVNJVk8tYmxPNXZsNUVEbTJOWVdNaFNyMUVKSnVVTXRiWENwTHZ0MURlbEYzYmR0M2NUTU84Y2djZTBlNURwQW9SR0JGZWprN09tdkVpNUR6OHlMbU5n?oc=5)
-
-2026-12-18 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZnE5RWRkR2lHREFUaVNJVk8tYmxPNXZsNUVEbTJOWVdNaFNyMUVKSnVVTXRiWENwTHZ0MURlbEYzYmR0M2NUTU84Y2djZTBlNURwQW9SR0JGZWprN09tdkVpNUR6OHlMbU5n?oc=5)
 
 ---
 

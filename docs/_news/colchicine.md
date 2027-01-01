@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Colchicine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/colchicine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Colchicine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Colchicine 관련 뉴스는 무엇인가요?">
-<strong>Colchicine</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Colchicine</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/colchicine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (11건)
 
 ### [LG화학 통풍 신약, 中 3상 모집 완료](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5)
 
@@ -143,16 +143,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
 
 출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Uy1IOWlpZkFLcWlaNk9DdUtrZllSU2hVV2lSTm44VGdwdTVUNEs2bTBqWWtKc2hHRngzZnJpbnkzWEs5YkliamVJWDlSUDVvejRZNERlQjVWaDg0S1hIbmh3eW1ndw?oc=5)
-
----
-
-### [20년 공들인 통풍·안질환 선회 아토피…JW중외제약의 신약 집념](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
-
-2026-12-02 <span class="news-indication-tag">통풍</span> <span class="news-indication-tag">안질환</span>
-
-<span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
-
-출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
 
 ---
 

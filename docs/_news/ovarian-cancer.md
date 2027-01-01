@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 7개."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 난소암 (ovarian cancer) 관련 뉴스
@@ -36,6 +36,14 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (16건)
+
+### [암 환자 가족 검사했더니…절반서 ‘암 위험 유전자’ 발견](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Bekc2d0hXTDhQVmVFZjJYakRVaVd6cmFDZDdTNlBqUWczSHlRZTQ4MkU3bFVyZTBnZ2tDU1A2VmJWb0VCd2RmZDkxQTVzZG5rZm14NXl4ME9samR1ZllvaUxnaFBDRDRyYjJiVFI2Zw?oc=5)
+
+2027-01-01
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Bekc2d0hXTDhQVmVFZjJYakRVaVd6cmFDZDdTNlBqUWczSHlRZTQ4MkU3bFVyZTBnZ2tDU1A2VmJWb0VCd2RmZDkxQTVzZG5rZm14NXl4ME9samR1ZllvaUxnaFBDRDRyYjJiVFI2Zw?oc=5)
+
+---
 
 ### [BRCA1·BRCA2 검사만으론 부족…“유전성 암 유전자 검사 확대해야”](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvYWF3RnNkejA0eTM2MnVjeW50a2JvUlk0Sml3OXFremhzaGdlUm5RMGlkOG9SRmRUc1pwQjZ1VG1zd2VvVXdGbWprZzhvOFRMQmYzUXNtQl9tQW0yZncxQXlhTmFIallTMk1OMFJn?oc=5)
 
@@ -154,14 +162,6 @@ last_modified_at: 2026-12-31
 2026-12-04
 
 출처: [뉴스1](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSTURJNFJSVzJsTDJKaDNITjMySUFjRDVPSFpiQVdpUWo4QmhDUTd3aU0xTXdIbnZYYmJJWlpKQnhyWl8xNUNYRWhDZEZ5WjRzcEg1RDhfa2xnd2llc0ItQg?oc=5)
-
----
-
-### [싱가포르 국립대, AI로 암 DNA 복구 결함 예측 정확도 2배↑](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fTzdFQ001YUQ2V2I0MWd6QndKRGNiWXJ1Zm1VNGtxT0tNZmFTMTU4MVZkTFFVTUpLcEpDbnA5N1ZDY2NJRkg2dHZ0bmV1WEpjaDlYdW93?oc=5)
-
-2026-12-02
-
-출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fTzdFQ001YUQ2V2I0MWd6QndKRGNiWXJ1Zm1VNGtxT0tNZmFTMTU4MVZkTFFVTUpLcEpDbnA5N1ZDY2NJRkg2dHZ0bmV1WEpjaDlYdW93?oc=5)
 
 ---
 

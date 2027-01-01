@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ramipril 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ramipril 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [신년 건강한 출산 가이드…임신 중 뛰는 혈압, 임신 방법과 관계 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">혈압</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
+
+---
 
 ### [​당뇨병약 두 종류 함께 사용했더니… 심장 주변 지방 23% 줄어](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hbVMySFVkV2J5Qy1yeDlyZC1JY19yMUJWZi11VFMyTExSMjZRSWVvX0NkcTczUFNGdWU3Z1lOa2FqeHBYU05yRDdQeTc3RmtxZWVQZm1ZSC1XQVd4TlM4VXJIOGRXb2k4Q1RzczZRTmdDdG02Q0cySWx5Z1VtSlU?oc=5)
 
@@ -179,6 +189,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
 
 출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PRmNOc0FSTGZHTWVNRmgtS01aYzFJT3pvVE1XM3dFclIwUzA3NGtidnVmOVVMdURoendid09zcmxHMmNETEtXWEc0azVrVTNIcHpSTjJWNkJ1TmhGUGMydV9TdlhMQQ?oc=5)
+
+---
+
+### [[60초 보건정책] 고혈압·당뇨부터 감기까지…비면진료 이용법은?](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNTdGb01fNGVNYzN4RjNrVTFCNnlEV3BjMkh3cktrZlA1VzdEa1U4NE44eTJycE5rcnM4Z0IxeWZLVVJ2MUVmbWhmb3dJSG1EWFVfMEkxYWpDQlpu?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNTdGb01fNGVNYzN4RjNrVTFCNnlEV3BjMkh3cktrZlA1VzdEa1U4NE44eTJycE5rcnM4Z0IxeWZLVVJ2MUVmbWhmb3dJSG1EWFVfMEkxYWpDQlpu?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVW12MmhnSjZaaFdjb0ItNG9wQmF1NXpvVEV1SVY4UGJsd2p1c2Y1Ym9SYkFhOUVwbHFIN3VWSXI2SFV2clBtS19mQm9PRGJsNTZab0RLbFpLa1VWUFZRSmVaNWFBT3dQaDNBRw?oc=5)
-
----
-
-### ["괜한 걱정인 줄 알면서도"…멈출 수 없는 불안, 왜? [김효경의 데일리 헬스]](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHlVeWtLNy1hRHVJeWxWNnlzaUlxUTZ6TS1jcG5xVVVEb1BpSWpUNk1yZUhKX3ZIanJxRU5kVEkwMElSbG9UWUJ2ZU05RUhPNFNoQzJQaTQ0a3gzSE1pUTRtVk01bWRWdGVSY0lFLVhpNVhzRDMyTDdlT2xyeExZTWF6YzYwVzdzRm51bFBxTjN0ZGRVclR0cTFBYWRHRUxmV3RXMTZtQ1lTYlZBYnJ4SF9qTHE5aFJZdm5JUEJiVmZrb2VTNkNFNXp6WlJSQ0s4Z1E3R3ViTG5Dc0U5b3psdkdKZmJ2a2VkeTlhT19fRzFnbkdVLWRZNGdKdnpZOFRPbk1hZnByR1NELVN6a0c1TnhJOFpTYmQw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [데일리안](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHlVeWtLNy1hRHVJeWxWNnlzaUlxUTZ6TS1jcG5xVVVEb1BpSWpUNk1yZUhKX3ZIanJxRU5kVEkwMElSbG9UWUJ2ZU05RUhPNFNoQzJQaTQ0a3gzSE1pUTRtVk01bWRWdGVSY0lFLVhpNVhzRDMyTDdlT2xyeExZTWF6YzYwVzdzRm51bFBxTjN0ZGRVclR0cTFBYWRHRUxmV3RXMTZtQ1lTYlZBYnJ4SF9qTHE5aFJZdm5JUEJiVmZrb2VTNkNFNXp6WlJSQ0s4Z1E3R3ViTG5Dc0U5b3psdkdKZmJ2a2VkeTlhT19fRzFnbkdVLWRZNGdKdnpZOFRPbk1hZnByR1NELVN6a0c1TnhJOFpTYmQw?oc=5)
-
----
-
-### ["괜한 걱정인 줄 알면서도"…멈출 수 없는 불안, 왜? [김효경의 데일리 헬스]](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tVF85UC03LXZhbTc4SEhWMFJzYTh1QzhvZnZXOE52YTVlMm80dy15VkxDS3VidFhSeFo2S0hBRVNGaWc4YU9nUVdDdEVURmhDS1I5aA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [데일리안](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tVF85UC03LXZhbTc4SEhWMFJzYTh1QzhvZnZXOE52YTVlMm80dy15VkxDS3VidFhSeFo2S0hBRVNGaWc4YU9nUVdDdEVURmhDS1I5aA?oc=5)
 
 ---
 

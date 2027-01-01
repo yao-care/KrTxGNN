@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Proxyphylline 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/proxyphylline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Proxyphylline 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“몰아서 마신 술 괜찮다?”…간 딱딱해질 가능성 매일 한 잔보다 2.8배 높았다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaHJjTXZWc1dBLXk4TnRpNEM1aFk0V0Q4R0N0aHBtMDktUXFfLVJYZU93NVpYZTNZc1pDX0p3bDdqUm11SklfLUdyOXNiZ091VE5nYm94LULSAVdBVV95cUxPVXhZOVdFM01ZMHVncmRwWDlDcnhNOGp4aFlEN1dMbHRTTlE3Z2ZNMDBsTEpYMXFSYWZXNmhHb2FLeHNfMFViTW1XNWtoV0VUUWlUYkJtSVk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaHJjTXZWc1dBLXk4TnRpNEM1aFk0V0Q4R0N0aHBtMDktUXFfLVJYZU93NVpYZTNZc1pDX0p3bDdqUm11SklfLUdyOXNiZ091VE5nYm94LULSAVdBVV95cUxPVXhZOVdFM01ZMHVncmRwWDlDcnhNOGp4aFlEN1dMbHRTTlE3Z2ZNMDBsTEpYMXFSYWZXNmhHb2FLeHNfMFViTW1XNWtoV0VUUWlUYkJtSVk?oc=5)
+
+---
 
 ### [숙취해소제·사우나 믿다 간 망가진다…'최소 2~3일 금주' 필수](https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVHJuUVNsdFlGeEVNZEJFazJCMU5Ma09CN2F3OEhaVzEyS01CbVJXRE1idjZxamQ1NkNMcnQzSm0xLTRJSGpwREdMcFU2ZkRJLXJHM1paSURJSFdwVlk1NVZsZ3hSemdYMXNEd3dfcUtHYjB5SExIaw?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
 
 출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5ESFVzbXJEQ3ZvdEpYZWJyQ0sxTnJMV0M5LThGcmFkNWtUMXIwWm5Ga1kwNl9QdHhfQnRqNGs4NUN2ZDc0djNfdWtleFlIeEZRSzlfN1BiOFhUbUpVV2M3LXNuZ0poVXYwY2h4NF9SdGZVUQ?oc=5)
-
----
-
-### [한미약품 ‘로수젯’, 심혈관질환 고위험군 맞춤형 LDL-C 치료 옵션 주목](https://news.google.com/rss/articles/CBMibEFVX3lxTE55R0ZjNU9vS3dIR1k1MTZDZWNSRzh6aDZOOEdhbnlQXzBVOHRIcHJoQ1J5U0dwVXhwSjBDQnlJcUNBTU9SYUsyWFJzTXJWUUstOFREblpWVnFvdVFBelgyNnZzdDVhemdUNFJCaQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “심혈관질환” → 예측 적응증 ‘심장 질환 (heart disease)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE55R0ZjNU9vS3dIR1k1MTZDZWNSRzh6aDZOOEdhbnlQXzBVOHRIcHJoQ1J5U0dwVXhwSjBDQnlJcUNBTU9SYUsyWFJzTXJWUUstOFREblpWVnFvdVFBelgyNnZzdDVhemdUNFJCaQ?oc=5)
 
 ---
 

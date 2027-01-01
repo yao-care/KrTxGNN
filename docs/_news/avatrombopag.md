@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Avatrombopag 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Avatrombopag 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [“몰아서 마신 술 괜찮다?”…간 딱딱해질 가능성 매일 한 잔보다 2.8배 높았다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaHJjTXZWc1dBLXk4TnRpNEM1aFk0V0Q4R0N0aHBtMDktUXFfLVJYZU93NVpYZTNZc1pDX0p3bDdqUm11SklfLUdyOXNiZ091VE5nYm94LULSAVdBVV95cUxPVXhZOVdFM01ZMHVncmRwWDlDcnhNOGp4aFlEN1dMbHRTTlE3Z2ZNMDBsTEpYMXFSYWZXNmhHb2FLeHNfMFViTW1XNWtoV0VUUWlUYkJtSVk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “간질환” → 기존 적응증</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaHJjTXZWc1dBLXk4TnRpNEM1aFk0V0Q4R0N0aHBtMDktUXFfLVJYZU93NVpYZTNZc1pDX0p3bDdqUm11SklfLUdyOXNiZ091VE5nYm94LULSAVdBVV95cUxPVXhZOVdFM01ZMHVncmRwWDlDcnhNOGp4aFlEN1dMbHRTTlE3Z2ZNMDBsTEpYMXFSYWZXNmhHb2FLeHNfMFViTW1XNWtoV0VUUWlUYkJtSVk?oc=5)
+
+---
 
 ### [숙취해소제·사우나 믿다 간 망가진다…'최소 2~3일 금주' 필수](https://news.google.com/rss/articles/CBMieEFVX3lxTE9BVHJuUVNsdFlGeEVNZEJFazJCMU5Ma09CN2F3OEhaVzEyS01CbVJXRE1idjZxamQ1NkNMcnQzSm0xLTRJSGpwREdMcFU2ZkRJLXJHM1paSURJSFdwVlk1NVZsZ3hSemdYMXNEd3dfcUtHYjB5SExIaw?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
 
 출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSzhFNi1OUEZ3QWxXRzJydzN4R3BIc09LQXJGSGhPOUt6MlJONVY0NnF0ajRxZ3pzMmF0V0VxTFBidU1FTHYxQnJ4UTRGOWRvU0M1RHl5MGxNX0Y1TFdja083SVQ5Mmx2N2pGQndoNXIwM05zbWfSAXZBVV95cUxOZEs4RTYtTlBGd0FsV0cycnczeEdwSHNPS0FyRkhoTzlLejJSTjVWNDZxdGo0cWd6czJhdFdFcUxQYnVNRUx2MUJyeFE0Rjlkb1NDNUR5eTBsTV9GNUxXY2tPN0lUOTJsdjdqRkJ3aDVyMDNOc21n?oc=5)
-
----
-
-### [명인제약, ‘라모스탈’ 저용량 추가 … 뇌전증 시장 ‘촘촘 그물망’](https://news.google.com/rss/articles/CBMic0FVX3lxTE1yOE5hOENHRHN1anBZelhTS3dqM1B1dUdBUl9GaVJucXZRZlF6SzlOd0pBdlFlZ1dpMTA0V3cybzV3R3pDeGNBOFdRMVMtLVJhSTBsWWIxUEdlVEdwbXY1RkdZdEc3Z3U5bnQ0YnNSeWxZU03SAXZBVV95cUxOZEs4RTYtTlBGd0FsV0cycnczeEdwSHNPS0FyRkhoTzlLejJSTjVWNDZxdGo0cWd6czJhdFdFcUxQYnVNRUx2MUJyeFE0Rjlkb1NDNUR5eTBsTV9GNUxXY2tPN0lUOTJsdjdqRkJ3aDVyMDNOc21n?oc=5)
-
-2026-12-08 <span class="news-indication-tag">뇌전증</span>
-
-<span class="news-basis">연결 근거: “뇌전증” → 기존 적응증</span>
-
-출처: [메디소비자뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE1yOE5hOENHRHN1anBZelhTS3dqM1B1dUdBUl9GaVJucXZRZlF6SzlOd0pBdlFlZ1dpMTA0V3cybzV3R3pDeGNBOFdRMVMtLVJhSTBsWWIxUEdlVEdwbXY1RkdZdEc3Z3U5bnQ0YnNSeWxZU03SAXZBVV95cUxOZEs4RTYtTlBGd0FsV0cycnczeEdwSHNPS0FyRkhoTzlLejJSTjVWNDZxdGo0cWd6czJhdFdFcUxQYnVNRUx2MUJyeFE0Rjlkb1NDNUR5eTBsTV9GNUxXY2tPN0lUOTJsdjdqRkJ3aDVyMDNOc21n?oc=5)
 
 ---
 

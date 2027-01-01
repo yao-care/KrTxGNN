@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bromfenac 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Bromfenac 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (15건)
+
+### [만성질환 진료비 97조 원 시대…한국인의 질병과 의료비 부담은 어떻게 달라졌나](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">안질환</span>
+
+<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L1)</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
+
+---
 
 ### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
 
@@ -181,16 +191,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “검버섯” → 예측 적응증 ‘지루각화증 (seborrheic keratosis)’ (L5)</span>
 
 출처: [브런치](https://news.google.com/rss/articles/CBMiTEFVX3lxTE11RGEyVDVMQmt2dGhpZFVMSkF1ME5HcUoxblpLVDhMMGpZeGR3NmpDR2RKTWdMTnd4eTBnRXRNYTNSd1M1OHd1eDlFd0Y?oc=5)
-
----
-
-### [20년 공들인 통풍·안질환 선회 아토피…JW중외제약의 신약 집념](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
-
-2026-12-02 <span class="news-indication-tag">통풍</span> <span class="news-indication-tag">안질환</span>
-
-<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L1)</span>
-
-출처: [한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE9EdldORE9oV1JPWHZfdi1EMTRIcWh1RXVTcDg1eWFKUnRhTVNkMHJaRUZ2MGlzS3ZvZjBhQVFXMGwwTGVfdktxVUhhalB6dHdwQmlCT2pzNGdNUVFpZWRBSFRYMzhVU3lEY1pVeWttVVpDQ3R5MHhFY0RYN3k?oc=5)
 
 ---
 

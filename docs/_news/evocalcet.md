@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Evocalcet 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/evocalcet/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Evocalcet 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Evocalcet 관련 뉴스는 무엇인가요?">
-<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (27건)
+
+### [29세 남성이 신부전으로 사망했는데, 이는 흔히 "맛있는" 습관으로 여겨지는 질병이다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjA3TmV5eHJqTUFWYkdyX1QzWUsxdzVlbFE4T2RrclpkS1ZEa3RYenlVWTBnOGdoVFVLLVFTUmR3aWwzSTk5aC1QbGItNVRQZ2QwLXdWM1BoSjB5OTk2MHhLanE2N19uX0VOYzJ0Rkh2dmR3SDVrYnlTZjhIc2dIYkNnZGY5eFRETF9STng1YUlrYWtYdjhwbGwwV0ZQMkVCWGV5d3U1V1A?oc=5)
+
+2026-12-31 <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjA3TmV5eHJqTUFWYkdyX1QzWUsxdzVlbFE4T2RrclpkS1ZEa3RYenlVWTBnOGdoVFVLLVFTUmR3aWwzSTk5aC1QbGItNVRQZ2QwLXdWM1BoSjB5OTk2MHhLanE2N19uX0VOYzJ0Rkh2dmR3SDVrYnlTZjhIc2dIYkNnZGY5eFRETF9STng1YUlrYWtYdjhwbGwwV0ZQMkVCWGV5d3U1V1A?oc=5)
+
+---
+
+### [경제적으로 어려운 신부전 환자 4명에게 3억 2천7백만 VND 이상의 지원금을 제공했습니다.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0xIemtfd19JWUtKbGJyUnp3RmVuWXlhcnRyVkprLURPa1RKMjdidkVkR0hTTng5ak51OVpLWENVVUtyWl9jTzlkVnFGaHIwSHFsZVZkN0xMRDFPUkhqdTdmZWZfaVpsekFoRktNWmY3VVVNa1BwTDVIMTFjRElsdER4dkJfcENZUW5vWGV3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">신부전</span>
+
+<span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0xIemtfd19JWUtKbGJyUnp3RmVuWXlhcnRyVkprLURPa1RKMjdidkVkR0hTTng5ak51OVpLWENVVUtyWl9jTzlkVnFGaHIwSHFsZVZkN0xMRDFPUkhqdTdmZWZfaVpsekFoRktNWmY3VVVNa1BwTDVIMTFjRElsdER4dkJfcENZUW5vWGV3?oc=5)
+
+---
 
 ### [췌장염으로 30kg 급감…개그맨 송필근, ‘미스터트롯4’ 무대 선다](https://news.google.com/rss/articles/CBMia0FVX3lxTE4zczd4dTdqMThNTi1EWjFZOTZwbGZkdTFhcFNuVmptRUk4eFZyS2pjMTZWOUZTVnNueUtFVFFMSHZpWWY2MVJyaGlGN1BjSG5ITjJhZHN6d1FvNmk2U2dzZXZyOG5jRmJNT0pB?oc=5)
 
@@ -114,11 +134,21 @@ last_modified_at: 2026-12-30
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
 
-2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span> <span class="news-indication-tag">위마비</span>
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span> <span class="news-indication-tag">신부전</span>
 
 <span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
 
 출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
+
+---
+
+### [췌장암 절반이 전이 후 발견…BRCA·유전성 췌장염 단서 주목](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RSkYyR2V2QmE3TFU2T2NlbzV1a3c2VlZfSDBlR1N1NFNBbTYzM0JxQWljM09Ja3RXbUN5RkJRSGgwQlhHbkJBM3lIMjk4M0JGdy01SnFrLU9Xc3pSWDc4WUp2ZG9iNmlMQzZQWGRaa1JkOTTSAXNBVV95cUxOUUpGMkdldkJhN0xVNk9jZW81dWt3NlZWX0gwZUdTdTRTQW02MzNCcUFpYzNPSWt0V21DeUZCUUhoMEJYR25CQTN5SDI5ODNCRnctNUpxay1PV3N6Ulg3OFlKdmRvYjZpTEM2UFhkWmtSZDk0?oc=5)
+
+2026-12-25 <span class="news-indication-tag">암</span> <span class="news-indication-tag">췌장염</span>
+
+<span class="news-basis">연결 근거: “췌장염” → 예측 적응증 ‘췌장염 (pancreatitis)’ (L5)</span>
+
+출처: [남동뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RSkYyR2V2QmE3TFU2T2NlbzV1a3c2VlZfSDBlR1N1NFNBbTYzM0JxQWljM09Ja3RXbUN5RkJRSGgwQlhHbkJBM3lIMjk4M0JGdy01SnFrLU9Xc3pSWDc4WUp2ZG9iNmlMQzZQWGRaa1JkOTTSAXNBVV95cUxOUUpGMkdldkJhN0xVNk9jZW81dWt3NlZWX0gwZUdTdTRTQW02MzNCcUFpYzNPSWt0V21DeUZCUUhoMEJYR25CQTN5SDI5ODNCRnctNUpxay1PV3N6Ulg3OFlKdmRvYjZpTEM2UFhkWmtSZDk0?oc=5)
 
 ---
 
@@ -279,16 +309,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “신장질환” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE0waDU2cEhYTlFRS1hjb0VkNURqVUxrbFBMYk1RSDBRN20ycWZUT1lJMzNVUXFiaHFFMW80VGVlUTF6M0xvaFlYLVhOTFpUOXFhenFBakpWV2E0bVVIamY4aEY4WVhJbEZpemtvcA?oc=5)
-
----
-
-### [큐라클, 안과·신장질환 신약 개발 진전…사업화 기대감](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dEx3NDc2YzR2ckE1R1dvaFp4WXNlcUlWM3FpTDhoSUlCOXhra1RJWm5nU0pHOFVEdHI1alQ2Nmd3MXdxN2lIV0xZWGI3STItdzNsOVItVUtpTDlhMGx1SA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">신장질환</span>
-
-<span class="news-basis">연결 근거: “신장질환” → 기존 적응증</span>
-
-출처: [뉴스1](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dEx3NDc2YzR2ckE1R1dvaFp4WXNlcUlWM3FpTDhoSUlCOXhra1RJWm5nU0pHOFVEdHI1alQ2Nmd3MXdxN2lIV0xZWGI3STItdzNsOVItVUtpTDlhMGx1SA?oc=5)
 
 ---
 

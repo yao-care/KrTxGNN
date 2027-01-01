@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ebastine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ebastine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Ebastine 관련 뉴스는 무엇인가요?">
-<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Ebastine</strong> 관련 뉴스는 현재 <strong>42건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (41건)
+## 관련 뉴스 (42건)
+
+### [“접촉피부염인 줄 알았는데”… 온몸에 붉은 반점 생긴 여성, 희귀질환 진단](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XeHFyNUg4YUpxR0F4MkxiWUsyc081cVcxMExoWjM0LUJKMDNxOWJPQkpRQjk2WkpTZ194Z18telE3c0pRS29HSzV4TVpSVmJ2QmVCTFVjbmhkcWloQWNtMjJuWHVqbUZtY0R0aXhneWJ1ckVkNXBGeHZPdG5IczQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XeHFyNUg4YUpxR0F4MkxiWUsyc081cVcxMExoWjM0LUJKMDNxOWJPQkpRQjk2WkpTZ194Z18telE3c0pRS29HSzV4TVpSVmJ2QmVCTFVjbmhkcWloQWNtMjJuWHVqbUZtY0R0aXhneWJ1ckVkNXBGeHZPdG5IczQ?oc=5)
+
+---
 
 ### [혈관내 초음파(IVUS) 기법을 숙달하여 복잡한 관상동맥 질환 사례에 성공적으로 개입했습니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxONGhzOFBmMV9BNFpYdnJKX1MtdVhHbVBlZFNjak5PSjhsNFp2TnhMUHdzOF82UUNTdlYza3U3X05ZbXZVVk0tSDVEcXc2QWUwdEdSb0pvT1ZJN1Z6by1ra2JOY2t5ajRSMXZ1ZS15UHdMS1JfRklnR1otLVZ6UHJQZjEyUlhzTkJaeGpSSzkzSW45NG5MWG40aVlORQ?oc=5)
 

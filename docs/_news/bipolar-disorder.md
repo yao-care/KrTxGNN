@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "양극성장애 (bipolar disorder) 관련 뉴스"
+title: "양극성 장애 (bipolar disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "양극성장애 (bipolar disorder) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 5개."
+description: "양극성 장애 (bipolar disorder) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 5개."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
-# 양극성장애 (bipolar disorder) 관련 뉴스
+# 양극성 장애 (bipolar disorder) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="양극성장애 (bipolar disorder) 관련 뉴스는 무엇인가요?">
-<strong>양극성장애 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 5개입니다.
+<p class="key-answer" data-question="양극성 장애 (bipolar disorder) 관련 뉴스는 무엇인가요?">
+<strong>양극성 장애 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘양극성장애’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘양극성 장애’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -41,6 +41,14 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 관련 뉴스 (7건)
+
+### [김영찬 교수 “루라시돈, 양극성 장애 치료-체중 증가 우려 덜어냈다”](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUtWX2cxM3M0RFg2Yi11eWxlaUV0RnZjUnNPWnNjeDJkRmQydkpGZ0l2cnMydkJHenI2dHFmRlJYLTRaOEVrOTg4dF9PX2c1ZFRHbzBZSWdHRVBDYmdhSVJIVW14QUFRbDU1RTNnV0xZRHBHeURWemhhcVBvLXotZDlQVXFUeHFKR0hRY1pPbmpHWmJ6VUI5S1dXY1dNX00?oc=5)
+
+2026-12-30
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUtWX2cxM3M0RFg2Yi11eWxlaUV0RnZjUnNPWnNjeDJkRmQydkpGZ0l2cnMydkJHenI2dHFmRlJYLTRaOEVrOTg4dF9PX2c1ZFRHbzBZSWdHRVBDYmdhSVJIVW14QUFRbDU1RTNnV0xZRHBHeURWemhhcVBvLXotZDlQVXFUeHFKR0hRY1pPbmpHWmJ6VUI5S1dXY1dNX00?oc=5)
+
+---
 
 ### [양극성장애 임상심리사k의 일기](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hazh4bXdCcWZGY3pteXZ0QzY5TGhIU2Z4VTNWMGhyX3VrRFgtSGhUOE54U2laNnJ6a1ZYZWtSQk5KUlcwRnBfd01TUHUtTDhOd1E1Wg?oc=5)
 
@@ -87,14 +95,6 @@ last_modified_at: 2026-12-29
 2026-12-03
 
 출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTUxVbEp2NnBNU2hxVEc0dUdLbmtCZkRKX3NaQmR1V2F3X20yMlVhMFJLQV95cF9GWUhSMVpfLUxQeGJxU0xYcDVuNXZTenNTTWdoRQ?oc=5)
-
----
-
-### [크레아틴 대사 이상, 양극성장애 조증 유발에 관여할 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE1LQUhNZGtLeTc4V2RJNnBFVXJlRGFFbW1WUGhZZ1lNckowLVhLNmpidlpJaFQ2bFZ4bGNyZElTNHdZWnphRWtCUGwxb21CMllUV3hqNDFIZTVKd016bnN1d01NZjJjakc0V1FrLQ?oc=5)
-
-2026-12-01
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1LQUhNZGtLeTc4V2RJNnBFVXJlRGFFbW1WUGhZZ1lNckowLVhLNmpidlpJaFQ2bFZ4bGNyZElTNHdZWnphRWtCUGwxb21CMllUV3hqNDFIZTVKd016bnN1d01NZjJjakc0V1FrLQ?oc=5)
 
 ---
 

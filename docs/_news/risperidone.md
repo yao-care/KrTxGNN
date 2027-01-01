@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risperidone 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Risperidone 관련 뉴스
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연결고리 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNlBhMFNBOVB4VE9tdGlIcHVpX3RUOEM2YWxuYnpwcVhZbUxwZ2JNV1ZGY1hiUmxZdVVVeEYxWDNVOXloY01udThvc25XaHdkWnhEcVR0Yy1GNlcyN1prbklodw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNlBhMFNBOVB4VE9tdGlIcHVpX3RUOEM2YWxuYnpwcVhZbUxwZ2JNV1ZGY1hiUmxZdVVVeEYxWDNVOXloY01udThvc25XaHdkWnhEcVR0Yy1GNlcyN1prbklodw?oc=5)
+
+---
 
 ### [박언휘 원장 “치매 예방은 일상 속 작은 생활습관 실천부터”](https://news.google.com/rss/articles/CBMib0FVX3lxTE03c1E2eWZIY2VRRkJRTkM1RjcxYU0xTnEzOTgxeTJhQWZTX1ppZndoN25KYWVlRGF5VXREUXRqMGZNSDg4b1llbVd2X2VXemNaNTdkQWVoQ0xkeThLZU5yQjlOUEhFVmhvQ2c3NGFkRQ?oc=5)
 
@@ -78,6 +88,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [청년 여성 10명 중 3명 우울 증상… 조기정신증 추가 진단 비율도 남성의 2배](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wZFh5ZktZcGJpN3pNMXA4OUJUVW5kNm5BYlpVSE5MSkp1T3UwYUpWR3ROZlgwT2pvcGRMa2M3bktlU3FFWVhRV0lldVFodw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [www.dt.co.kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wZFh5ZktZcGJpN3pNMXA4OUJUVW5kNm5BYlpVSE5MSkp1T3UwYUpWR3ROZlgwT2pvcGRMa2M3bktlU3FFWVhRV0lldVFodw?oc=5)
+
+---
+
 ### [치매 유발 물질 배출을 도왔다고 보고된, 차 소음 속에도 있는 소리는 무엇일까요?](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZWlBuaVBrWlhhT254MjBYMTZJWnFxLV9CempUUmtiWFdZXy0yMDNpWmgwTGZ1WXllT1RhY25CSnZRZUk4QUpGQUE3ZUNCTFdkUTlrMmRDQ1ZYM1l4OHZoWGtBdUtQZTZDMFZwYnBR?oc=5)
 
 2026-12-31 <span class="news-indication-tag">치매</span>
@@ -108,6 +128,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
+
+---
+
 ### [국가 치매 등록부, 치료제 개발의 길 열 수 있을까 - 캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrVmo0dl9FclVqVjY4VGJvYmRxU2ZtaDBYQVAyV2U5UEdlVWc3MEhsZnFyMjlTV2dRTmxKRmc2eW1pYlBqZXNILXpKbWp3d3V6ay1sRlByUXZITjZhTktMblByYnIwbjhGeWt3VGJ3?oc=5)
 
 2026-12-30 <span class="news-indication-tag">치매</span>
@@ -115,6 +145,36 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrVmo0dl9FclVqVjY4VGJvYmRxU2ZtaDBYQVAyV2U5UEdlVWc3MEhsZnFyMjlTV2dRTmxKRmc2eW1pYlBqZXNILXpKbWp3d3V6ay1sRlByUXZITjZhTktMblByYnIwbjhGeWt3VGJ3?oc=5)
+
+---
+
+### [청년 16만명 ‘조기정신증’ 전문의 진단 필요…여성이 남성의 2배](https://news.google.com/rss/articles/CBMib0FVX3lxTE9GbTNTQkVXN3JqNXdOYzcxdVMxcC1Xcm9FVDZLVzdLWC03M2dlc2xfMURHQTlFVV9VRGxLeS04MlJKSTQ1UDIzZWF1SEFmQlBQSWh5NENFOWlCZGoxdjlhMF9pNUQwd2x3cHNqVzhYUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMib0FVX3lxTE9GbTNTQkVXN3JqNXdOYzcxdVMxcC1Xcm9FVDZLVzdLWC03M2dlc2xfMURHQTlFVV9VRGxLeS04MlJKSTQ1UDIzZWF1SEFmQlBQSWh5NENFOWlCZGoxdjlhMF9pNUQwd2x3cHNqVzhYUQ?oc=5)
+
+---
+
+### [번아웃 아닌 ‘조기정신증’ … 2030女 10명 중 1명 ‘위험신호’](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UaTBWSHo3ZFFsOFdHZzJVbngzSVRaRUQzRFlXakloT2pueGUwZVh6OURIMTlGOXludzEwZVdwNUxLekxBWmFqN3pUOTRYRHc0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [문화일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UaTBWSHo3ZFFsOFdHZzJVbngzSVRaRUQzRFlXakloT2pueGUwZVh6OURIMTlGOXludzEwZVdwNUxLekxBWmFqN3pUOTRYRHc0?oc=5)
+
+---
+
+### [청년 조기정신증 국가검진 첫해 16만명 '전문의 진단 필요'…여성 판정률 남성 2배](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DR3V0LTg0MUtkWTVfaTJxckFDZlI0STJvOTBLWUk0dXgtWDdBRXZYMm50cGRXcExpM0xNMU9KbW1ZME5VNTFvR2gzdGIzb1hWalJzRURCQVFjb1pWaGZBRXRyVTdSelkxdFN5UFNPbw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [메디팜스투데이](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DR3V0LTg0MUtkWTVfaTJxckFDZlI0STJvOTBLWUk0dXgtWDdBRXZYMm50cGRXcExpM0xNMU9KbW1ZME5VNTFvR2gzdGIzb1hWalJzRURCQVFjb1pWaGZBRXRyVTdSelkxdFN5UFNPbw?oc=5)
 
 ---
 
@@ -168,6 +228,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [임상심리 수련기관 되려면 정신과 입원실 10%는 개방병동, 정신병동 닫는 중소병원엔 높은 문턱](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DLTdCM3U4WV9JRDNkX0hIVkJhNElPNkd1VW9tUjBCZlZOZnN4Ymx4X0N1VURpS0lFZDVlaGwyQnlUUVUzR2ZtLUd4dTU0c01ZdVFVYllaZ28zX3d2eU85QkU4bFFqVno1WEdB0gFvQVVfeXFMUDJ2cEFWWmNDRGJ0QTV3aDdhU3dXWU5uUVdlaFNYYUtQQnh1a3lpU09hU3RRNGRHS21QUHhWSFlTaGdLRTZUaVVkY3NKOUR0MHZucVQzR0ZoUy1BYV8zaWZTUjcwS3VIcElkNDR6LTdn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">정신병</span>
+
+<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
+
+출처: [서울일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DLTdCM3U4WV9JRDNkX0hIVkJhNElPNkd1VW9tUjBCZlZOZnN4Ymx4X0N1VURpS0lFZDVlaGwyQnlUUVUzR2ZtLUd4dTU0c01ZdVFVYllaZ28zX3d2eU85QkU4bFFqVno1WEdB0gFvQVVfeXFMUDJ2cEFWWmNDRGJ0QTV3aDdhU3dXWU5uUVdlaFNYYUtQQnh1a3lpU09hU3RRNGRHS21QUHhWSFlTaGdLRTZUaVVkY3NKOUR0MHZucVQzR0ZoUy1BYV8zaWZTUjcwS3VIcElkNDR6LTdn?oc=5)
+
+---
+
 ### [“나도 치매 걸릴까” 1년 새 걱정 커진 日 노인...‘교감신경 기능’ 낮았다](https://news.google.com/rss/articles/CBMickFVX3lxTE4yVjlBUnpPSzdZa2lENml0ZGxOM3RKM3d1UWhqd0pSMVlHS2hsbEVWSkgtaGhGczA1NzF3TDVVWDZOMGJYZU9GaVgzRHVidUU5dE16SExHRFZaUGkxU0tiQ0RiZ1ltUFpGVGphUFAwQ0dFQQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">치매</span>
@@ -215,6 +285,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
 
 출처: [바이오북미디어](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OQm8tb0ozcWlqQ1VGRDVxZ2dnZ0k2eDBHbGRWQ094bzRscFI5YmpHYmhXRkRoY2ZReWE2WF82SV9BVEQ4bEw3YnhPa0g4ZVhkdzFXd3lB?oc=5)
+
+---
+
+### [BJ 파이 정신병원 입원 근황 & 멘헤라 논란 당시 채팅창 실제 분위기 (디시, 프로필)](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDUXZnTXBmbXlfRDFlYVdDal9fQkdsQkVmUk9OLVFfTE0yak84ekhFTGg2UjQxa1pjbzhNaUdmR3VGalNGdW03VXBpQTZRajNraU5QRENtZzZ2Ty1uREJUZUE5TF9UTmg3RlAxbXFB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">정신병</span>
+
+<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
+
+출처: [아티브뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDUXZnTXBmbXlfRDFlYVdDal9fQkdsQkVmUk9OLVFfTE0yak84ekhFTGg2UjQxa1pjbzhNaUdmR3VGalNGdW03VXBpQTZRajNraU5QRENtZzZ2Ty1uREJUZUE5TF9UTmg3RlAxbXFB?oc=5)
 
 ---
 
@@ -295,6 +375,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [한국부동산뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE9aX25CeUk5SG1lRUo4MzhkTUJVWjhyam5hY0V1QnFZcTdtdE41bHZFUHpXLXRoNjQtWS1MTmppOEhtaWliaDN1bXEtNEwwTl84WFFYMnVCTmQ4cVgyRkRXSklRcUk1cGZTOU1Z?oc=5)
+
+---
+
+### [‘환자 4명 사망’ 인천 정신병원, 인력 기준 미달로 수천만원대 과징금](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aNzBZXzJEbTFFaENudVV2bDRKaWJGQ3N4QmpWdG5pOUlBTnZpcmpuNERjdE1BZG1CVFBydTJVVmhGa0ZiVDNkN01lcmVNcWJ6TnlSV0xmV3dkZG8?oc=5)
+
+2026-12-28 <span class="news-indication-tag">정신병</span>
+
+<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
+
+출처: [경기일보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aNzBZXzJEbTFFaENudVV2bDRKaWJGQ3N4QmpWdG5pOUlBTnZpcmpuNERjdE1BZG1CVFBydTJVVmhGa0ZiVDNkN01lcmVNcWJ6TnlSV0xmV3dkZG8?oc=5)
 
 ---
 
@@ -445,96 +535,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNFhfUXNvdmRNcjJ0eC1ncWVvSjZsdlMtQXUtSy1WbU5Wek5aSXlwV2pjSnB2VjZ5NU5meDdpY3NPWnhKdU9UUmJYMnBNeUszcGtEU2pqNlloNERvbXJ3SVd0UkhOV1ctYmtN?oc=5)
-
----
-
-### [뱃살만 신경 썼는데…나이 들면서 `이것` 줄면 치매 위험 42% ↑ [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fWTY0R1JsNWwtbUNjYWV0a0djUkhZSm42VUVyR1N5OVMyaGFkeGJHTThwZHF3Y3VVeC1HVTlXd0EzSlBlTHJxd284TnU0MjhmRzJEaWstYXFiSEVVUWY2UzVR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fWTY0R1JsNWwtbUNjYWV0a0djUkhZSm42VUVyR1N5OVMyaGFkeGJHTThwZHF3Y3VVeC1HVTlXd0EzSlBlTHJxd284TnU0MjhmRzJEaWstYXFiSEVVUWY2UzVR?oc=5)
-
----
-
-### [식물성보다 해양성 오메가3… 24만 8,316명 14년 추적서 치매 위험 갈렸다](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lQzE1SFhMQmFxRlZFY3JveF9GN195OU9oZFlqRGZ5X0c2TExGVkFpQVpWY0lwWFF5cFNFb1BleXN2b2ptdTdZbU1ucllFb0E?oc=5)
-
-2026-12-24 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lQzE1SFhMQmFxRlZFY3JveF9GN195OU9oZFlqRGZ5X0c2TExGVkFpQVpWY0lwWFF5cFNFb1BleXN2b2ptdTdZbU1ucllFb0E?oc=5)
-
----
-
-### [[유머] 종합 정신병 치료제](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wWGlRSEh4NVpQVTNzVXBYcHRRR1ZQeVVTV2VEU2tHTHdHeXVJX24yc2dMRk82YUZBYXBOXzVOY1RKRFV6TTVmaDhfZ3NRcG9ZSkhmNFZwSDg0SlBaQU04?oc=5)
-
-2026-12-24 <span class="news-indication-tag">정신병</span>
-
-<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
-
-출처: [인벤](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wWGlRSEh4NVpQVTNzVXBYcHRRR1ZQeVVTV2VEU2tHTHdHeXVJX24yc2dMRk82YUZBYXBOXzVOY1RKRFV6TTVmaDhfZ3NRcG9ZSkhmNFZwSDg0SlBaQU04?oc=5)
-
----
-
-### ["혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속"](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5)
-
----
-
-### [“같은 뇌 손상에도 남녀 기억력은 다르다?”… 알츠하이머 연구서 뜻밖의 발견](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRkJ2MUtpVzlYNC1tM1lvb2JHclVFYS1WMkhFbzNwMEpjS29VbVB3WTBGTjBlX3JmWFdwNWhvRzdYbGtncXJDdC0yX1lyNU1sZnc2TVJsZVdLTVRIemUybk1vVHNYNkFZUVE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">알츠하이머</span>
-
-<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRkJ2MUtpVzlYNC1tM1lvb2JHclVFYS1WMkhFbzNwMEpjS29VbVB3WTBGTjBlX3JmWFdwNWhvRzdYbGtncXJDdC0yX1lyNU1sZnc2TVJsZVdLTVRIemUybk1vVHNYNkFZUVE?oc=5)
-
----
-
-### [테바 조현병‧양극성 장애 초조 치료제 FDA 허가](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">조현병</span> <span class="news-indication-tag">양극성 장애</span>
-
-<span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
-
-출처: [약업신문](https://news.google.com/rss/articles/CBMimwFBVV95cUxObERCUWVMdWltM21udHd5bW1iQ3lNQXVPVzV3VUlIemxPOGdBaFphSFBTU0lMRDloMDFzd2duakItVE84T0RFMl9ldjhqSVlmZkRBZExUcTZELXBIWkxwMWwxS3M4VGUxNC1sNmxuMVM3Tm5xYjlVbEh2a05SdTJJTnVieDJqd2JZSlN2RDZWWi14Q0RwdXphT05CYw?oc=5)
-
----
-
-### [알쯔하이머 정신병증 치료제 FDA ‘패스트 트랙’](https://news.google.com/rss/articles/CBMingFBVV95cUxNaWRPd3QxemJPekk4Z2txMlJPWl9YWEpTcXp5TlpVNWRtdngtbmMyZnB4Wmc2T0dIQUJLVzRnWlFibkgzSHlBTGdRME10Wmt0TkxvaXY0WGhqVUt6QXNQai1qaWlBbUJrNWEzV2VhVC1RSGc4dzFTSktuQUxrckd1QlYwempuOVM5b1lucUdIMDlnR1hDWi1VZUV6MjM4dw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">정신병</span>
-
-<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMingFBVV95cUxNaWRPd3QxemJPekk4Z2txMlJPWl9YWEpTcXp5TlpVNWRtdngtbmMyZnB4Wmc2T0dIQUJLVzRnWlFibkgzSHlBTGdRME10Wmt0TkxvaXY0WGhqVUt6QXNQai1qaWlBbUJrNWEzV2VhVC1RSGc4dzFTSktuQUxrckd1QlYwempuOVM5b1lucUdIMDlnR1hDWi1VZUV6MjM4dw?oc=5)
-
----
-
-### [대학생들 멱살 잡는 ’386‘이라는 정신병 / 김유나 학부모, 김문희 학부모 [정치하는 엄마들]](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Val9xR1MydTBfdXNzVTFzeHU5T1MxLVdGZWFlczZrUzdsQUtGNFJVQVVLamNLazFvM0E4YTVpNWxmek9KV0xicnY1UjRwTmstV1ZQWTJ6WnMtVjVPLWtONkROMDk3a1k1ZXlJ0gFvQVVfeXFMTW5iNnNGZVR5Mjl1aDFaUjdxNFJacWphdXF6UlJSWHdoeGtlZWlRamQyM0lwd3F2ZmlOZzJ1SGZwTVVLUzk1dTFIT3pfY0Zac25OQWNvOU4yVS1SdVY0eFZrelA1S1JuV1ZrS0tTUG80?oc=5)
-
-2026-12-24 <span class="news-indication-tag">정신병</span>
-
-<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
-
-출처: [펜앤마이크](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Val9xR1MydTBfdXNzVTFzeHU5T1MxLVdGZWFlczZrUzdsQUtGNFJVQVVLamNLazFvM0E4YTVpNWxmek9KV0xicnY1UjRwTmstV1ZQWTJ6WnMtVjVPLWtONkROMDk3a1k1ZXlJ0gFvQVVfeXFMTW5iNnNGZVR5Mjl1aDFaUjdxNFJacWphdXF6UlJSWHdoeGtlZWlRamQyM0lwd3F2ZmlOZzJ1SGZwTVVLUzk1dTFIT3pfY0Zac25OQWNvOU4yVS1SdVY0eFZrelA1S1JuV1ZrS0tTUG80?oc=5)
-
----
-
-### [알츠하이머병·루게릭병·전두측두엽치매, 공통 원인 단백질 찾았다](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
 
 ---
 

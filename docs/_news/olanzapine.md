@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Olanzapine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Olanzapine 관련 뉴스
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (16건)
+
+### [김영찬 교수 “루라시돈, 양극성 장애 치료-체중 증가 우려 덜어냈다”](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUtWX2cxM3M0RFg2Yi11eWxlaUV0RnZjUnNPWnNjeDJkRmQydkpGZ0l2cnMydkJHenI2dHFmRlJYLTRaOEVrOTg4dF9PX2c1ZFRHbzBZSWdHRVBDYmdhSVJIVW14QUFRbDU1RTNnV0xZRHBHeURWemhhcVBvLXotZDlQVXFUeHFKR0hRY1pPbmpHWmJ6VUI5S1dXY1dNX00?oc=5)
+
+2026-12-30 <span class="news-indication-tag">양극성 장애</span>
+
+<span class="news-basis">연결 근거: “양극성 장애” → 기존 적응증</span>
+
+출처: [약업신문](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUtWX2cxM3M0RFg2Yi11eWxlaUV0RnZjUnNPWnNjeDJkRmQydkpGZ0l2cnMydkJHenI2dHFmRlJYLTRaOEVrOTg4dF9PX2c1ZFRHbzBZSWdHRVBDYmdhSVJIVW14QUFRbDU1RTNnV0xZRHBHeURWemhhcVBvLXotZDlQVXFUeHFKR0hRY1pPbmpHWmJ6VUI5S1dXY1dNX00?oc=5)
+
+---
 
 ### [대마 사용 관련 정신증, 일반 조현병과 다른 증상 양상 보여](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOWJMeF8xako3THhqb295a3ZFNHdIQjBpN1MwZXk4a1ZoXzBpZmRFX09tbU94YWZiSk1KOXI5ak90dG9IeTY4VnIzNkZ2REhDNk9DMWd6UkpOaG5ocXllblVNaTQ5TWNLSXRzcQ?oc=5)
 
@@ -183,16 +193,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “조울증” → 기존 적응증</span>
 
 출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTUxVbEp2NnBNU2hxVEc0dUdLbmtCZkRKX3NaQmR1V2F3X20yMlVhMFJLQV95cF9GWUhSMVpfLUxQeGJxU0xYcDVuNXZTenNTTWdoRQ?oc=5)
-
----
-
-### [크레아틴 대사 이상, 양극성장애 조증 유발에 관여할 가능성](https://news.google.com/rss/articles/CBMibEFVX3lxTE1LQUhNZGtLeTc4V2RJNnBFVXJlRGFFbW1WUGhZZ1lNckowLVhLNmpidlpJaFQ2bFZ4bGNyZElTNHdZWnphRWtCUGwxb21CMllUV3hqNDFIZTVKd016bnN1d01NZjJjakc0V1FrLQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">양극성장애</span>
-
-<span class="news-basis">연결 근거: “양극성장애” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1LQUhNZGtLeTc4V2RJNnBFVXJlRGFFbW1WUGhZZ1lNckowLVhLNmpidlpJaFQ2bFZ4bGNyZElTNHdZWnphRWtCUGwxb21CMllUV3hqNDFIZTVKd016bnN1d01NZjJjakc0V1FrLQ?oc=5)
 
 ---
 

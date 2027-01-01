@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pembrolizumab 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Pembrolizumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Pembrolizumab 관련 뉴스는 무엇인가요?">
-<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pembrolizumab</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (27건)
 
 ### [모더나·머크, 흑색종 치료제 FDA 우선심사](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hQXdqdmJSZF9uRUhNSEphd3BTdFJQYTFYdlU5a0NuSDdYMC1YVmRTRkFuYjBScmNfWEk2eU5iSmNubnVpSURNQUZiR002N2VFdmdzdTJB0gFbQVVfeXFMT3VZNFc2cFBDVkxfeDNRdi1Xa2FkUmFzWkpoLXBYM0kwQ1dPMGZBMjNKeE5HbHUydjNPVXFWb1dmcmJPRlhDT1V6dzBDWXJqQnFyYmY4cUFZbDdCZw?oc=5)
 
@@ -310,16 +310,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
 
 출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFB5Nm9iSWhLRE9iSlZtdXJfYV9LZ0Z3UVRJUTVrRWxhX3Q1U2JrZ3EzaUNKeWxPbDhFUC1nblhqTDNPVWVVYnJPZ25oWVVwTjVqbTBKeUx1cm5yOGNhSkQ1MkczN3kxLUdMNTVEYUZFa0E1UQ?oc=5)
-
----
-
-### [AI 피부암 진단 앱 정확도 미흡…흑색종 20건 모두 놓친 앱도 있어](https://news.google.com/rss/articles/CBMibEFVX3lxTE5GWXZEU3ZuUERfZGwwUGRYdHFSSzZNRlZTWkFLRzdoUmxXdTJncE4xUTAyMGpkcnpnRlZKR2FnNkVGOHZBZGlqSGFHbzNxVnVyanZXQVh3Ql85SlQ1anduNEwwNUwxbTV6MDNiXw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">흑색종</span>
-
-<span class="news-basis">연결 근거: “흑색종” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5GWXZEU3ZuUERfZGwwUGRYdHFSSzZNRlZTWkFLRzdoUmxXdTJncE4xUTAyMGpkcnpnRlZKR2FnNkVGOHZBZGlqSGFHbzNxVnVyanZXQVh3Ql85SlQ1anduNEwwNUwxbTV6MDNiXw?oc=5)
 
 ---
 

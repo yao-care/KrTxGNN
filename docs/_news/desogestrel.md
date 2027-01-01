@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desogestrel 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Desogestrel 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Desogestrel 관련 뉴스는 무엇인가요?">
-<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (39건)
+## 관련 뉴스 (41건)
+
+### [MIT·아이비 출신 서동주 “공부 너무 열심히 하면 난임에 조기폐경” 날벼락, 후회 막심](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTnplYXJFV20xQ1JFTmhnV1F2MHM5X1oyRGZ3eFRzUlJ0cW0yTXpTNmx2RHlmU0ZCNlJqZlRNNHN5Zk9PV0lDbDdVVUFfcXp6WUpUWmd3UjRZNVVjc3luQUdYOFRyQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “조기폐경” → 예측 적응증 ‘primary ovarian failure’ (L5)</span>
+
+출처: [뉴스엔](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTnplYXJFV20xQ1JFTmhnV1F2MHM5X1oyRGZ3eFRzUlJ0cW0yTXpTNmx2RHlmU0ZCNlJqZlRNNHN5Zk9PV0lDbDdVVUFfcXp6WUpUWmd3UjRZNVVjc3luQUdYOFRyQQ?oc=5)
+
+---
+
+### ["공부 너무 열심히 하면 난임에 조기폐경"…서동주, 한의원서 `청천벽력`](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IMTY5ekJoUGEydEUtc1U0Rk5POWdqMWh4TGVUQjg4TEFycHJRbWJKb1M1VVdUSUMtMlpzakljdTRsZ21vWXg4N2ZOcFVCa0JMd0ZqSlNBYV9ZRnB5RDdGWQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">조기폐경</span>
+
+<span class="news-basis">연결 근거: “조기폐경” → 예측 적응증 ‘primary ovarian failure’ (L5)</span>
+
+출처: [마이데일리](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IMTY5ekJoUGEydEUtc1U0Rk5POWdqMWh4TGVUQjg4TEFycHJRbWJKb1M1VVdUSUMtMlpzakljdTRsZ21vWXg4N2ZOcFVCa0JMd0ZqSlNBYV9ZRnB5RDdGWQ?oc=5)
+
+---
 
 ### [주름·여드름 개선하려다 화상·시력 저하까지…美 FDA, 가정용 LED 마스크 안전성 조사](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2enJlanZmanFOTnhlWlhtVkdBYmRqMlFSdDBraUlfa3RMVzZNRWg0REEzclcwOUxUTEdHWnZod0VaTm9xdmdGYUtWSDB1Mk5DdmVSVEFKS3dBU1l4UDRIR0hOQ2ZDNVBFOUNyYg?oc=5)
 

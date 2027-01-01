@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Chlorprothixene 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/chlorprothixene/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Chlorprothixene 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Chlorprothixene 관련 뉴스는 무엇인가요?">
-<strong>Chlorprothixene</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Chlorprothixene</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/chlorprothixene/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (46건)
+## 관련 뉴스 (50건)
+
+### [청년 여성 10명 중 3명 우울 증상… 조기정신증 추가 진단 비율도 남성의 2배](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wZFh5ZktZcGJpN3pNMXA4OUJUVW5kNm5BYlpVSE5MSkp1T3UwYUpWR3ROZlgwT2pvcGRMa2M3bktlU3FFWVhRV0lldVFodw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [www.dt.co.kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wZFh5ZktZcGJpN3pNMXA4OUJUVW5kNm5BYlpVSE5MSkp1T3UwYUpWR3ROZlgwT2pvcGRMa2M3bktlU3FFWVhRV0lldVFodw?oc=5)
+
+---
+
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF0gFfQVVfeXFMT0FDN1k1aDRDR1pSclJvb19JeEQ2YWZ3d3gtY2lJbEJFRjZJYVNWcmptUEx6bUtvTVdHV1MzUG9GNVdwSTVyMzlkNll5QWdMTzctOXpYUml5X1VuT0NvdEU?oc=5)
+
+---
+
+### [청년 16만명 ‘조기정신증’ 전문의 진단 필요…여성이 남성의 2배](https://news.google.com/rss/articles/CBMib0FVX3lxTE9GbTNTQkVXN3JqNXdOYzcxdVMxcC1Xcm9FVDZLVzdLWC03M2dlc2xfMURHQTlFVV9VRGxLeS04MlJKSTQ1UDIzZWF1SEFmQlBQSWh5NENFOWlCZGoxdjlhMF9pNUQwd2x3cHNqVzhYUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMib0FVX3lxTE9GbTNTQkVXN3JqNXdOYzcxdVMxcC1Xcm9FVDZLVzdLWC03M2dlc2xfMURHQTlFVV9VRGxLeS04MlJKSTQ1UDIzZWF1SEFmQlBQSWh5NENFOWlCZGoxdjlhMF9pNUQwd2x3cHNqVzhYUQ?oc=5)
+
+---
+
+### [번아웃 아닌 ‘조기정신증’ … 2030女 10명 중 1명 ‘위험신호’](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UaTBWSHo3ZFFsOFdHZzJVbngzSVRaRUQzRFlXakloT2pueGUwZVh6OURIMTlGOXludzEwZVdwNUxLekxBWmFqN3pUOTRYRHc0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [문화일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UaTBWSHo3ZFFsOFdHZzJVbngzSVRaRUQzRFlXakloT2pueGUwZVh6OURIMTlGOXludzEwZVdwNUxLekxBWmFqN3pUOTRYRHc0?oc=5)
+
+---
+
+### [청년 조기정신증 국가검진 첫해 16만명 '전문의 진단 필요'…여성 판정률 남성 2배](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DR3V0LTg0MUtkWTVfaTJxckFDZlI0STJvOTBLWUk0dXgtWDdBRXZYMm50cGRXcExpM0xNMU9KbW1ZME5VNTFvR2gzdGIzb1hWalJzRURCQVFjb1pWaGZBRXRyVTdSelkxdFN5UFNPbw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [메디팜스투데이](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DR3V0LTg0MUtkWTVfaTJxckFDZlI0STJvOTBLWUk0dXgtWDdBRXZYMm50cGRXcExpM0xNMU9KbW1ZME5VNTFvR2gzdGIzb1hWalJzRURCQVFjb1pWaGZBRXRyVTdSelkxdFN5UFNPbw?oc=5)
+
+---
 
 ### [대마 사용 관련 정신증, 일반 조현병과 다른 증상 양상 보여](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOWJMeF8xako3THhqb295a3ZFNHdIQjBpN1MwZXk4a1ZoXzBpZmRFX09tbU94YWZiSk1KOXI5ak90dG9IeTY4VnIzNkZ2REhDNk9DMWd6UkpOaG5ocXllblVNaTQ5TWNLSXRzcQ?oc=5)
 
@@ -51,6 +101,36 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “조현병” → 기존 적응증; “정신증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOWJMeF8xako3THhqb295a3ZFNHdIQjBpN1MwZXk4a1ZoXzBpZmRFX09tbU94YWZiSk1KOXI5ak90dG9IeTY4VnIzNkZ2REhDNk9DMWd6UkpOaG5ocXllblVNaTQ5TWNLSXRzcQ?oc=5)
+
+---
+
+### [임상심리 수련기관 되려면 정신과 입원실 10%는 개방병동, 정신병동 닫는 중소병원엔 높은 문턱](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DLTdCM3U4WV9JRDNkX0hIVkJhNElPNkd1VW9tUjBCZlZOZnN4Ymx4X0N1VURpS0lFZDVlaGwyQnlUUVUzR2ZtLUd4dTU0c01ZdVFVYllaZ28zX3d2eU85QkU4bFFqVno1WEdB0gFvQVVfeXFMUDJ2cEFWWmNDRGJ0QTV3aDdhU3dXWU5uUVdlaFNYYUtQQnh1a3lpU09hU3RRNGRHS21QUHhWSFlTaGdLRTZUaVVkY3NKOUR0MHZucVQzR0ZoUy1BYV8zaWZTUjcwS3VIcElkNDR6LTdn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">정신병</span>
+
+<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
+
+출처: [서울일보](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DLTdCM3U4WV9JRDNkX0hIVkJhNElPNkd1VW9tUjBCZlZOZnN4Ymx4X0N1VURpS0lFZDVlaGwyQnlUUVUzR2ZtLUd4dTU0c01ZdVFVYllaZ28zX3d2eU85QkU4bFFqVno1WEdB0gFvQVVfeXFMUDJ2cEFWWmNDRGJ0QTV3aDdhU3dXWU5uUVdlaFNYYUtQQnh1a3lpU09hU3RRNGRHS21QUHhWSFlTaGdLRTZUaVVkY3NKOUR0MHZucVQzR0ZoUy1BYV8zaWZTUjcwS3VIcElkNDR6LTdn?oc=5)
+
+---
+
+### [BJ 파이 정신병원 입원 근황 & 멘헤라 논란 당시 채팅창 실제 분위기 (디시, 프로필)](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDUXZnTXBmbXlfRDFlYVdDal9fQkdsQkVmUk9OLVFfTE0yak84ekhFTGg2UjQxa1pjbzhNaUdmR3VGalNGdW03VXBpQTZRajNraU5QRENtZzZ2Ty1uREJUZUE5TF9UTmg3RlAxbXFB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">정신병</span>
+
+<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
+
+출처: [아티브뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDUXZnTXBmbXlfRDFlYVdDal9fQkdsQkVmUk9OLVFfTE0yak84ekhFTGg2UjQxa1pjbzhNaUdmR3VGalNGdW03VXBpQTZRajNraU5QRENtZzZ2Ty1uREJUZUE5TF9UTmg3RlAxbXFB?oc=5)
+
+---
+
+### [‘환자 4명 사망’ 인천 정신병원, 인력 기준 미달로 수천만원대 과징금](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aNzBZXzJEbTFFaENudVV2bDRKaWJGQ3N4QmpWdG5pOUlBTnZpcmpuNERjdE1BZG1CVFBydTJVVmhGa0ZiVDNkN01lcmVNcWJ6TnlSV0xmV3dkZG8?oc=5)
+
+2026-12-28 <span class="news-indication-tag">정신병</span>
+
+<span class="news-basis">연결 근거: “정신병” → 기존 적응증</span>
+
+출처: [경기일보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aNzBZXzJEbTFFaENudVV2bDRKaWJGQ3N4QmpWdG5pOUlBTnZpcmpuNERjdE1BZG1CVFBydTJVVmhGa0ZiVDNkN01lcmVNcWJ6TnlSV0xmV3dkZG8?oc=5)
 
 ---
 
@@ -461,46 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
-
----
-
-### [방미심위 질환 불안감 자극한 홈쇼핑 4곳 주의 의결](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTBjVk5CbmljanpzSWdKdlZIdW00UnlEekJsbTl5eHA5Qm9YbVZnNExKYTk2aGlGbkY4dHd3dFZ5d1NBUGdyRXE1Zw?oc=5)
-
----
-
-### [노대영 일산백병원 교수, ‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
-
-2026-12-07 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [간호사신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zc19wZkFoMERLc29scTFPTEdpQXB6OEpTRklwRVkxTFVxS2xvemR6RHpSdzdHSzBoNXZOV1U0a2tsbEhObGdudGY3LXNsSTBNdVFzZEwySVF1ckhxRXZhWnpfV0M1R3RuTTMwbkhR?oc=5)
-
----
-
-### [[오릭스] 육성 선수 모토 켄타가 100만 엔 삭감된 900만 엔에 계약 완료 "불안이 거의 없는 상태로 임하고 있다" 우측 쇄골 하정맥 혈전증으로부터의 완전한 부활을 향해 | 퍼시픽 리그.com | 프로야구](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">혈전증</span> <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTW5oc1NuLVEyZ3R6Y1R2OVdxOWszWlFtS25XWnc2cnBjSHdMdk9SQ0tlbWp3bmpMbDA3ZlE4Z1VfRWZFVXVfZGVYR29BYkxwOFQ0ci1QZTZYcFNRcjNB?oc=5)
-
----
-
-### [불안은 심혈관 질환과 유사한 증상을 유발할 수 있습니다](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGpuWkFodm5EMFZqaFNSeTk5SFhndkNrZzFrbzJ5SGRqaEpCQVdBQ3lRMVRRZ0k3eXBseExDa3R6YjBTSW5BYUd4aTF4Z1FVTm5tbW81UTBPZlhoQXZIbk1PWjVTNjc3Z2NZMmN0Wm9OMmJsVlpPcFlmNTY2SUlEaFMxRVdHYmU5alJHR2txRHFPQVZt?oc=5)
-
-2026-12-03 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [Laodong.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGpuWkFodm5EMFZqaFNSeTk5SFhndkNrZzFrbzJ5SGRqaEpCQVdBQ3lRMVRRZ0k3eXBseExDa3R6YjBTSW5BYUd4aTF4Z1FVTm5tbW81UTBPZlhoQXZIbk1PWjVTNjc3Z2NZMmN0Wm9OMmJsVlpPcFlmNTY2SUlEaFMxRVdHYmU5alJHR2txRHFPQVZt?oc=5)
 
 ---
 

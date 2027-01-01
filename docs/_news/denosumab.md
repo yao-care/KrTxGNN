@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Denosumab 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Denosumab 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Denosumab 관련 뉴스는 무엇인가요?">
-<strong>Denosumab</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Denosumab</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (19건)
+
+### [새해 건강관리, 뼈 건강부터… 50세 이상 10명 중 6명 골감소](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkRMWnItU1ppVmZDZTFSTmNCT3h5MlFudFFOOUsweVlLdGh3TzdMY1ZqNjNUWGEyRGNPVXZ1Qy1tX3dNdEp4ZHdORVA3RDE2bFJ3X29NSEFVY243TUprUTNvMDBPT3h2TG9GMnVEU1RhMVVkY08wOTFnRXR5bXhSZg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkRMWnItU1ppVmZDZTFSTmNCT3h5MlFudFFOOUsweVlLdGh3TzdMY1ZqNjNUWGEyRGNPVXZ1Qy1tX3dNdEp4ZHdORVA3RDE2bFJ3X29NSEFVY243TUprUTNvMDBPT3h2TG9GMnVEU1RhMVVkY08wOTFnRXR5bXhSZg?oc=5)
+
+---
 
 ### [새해 건강관리, 뼈 건강부터... 50세 이상 10명 중 6명 골감소증·골다공증](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoMG5lYk5SaFFzZmE3ZktPUDZXTE9wVl96a2l0SDNQZUNUcmtRdkRtY3RyaGUwRE9pU01mUlpWLWR5c3hwZzRXTWlyNGp1OUJRckVvVlB0QkNVNDlVcmtZTkhNMjFXeDVF?oc=5)
 
@@ -73,6 +83,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lb1pBWEtZUi13bHpXcld2TGhQLWZEWHhtdHUwV2FDWmViQll6UVl5c085WUpxa3dSUGYzRk9QRmVpaWtyMGNyaWtjck9sSWc?oc=5)
+
+---
+
+### [초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓](https://news.google.com/rss/articles/CBMieEFVX3lxTE04X1N1Qm1uZkpyVl8wZUk2d0dacnp2VVVwMVZQLUZfQnc0dmVRV0lCT3FoOGMtdjR3LVhqOVZQaEE0UEZxVm1HblhGLXh5eXRULVFCTmFTZTBaSHl0anVnSUJfdFpHM0I3LWNwaTFGOW5lT2IyVnJYNA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">골다공증</span>
+
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
+
+출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE04X1N1Qm1uZkpyVl8wZUk2d0dacnp2VVVwMVZQLUZfQnc0dmVRV0lCT3FoOGMtdjR3LVhqOVZQaEE0UEZxVm1HblhGLXh5eXRULVFCTmFTZTBaSHl0anVnSUJfdFpHM0I3LWNwaTFGOW5lT2IyVnJYNA?oc=5)
 
 ---
 

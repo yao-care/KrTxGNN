@@ -3,9 +3,9 @@ layout: default
 title: "무증상 (indolent plasma cell myeloma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "무증상 (indolent plasma cell myeloma) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 2개."
+description: "무증상 (indolent plasma cell myeloma) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 2개."
 permalink: /news/indolent-plasma-cell-myeloma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 무증상 (indolent plasma cell myeloma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="무증상 (indolent plasma cell myeloma) 관련 뉴스는 무엇인가요?">
-<strong>무증상 (indolent plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 2개입니다.
+<strong>무증상 (indolent plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (7건)
 
 ### [수막구균성 질환: 무증상 감염원을 조심하세요.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZMR3hzRnFxS05JM3lOTHFiWWx0ZlNoYUM4OHJJM2lPSUhHX0ZMMzlVZGlGYWdla3J3UFJaRmRTQnlkT0YtSEZ1ZUhIc0ZqWGtaZ3ZqVU1fNUtwaUJ1RkltRXNURWRiNGRlMFVCWnRDaWZhZGM2MGluVHdUdl9mYkE5dHZmdw?oc=5)
 
@@ -93,14 +93,6 @@ last_modified_at: 2026-12-31
 2026-12-05
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNLTJnZ1FpZkRuQ2c2M2FUdHYzQlpkM0FDNm5Ld3RaVTU4VTV2b0UzdW85bHE3LU5wR2EtRndxVWZUZHk4QTJ6UldrTGE5YzNQeTdESlViTWlWNk9LZzBoS2lQclhNOHBhb1NVeTNlYUswR1doSW82ZXVIWTVvUG52TTNBUzNTWDhjWHI0NTQteHNYdm9uRDNaYzB0NFZ5Y2lQcllIZDAtWmwyY0U4a0JLYlVDSjk?oc=5)
-
----
-
-### [무증상 보균자는 수막구균이 소리 없이 퍼지도록 합니다.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGpuVV9lTlh3TnpPd0tybGxiWGdMS0o3cGhlN202SGtybWNsSmNGbUZBSU1NWXd6LW1USllJQzdKSHl6QmdXVGhNLXBja3lhWDNvaHRlbkFnZjFxLUxMNjAybzh4dE9XQUxwRXpqazJfUlNEMEZ0WjV3SEp5ZjhXYTgwWmV2TFk?oc=5)
-
-2026-12-02
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGpuVV9lTlh3TnpPd0tybGxiWGdMS0o3cGhlN202SGtybWNsSmNGbUZBSU1NWXd6LW1USllJQzdKSHl6QmdXVGhNLXBja3lhWDNvaHRlbkFnZjFxLUxMNjAybzh4dE9XQUxwRXpqazJfUlNEMEZ0WjV3SEp5ZjhXYTgwWmV2TFk?oc=5)
 
 ---
 

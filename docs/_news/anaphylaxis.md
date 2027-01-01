@@ -3,9 +3,9 @@ layout: default
 title: "아나필락시스 (anaphylaxis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "아나필락시스 (anaphylaxis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 8개."
+description: "아나필락시스 (anaphylaxis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 8개."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # 아나필락시스 (anaphylaxis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="아나필락시스 (anaphylaxis) 관련 뉴스는 무엇인가요?">
-<strong>아나필락시스 (anaphylaxis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 8개입니다.
+<strong>아나필락시스 (anaphylaxis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (2건)
+## 관련 뉴스 (3건)
+
+### [특수 요리로 인한 아나필락시스 위험에 대한 경고.](https://news.google.com/rss/articles/CBMid0FVX3lxTE51X0psa3JJVC1XTmdYWlRYcC1ZMndETzZSeGhEdzY4aXA2MmZLZ3VBa19OaHlaMmg5RVBoZENvUGJUQzlEX0VfLVNsREJfSm1RbndTaFZKT2VYdXE3Ty1Ya1Y1WkUyU0RJN21YZENGaEM2TzZELU04?oc=5)
+
+2026-12-29
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE51X0psa3JJVC1XTmdYWlRYcC1ZMndETzZSeGhEdzY4aXA2MmZLZ3VBa19OaHlaMmg5RVBoZENvUGJUQzlEX0VfLVNsREJfSm1RbndTaFZKT2VYdXE3Ty1Ya1Y1WkUyU0RJN21YZENGaEM2TzZELU04?oc=5)
+
+---
 
 ### [91세 남성이 벌에 쏘여 아나필락시스 쇼크를 일으켰다.](https://news.google.com/rss/articles/CBMif0FVX3lxTE01eFJrVzZ3M0hLTkRfaVlfU242ckJLQzF2Uy13SlJIRkk0Y05NLU41NjVBV1A0QjFQM0R2TTdGNHkzRUxCbEtUVG5RU1RyaktrZTlPNjJYMjJHRXFrNm5yN1EzSWotNVFKLUpnSVVvdjZDWm1kZTdIZV8wSUxQNjQ?oc=5)
 

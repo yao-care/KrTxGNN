@@ -3,9 +3,9 @@ layout: default
 title: "췌장염 (pancreatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 3개."
+description: "췌장염 (pancreatitis) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 3개."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # 췌장염 (pancreatitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="췌장염 (pancreatitis) 관련 뉴스는 무엇인가요?">
-<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 3개입니다.
+<strong>췌장염 (pancreatitis)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (12건)
 
 ### [췌장염으로 30kg 급감…개그맨 송필근, ‘미스터트롯4’ 무대 선다](https://news.google.com/rss/articles/CBMia0FVX3lxTE4zczd4dTdqMThNTi1EWjFZOTZwbGZkdTFhcFNuVmptRUk4eFZyS2pjMTZWOUZTVnNueUtFVFFMSHZpWWY2MVJyaGlGN1BjSG5ITjJhZHN6d1FvNmk2U2dzZXZyOG5jRmJNT0pB?oc=5)
 
@@ -86,6 +86,14 @@ last_modified_at: 2026-12-30
 2026-12-28
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE50TDdMVVRESHJ1YXdJM25FX1g0bmMyYWwxeHVPVWZLdGVqMzRkQzYwaG9xbDMwR2NyaHZ1VGV3YnZhVnBCV1A0M2p1aENkUFdWczM2cENPOFRhYXhIcjJ1dEMySG1DNnN3MUJ4dnd4SzZjTEFaY3llYUlCbENDUlE?oc=5)
+
+---
+
+### [췌장암 절반이 전이 후 발견…BRCA·유전성 췌장염 단서 주목](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RSkYyR2V2QmE3TFU2T2NlbzV1a3c2VlZfSDBlR1N1NFNBbTYzM0JxQWljM09Ja3RXbUN5RkJRSGgwQlhHbkJBM3lIMjk4M0JGdy01SnFrLU9Xc3pSWDc4WUp2ZG9iNmlMQzZQWGRaa1JkOTTSAXNBVV95cUxOUUpGMkdldkJhN0xVNk9jZW81dWt3NlZWX0gwZUdTdTRTQW02MzNCcUFpYzNPSWt0V21DeUZCUUhoMEJYR25CQTN5SDI5ODNCRnctNUpxay1PV3N6Ulg3OFlKdmRvYjZpTEM2UFhkWmtSZDk0?oc=5)
+
+2026-12-25
+
+출처: [남동뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RSkYyR2V2QmE3TFU2T2NlbzV1a3c2VlZfSDBlR1N1NFNBbTYzM0JxQWljM09Ja3RXbUN5RkJRSGgwQlhHbkJBM3lIMjk4M0JGdy01SnFrLU9Xc3pSWDc4WUp2ZG9iNmlMQzZQWGRaa1JkOTTSAXNBVV95cUxOUUpGMkdldkJhN0xVNk9jZW81dWt3NlZWX0gwZUdTdTRTQW02MzNCcUFpYzNPSWt0V21DeUZCUUhoMEJYR25CQTN5SDI5ODNCRnctNUpxay1PV3N6Ulg3OFlKdmRvYjZpTEM2UFhkWmtSZDk0?oc=5)
 
 ---
 
