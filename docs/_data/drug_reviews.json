@@ -194420,6 +194420,26 @@
       ],
       "checked": "2026-12-25",
       "method": "scripts/build_local_trials.py（.claude/local_trials_lib.py，2026-12-25 建）"
+    },
+    {
+      "id": "kr-lic-20270101-l-histidine-1",
+      "drug": "l-histidine",
+      "file": "l-histidine.md",
+      "action": "correct",
+      "claim": "목록에 제시된 허가는 모두 복합제 허가이며 유효 상태입니다.",
+      "replacement": "목록에 제시된 허가는 모두 복합제 허가입니다(허가 건수와 상태는 빠른 개요와 위 표 참조).",
+      "note": "「모두 … 유효 상태」라는 단정만 뺐습니다. 복합제라는 사실과 뒤 문장은 그대로입니다.",
+      "finding": "2027-01-01 식약처 자료 갱신으로 이 약의 허가 일부가 취하되어(사실층: 유효 최소 13건) 이 문장과 어긋났습니다. checker M3가 이 페이지를 막아 주간 허가 갱신 일정이 페이지를 되돌렸고, gate가 다시 「허가 정보가 스냅샷과 불일치」를 보고했습니다. 2026-12-01「正文寫死的許可證狀態改成不寫死」와 같은 방식으로 고쳤습니다.",
+      "sources": [
+        {
+          "title": "식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료",
+          "url": "https://nedrug.mfds.go.kr/searchDrug",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "checked": "2027-01-01",
+      "summary": "「목록에 제시된 허가는 모두 복합제 허가이며 유효 상태입니다.」 → 유효 상태 단정을 빼고 빠른 개요와 허가 표를 가리킴",
+      "method": "2027-01-01：checker M3 擋下的句子，對照 snapshots/kr_licenses.json.gz 事實層逐句判讀"
     }
   ]
 }

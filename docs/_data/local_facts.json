@@ -21,11 +21,11 @@
   "items_current": 2809
  },
  "reviews": {
-  "records": 2747,
+  "records": 2748,
   "pages": 1009,
   "public_pages_with_records": 908,
   "by_action": {
-   "correct": 549,
+   "correct": 550,
    "mechanism": 695,
    "rereview": 1,
    "rereview_result": 1,
@@ -207,6 +207,12 @@
  },
  "recent_reviews": [
   {
+   "t": "L-Histidine",
+   "u": "/drugs/l-histidine/",
+   "s": "「목록에 제시된 허가는 모두 복합제 허가이며 유효 상태입니다.」 → 유효 상태 단정을 빼고 빠른 개요와 허가 표를 가리킴",
+   "d": "2027-01-01"
+  },
+  {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
    "s": "한국에 등록된 임상시험 7건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
@@ -343,15 +349,16 @@
    "u": "/drugs/ustekinumab/",
    "s": "한국에 등록된 임상시험 12건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
    "d": "2026-12-25"
-  },
-  {
-   "t": "Ursodeoxycholic Acid",
-   "u": "/drugs/ursodeoxycholic-acid/",
-   "s": "한국에 등록된 임상시험 5건 (ClinicalTrials.gov에서 시험기관 소재 국가로 선별)",
-   "d": "2026-12-25"
   }
  ],
- "recent_licence_reviews": [],
+ "recent_licence_reviews": [
+  {
+   "t": "L-Histidine",
+   "u": "/drugs/l-histidine/",
+   "s": "「목록에 제시된 허가는 모두 복합제 허가이며 유효 상태입니다.」 → 유효 상태 단정을 빼고 빠른 개요와 허가 표를 가리킴",
+   "d": "2027-01-01"
+  }
+ ],
  "files": {
   "search_index": 908,
   "drugs_json": 908
