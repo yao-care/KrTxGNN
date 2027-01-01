@@ -36,6 +36,16 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (19건)
 
+### ["증상 없어 더 무섭다"… 50대 이상 2명 중 1명 앓는 `골감소증` 경고등 [헬스&라이프]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PSGNPeWdrNk1INnViWDhHS05LSWptRS1tLWU0NUg5NDhZZ3FXOVNFYUJxc05jcE1PVmFyaEZnY2o3V1BFeExPR3dTbEdCV2RTS1pFRXFUQjBERlVZV1M5eUNn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">골밀도</span>
+
+<span class="news-basis">연결 근거: “골밀도” → 기존 적응증</span>
+
+출처: [디지털데일리](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PSGNPeWdrNk1INnViWDhHS05LSWptRS1tLWU0NUg5NDhZZ3FXOVNFYUJxc05jcE1PVmFyaEZnY2o3V1BFeExPR3dTbEdCV2RTS1pFRXFUQjBERlVZV1M5eUNn?oc=5)
+
+---
+
 ### [새해 건강관리, 뼈 건강부터… 50세 이상 10명 중 6명 골감소](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkRMWnItU1ppVmZDZTFSTmNCT3h5MlFudFFOOUsweVlLdGh3TzdMY1ZqNjNUWGEyRGNPVXZ1Qy1tX3dNdEp4ZHdORVA3RDE2bFJ3X29NSEFVY243TUprUTNvMDBPT3h2TG9GMnVEU1RhMVVkY08wOTFnRXR5bXhSZg?oc=5)
 
 2027-01-01 <span class="news-indication-tag">골다공증</span>
@@ -213,16 +223,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
 
 출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE1paTBCUE9TZm9iaWZLZjQ5N010c2FpQTlZTE1tU1BVNWxPYjJSRDlhdDQ0ajc4MjctczFxUl9CMW16NEVmdWw1bnBUYXFyZlNSMkVoemtEZE1iV1VVWlZHSUN6TjZXcm1fQ0FyYzJoWnNyalFzRGZFSw?oc=5)
-
----
-
-### [[Dr.이은봉의 의학 연구 다이제스트] 뼈·뇌는 한몸… 골밀도 높으면 인지기능도 좋아](https://news.google.com/rss/articles/CBMieEFVX3lxTFA5bE9FNFBEWENmUl85M005QVRualVWMGd5bFV2dlVzeGMzcUprZTNxaU9VX2lReUtoa1BpSjhGdmpYWGcwVkxwa0RaWE9ocXdqSzU5b1NfSE9nNWRLby1oWEtORzFob0NqV1RSdV9nZUEwRjl4dWdyVg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">골밀도</span>
-
-<span class="news-basis">연결 근거: “골밀도” → 기존 적응증</span>
-
-출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTFA5bE9FNFBEWENmUl85M005QVRualVWMGd5bFV2dlVzeGMzcUprZTNxaU9VX2lReUtoa1BpSjhGdmpYWGcwVkxwa0RaWE9ocXdqSzU5b1NfSE9nNWRLby1oWEtORzFob0NqV1RSdV9nZUEwRjl4dWdyVg?oc=5)
 
 ---
 

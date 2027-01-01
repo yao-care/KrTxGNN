@@ -46,7 +46,7 @@ last_modified_at: 2027-01-01
 
 ### [만성질환 진료비 97조 원 시대…한국인의 질병과 의료비 부담은 어떻게 달라졌나](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
 
-2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">안질환</span>
+2026-12-30 <span class="news-indication-tag">안질환</span>
 
 <span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L1)</span>
 

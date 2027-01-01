@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Desonide 관련 뉴스는 무엇인가요?">
-<strong>Desonide</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Desonide</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/desonide/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (34건)
+
+### [유세윤, 건강 이상 고백 “암으로 갈 수 있었던 선종성 용종 제거” (독박) - iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qZ2VtWmVDQUJnUWhpUC1Id25VeEIzb1djR25tYlFfbld5WTg4WjJOUFhKYnBVLXVpQWhzRGtBMWhPcWh6b2tTdmtOSlV3S2pWcG53SQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">선종성 용종</span>
+
+<span class="news-basis">연결 근거: “선종성 용종” → 예측 적응증 ‘신생물성 용종 (neoplastic polyp)’ (L5)</span>
+
+출처: [iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qZ2VtWmVDQUJnUWhpUC1Id25VeEIzb1djR25tYlFfbld5WTg4WjJOUFhKYnBVLXVpQWhzRGtBMWhPcWh6b2tTdmtOSlV3S2pWcG53SQ?oc=5)
+
+---
+
+### ['독박투어' 9회, 유세윤 선종성 용종 제거 고백…유민상·홍윤화는 광양 불고기에 퇴근 연기](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MMXhGbFd5N2dwQmtBcy1ZRHQ3WUdWOEoyT1lBa3BMRjB2RzJ6amVFSGQxdFE1amF0NHhZRVZoUWVqOU5XQmNoU1Q3bDhheTFBQnh6Vk9ZN2xwekwydGE4cklwUUVjZjg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">선종성 용종</span>
+
+<span class="news-basis">연결 근거: “선종성 용종” → 예측 적응증 ‘신생물성 용종 (neoplastic polyp)’ (L5)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MMXhGbFd5N2dwQmtBcy1ZRHQ3WUdWOEoyT1lBa3BMRjB2RzJ6amVFSGQxdFE1amF0NHhZRVZoUWVqOU5XQmNoU1Q3bDhheTFBQnh6Vk9ZN2xwekwydGE4cklwUUVjZjg?oc=5)
+
+---
+
+### [유세윤 “최근 암으로 갈 수 있었던 선종성 용종 제거"…장동민 건강 기원 (독박투어)](https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3dEa3lidmNiU0lrbXVTRVJPbUs0endYdGs0NUEzUWRKRVhMcUZTU1NLZm9tNUg3VzNFWTdxZG8yMXpMRGNoZG80WTBMNl9pTmQ5anNKNTNDZW55dS1fNGJFcDc5Y3BJRU1BX0FaYnFmQmFmOTRtR0ZNQVZTaTQzT1REeTbSAZgBQVVfeXFMUDIzeDJHbklLbHF4WGtDVFdORjFtTUtNcEpJMllGX0lqUUdDVnl4bDAxUzNsWEo4VWEtcHlxVTZjUWNHNEoyQ2hpSDE1VFRWX3hwQXlPbU4yMGtnNmxVUDhVMEdGVmw1bDhjaE9UODNTbllUMFBjMlVYemxGSTFlbXh6Wnc2SGF5YjROY0pQZEw3cXZFdzlCb2E?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">선종성 용종</span>
+
+<span class="news-basis">연결 근거: “선종성 용종” → 예측 적응증 ‘신생물성 용종 (neoplastic polyp)’ (L5)</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3dEa3lidmNiU0lrbXVTRVJPbUs0endYdGs0NUEzUWRKRVhMcUZTU1NLZm9tNUg3VzNFWTdxZG8yMXpMRGNoZG80WTBMNl9pTmQ5anNKNTNDZW55dS1fNGJFcDc5Y3BJRU1BX0FaYnFmQmFmOTRtR0ZNQVZTaTQzT1REeTbSAZgBQVVfeXFMUDIzeDJHbklLbHF4WGtDVFdORjFtTUtNcEpJMllGX0lqUUdDVnl4bDAxUzNsWEo4VWEtcHlxVTZjUWNHNEoyQ2hpSDE1VFRWX3hwQXlPbU4yMGtnNmxVUDhVMEdGVmw1bDhjaE9UODNTbllUMFBjMlVYemxGSTFlbXh6Wnc2SGF5YjROY0pQZEw3cXZFdzlCb2E?oc=5)
+
+---
+
+### [유세윤, 뒤늦게 건강 이상 고백했다…"암 될 수 있는 선종성 용종 제거" ('독박투어')](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwVlNuT2FEZHRPY0hKMFBaQW5uR3ZOSjgwV3ZCbHZIZ1A4ZGNQdXdKakhvbUVOUEpIVDM5ZVFveWc5SE45aW5iXzI4RTB0TUM3UWR4ME5ZNGM0SEE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">암</span> <span class="news-indication-tag">선종성 용종</span>
+
+<span class="news-basis">연결 근거: “선종성 용종” → 예측 적응증 ‘신생물성 용종 (neoplastic polyp)’ (L5)</span>
+
+출처: [텐아시아](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwVlNuT2FEZHRPY0hKMFBaQW5uR3ZOSjgwV3ZCbHZIZ1A4ZGNQdXdKakhvbUVOUEpIVDM5ZVFveWc5SE45aW5iXzI4RTB0TUM3UWR4ME5ZNGM0SEE?oc=5)
+
+---
+
+### [유세윤, “최근 선종성 용종 제거”…멤버들 건강 기원 (독박투어)](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SaUVpZlRuTmVkYkhwQk5Ybjgya3VzX2JlOFJWbXhDNGlFazUtTXpYanJTYlViZGdiWXNrOXhiMHV3dlNHVGZiLTR6dlNFOHlUNHRLeEpR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">선종성 용종</span>
+
+<span class="news-basis">연결 근거: “선종성 용종” → 예측 적응증 ‘신생물성 용종 (neoplastic polyp)’ (L5)</span>
+
+출처: [TV리포트](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SaUVpZlRuTmVkYkhwQk5Ybjgya3VzX2JlOFJWbXhDNGlFazUtTXpYanJTYlViZGdiWXNrOXhiMHV3dlNHVGZiLTR6dlNFOHlUNHRLeEpR?oc=5)
+
+---
 
 ### [Arcutis, ZORYVE 폼의 2~11세 건선 치료 적응증 확대 신청 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE9rZEpVUkxISF9IZEJKVXlXT19CQW5CeE9xd2xVM3hpQndkWEZKc21ncG5tbFhJRE13SUxKM1JMaXlDbFQxLVBvRE5ETURGM2VmalVhaGVQZ0Vab0piNlhzSW9SZTZJMXNXQ1J2N2JNZDc?oc=5)
 

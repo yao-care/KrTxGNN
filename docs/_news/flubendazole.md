@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flubendazole 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/flubendazole/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Flubendazole 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Flubendazole 관련 뉴스는 무엇인가요?">
-<strong>Flubendazole</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Flubendazole</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/flubendazole/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (32건)
+## 관련 뉴스 (31건)
 
 ### [집중탐구 기획기사 제21편 신장암과 방광암, 함께 비교해 보는 비뇨기계 암](https://news.google.com/rss/articles/CBMickFVX3lxTE5PVkdnNDdSRkdaNllvSXhSWTVzOVlCbGFRb0JPaXB4d2VfNk5sZ3cyUC1vQVRQTnJmSE1sTG0xcUlfeTJReUtrMUdlczJSZS1kVmM3czdDTFBJd2NjUGh1Q3FnZWl1V2oxZDF2eTFXNGt1dw?oc=5)
 
@@ -351,16 +351,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “방광암” → 예측 적응증 ‘방광 암종 (urinary bladder carcinoma)’ (L5)</span>
 
 출처: [캔서앤서](https://news.google.com/rss/articles/CBMicEFVX3lxTE5XanNlcFdMajBzVTdMNDhCRU1CU2hSbE5kbjF2LXZMcVR1bVJ2ZzhlMFc5Z1U4WTdSOEozLWVjUS1QSGFaVHBkTXZvXzY4Q04wUWIyUDN6akY1RmlVcjN5SnBUcWx0ckxxUU9qZHByWmk?oc=5)
-
----
-
-### [[단독] 지아이이노 'GI-101A', 방광암 2상서도 ORR 50% 재현…키트루다 불응 환자 종양 100% 소실도](https://news.google.com/rss/articles/CBMibEFVX3lxTE56a05yNzBWV3pEYm9Vb3lOejBXcHlwV2hMZzYxWTU1UUhoRmZfdFdWaEF2a3RrTks2MzJzdXk4cmpUN1VHa2xiS19iUGxsUl9aWWtid2xYQ21ZUkJIVnMwdm4zYkg1YTF1cUgwb9IBcEFVX3lxTE9mMzRlWHY5SjdxVHhGLVJLT0RnQzBuYmhURW1sUzN4QUxoVmJIOVF5OWcxWlJvZm1ZTlgyamtDWXE4bW9STjlBVGFyWktGVmw2TmZIQTdMV0U4YjJLSzNTSE9ISFR0ZG1WOUh6OFBxeEU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">종양</span> <span class="news-indication-tag">방광암</span>
-
-<span class="news-basis">연결 근거: “방광암” → 예측 적응증 ‘방광 암종 (urinary bladder carcinoma)’ (L5)</span>
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE56a05yNzBWV3pEYm9Vb3lOejBXcHlwV2hMZzYxWTU1UUhoRmZfdFdWaEF2a3RrTks2MzJzdXk4cmpUN1VHa2xiS19iUGxsUl9aWWtid2xYQ21ZUkJIVnMwdm4zYkg1YTF1cUgwb9IBcEFVX3lxTE9mMzRlWHY5SjdxVHhGLVJLT0RnQzBuYmhURW1sUzN4QUxoVmJIOVF5OWcxWlJvZm1ZTlgyamtDWXE4bW9STjlBVGFyWktGVmw2TmZIQTdMV0U4YjJLSzNTSE9ISFR0ZG1WOUh6OFBxeEU?oc=5)
 
 ---
 

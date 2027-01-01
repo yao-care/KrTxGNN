@@ -35,6 +35,26 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [비싼 뇌검사 하지마세요…의사도 틀리는 치매 진단, 피한번 뽑았더니 [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncVpyTmpfT2kxSV96bGVPMUpnb2NmWFhYMGs0aWVBODJqSUhBOHRWdm9kZ1ZEdThXWWlHbHR4VzJsVjBSMHE4UmJWamFtVG9TMUtPaXl5SmNjd1hUcDd1eTl3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncVpyTmpfT2kxSV96bGVPMUpnb2NmWFhYMGs0aWVBODJqSUhBOHRWdm9kZ1ZEdThXWWlHbHR4VzJsVjBSMHE4UmJWamFtVG9TMUtPaXl5SmNjd1hUcDd1eTl3?oc=5)
+
+---
+
+### [연구 결과: 노년층에게 하루 단 5분씩 빠르게 걷는 것만으로도 놀라운 효과가 나타난다.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQWc3YVZCSnczVWlWZTJra29PaFVWTTdlVzc1XzZjclJUa0RqaDNUSHJjQ3dWUWdzalhGeEhSZGxrMnNlS0ZudlNDWmNmOWxuY2NldFBoZ2d3X0VuSm80UkxtSV9sWmIxM2tlSEh4eU8zOGhTOEZNNVJhQ2RxOUR6cGMzdFlnRzVJSjQyUTRBVVFCRktEUTlYYjh2N3FCN0s5SEE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQWc3YVZCSnczVWlWZTJra29PaFVWTTdlVzc1XzZjclJUa0RqaDNUSHJjQ3dWUWdzalhGeEhSZGxrMnNlS0ZudlNDWmNmOWxuY2NldFBoZ2d3X0VuSm80UkxtSV9sWmIxM2tlSEh4eU8zOGhTOEZNNVJhQ2RxOUR6cGMzdFlnRzVJSjQyUTRBVVFCRktEUTlYYjh2N3FCN0s5SEE?oc=5)
+
+---
+
 ### [새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연결고리 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNlBhMFNBOVB4VE9tdGlIcHVpX3RUOEM2YWxuYnpwcVhZbUxwZ2JNV1ZGY1hiUmxZdVVVeEYxWDNVOXloY01udThvc25XaHdkWnhEcVR0Yy1GNlcyN1prbklodw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">치매</span>
@@ -512,26 +532,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [뉴스펫](https://news.google.com/rss/articles/CBMia0FVX3lxTE9FRzMtRzF4amo0MG5Vc2NyNlpOX0ZsM1ZvSVNiZG0zOFJHbzhETDJ0WDlPSDlKRDVkSm5od1RWXzJKWWFDWFM0TjZmaWViOFQ5S0xwVDhqS0MzVTg4bWpNQ2QzN1djZFhyc180?oc=5)
-
----
-
-### [하루 한 알 먹는 'AR1001'…"치매 치료의 첫 선택 될 것"](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNFhfUXNvdmRNcjJ0eC1ncWVvSjZsdlMtQXUtSy1WbU5Wek5aSXlwV2pjSnB2VjZ5NU5meDdpY3NPWnhKdU9UUmJYMnBNeUszcGtEU2pqNlloNERvbXJ3SVd0UkhOV1ctYmtN?oc=5)
-
-2026-12-25 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNFhfUXNvdmRNcjJ0eC1ncWVvSjZsdlMtQXUtSy1WbU5Wek5aSXlwV2pjSnB2VjZ5NU5meDdpY3NPWnhKdU9UUmJYMnBNeUszcGtEU2pqNlloNERvbXJ3SVd0UkhOV1ctYmtN?oc=5)
-
----
-
-### [뱃살만 신경 썼는데…나이 들면서 `이것` 줄면 치매 위험 42% ↑ [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fWTY0R1JsNWwtbUNjYWV0a0djUkhZSm42VUVyR1N5OVMyaGFkeGJHTThwZHF3Y3VVeC1HVTlXd0EzSlBlTHJxd284TnU0MjhmRzJEaWstYXFiSEVVUWY2UzVR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fWTY0R1JsNWwtbUNjYWV0a0djUkhZSm42VUVyR1N5OVMyaGFkeGJHTThwZHF3Y3VVeC1HVTlXd0EzSlBlTHJxd284TnU0MjhmRzJEaWstYXFiSEVVUWY2UzVR?oc=5)
 
 ---
 

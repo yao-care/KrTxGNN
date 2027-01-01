@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Methocarbamol 관련 뉴스는 무엇인가요?">
-<strong>Methocarbamol</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Methocarbamol</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2027-01-01
 <li>panuveitis (disease)</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 아나필락시스</span></li>
 <li>홍채 질환 (iris disease)</li>
-<li class="indication-matched">uveitis<span class="indication-tag">📰 포도막염</span></li>
+<li>uveitis</li>
 <li>ventricular tachycardia</li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 <li>결막염 (conjunctivitis)</li>
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (6건)
 
 ### [특수 요리로 인한 아나필락시스 위험에 대한 경고.](https://news.google.com/rss/articles/CBMid0FVX3lxTE51X0psa3JJVC1XTmdYWlRYcC1ZMndETzZSeGhEdzY4aXA2MmZLZ3VBa19OaHlaMmg5RVBoZENvUGJUQzlEX0VfLVNsREJfSm1RbndTaFZKT2VYdXE3Ty1Ya1Y1WkUyU0RJN21YZENGaEM2TzZELU04?oc=5)
 
@@ -101,16 +101,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “과민대장증후군” → 예측 적응증 ‘과민성 장 증후군 (irritable bowel syndrome)’ (L5)</span>
 
 출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvS3M2UldNWE1zTk1RVXp2TmtFT205THQyZ1dZWDBEWDZZODlHMG95Sm03N1BTZ0ZuZXZ5SXlIWGlYbkVUaXRSYjZoM0xRcE9RUUEtWFFUVU90b0lWbTlV?oc=5) · [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTE1YMFdES2lhWFFBNkd1b0JmUjhqMlpNdHl2Q09SdUpiWDU3QkQ0OEZGelVIc3BHNUxfRWVoblpYOVdRM3RzSTk2cDRzRkJEZ0NSTWFybk5IT2YwZllyMXpTY2t6eE91N2Q1ZFBhYTZBTQ?oc=5)
-
----
-
-### [쇼그렌병 환자, 녹내장·포도막염 등 안과 질환 6가지 더 흔해](https://news.google.com/rss/articles/CBMibEFVX3lxTE5nQU5fc1d4SzlPejctUUJjMVdfMjNJX2owSVpGYjFaTXpzTl9NWnpyVFI4b2dYS0JSeUpqSC1Sdmk5OTJ6UXpieGx4UVBjV3JJc1JEaW1zVEhLenN2VG9ZdWRVQ250bDhFVmFSZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">녹내장</span> <span class="news-indication-tag">포도막염</span>
-
-<span class="news-basis">연결 근거: “포도막염” → 예측 적응증 ‘uveitis’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE5nQU5fc1d4SzlPejctUUJjMVdfMjNJX2owSVpGYjFaTXpzTl9NWnpyVFI4b2dYS0JSeUpqSC1Sdmk5OTJ6UXpieGx4UVBjV3JJc1JEaW1zVEhLenN2VG9ZdWRVQ250bDhFVmFSZw?oc=5)
 
 ---
 

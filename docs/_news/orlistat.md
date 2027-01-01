@@ -125,16 +125,6 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [만성질환 진료비 97조 원 시대…한국인의 질병과 의료비 부담은 어떻게 달라졌나](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
-
-2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">안질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
-
----
-
 ### [당뇨병약 2가지 ‘이렇게’ 조합했더니, 심장 건강도 지킨다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWUxqRi1hNlpkdzRYOUZEYkhDVGJLSndaVEtDZkE1dEZSOFlURVhmZ2gtb2t2dTZOcFZBM1RVcVY0d2FQS1VqVFdiN2tTalljUzRkSFNaQ0NPQjV2R1E3YWFzdlpvYXNsLXc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">당뇨병</span>
@@ -387,7 +377,7 @@ last_modified_at: 2027-01-01
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
 
-2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span> <span class="news-indication-tag">신부전</span>
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
 
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
@@ -532,6 +522,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxORDNmblY3Zko3WW5NSVY4UGRjRW1SdVo4MUpaWi0zNFp1a0R0TlNpbHhtYXg0Qnk5Tmx1Q1p0R3VPcm5qMnNSN3dIQjVGcUlLd2xsczQ4QUQ5aXlKanNYYjcyMUtBZ1k2Y0VyS0xOYVB1WTQwamNkWnhaOG80TU1OXzgzaG9OOHdJbnJySGhJN2g4aVZEVWZHMQ?oc=5)
+
+---
+
+### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
+
+<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
+
+출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
 
 ---
 

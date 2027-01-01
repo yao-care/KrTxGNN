@@ -37,7 +37,7 @@ last_modified_at: 2027-01-01
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
 
-2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span> <span class="news-indication-tag">신부전</span>
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
 
 <span class="news-basis">연결 근거: “위마비” → 예측 적응증 ‘위마비 (gastroparesis (disease))’ (L5)</span>
 

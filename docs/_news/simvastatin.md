@@ -129,16 +129,6 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [만성질환 진료비 97조 원 시대…한국인의 질병과 의료비 부담은 어떻게 달라졌나](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
-
-2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">안질환</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
-
----
-
 ### [당뇨병약 2가지 ‘이렇게’ 조합했더니, 심장 건강도 지킨다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWUxqRi1hNlpkdzRYOUZEYkhDVGJLSndaVEtDZkE1dEZSOFlURVhmZ2gtb2t2dTZOcFZBM1RVcVY0d2FQS1VqVFdiN2tTalljUzRkSFNaQ0NPQjV2R1E3YWFzdlpvYXNsLXc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">당뇨병</span>
@@ -351,7 +341,7 @@ last_modified_at: 2027-01-01
 
 ### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
 
-2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span> <span class="news-indication-tag">신부전</span>
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span>
 
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
@@ -536,6 +526,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11OGh6Y0NoNE80UFZPaEp6OERxVlB5anFoblN3OWVuT21zR0RkaVdwUkt5endjTUdWa3ZfQmI5TGdJV2tBSEtrSC1Ia0hGRWVlMW0tbkJWSHI?oc=5)
+
+---
+
+### [설탕, 그 불편한 동거에 대하여…](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUy0yYUw4V2t4MHh1N1ZYbWtxTTFnbFkzQnlKSWNuRmYwQ2xBNjRfVGU3ckRxczI3eFd4d1BTZkdJSDVBR2hxcGltZ0NKak4xR3czQWVsVzdIWmh3cEN2TndiX3BaMEZvTk5jZVhQQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [독서신문](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUy0yYUw4V2t4MHh1N1ZYbWtxTTFnbFkzQnlKSWNuRmYwQ2xBNjRfVGU3ckRxczI3eFd4d1BTZkdJSDVBR2hxcGltZ0NKak4xR3czQWVsVzdIWmh3cEN2TndiX3BaMEZvTk5jZVhQQQ?oc=5)
 
 ---
 

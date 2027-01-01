@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Allopurinol 관련 뉴스는 무엇인가요?">
-<strong>Allopurinol</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Allopurinol</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (24건)
 
 ### [29세 남성이 신부전으로 사망했는데, 이는 흔히 "맛있는" 습관으로 여겨지는 질병이다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjA3TmV5eHJqTUFWYkdyX1QzWUsxdzVlbFE4T2RrclpkS1ZEa3RYenlVWTBnOGdoVFVLLVFTUmR3aWwzSTk5aC1QbGItNVRQZ2QwLXdWM1BoSjB5OTk2MHhLanE2N19uX0VOYzJ0Rkh2dmR3SDVrYnlTZjhIc2dIYkNnZGY5eFRETF9STng1YUlrYWtYdjhwbGwwV0ZQMkVCWGV5d3U1V1A?oc=5)
 
@@ -91,16 +91,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “통풍” → 기존 적응증</span>
 
 출처: [더위드카](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGpwRnRGbGVfRXVXazB3cFNRYk5mcEJYRjdlN2s1akQ0dHJwZl9xMWNKUlVxRXI2bkl5SWRXSUlFLWxWRlRFODFLYm0wRmNXQnpjVi0tQXM5NjB4LWdRcTBHS2dPSjNSR1ItV2Z0Tl9aaW12czlWM2pvZkVnTzc2MnJDUWx1Z9IBjgFBVV95cUxNYXo2ZzloakgycVZsakVFeGpTTGxiVFJlNlB6cHNTdkNIUkYtWXZuMGJsdjNIR2otV1ZsVjE2czJFZGZTcUJBT3dsMTNaVFlwV2xsNmVud2M2TjB0ZXlqWXQ3ZERkRVdEczMtWlpET0dFbFhpM3UwX2ZfdFd6dTJ5cUV6MVFXYXFiQ1RLMDF3?oc=5)
-
----
-
-### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span> <span class="news-indication-tag">신부전</span>
-
-<span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
-
-출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
 
 ---
 

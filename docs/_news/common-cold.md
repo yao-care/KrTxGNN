@@ -56,6 +56,14 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [콧물감기 뒤 귀 만지며 보채는 영유아 중이염 이관 구조가 원인이다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE12Q1F4M3ZLWl9VVmI2a0lNbEhWM2xRaUhXVlNOb0RPeVI4Z1lwZklFQVhIUGxISnFrN2xkX3A0VHYzLVhoQTByMUVuWS16OTE2TjF2WFpGS25SQ2NxRXA4dzZyRExnQy1D?oc=5)
+
+2026-12-29
+
+출처: [마미뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE12Q1F4M3ZLWl9VVmI2a0lNbEhWM2xRaUhXVlNOb0RPeVI4Z1lwZklFQVhIUGxISnFrN2xkX3A0VHYzLVhoQTByMUVuWS16OTE2TjF2WFpGS25SQ2NxRXA4dzZyRExnQy1D?oc=5)
+
+---
+
 ### [손 부위 피부 장벽기능 이용기술 감기 발생 ↓](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUtJV2p6TmhYcXlWdm04RUZGLUFtbFduSWNYM3lZcEYxNFluLVVaN3d2SExmTmFwTHRtTXN5dlJoMklDRDFGSkNzQ2dMQVhQUnlEQ0VWZkRjZXlUYUhyaV9HRHE5VlNpaFUyUTFJUHVUa0s0NlVDTVF0N3J5OXZqdmpBcUNwZm1hVjN6LUxyTQ?oc=5)
 
 2026-12-28
@@ -429,14 +437,6 @@ last_modified_at: 2027-01-01
 2026-12-14
 
 출처: [경기신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5)
-
----
-
-### [홍역 초기증상과 잠복기, 고열·발진·감기 증상 차이와 전염력 90% 확인하세요 > 뉴스](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6ZTd0dFNJZ2Z0eExLNktUbTJvSkZBWll4bTZWS3BQVy1qWThWNng3azdMYkpzckJRUndNSWFRWExWUEM4eWlDVHhXYXkycW1UaDdmWF9heUVBcDZZc3Qxamw0S2t6a2s1anNvMG03ZkxUTlRXZ29LN2lpQnM?oc=5)
-
-2026-12-13
-
-출처: [진해신문](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6ZTd0dFNJZ2Z0eExLNktUbTJvSkZBWll4bTZWS3BQVy1qWThWNng3azdMYkpzckJRUndNSWFRWExWUEM4eWlDVHhXYXkycW1UaDdmWF9heUVBcDZZc3Qxamw0S2t6a2s1anNvMG03ZkxUTlRXZ29LN2lpQnM?oc=5)
 
 ---
 

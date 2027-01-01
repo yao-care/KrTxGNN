@@ -3,9 +3,9 @@ layout: default
 title: "역류성 식도염 (peptic esophagitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "역류성 식도염 (peptic esophagitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 2개."
+description: "역류성 식도염 (peptic esophagitis) 관련 건강 뉴스. 뉴스 2건, 관련 의약품 2개."
 permalink: /news/peptic-esophagitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # 역류성 식도염 (peptic esophagitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="역류성 식도염 (peptic esophagitis) 관련 뉴스는 무엇인가요?">
-<strong>역류성 식도염 (peptic esophagitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 2개입니다.
+<strong>역류성 식도염 (peptic esophagitis)</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (2건)
 
 ### [수면공학소 역류성 식도염 베개, 대형, 그레이, 50x51x17cm, 1개](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBIWlQxZXo3c2pVNDczVUpXejVmRlRoSzNXQmJJc0lMTERoYlgtcW9QQWxMcnM5bklwYVNkcVloaTQ?oc=5)
 
@@ -45,14 +45,6 @@ last_modified_at: 2026-12-23
 2026-12-19
 
 출처: [채널A](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wVU9XVVFUak1RNTFWQmVjQUVDekktYmF4QnJiQjcxSmJOSnB6VmVmVjViMDZJSkpRY3d6VkZxdldwbkR6OC1RQWotS3FuS3I4alJWMy1IeDFVZUJ2NUdNSjhWZFlhaVZTcElpN09Ocw?oc=5)
-
----
-
-### [구강암의 위험을 높일 수 있는 역류성 식도염을 주의하라!](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZTk0yejZIZnRBSG81SXg2UEVGcnVkaV85SUthbW8wNzFkcTZONWRpUVYtVTVUSTg5cXZraDhsZ2ctREVyS2RfVW9LUElQMTdiZm1TQWNIYk5KMU9zWkZv?oc=5)
-
-2026-12-02
-
-출처: [채널A](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZTk0yejZIZnRBSG81SXg2UEVGcnVkaV85SUthbW8wNzFkcTZONWRpUVYtVTVUSTg5cXZraDhsZ2ctREVyS2RfVW9LUElQMTdiZm1TQWNIYk5KMU9zWkZv?oc=5)
 
 ---
 

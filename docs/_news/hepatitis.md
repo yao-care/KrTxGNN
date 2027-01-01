@@ -3,7 +3,7 @@ layout: default
 title: "간질환 (hepatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "간질환 (hepatitis) 관련 건강 뉴스. 뉴스 27건, 관련 의약품 9개."
+description: "간질환 (hepatitis) 관련 건강 뉴스. 뉴스 26건, 관련 의약품 9개."
 permalink: /news/hepatitis/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="간질환 (hepatitis) 관련 뉴스는 무엇인가요?">
-<strong>간질환 (hepatitis)</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 관련 의약품은 9개입니다.
+<strong>간질환 (hepatitis)</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 관련 의약품은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (26건)
 
 ### [“몰아서 마신 술 괜찮다?”…간 딱딱해질 가능성 매일 한 잔보다 2.8배 높았다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaHJjTXZWc1dBLXk4TnRpNEM1aFk0V0Q4R0N0aHBtMDktUXFfLVJYZU93NVpYZTNZc1pDX0p3bDdqUm11SklfLUdyOXNiZ091VE5nYm94LULSAVdBVV95cUxPVXhZOVdFM01ZMHVncmRwWDlDcnhNOGp4aFlEN1dMbHRTTlE3Z2ZNMDBsTEpYMXFSYWZXNmhHb2FLeHNfMFViTW1XNWtoV0VUUWlUYkJtSVk?oc=5)
 
@@ -243,14 +243,6 @@ last_modified_at: 2027-01-01
 2026-12-02
 
 출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZemNKQkRnV2t4dFlMczhNaTVmMFh4SC1jTEpwU3lRbXpWZUk0UFVXQ3IyZmphY3ZmMDJRVnNUMXpMOVp2ZG96VjBkeENTVGdFN0dTRjVabklGdw?oc=5)
-
----
-
-### [적당한 음주, 사망 위험 22% 낮았다…한국 연구는 정반대 [건강팩트체크]](https://news.google.com/rss/articles/CBMib0FVX3lxTE1adkdiZVdkaGhGbFk3Mmx1M19PSE5CTHhodDNNaTNxblVlcUtoaENXZjNTU0xzamxCZUdxeGFuNmRTZEVjeFNNUGJ6b1FXRnNVR29QMFFjczFhTEhnVlJSem1ZejRiR1kwN190d19URdIBZkFVX3lxTE0zUkdZTWRxZV96UkxDRzJUZGJEN2tSTVpzUmUxbXhTdk9GR1d2eXJjSFpSYlZENm9IUDFKalo5OW1zeHF2QklqZWx1Yk9iemdkMDU4TDZrN3lSRVdZVzlPRHNfMEpVdw?oc=5)
-
-2026-12-02
-
-출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1adkdiZVdkaGhGbFk3Mmx1M19PSE5CTHhodDNNaTNxblVlcUtoaENXZjNTU0xzamxCZUdxeGFuNmRTZEVjeFNNUGJ6b1FXRnNVR29QMFFjczFhTEhnVlJSem1ZejRiR1kwN190d19URdIBZkFVX3lxTE0zUkdZTWRxZV96UkxDRzJUZGJEN2tSTVpzUmUxbXhTdk9GR1d2eXJjSFpSYlZENm9IUDFKalo5OW1zeHF2QklqZWx1Yk9iemdkMDU4TDZrN3lSRVdZVzlPRHNfMEpVdw?oc=5)
 
 ---
 

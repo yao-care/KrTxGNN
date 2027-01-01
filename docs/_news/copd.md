@@ -3,7 +3,7 @@ layout: default
 title: "만성폐쇄성폐질환 (copd) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "만성폐쇄성폐질환 (copd) 관련 건강 뉴스. 뉴스 15건, 관련 의약품 2개."
+description: "만성폐쇄성폐질환 (copd) 관련 건강 뉴스. 뉴스 14건, 관련 의약품 2개."
 permalink: /news/copd/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="만성폐쇄성폐질환 (copd) 관련 뉴스는 무엇인가요?">
-<strong>만성폐쇄성폐질환 (copd)</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 관련 의약품은 2개입니다.
+<strong>만성폐쇄성폐질환 (copd)</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 관련 뉴스 (15건)
+## 관련 뉴스 (14건)
 
 ### [공개클리닉 웰 - 만성폐쇄성폐질환, 조기 발견과 치료로 폐 건강을 지켜라 (동아대학교병원 호흡기내과 엄수정 교수)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PQndRZm00ZW9GZ1FpNExQUDlSdllNbENPNHZnd0kzajg2S1Q1OFVkU05CQ1RkdXFuZ0twNERKTE90N292SU13?oc=5)
 
@@ -142,14 +142,6 @@ last_modified_at: 2027-01-01
 2026-12-04
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9mamRfTlFDUTg3VWUyNENIMWQ2dnVMOUpVZ055NUZWd1pVWURiSVN3OUtjZEcyTkYwekJvRlVkeVl1bWNlWWhXVDQ1N0RLbi1nUHJlVElmRFBlQ3d3dFhyb1hidUR1VlFwXzhnVg?oc=5)
-
----
-
-### [전 세계 사망원인 3위 'COPD'… 치료 패러다임 전환기 맞나 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHhpUE4xMHRZMVVmRExRNTZWMkxLc2g4YzJGLVJGSklWVnhVU0laQkZwSWdxTlQxQWNNbXhFVUlWUEFra2hmOS14MEpWUXRLczV1Tg?oc=5)
-
-2026-12-02
-
-출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE84cHhpUE4xMHRZMVVmRExRNTZWMkxLc2g4YzJGLVJGSklWVnhVU0laQkZwSWdxTlQxQWNNbXhFVUlWUEFra2hmOS14MEpWUXRLczV1Tg?oc=5)
 
 ---
 

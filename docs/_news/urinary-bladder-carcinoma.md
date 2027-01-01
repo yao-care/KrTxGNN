@@ -3,9 +3,9 @@ layout: default
 title: "방광암 (urinary bladder carcinoma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 32건, 관련 의약품 2개."
+description: "방광암 (urinary bladder carcinoma) 관련 건강 뉴스. 뉴스 31건, 관련 의약품 2개."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # 방광암 (urinary bladder carcinoma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="방광암 (urinary bladder carcinoma) 관련 뉴스는 무엇인가요?">
-<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>32건</strong>이며, 관련 의약품은 2개입니다.
+<strong>방광암 (urinary bladder carcinoma)</strong> 관련 뉴스는 현재 <strong>31건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 관련 뉴스 (32건)
+## 관련 뉴스 (31건)
 
 ### [집중탐구 기획기사 제21편 신장암과 방광암, 함께 비교해 보는 비뇨기계 암](https://news.google.com/rss/articles/CBMickFVX3lxTE5PVkdnNDdSRkdaNllvSXhSWTVzOVlCbGFRb0JPaXB4d2VfNk5sZ3cyUC1vQVRQTnJmSE1sTG0xcUlfeTJReUtrMUdlczJSZS1kVmM3czdDTFBJd2NjUGh1Q3FnZWl1V2oxZDF2eTFXNGt1dw?oc=5)
 
@@ -285,14 +285,6 @@ last_modified_at: 2026-12-30
 2026-12-05
 
 출처: [캔서앤서](https://news.google.com/rss/articles/CBMicEFVX3lxTE5XanNlcFdMajBzVTdMNDhCRU1CU2hSbE5kbjF2LXZMcVR1bVJ2ZzhlMFc5Z1U4WTdSOEozLWVjUS1QSGFaVHBkTXZvXzY4Q04wUWIyUDN6akY1RmlVcjN5SnBUcWx0ckxxUU9qZHByWmk?oc=5)
-
----
-
-### [[단독] 지아이이노 'GI-101A', 방광암 2상서도 ORR 50% 재현…키트루다 불응 환자 종양 100% 소실도](https://news.google.com/rss/articles/CBMibEFVX3lxTE56a05yNzBWV3pEYm9Vb3lOejBXcHlwV2hMZzYxWTU1UUhoRmZfdFdWaEF2a3RrTks2MzJzdXk4cmpUN1VHa2xiS19iUGxsUl9aWWtid2xYQ21ZUkJIVnMwdm4zYkg1YTF1cUgwb9IBcEFVX3lxTE9mMzRlWHY5SjdxVHhGLVJLT0RnQzBuYmhURW1sUzN4QUxoVmJIOVF5OWcxWlJvZm1ZTlgyamtDWXE4bW9STjlBVGFyWktGVmw2TmZIQTdMV0U4YjJLSzNTSE9ISFR0ZG1WOUh6OFBxeEU?oc=5)
-
-2026-12-02
-
-출처: [더바이오](https://news.google.com/rss/articles/CBMibEFVX3lxTE56a05yNzBWV3pEYm9Vb3lOejBXcHlwV2hMZzYxWTU1UUhoRmZfdFdWaEF2a3RrTks2MzJzdXk4cmpUN1VHa2xiS19iUGxsUl9aWWtid2xYQ21ZUkJIVnMwdm4zYkg1YTF1cUgwb9IBcEFVX3lxTE9mMzRlWHY5SjdxVHhGLVJLT0RnQzBuYmhURW1sUzN4QUxoVmJIOVF5OWcxWlJvZm1ZTlgyamtDWXE4bW9STjlBVGFyWktGVmw2TmZIQTdMV0U4YjJLSzNTSE9ISFR0ZG1WOUh6OFBxeEU?oc=5)
 
 ---
 

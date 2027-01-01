@@ -3,7 +3,7 @@ layout: default
 title: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 4개."
+description: "비타민D 결핍 (obsolete vitamin d deficiency) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 4개."
 permalink: /news/obsolete-vitamin-d-deficiency/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스는 무엇인가요?">
-<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 4개입니다.
+<strong>비타민D 결핍 (obsolete vitamin d deficiency)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,21 +38,21 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
-
-### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiREFVX3lxTE5iR1hkNTF5SFlSWE9oR1hrYVkyTEpBaFZmMFZXV1BnWTVMUktfR19qcG41LVRlaTlscXc1MjNndjZCWVFP?oc=5)
-
-2026-12-30
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiREFVX3lxTE5iR1hkNTF5SFlSWE9oR1hrYVkyTEpBaFZmMFZXV1BnWTVMUktfR19qcG41LVRlaTlscXc1MjNndjZCWVFP?oc=5)
-
----
+## 관련 뉴스 (9건)
 
 ### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
 
 2026-12-30
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
+
+---
+
+### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiREFVX3lxTE5iR1hkNTF5SFlSWE9oR1hrYVkyTEpBaFZmMFZXV1BnWTVMUktfR19qcG41LVRlaTlscXc1MjNndjZCWVFP?oc=5)
+
+2026-12-30
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiREFVX3lxTE5iR1hkNTF5SFlSWE9oR1hrYVkyTEpBaFZmMFZXV1BnWTVMUktfR19qcG41LVRlaTlscXc1MjNndjZCWVFP?oc=5)
 
 ---
 
@@ -109,14 +109,6 @@ last_modified_at: 2027-01-01
 2026-12-04
 
 출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTE9kWHFBcWhOeE1XXzRJSU1GZXVnUE9RX0RneFlYbEM1dVV0TkJ5MVdqWFZzQVE5cHk5ZURiczR5RGhZRy0zRUtsWFBqRWJzOGRaRk9XckRGUHBoZWJKT3JUVVU1WkxpX19zNmZZ?oc=5)
-
----
-
-### [전문가 패널 “비타민D 지침 재검토 필요”…개인별 보충 반응에 주목](https://news.google.com/rss/articles/CBMibEFVX3lxTE1keGNNOUxVNzduc3o2SjZaR1ItQUxBbHVnWk9Kdk1yZFpXTG5TUFp3ZVo3WVp1YmJlbkRYcFRzVmhoYjFIelhuei1YbnRTVDVNSDBBSzJxZG51NDY5UmxOZEdZUlBKMTlBcEFLeg?oc=5)
-
-2026-12-02
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1keGNNOUxVNzduc3o2SjZaR1ItQUxBbHVnWk9Kdk1yZFpXTG5TUFp3ZVo3WVp1YmJlbkRYcFRzVmhoYjFIelhuei1YbnRTVDVNSDBBSzJxZG51NDY5UmxOZEdZUlBKMTlBcEFLeg?oc=5)
 
 ---
 

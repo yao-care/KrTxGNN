@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Thiopental 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Thiopental 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Thiopental 관련 뉴스는 무엇인가요?">
-<strong>Thiopental</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Thiopental</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (26건)
 
 ### [의정부을지대병원 조수현 교수 편두통으로 한 달에 이틀이라도 일 못 할 정도라면…예방치료 고려 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4R0lPa0NPX1JRU25sSmI3YURIaW1leW8xY0JrRlBUWUx3Vm40YmVzZ3NnbmlwUW9ER3VGR3hzS3d6RUtyRXBHWHN6MVpZV01BNlI5dUtRaw?oc=5)
 
@@ -299,16 +299,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">연결 근거: “약물 남용” → 예측 적응증 ‘substance abuse/dependence’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOa05wQ3pxR0V1alJJb1A5eUxCelVyWFRFb0Q2YlI1VjFmX0gzTnZTUWZYUVZoQzVtMFlDMnFBN3VoV3RBOEo3VVA2X05VUE1XaTNGWUFEZ2JZeGFmcE9JRzVSNU9zTTQtMkVqRDRjWnN6MVZBMkY2Y3RYSnNrN2RrQzFiaE1FVy1YY0habg?oc=5)
-
----
-
-### [약물 남용을 예방하기 위해 함께 노력합시다.](https://news.google.com/rss/articles/CBMia0FVX3lxTFA2c3Z4RUVJNWhPUENaVno0UFJtSExaSkkwSW5rV1BwbU9VTThYVHVfanFGZm9WZ2ppNml3V1pjZVo4SC1uSVBiQkFzMF83V21Oa1dGeVpwRXctX1BkWkYxWTdIU1owRE90dnJB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">약물 남용</span>
-
-<span class="news-basis">연결 근거: “약물 남용” → 예측 적응증 ‘substance abuse/dependence’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFA2c3Z4RUVJNWhPUENaVno0UFJtSExaSkkwSW5rV1BwbU9VTThYVHVfanFGZm9WZ2ppNml3V1pjZVo4SC1uSVBiQkFzMF83V21Oa1dGeVpwRXctX1BkWkYxWTdIU1owRE90dnJB?oc=5)
 
 ---
 

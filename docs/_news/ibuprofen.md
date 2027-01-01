@@ -81,6 +81,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [콧물감기 뒤 귀 만지며 보채는 영유아 중이염 이관 구조가 원인이다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE12Q1F4M3ZLWl9VVmI2a0lNbEhWM2xRaUhXVlNOb0RPeVI4Z1lwZklFQVhIUGxISnFrN2xkX3A0VHYzLVhoQTByMUVuWS16OTE2TjF2WFpGS25SQ2NxRXA4dzZyRExnQy1D?oc=5)
+
+2026-12-29 <span class="news-indication-tag">감기</span>
+
+<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
+
+출처: [마미뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE12Q1F4M3ZLWl9VVmI2a0lNbEhWM2xRaUhXVlNOb0RPeVI4Z1lwZklFQVhIUGxISnFrN2xkX3A0VHYzLVhoQTByMUVuWS16OTE2TjF2WFpGS25SQ2NxRXA4dzZyRExnQy1D?oc=5)
+
+---
+
 ### [손 부위 피부 장벽기능 이용기술 감기 발생 ↓](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUtJV2p6TmhYcXlWdm04RUZGLUFtbFduSWNYM3lZcEYxNFluLVVaN3d2SExmTmFwTHRtTXN5dlJoMklDRDFGSkNzQ2dMQVhQUnlEQ0VWZkRjZXlUYUhyaV9HRHE5VlNpaFUyUTFJUHVUa0s0NlVDTVF0N3J5OXZqdmpBcUNwZm1hVjN6LUxyTQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">감기</span>
@@ -528,16 +538,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “골관절염” → 기존 적응증</span>
 
 출처: [전자신문](https://news.google.com/rss/articles/CBMi-gZBVV95cUxNVTljbk1Vdy1KSGJmbWdMOWhaRjhwZVlWdEg3SG9oLVFzME40OTczbTVOZEc5UGVJSVRWMlNubXpGTzJrLTJrVFI5QzUzc1JYOTIyRkQ0OVdKM1EzNXJ0RFZDQ3Awa0ktVDVYUWIwXzR2dEx6OVVxNE9MQS1heGZOWW15MER5Y2lqb1FQZzdkcWtFU0pCQjdXbVFEdjJfLWNWYS1mOGl2UnJHMEFOeldmaWM4VlRWd1VoVEFURm9vcnVhVU10OVNtVDZMX0lhQUE1MXBmUEFvUFluS1JkakpIc0g5YUdQUmpGeWFUellVbzJDRVFkSVpNazBhVzhXOXpwd3JpRkdRdnpBUDhfY0FHdlBLOUU3Z2dMRGdNSXM3NWV1WUEycWRZNWVlYUYwLTNER0pQTlF3emdPdi1NSUZWRjNrVmRRNmlDTl84VkRZOVNGdm1Fc3Z3TnczQ05PbEhKT2JrcXc5cUh3enlDR3haOWJYZFpfTDNURGt4SWJIcmFMY0NMcWprTHNoTUFrTDBNb19yVEZ5VEdZR05kY1VkUThUZDY5dHFpeDNqLUtPbndVWEJRa3JNMEtZTTV5dXdheUFEVEJuTnMwSE9TUW9IVUdNSi1lczVZSWhhWk03c0s4SXNIbzJkQ2M4RlpTR1NUZG84bmF4OGtrNWJaYzdZTWZYNlFrVWpTZzNZMmtYOU0ybnZVMTR4QVNrUlFTc2VuYnhBV1V4S05Ba3ZPRzFiM1NrSmI0ZVNvYXhhWmRoS2w2U3RTMEIwc3dWMTViQ0hUUlQwOFZVbXMyM3pYRGJjc05JVkNBRHVnSWJIVVp5Vk53dHptWmVMSVlzVVQxcGNoSVZNNVBZT21BYmVGa2RqWG83OWQwbS1MeGpvRlNUTWdwZ19XSFRIbVVYSDBvTll0eGZhZGFXWmhPY3h2NEc5Q09VNXBPalpxempqSUdSejRvdFpxT19HQ0poRzkxbzRRVi03S3VIWGFhdm1jRzhpZmVtWUxnczJzaER2cktrTmx3WThlajFvVU1ib2pwbWMyUURWRVFId05JWDVoU2hvYVVJVXJFTm1NMlJnUThZbkpFRGladXdkU1o2UmtpLUtNNmczSVFIZ01lYThvUVBUdk9SQWJiOTlfeTZoOEhsNkRKZ2oxLXNtNHNhSHhVR1NlNVpjai1rVWdYZw?oc=5)
-
----
-
-### [리센느 원이, 12월 19일 팬사인회 불참…감기·발열 증세로 휴식 권고](https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMmhwWjJhTnlSY3FGQnVLQ0RoVVg2c0F3X2dtOEYwWVdnUWZSai1KbUIyWlJMN0RIdXFxeFJ2cVprSDkzT0MxWnNyUU1GSnFkNFZITVVpLWsyNEhlYXpJcjJTelFoRTlmUGxfOEYyLTZRX2Fm?oc=5)
-
-2026-12-19 <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “감기” → 기존 적응증</span>
-
-출처: [스타데일리뉴스](https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMmhwWjJhTnlSY3FGQnVLQ0RoVVg2c0F3X2dtOEYwWVdnUWZSai1KbUIyWlJMN0RIdXFxeFJ2cVprSDkzT0MxWnNyUU1GSnFkNFZITVVpLWsyNEhlYXpJcjJTelFoRTlmUGxfOEYyLTZRX2Fm?oc=5)
 
 ---
 

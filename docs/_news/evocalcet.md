@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Evocalcet 관련 뉴스는 무엇인가요?">
-<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (26건)
 
 ### [29세 남성이 신부전으로 사망했는데, 이는 흔히 "맛있는" 습관으로 여겨지는 질병이다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjA3TmV5eHJqTUFWYkdyX1QzWUsxdzVlbFE4T2RrclpkS1ZEa3RYenlVWTBnOGdoVFVLLVFTUmR3aWwzSTk5aC1QbGItNVRQZ2QwLXdWM1BoSjB5OTk2MHhLanE2N19uX0VOYzJ0Rkh2dmR3SDVrYnlTZjhIc2dIYkNnZGY5eFRETF9STng1YUlrYWtYdjhwbGwwV0ZQMkVCWGV5d3U1V1A?oc=5)
 
@@ -129,16 +129,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “췌장염” → 예측 적응증 ‘췌장염 (pancreatitis)’ (L5)</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE50TDdMVVRESHJ1YXdJM25FX1g0bmMyYWwxeHVPVWZLdGVqMzRkQzYwaG9xbDMwR2NyaHZ1VGV3YnZhVnBCV1A0M2p1aENkUFdWczM2cENPOFRhYXhIcjJ1dEMySG1DNnN3MUJ4dnd4SzZjTEFaY3llYUlCbENDUlE?oc=5)
-
----
-
-### [[의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">위마비</span> <span class="news-indication-tag">신부전</span>
-
-<span class="news-basis">연결 근거: “신부전” → 기존 적응증</span>
-
-출처: [경기메디뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQW9MMV9GMWVVcW1CRGFxUE8zcjVFT2xuaWhaUDhCWmRYRlNfU1dGMDBJbmxhamFGbXp2TGRneHpaU1NBZWtwRmc3NTlia3NIQXRsSFMyOHZNU2NBMjNIckw1b2NiTWZDYzBJ?oc=5)
 
 ---
 

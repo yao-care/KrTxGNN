@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "치매 (alzheimer disease) 관련 뉴스"
+title: "알츠하이머 (alzheimer disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "치매 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
+description: "알츠하이머 (alzheimer disease) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 3개."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2027-01-01
 ---
 
-# 치매 (alzheimer disease) 관련 뉴스
+# 알츠하이머 (alzheimer disease) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="치매 (alzheimer disease) 관련 뉴스는 무엇인가요?">
-<strong>치매 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 3개입니다.
+<p class="key-answer" data-question="알츠하이머 (alzheimer disease) 관련 뉴스는 무엇인가요?">
+<strong>알츠하이머 (alzheimer disease)</strong> 관련 뉴스는 현재 <strong>50건</strong>이며, 관련 의약품은 3개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘치매’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘알츠하이머’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,22 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [비싼 뇌검사 하지마세요…의사도 틀리는 치매 진단, 피한번 뽑았더니 [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncVpyTmpfT2kxSV96bGVPMUpnb2NmWFhYMGs0aWVBODJqSUhBOHRWdm9kZ1ZEdThXWWlHbHR4VzJsVjBSMHE4UmJWamFtVG9TMUtPaXl5SmNjd1hUcDd1eTl3?oc=5)
+
+2027-01-01
+
+출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncVpyTmpfT2kxSV96bGVPMUpnb2NmWFhYMGs0aWVBODJqSUhBOHRWdm9kZ1ZEdThXWWlHbHR4VzJsVjBSMHE4UmJWamFtVG9TMUtPaXl5SmNjd1hUcDd1eTl3?oc=5)
+
+---
+
+### [연구 결과: 노년층에게 하루 단 5분씩 빠르게 걷는 것만으로도 놀라운 효과가 나타난다.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQWc3YVZCSnczVWlWZTJra29PaFVWTTdlVzc1XzZjclJUa0RqaDNUSHJjQ3dWUWdzalhGeEhSZGxrMnNlS0ZudlNDWmNmOWxuY2NldFBoZ2d3X0VuSm80UkxtSV9sWmIxM2tlSEh4eU8zOGhTOEZNNVJhQ2RxOUR6cGMzdFlnRzVJSjQyUTRBVVFCRktEUTlYYjh2N3FCN0s5SEE?oc=5)
+
+2027-01-01
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQWc3YVZCSnczVWlWZTJra29PaFVWTTdlVzc1XzZjclJUa0RqaDNUSHJjQ3dWUWdzalhGeEhSZGxrMnNlS0ZudlNDWmNmOWxuY2NldFBoZ2d3X0VuSm80UkxtSV9sWmIxM2tlSEh4eU8zOGhTOEZNNVJhQ2RxOUR6cGMzdFlnRzVJSjQyUTRBVVFCRktEUTlYYjh2N3FCN0s5SEE?oc=5)
+
+---
 
 ### [새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연결고리 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNlBhMFNBOVB4VE9tdGlIcHVpX3RUOEM2YWxuYnpwcVhZbUxwZ2JNV1ZGY1hiUmxZdVVVeEYxWDNVOXloY01udThvc25XaHdkWnhEcVR0Yy1GNlcyN1prbklodw?oc=5)
 
@@ -415,22 +431,6 @@ last_modified_at: 2027-01-01
 2026-12-24
 
 출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4OVNBNzg5QjZ6cnJrdE51a3AwSkRaeW9XSGdmTkdkQ2IwYnpYV0VSSE5tOEJMcU9yQ01vUy1CcDNaS2ZPOEpnSmVpdXl3cWt6NVlOTA?oc=5)
-
----
-
-### [치매 위험 낮추려면…무엇을 먹고, 무엇을 줄여야 할까?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GNmptcHZXV29Fc3dYRTVBSm4zVlIycmpkcHgteGpXb0tNN2N1RlFDRkJDdzVFemU1MW1qUFp2U29HUQ?oc=5)
-
-2026-12-24
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GNmptcHZXV29Fc3dYRTVBSm4zVlIycmpkcHgteGpXb0tNN2N1RlFDRkJDdzVFemU1MW1qUFp2U29HUQ?oc=5)
-
----
-
-### ['mRNA 치료제', 알츠하이머병에도 효과 입증](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
-
-2026-12-24
-
-출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTFBnblhsZm55c1I1M0ZYZUhFSExLMVdlVGlzdDRoRXlJZUtNblg5bHE2Z051OE54bVUxTHVLSGRTUmVhYVQ5?oc=5)
 
 ---
 

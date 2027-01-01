@@ -39,6 +39,56 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [“암 위험 급등”… 내과 의사가 ‘먹지 말라’ 경고한 음식](https://news.google.com/rss/articles/CBMif0FVX3lxTE96ZU5ySWs3MUpIQzFNQTdCS1FlSXRsa3VKaEhvYklmRUFLZG9heUVJeHdSODRyY0l0bDlNd3lNM1hrM0w1bVRSZ0dSUGt5cXBXNVNTNjhwdEQxb01zNmRqM0pmY0tJOHA5Wk16Yk4wX0JtTkJyeldJTEtMZ0NtckE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE96ZU5ySWs3MUpIQzFNQTdCS1FlSXRsa3VKaEhvYklmRUFLZG9heUVJeHdSODRyY0l0bDlNd3lNM1hrM0w1bVRSZ0dSUGt5cXBXNVNTNjhwdEQxb01zNmRqM0pmY0tJOHA5Wk16Yk4wX0JtTkJyeldJTEtMZ0NtckE?oc=5)
+
+---
+
+### [가슴에 ‘작은 멍울’ 생긴 60대 여성… 유방암 아닌 ‘폐암 4기’](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hbEY2MXpEWGVMeFBmZ25nSnd3ZEozLTBtSF9WNTN1cWlBMUZPZHdyYVpvNlh5ajR0dk42ZmEwYUJOUzF2R3RtLUw3S1VSdzRPQWYzNTFUMERBbTdfNnd3NUlZckhORUF1R0hUZ3RmZEdLMmF3bnFyTjNNY1U3TFk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hbEY2MXpEWGVMeFBmZ25nSnd3ZEozLTBtSF9WNTN1cWlBMUZPZHdyYVpvNlh5ajR0dk42ZmEwYUJOUzF2R3RtLUw3S1VSdzRPQWYzNTFUMERBbTdfNnd3NUlZckhORUF1R0hUZ3RmZEdLMmF3bnFyTjNNY1U3TFk?oc=5)
+
+---
+
+### [유세윤 대장 용종 제거…“암으로 갈 수 있었다”](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTaWNjQjVLR1ZMWmNKcjZQTkhEdnU0Sk1SS1dpcmpkeFY2QlAwQUgtMEladWl6aW53TDExcTlCVFZ3UnhSbWJ2XzdNZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTaWNjQjVLR1ZMWmNKcjZQTkhEdnU0Sk1SS1dpcmpkeFY2QlAwQUgtMEladWl6aW53TDExcTlCVFZ3UnhSbWJ2XzdNZw?oc=5)
+
+---
+
+### [유세윤, 건강 이상 고백 “암으로 갈 수 있었던 선종성 용종 제거” (독박) - iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qZ2VtWmVDQUJnUWhpUC1Id25VeEIzb1djR25tYlFfbld5WTg4WjJOUFhKYnBVLXVpQWhzRGtBMWhPcWh6b2tTdmtOSlV3S2pWcG53SQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">선종성 용종</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qZ2VtWmVDQUJnUWhpUC1Id25VeEIzb1djR25tYlFfbld5WTg4WjJOUFhKYnBVLXVpQWhzRGtBMWhPcWh6b2tTdmtOSlV3S2pWcG53SQ?oc=5)
+
+---
+
+### ["암으로 갈 뻔했다" 털어놓은 유세윤…뜻밖의 건강이상 고백](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iQUppd1ZQZ1UyZXd6SXVNN0ZjSXJiREFZeGJmZkFadUt3a0hWNXNURVVKQnRtS3lzMkFYRW53VWJDamtLR2ZpdkNlclRIVlhXWmJzYXBfd0VmUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iQUppd1ZQZ1UyZXd6SXVNN0ZjSXJiREFZeGJmZkFadUt3a0hWNXNURVVKQnRtS3lzMkFYRW53VWJDamtLR2ZpdkNlclRIVlhXWmJzYXBfd0VmUQ?oc=5)
+
+---
+
 ### [韓 시멘트 발암물질 기준 ‘EU의 10배’…6가크롬 검출량, 1년새 55% 급증](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BamZsS1g1ZnplcDBsdTFRVl9ReUhrZGFRUlNhNXlRVU5DNEkxRTZ4U01yZ0Yzc1k2UXZhNVV6TnpXYS1FRU5DLWFaMUVNM3VxT3fSAVNBVV95cUxOVUthR2NZNnRaZjhVNXBkWEFtNTdwb1lnN19HZmJDV01qOWVoYTA4bnlYblJZYzRhbU1lNTBXdXBRSDNQVU4tdXVuTVB5WkpxZW5Hcw?oc=5)
 
 2027-01-01 <span class="news-indication-tag">암</span>
@@ -69,6 +119,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [유세윤 “최근 암으로 갈 수 있었던 선종성 용종 제거"…장동민 건강 기원 (독박투어)](https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3dEa3lidmNiU0lrbXVTRVJPbUs0endYdGs0NUEzUWRKRVhMcUZTU1NLZm9tNUg3VzNFWTdxZG8yMXpMRGNoZG80WTBMNl9pTmQ5anNKNTNDZW55dS1fNGJFcDc5Y3BJRU1BX0FaYnFmQmFmOTRtR0ZNQVZTaTQzT1REeTbSAZgBQVVfeXFMUDIzeDJHbklLbHF4WGtDVFdORjFtTUtNcEpJMllGX0lqUUdDVnl4bDAxUzNsWEo4VWEtcHlxVTZjUWNHNEoyQ2hpSDE1VFRWX3hwQXlPbU4yMGtnNmxVUDhVMEdGVmw1bDhjaE9UODNTbllUMFBjMlVYemxGSTFlbXh6Wnc2SGF5YjROY0pQZEw3cXZFdzlCb2E?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">선종성 용종</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3dEa3lidmNiU0lrbXVTRVJPbUs0endYdGs0NUEzUWRKRVhMcUZTU1NLZm9tNUg3VzNFWTdxZG8yMXpMRGNoZG80WTBMNl9pTmQ5anNKNTNDZW55dS1fNGJFcDc5Y3BJRU1BX0FaYnFmQmFmOTRtR0ZNQVZTaTQzT1REeTbSAZgBQVVfeXFMUDIzeDJHbklLbHF4WGtDVFdORjFtTUtNcEpJMllGX0lqUUdDVnl4bDAxUzNsWEo4VWEtcHlxVTZjUWNHNEoyQ2hpSDE1VFRWX3hwQXlPbU4yMGtnNmxVUDhVMEdGVmw1bDhjaE9UODNTbllUMFBjMlVYemxGSTFlbXh6Wnc2SGF5YjROY0pQZEw3cXZFdzlCb2E?oc=5)
+
+---
+
 ### [HPV 백신, 자궁경부암 90% 이상 예방…국가예방접종 지원 대상과 접종 횟수 정리](https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6SWZtRmUtem5uTjFMQTRSSy00OTNqREluV0lYTElBdmlGa0l1V3dST3VOMlp6eTdPTTRZTFJXWTg1c2g1VWJUUDhB?oc=5)
 
 2027-01-01 <span class="news-indication-tag">암</span>
@@ -86,6 +146,56 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRDhwWVB5cDZDamMzVHBnT0ItRGUtd0Q4Y0JPcEI2RW5GUWdjQ1lFd0xQYkwyNTZTblJzYmdqWUhXbzhTQ3JacHc2aDA3Skkyd0RJajE5UU9uWWZ6OHF2UzUzTTQzRzFWWlNSdkV2MUEta3lfcDkwQ1ZxNmNmYkduRk5WaTNhUQ?oc=5)
+
+---
+
+### [글로벌 폐암 치료 변화 이끌 WCLC 2026 핵심 임상 8선](https://news.google.com/rss/articles/CBMickFVX3lxTE1GMHhnMkJyVzNEVmhNYWQtSF8zZk1sSS1DNTRJb3JUMzd1ZUxPMUc1cnFEUG9paXQzWk1IdnZ6R1prX1NTUVdIck9xQS1BV0dDRTZOWEl0UHlFNUhIUkNkQ0c0R3czR0g3MnFKVkE0cVRsZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMickFVX3lxTE1GMHhnMkJyVzNEVmhNYWQtSF8zZk1sSS1DNTRJb3JUMzd1ZUxPMUc1cnFEUG9paXQzWk1IdnZ6R1prX1NTUVdIck9xQS1BV0dDRTZOWEl0UHlFNUhIUkNkQ0c0R3czR0g3MnFKVkE0cVRsZw?oc=5)
+
+---
+
+### [유세윤, 뒤늦게 건강 이상 고백했다…"암 될 수 있는 선종성 용종 제거" ('독박투어')](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwVlNuT2FEZHRPY0hKMFBaQW5uR3ZOSjgwV3ZCbHZIZ1A4ZGNQdXdKakhvbUVOUEpIVDM5ZVFveWc5SE45aW5iXzI4RTB0TUM3UWR4ME5ZNGM0SEE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">암</span> <span class="news-indication-tag">선종성 용종</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [텐아시아](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwVlNuT2FEZHRPY0hKMFBaQW5uR3ZOSjgwV3ZCbHZIZ1A4ZGNQdXdKakhvbUVOUEpIVDM5ZVFveWc5SE45aW5iXzI4RTB0TUM3UWR4ME5ZNGM0SEE?oc=5)
+
+---
+
+### [유세윤도 “암으로 갈 뻔, 최근에 제거했다”…50대 남성 암 발생 1위 ‘대장암의 씨앗’ [헬시타임]](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5T2lQM2hsdEZVZXZNQmNHV3ZkQU0yNi1JUDRKYVJfZVlqSlpEN2NuTmFWYWNva1ZPWWdLT0ZkcExtdWNCZ2tZaEpxNzByRTNRUVHSAVNBVV95cUxPXy1kRnAwQUlDbl9xN2xtNU15SXpnUktWLUFxaUVFak1MbjFzUHhNeFlETE5xcENZMHNPdFduUUgyYy0xT1NhVmhIVDdaTDlreHp1cw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5T2lQM2hsdEZVZXZNQmNHV3ZkQU0yNi1JUDRKYVJfZVlqSlpEN2NuTmFWYWNva1ZPWWdLT0ZkcExtdWNCZ2tZaEpxNzByRTNRUVHSAVNBVV95cUxPXy1kRnAwQUlDbl9xN2xtNU15SXpnUktWLUFxaUVFak1MbjFzUHhNeFlETE5xcENZMHNPdFduUUgyYy0xT1NhVmhIVDdaTDlreHp1cw?oc=5)
+
+---
+
+### [“몰아서 마신 술 괜찮다?”…간 딱딱해질 가능성 매일 한 잔보다 2.8배 높았다](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaHJjTXZWc1dBLXk4TnRpNEM1aFk0V0Q4R0N0aHBtMDktUXFfLVJYZU93NVpYZTNZc1pDX0p3bDdqUm11SklfLUdyOXNiZ091VE5nYm94LULSAVdBVV95cUxPVXhZOVdFM01ZMHVncmRwWDlDcnhNOGp4aFlEN1dMbHRTTlE3Z2ZNMDBsTEpYMXFSYWZXNmhHb2FLeHNfMFViTW1XNWtoV0VUUWlUYkJtSVk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">암</span> <span class="news-indication-tag">심혈관질환</span> <span class="news-indication-tag">간질환</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaHJjTXZWc1dBLXk4TnRpNEM1aFk0V0Q4R0N0aHBtMDktUXFfLVJYZU93NVpYZTNZc1pDX0p3bDdqUm11SklfLUdyOXNiZ091VE5nYm94LULSAVdBVV95cUxPVXhZOVdFM01ZMHVncmRwWDlDcnhNOGp4aFlEN1dMbHRTTlE3Z2ZNMDBsTEpYMXFSYWZXNmhHb2FLeHNfMFViTW1XNWtoV0VUUWlUYkJtSVk?oc=5)
+
+---
+
+### [타그리소, 8년 OS 입증…폐암 보조요법서 압도적 성과](https://news.google.com/rss/articles/CBMibEFVX3lxTE9lUFlXR2VkQXVaYUdZVlNFZnFDR2lPbFJRQllQMktzU0ZGWXVUUHZTMW81Q2pEcEJqMHl6SEUtTGswOEQ0SHRtSDZvZ0Juangxek52VFVEa1lZTkVFYVotQjg4dWVJeDluYzhUVQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [메디칼타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE9lUFlXR2VkQXVaYUdZVlNFZnFDR2lPbFJRQllQMktzU0ZGWXVUUHZTMW81Q2pEcEJqMHl6SEUtTGswOEQ0SHRtSDZvZ0Juangxek52VFVEa1lZTkVFYVotQjg4dWVJeDluYzhUVQ?oc=5)
 
 ---
 
@@ -109,6 +219,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [면역항암제, 피하주사로 경쟁 2라운드…항암치료 지형 변화](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJMEF0TGFjTU9NSlE0Ymx5c2VrTzVrUzNnVHNiVVlxTC1jYy1VZW5pQ2JFYnBudDB0MHZER0o1RkU1c3FtZjFyd055TDZlODAx?oc=5)
+
+2026-12-31 <span class="news-indication-tag">항암</span>
+
+<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJMEF0TGFjTU9NSlE0Ymx5c2VrTzVrUzNnVHNiVVlxTC1jYy1VZW5pQ2JFYnBudDB0MHZER0o1RkU1c3FtZjFyd055TDZlODAx?oc=5)
+
+---
+
 ### [생후 4일 된 영아의 몸무게 절반이 넘는 종양을 수술로 제거했다.](https://news.google.com/rss/articles/CBMingFBVV95cUxQVkc1bjJ5dDloeVdpR3E2UldMbUdGZU1QR2ZEYi1GMGhqLVJoRjdEWkxDSG5hUDlZcFRoZ2I5V3FnRUx4UTFVZkRfcWw2VEV1WFktNkYzY19HTUROZmFpZGlaWW04aGpnNkx6RWw0Z2YxZUVRQTB6eTZpV3kzWktoQkl1aVVXM1NwMG5uRDMtc0VWbk9Xd1pCSnVpTVM0QQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">종양</span>
@@ -126,6 +246,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4UUxBNlZOYlZWQjZNZDNyNnBoVENma05rSnkzbmplXzRqazNMQWY2V2JFS05KUVdrRmpxMnJVWEQ0aUt6dHBXWUdMeHJaLTBDQUYwcDk1TUd5ejE3eDhDdFpNQTl2bjREX0pHbw?oc=5)
+
+---
+
+### [“아프지 않게 해주세요”…간월암서 나온 유세윤의 용종 제거 고백](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0ZzN1A0Rmk3SGUwNS1hc2lQdkxsTnJJRmJ6Qk83Yjg4WEFNMWYyZjFhMGF4V2I5VkFyaGplVUxvT1hnS3hqNEhDdDlMRWFCVEo1UWFtUFVqU1pVbEhLUzd5QkM3Z3VHYU1KV1A2WEZUMmRzOHFnNXNiTk55Y3FXWTFTNG94SGhx?oc=5)
+
+2026-12-31 <span class="news-indication-tag">암</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [뉴스와](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0ZzN1A0Rmk3SGUwNS1hc2lQdkxsTnJJRmJ6Qk83Yjg4WEFNMWYyZjFhMGF4V2I5VkFyaGplVUxvT1hnS3hqNEhDdDlMRWFCVEo1UWFtUFVqU1pVbEhLUzd5QkM3Z3VHYU1KV1A2WEZUMmRzOHFnNXNiTk55Y3FXWTFTNG94SGhx?oc=5)
 
 ---
 
@@ -179,6 +309,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [올해 약가협상 항암제·국산 신약 '약진'…마운자로·뉴베카는 '고배'](https://news.google.com/rss/articles/CBMib0FVX3lxTE5FWXZPd25nZnpPSkh6VVJ4cl9ySDl4WGNWd3lMRmc1c05OdW5iek5ERV9pSkhuSkRvbFFoalRvR0czTGNlaldqc0EyazcydDV6b2RDOXVGQmpOVGduZ3pVcEltY2tQRThMaVkzWDg1OA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">항암</span>
+
+<span class="news-basis">연결 근거: “항암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [메디팜스투데이](https://news.google.com/rss/articles/CBMib0FVX3lxTE5FWXZPd25nZnpPSkh6VVJ4cl9ySDl4WGNWd3lMRmc1c05OdW5iek5ERV9pSkhuSkRvbFFoalRvR0czTGNlaldqc0EyazcydDV6b2RDOXVGQmpOVGduZ3pVcEltY2tQRThMaVkzWDg1OA?oc=5)
+
+---
+
 ### [자궁경부암 예방하는 HPV 백신… 한국에서는 왜 유독 접종을 적극 권할까?](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvLWRNVmN4QjRYMlVBa3VvX0xCekV2U0dWampWeGVhbVN4Qjk4eUQ4MU9lalluM1hZU2ctWGdQeHpVX3RQVERuYkxDUk5mbG5MRFZIRTljS3BjUWFfUlZDdGl0TFVBdGRwbXc?oc=5)
 
 2026-12-31 <span class="news-indication-tag">암</span>
@@ -209,16 +349,6 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiREFVX3lxTE5iR1hkNTF5SFlSWE9oR1hrYVkyTEpBaFZmMFZXV1BnWTVMUktfR19qcG41LVRlaTlscXc1MjNndjZCWVFP?oc=5)
-
-2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">비타민D 결핍</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiREFVX3lxTE5iR1hkNTF5SFlSWE9oR1hrYVkyTEpBaFZmMFZXV1BnWTVMUktfR19qcG41LVRlaTlscXc1MjNndjZCWVFP?oc=5)
-
----
-
 ### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
 
 2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">비타민D 결핍</span>
@@ -226,6 +356,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
+
+---
+
+### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiREFVX3lxTE5iR1hkNTF5SFlSWE9oR1hrYVkyTEpBaFZmMFZXV1BnWTVMUktfR19qcG41LVRlaTlscXc1MjNndjZCWVFP?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">비타민D 결핍</span>
+
+<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
+
+출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiREFVX3lxTE5iR1hkNTF5SFlSWE9oR1hrYVkyTEpBaFZmMFZXV1BnWTVMUktfR19qcG41LVRlaTlscXc1MjNndjZCWVFP?oc=5)
 
 ---
 
@@ -396,146 +536,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUVZPSlhzU3F5cVUwLWs2dWNFQWExaXAwdDRtek83d0VUUnBaaEhvbWFXUjBoVF9xWmdqTDVnRE9zQ1oxdDFqalA1RmVYQ2xuclRIOGRuY3FOWmY2dUVUWmQ5cklwUlZsdDRmTA?oc=5)
-
----
-
-### [내성 유방암이 갈아탄 성장 경로, FRA1이 열어 준 새 표적](https://news.google.com/rss/articles/CBMiU0FVX3lxTE41Ymg0T1pEclh3LUN4WUkzekxLbTBPdTkwb1hyXzdzcEVFSmdkZDRSaTZyVlJ6dDRBbWtEb2pSVVBfcG9NWUw2ZFZvTFhMLWFOcUNR?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE41Ymg0T1pEclh3LUN4WUkzekxLbTBPdTkwb1hyXzdzcEVFSmdkZDRSaTZyVlJ6dDRBbWtEb2pSVVBfcG9NWUw2ZFZvTFhMLWFOcUNR?oc=5)
-
----
-
-### [식물성 식단, 식품 구성별 혈중 대사물질 차이](https://news.google.com/rss/articles/CBMiZkFVX3lxTE94UEx5T09UVkVINTQtV0N1RkN2X1VjSGRkMmtkUFlkZzVMQUNUUHh5dkk1NmpMaUR6WWJPbFlwTjBlVHVkQ0J1THVSNVlhLUZWc1p3YUUySnB6cVFOSmlDd2o0UUxDUQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span> <span class="news-indication-tag">심장병</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [비건뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE94UEx5T09UVkVINTQtV0N1RkN2X1VjSGRkMmtkUFlkZzVMQUNUUHh5dkk1NmpMaUR6WWJPbFlwTjBlVHVkQ0J1THVSNVlhLUZWc1p3YUUySnB6cVFOSmlDd2o0UUxDUQ?oc=5)
-
----
-
-### [“햄 대신 먹어야겠네”… 암 사망 위험 낮춘 ‘닭고기’](https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY253VEdiOWhBZS1lQ2dtMENxT0NhdTZ1QW95RDZwUnhXVzN3SnpuQzE3M0FSYmEzbFhNTWxYXzVhc2t1V2MxR2hSeG4tc3RNeXJYbWh3VTVqWUMwQ2VRMXlRZ0k1b2RBZnljRXF5SGdLUUpxTkVoRW5jQ3QtYnc?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY253VEdiOWhBZS1lQ2dtMENxT0NhdTZ1QW95RDZwUnhXVzN3SnpuQzE3M0FSYmEzbFhNTWxYXzVhc2t1V2MxR2hSeG4tc3RNeXJYbWh3VTVqWUMwQ2VRMXlRZ0k1b2RBZnljRXF5SGdLUUpxTkVoRW5jQ3QtYnc?oc=5)
-
----
-
-### [“백신도 맞았는데” 자궁경부암 걸린 의사, 600번 찾아간 곳](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIalpVRWhwQ3NvMUJMdlQ0ZXludGlZTXhPeWYtR3BNMFJFa1JkUFJVTlpyUmphNWhpdko5dzNheU5FRTZ1cmYzV2ItNDdTQjE0blZtdTZqODJaeU5kUnBfV19n?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIalpVRWhwQ3NvMUJMdlQ0ZXludGlZTXhPeWYtR3BNMFJFa1JkUFJVTlpyUmphNWhpdko5dzNheU5FRTZ1cmYzV2ItNDdTQjE0blZtdTZqODJaeU5kUnBfV19n?oc=5)
-
----
-
-### [성북구 "2027년 달라지는 국가예방접종 미리 확인해야"](https://news.google.com/rss/articles/CBMicEFVX3lxTE5wSVllc09sZmJuNEJEcE9zMElQc0hOb28ta01jVHpKTS1Ucjl2YnNoUy1DeFRZdkxudWs1SjcxenpOaXQyb1gzLWpTMi0yWFNNU0E2TVFuODBjeElLbm8wYWJDeHZyVVlfaUMyN2twb0g?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [산경일보](https://news.google.com/rss/articles/CBMicEFVX3lxTE5wSVllc09sZmJuNEJEcE9zMElQc0hOb28ta01jVHpKTS1Ucjl2YnNoUy1DeFRZdkxudWs1SjcxenpOaXQyb1gzLWpTMi0yWFNNU0E2TVFuODBjeElLbm8wYWJDeHZyVVlfaUMyN2twb0g?oc=5)
-
----
-
-### [위 분문부 선암종 동반 피부근염, 수술적 치료와 다학제 관리의 중요성 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tZHhQMHJYM29td2I0NDJGQ1lTNDZZajdheFhiQ1hwbmhGYzN6MkphQ245RjEwcEtsQ0xIN3BfenBqa3hqTTFEZGhfcVRSeUR0UGJncg?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span> <span class="news-indication-tag">근염</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tZHhQMHJYM29td2I0NDJGQ1lTNDZZajdheFhiQ1hwbmhGYzN6MkphQ245RjEwcEtsQ0xIN3BfenBqa3hqTTFEZGhfcVRSeUR0UGJncg?oc=5)
-
----
-
-### [[사회/의료] 호찌민시 15~49세 여성 사망 1위 암… 절반이 생식기·부인과 종양](https://news.google.com/rss/articles/CBMicEFVX3lxTFBVMU1aSk1FLWpQYjhGQWZ6b3NJcUZwbkViYWhfSWJISHl3QUpUR0hfNkZDUVI5bjNZNWFlTkV0Vjh5MDZuX0dQMmNYekhlVXp1aW40cnA5TnlMSjJITG9HYkdIQldwbl9oUWcyd09nejE?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [굿모닝베트남미디어](https://news.google.com/rss/articles/CBMicEFVX3lxTFBVMU1aSk1FLWpQYjhGQWZ6b3NJcUZwbkViYWhfSWJISHl3QUpUR0hfNkZDUVI5bjNZNWFlTkV0Vjh5MDZuX0dQMmNYekhlVXp1aW40cnA5TnlMSjJITG9HYkdIQldwbl9oUWcyd09nejE?oc=5)
-
----
-
-### [비타민 D, 결핍인 사람에게서만 암 사망 13% 감소 가능성](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qZm9kelVKQlZUTWl3al9WVEdFRHU3b2ktT2FMdEhhb2NTbV82LWdKMVNiQkpNY3g0NFVqUUZBdmNqOEtieGlMUG1B?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [뉴스N연합](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qZm9kelVKQlZUTWl3al9WVEdFRHU3b2ktT2FMdEhhb2NTbV82LWdKMVNiQkpNY3g0NFVqUUZBdmNqOEtieGlMUG1B?oc=5)
-
----
-
-### ['8만원 혈액 검사'로 폐암 잡는다…DNA 분석 없이 정확도 93%](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxazc4MjZLTGR1NkxsZUtVUkFKWkZuNlpUenQ2ZmRUVEMyUnVlUHUyUGhGZGtaT19QcHM1RHZqb014M1BSSk94OHpoZ0ExekVZemVubmxB?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxazc4MjZLTGR1NkxsZUtVUkFKWkZuNlpUenQ2ZmRUVEMyUnVlUHUyUGhGZGtaT19QcHM1RHZqb014M1BSSk94OHpoZ0ExekVZemVubmxB?oc=5)
-
----
-
-### [대장내시경 안 받고도 대장암 찾아낸다…새 대변검사 90% 검출](https://news.google.com/rss/articles/CBMiXEFVX3lxTE84VmxFOGRpSmZrU3BFTWMwVkRRTWdlVjNXeDc0elNLaTZBMzBoMmp3NkdFUmd6cjdXWmppVlJpUU9SLVNINEtxS3RPOVJTX1lrbWJxMUtRVHRPLUFi?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [KNEWSLA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE84VmxFOGRpSmZrU3BFTWMwVkRRTWdlVjNXeDc0elNLaTZBMzBoMmp3NkdFUmd6cjdXWmppVlJpUU9SLVNINEtxS3RPOVJTX1lrbWJxMUtRVHRPLUFi?oc=5)
-
----
-
-### [비타민 D, 결핍인 사람에게서만 암 사망 13% 감소 가능성](https://news.google.com/rss/articles/CBMiU0FVX3lxTE85WTVuVE9XRmtYV1NKUDhMb2NIUnVaUFFocWI5ZnBLa0xNUGJ4bHhlTVAzeXVaRDVMSnBBWDM0NTlXMXR4XzE2SlZISEt5TkUyMTQ0?oc=5)
-
-2026-12-29 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE85WTVuVE9XRmtYV1NKUDhMb2NIUnVaUFFocWI5ZnBLa0xNUGJ4bHhlTVAzeXVaRDVMSnBBWDM0NTlXMXR4XzE2SlZISEt5TkUyMTQ0?oc=5)
-
----
-
-### [[칼럼] 100가지가 넘는 ‘소아 뇌종양’…진단명 읽는 법과 최신 치료법](https://news.google.com/rss/articles/CBMickFVX3lxTE82bXZ3eXp6NWFyNGVJWkxPb0w2dG1tNEZNUzhzYWxVZmYtZEtTWllqRGdxTmEtcFpyVVpKVW5UejBncUY3bktvNDVmYVhEdndCWFhSSzBXSEV5VHY3UGFGVWdQaGY5X1RXa2RJbEtQZEZ2UdIBdkFVX3lxTE44ZG9GckNWcTQzMFZkY0VvVXRCQmlEZzBoNGZWUUpZdWExMF9YVmFKUzdxbzBOMnlUZi03X2ZwYWxmVzZnQllNdXNISmgzdmFQUFhZeFJKQWE5bVpQbF93Tmlrb1RTMU9QaHVMRDBlSC1haWViVmc?oc=5)
-
-2026-12-28 <span class="news-indication-tag">종양</span>
-
-<span class="news-basis">연결 근거: “종양” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE82bXZ3eXp6NWFyNGVJWkxPb0w2dG1tNEZNUzhzYWxVZmYtZEtTWllqRGdxTmEtcFpyVVpKVW5UejBncUY3bktvNDVmYVhEdndCWFhSSzBXSEV5VHY3UGFGVWdQaGY5X1RXa2RJbEtQZEZ2UdIBdkFVX3lxTE44ZG9GckNWcTQzMFZkY0VvVXRCQmlEZzBoNGZWUUpZdWExMF9YVmFKUzdxbzBOMnlUZi03X2ZwYWxmVzZnQllNdXNISmgzdmFQUFhZeFJKQWE5bVpQbF93Tmlrb1RTMU9QaHVMRDBlSC1haWViVmc?oc=5)
-
----
-
-### [연휴 기간 동안 피부 건강을 위한 3가지 팁 - The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fbTdBNFlfc3V3YndIWUwyOVhia2dxdVRyOXI4OTlHNlc0NFBVaFJnbk13QlFmQmpvRF9qVkw3QlBlYlR5SWlCOW1tbV9MVUU2djhEVDE1S0JRa1VuTGxYcU0zRjRJWDV3UjRIcjU3eEFVNkxwRlpuZFNMYw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">연결 근거: “cancer” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fbTdBNFlfc3V3YndIWUwyOVhia2dxdVRyOXI4OTlHNlc0NFBVaFJnbk13QlFmQmpvRF9qVkw3QlBlYlR5SWlCOW1tbV9MVUU2djhEVDE1S0JRa1VuTGxYcU0zRjRJWDV3UjRIcjU3eEFVNkxwRlpuZFNMYw?oc=5)
-
----
-
-### [암세포 죽이고 면역 공격까지 유도…이중작용 나노입자 개발](https://news.google.com/rss/articles/CBMibEFVX3lxTFBKVWI5Z1g2OTM4UE5MYTVDdVRLT3RScE5QRjk0bzYzTVRXdTY3NnVrM2xWRzZZdUVJQlpBRDBGdlFzMHZpWWVkYjRvdTFJVm9NQ0ZKMFhDeENPcGowTUtsMmFucVhNN2tRSzQxbQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">암</span>
-
-<span class="news-basis">연결 근거: “암” → 예측 적응증 ‘지방육종 (liposarcoma)’ (L4), 예측 적응증 ‘심장 섬유육종 (heart fibrosarcoma)’ (L4)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBKVWI5Z1g2OTM4UE5MYTVDdVRLT3RScE5QRjk0bzYzTVRXdTY3NnVrM2xWRzZZdUVJQlpBRDBGdlFzMHZpWWVkYjRvdTFJVm9NQ0ZKMFhDeENPcGowTUtsMmFucVhNN2tRSzQxbQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "소화불량 (dyspepsia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "소화불량 (dyspepsia) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 6개."
+description: "소화불량 (dyspepsia) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 6개."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 소화불량 (dyspepsia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="소화불량 (dyspepsia) 관련 뉴스는 무엇인가요?">
-<strong>소화불량 (dyspepsia)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 6개입니다.
+<strong>소화불량 (dyspepsia)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (9건)
+
+### [AI가 쏟아내는 답 검증하기 바빠… ‘증명의 소화불량’에 걸린 학자들](https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2JWV2ZwSGlVLXJMMEZoVHAwZElJWi1YLWc1LUJINGxPaDhEQW5xYWRZYlZHeE5qc1A0N3FNOEVsOVBTbzJ3M0d1NGRRaUkydnA3U2FWanZwcUQ5dHpzRTluZWI2ZlRoRXZQUm42c0JRenpUV0NVZ3ljQTR0dWFoNWNEa2duQkdUdDYzTdIBoAFBVV95cUxPajQyRDc5YTZyWndhY3NrM1ExMFMyV3VjRlNqYVdHNmRUUUFEbnFFNDE4dlltZHBUWlBCY25iOVA1cDFXbkhuS0FFZ0VUbmJ0bVVxTUNvLTNJUEpzOVBPNmZkdU5IQ1Z5b1Z3MTlsUkR3YU5GR0NJQTdLbFBSWkN1WG1MckJxV3poem54dmlqVjV5QXdIaXZ0cWhOY0lHVHdh?oc=5)
+
+2026-12-31
+
+출처: [Chosunbiz](https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2JWV2ZwSGlVLXJMMEZoVHAwZElJWi1YLWc1LUJINGxPaDhEQW5xYWRZYlZHeE5qc1A0N3FNOEVsOVBTbzJ3M0d1NGRRaUkydnA3U2FWanZwcUQ5dHpzRTluZWI2ZlRoRXZQUm42c0JRenpUV0NVZ3ljQTR0dWFoNWNEa2duQkdUdDYzTdIBoAFBVV95cUxPajQyRDc5YTZyWndhY3NrM1ExMFMyV3VjRlNqYVdHNmRUUUFEbnFFNDE4dlltZHBUWlBCY25iOVA1cDFXbkhuS0FFZ0VUbmJ0bVVxTUNvLTNJUEpzOVBPNmZkdU5IQ1Z5b1Z3MTlsUkR3YU5GR0NJQTdLbFBSWkN1WG1MckJxV3poem54dmlqVjV5QXdIaXZ0cWhOY0lHVHdh?oc=5)
+
+---
 
 ### [나비한의원 최무환 원장, 기능성 소화불량 치료용 첩약 보험 적용 범위 조언](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VWkI4MnNtM1ZpcXRqVE1tc1daQ2huM255UVV3ZmpaUEZRQ2pPZWRXM1V5SFpiM3ZUZmYwNThmTFdIVEpsdGpnMzVmMmttSktxVEFfajlMWTdOcER4cWhmR1BOcjNXdjk2MnJrOA?oc=5)
 

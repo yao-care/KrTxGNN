@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "골다공증 (osteoporosis) 관련 뉴스"
+title: "골밀도 (osteoporosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 2개."
+description: "골밀도 (osteoporosis) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 2개."
 permalink: /news/osteoporosis/
 last_modified_at: 2027-01-01
 ---
 
-# 골다공증 (osteoporosis) 관련 뉴스
+# 골밀도 (osteoporosis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="골다공증 (osteoporosis) 관련 뉴스는 무엇인가요?">
-<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 2개입니다.
+<p class="key-answer" data-question="골밀도 (osteoporosis) 관련 뉴스는 무엇인가요?">
+<strong>골밀도 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘골다공증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘골밀도’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,14 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 관련 뉴스 (18건)
+
+### ["증상 없어 더 무섭다"… 50대 이상 2명 중 1명 앓는 `골감소증` 경고등 [헬스&라이프]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PSGNPeWdrNk1INnViWDhHS05LSWptRS1tLWU0NUg5NDhZZ3FXOVNFYUJxc05jcE1PVmFyaEZnY2o3V1BFeExPR3dTbEdCV2RTS1pFRXFUQjBERlVZV1M5eUNn?oc=5)
+
+2027-01-01
+
+출처: [디지털데일리](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PSGNPeWdrNk1INnViWDhHS05LSWptRS1tLWU0NUg5NDhZZ3FXOVNFYUJxc05jcE1PVmFyaEZnY2o3V1BFeExPR3dTbEdCV2RTS1pFRXFUQjBERlVZV1M5eUNn?oc=5)
+
+---
 
 ### [새해 건강관리, 뼈 건강부터… 50세 이상 10명 중 6명 골감소](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkRMWnItU1ppVmZDZTFSTmNCT3h5MlFudFFOOUsweVlLdGh3TzdMY1ZqNjNUWGEyRGNPVXZ1Qy1tX3dNdEp4ZHdORVA3RDE2bFJ3X29NSEFVY243TUprUTNvMDBPT3h2TG9GMnVEU1RhMVVkY08wOTFnRXR5bXhSZg?oc=5)
 
@@ -166,14 +174,6 @@ last_modified_at: 2027-01-01
 2026-12-03
 
 출처: [스포츠조선](https://news.google.com/rss/articles/CBMieEFVX3lxTE1paTBCUE9TZm9iaWZLZjQ5N010c2FpQTlZTE1tU1BVNWxPYjJSRDlhdDQ0ajc4MjctczFxUl9CMW16NEVmdWw1bnBUYXFyZlNSMkVoemtEZE1iV1VVWlZHSUN6TjZXcm1fQ0FyYzJoWnNyalFzRGZFSw?oc=5)
-
----
-
-### [[Dr.이은봉의 의학 연구 다이제스트] 뼈·뇌는 한몸… 골밀도 높으면 인지기능도 좋아](https://news.google.com/rss/articles/CBMieEFVX3lxTFA5bE9FNFBEWENmUl85M005QVRualVWMGd5bFV2dlVzeGMzcUprZTNxaU9VX2lReUtoa1BpSjhGdmpYWGcwVkxwa0RaWE9ocXdqSzU5b1NfSE9nNWRLby1oWEtORzFob0NqV1RSdV9nZUEwRjl4dWdyVg?oc=5)
-
-2026-12-02
-
-출처: [조선일보](https://news.google.com/rss/articles/CBMieEFVX3lxTFA5bE9FNFBEWENmUl85M005QVRualVWMGd5bFV2dlVzeGMzcUprZTNxaU9VX2lReUtoa1BpSjhGdmpYWGcwVkxwa0RaWE9ocXdqSzU5b1NfSE9nNWRLby1oWEtORzFob0NqV1RSdV9nZUEwRjl4dWdyVg?oc=5)
 
 ---
 

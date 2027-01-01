@@ -3,9 +3,9 @@ layout: default
 title: "약물 남용 (substance abuse/dependence) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "약물 남용 (substance abuse/dependence) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 1개."
+description: "약물 남용 (substance abuse/dependence) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 1개."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # 약물 남용 (substance abuse/dependence) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="약물 남용 (substance abuse/dependence) 관련 뉴스는 무엇인가요?">
-<strong>약물 남용 (substance abuse/dependence)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 1개입니다.
+<strong>약물 남용 (substance abuse/dependence)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (7건)
 
 ### [“외모·성적 압박이 약물 남용 부른다”…위험군 청소년 42% 식욕억제제 경험](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZLVdIeWxSTkd1S0FPNXNfWDlwb3lYRGZONC1jYUZibHdkMVlUd081OGxSQUNXTFJUb2phZTlMbmM3SU56NTZ2QW9jbDZTRlN1Tjc5eGdB?oc=5)
 
@@ -85,14 +85,6 @@ last_modified_at: 2026-12-29
 2026-12-08
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOa05wQ3pxR0V1alJJb1A5eUxCelVyWFRFb0Q2YlI1VjFmX0gzTnZTUWZYUVZoQzVtMFlDMnFBN3VoV3RBOEo3VVA2X05VUE1XaTNGWUFEZ2JZeGFmcE9JRzVSNU9zTTQtMkVqRDRjWnN6MVZBMkY2Y3RYSnNrN2RrQzFiaE1FVy1YY0habg?oc=5)
-
----
-
-### [약물 남용을 예방하기 위해 함께 노력합시다.](https://news.google.com/rss/articles/CBMia0FVX3lxTFA2c3Z4RUVJNWhPUENaVno0UFJtSExaSkkwSW5rV1BwbU9VTThYVHVfanFGZm9WZ2ppNml3V1pjZVo4SC1uSVBiQkFzMF83V21Oa1dGeVpwRXctX1BkWkYxWTdIU1owRE90dnJB?oc=5)
-
-2026-12-02
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFA2c3Z4RUVJNWhPUENaVno0UFJtSExaSkkwSW5rV1BwbU9VTThYVHVfanFGZm9WZ2ppNml3V1pjZVo4SC1uSVBiQkFzMF83V21Oa1dGeVpwRXctX1BkWkYxWTdIU1owRE90dnJB?oc=5)
 
 ---
 

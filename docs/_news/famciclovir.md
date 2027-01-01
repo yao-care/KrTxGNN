@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Famciclovir 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Famciclovir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Famciclovir 관련 뉴스는 무엇인가요?">
-<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (34건)
+## 관련 뉴스 (33건)
 
 ### [수두 면역 공백, 영유아 넘어 학령기까지…예방접종 전략 재점검해야](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFRSR0ZSUTdvZzFHQy1mdlZ2TDdTZ2NraUFMQzZQSWd6WjhlTWhjcUd4ZDBtWExoeGhSRFlGSG8td24tMGQtNmRuZG1oaE9seGlYMlNTV2g0aW85MGI3dVZwRVZYeWdBWGpVZXdkb2k0c0hYYnczOTdhWGNLRi12UUtQUQ?oc=5)
 
@@ -370,16 +370,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
 
 출처: [더펜뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ja1Y2VEthZVRId3RJaHlLOEF4LXl2RDg5SkpEWGp3Y1AyaDZuM1pJNDVuZDY4ZkJ4dUNZc0F1OVNSZjBCR1BJcHg5NTAyQmpEVEkxNEZoR2h1T01QS0RJMUpxSQ?oc=5)
-
----
-
-### [홍성군, 겨울철 수두 유행 대비 예방수칙 준수 당부](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JeXNMNVNTNkhuT21rM0VVWVU0VDZwUHJLbEpsOURXc29yTVRDZmRreXpacF90U0ZsV00xMDc4cTlQU1ZXeGNUcmJkVEJLU0ZxQ2pfZXVIQVVSX1hsd0xBZXhn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">수두</span>
-
-<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
-
-출처: [아시아뉴스통신](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JeXNMNVNTNkhuT21rM0VVWVU0VDZwUHJLbEpsOURXc29yTVRDZmRreXpacF90U0ZsV00xMDc4cTlQU1ZXeGNUcmJkVEJLU0ZxQ2pfZXVIQVVSX1hsd0xBZXhn?oc=5)
 
 ---
 

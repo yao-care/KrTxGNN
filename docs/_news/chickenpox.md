@@ -3,9 +3,9 @@ layout: default
 title: "수두 (chickenpox) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 29건, 관련 의약품 1개."
+description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 28건, 관련 의약품 1개."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 수두 (chickenpox) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="수두 (chickenpox) 관련 뉴스는 무엇인가요?">
-<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 관련 의약품은 1개입니다.
+<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (28건)
 
 ### [수두 면역 공백, 영유아 넘어 학령기까지…예방접종 전략 재점검해야](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFRSR0ZSUTdvZzFHQy1mdlZ2TDdTZ2NraUFMQzZQSWd6WjhlTWhjcUd4ZDBtWExoeGhSRFlGSG8td24tMGQtNmRuZG1oaE9seGlYMlNTV2g0aW85MGI3dVZwRVZYeWdBWGpVZXdkb2k0c0hYYnczOTdhWGNLRi12UUtQUQ?oc=5)
 
@@ -253,14 +253,6 @@ last_modified_at: 2026-12-31
 2026-12-03
 
 출처: [더펜뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ja1Y2VEthZVRId3RJaHlLOEF4LXl2RDg5SkpEWGp3Y1AyaDZuM1pJNDVuZDY4ZkJ4dUNZc0F1OVNSZjBCR1BJcHg5NTAyQmpEVEkxNEZoR2h1T01QS0RJMUpxSQ?oc=5)
-
----
-
-### [홍성군, 겨울철 수두 유행 대비 예방수칙 준수 당부](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JeXNMNVNTNkhuT21rM0VVWVU0VDZwUHJLbEpsOURXc29yTVRDZmRreXpacF90U0ZsV00xMDc4cTlQU1ZXeGNUcmJkVEJLU0ZxQ2pfZXVIQVVSX1hsd0xBZXhn?oc=5)
-
-2026-12-02
-
-출처: [아시아뉴스통신](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JeXNMNVNTNkhuT21rM0VVWVU0VDZwUHJLbEpsOURXc29yTVRDZmRreXpacF90U0ZsV00xMDc4cTlQU1ZXeGNUcmJkVEJLU0ZxQ2pfZXVIQVVSX1hsd0xBZXhn?oc=5)
 
 ---
 

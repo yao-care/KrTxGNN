@@ -69,17 +69,17 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide 관련 뉴스",
-      "count": 42
-    },
-    {
-      "url": "/news/glaucoma/",
-      "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 15
+      "count": 39
     },
     {
       "url": "/news/copd/",
       "title": "만성폐쇄성폐질환 (copd) 관련 뉴스",
-      "count": 15
+      "count": 14
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "녹내장 (glaucoma) 관련 뉴스",
+      "count": 13
     },
     {
       "url": "/news/epilepsy/",
@@ -216,12 +216,12 @@
     {
       "url": "/news/alfacalcidol/",
       "title": "Alfacalcidol 관련 뉴스",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/kidney-disease/",
       "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/alitretinoin/": [
@@ -240,12 +240,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol 관련 뉴스",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/kidney-disease/",
       "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/gout/",
@@ -478,12 +478,12 @@
     {
       "url": "/news/arginine/",
       "title": "Arginine 관련 뉴스",
-      "count": 43
+      "count": 42
     },
     {
       "url": "/news/hepatitis/",
       "title": "간질환 (hepatitis) 관련 뉴스",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/gastroparesis/",
@@ -561,7 +561,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/vascular-disease/",
@@ -590,7 +590,7 @@
     {
       "url": "/news/hepatitis/",
       "title": "간질환 (hepatitis) 관련 뉴스",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -804,19 +804,19 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 15
+      "count": 13
     }
   ],
   "/drugs/biotin/": [
     {
       "url": "/news/biotin/",
       "title": "Biotin 관련 뉴스",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/gastroparesis/",
@@ -826,7 +826,7 @@
     {
       "url": "/news/dyspepsia/",
       "title": "소화불량 (dyspepsia) 관련 뉴스",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/biperiden/": [
@@ -1025,12 +1025,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline 관련 뉴스",
-      "count": 15
+      "count": 13
     },
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 15
+      "count": 13
     }
   ],
   "/drugs/cabotegravir/": [
@@ -1076,12 +1076,12 @@
     {
       "url": "/news/calcifediol/",
       "title": "Calcifediol 관련 뉴스",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/kidney-disease/",
       "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/calcipotriol/": [
@@ -1110,12 +1110,12 @@
     {
       "url": "/news/calcitriol/",
       "title": "Calcitriol 관련 뉴스",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/camphor/": [
@@ -1519,12 +1519,12 @@
     {
       "url": "/news/cholecalciferol/",
       "title": "Cholecalciferol 관련 뉴스",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "비타민D 결핍 (obsolete vitamin d deficiency) 관련 뉴스",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/ciclesonide/": [
@@ -1866,12 +1866,12 @@
     {
       "url": "/news/cyclofenil/",
       "title": "Cyclofenil 관련 뉴스",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "강박증 (obsessive-compulsive disorder) 관련 뉴스",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/cyclophosphamide/": [
@@ -1956,12 +1956,12 @@
     {
       "url": "/news/d-biotin/",
       "title": "D-Biotin 관련 뉴스",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dyspepsia/",
       "title": "소화불량 (dyspepsia) 관련 뉴스",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/dacarbazine/": [
@@ -2176,7 +2176,7 @@
     },
     {
       "url": "/news/osteoporosis/",
-      "title": "골다공증 (osteoporosis) 관련 뉴스",
+      "title": "골밀도 (osteoporosis) 관련 뉴스",
       "count": 18
     },
     {
@@ -2218,12 +2218,17 @@
     {
       "url": "/news/desonide/",
       "title": "Desonide 관련 뉴스",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/psoriasis/",
       "title": "건선 (psoriasis) 관련 뉴스",
       "count": 29
+    },
+    {
+      "url": "/news/neoplastic-polyp/",
+      "title": "선종성 용종 (neoplastic polyp) 관련 뉴스",
+      "count": 5
     }
   ],
   "/drugs/desoximetasone/": [
@@ -2257,7 +2262,7 @@
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "강박증 (obsessive-compulsive disorder) 관련 뉴스",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/dexamethasone/": [
@@ -2445,13 +2450,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "혈압 (hypertension) 관련 뉴스",
+      "url": "/news/myocardial-infarction/",
+      "title": "심근경색 (myocardial infarction) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/myocardial-infarction/",
-      "title": "심근경색 (myocardial infarction) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -2526,7 +2531,7 @@
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "치매 (alzheimer disease) 관련 뉴스",
+      "title": "알츠하이머 (alzheimer disease) 관련 뉴스",
       "count": 50
     }
   ],
@@ -2864,7 +2869,7 @@
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "방광암 (urinary bladder carcinoma) 관련 뉴스",
-      "count": 32
+      "count": 31
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -2925,12 +2930,12 @@
     {
       "url": "/news/evocalcet/",
       "title": "Evocalcet 관련 뉴스",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/kidney-disease/",
       "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/pancreatitis/",
@@ -2959,12 +2964,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir 관련 뉴스",
-      "count": 34
+      "count": 33
     },
     {
       "url": "/news/chickenpox/",
       "title": "수두 (chickenpox) 관련 뉴스",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -3053,12 +3058,12 @@
     {
       "url": "/news/finasteride/",
       "title": "Finasteride 관련 뉴스",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/hypertrichosis/",
@@ -3070,12 +3075,12 @@
     {
       "url": "/news/flubendazole/",
       "title": "Flubendazole 관련 뉴스",
-      "count": 32
+      "count": 31
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "방광암 (urinary bladder carcinoma) 관련 뉴스",
-      "count": 32
+      "count": 31
     }
   ],
   "/drugs/fludarabine/": [
@@ -3395,12 +3400,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir 관련 뉴스",
-      "count": 36
+      "count": 35
     },
     {
       "url": "/news/hepatitis/",
       "title": "간질환 (hepatitis) 관련 뉴스",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3439,7 +3444,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3835,7 +3840,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3857,7 +3862,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4085,7 +4090,7 @@
     {
       "url": "/news/l-glutamine/",
       "title": "L-Glutamine 관련 뉴스",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/dermatitis/",
@@ -4095,7 +4100,7 @@
     {
       "url": "/news/dyspepsia/",
       "title": "소화불량 (dyspepsia) 관련 뉴스",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/l-histidine/": [
@@ -4143,7 +4148,7 @@
     {
       "url": "/news/lacosamide/",
       "title": "Lacosamide 관련 뉴스",
-      "count": 35
+      "count": 34
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4153,7 +4158,7 @@
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "강박증 (obsessive-compulsive disorder) 관련 뉴스",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/epilepsy/",
@@ -4187,12 +4192,12 @@
     {
       "url": "/news/lamivudine/",
       "title": "Lamivudine 관련 뉴스",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/hepatitis/",
       "title": "간질환 (hepatitis) 관련 뉴스",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -4257,12 +4262,12 @@
     {
       "url": "/news/latanoprost/",
       "title": "Latanoprost 관련 뉴스",
-      "count": 15
+      "count": 13
     },
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 15
+      "count": 13
     }
   ],
   "/drugs/leflunomide/": [
@@ -4475,7 +4480,7 @@
     {
       "url": "/news/mafenide/",
       "title": "Mafenide 관련 뉴스",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/acne/",
@@ -4486,23 +4491,18 @@
       "url": "/news/irritable-bowel-syndrome/",
       "title": "과민대장증후군 (irritable bowel syndrome) 관련 뉴스",
       "count": 1
-    },
-    {
-      "url": "/news/uveitis/",
-      "title": "포도막염 (uveitis) 관련 뉴스",
-      "count": 1
     }
   ],
   "/drugs/mannitol/": [
     {
       "url": "/news/mannitol/",
       "title": "Mannitol 관련 뉴스",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/kidney-disease/",
       "title": "신부전 (kidney disease) 관련 뉴스",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/mecobalamin/": [
@@ -4645,7 +4645,7 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol 관련 뉴스",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
@@ -4660,11 +4660,6 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "과민대장증후군 (irritable bowel syndrome) 관련 뉴스",
-      "count": 1
-    },
-    {
-      "url": "/news/uveitis/",
-      "title": "포도막염 (uveitis) 관련 뉴스",
       "count": 1
     }
   ],
@@ -4713,7 +4708,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4725,12 +4720,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "Minoxidil 관련 뉴스",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -4783,7 +4778,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/vascular-disease/",
@@ -5000,7 +4995,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/osteoarthritis/",
@@ -5078,7 +5073,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
@@ -5098,13 +5093,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "혈압 (hypertension) 관련 뉴스",
+      "url": "/news/myocardial-infarction/",
+      "title": "심근경색 (myocardial infarction) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/myocardial-infarction/",
-      "title": "심근경색 (myocardial infarction) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -5190,7 +5185,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
@@ -5372,36 +5367,36 @@
     {
       "url": "/news/pancreatin/",
       "title": "Pancreatin 관련 뉴스",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dyspepsia/",
       "title": "소화불량 (dyspepsia) 관련 뉴스",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/pancrelipase/": [
     {
       "url": "/news/pancrelipase/",
       "title": "Pancrelipase 관련 뉴스",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dyspepsia/",
       "title": "소화불량 (dyspepsia) 관련 뉴스",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/pantoprazole/": [
     {
       "url": "/news/pantoprazole/",
       "title": "Pantoprazole 관련 뉴스",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/peptic-esophagitis/",
       "title": "역류성 식도염 (peptic esophagitis) 관련 뉴스",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/papaverine/": [
@@ -5966,13 +5961,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "혈압 (hypertension) 관련 뉴스",
+      "url": "/news/myocardial-infarction/",
+      "title": "심근경색 (myocardial infarction) 관련 뉴스",
       "count": 50
     },
     {
-      "url": "/news/myocardial-infarction/",
-      "title": "심근경색 (myocardial infarction) 관련 뉴스",
+      "url": "/news/hypertension/",
+      "title": "혈압 (hypertension) 관련 뉴스",
       "count": 50
     },
     {
@@ -6065,12 +6060,12 @@
     {
       "url": "/news/ribavirin/",
       "title": "Ribavirin 관련 뉴스",
-      "count": 33
+      "count": 32
     },
     {
       "url": "/news/hepatitis/",
       "title": "간질환 (hepatitis) 관련 뉴스",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -6193,7 +6188,7 @@
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "치매 (alzheimer disease) 관련 뉴스",
+      "title": "알츠하이머 (alzheimer disease) 관련 뉴스",
       "count": 50
     },
     {
@@ -6247,7 +6242,7 @@
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "치매 (alzheimer disease) 관련 뉴스",
+      "title": "알츠하이머 (alzheimer disease) 관련 뉴스",
       "count": 50
     },
     {
@@ -6258,7 +6253,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 15
+      "count": 13
     }
   ],
   "/drugs/rocuronium/": [
@@ -6396,12 +6391,12 @@
     {
       "url": "/news/sennosides/",
       "title": "Sennosides 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     }
   ],
   "/drugs/serine/": [
@@ -6466,12 +6461,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir 관련 뉴스",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/hepatitis/",
       "title": "간질환 (hepatitis) 관련 뉴스",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -6717,7 +6712,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/arthritis/",
@@ -6749,12 +6744,12 @@
     {
       "url": "/news/telbivudine/",
       "title": "Telbivudine 관련 뉴스",
-      "count": 43
+      "count": 42
     },
     {
       "url": "/news/hepatitis/",
       "title": "간질환 (hepatitis) 관련 뉴스",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -6822,7 +6817,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/arthritis/",
@@ -6843,7 +6838,7 @@
     },
     {
       "url": "/news/osteoporosis/",
-      "title": "골다공증 (osteoporosis) 관련 뉴스",
+      "title": "골밀도 (osteoporosis) 관련 뉴스",
       "count": 18
     }
   ],
@@ -6897,7 +6892,7 @@
     {
       "url": "/news/thiopental/",
       "title": "Thiopental 관련 뉴스",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/migraine-disorder/",
@@ -6907,7 +6902,7 @@
     {
       "url": "/news/substance-abusedependence/",
       "title": "약물 남용 (substance abuse/dependence) 관련 뉴스",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -6936,12 +6931,12 @@
     {
       "url": "/news/tiotropium/",
       "title": "Tiotropium 관련 뉴스",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/copd/",
       "title": "만성폐쇄성폐질환 (copd) 관련 뉴스",
-      "count": 15
+      "count": 14
     }
   ],
   "/drugs/tobramycin/": [
@@ -7099,12 +7094,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost 관련 뉴스",
-      "count": 25
+      "count": 23
     },
     {
       "url": "/news/glaucoma/",
       "title": "녹내장 (glaucoma) 관련 뉴스",
-      "count": 15
+      "count": 13
     },
     {
       "url": "/news/vascular-disease/",
@@ -7317,7 +7312,7 @@
     {
       "url": "/news/alopecia/",
       "title": "탈모 (alopecia) 관련 뉴스",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",

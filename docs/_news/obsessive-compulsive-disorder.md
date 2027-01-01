@@ -3,9 +3,9 @@ layout: default
 title: "강박증 (obsessive-compulsive disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "강박증 (obsessive-compulsive disorder) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 6개."
+description: "강박증 (obsessive-compulsive disorder) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 6개."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 강박증 (obsessive-compulsive disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="강박증 (obsessive-compulsive disorder) 관련 뉴스는 무엇인가요?">
-<strong>강박증 (obsessive-compulsive disorder)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 6개입니다.
+<strong>강박증 (obsessive-compulsive disorder)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (9건)
 
 ### [틱장애 및 불안장애·강박증, 동반 증상과 반복 행동 원인까지 살펴서 치료해야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tOTAxNzdMWktHYy0zcTV1QjRwVXI5Qmg2enhtOWIwMjk1VEhBOGtRSHBjOGFPS3l3Qm05T1loR0lVa2lzbmltMWhRZFVjWHJlOVhFUTdnOXlQbEhjV1RhUzAzMUo?oc=5)
 
@@ -103,14 +103,6 @@ last_modified_at: 2026-12-31
 2026-12-15
 
 출처: [정신의학신문](https://news.google.com/rss/articles/CBMic0FVX3lxTE9SWERBdzJ1SEZFeWZXQm1UbF9oLXdIWnhlU0tZV0ZfeDR4S2RHcTVjOUNGdTNwTXFDQ3h0bXJKa1Y5VnJNOHA5dGxRUkxrVGpSSnVVdFc5cEk5RjFfdUw4dVJjekFXS0UxcmpfeG9FZlpoWms?oc=5)
-
----
-
-### [강박증앓는 이야기: 시도한것들](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aUU9xcTJPRS1uWHdHcGZrbWVMVFFfcWpHdG5fd3pqOF9ZbXJHWXNZRmQ3THV4TnZxdWg4?oc=5)
-
-2026-12-02
-
-출처: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aUU9xcTJPRS1uWHdHcGZrbWVMVFFfcWpHdG5fd3pqOF9ZbXJHWXNZRmQ3THV4TnZxdWg4?oc=5)
 
 ---
 
