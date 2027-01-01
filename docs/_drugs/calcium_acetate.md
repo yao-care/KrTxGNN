@@ -102,10 +102,16 @@ TxGNN 모델은 **칼슘-알칼리 증후군(calcium-alkali syndrome)**에 효�
 
 ## 안전성 고려사항
 
-- **지식 그래프상 금기 관련 질환**: 신장 질환, 만성 신부전, 말기 신부전, 고칼슘혈증, 부갑상선기능항진증, 신석회화증, 신결석증, 사르코이ドーシス, 악성종양의 체액성 고칼슘혈증, 심장 질환, 심혈관 질환, 디기탈리스 중독, 심실세동 등이 연관되어 있습니다. 이는 라벨 문구가 아닌 지식 그래프 기반 정보이므로 허가사항으로 확인이 필요합니다.
+- **지식 그래프상 금기 관련 질환**: 신장 질환, 만성 신부전, 말기 신부전, 고칼슘혈증, 부갑상선기능항진증, 신석회화증, 신결석증, 사르코이도시스, 악성종양의 체액성 고칼슘혈증, 심장 질환, 심혈관 질환, 디기탈리스 중독, 심실세동 등이 연관되어 있습니다. 이는 라벨 문구가 아닌 지식 그래프 기반 정보이므로 허가사항으로 확인이 필요합니다.
 - **약물 상호작용**: 총 83건이 확인되었습니다. 주요 항목은 다음과 같습니다.
   - **Major**: Dolutegravir, Bictegravir
   - **Moderate**: Doxycycline, Tetracycline, Gemifloxacin(항생제), Alendronic acid, Risedronic acid, Ibandronate(비스포스포네이트), Nifedipine, Amlodipine(칼슘채널차단제), Atenolol, Acebutolol, Bisoprolol, Betaxolol(베타차단제), Hydrochlorothiazide, Bendroflumethiazide, Benzthiazide(티아지드계 이뇨제), Baloxavir marboxil, Calcipotriol(국소), Calcitriol(국소)
+
+<!-- review:begin kr-lang-20270101-calcium_acetate-1 -->
+
+> **검토 정정 (2027-01-01)**: 원래 문장: “**지식 그래프상 금기 관련 질환**: 신장 질환, 만성 신부전, 말기 신부전, 고칼슘혈증, 부갑상선기능항진증, 신석회화증, 신결석증, 사르코이ドーシス, 악성종양의 체액성 고칼슘혈증, 심장 질환, 심혈관 질환, 디기탈리스 중독, 심실세동 등이 연관되어 있습니다. 이는 라벨 문구가 아닌 지식 그래프 기반 정보이므로 허가사항으로 확인이 필요합니다.” 정정: 보고서를 생성할 때 다른 언어의 표기가 섞여 들어갔습니다. 표기만 고쳤으며 사실, 모델 예측, 근거 수준, 결정은 바뀌지 않았습니다. 근거: [本站語言設定 KrTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/KrTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end kr-lang-20270101-calcium_acetate-1 -->
 
 허가사항의 경고 및 금기 항목은 별도로 확인해야 합니다.
 
@@ -132,6 +138,7 @@ TxGNN 모델은 **칼슘-알칼리 증후군(calcium-alkali syndrome)**에 효�
 |------|------|------|------|
 | 2026-12-01 | “작용 기전 데이터가 없습니다” 문장을 미국 처방 정보 발췌문으로 교체 | 작용 기전 자료가 없다는 문장을 출처가 있는 발췌문으로 교체 | [DailyMed: calcium acetate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2072d9f4-abb1-4699-bde5-6041dd79cad5) |
 | 2026-12-25 | 한국 품목허가 사실 요약 (유효 허가 5건 기준) | 출처가 있는 단락 추가 | [식품의약품안전처 의약품안전나라(nedrug) 품목허가 자료](https://nedrug.mfds.go.kr/searchDrug) |
+| 2027-01-01 | **지식 그래프상 금기 관련 질환**: 신장 질환, 만성 신부전, 말기 신부전, 고칼슘혈증, 부갑상선기능항진증, 신석회화증, 신결석증, 사르코이ドーシス, 악성종양의 체액성 고칼슘혈증, 심장 질환, 심혈관 질환, 디기탈리스 중독, 심실세동 등이 연관되어 있습니다. 이는 라벨 문구가 아닌 지식 그래프 기반 정보이므로 허가사항으로 확인이 필요합니다. | 정정 | [本站語言設定 KrTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/KrTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
