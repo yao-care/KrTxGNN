@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Donepezil 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/donepezil/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Donepezil 관련 뉴스
@@ -42,6 +42,26 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [뇌 노화 늦추려면 식단부터 바꿔라…치매 예방에 도움 되는 5가지 두뇌 식품](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4ydEVpUDgzbllzYVJoVlZDSEJxRXRQN2I0dEM0eUZfRVpGWnVtMHZoUE1fZ3N0VExLTWZ0dmxzd0dEQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4ydEVpUDgzbllzYVJoVlZDSEJxRXRQN2I0dEM0eUZfRVpGWnVtMHZoUE1fZ3N0VExLTWZ0dmxzd0dEQQ?oc=5)
+
+---
+
+### [아침 커피 때문에 어지러움을 느낀다면, 심장 박동 장애가 있는 사람은 커피를 피해야 할까요?](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFZ5Yi1heXZ1OEZqdDVJRkk2LWctd09TWGY5ZmJmZk11aXZGdHVZZld3ZzNmSW9XV1UzV3JmNVRPUWhmUmdzbDhqYUtGMDFPUzJzeTZOeUwtWnpkdWsyV0xncmkza1liOEJlMFpWUzF4X0ttdExFM0hjMk56alVieUp1Z29kX09iN1RjVWNHOHljdm8?oc=5)
+
+2027-01-02 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFZ5Yi1heXZ1OEZqdDVJRkk2LWctd09TWGY5ZmJmZk11aXZGdHVZZld3ZzNmSW9XV1UzV3JmNVRPUWhmUmdzbDhqYUtGMDFPUzJzeTZOeUwtWnpkdWsyV0xncmkza1liOEJlMFpWUzF4X0ttdExFM0hjMk56alVieUp1Z29kX09iN1RjVWNHOHljdm8?oc=5)
+
+---
+
 ### [비싼 뇌검사 하지마세요…의사도 틀리는 치매 진단, 피한번 뽑았더니 [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncVpyTmpfT2kxSV96bGVPMUpnb2NmWFhYMGs0aWVBODJqSUhBOHRWdm9kZ1ZEdThXWWlHbHR4VzJsVjBSMHE4UmJWamFtVG9TMUtPaXl5SmNjd1hUcDd1eTl3?oc=5)
 
 2027-01-01 <span class="news-indication-tag">알츠하이머</span>
@@ -62,6 +82,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [알츠하이머 4.4→128.4명, 뇌혈관 789.9→203.7명…65세 사망률](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VcWJKZzY2eTVENE04YnlxanM1WkpJdVRJVG1UblNqZk0zQkliQ09YcExUa1BwT2RraUJRWHZDR2l4c0FoVHZQOHM4ZXZpaDg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VcWJKZzY2eTVENE04YnlxanM1WkpJdVRJVG1UblNqZk0zQkliQ09YcExUa1BwT2RraUJRWHZDR2l4c0FoVHZQOHM4ZXZpaDg?oc=5)
+
+---
+
 ### [새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연결고리 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNlBhMFNBOVB4VE9tdGlIcHVpX3RUOEM2YWxuYnpwcVhZbUxwZ2JNV1ZGY1hiUmxZdVVVeEYxWDNVOXloY01udThvc25XaHdkWnhEcVR0Yy1GNlcyN1prbklodw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">치매</span>
@@ -79,6 +109,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [경북일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE03c1E2eWZIY2VRRkJRTkM1RjcxYU0xTnEzOTgxeTJhQWZTX1ppZndoN25KYWVlRGF5VXREUXRqMGZNSDg4b1llbVd2X2VXemNaNTdkQWVoQ0xkeThLZU5yQjlOUEhFVmhvQ2c3NGFkRQ?oc=5)
+
+---
+
+### [심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관리의 ‘딜레마’](https://news.google.com/rss/articles/CBMiX0FVX3lxTE14azVhb1I4Sjk4YTB4aEg3M3hkS0VmNm9xaWVfTTc3UUZJWlZWVmZONUJEYVEzWGhtbWw1TmxJbldBRWNvZHVUT3BKRlItaE9zRFFZNzBHUnFzR01ENlI00gFfQVVfeXFMTXhrNWFvUjhKOThhMHhoSDczeGRLRWY2b3FpZV9NNzdRRklaVlZWZk41QkRhUTNYaG1tbDVObEluV0FFY29kdVRPcEpGUi1oT3NEUVk3MEdScXNHTUQ2UjQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE14azVhb1I4Sjk4YTB4aEg3M3hkS0VmNm9xaWVfTTc3UUZJWlZWVmZONUJEYVEzWGhtbWw1TmxJbldBRWNvZHVUT3BKRlItaE9zRFFZNzBHUnFzR01ENlI00gFfQVVfeXFMTXhrNWFvUjhKOThhMHhoSDczeGRLRWY2b3FpZV9NNzdRRklaVlZWZk41QkRhUTNYaG1tbDVObEluV0FFY29kdVRPcEpGUi1oT3NEUVk3MEdScXNHTUQ2UjQ?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5)
-
----
-
-### [“같은 뇌 손상에도 남녀 기억력은 다르다?”… 알츠하이머 연구서 뜻밖의 발견](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRkJ2MUtpVzlYNC1tM1lvb2JHclVFYS1WMkhFbzNwMEpjS29VbVB3WTBGTjBlX3JmWFdwNWhvRzdYbGtncXJDdC0yX1lyNU1sZnc2TVJsZVdLTVRIemUybk1vVHNYNkFZUVE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">알츠하이머</span>
-
-<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
-
-출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRkJ2MUtpVzlYNC1tM1lvb2JHclVFYS1WMkhFbzNwMEpjS29VbVB3WTBGTjBlX3JmWFdwNWhvRzdYbGtncXJDdC0yX1lyNU1sZnc2TVJsZVdLTVRIemUybk1vVHNYNkFZUVE?oc=5)
-
----
-
-### [알츠하이머병·루게릭병·전두측두엽치매, 공통 원인 단백질 찾았다](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">알츠하이머병</span> <span class="news-indication-tag">루게릭병</span>
-
-<span class="news-basis">연결 근거: “알츠하이머병” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1M1hGM0JqQUZwbjFrRzA1dHVxRE9rZUpmZFE4dkEyTWNyYzJVMHJhdnlpdzRBSzZQUXV6TEJwT1VVNWN5d3IzS1pqNmwzUTFFRm1CV0prZ2ZTYm5jTnNXNTNvMmlSRmozdWNCeg?oc=5)
-
----
-
-### [뇌도 ‘운동’이 필요하다 [신간]](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NHc2NTNSNnFQT3Nxejl3RFRXbU54NU0xVjdSeldOSlg2eWc2WnBoQkg5Ukd1WDBoMnN2SmpUVmlIaXk1X3RpNzNuZ29vVzJVcGNrSjN3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [매일경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NHc2NTNSNnFQT3Nxejl3RFRXbU54NU0xVjdSeldOSlg2eWc2WnBoQkg5Ukd1WDBoMnN2SmpUVmlIaXk1X3RpNzNuZ29vVzJVcGNrSjN3?oc=5)
-
----
-
-### [수면 습관 3가지, 뇌 노화 가속화하고 치매 위험 높인다 : 학술](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4OVNBNzg5QjZ6cnJrdE51a3AwSkRaeW9XSGdmTkdkQ2IwYnpYV0VSSE5tOEJMcU9yQ01vUy1CcDNaS2ZPOEpnSmVpdXl3cWt6NVlOTA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [의약일보](https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4OVNBNzg5QjZ6cnJrdE51a3AwSkRaeW9XSGdmTkdkQ2IwYnpYV0VSSE5tOEJMcU9yQ01vUy1CcDNaS2ZPOEpnSmVpdXl3cWt6NVlOTA?oc=5)
 
 ---
 

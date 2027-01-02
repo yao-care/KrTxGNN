@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bromfenac 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bromfenac/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Bromfenac 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Bromfenac 관련 뉴스는 무엇인가요?">
-<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Bromfenac</strong> 관련 뉴스는 현재 <strong>14건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,17 +42,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (15건)
-
-### [만성질환 진료비 97조 원 시대…한국인의 질병과 의료비 부담은 어떻게 달라졌나](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
-
-2026-12-30 <span class="news-indication-tag">안질환</span>
-
-<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L1)</span>
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
-
----
+## 관련 뉴스 (14건)
 
 ### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
 

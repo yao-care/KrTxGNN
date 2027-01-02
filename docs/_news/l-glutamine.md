@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "L-Glutamine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/l-glutamine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # L-Glutamine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="L-Glutamine 관련 뉴스는 무엇인가요?">
-<strong>L-Glutamine</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 10개입니다.
+<strong>L-Glutamine</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/l-glutamine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (26건)
+
+### [[전문의 칼럼] 아토피 피부염, 이젠 개인 유전자에 맞는 치료를 선택하는 시대](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVlzTmwwcDlXQTJoaDNrQTc1eFk4V1VKVFVnTjhlVmczb0JpRzJhYWp2cW1IeEg2NnRVMG53aEdFNTVveTgxUXdpZFNha0tVQ2hMOUxQNHlkMEtKUDFfM2ZFU0c5c0lQanZHbFVRSzloV2lYNEdHMGF2eHhmZnVHeQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVlzTmwwcDlXQTJoaDNrQTc1eFk4V1VKVFVnTjhlVmczb0JpRzJhYWp2cW1IeEg2NnRVMG53aEdFNTVveTgxUXdpZFNha0tVQ2hMOUxQNHlkMEtKUDFfM2ZFU0c5c0lQanZHbFVRSzloV2lYNEdHMGF2eHhmZnVHeQ?oc=5)
+
+---
 
 ### [AI가 쏟아내는 답 검증하기 바빠… ‘증명의 소화불량’에 걸린 학자들](https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2JWV2ZwSGlVLXJMMEZoVHAwZElJWi1YLWc1LUJINGxPaDhEQW5xYWRZYlZHeE5qc1A0N3FNOEVsOVBTbzJ3M0d1NGRRaUkydnA3U2FWanZwcUQ5dHpzRTluZWI2ZlRoRXZQUm42c0JRenpUV0NVZ3ljQTR0dWFoNWNEa2duQkdUdDYzTdIBoAFBVV95cUxPajQyRDc5YTZyWndhY3NrM1ExMFMyV3VjRlNqYVdHNmRUUUFEbnFFNDE4dlltZHBUWlBCY25iOVA1cDFXbkhuS0FFZ0VUbmJ0bVVxTUNvLTNJUEpzOVBPNmZkdU5IQ1Z5b1Z3MTlsUkR3YU5GR0NJQTdLbFBSWkN1WG1MckJxV3poem54dmlqVjV5QXdIaXZ0cWhOY0lHVHdh?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fludrocortisone 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/fludrocortisone/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Fludrocortisone 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Fludrocortisone 관련 뉴스는 무엇인가요?">
-<strong>Fludrocortisone</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Fludrocortisone</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (8건)
 
 ### [2.5kg 크기의 난소 기형종 제거 수술이 성공적으로 완료되었습니다.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMlo4VUgzSVBmOGc0Sk8zMk9BVTJaeV8wTHVCT0NaUTh6d0FTaEFTdnVpUlNQZllzemdDXzZJQmZBajE4alN2dXJCQ0M1WTBLb1d4VU9vdEV5ZlhBNnlpcUVzdE81cGppY1pscHQySkZvU1ZfbHFybjdVcHN6VmJOOFJaMjQ?oc=5)
 
@@ -49,16 +49,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “난소 기형종” → 예측 적응증 ‘dermoid cyst of ovary’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMlo4VUgzSVBmOGc0Sk8zMk9BVTJaeV8wTHVCT0NaUTh6d0FTaEFTdnVpUlNQZllzemdDXzZJQmZBajE4alN2dXJCQ0M1WTBLb1d4VU9vdEV5ZlhBNnlpcUVzdE81cGppY1pscHQySkZvU1ZfbHFybjdVcHN6VmJOOFJaMjQ?oc=5)
-
----
-
-### [만성질환 진료비 97조 원 시대…한국인의 질병과 의료비 부담은 어떻게 달라졌나](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
-
-2026-12-30 <span class="news-indication-tag">안질환</span>
-
-<span class="news-basis">연결 근거: “안질환” → 예측 적응증 ‘안질환 (eye disease)’ (L5)</span>
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
 
 ---
 

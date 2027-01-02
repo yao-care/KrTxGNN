@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Hyaluronidase 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/hyaluronidase/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Hyaluronidase 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Hyaluronidase 관련 뉴스는 무엇인가요?">
-<strong>Hyaluronidase</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Hyaluronidase</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [[전문의 칼럼] 아토피 피부염, 이젠 개인 유전자에 맞는 치료를 선택하는 시대](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVlzTmwwcDlXQTJoaDNrQTc1eFk4V1VKVFVnTjhlVmczb0JpRzJhYWp2cW1IeEg2NnRVMG53aEdFNTVveTgxUXdpZFNha0tVQ2hMOUxQNHlkMEtKUDFfM2ZFU0c5c0lQanZHbFVRSzloV2lYNEdHMGF2eHhmZnVHeQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 예측 적응증 ‘피부염 (dermatitis)’ (L5)</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVlzTmwwcDlXQTJoaDNrQTc1eFk4V1VKVFVnTjhlVmczb0JpRzJhYWp2cW1IeEg2NnRVMG53aEdFNTVveTgxUXdpZFNha0tVQ2hMOUxQNHlkMEtKUDFfM2ZFU0c5c0lQanZHbFVRSzloV2lYNEdHMGF2eHhmZnVHeQ?oc=5)
+
+---
 
 ### [“접촉피부염인 줄 알았는데”… 온몸에 붉은 반점 생긴 여성, 희귀질환 진단](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XeHFyNUg4YUpxR0F4MkxiWUsyc081cVcxMExoWjM0LUJKMDNxOWJPQkpRQjk2WkpTZ194Z18telE3c0pRS29HSzV4TVpSVmJ2QmVCTFVjbmhkcWloQWNtMjJuWHVqbUZtY0R0aXhneWJ1ckVkNXBGeHZPdG5IczQ?oc=5)
 

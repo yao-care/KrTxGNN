@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Meloxicam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/meloxicam/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Meloxicam 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Meloxicam 관련 뉴스는 무엇인가요?">
-<strong>Meloxicam</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Meloxicam</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/meloxicam/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (46건)
+## 관련 뉴스 (45건)
 
 ### [염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 높아](https://news.google.com/rss/articles/CBMiakFVX3lxTFBEQ2dvXzdWTUtEUEdoSnd0Z0FOTFNMaDA0cXZreDEtNGp0Q0xoQU1rS2JUUDhBM1ppbGs3ODlaamZ5RGdnQklSVWtjMzRrTkxYZFJjc0cyZWlTMmE5VWdJV2pTWjZyZWNiYVE?oc=5)
 
@@ -489,16 +489,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “퇴행성 관절염” → 기존 적응증</span>
 
 출처: [https://www.medicalworldnews.co.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTFBYekJwZl9wYWpOaXV6cEkyUGlndmZvYl9MU0NuMHJkQ1g4R0JrUXdiX2tTME5fTWZrVjdRTGJEZm0tYU1rWGFZc0lYZGxzcVd5Y2djb0l0QmlSVHRuWUxqU2pYZFFOTHB4aC1Ob3JVN2s?oc=5)
-
----
-
-### [빔젤릭스, 건선성 관절염·강직성 척추염 건강보험 급여 확대](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
-
-2026-12-03 <span class="news-indication-tag">관절염</span> <span class="news-indication-tag">건선</span> <span class="news-indication-tag">강직성 척추염</span>
-
-<span class="news-basis">연결 근거: “관절염” → 기존 적응증</span>
-
-출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQmJiMnREQWRmVTEwZElxSXBkM3dDNkstRjB1NkY1T2VVTnpVakhTWWNYRWJNbDdBT3FyWkRZTEI3TEYycVd2QXNieGFzWXcwUTJrZkU4ZEdaZGE4bFFlMV93bXo?oc=5)
 
 ---
 

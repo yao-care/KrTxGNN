@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ebastine 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/ebastine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ebastine 관련 뉴스
@@ -35,6 +35,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 관련 뉴스 (42건)
+
+### [[전문의 칼럼] 아토피 피부염, 이젠 개인 유전자에 맞는 치료를 선택하는 시대](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVlzTmwwcDlXQTJoaDNrQTc1eFk4V1VKVFVnTjhlVmczb0JpRzJhYWp2cW1IeEg2NnRVMG53aEdFNTVveTgxUXdpZFNha0tVQ2hMOUxQNHlkMEtKUDFfM2ZFU0c5c0lQanZHbFVRSzloV2lYNEdHMGF2eHhmZnVHeQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">피부염</span>
+
+<span class="news-basis">연결 근거: “피부염” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVlzTmwwcDlXQTJoaDNrQTc1eFk4V1VKVFVnTjhlVmczb0JpRzJhYWp2cW1IeEg2NnRVMG53aEdFNTVveTgxUXdpZFNha0tVQ2hMOUxQNHlkMEtKUDFfM2ZFU0c5c0lQanZHbFVRSzloV2lYNEdHMGF2eHhmZnVHeQ?oc=5)
+
+---
 
 ### [“접촉피부염인 줄 알았는데”… 온몸에 붉은 반점 생긴 여성, 희귀질환 진단](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XeHFyNUg4YUpxR0F4MkxiWUsyc081cVcxMExoWjM0LUJKMDNxOWJPQkpRQjk2WkpTZ194Z18telE3c0pRS29HSzV4TVpSVmJ2QmVCTFVjbmhkcWloQWNtMjJuWHVqbUZtY0R0aXhneWJ1ckVkNXBGeHZPdG5IczQ?oc=5)
 
@@ -443,16 +453,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
 
 출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
-
----
-
-### [겨울철 알레르기 비염, 전자담배 병행 흡연도 위험…진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">비염</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
-
-출처: [금융경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
 
 ---
 

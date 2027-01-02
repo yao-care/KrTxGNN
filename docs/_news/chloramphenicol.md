@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Chloramphenicol 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/chloramphenicol/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Chloramphenicol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Chloramphenicol 관련 뉴스는 무엇인가요?">
-<strong>Chloramphenicol</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Chloramphenicol</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/chloramphenicol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (4건)
+## 관련 뉴스 (3건)
 
 ### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
 
@@ -69,16 +69,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “결막염” → 기존 적응증</span>
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWG1ETXlscVZURl9ocmZJcWhHX2RhTU8zb1daMlZyMEJoNEhVTTNiNXRXSkdMQnF5RFVEaWh6WXlNZ2gtb0RyVFV6a3l0STA?oc=5)
-
----
-
-### [전신경화증 시장 ‘꾸준한’ 성장 전망](https://news.google.com/rss/articles/CBMiakFVX3lxTFBUQ3lCdGZnai1xWmhhQTFqdHpJckkxYjRwT3ZCRFIyWjBEMkFURDNDSC04UjlfSmM0anFHSVo3Wl80OEhNZWNhR2NRVnd2OS1xU0ZyaVJIb0o1MU1uNVRQd1gyX1dIdDhMRGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">전신경화증</span>
-
-<span class="news-basis">연결 근거: “전신경화증” → 예측 적응증 ‘전신 피부경화증 (diffuse scleroderma)’ (L5)</span>
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBUQ3lCdGZnai1xWmhhQTFqdHpJckkxYjRwT3ZCRFIyWjBEMkFURDNDSC04UjlfSmM0anFHSVo3Wl80OEhNZWNhR2NRVnd2OS1xU0ZyaVJIb0o1MU1uNVRQd1gyX1dIdDhMRGc?oc=5)
 
 ---
 

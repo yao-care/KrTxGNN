@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Finasteride 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/finasteride/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Finasteride 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Finasteride 관련 뉴스는 무엇인가요?">
-<strong>Finasteride</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Finasteride</strong> 관련 뉴스는 현재 <strong>47건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/finasteride/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (46건)
+## 관련 뉴스 (47건)
+
+### [암환자 가발비 100만원 지원?…청년 탈모에 200만원 주는 곳](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+---
 
 ### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
 

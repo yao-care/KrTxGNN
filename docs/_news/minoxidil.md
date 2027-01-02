@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Minoxidil 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/minoxidil/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Minoxidil 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 관련 뉴스 (48건)
+
+### [암환자 가발비 100만원 지원?…청년 탈모에 200만원 주는 곳](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 기존 적응증</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+---
 
 ### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
 
@@ -511,16 +521,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “폐동맥고혈압” → 예측 적응증 ‘폐동맥 고혈압 (pulmonary arterial hypertension)’ (L5)</span>
 
 출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hZ3UtSG9palpyN3lqOG5uWTZEQjZyVEt1MjFFeERpTmF4bk9STkpwN3J4OWNPa1NON1BoZnppUWtHUFI1Vy14SERJTWZFZU05WEwzNEh2YldEZw?oc=5)
-
----
-
-### [지아이이노베이션, 폐동맥고혈압 신약 기술이전 물밑 협상](https://news.google.com/rss/articles/CBMickFVX3lxTE9aSXM4Qk1jRXBfWU9rRFh2R2dmTXRUXzVkekJiTll0UVBULUEwcTY3YnA2MU9Hb2lnNklJSl9hcGxnOEYzSUtObExtRmpINHJEN1NZX3VSUFNyR1o4clVJMTlQQ2hoR052czd5eUtWOHBLQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">폐동맥고혈압</span>
-
-<span class="news-basis">연결 근거: “폐동맥고혈압” → 예측 적응증 ‘폐동맥 고혈압 (pulmonary arterial hypertension)’ (L5)</span>
-
-출처: [메디코파마](https://news.google.com/rss/articles/CBMickFVX3lxTE9aSXM4Qk1jRXBfWU9rRFh2R2dmTXRUXzVkekJiTll0UVBULUEwcTY3YnA2MU9Hb2lnNklJSl9hcGxnOEYzSUtObExtRmpINHJEN1NZX3VSUFNyR1o4clVJMTlQQ2hoR052czd5eUtWOHBLQQ?oc=5)
 
 ---
 

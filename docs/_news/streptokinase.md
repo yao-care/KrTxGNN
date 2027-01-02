@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Streptokinase 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Streptokinase 관련 뉴스
@@ -111,7 +111,7 @@ last_modified_at: 2026-12-31
 
 ### [용인세브란스병원 이오현·김용철 교수팀, 심근경색 후 SGLT2 억제제 사용과 낮은 심뇌혈관 위험 연관 확인](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55cDFlMjQ5eVZuQ0FLclk5WU1qalRDejdGSmYxUzBtVGZCX2FTNXYxQUVjZ0JzODd6MEo0N0pvLVM1emU4aDczRUk0WUdIR1RTVURNeC1IMkYtMERPZUJ0NGdsa2Q?oc=5)
 
-2026-12-27 <span class="news-indication-tag">심근경색</span>
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심근경색</span>
 
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Risperidone 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/risperidone/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Risperidone 관련 뉴스
@@ -38,6 +38,26 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [뇌 노화 늦추려면 식단부터 바꿔라…치매 예방에 도움 되는 5가지 두뇌 식품](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4ydEVpUDgzbllzYVJoVlZDSEJxRXRQN2I0dEM0eUZfRVpGWnVtMHZoUE1fZ3N0VExLTWZ0dmxzd0dEQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4ydEVpUDgzbllzYVJoVlZDSEJxRXRQN2I0dEM0eUZfRVpGWnVtMHZoUE1fZ3N0VExLTWZ0dmxzd0dEQQ?oc=5)
+
+---
+
+### [아침 커피 때문에 어지러움을 느낀다면, 심장 박동 장애가 있는 사람은 커피를 피해야 할까요?](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFZ5Yi1heXZ1OEZqdDVJRkk2LWctd09TWGY5ZmJmZk11aXZGdHVZZld3ZzNmSW9XV1UzV3JmNVRPUWhmUmdzbDhqYUtGMDFPUzJzeTZOeUwtWnpkdWsyV0xncmkza1liOEJlMFpWUzF4X0ttdExFM0hjMk56alVieUp1Z29kX09iN1RjVWNHOHljdm8?oc=5)
+
+2027-01-02 <span class="news-indication-tag">치매</span>
+
+<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFZ5Yi1heXZ1OEZqdDVJRkk2LWctd09TWGY5ZmJmZk11aXZGdHVZZld3ZzNmSW9XV1UzV3JmNVRPUWhmUmdzbDhqYUtGMDFPUzJzeTZOeUwtWnpkdWsyV0xncmkza1liOEJlMFpWUzF4X0ttdExFM0hjMk56alVieUp1Z29kX09iN1RjVWNHOHljdm8?oc=5)
+
+---
+
 ### [비싼 뇌검사 하지마세요…의사도 틀리는 치매 진단, 피한번 뽑았더니 [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncVpyTmpfT2kxSV96bGVPMUpnb2NmWFhYMGs0aWVBODJqSUhBOHRWdm9kZ1ZEdThXWWlHbHR4VzJsVjBSMHE4UmJWamFtVG9TMUtPaXl5SmNjd1hUcDd1eTl3?oc=5)
 
 2027-01-01 <span class="news-indication-tag">알츠하이머</span>
@@ -58,6 +78,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [알츠하이머 4.4→128.4명, 뇌혈관 789.9→203.7명…65세 사망률](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VcWJKZzY2eTVENE04YnlxanM1WkpJdVRJVG1UblNqZk0zQkliQ09YcExUa1BwT2RraUJRWHZDR2l4c0FoVHZQOHM4ZXZpaDg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VcWJKZzY2eTVENE04YnlxanM1WkpJdVRJVG1UblNqZk0zQkliQ09YcExUa1BwT2RraUJRWHZDR2l4c0FoVHZQOHM4ZXZpaDg?oc=5)
+
+---
+
 ### [새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연결고리 [kuki 건강]](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNlBhMFNBOVB4VE9tdGlIcHVpX3RUOEM2YWxuYnpwcVhZbUxwZ2JNV1ZGY1hiUmxZdVVVeEYxWDNVOXloY01udThvc25XaHdkWnhEcVR0Yy1GNlcyN1prbklodw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">치매</span>
@@ -75,6 +105,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [경북일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE03c1E2eWZIY2VRRkJRTkM1RjcxYU0xTnEzOTgxeTJhQWZTX1ppZndoN25KYWVlRGF5VXREUXRqMGZNSDg4b1llbVd2X2VXemNaNTdkQWVoQ0xkeThLZU5yQjlOUEhFVmhvQ2c3NGFkRQ?oc=5)
+
+---
+
+### [심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관리의 ‘딜레마’](https://news.google.com/rss/articles/CBMiX0FVX3lxTE14azVhb1I4Sjk4YTB4aEg3M3hkS0VmNm9xaWVfTTc3UUZJWlZWVmZONUJEYVEzWGhtbWw1TmxJbldBRWNvZHVUT3BKRlItaE9zRFFZNzBHUnFzR01ENlI00gFfQVVfeXFMTXhrNWFvUjhKOThhMHhoSDczeGRLRWY2b3FpZV9NNzdRRklaVlZWZk41QkRhUTNYaG1tbDVObEluV0FFY29kdVRPcEpGUi1oT3NEUVk3MEdScXNHTUQ2UjQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE14azVhb1I4Sjk4YTB4aEg3M3hkS0VmNm9xaWVfTTc3UUZJWlZWVmZONUJEYVEzWGhtbWw1TmxJbldBRWNvZHVUT3BKRlItaE9zRFFZNzBHUnFzR01ENlI00gFfQVVfeXFMTXhrNWFvUjhKOThhMHhoSDczeGRLRWY2b3FpZV9NNzdRRklaVlZWZk41QkRhUTNYaG1tbDVObEluV0FFY29kdVRPcEpGUi1oT3NEUVk3MEdScXNHTUQ2UjQ?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tMjNaa2t2anJjeXRiMDJDZlFQSVJsS2JMSVhhb0FNVEVpUGVOYmZnV21LaUxIcHJJZTVsN1phUEdmbldDTjF4S2xDeTN4V1BRQ0xYUV9mZEpJdw?oc=5)
-
----
-
-### [나이 들수록 살보다 ‘이것’ 빠지는 게 더 무섭다…치매 위험 42%↑](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PRFU4eVRWYUVoLWxTY2JoelZrNHkyc1hJbUNTTnBHM0xWckU0Nl9IOWJiTDhSSDl0MG1WRi10QXk1bjk0bmxUWEVHME9na2tMTUZIUFN0XzBOeThNaTFaLXZBd0phZS1IRWRz?oc=5)
-
-2026-12-26 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PRFU4eVRWYUVoLWxTY2JoelZrNHkyc1hJbUNTTnBHM0xWckU0Nl9IOWJiTDhSSDl0MG1WRi10QXk1bjk0bmxUWEVHME9na2tMTUZIUFN0XzBOeThNaTFaLXZBd0phZS1IRWRz?oc=5)
-
----
-
-### [매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxNzY2NHNrNXowckZENGZBQ3hHb3Noa2tFSDB4NWc2QjdXcmxqX3laZTdJNjZlSWJCRTBMdTBWX3Q1di1ydFFWUnVpb3VQZjFpRlRSLTRISlTSAVdBVV95cUxPQ09rdkx1SkRoLWdpSjNlVlV1UlZmelA1SWJsSXlialBvUnNveWRqa1NNOTVDQkFuQmVVOXVVZkVKUGg4RndMN0h4SDhCTkJHUG1GNXFtbkU?oc=5)
-
-2026-12-25 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxNzY2NHNrNXowckZENGZBQ3hHb3Noa2tFSDB4NWc2QjdXcmxqX3laZTdJNjZlSWJCRTBMdTBWX3Q1di1ydFFWUnVpb3VQZjFpRlRSLTRISlTSAVdBVV95cUxPQ09rdkx1SkRoLWdpSjNlVlV1UlZmelA1SWJsSXlialBvUnNveWRqa1NNOTVDQkFuQmVVOXVVZkVKUGg4RndMN0h4SDhCTkJHUG1GNXFtbkU?oc=5)
-
----
-
-### [매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Xc0kyY3NRUXQyY0oxSFVwbGhyNERQbEZ0VEFwWjlBMnd5OXJWN0R1ZFBQR3Z3d1RBeXUxdVlCRXpPZnJzMEg2ZzlqSFctX1dK?oc=5)
-
-2026-12-25 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Xc0kyY3NRUXQyY0oxSFVwbGhyNERQbEZ0VEFwWjlBMnd5OXJWN0R1ZFBQR3Z3d1RBeXUxdVlCRXpPZnJzMEg2ZzlqSFctX1dK?oc=5)
-
----
-
-### [[알츠하이머 신약, 표적은 맞혔지만 뇌 스캔은 실패…보이저 "개발 중단"] 그럼에도 이 결과는 장수 과학에 유용한 교훈을 분명히 한다. 혈액이나 척수액 지표가 질병의 개선 없이도 올바른 방향으로 움직일 수](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">알츠하이머</span>
-
-<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
-
-출처: [AI넷](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LV0xfU0RUN0VTbFZDYkt2aFRhNTFmX1Byd1AzSy1UT0ttWV9uWEFqM3JOenlUUTBtbVVkdC1jZlQ?oc=5)
 
 ---
 

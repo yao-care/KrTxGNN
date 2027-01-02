@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desloratadine 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/desloratadine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Desloratadine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Desloratadine 관련 뉴스는 무엇인가요?">
-<strong>Desloratadine</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Desloratadine</strong> 관련 뉴스는 현재 <strong>15건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/desloratadine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (16건)
+## 관련 뉴스 (15건)
 
 ### [수술해도 또 재발하는 축농증💧 원인은 방치한 비염?!😱](https://news.google.com/rss/articles/CBMickFVX3lxTE41UTdhaU93dkE1b2dQaWJXU3FJZXdFRUFibkdnZnotX3Y3ZUZmeTA1UEdYMUhNbmNORV9ReUVhWEZrWnNxZTZUeGZ4dzYxQnNNR2VtdlZhUVhFcE9tMHR2OUw3S1lOTk9ZZEh1QVkzbEg0QQ?oc=5)
 
@@ -185,16 +185,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
 
 출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
-
----
-
-### [겨울철 알레르기 비염, 전자담배 병행 흡연도 위험…진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">비염</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
-
-출처: [금융경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
 
 ---
 

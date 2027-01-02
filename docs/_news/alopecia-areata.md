@@ -3,9 +3,9 @@ layout: default
 title: "원형탈모 (alopecia areata) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "원형탈모 (alopecia areata) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 5개."
+description: "원형탈모 (alopecia areata) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 5개."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # 원형탈모 (alopecia areata) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="원형탈모 (alopecia areata) 관련 뉴스는 무엇인가요?">
-<strong>원형탈모 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 5개입니다.
+<strong>원형탈모 (alopecia areata)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (7건)
 
 ### [잠 못 드는 밤과 두근거림 뒤 생긴 빈자리, 원형탈모 자율신경 상태 살펴야](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXJONnVPVUlHY3M4S01walFKTUlnbjZudjIxTU1kNFhnczh0LWgyR1ozT0lNTGFvUUk5TENFLXNKX002Z3ZsVEhlN3I4emMycHQyMENmanJRdERPcFNLSHd1UkdrM3hzTmNSSg?oc=5)
 
@@ -88,22 +88,6 @@ last_modified_at: 2026-12-28
 2026-12-10
 
 출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a0UtbDQ0SEp1Zy1Od1BYSTh3eU5wUS04R1pLd210U0ZjNEM1S2R4X0tyR3hTSDROOUc4NlNqcENkVnhnMEt6Z0V4YkdXXy1JTmxGLUhNLXZranJRZUlQQ19SRQ?oc=5)
-
----
-
-### [중증 원형탈모증 치료 새 강자 ‘린버크’…기존 JAK 억제제와 차별화된 빠른 발모 효과 주목](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GTUk5MG50bGFvSmpLazRWT2M3UGpZajVGQ2I5eVZlM1psRDZXcTBSTUVYSkZPLU9MRnNTVDhnRWNrUjZyU2N5Qko2aDRwRkJjUUl5eWpVa2ZfYzdZU2RUeHdxZldfcTI2UGtNdEVyTkdOektiNEE?oc=5)
-
-2026-12-03
-
-출처: [헬스오](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GTUk5MG50bGFvSmpLazRWT2M3UGpZajVGQ2I5eVZlM1psRDZXcTBSTUVYSkZPLU9MRnNTVDhnRWNrUjZyU2N5Qko2aDRwRkJjUUl5eWpVa2ZfYzdZU2RUeHdxZldfcTI2UGtNdEVyTkdOektiNEE?oc=5)
-
----
-
-### [원형탈모 치료제가 백반증까지…화이자 '리트풀로' 영토 확장](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mXzdoU0dQeV9JWThxZFlXYjVhMHNNS0FWR3puLXlXcVloR3VNXzg4bGFDdERMbnpZbkJlbTctV2NJZjlLSmNfVFpFeHVoM1Z0eks0SWlxNzVENDVfUS1XMWxhRHpsWWZselZ3?oc=5)
-
-2026-12-02
-
-출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1mXzdoU0dQeV9JWThxZFlXYjVhMHNNS0FWR3puLXlXcVloR3VNXzg4bGFDdERMbnpZbkJlbTctV2NJZjlLSmNfVFpFeHVoM1Z0eks0SWlxNzVENDVfUS1XMWxhRHpsWWZselZ3?oc=5)
 
 ---
 

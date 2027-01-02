@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cholecalciferol 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/cholecalciferol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Cholecalciferol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Cholecalciferol 관련 뉴스는 무엇인가요?">
-<strong>Cholecalciferol</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Cholecalciferol</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/cholecalciferol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (10건)
+
+### [비타민D 결핍자만 암 사망 13% 줄었다… UK Biobank 23만 명 분석](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WdDZSVm5oRFRsS2xMRk5xbVZnalRHY0RCY19WT3FIUk4zblBQbjhKUWVpODNyNjRTT2xxNlFZT05JQjBVWWtzWEgwNVhRU3c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">비타민D 결핍</span>
+
+<span class="news-basis">연결 근거: “비타민D 결핍” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WdDZSVm5oRFRsS2xMRk5xbVZnalRHY0RCY19WT3FIUk4zblBQbjhKUWVpODNyNjRTT2xxNlFZT05JQjBVWWtzWEgwNVhRU3c?oc=5)
+
+---
 
 ### [비타민D 결핍자에서만 암 사망 13% 감소 가능—충분한 사람의 추가 복용은 무의미](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RNTNhRk1abk9JRmFXTG12b244aUp1MVNzNm5TdXREcjVvZzJ5cUljYjNrU2VfMDgzVk5JU0ltU3NLeGNMNzh5NEI4MWpSYS10M1hB?oc=5)
 

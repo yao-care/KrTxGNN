@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ipratropium 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ipratropium/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ipratropium 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Ipratropium 관련 뉴스는 무엇인가요?">
-<strong>Ipratropium</strong> 관련 뉴스는 현재 <strong>20건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Ipratropium</strong> 관련 뉴스는 현재 <strong>19건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (20건)
+## 관련 뉴스 (19건)
 
 ### [특수 요리로 인한 아나필락시스 위험에 대한 경고.](https://news.google.com/rss/articles/CBMid0FVX3lxTE51X0psa3JJVC1XTmdYWlRYcC1ZMndETzZSeGhEdzY4aXA2MmZLZ3VBa19OaHlaMmg5RVBoZENvUGJUQzlEX0VfLVNsREJfSm1RbndTaFZKT2VYdXE3Ty1Ya1Y1WkUyU0RJN21YZENGaEM2TzZELU04?oc=5)
 
@@ -230,16 +230,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
 
 출처: [쿠키뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMzEzeXJsVmNBRnpPeEJmbHBDVjZZY0RZOW9SczBPNjRnZVNTMk5VQ204R0RsYllqWjVMZDlQTGFVZGl5LVRjNHRtbVYyV0ZLQVRqTnJDcHpZbWpBRFdlZlFPdw?oc=5)
-
----
-
-### [겨울철 알레르기 비염, 전자담배 병행 흡연도 위험…진단 가능성 최대 2.37배](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">비염</span> <span class="news-indication-tag">감기</span>
-
-<span class="news-basis">연결 근거: “비염” → 기존 적응증</span>
-
-출처: [금융경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcWdubS1rQ0RWUGhpMzdZenZlSGFIVVNMQWJadlN1bElVdXprWm1majlFSkxNaDV6Qjg3TlJWaDBTOTBPdG9ZeFlYLWlOYmlyUG5DeXJOR3hPeUwwM1BPam1wOEw0R0hqSVJscNIBb0FVX3lxTE5YWE1TTUVobmhFQnpYZGg0OHA3WFdUSnUwTWRaWmZ4RWJNRkJYV0J2Wkd2Qm4xVzNHQlBldTEyZ0FNRWNDaWt4cXp1VEcyQ0RQVGEyR2tfQ2w3SEF1TDBsbzJQNVVfSHJXWk16c2lxTQ?oc=5)
 
 ---
 

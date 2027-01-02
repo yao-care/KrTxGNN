@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Olmesartan 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/olmesartan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Olmesartan 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [암환자 가발비 100만원 지원?…청년 탈모에 200만원 주는 곳](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+---
 
 ### [신년 건강한 출산 가이드…임신 중 뛰는 혈압, 임신 방법과 관계 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTXZuVmZtblcxcGZMQk80RDhmMllGRWF5OERXVk5mVWoxV3dPaTNkWi12MzBISnNpTUxkOHoyLVBIWER4Z1BXZGRJdlpnQ2RPOGfSAVNBVV95cUxPbVFXY3Byay1aMHUzY1MyQ3VDUlpHLVBtb0NQYWJhUkNxY1dfZXg3ZmhNaFUtekRibEhLbVJZN0FiclVxRVF5MlB0d3RMV0EyYzZydw?oc=5)
-
----
-
-### [혈당부터 수면·혈압·기분까지… 식후 걷기의 효과 9가지](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
-
-2026-12-18 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [조세일보](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
 
 ---
 

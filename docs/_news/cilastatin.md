@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cilastatin 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Cilastatin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Cilastatin 관련 뉴스는 무엇인가요?">
-<strong>Cilastatin</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Cilastatin</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (16건)
 
 ### [감기일까 축농증일까, ‘기간’과 ‘안면 압박감’ 살펴야](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSUMxeXdBNDBqQ0R4WlJIX3FCS2hqWXdnTllVTzZtZ2pvYV9lQ0xVMVR3ZnFjX3UwMERyX1h3UTNWbVVFcGZjeERVVnc4VFRNYmZmX3dpZ05fb0hvRE9zY29JWQ?oc=5)
 
@@ -199,16 +199,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “축농증” → 예측 적응증 ‘sinusitis’ (L5)</span>
 
 출처: [뉴스와](https://news.google.com/rss/articles/CBMieEFVX3lxTE0tNXdVb05fNEU0aW1lbXZ0Rnh4LVF2WU5EUURSc2wzZ1Y1dmFULUg2UFlfeDZfWEhrOUswRmx5UnJqaGdCcnBzWU11bm5HcnZReUg4dUVKVGNGN2Q0ZzRiaG4zdll4WW1fTndreEJQRjdQM09MM3Z0SA?oc=5)
-
----
-
-### [전신경화증 시장 ‘꾸준한’ 성장 전망](https://news.google.com/rss/articles/CBMiakFVX3lxTFBUQ3lCdGZnai1xWmhhQTFqdHpJckkxYjRwT3ZCRFIyWjBEMkFURDNDSC04UjlfSmM0anFHSVo3Wl80OEhNZWNhR2NRVnd2OS1xU0ZyaVJIb0o1MU1uNVRQd1gyX1dIdDhMRGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">전신경화증</span>
-
-<span class="news-basis">연결 근거: “전신경화증” → 예측 적응증 ‘전신 피부경화증 (diffuse scleroderma)’ (L5)</span>
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBUQ3lCdGZnai1xWmhhQTFqdHpJckkxYjRwT3ZCRFIyWjBEMkFURDNDSC04UjlfSmM0anFHSVo3Wl80OEhNZWNhR2NRVnd2OS1xU0ZyaVJIb0o1MU1uNVRQd1gyX1dIdDhMRGc?oc=5)
 
 ---
 

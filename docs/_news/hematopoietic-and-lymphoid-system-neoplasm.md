@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "혈액암 (hematopoietic and lymphoid system neoplasm) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 1개."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # 혈액암 (hematopoietic and lymphoid system neoplasm) 관련 뉴스
@@ -32,6 +32,54 @@ last_modified_at: 2026-12-31
 
 ## 관련 뉴스 (50건)
 
+### [식약처, 혈액암·유방암·전립선암 치료제 임상시험 가이드라인 제정](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tRWtCRW9Qd0FPTFo3T0p6bkZzUlhjLVhDOGdjWTQyTUVINC05OUk2TDN4NjVoazM2aWJnVGlSNDhyS0RQOFgtR2plOWRXVkphYTBSeUJVWFhJV1F5QTFfb0RtbmE?oc=5)
+
+2027-01-01
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tRWtCRW9Qd0FPTFo3T0p6bkZzUlhjLVhDOGdjWTQyTUVINC05OUk2TDN4NjVoazM2aWJnVGlSNDhyS0RQOFgtR2plOWRXVkphYTBSeUJVWFhJV1F5QTFfb0RtbmE?oc=5)
+
+---
+
+### [혈액암·유방암·전립선암…항암신약 맞춤형 임상 기준 나왔다](https://news.google.com/rss/articles/CBMia0FVX3lxTE42bTdpUml2UUZzZzBpSURIT2dGOV9wU1p4VXZla2dFa3hvb0FBSl9uSEZ5aUxfRXV5R3ZueUQ2aHg1UjYwSTFiYjJrc2haa2xxU1F5UW5rdXFyMW9lUU5oYUR6MndycDR5N01F?oc=5)
+
+2027-01-01
+
+출처: [메디파나뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE42bTdpUml2UUZzZzBpSURIT2dGOV9wU1p4VXZla2dFa3hvb0FBSl9uSEZ5aUxfRXV5R3ZueUQ2aHg1UjYwSTFiYjJrc2haa2xxU1F5UW5rdXFyMW9lUU5oYUR6MndycDR5N01F?oc=5)
+
+---
+
+### [항암제 안 듣던 혈액암⋯신약 한 번 투여로 95% 치료 반응](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB1UlFhd1hQek9yQjJhWmZjU25qdGdBZWxzVDJFZ002d2JVSnloZVRQYjZNWTdaUm5ZQWNyTW50R28zQQ?oc=5)
+
+2026-12-31
+
+출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTFB1UlFhd1hQek9yQjJhWmZjU25qdGdBZWxzVDJFZ002d2JVSnloZVRQYjZNWTdaUm5ZQWNyTW50R28zQQ?oc=5)
+
+---
+
+### [참회 계기 된 혈액암 투병이 포교사라는 불연 열어줘](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GUmdEbFFCVkI5RFFNRUJ1NHBwX19QWWdETzcxclU5X1pNSlV4S0pSTFRvODR0aklxUkNUOE1tRDN0dERNdlE3QzNlUE9IUmYwTmt5bHI4Wnp2Z3B6N3oyMVdQbm5JX09y?oc=5)
+
+2026-12-31
+
+출처: [법보신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GUmdEbFFCVkI5RFFNRUJ1NHBwX19QWWdETzcxclU5X1pNSlV4S0pSTFRvODR0aklxUkNUOE1tRDN0dERNdlE3QzNlUE9IUmYwTmt5bHI4Wnp2Z3B6N3oyMVdQbm5JX09y?oc=5)
+
+---
+
+### [月 2500만원 혈액암 치료제, 새해 건보 적용](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MUE1fNVZjaDlCYWg2RHNzbDNfbW13ZEdoYWRqZVBsU3ZfVmViQWVxaGtUUks3eU93ZnpWQXdDTlBVZWFabFRqQkt2Mm9VUQ?oc=5)
+
+2026-12-31
+
+출처: [매일경제](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MUE1fNVZjaDlCYWg2RHNzbDNfbW13ZEdoYWRqZVBsU3ZfVmViQWVxaGtUUks3eU93ZnpWQXdDTlBVZWFabFRqQkt2Mm9VUQ?oc=5)
+
+---
+
+### [백혈병·혈액암 위한 ‘무균카’…1만명 헌혈기부권 기적 계속되려면 [건강한겨레]](https://news.google.com/rss/articles/CBMib0FVX3lxTE5UTkVTSjAySUN6UklpdUZnS1c0dktMWHlEdkRJUzNzSFVLcEo0LTJ3blh1cmpoRS1Bd1NyWWhGSmhMb3Q0bWY1ZTdaREh1aXQ3QUpxUjU1RVJIY25DSm5TZDRXZk53NDN3UmFpZC1wVQ?oc=5)
+
+2026-12-31
+
+출처: [한겨레](https://news.google.com/rss/articles/CBMib0FVX3lxTE5UTkVTSjAySUN6UklpdUZnS1c0dktMWHlEdkRJUzNzSFVLcEo0LTJ3blh1cmpoRS1Bd1NyWWhGSmhMb3Q0bWY1ZTdaREh1aXQ3QUpxUjU1RVJIY25DSm5TZDRXZk53NDN3UmFpZC1wVQ?oc=5)
+
+---
+
 ### [림프종 진단 후 뇌졸중 겹치면 암 사망 위험 2배 이상 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTFBmM25TaThPM2liOGt5dFNRUGJQOWVKaHYyV0paY0h3MnpYNm1RWlVwb1BhMlNQOGdoQnczVnRWYTd3UTMwZWtMYXoyMHIyR2ZnZ29FekpCU3RhejQzQkhBaWFWMHRGU3d3clE?oc=5)
 
 2026-12-31
@@ -45,6 +93,22 @@ last_modified_at: 2026-12-31
 2026-12-31
 
 출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGTG0wbDQzczRQZXctTVdfWG5HdW44bjRwWHpIRmVSSjhlMklWTERfcUxUTWtaZkwzOER6eDRSdGdOX3c3SkpabjNfZnkzVUtBZm9sVHJUXzEzZ9IBX0FVX3lxTFB6NE1lSDMtMUFBeDE5M2k5eTFVQmh3UkpKNEhSMWp3dHo3NXlvaVI2bVI5QWdUdWpGRFJ6cnMyVVpnMWR1LWR1dU9TeVg5eU1HWEdpSFNvUl9PX1hXV3dv?oc=5)
+
+---
+
+### [대장암·혈액암·특발성 폐섬유증 환자 치료 기회 확대…1월 1일부터 건강보험 적용](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tbDhSb3JYTWp1alFrNTZWVnJQVDQ0SkpoTFdtUXh5dU4xN1kwN1pfNE44WFdnVzRLOWlLNlRhMU5QOGN1UTFoUVI4UlhDRFFSZWUybHlBTjdIdzQ4X0Y3S2llVGh6VjVG?oc=5)
+
+2026-12-31
+
+출처: [키즈맘](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tbDhSb3JYTWp1alFrNTZWVnJQVDQ0SkpoTFdtUXh5dU4xN1kwN1pfNE44WFdnVzRLOWlLNlRhMU5QOGN1UTFoUVI4UlhDRFFSZWUybHlBTjdIdzQ4X0Y3S2llVGh6VjVG?oc=5)
+
+---
+
+### [[기획② 환자단체의 오늘과 내일] “투병 경험 나누고 희망 전해”…백혈병혈액암환우회, 새해 ‘혈연’ 사업 추진](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhLXFDV3NJeTF5M0o4Qjdoelo4NmZ2U29QcFpUdlVnRjlMUHl4WUtmemVuZmgxdm11YXhlSmU1cnF1X0tqUHhHcnVrbnR6ODl6VmJ1dTF3?oc=5)
+
+2026-12-31
+
+출처: [현대건강신문](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhLXFDV3NJeTF5M0o4Qjdoelo4NmZ2U29QcFpUdlVnRjlMUHl4WUtmemVuZmgxdm11YXhlSmU1cnF1X0tqUHhHcnVrbnR6ODl6VmJ1dTF3?oc=5)
 
 ---
 
@@ -365,70 +429,6 @@ last_modified_at: 2026-12-31
 2026-12-06
 
 출처: [글로벌이코노믹](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdk9KeWlLcV9HQXIxSW9IUTZqUmFFb1k0OGtkcEZjMG02bXdoczdJSkNtazJaSkZKMUp4YzNoUExrTzNVVEdVVnpZV3FLdDFVRzM4a3VtT2xiSm92bE9zOXlldWdxQ0JpRmFtV21qZ0xPVnA3U0V3cGtZY0JRcGFXbHc2b0Y?oc=5)
-
----
-
-### [[미국바이오] BeOne Medicines(ONC), 연매출 70억 달러 돌파와 혈액암 삼각편대 완성 - 네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0tjVFNFTkpPWC16bF9WODdqeUdnY3BCRk5kd2JsazFLNXJtRjE2aGoya3psNmEwZ3hNQ3BCaldib1Vva3JMRWRISXY1d2FMS0JCMnNBVFk1a21kX2l2a3JXOW5kSWdPRE1vcGtFakF3cEtMZGdVYmg5cEJ6cVlfNQ?oc=5)
-
-2026-12-06
-
-출처: [네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0tjVFNFTkpPWC16bF9WODdqeUdnY3BCRk5kd2JsazFLNXJtRjE2aGoya3psNmEwZ3hNQ3BCaldib1Vva3JMRWRISXY1d2FMS0JCMnNBVFk1a21kX2l2a3JXOW5kSWdPRE1vcGtFakF3cEtMZGdVYmg5cEJ6cVlfNQ?oc=5)
-
----
-
-### [혈액암 막는 방어 기전, 조혈줄기세포 노화 촉진](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WG9zT0o4ZFBGb2xxZE5OSzBNdW5uOUJMSTZNdExxOHdKdG5zNmswazQ1SHFBQzlhZU9QUjRlanZQTEdPU2s0emZZdHlCYU1pUFE2NEZ3Sl9YbmFGazVoT1dxUmJ4RWRTdDJodQ?oc=5)
-
-2026-12-05
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WG9zT0o4ZFBGb2xxZE5OSzBNdW5uOUJMSTZNdExxOHdKdG5zNmswazQ1SHFBQzlhZU9QUjRlanZQTEdPU2s0emZZdHlCYU1pUFE2NEZ3Sl9YbmFGazVoT1dxUmJ4RWRTdDJodQ?oc=5)
-
----
-
-### [진성, 49세에 재력가 아내와 결혼한 이유…혈액암 투병 중 깊어진 부부애](https://news.google.com/rss/articles/CBMickFVX3lxTFBxa2hNaGdaN0VoTWR5TjM4bTlrVWM5TVhPZktGbVFtZUpFa3JvV0NyN3JUeVFCaWVidW8zT2RsRllkMW5BZkN2MjRLNmZKdWVuQWt2Z3RzNFV0NzhYbGtYVmxvcFdqZUJuYWhLSHBFdXdOZw?oc=5)
-
-2026-12-05
-
-출처: [톱스타뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBxa2hNaGdaN0VoTWR5TjM4bTlrVWM5TVhPZktGbVFtZUpFa3JvV0NyN3JUeVFCaWVidW8zT2RsRllkMW5BZkN2MjRLNmZKdWVuQWt2Z3RzNFV0NzhYbGtYVmxvcFdqZUJuYWhLSHBFdXdOZw?oc=5)
-
----
-
-### [‘전현무계획4’ 진성, 49세 늦깎이 결혼 결심한 진짜 이유… 혈액암 투병 중 피투성이 된 아내 사연에 곽튜브도 오열](https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSTJSR3NGU2ZUbUVILVppVHlGQ09Sd2h1RGE3WXE1VXpiMjh2Tl9lY29aNm9Kai1FdmNBR1JaTkZYeU1GaTRZbnpjZzNXcC1qRDhWcWFkRE5COFphSXdTa2lUNjVMeWhsZnc?oc=5)
-
-2026-12-05
-
-출처: [메디먼트뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSTJSR3NGU2ZUbUVILVppVHlGQ09Sd2h1RGE3WXE1VXpiMjh2Tl9lY29aNm9Kai1FdmNBR1JaTkZYeU1GaTRZbnpjZzNXcC1qRDhWcWFkRE5COFphSXdTa2lUNjVMeWhsZnc?oc=5)
-
----
-
-### [혈액암 치료제, 루푸스에도 효과⋯악화 위험 42% 낮춰](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uU0E2NFhmcUVGUEU4MGtwWmNCUVN1dk1DREIxQU13ZDJJQU1xMXc0eFFKSEdFVGlaZlFpajZsMHpCUQ?oc=5)
-
-2026-12-04
-
-출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uU0E2NFhmcUVGUEU4MGtwWmNCUVN1dk1DREIxQU13ZDJJQU1xMXc0eFFKSEdFVGlaZlFpajZsMHpCUQ?oc=5)
-
----
-
-### ['혈액암 투병' 진성, 아내 추락 사고 뒤늦게 알았다 "머리 6바늘 꿰매" [전현무계획4][★밤TV]](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1RlaG5RYXgzbWxZbGZHczF6ZW9jdF9MWU5oNVpHYkx3MzdKd1pva0pndXljY0d2V0JhUWowcDZFeVpRem1kdVJ2WW1COUFidWxUN3FiU2pmRmd2SGI3M2xlVTBrb2pqOXNuMDlrUWxFQ250QWh3Ui15TFdaUjhlMw?oc=5)
-
-2026-12-04
-
-출처: [스타뉴스](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1RlaG5RYXgzbWxZbGZHczF6ZW9jdF9MWU5oNVpHYkx3MzdKd1pva0pndXljY0d2V0JhUWowcDZFeVpRem1kdVJ2WW1COUFidWxUN3FiU2pmRmd2SGI3M2xlVTBrb2pqOXNuMDlrUWxFQ250QWh3Ui15TFdaUjhlMw?oc=5)
-
----
-
-### [진성 혈액암 투병에 아내 산으로 “백도라지 캐다 머리 6바늘 꿰매”(전현무계획4)[어제TV]](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wcGowb3hyb3RMRHktQjBmbVNJSExQRFhEa1poZWw2Yy14ZEplMy1EQ0VyMEQ4RHVIMVlnM0p3ZUJkcW9NdDkyQS14SUVJdkpxNk43TnZQYjVsV3NiTnFRX0VnbUFXalQwelFuemxfSV9sbmZlTXZtRjdlYw?oc=5)
-
-2026-12-04
-
-출처: [뉴스엔](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wcGowb3hyb3RMRHktQjBmbVNJSExQRFhEa1poZWw2Yy14ZEplMy1EQ0VyMEQ4RHVIMVlnM0p3ZUJkcW9NdDkyQS14SUVJdkpxNk43TnZQYjVsV3NiTnFRX0VnbUFXalQwelFuemxfSV9sbmZlTXZtRjdlYw?oc=5)
-
----
-
-### [‘혈액암 투병’ 진성 “♥아내, 나 살리려 산 올랐다가 추락…머리 6바늘 꿰맸다” (‘전현무계획4’) [종합]](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxZ2RtOFp6VVBIY2tGOGFaSGJGZVlHZVJSSzVicTJtbWJwV1otSmFxSFBqWFNmc0pfRUtTZDNmbm91VDJwR1lGM3RaMW81QkNRZ0Z6OWR4YzRSbUJydUHSAWNBVV95cUxPRWFDSHNBWHYxcl9rcTUzOWI2cHA0emhTZ2hiM09RZ05HZUtxWk1JUWhKUFByTjlrbXFobWNiTk4wdHJ6Uk5WaXE4RXNPRGFzeml0dU9ObFJKV3BBbTFEOHpvLWM?oc=5)
-
-2026-12-04
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxZ2RtOFp6VVBIY2tGOGFaSGJGZVlHZVJSSzVicTJtbWJwV1otSmFxSFBqWFNmc0pfRUtTZDNmbm91VDJwR1lGM3RaMW81QkNRZ0Z6OWR4YzRSbUJydUHSAWNBVV95cUxPRWFDSHNBWHYxcl9rcTUzOWI2cHA0emhTZ2hiM09RZ05HZUtxWk1JUWhKUFByTjlrbXFobWNiTk4wdHJ6Uk5WaXE4RXNPRGFzeml0dU9ObFJKV3BBbTFEOHpvLWM?oc=5)
 
 ---
 

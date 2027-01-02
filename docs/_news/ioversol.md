@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ioversol 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Ioversol 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [암환자 가발비 100만원 지원?…청년 탈모에 200만원 주는 곳](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+---
 
 ### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UdIBX0FVX3lxTE9SaFJHam5FWEVkeC1ST0ZSQXFuQk1JSGlyN1RxbWNmMm1GU1RFQ3NjVGtzSGRJYl9NcG9CY1NIaFUtY2ttWWpfOHJSU3dxMHVtcDYteFpveGs5SmlDQXVr?oc=5)
-
----
-
-### [탈모! 속보여 속상한 당신, 모근 심폐소생 골든타임 잡아라](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JVW9INEhvbFZjX0pmdVNrUFNJRUxub2xSS1p5QnhqUEw4dXR1b2pyUWcxcHZhWUdvamg3SmEyQnBORHBUaXoyck56NWpqaUcxSXZ5N01lN0Z1UQ?oc=5)
 
 ---
 

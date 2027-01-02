@@ -3,9 +3,9 @@ layout: default
 title: "탈모 (alopecia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 45건, 관련 의약품 23개."
+description: "탈모 (alopecia) 관련 건강 뉴스. 뉴스 46건, 관련 의약품 23개."
 permalink: /news/alopecia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 탈모 (alopecia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="탈모 (alopecia) 관련 뉴스는 무엇인가요?">
-<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 관련 의약품은 23개입니다.
+<strong>탈모 (alopecia)</strong> 관련 뉴스는 현재 <strong>46건</strong>이며, 관련 의약품은 23개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,15 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 관련 뉴스 (45건)
+## 관련 뉴스 (46건)
+
+### [암환자 가발비 100만원 지원?…청년 탈모에 200만원 주는 곳](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+2027-01-01
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+---
 
 ### [탈모약의 역사](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3aUFDYkh2S2Z6TllySWFmSEpfOE9tbGlueUZYU2FRcW1wVjBBX2N5TE9jb0hYVlZpeVpqdm56NWt0QmtyVW43ag?oc=5)
 

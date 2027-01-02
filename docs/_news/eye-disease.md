@@ -3,9 +3,9 @@ layout: default
 title: "안질환 (eye disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "안질환 (eye disease) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 2개."
+description: "안질환 (eye disease) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 2개."
 permalink: /news/eye-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 안질환 (eye disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="안질환 (eye disease) 관련 뉴스는 무엇인가요?">
-<strong>안질환 (eye disease)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 2개입니다.
+<strong>안질환 (eye disease)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -31,15 +31,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
-
-### [만성질환 진료비 97조 원 시대…한국인의 질병과 의료비 부담은 어떻게 달라졌나](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
-
-2026-12-30
-
-출처: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yNS1FMWxXQWNpeEt0bGVmTVZDY1BaUzUtVEVfd2NaVk1XYi0xYnppQy1zcEk4Wi1oYXJIckwwTHAwYmM?oc=5)
-
----
+## 관련 뉴스 (7건)
 
 ### [하이퐁 안과협회는 전문성을 업데이트하고 안질환 치료의 질을 향상시키기 위해 노력하고 있습니다.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjBReW9TcVR4b0RiREdxNVdkNm13djRHM2s1WXdZWXhCV3lUTVNSS2t2dzRVd2ktdFRqT053dnVrVEcwdnNob3FGaUh2Uk5nVThQY05oUlRxR0VZaHdXZDhSR1B6OWRlckhJNmsyZEFZOElJZnV4RGhSM3h2VzkwYWlXNWwxdzRtUTVybkVnTU83UmxhUjJsbi1KdjFiOUxLQkFjUlJ6azAxMmtBZnFCOTZoSHp1RjloSktlX3ozZmZFQQ?oc=5)
 

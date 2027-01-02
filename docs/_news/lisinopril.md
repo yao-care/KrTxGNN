@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Lisinopril 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/lisinopril/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Lisinopril 관련 뉴스
@@ -40,6 +40,26 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [당뇨발, 작은 상처도 신경 손상·혈류 부족 겹치면 악화](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUHZaWm5YS0tNSnpRR0xYM0c0TTU1dzVIN2dpUWF1dGdkdk10YjBBWUp4NGd1WGxzVkxneHBob3NEdnYtcWhXQXFPMjRtVXQ4U1VfNnlYcXFOUWF0VXliWnRkQXY0eXRCSFoyUVF4NmZkakJIYzg5Rk52YUtidmdiNg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUHZaWm5YS0tNSnpRR0xYM0c0TTU1dzVIN2dpUWF1dGdkdk10YjBBWUp4NGd1WGxzVkxneHBob3NEdnYtcWhXQXFPMjRtVXQ4U1VfNnlYcXFOUWF0VXliWnRkQXY0eXRCSFoyUVF4NmZkakJIYzg5Rk52YUtidmdiNg?oc=5)
+
+---
+
+### [콜라 유해성·부작용 하루 1잔이면 당뇨 위험 26%·심혈관 20%… 과학 연구로 본 몸의 변화](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yMDlCODdjcWMtclJIRFJDM29jdTdhczBteGJWVFpWSVA0OVpHenVBMVk4bVRmck01ZlI2ZHM5TTd0LXBjQUQ4WUUyb2hHNFZWSGdvM0VPYVRZODdBU1E4WEdSVUl4dDJxUnFGTWplU1nSAXRBVV95cUxNT3BfWENkbkJfekxROVlHa3BZV0hPYW9QSTJhX09HQm9xR1laTEZkbENqMmUxY2pldmhMbWl4WHBmaXl1Z0hTNEFIajB2bHBFMDAyNmN4dTZKN0RvQkFvVUptQWRPSHBEM2h4SVU4dTk1enFnSg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [뉴스클레임](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yMDlCODdjcWMtclJIRFJDM29jdTdhczBteGJWVFpWSVA0OVpHenVBMVk4bVRmck01ZlI2ZHM5TTd0LXBjQUQ4WUUyb2hHNFZWSGdvM0VPYVRZODdBU1E4WEdSVUl4dDJxUnFGTWplU1nSAXRBVV95cUxNT3BfWENkbkJfekxROVlHa3BZV0hPYW9QSTJhX09HQm9xR1laTEZkbENqMmUxY2pldmhMbWl4WHBmaXl1Z0hTNEFIajB2bHBFMDAyNmN4dTZKN0RvQkFvVUptQWRPSHBEM2h4SVU4dTk1enFnSg?oc=5)
+
+---
+
 ### [새해에 집에서 허벅지-종아리 근육 키웠더니... 혈당, 면역력에 변화가?](https://news.google.com/rss/articles/CBMiQkFVX3lxTE13RUNmdnhRQ1lPNnVyaktGLUtIQWZoZTRJTjdFRzhteHR1Y09NUURpNXNTWkhZbVFjakRmY3JaTWxBZw?oc=5)
 
 2027-01-01 <span class="news-indication-tag">혈당</span>
@@ -67,6 +87,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE84OVhkY3FiUHk1b0pBTHc3TzJHbER0YVhRZHd6Nk9kQm14cFIyMEpXU3N6LXM1bkN3UURBT0ZmUVJ6S054Vmp6b1ZVd0FiUFRFQi1CT1BuazRBRGNTYzNKUEZYM3JWTW1mUVMxRy11MHQ4akN1M3Z3VVJwQm1hd2s?oc=5)
+
+---
+
+### [심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관리의 ‘딜레마’](https://news.google.com/rss/articles/CBMiX0FVX3lxTE14azVhb1I4Sjk4YTB4aEg3M3hkS0VmNm9xaWVfTTc3UUZJWlZWVmZONUJEYVEzWGhtbWw1TmxJbldBRWNvZHVUT3BKRlItaE9zRFFZNzBHUnFzR01ENlI00gFfQVVfeXFMTXhrNWFvUjhKOThhMHhoSDczeGRLRWY2b3FpZV9NNzdRRklaVlZWZk41QkRhUTNYaG1tbDVObEluV0FFY29kdVRPcEpGUi1oT3NEUVk3MEdScXNHTUQ2UjQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiX0FVX3lxTE14azVhb1I4Sjk4YTB4aEg3M3hkS0VmNm9xaWVfTTc3UUZJWlZWVmZONUJEYVEzWGhtbWw1TmxJbldBRWNvZHVUT3BKRlItaE9zRFFZNzBHUnFzR01ENlI00gFfQVVfeXFMTXhrNWFvUjhKOThhMHhoSDczeGRLRWY2b3FpZV9NNzdRRklaVlZWZk41QkRhUTNYaG1tbDVObEluV0FFY29kdVRPcEpGUi1oT3NEUVk3MEdScXNHTUQ2UjQ?oc=5)
 
 ---
 
@@ -360,6 +390,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [용인세브란스병원 이오현·김용철 교수팀, 심근경색 후 SGLT2 억제제 사용과 낮은 심뇌혈관 위험 연관 확인](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55cDFlMjQ5eVZuQ0FLclk5WU1qalRDejdGSmYxUzBtVGZCX2FTNXYxQUVjZ0JzODd6MEo0N0pvLVM1emU4aDczRUk0WUdIR1RTVURNeC1IMkYtMERPZUJ0NGdsa2Q?oc=5)
+
+2026-12-27 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">심근경색</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55cDFlMjQ5eVZuQ0FLclk5WU1qalRDejdGSmYxUzBtVGZCX2FTNXYxQUVjZ0JzODd6MEo0N0pvLVM1emU4aDczRUk0WUdIR1RTVURNeC1IMkYtMERPZUJ0NGdsa2Q?oc=5)
+
+---
+
 ### [마운자로 쓴 당뇨·비만 환자, 1년 감염 사망 위험 60% 낮았다… BMJ 분석](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrM0dvVmR3ZDFJcVkzLWhseEJSWnpjZ083a1M1TURNVXBkV3NSeGNISFFIMXFDcVI3Q25DWjlLOU1XcEVtWGJqODFCOHlfTzQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">당뇨</span>
@@ -497,46 +537,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
-
----
-
-### [이 `장수 식단`에 두가지 더했더니…당뇨병 위험 31% `뚝` [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S0hZU3RVQWJvLWVCc2xuX2JYM1NvXzh1elhtVTVHM09tZUdaYUhVcFV2ZHFibnFqdWt3SDhfUUJwUXVyX1pmbWdfZEVIVWQ2S3YydGxQczM0Y1lCWHlVMnBR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S0hZU3RVQWJvLWVCc2xuX2JYM1NvXzh1elhtVTVHM09tZUdaYUhVcFV2ZHFibnFqdWt3SDhfUUJwUXVyX1pmbWdfZEVIVWQ2S3YydGxQczM0Y1lCWHlVMnBR?oc=5)
-
----
-
-### [‘1234공식’ 기억하면 혈당이 점점 안정된다!--건강](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib1NLY01uUFpYUW5IMEM0ZU9mVEpuVGE0X3NUUU1BYmV0cjZKWHFmZlNtZFNSZXFvTzFYUTJTX3hlZFJJS1RWVzFQOEpRT1RjRC1JbVpxNTY1ZmlabHR6aWxDbFJhVkk2MkhXVXhR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [인민넷](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib1NLY01uUFpYUW5IMEM0ZU9mVEpuVGE0X3NUUU1BYmV0cjZKWHFmZlNtZFNSZXFvTzFYUTJTX3hlZFJJS1RWVzFQOEpRT1RjRC1JbVpxNTY1ZmlabHR6aWxDbFJhVkk2MkhXVXhR?oc=5)
-
----
-
-### [대학 연구를 통해 당뇨병 치료에 대한 새로운 접근법이 제시되었습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxORDNmblY3Zko3WW5NSVY4UGRjRW1SdVo4MUpaWi0zNFp1a0R0TlNpbHhtYXg0Qnk5Tmx1Q1p0R3VPcm5qMnNSN3dIQjVGcUlLd2xsczQ4QUQ5aXlKanNYYjcyMUtBZ1k2Y0VyS0xOYVB1WTQwamNkWnhaOG80TU1OXzgzaG9OOHdJbnJySGhJN2g4aVZEVWZHMQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxORDNmblY3Zko3WW5NSVY4UGRjRW1SdVo4MUpaWi0zNFp1a0R0TlNpbHhtYXg0Qnk5Tmx1Q1p0R3VPcm5qMnNSN3dIQjVGcUlLd2xsczQ4QUQ5aXlKanNYYjcyMUtBZ1k2Y0VyS0xOYVB1WTQwamNkWnhaOG80TU1OXzgzaG9OOHdJbnJySGhJN2g4aVZEVWZHMQ?oc=5)
-
----
-
-### [한파 위기경보 ‘주의’ 격상…한파에 혈관은 좁아지고 심장은 바빠진다](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">호흡곤란</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVdVZUlzZ1VrUzR1SFBudXpVU1BlSldlQ21YMnhIVzFuMjluclUyY0RhXzNvRXJIdUFNRVI3UkQ1bXpHaXdUT25kdFUyd01DaXM4QVdWaWttc1ltRE5aTmRONHp6R1ZMeEVPaDdRbU96WVVtUlRzZmpldGtTNDg0YnVfQQ?oc=5)
 
 ---
 

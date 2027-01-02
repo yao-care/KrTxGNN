@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Bimatoprost 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Bimatoprost 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [암환자 가발비 100만원 지원?…청년 탈모에 200만원 주는 곳](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+---
 
 ### [녹내장 의심 소견, 그냥 넘기면 안 돼… 정밀검사로 진행 여부 확인](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sbWp4dTQxMVE0UDFFZXM1N21TVGtwSHZMamF1a3FmdnpzQV9xTmFJbzMxQ0FLLXhIbmZXemo3X1ZNLXQ3SmFtRDRiRlg1V1VDdmxHX0pKdndVVzlmSDFzMUpkb1ZDZVdXZE8xUA?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMnVmZDFQSUt6bnMwOE5hUDZLdmhHWVIyTVVpUHBKemtaY3BUM0wzdGtiV0lHZnZZY3hFNjZ1UGhDTnkxY2VEV0haUQ?oc=5)
-
----
-
-### [‘탈모’ 이윤석, 최산 스타일 가발 쓰고 만족 “나 잘생겼네” - iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hUFJhX2ZPeW9QTUtnVU1rNjJ2SDhoTFYtSnAwdFZxRmZfVTNRZEdITklkMjRLa2NqOHp1OEhDM2ZPcjNFbmFvbmw1STBsYkhtU0dlbw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hUFJhX2ZPeW9QTUtnVU1rNjJ2SDhoTFYtSnAwdFZxRmZfVTNRZEdITklkMjRLa2NqOHp1OEhDM2ZPcjNFbmFvbmw1STBsYkhtU0dlbw?oc=5)
 
 ---
 

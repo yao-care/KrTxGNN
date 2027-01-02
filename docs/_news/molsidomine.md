@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Molsidomine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/molsidomine/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Molsidomine 관련 뉴스
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [암환자 가발비 100만원 지원?…청년 탈모에 200만원 주는 곳](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">탈모</span>
+
+<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
+
+출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zX0NnZlpFZDI5VnFNVUJxb295OW5RNjBFdVZxTFBtbC04d2h0c1dNek1QMWNpcUZ2dWRJRWNiWFNpVGN3azg1OUZRazFjSGtmd21OUXhHeGVhblBVenpFRXR3?oc=5)
+
+---
 
 ### [큐라클, JP모건 연계 행사서 혈관질환 신약 기술이전 논의](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PRmNOc0FSTGZHTWVNRmgtS01aYzFJT3pvVE1XM3dFclIwUzA3NGtidnVmOVVMdURoendid09zcmxHMmNETEtXWEc0azVrVTNIcHpSTjJWNkJ1TmhGUGMydV9TdlhMQQ?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
 
 출처: [iMBC 연예](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hUFJhX2ZPeW9QTUtnVU1rNjJ2SDhoTFYtSnAwdFZxRmZfVTNRZEdITklkMjRLa2NqOHp1OEhDM2ZPcjNFbmFvbmw1STBsYkhtU0dlbw?oc=5)
-
----
-
-### ['54세' 이윤석, 탈모 이렇게 심했나 "30대부터 시작"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12bUlHOGdYZG5NNlphUG1pcG91c2VFbzZuMDNNOTR1LXFOdGhqWnFtbWN5S3Q4bk8yN3lBcmdUY2dIRklfTWI5djVyVEQ3bkxZYnkwZFpWaTFfbF9kRFdGX9IBeEFVX3lxTFBtc0dzb180V3E4aGZZNURlUlE5WTlHSnNsUk5tZmNHSG5zRjVCMnVZM011RXB5MW9BTGVZSlRuY1AyZy1XbFVPU3VONEhqTDlJc0dWSVFJcTVINXgtSWhVcHdlMlhQQjdJYWdZUV9rYUhMNkQ2a3VXWg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">탈모</span>
-
-<span class="news-basis">연결 근거: “탈모” → 예측 적응증 ‘탈모 (alopecia)’ (L5)</span>
-
-출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12bUlHOGdYZG5NNlphUG1pcG91c2VFbzZuMDNNOTR1LXFOdGhqWnFtbWN5S3Q4bk8yN3lBcmdUY2dIRklfTWI5djVyVEQ3bkxZYnkwZFpWaTFfbF9kRFdGX9IBeEFVX3lxTFBtc0dzb180V3E4aGZZNURlUlE5WTlHSnNsUk5tZmNHSG5zRjVCMnVZM011RXB5MW9BTGVZSlRuY1AyZy1XbFVPU3VONEhqTDlJc0dWSVFJcTVINXgtSWhVcHdlMlhQQjdJYWdZUV9rYUhMNkQ2a3VXWg?oc=5)
 
 ---
 

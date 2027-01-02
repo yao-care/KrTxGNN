@@ -3,9 +3,9 @@ layout: default
 title: "혈우병 (hemophilia) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "혈우병 (hemophilia) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 5개."
+description: "혈우병 (hemophilia) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 5개."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # 혈우병 (hemophilia) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="혈우병 (hemophilia) 관련 뉴스는 무엇인가요?">
-<strong>혈우병 (hemophilia)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 5개입니다.
+<strong>혈우병 (hemophilia)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 관련 뉴스 (9건)
+## 관련 뉴스 (11건)
+
+### ["혈우병 예방요법 진화…투여 편의성이 치료 지속성 좌우"](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QMDNISkw5ZG5LbVRWMlZOajVOeVQzNFNfY1ozQnd6Ql9yMG5RbngwVzczSk14S3B4Nk1ZSDBaSXJxbFFmd0Y5Q0FDSVV2UnVoc2h4QjJn?oc=5)
+
+2026-12-29
+
+출처: [데일리팜](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QMDNISkw5ZG5LbVRWMlZOajVOeVQzNFNfY1ozQnd6Ql9yMG5RbngwVzczSk14S3B4Nk1ZSDBaSXJxbFFmd0Y5Q0FDSVV2UnVoc2h4QjJn?oc=5)
+
+---
+
+### [응고인자 보충 않고 혈우병 치료 … 헴리브라·알헤모·하임파지·큐피트리아 4파전](https://news.google.com/rss/articles/CBMiWkFVX3lxTE91cGdLQ3lPT01vajFkTjNLOWRpdVJoZDRDcGtHbjA3alg5bDJldXdyNEtEb19UWnJxeEZsWXl0NmNSLXhaeDFXajJXcVFIeExWMkFaT0xGOXlUZw?oc=5)
+
+2026-12-28
+
+출처: [헬스오](https://news.google.com/rss/articles/CBMiWkFVX3lxTE91cGdLQ3lPT01vajFkTjNLOWRpdVJoZDRDcGtHbjA3alg5bDJldXdyNEtEb19UWnJxeEZsWXl0NmNSLXhaeDFXajJXcVFIeExWMkFaT0xGOXlUZw?oc=5)
+
+---
 
 ### ["출혈없는 일상 원하지만"…혈우병 환자 73% "신약 급여 시급"](https://news.google.com/rss/articles/CBMiXEFVX3lxTE42MTJQTEhFZ3FUa2NyV005TkFWWWNDV0JDX2hycm5jNFZkbG56T3NVWG1TNWhXdG5CUTlqS2VmZEwyaHZmUEZWS0twOFZEbmdLMjd3YjYwNWRjVmM4?oc=5)
 

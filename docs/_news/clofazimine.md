@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Clofazimine 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Clofazimine 관련 뉴스
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (13건)
+
+### [앙골라에서 돌아온 한 젊은 남성이 제곱밀리미터당 거의 10만 마리의 말라리아 기생충에 감염되어 위독한 상태입니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1RhS3ZCTlNuNVFHSTl1bDFGcy1VODJ1ajQxbzhJamo2dGMtWmZPSTdFQ1hJTGRqWXM1b3UxSEtrUVh0blhwdHhpZElwYjNHdndDUzZPZ08wR2R6WVc1U2NDcnFiX3hZRWp0dWoxUHoycTBkNU5qcnd3T2c0VTRzYnd4b05JeDVLNWl3bGsxaTVGTUtZdENjeXdtSmtjS0twVTM4UE10X2I?oc=5)
+
+2026-12-29 <span class="news-indication-tag">말라리아</span>
+
+<span class="news-basis">연결 근거: “말라리아” → 예측 적응증 ‘말라리아 (malaria)’ (L5)</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1RhS3ZCTlNuNVFHSTl1bDFGcy1VODJ1ajQxbzhJamo2dGMtWmZPSTdFQ1hJTGRqWXM1b3UxSEtrUVh0blhwdHhpZElwYjNHdndDUzZPZ08wR2R6WVc1U2NDcnFiX3hZRWp0dWoxUHoycTBkNU5qcnd3T2c0VTRzYnd4b05JeDVLNWl3bGsxaTVGTUtZdENjeXdtSmtjS0twVTM4UE10X2I?oc=5)
+
+---
 
 ### [나병촌 - 추억이 오래도록 남는 곳.](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sZElneUdka2dncHhPMVJJRkNDWUpyQnV1dk9sei1BVjExUU9aemlRbXAxYk11UHowU2QxNEFWaVp3czR1N2dOSmlpRkhaUUVxUmFnRS1RMjRvQ3JBUi1MWTdDWXNmR2Z3?oc=5)
 
@@ -154,16 +164,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “나병” → 기존 적응증</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
-
----
-
-### [2년 동안 지속된 통증 없는 붉은 반점은 나병으로 밝혀졌습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZU5yMGZkclY0dGU2UE05ajhTeVRpXzBsX3lFVG5uUXBPemVWRExoZnBlVzA0NjE5UTRzSTAwbWxKdk9YQTRzR1dJMy1McDY3MW80eHdyVlczY2dMd1VVY0V5Y2hXWlNnNWs3eG95NlZpd1paWWdBTUpjaU0yMXVtb2h1RjZkQVlKVTBN?oc=5)
-
-2026-12-03 <span class="news-indication-tag">나병</span>
-
-<span class="news-basis">연결 근거: “나병” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZU5yMGZkclY0dGU2UE05ajhTeVRpXzBsX3lFVG5uUXBPemVWRExoZnBlVzA0NjE5UTRzSTAwbWxKdk9YQTRzR1dJMy1McDY3MW80eHdyVlczY2dMd1VVY0V5Y2hXWlNnNWs3eG95NlZpd1paWWdBTUpjaU0yMXVtb2h1RjZkQVlKVTBN?oc=5)
 
 ---
 

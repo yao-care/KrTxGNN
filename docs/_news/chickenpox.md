@@ -3,9 +3,9 @@ layout: default
 title: "수두 (chickenpox) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 28건, 관련 의약품 1개."
+description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 1개."
 permalink: /news/chickenpox/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 수두 (chickenpox) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="수두 (chickenpox) 관련 뉴스는 무엇인가요?">
-<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 관련 의약품은 1개입니다.
+<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 관련 뉴스 (28건)
+## 관련 뉴스 (24건)
 
 ### [수두 면역 공백, 영유아 넘어 학령기까지…예방접종 전략 재점검해야](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFRSR0ZSUTdvZzFHQy1mdlZ2TDdTZ2NraUFMQzZQSWd6WjhlTWhjcUd4ZDBtWExoeGhSRFlGSG8td24tMGQtNmRuZG1oaE9seGlYMlNTV2g0aW85MGI3dVZwRVZYeWdBWGpVZXdkb2k0c0hYYnczOTdhWGNLRi12UUtQUQ?oc=5)
 
@@ -221,38 +221,6 @@ last_modified_at: 2027-01-01
 2026-12-03
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXVrbktoSllTX25XNHBRSXVXMkk4VlZKT1FJejJYbHNkQndiQWVQRExlaTE3UHc1QjhCeFh0NlBXRGNhZE1IUU0tOWpZZVpualA5ay14YWZIZ3FOaXVsaWlpVG1vekhVeWtxRkNKN3diMVVMQW11N0VYRTVSYkxwRlJaMmZQOFctdGg0RzJQQXdKOGc?oc=5)
-
----
-
-### [고양시 일산동구보건소, 단체생활 내 수두 예방수칙 준수 당부](https://news.google.com/rss/articles/CBMickFVX3lxTE9HaVdBSkJWQThZRW91VV9vRnNHd1p0WFJOSXFjVXN6RFROU2NBQVdGajY5TEhCVnBOOHFwY2FENHpNeEhvRkUyUDZMOTIwdTZBNUJFVTAzSG5hX25hNUhUaEREeGs5X0J3ZmpGVDNzeXh1Zw?oc=5)
-
-2026-12-03
-
-출처: [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTE9HaVdBSkJWQThZRW91VV9vRnNHd1p0WFJOSXFjVXN6RFROU2NBQVdGajY5TEhCVnBOOHFwY2FENHpNeEhvRkUyUDZMOTIwdTZBNUJFVTAzSG5hX25hNUhUaEREeGs5X0J3ZmpGVDNzeXh1Zw?oc=5) · [세정포커스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9HQjlJRDVnNFFNQVo0VDJPUHBDLVcxam9VNEtyVFQ0ZkcwcENHbkFYMHRFdzdQd09idlZ3NkFaLTEyRkpVUkltYW8zUmgycERNanNXWGJITEZNVnFSMG5UZ2xRMGdkbFlZeWxGVnJn?oc=5)
-
----
-
-### [순창군보건의료원, 수두 확산 방지 위한 예방활동 강화](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQWNOOU5rWmxaeFdaa1JKdmJ1OWs3ZjAxNFQ5RmtqejI0Z3FBcHZvZDVFQTJVajVucnVMeFIyd0gwS3RnOXRCUFdwLXEtSkRSZUFFZVE5WkdqYWZ4aXRNb3FPZ09jRWvSAWtBVV95cUxNLXJ3Y2JpUjAtbk5BWW5sdmlUUS1XdDBUYW5Sc0VJQ1VGYzVzOC1mZVhiX1k5cElRZDE0ejhPazNEZy1jbDVQRVBJZE0wVHFBeGhaVllGUjRMVXNMUmxPc3k1ODVSQldFUVpHSQ?oc=5)
-
-2026-12-03
-
-출처: [전북중앙](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQWNOOU5rWmxaeFdaa1JKdmJ1OWs3ZjAxNFQ5RmtqejI0Z3FBcHZvZDVFQTJVajVucnVMeFIyd0gwS3RnOXRCUFdwLXEtSkRSZUFFZVE5WkdqYWZ4aXRNb3FPZ09jRWvSAWtBVV95cUxNLXJ3Y2JpUjAtbk5BWW5sdmlUUS1XdDBUYW5Sc0VJQ1VGYzVzOC1mZVhiX1k5cElRZDE0ejhPazNEZy1jbDVQRVBJZE0wVHFBeGhaVllGUjRMVXNMUmxPc3k1ODVSQldFUVpHSQ?oc=5) · [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTFBNWGVHV2REXzZrd2JfRk83VW5SaDdoSFpFcGEzcldzZmJxSjF4SjU4WFBPenRWWjRlVTltUTktMlI5b2x6SHNiZDIyQ1lhWXdFUFVBNTRDcjBtdjBPSnZrNk1aWW1DVnhjaU4tMVNCbWpRdw?oc=5)
-
----
-
-### [순창군보건의료원, 수두 확산 막기 위해 예방수칙 홍보 강화](https://news.google.com/rss/articles/CBMia0FVX3lxTFBWS0ZjUDRNQWhXWVRmaDVMdG5zdzRzSks4QVZwNkx6LUVQU2d1SS13eF9PVnBQSzNkZURvX2tvSUcyRkNqVFY3amhYTVZUV2V1Wk9vU3Y5bUhIemdLbFIyVmhvU1paeC1xRGd3?oc=5)
-
-2026-12-03
-
-출처: [한국사회복지저널](https://news.google.com/rss/articles/CBMia0FVX3lxTFBWS0ZjUDRNQWhXWVRmaDVMdG5zdzRzSks4QVZwNkx6LUVQU2d1SS13eF9PVnBQSzNkZURvX2tvSUcyRkNqVFY3amhYTVZUV2V1Wk9vU3Y5bUhIemdLbFIyVmhvU1paeC1xRGd3?oc=5)
-
----
-
-### ["전염력 강한 수두, 예방수칙으로 막아요"…순창군보건의료원, 감염병 예방활동 강화](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ja1Y2VEthZVRId3RJaHlLOEF4LXl2RDg5SkpEWGp3Y1AyaDZuM1pJNDVuZDY4ZkJ4dUNZc0F1OVNSZjBCR1BJcHg5NTAyQmpEVEkxNEZoR2h1T01QS0RJMUpxSQ?oc=5)
-
-2026-12-03
-
-출처: [더펜뉴스](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ja1Y2VEthZVRId3RJaHlLOEF4LXl2RDg5SkpEWGp3Y1AyaDZuM1pJNDVuZDY4ZkJ4dUNZc0F1OVNSZjBCR1BJcHg5NTAyQmpEVEkxNEZoR2h1T01QS0RJMUpxSQ?oc=5)
 
 ---
 

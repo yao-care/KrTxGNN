@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "감기 (common cold) 관련 건강 뉴스. 뉴스 50건, 관련 의약품 13개."
 permalink: /news/common-cold/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 감기 (common cold) 관련 뉴스
@@ -39,6 +39,14 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 관련 뉴스 (50건)
+
+### [[건강칼럼] 감기·독감·RSV 유행하는 겨울…‘정기(正氣)’ 지키는 현명한 대처법](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE10S2NXd2FhWXg0eHp3M2JXZUJiT3JtZHVtQkpkZmxqUWtqY2ZsQzE1aXNhYnQyMThxZDMyQ3g0TlhyUmM?oc=5)
+
+2026-12-30
+
+출처: [수원화성신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE10S2NXd2FhWXg0eHp3M2JXZUJiT3JtZHVtQkpkZmxqUWtqY2ZsQzE1aXNhYnQyMThxZDMyQ3g0TlhyUmM?oc=5)
+
+---
 
 ### [[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 필요](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1S0JjMU9kZGN1YzZuamlyWkNpaXB6YmxLem90VDI0UUpvdTBUYkVUVkhOdFVLRXlERGMxS0NwRlhwUGlKTHhUYnh6cmVfTlYxbE9nUXlJeWtESGI4cHVjMHJOV1MyaE4t?oc=5)
 
@@ -429,14 +437,6 @@ last_modified_at: 2027-01-01
 2026-12-14
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVmtvQzlRa2MwY1ZETUVzS2tIbVVDYUJkTXBLcUtzS0l5TWRtcW5NclNhbGpxWVJlZ1p5SHUtSXVUVEVrNWQxWHpIX19JR1pZdmdfaUE1Zlc5VjhSM2tJd1oxQzRVT1BremV1eQ?oc=5)
-
----
-
-### [[분당제생병원과 건강상식] 독감, 단순한 감기가 아니다](https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5)
-
-2026-12-14
-
-출처: [경기신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE83WGVNMXhOMnVrWTZDUG00LWJqVDUwUXhKa1FEaFN5eUQxS0MyV040OUdZd2FCUjNkU01IazBoMXJ1RzhJelN3YVhiaHktSVd4X0R1YmpLYkU5S1c5eWpqZFFn?oc=5)
 
 ---
 

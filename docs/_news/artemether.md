@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Artemether 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/artemether/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Artemether 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Artemether 관련 뉴스는 무엇인가요?">
-<strong>Artemether</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Artemether</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
+
+### [앙골라에서 돌아온 한 젊은 남성이 제곱밀리미터당 거의 10만 마리의 말라리아 기생충에 감염되어 위독한 상태입니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1RhS3ZCTlNuNVFHSTl1bDFGcy1VODJ1ajQxbzhJamo2dGMtWmZPSTdFQ1hJTGRqWXM1b3UxSEtrUVh0blhwdHhpZElwYjNHdndDUzZPZ08wR2R6WVc1U2NDcnFiX3hZRWp0dWoxUHoycTBkNU5qcnd3T2c0VTRzYnd4b05JeDVLNWl3bGsxaTVGTUtZdENjeXdtSmtjS0twVTM4UE10X2I?oc=5)
+
+2026-12-29 <span class="news-indication-tag">말라리아</span>
+
+<span class="news-basis">연결 근거: “말라리아” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1RhS3ZCTlNuNVFHSTl1bDFGcy1VODJ1ajQxbzhJamo2dGMtWmZPSTdFQ1hJTGRqWXM1b3UxSEtrUVh0blhwdHhpZElwYjNHdndDUzZPZ08wR2R6WVc1U2NDcnFiX3hZRWp0dWoxUHoycTBkNU5qcnd3T2c0VTRzYnd4b05JeDVLNWl3bGsxaTVGTUtZdENjeXdtSmtjS0twVTM4UE10X2I?oc=5)
+
+---
 
 ### [의사는 이를 일반적인 결막염으로 오인하여 각막 궤양의 위험성을 경고했습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1NGa3k1TVhOa1hCRnFzaGl2Uzk1eE5LWW9nZ0p5SGdPSTlDVTVtcFlBX3c1VUZEeUVNdnJyeEtqZjJfY3RCcktoSjlDZ1BrQ3ZmX1VOYnhxX0w4OFU4MHJ3NVNwNGF1ei1SM0pnTGk2MGdpVlYzMjRWNUZjS1k4UmhiZXlJanJuSVc5Ul82d19kME1Za1hUaA?oc=5)
 
