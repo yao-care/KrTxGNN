@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "요로감염 (urinary tract infection) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 5개."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # 요로감염 (urinary tract infection) 관련 뉴스
@@ -49,6 +49,14 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [건국대병원 김아람 교수-단국대 김세환 교수 연구팀, 몸에 붙이는 패치로 신경인성방광 환자 방광 과팽창·요로감염 예방 기대](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JaWxGakduSHBuRUFrLW1HR3NWZjlseW1BamtoaUpWTjlaWl91c1djZDRBbVQ0dFU0aTBERkFsZ3Z2TDVuLUplU3ZJTmxLN2NOb2xjSzB0T1d0blZHVklOOVotU0FTbExXQ3BCcFh3?oc=5)
+
+2026-12-29
+
+출처: [데일리메디팜](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JaWxGakduSHBuRUFrLW1HR3NWZjlseW1BamtoaUpWTjlaWl91c1djZDRBbVQ0dFU0aTBERkFsZ3Z2TDVuLUplU3ZJTmxLN2NOb2xjSzB0T1d0blZHVklOOVotU0FTbExXQ3BCcFh3?oc=5)
+
+---
+
 ### [건국대병원 김아람 교수-단국대 김세환 교수 연구팀, 몸에 붙이는 패치로 신경인성방광 환자 방광 과팽창·요로감염 예방 기대](https://news.google.com/rss/articles/CBMicEFVX3lxTE5CTHlBSk5SdkEzc05DdEVjNEtxWUsxOUsyaVlWbFUwa2xieENGX1czX1I3bjZoazhpR3JJdUNxSmY0bmF0SUd1TDNYcGlKUW9kOXQzN2xKdVN4Q2VKelE3VHFoeDNSTV9MTHkzaHZKNy0?oc=5)
 
 2026-12-29
@@ -86,14 +94,6 @@ last_modified_at: 2026-12-29
 2026-12-04
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zdDVlZ1A0OGI0SDJ4TzRLTU1sV2x2ODNlWTlkYmQtZ1Jsenc3b2dXQk5PeFUwNER1V0pla3N5Y0ZSNFFuSW9MWUt1MkpDWnhnTkRmR2hvOHdUc3ExQXBwVG92WXM?oc=5)
-
----
-
-### [건강보험 약제 급여기준 손질… 크론병·요로감염 치료제 급여 적정성 인정](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCMWdmaG1jZ2NGVEFzRXlob0txa3plRUt0WHZGYWpfWVc2bWtyZTFMRkYtYy1XMnRiTklZQ2lDNzlzTlVqX0xJUEo0RjBUWFpTNkhMb3VPOGNQSkNnLWwzdERyWlNQTUpH?oc=5)
-
-2026-12-03
-
-출처: [강원신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCMWdmaG1jZ2NGVEFzRXlob0txa3plRUt0WHZGYWpfWVc2bWtyZTFMRkYtYy1XMnRiTklZQ2lDNzlzTlVqX0xJUEo0RjBUWFpTNkhMb3VPOGNQSkNnLWwzdERyWlNQTUpH?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "말라리아 (malaria) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "말라리아 (malaria) 관련 건강 뉴스. 뉴스 10건, 관련 의약품 4개."
+description: "말라리아 (malaria) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 4개."
 permalink: /news/malaria/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="말라리아 (malaria) 관련 뉴스는 무엇인가요?">
-<strong>말라리아 (malaria)</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 관련 의약품은 4개입니다.
+<strong>말라리아 (malaria)</strong> 관련 뉴스는 현재 <strong>9건</strong>이며, 관련 의약품은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-02
 </ul>
 </div>
 
-## 관련 뉴스 (10건)
+## 관련 뉴스 (9건)
 
 ### [앙골라에서 돌아온 한 젊은 남성이 제곱밀리미터당 거의 10만 마리의 말라리아 기생충에 감염되어 위독한 상태입니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1RhS3ZCTlNuNVFHSTl1bDFGcy1VODJ1ajQxbzhJamo2dGMtWmZPSTdFQ1hJTGRqWXM1b3UxSEtrUVh0blhwdHhpZElwYjNHdndDUzZPZ08wR2R6WVc1U2NDcnFiX3hZRWp0dWoxUHoycTBkNU5qcnd3T2c0VTRzYnd4b05JeDVLNWl3bGsxaTVGTUtZdENjeXdtSmtjS0twVTM4UE10X2I?oc=5)
 
@@ -111,14 +111,6 @@ last_modified_at: 2027-01-02
 2026-12-06
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zMVRDanlsa2VmRjdBb2JlUHBvNXQyeHVydXRnZjZvZkFUdFJ0M1l2cWZSODJ1aDJqYVJUUEgxaEMzVFd2SVBvaWR0bzNOQy0wc3paWmVNNnYzS0J0X19LY2lHQXF2ZVVTWXBJMU1wZ29fYUVrcW5TM09FTmc3Zw?oc=5)
-
----
-
-### [탄자니아에서 돌아온 세 명이 말라리아에 감염되었으며, 그중 한 명은 악성으로 진행되었습니다.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1dZdHVqbGduMFJPNUJXQ2ZPQjRnTVlOdnVYc2JiQURiUC1yZll1VHZQZ0hCaWpWZ2xoaWQwelh6cV9HeVNSVDlvS2V0OHJ5d2thamhWNTdxVTJNMFJfUUR3bDFTZUFuaTlRY1I3U2duZEh6dE91eXRuOGZkVTFvalZEbUhDckZVMHg3OXp6eWFTaDRlUXRKQW5WY0NVOXRn?oc=5)
-
-2026-12-03
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1dZdHVqbGduMFJPNUJXQ2ZPQjRnTVlOdnVYc2JiQURiUC1yZll1VHZQZ0hCaWpWZ2xoaWQwelh6cV9HeVNSVDlvS2V0OHJ5d2thamhWNTdxVTJNMFJfUUR3bDFTZUFuaTlRY1I3U2duZEh6dE91eXRuOGZkVTFvalZEbUhDckZVMHg3OXp6eWFTaDRlUXRKQW5WY0NVOXRn?oc=5)
 
 ---
 

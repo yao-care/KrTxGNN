@@ -58,6 +58,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [치매 혈액검사 프리시비티AD2 양성 적중률 94.3%… 알츠하이머 진단 오진 75% 바로잡아](https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMnNRVzdVRmZBZU5VUnh4eTAxQ0huTzI2UnE4Y1NldWRLNVphUWhFZ1BjR0VXLU92U1gzd1g1UjBxMXduSnRFeEo3TjloTnNLWUtaT2Nkd1IyY2dGQmtSTy1fUlk3VjFPRVRNMkhCYi3SAXRBVV95cUxNNm5ZLW9UQTRwTHdpZTNSdU9qRlRtcm9vMEFxVkhtSzJQT2l3UVZhYmtlT1VGU0syVEZ5eGQweEZPWkVBUzhWWlpwRVFzbDFLTkZuSWktNklLOTI3OFdDSC1peW9pcFJyaTZiVXRib2pBWmUxWQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [뉴스클레임](https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMnNRVzdVRmZBZU5VUnh4eTAxQ0huTzI2UnE4Y1NldWRLNVphUWhFZ1BjR0VXLU92U1gzd1g1UjBxMXduSnRFeEo3TjloTnNLWUtaT2Nkd1IyY2dGQmtSTy1fUlk3VjFPRVRNMkhCYi3SAXRBVV95cUxNNm5ZLW9UQTRwTHdpZTNSdU9qRlRtcm9vMEFxVkhtSzJQT2l3UVZhYmtlT1VGU0syVEZ5eGQweEZPWkVBUzhWWlpwRVFzbDFLTkZuSWktNklLOTI3OFdDSC1peW9pcFJyaTZiVXRib2pBWmUxWQ?oc=5)
+
+---
+
 ### [비싼 뇌검사 하지마세요…의사도 틀리는 치매 진단, 피한번 뽑았더니 [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncVpyTmpfT2kxSV96bGVPMUpnb2NmWFhYMGs0aWVBODJqSUhBOHRWdm9kZ1ZEdThXWWlHbHR4VzJsVjBSMHE4UmJWamFtVG9TMUtPaXl5SmNjd1hUcDd1eTl3?oc=5)
 
 2027-01-01 <span class="news-indication-tag">알츠하이머</span>
@@ -185,6 +195,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
 
 출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wcjVNX0tlSHIyT0EzRGRzVzRLd3VvTGdtUVg3U1RfU0h5Nnc2dVoyY1k4b1FDeE5uaG5neFJCbnRveHJjWjFmMXNmZnZkMmx3eVVF?oc=5)
+
+---
+
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [위키트리](https://news.google.com/rss/articles/CBMiVkFVX3lxTE16SmVmRm9LT0hZZnBobGpURUlheGthbzZxY3BZVlZSZDVQb19ESUs3eTc2RXlKd28xR3NjNEVGMjgyVnd4SGhfeXgxcUF4LXAwU19PeEhn?oc=5)
-
----
-
-### [[100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBLVNabEhWdW5IS2tXNERJR2VXVzYxTmxab3dfTGkxa2JYSkdiTEd6bEUzZllUQkxBTGtUQUJFOG1mSk5OcGhyYVBBYndkc24tR3psQ2RwcDdFTlJU?oc=5)
-
-2026-12-27 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [뉴스1](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBLVNabEhWdW5IS2tXNERJR2VXVzYxTmxab3dfTGkxa2JYSkdiTEd6bEUzZllUQkxBTGtUQUJFOG1mSk5OcGhyYVBBYndkc24tR3psQ2RwcDdFTlJU?oc=5)
-
----
-
-### [[비바 2080] 중년에 급격히 떨어지는 ‘기억력’ … ‘치매’까지 가지 않으려면 이렇게](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tMjNaa2t2anJjeXRiMDJDZlFQSVJsS2JMSVhhb0FNVEVpUGVOYmZnV21LaUxIcHJJZTVsN1phUEdmbldDTjF4S2xDeTN4V1BRQ0xYUV9mZEpJdw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
-
-출처: [브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tMjNaa2t2anJjeXRiMDJDZlFQSVJsS2JMSVhhb0FNVEVpUGVOYmZnV21LaUxIcHJJZTVsN1phUEdmbldDTjF4S2xDeTN4V1BRQ0xYUV9mZEpJdw?oc=5)
 
 ---
 

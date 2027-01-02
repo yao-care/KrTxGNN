@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Haloperidol 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/haloperidol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Haloperidol 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Haloperidol 관련 뉴스는 무엇인가요?">
-<strong>Haloperidol</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Haloperidol</strong> 관련 뉴스는 현재 <strong>26건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/haloperidol/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (26건)
 
 ### [청년 여성 10명 중 3명 우울 증상… 조기정신증 추가 진단 비율도 남성의 2배](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wZFh5ZktZcGJpN3pNMXA4OUJUVW5kNm5BYlpVSE5MSkp1T3UwYUpWR3ROZlgwT2pvcGRMa2M3bktlU3FFWVhRV0lldVFodw?oc=5)
 
@@ -60,6 +60,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “양극성 장애” → 기존 적응증</span>
 
 출처: [약업신문](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUtWX2cxM3M0RFg2Yi11eWxlaUV0RnZjUnNPWnNjeDJkRmQydkpGZ0l2cnMydkJHenI2dHFmRlJYLTRaOEVrOTg4dF9PX2c1ZFRHbzBZSWdHRVBDYmdhSVJIVW14QUFRbDU1RTNnV0xZRHBHeURWemhhcVBvLXotZDlQVXFUeHFKR0hRY1pPbmpHWmJ6VUI5S1dXY1dNX00?oc=5)
+
+---
+
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
 
 ---
 
@@ -290,26 +300,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “조현병” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbDE5TXBoZmdFT2J5enQ5RmlBbTJXQ0dINDhySk5LbHhOdHdtbDFCMUtlMWotQTlGR1BWbFJfOUpkQzgyTFlDLUtoVDkzcF9Da0NLTTBUVUpQRV9Uc2VWRkpQellRNU01UHlkWg?oc=5)
-
----
-
-### [조울증 특](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUHU3QkZieW1EZjB4YWlrc1poZFJFd09TNzFVdHhnMHhEdk5qcFRpZUFJa0VwZ3Rvek8wQzczS1VXOHZ1VlpUR2tCZVQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">조울증</span>
-
-<span class="news-basis">연결 근거: “조울증” → 기존 적응증</span>
-
-출처: [네이트](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUHU3QkZieW1EZjB4YWlrc1poZFJFd09TNzFVdHhnMHhEdk5qcFRpZUFJa0VwZ3Rvek8wQzczS1VXOHZ1VlpUR2tCZVQ?oc=5)
-
----
-
-### [조울증 20대 청년 존속살해…치료 먼저? 처벌 먼저?](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTUxVbEp2NnBNU2hxVEc0dUdLbmtCZkRKX3NaQmR1V2F3X20yMlVhMFJLQV95cF9GWUhSMVpfLUxQeGJxU0xYcDVuNXZTenNTTWdoRQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">조울증</span>
-
-<span class="news-basis">연결 근거: “조울증” → 기존 적응증</span>
-
-출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTUxVbEp2NnBNU2hxVEc0dUdLbmtCZkRKX3NaQmR1V2F3X20yMlVhMFJLQV95cF9GWUhSMVpfLUxQeGJxU0xYcDVuNXZTenNTTWdoRQ?oc=5)
 
 ---
 

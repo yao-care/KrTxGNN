@@ -42,6 +42,26 @@ last_modified_at: 2027-01-02
 
 ## 관련 뉴스 (50건)
 
+### [“의외로 혈당 확 올린다”… 의사가 꼽은 ‘전분 폭탄’ 음식](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jR0VyZkdCNmYwVGFjVUVVVWdRUEFNaG1HdVU3bWZBUzJ6UjQwUXEzSFd5M0FPaUFOeGRPU1c5WmdYM0x4Q2d4elRCekxkUGdWaVM5aW9uWGdub1l5TmhhRTQyb1dEbUtqZHBBdXhsWmVPaldFaXVEN1RXS2ppUHc?oc=5)
+
+2027-01-02 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jR0VyZkdCNmYwVGFjVUVVVWdRUEFNaG1HdVU3bWZBUzJ6UjQwUXEzSFd5M0FPaUFOeGRPU1c5WmdYM0x4Q2d4elRCekxkUGdWaVM5aW9uWGdub1l5TmhhRTQyb1dEbUtqZHBBdXhsWmVPaldFaXVEN1RXS2ppUHc?oc=5)
+
+---
+
+### [고혈압 10,057명 10년 추적, 당뇨 누적 25.1% 대조군 14.3%](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+---
+
 ### [당뇨발, 작은 상처도 신경 손상·혈류 부족 겹치면 악화](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUHZaWm5YS0tNSnpRR0xYM0c0TTU1dzVIN2dpUWF1dGdkdk10YjBBWUp4NGd1WGxzVkxneHBob3NEdnYtcWhXQXFPMjRtVXQ4U1VfNnlYcXFOUWF0VXliWnRkQXY0eXRCSFoyUVF4NmZkakJIYzg5Rk52YUtidmdiNg?oc=5)
 
 2027-01-01 <span class="news-indication-tag">당뇨병</span>
@@ -152,6 +172,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [여성 고혈압·당뇨병 유병률 중년 이후 급증…노년기 고혈압, 남성 추월](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+---
+
 ### [당뇨병약 2가지 ‘이렇게’ 조합했더니, 심장 건강도 지킨다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWUxqRi1hNlpkdzRYOUZEYkhDVGJLSndaVEtDZkE1dEZSOFlURVhmZ2gtb2t2dTZOcFZBM1RVcVY0d2FQS1VqVFdiN2tTalljUzRkSFNaQ0NPQjV2R1E3YWFzdlpvYXNsLXc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">당뇨병</span>
@@ -229,6 +259,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wTjNuQVpSV3B0LVRkLTlDM2dDTHVDZkxtVkYyNDUtRlVySndkcHBnU2tfZV9fdXdwRnhQTHRKckxXVi1icWFlVHRaTVBvSGpEcENyNEpWSnVwY1BQLU1zQXdjazc?oc=5)
+
+---
+
+### [공복혈당은 정상인데 당화혈색소는 '전단계'?…새해엔 식후 10분 걷기부터](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NczVuSnQ1cEpkNHRRbjJPOE9UUnp5SGh0RmhvbUVBbWhyWDUySDZ3Z05ZbXc3TWk5SE1lMnpVOGNldkRraklpQTFzcC1XSnhIOTlaTE1YQ0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NczVuSnQ1cEpkNHRRbjJPOE9UUnp5SGh0RmhvbUVBbWhyWDUySDZ3Z05ZbXc3TWk5SE1lMnpVOGNldkRraklpQTFzcC1XSnhIOTlaTE1YQ0E?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [전국뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdnJ4VzB5TC0wR1EwcXFvUW1ySWU3UXp3VEMzTFY4RVRwYVRXa1JTTGRMMVltSWVaQXl5RXFETENnc2JKdExSZnJxREFoRUFTUTRoRklsRDRrektjeVZoVXA0MlZncXgybF9kZl9sMDQ?oc=5)
-
----
-
-### [루푸스 환자, 중성지방·혈당 지수 높을수록 우울증·불안장애 동반 가능성 높아](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">불안장애</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMnFJQVRsLS1DU0JnRHNpRnkwQXRwM3R0OHRpR3hSSFU3REhGOU5PV09xRHQ2dFpiOG1YaHVzSXNGQlpWN0Z0OTU3TnN4dVpMTGVBVmZ6ZkltM1BobjRzZS1nb0ZJQ25lQ2o1OQ?oc=5)
-
----
-
-### [[논문읽기] 같은 당뇨병인데 왜 누구는 신부전으로 진행할까…유전체에서 찾은 해답](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11OGh6Y0NoNE80UFZPaEp6OERxVlB5anFoblN3OWVuT21zR0RkaVdwUkt5endjTUdWa3ZfQmI5TGdJV2tBSEtrSC1Ia0hGRWVlMW0tbkJWSHI?oc=5)
-
-2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">신부전</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11OGh6Y0NoNE80UFZPaEp6OERxVlB5anFoblN3OWVuT21zR0RkaVdwUkt5endjTUdWa3ZfQmI5TGdJV2tBSEtrSC1Ia0hGRWVlMW0tbkJWSHI?oc=5)
-
----
-
-### [설탕, 그 불편한 동거에 대하여…](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUy0yYUw4V2t4MHh1N1ZYbWtxTTFnbFkzQnlKSWNuRmYwQ2xBNjRfVGU3ckRxczI3eFd4d1BTZkdJSDVBR2hxcGltZ0NKak4xR3czQWVsVzdIWmh3cEN2TndiX3BaMEZvTk5jZVhQQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [독서신문](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUy0yYUw4V2t4MHh1N1ZYbWtxTTFnbFkzQnlKSWNuRmYwQ2xBNjRfVGU3ckRxczI3eFd4d1BTZkdJSDVBR2hxcGltZ0NKak4xR3czQWVsVzdIWmh3cEN2TndiX3BaMEZvTk5jZVhQQQ?oc=5)
-
----
-
-### [“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hNjJJNldhOVpIa21hWG9mUEVoem1ubkdvZjRvai1vWFFPanljX3JISEs0Q3NqbHlHMzh2MVZFcnJGRGh2Um9BN0ZyTEZEZWNhd0d6ZjlpUWEwMXpzSnB6bW9jZEJoM091RG16VEtMc0JXMExWNjRqT1p4RE5Wc1E?oc=5)
-
-2026-12-24 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE1hNjJJNldhOVpIa21hWG9mUEVoem1ubkdvZjRvai1vWFFPanljX3JISEs0Q3NqbHlHMzh2MVZFcnJGRGh2Um9BN0ZyTEZEZWNhd0d6ZjlpUWEwMXpzSnB6bW9jZEJoM091RG16VEtMc0JXMExWNjRqT1p4RE5Wc1E?oc=5)
 
 ---
 

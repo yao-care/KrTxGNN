@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Ginseng 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/ginseng/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Ginseng 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Ginseng 관련 뉴스는 무엇인가요?">
-<strong>Ginseng</strong> 관련 뉴스는 현재 <strong>36건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Ginseng</strong> 관련 뉴스는 현재 <strong>40건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (36건)
+## 관련 뉴스 (40건)
+
+### [새해 여드름 크림 10%부터 발랐다면 이미 늦었다…기준은 '2.5%·하루 1번'이었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtekFCd2U2YzJJbGZpaFlzQmRaY2p6a296QWJuUDhNNy1zR0R2bzhrbTZpb3FqY0g4NS1ic1Y5cEo2TFFVMlZ4QlBONHJIaVEwSW5RSDhjal9FQ0Y1YmNvVjEtNkhYN28?oc=5)
+
+2027-01-02 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtekFCd2U2YzJJbGZpaFlzQmRaY2p6a296QWJuUDhNNy1zR0R2bzhrbTZpb3FqY0g4NS1ic1Y5cEo2TFFVMlZ4QlBONHJIaVEwSW5RSDhjal9FQ0Y1YmNvVjEtNkhYN28?oc=5)
+
+---
+
+### [센토 프라임 보타니컬 시카 여드름케어 약산성 바디워시, 티트리 포레스트향, 1.1L, 1개](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ia2JHdXpfc1E0VHhCNHJwand3VmhraDF3bDVNdE51SXFGLXV0eUFibmdzVDBoWnUyLUwweC1MU3g?oc=5)
+
+2027-01-01 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [toss.im](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ia2JHdXpfc1E0VHhCNHJwand3VmhraDF3bDVNdE51SXFGLXV0eUFibmdzVDBoWnUyLUwweC1MU3g?oc=5)
+
+---
+
+### [애드바이오텍, 여드름 완화 차세대 바이오 액티브 플랫폼 개발](https://news.google.com/rss/articles/CBMipgFBVV95cUxQajh2b1l4N1ZNRFo5R2xqMTBGdTUwbnZuWGZGS2VuNWl5RTQ1WGFibGx2MTRaZXZ5OERzUkJSbWJLb0JVcVFaeXBWWHpoeElxS2tNZnE5dVg4OXZXOHdRSHIyazZPSGZlUXJ5aVVjWnRucHdSd25pSkRGTkJYQmlBdTBwX0dad2lPbGItUTM4d3U1cU1ueksyaHJ5VHlUMnBYSWJUSXZB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMipgFBVV95cUxQajh2b1l4N1ZNRFo5R2xqMTBGdTUwbnZuWGZGS2VuNWl5RTQ1WGFibGx2MTRaZXZ5OERzUkJSbWJLb0JVcVFaeXBWWHpoeElxS2tNZnE5dVg4OXZXOHdRSHIyazZPSGZlUXJ5aVVjWnRucHdSd25pSkRGTkJYQmlBdTBwX0dad2lPbGItUTM4d3U1cU1ueksyaHJ5VHlUMnBYSWJUSXZB?oc=5)
+
+---
+
+### [오프온 등드름 쿨바디워시 퍼퓸샤워 올인원샴푸 등여드름 남자체취 살리실산 올리브영 젤클렌져](https://news.google.com/rss/articles/CBMiR0FVX3lxTE55WHR1MjhiMkpNZEJzWFVxOENQeDlWVWNLLXJWZE1FYU9NUXBjQk03SWtmczE0OGpRS0hGc2J3cnVsbTBrTUtR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE55WHR1MjhiMkpNZEJzWFVxOENQeDlWVWNLLXJWZE1FYU9NUXBjQk03SWtmczE0OGpRS0hGc2J3cnVsbTBrTUtR?oc=5)
+
+---
 
 ### [주름·여드름 개선하려다 화상·시력 저하까지…美 FDA, 가정용 LED 마스크 안전성 조사](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2enJlanZmanFOTnhlWlhtVkdBYmRqMlFSdDBraUlfa3RMVzZNRWg0REEzclcwOUxUTEdHWnZod0VaTm9xdmdGYUtWSDB1Mk5DdmVSVEFKS3dBU1l4UDRIR0hOQ2ZDNVBFOUNyYg?oc=5)
 

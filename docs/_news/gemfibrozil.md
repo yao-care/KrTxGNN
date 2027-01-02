@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Gemfibrozil 관련 건강 뉴스. 예측 적응증 9개."
 permalink: /news/gemfibrozil/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Gemfibrozil 관련 뉴스
@@ -42,6 +42,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 관련 뉴스 (29건)
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+---
 
 ### [HIV 감염인 689명 분석, 염증 지표와 임상 결과는 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1qY2RzdTlKSTFsOE85V2xhWDdGT2tTTlpydHhmM0JxZHdVSUJNdHhSSllxOFFFTE4zUnhIakFfUHh6OG5rVGdLTVY2Q2F2ZThDbmRXZ0hBY3ptdE9LRHd0ZEVlTWNNd21HUUdoaGlR?oc=5)
 
@@ -320,16 +330,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “류마티스 관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L4)</span>
 
 출처: [BRIC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVnX2JhYVNqbXpYZDY5TzAzaS1nQTNUejJ0WDk2Y0JLQVU1emJodXFPY1U1eE5LSWdtYWFOb1R6R05FUFdLZkl1S1VSRXlDMGh2Ym83QW1ZNjhvTGxTZWpPWHJyZEhEUzJmQzdxVGo3MWEzVDJTRGNCcUVlQmdySnhvcWZaOWR3d0dNYzVON3BhY1d4U0gycDNUMmJYLXI4dzB2RDFQREpMQkNubElVYTFwRmx3dEts?oc=5)
-
----
-
-### [유엔은 HIV 감염 위험이 다시 증가할 수 있다고 경고했습니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">HIV 감염</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L3)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
 
 ---
 

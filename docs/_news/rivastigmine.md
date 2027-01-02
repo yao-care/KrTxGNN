@@ -55,6 +55,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [치매 혈액검사 프리시비티AD2 양성 적중률 94.3%… 알츠하이머 진단 오진 75% 바로잡아](https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMnNRVzdVRmZBZU5VUnh4eTAxQ0huTzI2UnE4Y1NldWRLNVphUWhFZ1BjR0VXLU92U1gzd1g1UjBxMXduSnRFeEo3TjloTnNLWUtaT2Nkd1IyY2dGQmtSTy1fUlk3VjFPRVRNMkhCYi3SAXRBVV95cUxNNm5ZLW9UQTRwTHdpZTNSdU9qRlRtcm9vMEFxVkhtSzJQT2l3UVZhYmtlT1VGU0syVEZ5eGQweEZPWkVBUzhWWlpwRVFzbDFLTkZuSWktNklLOTI3OFdDSC1peW9pcFJyaTZiVXRib2pBWmUxWQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">알츠하이머</span>
+
+<span class="news-basis">연결 근거: “알츠하이머” → 기존 적응증</span>
+
+출처: [뉴스클레임](https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMnNRVzdVRmZBZU5VUnh4eTAxQ0huTzI2UnE4Y1NldWRLNVphUWhFZ1BjR0VXLU92U1gzd1g1UjBxMXduSnRFeEo3TjloTnNLWUtaT2Nkd1IyY2dGQmtSTy1fUlk3VjFPRVRNMkhCYi3SAXRBVV95cUxNNm5ZLW9UQTRwTHdpZTNSdU9qRlRtcm9vMEFxVkhtSzJQT2l3UVZhYmtlT1VGU0syVEZ5eGQweEZPWkVBUzhWWlpwRVFzbDFLTkZuSWktNklLOTI3OFdDSC1peW9pcFJyaTZiVXRib2pBWmUxWQ?oc=5)
+
+---
+
 ### [비싼 뇌검사 하지마세요…의사도 틀리는 치매 진단, 피한번 뽑았더니 [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncVpyTmpfT2kxSV96bGVPMUpnb2NmWFhYMGs0aWVBODJqSUhBOHRWdm9kZ1ZEdThXWWlHbHR4VzJsVjBSMHE4UmJWamFtVG9TMUtPaXl5SmNjd1hUcDd1eTl3?oc=5)
 
 2027-01-01 <span class="news-indication-tag">알츠하이머</span>
@@ -522,16 +532,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “치매” → 기존 적응증</span>
 
 출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PRFU4eVRWYUVoLWxTY2JoelZrNHkyc1hJbUNTTnBHM0xWckU0Nl9IOWJiTDhSSDl0MG1WRi10QXk1bjk0bmxUWEVHME9na2tMTUZIUFN0XzBOeThNaTFaLXZBd0phZS1IRWRz?oc=5)
-
----
-
-### [[약손+] 녹내장이 보내는 신호 ⑥오해와 진실](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fN2pDTjhReXEzd3BEZjRGbmFCZlVNU1dPMVhfVVhxRk0xUWtobWFQS3NDbXJFWUhCTXNzdElPY190ajBWSWRLc0RSU1E?oc=5)
-
-2026-12-26 <span class="news-indication-tag">녹내장</span>
-
-<span class="news-basis">연결 근거: “녹내장” → 예측 적응증 ‘녹내장 (glaucoma)’ (L5)</span>
-
-출처: [대구MBC](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fN2pDTjhReXEzd3BEZjRGbmFCZlVNU1dPMVhfVVhxRk0xUWtobWFQS3NDbXJFWUhCTXNzdElPY190ajBWSWRLc0RSU1E?oc=5)
 
 ---
 

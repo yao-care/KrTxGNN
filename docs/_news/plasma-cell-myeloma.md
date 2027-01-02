@@ -3,9 +3,9 @@ layout: default
 title: "다발성 골수종 (plasma cell myeloma) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "다발성 골수종 (plasma cell myeloma) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 7개."
+description: "다발성 골수종 (plasma cell myeloma) 관련 건강 뉴스. 뉴스 22건, 관련 의약품 7개."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # 다발성 골수종 (plasma cell myeloma) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="다발성 골수종 (plasma cell myeloma) 관련 뉴스는 무엇인가요?">
-<strong>다발성 골수종 (plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 7개입니다.
+<strong>다발성 골수종 (plasma cell myeloma)</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (22건)
 
 ### [Tempest, 다발성 골수종 CAR-T 임상서 평가 가능 환자 전원 반응 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heno5NDA1ZjIxck1jTTNadnF6MDRNakJyTWo2aW40WFRrWDZwbEl1YlJOZ21tV1AzSWhWWGx5R1ZPQk9tRzdJTHdEMTNyUjlFalA2anMwaEJJQkhrclZTZW81Tl94MnlUNDI0cTQ2bDY?oc=5)
 
@@ -218,14 +218,6 @@ last_modified_at: 2026-12-22
 2026-12-11
 
 출처: [팜뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5YWWY5RzJWVXR5V3pFRG5sSWVxNE1tZjJKSlNxSmh3Z3JQSXZ1WmJtdldxVnVGa1VoX2Q1cGl6STNjNFdTUDVLcVNFRkpSeXNVUTRzcFhUaEhVQ3dxOXdONnhWLVZDM3RodzdRdw?oc=5)
-
----
-
-### [희귀 질환 및 암 치료 목록에 새로운 약물이 계속 추가되고 있습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
-
-2026-12-03
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
 
 ---
 

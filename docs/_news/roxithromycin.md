@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Roxithromycin 관련 뉴스는 무엇인가요?">
-<strong>Roxithromycin</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Roxithromycin</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (6건)
 
 ### [나병촌 - 추억이 오래도록 남는 곳.](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sZElneUdka2dncHhPMVJJRkNDWUpyQnV1dk9sei1BVjExUU9aemlRbXAxYk11UHowU2QxNEFWaVp3czR1N2dOSmlpRkhaUUVxUmFnRS1RMjRvQ3JBUi1MWTdDWXNmR2Z3?oc=5)
 
@@ -99,16 +99,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “나병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFRmZW42d1NoZElZV1QzY3Q3dnVLaFFxcnMzMjk4S0ZwaWZ6Q3VvVElPUV9wTVVONVBnbTQ4LWpKeDU5OVdyTUJrNGNuSVRvdWdweUVFYzQ4WVNQU0FIaDA0RWU4V1VrM2tyX0hMRkF5ZkVoRU93am1DM3dqSXRKWkx6aDZILWltdkE?oc=5)
-
----
-
-### [나병은 완전히 사라지지 않았으며, 피부염으로 오인되기 쉽습니다.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
-
-2026-12-03 <span class="news-indication-tag">나병</span> <span class="news-indication-tag">피부염</span>
-
-<span class="news-basis">연결 근거: “나병” → 예측 적응증 ‘나병 (leprosy)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
 
 ---
 

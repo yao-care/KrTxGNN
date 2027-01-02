@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "소화불량 (dyspepsia) 관련 건강 뉴스. 뉴스 9건, 관련 의약품 6개."
 permalink: /news/dyspepsia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 소화불량 (dyspepsia) 관련 뉴스
@@ -59,6 +59,14 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [안양 나비한의원, 기능성 소화불량 첩약 보험 연 20일분 30% 본인부담 적용](https://news.google.com/rss/articles/CBMic0FVX3lxTE14Nm9xYlpmVlRLV29Pa0lmZEFfUVZLc1duRWthVUVXN2xvNVJnLTVTcHUyMERYZExIajMxVTRwLTBhNHV6Uld6MUl0NGQ4NkxOQURhbHBCQzJtSGlDWGVLaUNRZ01wc3BTMTNlbjZubzdPNDg?oc=5)
+
+2026-12-29
+
+출처: [스페셜타임스](https://news.google.com/rss/articles/CBMic0FVX3lxTE14Nm9xYlpmVlRLV29Pa0lmZEFfUVZLc1duRWthVUVXN2xvNVJnLTVTcHUyMERYZExIajMxVTRwLTBhNHV6Uld6MUl0NGQ4NkxOQURhbHBCQzJtSGlDWGVLaUNRZ01wc3BTMTNlbjZubzdPNDg?oc=5)
+
+---
+
 ### [“추워지니 속도 더부룩”…한파에 소화불량, 왜?](https://news.google.com/rss/articles/CBMidkFVX3lxTE51SldJVm8zSFltZzNsRm5BTk8xb2lfSE00b3FZd3dFVjV4andPWVJSclRHYjg3a2lUVHhIUmxlbWpVdzV4UlJUQUFvYUtLeHBiQ0h4ekNWN0RjTUF6LTlKLVdJRzJYckFIVlBjV0Z0YmlSYk40WEHSAWZBVV95cUxPVkI5VjJHcmpqMTE4aFZuVTdKd0Z1dDdmSFZYVU9OdXoxd193cE0xNHlPR1F2d0xjRjc0dDZsbTI2Q005dkVFdklQYWJKRWtZX1VEa0xIVE9qLXctaFoxQUlPQ2txcEE?oc=5)
 
 2026-12-29
@@ -104,14 +112,6 @@ last_modified_at: 2027-01-01
 2026-12-04
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1taXJIVGY5dFg4NVpzdEtacXBQT0tpMTdZeng2cC0tbDNZZDEyYnZ1VW9maWlQa25ob1BUcEk5Q3RSRExzR0g5eHFOZGQ0clNTZjFkbnVGMkxSM3RGU2ZyMEQyemttejRpVGc?oc=5)
-
----
-
-### [[ 건강칼럼-담적 ] 내시경검사에도 이상이 없다는데 소화불량이 계속되는 이유..](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5keVZDOWlnTkhYbXNMYmpXZDVhanlvVkEyaElfWnIwQ0tHRWJuNlRkWDNORVg2d0dIbG1zUWJ5eng1WW1mMmtFRHBxTHUxZnpWR0ZB?oc=5)
-
-2026-12-03
-
-출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5keVZDOWlnTkhYbXNMYmpXZDVhanlvVkEyaElfWnIwQ0tHRWJuNlRkWDNORVg2d0dIbG1zUWJ5eng1WW1mMmtFRHBxTHUxZnpWR0ZB?oc=5)
 
 ---
 

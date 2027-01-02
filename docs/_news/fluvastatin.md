@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fluvastatin 관련 건강 뉴스. 예측 적응증 6개."
 permalink: /news/fluvastatin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Fluvastatin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Fluvastatin 관련 뉴스는 무엇인가요?">
-<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 예측 적응증은 6개입니다.
+<strong>Fluvastatin</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 예측 적응증은 6개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/fluvastatin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (18건)
+## 관련 뉴스 (16건)
 
 ### [HIV 감염인 689명 분석, 염증 지표와 임상 결과는 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1qY2RzdTlKSTFsOE85V2xhWDdGT2tTTlpydHhmM0JxZHdVSUJNdHhSSllxOFFFTE4zUnhIakFfUHh6OG5rVGdLTVY2Q2F2ZThDbmRXZ0hBY3ptdE9LRHd0ZEVlTWNNd21HUUdoaGlR?oc=5)
 
@@ -197,26 +197,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “혈관질환” → 기존 적응증</span>
 
 출처: [엔지오프레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14OS1yQmJvNUtZeEVfbndJc0pKN0wwS3gtdmtYSXVJYnlsNXdNYVpkTEJaZDBzUXlVY1ZzdXNtaTN0QXM1amhsUlAzaXB5cC0tRHB1OEhic3UxVXlYWGkyekRGZWVXU2Fq0gFsQVVfeXFMUFpDcWk2cHdGNmdmSUw4XzdkOWJGTXgyenVGWTNBM05TQk9qX0tPUWJTTDBCSGpEUG1raW9oY2tOcFUwTmptMUVwNE1UUmF4bzBQRVYtbGNaaGpoUjZCTnN0Zk81aFIwajZUaFFQ?oc=5)
-
----
-
-### [보행 곤란, 배뇨 장애: 위험한 척수 혈관 질환이 발견되었습니다.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNRm93TUVEYVViRm9FUjBoUmJsTG5UejNuSEhYMzVobTNSaDZieW43WnFrbzlORHc2R3hWUU93SmduWkw3UWdYM0o3YzE4ZWdlU0RtVDg4RE5PaDI1dXh1VWVFdW9ZRXNVc2RXYWVjbTRVOThydzdFbTV5eEZKdmhuMmZGb0gxNWxKR2t4a0tNVENmeFdZUUJubmF3eEVCQWVfQ1lXT2hn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">혈관 질환</span>
-
-<span class="news-basis">연결 근거: “혈관 질환” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNRm93TUVEYVViRm9FUjBoUmJsTG5UejNuSEhYMzVobTNSaDZieW43WnFrbzlORHc2R3hWUU93SmduWkw3UWdYM0o3YzE4ZWdlU0RtVDg4RE5PaDI1dXh1VWVFdW9ZRXNVc2RXYWVjbTRVOThydzdFbTV5eEZKdmhuMmZGb0gxNWxKR2t4a0tNVENmeFdZUUJubmF3eEVCQWVfQ1lXT2hn?oc=5)
-
----
-
-### [유엔은 HIV 감염 위험이 다시 증가할 수 있다고 경고했습니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">HIV 감염</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
 
 ---
 

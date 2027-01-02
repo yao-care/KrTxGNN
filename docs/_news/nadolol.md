@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Nadolol 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/nadolol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nadolol 관련 뉴스
@@ -38,6 +38,16 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [고혈압 10,057명 10년 추적, 당뇨 누적 25.1% 대조군 14.3%](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+---
+
 ### [신년 건강한 출산 가이드…임신 중 뛰는 혈압, 임신 방법과 관계 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
 
 2027-01-01 <span class="news-indication-tag">혈압</span>
@@ -45,6 +55,26 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
+
+---
+
+### [여성 고혈압·당뇨병 유병률 중년 이후 급증…노년기 고혈압, 남성 추월](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+---
+
+### [남성이 더 많이 걸리던 고혈압, 65세 넘으면 성별 역전되는 이유](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVjhBVEtnR0FHOGhyMjBLc2ZXQWx2cDl5Y0JkNG1qcDVHaTBieVdubS1WdnFjT3ZiRzFWQkxQSlpaWGFYSThUZHdaXzk0Yk1PS1VUVmktd3lnSmJWalhaalcyeGJZOUUxMzVIRjJB0gFzQVVfeXFMTm0zUl9YaTJkaFhsN09HNWR0RTVZU0lld01MMWJvMVdDWEFLNWxoWEFXb2VXNThXQXNwbWpBR1k3dWx2RS1VMlhwQWE3SmQtZWFKbjhFcS11YmduRXp4eHlMOW52RlV2QnJjZlB4eTFEXzRVUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVjhBVEtnR0FHOGhyMjBLc2ZXQWx2cDl5Y0JkNG1qcDVHaTBieVdubS1WdnFjT3ZiRzFWQkxQSlpaWGFYSThUZHdaXzk0Yk1PS1VUVmktd3lnSmJWalhaalcyeGJZOUUxMzVIRjJB0gFzQVVfeXFMTm0zUl9YaTJkaFhsN09HNWR0RTVZU0lld01MMWJvMVdDWEFLNWxoWEFXb2VXNThXQXNwbWpBR1k3dWx2RS1VMlhwQWE3SmQtZWFKbjhFcS11YmduRXp4eHlMOW52RlV2QnJjZlB4eTFEXzRVUQ?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [진주인터넷뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5OSmVWQWtVZEMwc1JMMGRRSC10WTlianRycHozSVVoUHJ3dlFnQ3loT2VHYURER3pzS2l2Y3VXQ0ZlWFhUZ0ZMYno0RWRvVnhfV0d1WXdEMlVhUzVyOWxsS3lQVDNnNHpFbThaVHREUXZ3Zw?oc=5)
-
----
-
-### [뇌 소혈관질환, 혈압·혈당 함께 관리하세요 [김태정의 진료실은 오늘도 맑음]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
-
-2026-12-12 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">혈관질환</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [세계일보](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TMHlWTkdCa3NZQW5EYnp2ZU5XSkduUlVSMzFkbUMxR1h1ZlJ4ZHFQSUl5c2ZRLWFaQjFJNURvOXZiUE94cHhhOUNPRW9rOGNXdTJoLTdfWnbSAVRBVV95cUxOTTRTMFd1UGZKOGVsN1ozcWV3VUF0QUdYcEFhVmN0TTNidVFHbXMtZ2hFaktfcF9IWHVrc3pzU1NWZ3hhRTlWQ0ZCYUFnaERVSmhpckk?oc=5)
-
----
-
-### [[COMEUP 2026 Booth Tour] 태국 스마일 마이그레인, 편두통 환자 위한 무료 관리 앱 소개](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">편두통</span>
-
-<span class="news-basis">연결 근거: “편두통” → 기존 적응증</span>
-
-출처: [에이빙](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb2dQdTVMQUEyak5RSGF1cUQ4Vndyc3FjV24weFZMUzNWOWd6eThQR283RjFfdkNBZ3V5bFpQdnlpMkdDNk91S3RaZjB6bktTMHhwWFVIWU5lc29zME9xYkNYVWZTdEHSAWtBVV95cUxQcmdETk4xcnpEZTU4RzZJUlRFdzc4YkJ4QzNlVFVRZDhNcUsyNnlQcExmUVNHdm5TU1hfQ3FSWUhxZVZoaENyYXVNdjNEQUk1Sm5jdk9obXBPSUloRVdqNjlOM2JXQjlIT0lORQ?oc=5)
-
----
-
-### [심장마비·뇌졸중 위험, 30년 전부터 예측 가능](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">암</span> <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [위클리코리아](https://news.google.com/rss/articles/CBMiogJBVV95cUxNNnJldkFfaUx3REhvQUxwZjBNSzZOdFFtbVZtc1RrY1J2aWoyQTRjSHY5bmlRYUpJYXNFdG1RNU8wc1VneUFZZ1JQR2N3b0c3UHBCaVdMTk51X2FHVDE4V3JDTlZKUFVnaGQzN2RwRTZlVzI3R0lMOGVVVjl1bkE3Q1RfOUFFYjNVSTljOFpLMF9NT3drRklVVjRDMmthc3RCQ0RMNVNQQXBNRF92Y3AwNHFSSDJ2STdqUnYwcm13bzFVcG5TR05NRnd1YUd0UG12Q0Jtc3RGMmlwVEZNLWxaRUhyWThVZEMxU0VXdmg1RDJsc25TNkVPaVVMSkhXbl9Ea1dlbGtYNGVrRGlaSHZIT0VGOVpPZEE2WHIycHRkbmtRZw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "양극성 장애 (bipolar disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "양극성 장애 (bipolar disorder) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 5개."
+description: "양극성 장애 (bipolar disorder) 관련 건강 뉴스. 뉴스 5건, 관련 의약품 5개."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 양극성 장애 (bipolar disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="양극성 장애 (bipolar disorder) 관련 뉴스는 무엇인가요?">
-<strong>양극성 장애 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 5개입니다.
+<strong>양극성 장애 (bipolar disorder)</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 관련 뉴스 (7건)
+## 관련 뉴스 (5건)
 
 ### [김영찬 교수 “루라시돈, 양극성 장애 치료-체중 증가 우려 덜어냈다”](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUtWX2cxM3M0RFg2Yi11eWxlaUV0RnZjUnNPWnNjeDJkRmQydkpGZ0l2cnMydkJHenI2dHFmRlJYLTRaOEVrOTg4dF9PX2c1ZFRHbzBZSWdHRVBDYmdhSVJIVW14QUFRbDU1RTNnV0xZRHBHeURWemhhcVBvLXotZDlQVXFUeHFKR0hRY1pPbmpHWmJ6VUI5S1dXY1dNX00?oc=5)
 
@@ -79,22 +79,6 @@ last_modified_at: 2027-01-01
 2026-12-15
 
 출처: [미주중앙일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MREpISGVwa0E5OEFTMXlmdEtJZGhfZGYxRGJILVUwS3otVk9mVXBMNEJZa1pRVnFuSkVLcXk3aUlmdENVT09RUkgyNFF2bWd2Y29ZeGpiamJlb2lzOWpLYWFn?oc=5)
-
----
-
-### [조울증 특](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUHU3QkZieW1EZjB4YWlrc1poZFJFd09TNzFVdHhnMHhEdk5qcFRpZUFJa0VwZ3Rvek8wQzczS1VXOHZ1VlpUR2tCZVQ?oc=5)
-
-2026-12-03
-
-출처: [네이트](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGUHU3QkZieW1EZjB4YWlrc1poZFJFd09TNzFVdHhnMHhEdk5qcFRpZUFJa0VwZ3Rvek8wQzczS1VXOHZ1VlpUR2tCZVQ?oc=5)
-
----
-
-### [조울증 20대 청년 존속살해…치료 먼저? 처벌 먼저?](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTUxVbEp2NnBNU2hxVEc0dUdLbmtCZkRKX3NaQmR1V2F3X20yMlVhMFJLQV95cF9GWUhSMVpfLUxQeGJxU0xYcDVuNXZTenNTTWdoRQ?oc=5)
-
-2026-12-03
-
-출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xTUxVbEp2NnBNU2hxVEc0dUdLbmtCZkRKX3NaQmR1V2F3X20yMlVhMFJLQV95cF9GWUhSMVpfLUxQeGJxU0xYcDVuNXZTenNTTWdoRQ?oc=5)
 
 ---
 

@@ -36,6 +36,16 @@ last_modified_at: 2027-01-02
 
 ## 관련 뉴스 (40건)
 
+### [암 환자 6명 중 1명 유전성 변이 확인…관리·가족 검사는 ‘제자리’](https://news.google.com/rss/articles/CBMickFVX3lxTE5mNTVwYnVIV2ktb2VSSTNWcmItZlkxbm4wWF9TWUNSY09FM3YwNnNBanBrQ2cwNnZjbG81YnFNLWxGcEdtQXM2eFpzd1RvdjM0T3hmSVNBMHhnTlZHSFFEWUUwRFZ5VmliUGk4dmpXZF8wQdIBdkFVX3lxTE9PV0V4emxzZXZGM0NBSHU3VjYzWDZLVWZOMlc1c05nU1g5aEw2bk9pZl9IVkV5M0l5YWNKbFF4ZnJmQlBWMldDSjk0RlN4S0U1X2lvQU14VGZROEkzY1h1M1c1bHdUcTc2My0teHNnZlRfV2VtQ0E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">암</span> <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5mNTVwYnVIV2ktb2VSSTNWcmItZlkxbm4wWF9TWUNSY09FM3YwNnNBanBrQ2cwNnZjbG81YnFNLWxGcEdtQXM2eFpzd1RvdjM0T3hmSVNBMHhnTlZHSFFEWUUwRFZ5VmliUGk4dmpXZF8wQdIBdkFVX3lxTE9PV0V4emxzZXZGM0NBSHU3VjYzWDZLVWZOMlc1c05nU1g5aEw2bk9pZl9IVkV5M0l5YWNKbFF4ZnJmQlBWMldDSjk0RlN4S0U1X2lvQU14VGZROEkzY1h1M1c1bHdUcTc2My0teHNnZlRfV2VtQ0E?oc=5)
+
+---
+
 ### [암 환자 6명 중 1명에게서 유전성 암 관련 유전자 변이 확인](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmxCT1FxTklfRjBzaDRtZktNU0xuek9MckZVWnFEVm81OEdUMGZfb2kySVlNbm1hbFNRN2Y0Z1djQ0VCVTNRYUt6RldERGJoYXV4b2MyaHlPM281cnJTNVI5Zkg3SUtWTE9yaXg0c2szMV9wWXhGeFRubFMtQW1JajdXdS11RUhJTFg1eWVfS044OTJKX0pWeVFXZGVfSWt5YWhLVndlU2VRQQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">암</span> <span class="news-indication-tag">난소암</span>
@@ -423,16 +433,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
 
 출처: [뉴스1](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSTURJNFJSVzJsTDJKaDNITjMySUFjRDVPSFpiQVdpUWo4QmhDUTd3aU0xTXdIbnZYYmJJWlpKQnhyWl8xNUNYRWhDZEZ5WjRzcEg1RDhfa2xnd2llc0ItQg?oc=5)
-
----
-
-### [희귀 질환 및 암 치료 목록에 새로운 약물이 계속 추가되고 있습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">다발골수종</span>
-
-<span class="news-basis">연결 근거: “다발골수종” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
 
 ---
 

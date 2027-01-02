@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Irbesartan 관련 건강 뉴스. 예측 적응증 3개."
 permalink: /news/irbesartan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Irbesartan 관련 뉴스
@@ -37,6 +37,16 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [고혈압 10,057명 10년 추적, 당뇨 누적 25.1% 대조군 14.3%](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+---
+
 ### [신년 건강한 출산 가이드…임신 중 뛰는 혈압, 임신 방법과 관계 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
 
 2027-01-01 <span class="news-indication-tag">혈압</span>
@@ -44,6 +54,26 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
+
+---
+
+### [여성 고혈압·당뇨병 유병률 중년 이후 급증…노년기 고혈압, 남성 추월](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+---
+
+### [남성이 더 많이 걸리던 고혈압, 65세 넘으면 성별 역전되는 이유](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVjhBVEtnR0FHOGhyMjBLc2ZXQWx2cDl5Y0JkNG1qcDVHaTBieVdubS1WdnFjT3ZiRzFWQkxQSlpaWGFYSThUZHdaXzk0Yk1PS1VUVmktd3lnSmJWalhaalcyeGJZOUUxMzVIRjJB0gFzQVVfeXFMTm0zUl9YaTJkaFhsN09HNWR0RTVZU0lld01MMWJvMVdDWEFLNWxoWEFXb2VXNThXQXNwbWpBR1k3dWx2RS1VMlhwQWE3SmQtZWFKbjhFcS11YmduRXp4eHlMOW52RlV2QnJjZlB4eTFEXzRVUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVjhBVEtnR0FHOGhyMjBLc2ZXQWx2cDl5Y0JkNG1qcDVHaTBieVdubS1WdnFjT3ZiRzFWQkxQSlpaWGFYSThUZHdaXzk0Yk1PS1VUVmktd3lnSmJWalhaalcyeGJZOUUxMzVIRjJB0gFzQVVfeXFMTm0zUl9YaTJkaFhsN09HNWR0RTVZU0lld01MMWJvMVdDWEFLNWxoWEFXb2VXNThXQXNwbWpBR1k3dWx2RS1VMlhwQWE3SmQtZWFKbjhFcS11YmduRXp4eHlMOW52RlV2QnJjZlB4eTFEXzRVUQ?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
 
 출처: [헬스미디어뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IUEFTX3NvOFo5WHdDLV9rTlI2QkY3T1RBNXpzQ3BHUkJTMkZLMWl5MXR2WmhERFAtM21WV1lXaE9Oei1HTTVraVZCbGhra3NEZEhiMlA5dGkwSms0clczSjBDLVZNcTFRYXp3UUs0azY?oc=5)
-
----
-
-### [“당뇨병 많아진 이유”… 의사는 ‘밥 먹고 한 행동’을 원인으로 지목](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRGFxZDJhd2RtRjBmRWk5ckVTVk1tNEhHR1V5eWJad2JqbzRqYTA5R3lmSzkxZ1dzSjllVVNMb0YwMTU3dnl4RkRHTzBkV0ZEeHMyQk1qdUQzSGZUeHpoWHZEeDQ0d2hjRXBpZUpoUzlTS0xlSlB6QWlmcVZ2Snc?oc=5)
-
----
-
-### [K-고혈압 관리, 세계 최고 반열에 우뚝 - THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [THE MOST(더모스트)](https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSm9Ja05tNWFXeENIaE5aaWluODV6OWhkRGowS2o2ZERMd3ZvTVBzX1paSXhQWGlmV1BxamxmdEJmTU1ERFN3VnZMOGQ1TlM1aEp4UkdqQTJ1OVdyckVYY2FUY1F0NjhsUXFpQk1ESjE?oc=5)
-
----
-
-### [일하며 움직이는 신체활동은 오히려 스트레스](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
-
-2026-12-07 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span> <span class="news-indication-tag">치매</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [문화투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SkpIX0VhMWlCRzFmMHVNbXFkMG1oWW5qZnNfQ0ZpX2tNaVdPU2s5bzc3ekpCbVN1VG9YalhINGxrNXpQT0M4QWZBRWt1NXJIMV9lVGRMMXY4MnpHV1JRZkNpckduMDZ4?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dexrazoxane 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Dexrazoxane 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Dexrazoxane 관련 뉴스는 무엇인가요?">
-<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Dexrazoxane</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (22건)
+## 관련 뉴스 (23건)
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+---
 
 ### [몸에 붙이는 패치로 소변량 확인…신경인성방광 환자 방광 과팽창·요로감염 예방 기대 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sbWcxclZOSkdEcmNfcWtSeXJSb2FCcmRfanNJR2hkLVYxTXhUVFNWLUJoTnB2RWZnX203N3dRV1RLa25PeDQtTTQ5OUw3UFR0eWQ1ZVNXcw?oc=5)
 
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
 
 출처: [후생신보](https://news.google.com/rss/articles/CBMiREFVX3lxTE5ObGZuakhNcHk3SlliVlJXeXg3cUt1dHNJQnlmQ1ljZ3lHMHRrQmwxZ0lNS1JsR0FRRG1DakNPUlBlanZ3?oc=5)
+
+---
+
+### [건국대병원 김아람 교수-단국대 김세환 교수 연구팀, 몸에 붙이는 패치로 신경인성방광 환자 방광 과팽창·요로감염 예방 기대](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JaWxGakduSHBuRUFrLW1HR3NWZjlseW1BamtoaUpWTjlaWl91c1djZDRBbVQ0dFU0aTBERkFsZ3Z2TDVuLUplU3ZJTmxLN2NOb2xjSzB0T1d0blZHVklOOVotU0FTbExXQ3BCcFh3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">요로감염</span>
+
+<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
+
+출처: [데일리메디팜](https://news.google.com/rss/articles/CBMibkFVX3lxTE1JaWxGakduSHBuRUFrLW1HR3NWZjlseW1BamtoaUpWTjlaWl91c1djZDRBbVQ0dFU0aTBERkFsZ3Z2TDVuLUplU3ZJTmxLN2NOb2xjSzB0T1d0blZHVklOOVotU0FTbExXQ3BCcFh3?oc=5)
 
 ---
 
@@ -251,16 +271,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zdDVlZ1A0OGI0SDJ4TzRLTU1sV2x2ODNlWTlkYmQtZ1Jsenc3b2dXQk5PeFUwNER1V0pla3N5Y0ZSNFFuSW9MWUt1MkpDWnhnTkRmR2hvOHdUc3ExQXBwVG92WXM?oc=5)
-
----
-
-### [건강보험 약제 급여기준 손질… 크론병·요로감염 치료제 급여 적정성 인정](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCMWdmaG1jZ2NGVEFzRXlob0txa3plRUt0WHZGYWpfWVc2bWtyZTFMRkYtYy1XMnRiTklZQ2lDNzlzTlVqX0xJUEo0RjBUWFpTNkhMb3VPOGNQSkNnLWwzdERyWlNQTUpH?oc=5)
-
-2026-12-03 <span class="news-indication-tag">요로감염</span>
-
-<span class="news-basis">연결 근거: “요로감염” → 예측 적응증 ‘요로감염 (urinary tract infection (disease))’ (L5)</span>
-
-출처: [강원신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCMWdmaG1jZ2NGVEFzRXlob0txa3plRUt0WHZGYWpfWVc2bWtyZTFMRkYtYy1XMnRiTklZQ2lDNzlzTlVqX0xJUEo0RjBUWFpTNkhMb3VPOGNQSkNnLWwzdERyWlNQTUpH?oc=5)
 
 ---
 

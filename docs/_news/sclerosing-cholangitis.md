@@ -3,9 +3,9 @@ layout: default
 title: "원발성 경화성 담관염 (sclerosing cholangitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "원발성 경화성 담관염 (sclerosing cholangitis) 관련 건강 뉴스. 뉴스 3건, 관련 의약품 16개."
+description: "원발성 경화성 담관염 (sclerosing cholangitis) 관련 건강 뉴스. 뉴스 4건, 관련 의약품 16개."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # 원발성 경화성 담관염 (sclerosing cholangitis) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="원발성 경화성 담관염 (sclerosing cholangitis) 관련 뉴스는 무엇인가요?">
-<strong>원발성 경화성 담관염 (sclerosing cholangitis)</strong> 관련 뉴스는 현재 <strong>3건</strong>이며, 관련 의약품은 16개입니다.
+<strong>원발성 경화성 담관염 (sclerosing cholangitis)</strong> 관련 뉴스는 현재 <strong>4건</strong>이며, 관련 의약품은 16개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 관련 뉴스 (3건)
+## 관련 뉴스 (4건)
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+2027-01-01
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+---
 
 ### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQem0wMFVzVjBLVXY2WV95dGdqRzJacEZndVZtNmxEZURMQmtkcU1KSnZUaFVfVUU3ZF9mMTdHWnBNSzhmd2VCUVAxZUlVWW5WQnpxLUpEb014YmxQMzU1V3htRUJ2TVJSX21OekU0M24zUjU1LVB1ai1TeEh3aFBxdjNZdm9QRlp5TXEzdk9pd3ZyU1FwaUVnZUg3Nnc0U2VIR2dVZ1U1RXVMTV9reExNRGJ3MkpiZkR6RmJ1eEFLaHFoeHlNYnFUX043eHlhUTRidnVFenVPTUNOT2lFQk9nZQ?oc=5)
 

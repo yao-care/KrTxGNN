@@ -37,6 +37,16 @@ last_modified_at: 2027-01-02
 
 ## 관련 뉴스 (50건)
 
+### [고혈압 10,057명 10년 추적, 당뇨 누적 25.1% 대조군 14.3%](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+---
+
 ### [신년 건강한 출산 가이드…임신 중 뛰는 혈압, 임신 방법과 관계 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
 
 2027-01-01 <span class="news-indication-tag">혈압</span>
@@ -94,6 +104,26 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQmhLY3d2ckZxOFhPc29RWGwwcmd0M3BaRkVkcHNHOFpuTG1HeldPaTBJZDMwbmdIT21sN0VWOXZNel9jRWdkcVM0VGZra21LMHg1RU5fZWl3clhxVDUxdtIBeEFVX3lxTE1LQ3JsZmliZUxFcWp1WmZyUENZZXdDek9KUVFyUFlkMlNlUUhLNk1vZDZQZVNYTFVINUYwS0x2UmtYR0QyN1BUYmp0dlZyLTNjTXBmVkhhN285b05xNnk0aGVJWHBDQktBUUtUNm9LWlh4LVk5UW1BTw?oc=5)
+
+---
+
+### [여성 고혈압·당뇨병 유병률 중년 이후 급증…노년기 고혈압, 남성 추월](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+---
+
+### [남성이 더 많이 걸리던 고혈압, 65세 넘으면 성별 역전되는 이유](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVjhBVEtnR0FHOGhyMjBLc2ZXQWx2cDl5Y0JkNG1qcDVHaTBieVdubS1WdnFjT3ZiRzFWQkxQSlpaWGFYSThUZHdaXzk0Yk1PS1VUVmktd3lnSmJWalhaalcyeGJZOUUxMzVIRjJB0gFzQVVfeXFMTm0zUl9YaTJkaFhsN09HNWR0RTVZU0lld01MMWJvMVdDWEFLNWxoWEFXb2VXNThXQXNwbWpBR1k3dWx2RS1VMlhwQWE3SmQtZWFKbjhFcS11YmduRXp4eHlMOW52RlV2QnJjZlB4eTFEXzRVUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVjhBVEtnR0FHOGhyMjBLc2ZXQWx2cDl5Y0JkNG1qcDVHaTBieVdubS1WdnFjT3ZiRzFWQkxQSlpaWGFYSThUZHdaXzk0Yk1PS1VUVmktd3lnSmJWalhaalcyeGJZOUUxMzVIRjJB0gFzQVVfeXFMTm0zUl9YaTJkaFhsN09HNWR0RTVZU0lld01MMWJvMVdDWEFLNWxoWEFXb2VXNThXQXNwbWpBR1k3dWx2RS1VMlhwQWE3SmQtZWFKbjhFcS11YmduRXp4eHlMOW52RlV2QnJjZlB4eTFEXzRVUQ?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
 
 출처: [재활뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1rTzVJRmlpdk5KdDg5SlY5WDhWVE9ZTmFXNDZkbWNWZzJMbmsyV0tpcFV6OHlfN043bkxJRlZxcVNxWDg4MVY2OG5TTmtMQlI1V1VPR2tKWTZXQVVGVTUyRHd1d01BZ2NVY2Y4?oc=5)
-
----
-
-### [“13년 연구회 벗어나 독립 학회로” 심근경색학회 출범](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbVp2QkFOUVM0TVJmdFYtYVFKa2duZ0dwd1JlNTdSRDhoWFRveHoxcHVGendwaFJwQzVBUWRYbGNtSmhUaU83ekM2ckRyOV8wOHhBUzAyWG1PSXVXVFd0ZTJvdUFOU1hZ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [의약뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbVp2QkFOUVM0TVJmdFYtYVFKa2duZ0dwd1JlNTdSRDhoWFRveHoxcHVGendwaFJwQzVBUWRYbGNtSmhUaU83ekM2ckRyOV8wOHhBUzAyWG1PSXVXVFd0ZTJvdUFOU1hZ?oc=5)
-
----
-
-### [혈당부터 수면·혈압·기분까지… 식후 걷기의 효과 9가지](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
-
-2026-12-18 <span class="news-indication-tag">혈당</span> <span class="news-indication-tag">혈압</span>
-
-<span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
-
-출처: [조세일보](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qMUlwbjVyS1VOMjVkaUtraWlJY1YwakJkb3RwbDJ0U0dta3R6NDlZdXdnQ2s4aFpoVjRCLVJJdGNDd2Y1QUpjeGE5V1hZczlDejVEVXU3eHQ0S0pQT2VLa1dXZEltVmlYZWZ6V3E3WFZFdHlj?oc=5)
-
----
-
-### [안산 상록구 심근경색 증상 아는 성인 33%…경기 최저](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1p3Zml3UkVPMXJyR1ZTOHVsM1UtTTdTX0NJREFuM0l6VEFrOGVld0FSMVNZY0k1VjZzdjhZbVVTa3ZnQ1lmaEI0cmNDX0t1TV9vNWo4aWtBcERTSmgxcDRENVNGZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">심근경색</span>
-
-<span class="news-basis">연결 근거: “심근경색” → 기존 적응증</span>
-
-출처: [경기연합신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ1p3Zml3UkVPMXJyR1ZTOHVsM1UtTTdTX0NJREFuM0l6VEFrOGVld0FSMVNZY0k1VjZzdjhZbVVTa3ZnQ1lmaEI0cmNDX0t1TV9vNWo4aWtBcERTSmgxcDRENVNGZw?oc=5)
 
 ---
 

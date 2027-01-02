@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Flunitrazepam 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Flunitrazepam 관련 뉴스
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 관련 뉴스 (50건)
+
+### ["운동하는 사람, 우울·불안 위험 낮았다"…51만명 유전 분석 결과](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TS2ZSc2JFcVNucVZweDNCWEpOWnJlVW44a3BZRlJSaktWTkkzRkVQNnBfNGhtLTFQMnhKUzh0d0xVZmJRUkNERGI5LXNzdFh1MW1qQ2pMRjBWLUhfejlCMk1YZVpRdk9KQmhEUg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 예측 적응증 ‘불안 (anxiety)’ (L5)</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TS2ZSc2JFcVNucVZweDNCWEpOWnJlVW44a3BZRlJSaktWTkkzRkVQNnBfNGhtLTFQMnhKUzh0d0xVZmJRUkNERGI5LXNzdFh1MW1qQ2pMRjBWLUhfejlCMk1YZVpRdk9KQmhEUg?oc=5)
+
+---
 
 ### [[어제보다 행복하기] 규칙적인 운동](https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFptbGcxbDRVejZ3TTltenR6RWVPdEY0bnBBN09xVFhRNk9FZHpwN3FkblY1MWdfcm1VUHBuUEsxUTI1U0xjalZXVEdQaHpoUmY0bDdvRzl0cDZmQ0N0MUtkbklRNkx2aUE?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
 
 출처: [연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MdDNaRDF4LU9TWmMwdGFKZTRZc0tQWjlkTXVUWDJwdmN4T1pCNWtRU3pqSDRpUlZPQ3RTZmI3akZJX3NueEh6WmMyRzhKMTJ0VXdDRU1nWjdNb2PSAWBBVV95cUxONFI4ZmFMMGxNbElreUtPVlFNbUpXUTRlOWRHYjZaVUl6Qm1BcFU3ZlVqbVZtVG9Jd1kteUtVbzBmR0xXWEFYcWZ0VVdYTzZkREJnaTNnQ2ZmNmRwaHlScXU?oc=5)
-
----
-
-### [제이블랙♥마리, 코로나로 3년간 무대 잃었다.."우울증·공황장애 겪어"[동상이몽2][★밤TV]](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">공황장애</span>
-
-<span class="news-basis">연결 근거: “공황장애” → 예측 적응증 ‘불안장애 (anxiety disorder)’ (L5)</span>
-
-출처: [스타뉴스](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVlpM3RpOHYta3ItZUx4X1huWWJET0I4NlRabEFhRnpNdFhRaFp5NkFvY0xWQmJsdnVYUFVhUEsxUGlEeElnTDJ5TF9WdUFQSWRnbTljZk1yb1dqb2JGSlJBWjY4TTNmaFprRWNqR1J5UmljM2Exd0NQLWFCcXhEMA?oc=5)
 
 ---
 

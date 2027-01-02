@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Dactinomycin 관련 건강 뉴스. 예측 적응증 4개."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Dactinomycin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Dactinomycin 관련 뉴스는 무엇인가요?">
-<strong>Dactinomycin</strong> 관련 뉴스는 현재 <strong>6건</strong>이며, 예측 적응증은 4개입니다.
+<strong>Dactinomycin</strong> 관련 뉴스는 현재 <strong>5건</strong>이며, 예측 적응증은 4개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (6건)
+## 관련 뉴스 (5건)
 
 ### ["인후염 아니였어?"…AI, 타액으로 두경부암 진단[빠정예진]](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iWHRfaVpsTjRFQ2NUTWFoZVB2M1BTTWNFZGo0MlQ1LTRkazB1NENWU3h1MUFSUjI0amJjSmpKUXhrT3hfXy1yckJfS0FzRVFXaTNNRUlyV2tBbkRwRlhoWdIBeEFVX3lxTE5SLUdsclhVUDE4TnJycnowX1IyNmwwclFhR1dybkFTLVFPUGVmVDQ1SnVjUGpYRk9ldkVCZy0xb1JtNGc1dlRETUUxd0dTWlptUUxoTkc2T1cyeXB5cXlrZkpsWHlMSjdyUlZuUTRRYS0zZi1rTFRiUQ?oc=5)
 
@@ -85,16 +85,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">연결 근거: “두경부암” → 예측 적응증 ‘head and neck cancer’ (L5)</span>
 
 출처: [의약뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkdTNzVVpMbEZwOWdhMmhfdjRNYzYyYTNEWmI2S2gwRWU3S2VZOWduZmhSOFFCWTZWV21vcGtUdGxWeWdINDdpdDBzUGZHblZBYjZuWkxwYjhWOFNmOHctTm9oV080ZzA?oc=5)
-
----
-
-### [재발완화형 다발성경화증, 리툭시맙 12개월 간격도 3년간 질병 억제 유지](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hVFViVmFqOTFYaGtqMGZyWFNleFpzdXdRbWlZRWxPYjFLZGNzRGVCaFBSUXc3NmRXdExkTVo5dW5QVmNKZXExUERVcWN4bU9iX0ZRNUpjNFBiTFNYd3VQWmNNRkh0WTJ6Q1FhSA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">재발완화형 다발성경화증</span>
-
-<span class="news-basis">연결 근거: “재발완화형 다발성경화증” → 예측 적응증 ‘재발-완화형 다발성 경화증 (relapsing-remitting multiple sclerosis)’ (L5)</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE9hVFViVmFqOTFYaGtqMGZyWFNleFpzdXdRbWlZRWxPYjFLZGNzRGVCaFBSUXc3NmRXdExkTVo5dW5QVmNKZXExUERVcWN4bU9iX0ZRNUpjNFBiTFNYd3VQWmNNRkh0WTJ6Q1FhSA?oc=5)
 
 ---
 

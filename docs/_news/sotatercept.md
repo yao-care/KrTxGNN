@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Sotatercept 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/sotatercept/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Sotatercept 관련 뉴스
@@ -44,6 +44,16 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [고혈압 10,057명 10년 추적, 당뇨 누적 25.1% 대조군 14.3%](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+---
+
 ### [신년 건강한 출산 가이드…임신 중 뛰는 혈압, 임신 방법과 관계 있을까](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
 
 2027-01-01 <span class="news-indication-tag">혈압</span>
@@ -51,6 +61,26 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “혈압” → 기존 적응증</span>
 
 출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5KUGRHM054emc5LXJUdjdkeThKSlFpNUtaUms2ZjlvbThjRUY0TDNLRzJBOW0yRnJOaTZYaVg3bXVyVW1wUDJwNkMzNnI3NXd3aF9sUm50ZXJmd1ViUEI1UmtJSFpYWGlaWFN0SEY0QVlhZ9IBdkFVX3lxTE8yNkdSQi1aTm5LTHlkUXJmdTFvMm5INTFENWdXczk3bDd0WmVDa2dPLXYwdjNqWGNEWWpBQnZsUlRwalF3eGptWEZKb1lqdEg5RzFqRGY4cWVQcXhKUnJKSEVDT3VEWmM0R0FLMzMxclpyRTltbFE?oc=5)
+
+---
+
+### [여성 고혈압·당뇨병 유병률 중년 이후 급증…노년기 고혈압, 남성 추월](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+---
+
+### [남성이 더 많이 걸리던 고혈압, 65세 넘으면 성별 역전되는 이유](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVjhBVEtnR0FHOGhyMjBLc2ZXQWx2cDl5Y0JkNG1qcDVHaTBieVdubS1WdnFjT3ZiRzFWQkxQSlpaWGFYSThUZHdaXzk0Yk1PS1VUVmktd3lnSmJWalhaalcyeGJZOUUxMzVIRjJB0gFzQVVfeXFMTm0zUl9YaTJkaFhsN09HNWR0RTVZU0lld01MMWJvMVdDWEFLNWxoWEFXb2VXNThXQXNwbWpBR1k3dWx2RS1VMlhwQWE3SmQtZWFKbjhFcS11YmduRXp4eHlMOW52RlV2QnJjZlB4eTFEXzRVUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
+
+출처: [한국일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVjhBVEtnR0FHOGhyMjBLc2ZXQWx2cDl5Y0JkNG1qcDVHaTBieVdubS1WdnFjT3ZiRzFWQkxQSlpaWGFYSThUZHdaXzk0Yk1PS1VUVmktd3lnSmJWalhaalcyeGJZOUUxMzVIRjJB0gFzQVVfeXFMTm0zUl9YaTJkaFhsN09HNWR0RTVZU0lld01MMWJvMVdDWEFLNWxoWEFXb2VXNThXQXNwbWpBR1k3dWx2RS1VMlhwQWE3SmQtZWFKbjhFcS11YmduRXp4eHlMOW52RlV2QnJjZlB4eTFEXzRVUQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “폐동맥고혈압” → 기존 적응증</span>
 
 출처: [한국인터넷뉴스](https://news.google.com/rss/articles/CBMiakFVX3lxTE9IWUxlWmJmMl9OSkxid3NDdXRpakJDV214UFhjNTBiT0c5RWVxTWU3X1hlQWs4UTBHQllJQmNjSXlVZ3hoOHZDMUtSVG5EZ3pKYlotUEE5TFc4cFJ1ZHlOX1RRYXo5MW15dkHSAW5BVV95cUxNZHRfVDEyRDgyS3RiY3NFNTF6Q3d5bXAtVkVnSjVmNnUtS2E2ZzNlZnM0ekNGSHhVcHFlUXI4bEE0UkpsVk5TTDUxZkpPR1dQQmJsU3F1QUZ0dEU2eHVCMUVDSXFXRU1lRzlJa2tmdw?oc=5)
-
----
-
-### [[롱제비티] 고혈압 예방용 '대시' 식단 콩팥 환자 먹였더니···몸속 '필터' 활성화](https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOWl0aUtGUUp4ZC15RTNhVWM0bkF3cWZ2SEpfbWwySy1RcnE5RGZEY0xxLWctNW1iRlk5NUhYckdtc2h6OEVRY2oxMUNDV21BeXR3a09OVS1SRUJDRUVVelRObkd5RGZGQkxVUnR4LUd0UlHSAXdBVV95cUxNamgwS1hOdjZfQ3EyTFB3Uk1qWnRXdU43MjQ5YVVDNkN2Sm03ZTZwRW1RM0otRjREZTRzRHVqQUNtN3hLdEJmYjN3NC0zMmNRWU45cGF2dGJURTBLQkF0TnFCSW1fUXkwYS11UUtCcTZhd0x2eHpRQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">고혈압</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [여성경제신문](https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOWl0aUtGUUp4ZC15RTNhVWM0bkF3cWZ2SEpfbWwySy1RcnE5RGZEY0xxLWctNW1iRlk5NUhYckdtc2h6OEVRY2oxMUNDV21BeXR3a09OVS1SRUJDRUVVelRObkd5RGZGQkxVUnR4LUd0UlHSAXdBVV95cUxNamgwS1hOdjZfQ3EyTFB3Uk1qWnRXdU43MjQ5YVVDNkN2Sm03ZTZwRW1RM0otRjREZTRzRHVqQUNtN3hLdEJmYjN3NC0zMmNRWU45cGF2dGJURTBLQkF0TnFCSW1fUXkwYS11UUtCcTZhd0x2eHpRQQ?oc=5)
-
----
-
-### [폐동맥고혈압 악화 주범 세포 찾았다 [언박싱 연구실]](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hZ3UtSG9palpyN3lqOG5uWTZEQjZyVEt1MjFFeERpTmF4bk9STkpwN3J4OWNPa1NON1BoZnppUWtHUFI1Vy14SERJTWZFZU05WEwzNEh2YldEZw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">폐동맥고혈압</span>
-
-<span class="news-basis">연결 근거: “폐동맥고혈압” → 기존 적응증</span>
-
-출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hZ3UtSG9palpyN3lqOG5uWTZEQjZyVEt1MjFFeERpTmF4bk9STkpwN3J4OWNPa1NON1BoZnppUWtHUFI1Vy14SERJTWZFZU05WEwzNEh2YldEZw?oc=5)
-
----
-
-### [[기고] 당뇨병·콩팥병 있다면 혈압 관리는 ‘더 엄격하게’](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
-
-2026-12-08 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span> <span class="news-indication-tag">심혈관질환</span>
-
-<span class="news-basis">연결 근거: “고혈압” → 기존 적응증</span>
-
-출처: [서울신문](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDF5aXlJd3VCNmlqcmdiYWtzWUtvbS00bXctLTRxelB0TjJFNVU2cFFZYWFTbkVDdGN0RnFCdHpub1lpeGJXNHliRnNiR0tYbnVJZzQxWHo4b1hZcXNPNzJFUzkxSkxycEM2Zmw2WjZXQWNrb2daSTZYMjg0S2xqaU00Tkx5MmFxS0tSRDAydnY?oc=5)
 
 ---
 

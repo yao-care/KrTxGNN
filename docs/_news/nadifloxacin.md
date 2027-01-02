@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Nadifloxacin 관련 뉴스는 무엇인가요?">
-<strong>Nadifloxacin</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Nadifloxacin</strong> 관련 뉴스는 현재 <strong>10건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (11건)
+## 관련 뉴스 (10건)
 
 ### [앙골라에서 돌아온 한 젊은 남성이 제곱밀리미터당 거의 10만 마리의 말라리아 기생충에 감염되어 위독한 상태입니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1RhS3ZCTlNuNVFHSTl1bDFGcy1VODJ1ajQxbzhJamo2dGMtWmZPSTdFQ1hJTGRqWXM1b3UxSEtrUVh0blhwdHhpZElwYjNHdndDUzZPZ08wR2R6WVc1U2NDcnFiX3hZRWp0dWoxUHoycTBkNU5qcnd3T2c0VTRzYnd4b05JeDVLNWl3bGsxaTVGTUtZdENjeXdtSmtjS0twVTM4UE10X2I?oc=5)
 
@@ -132,16 +132,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “말라리아” → 예측 적응증 ‘말라리아 (malaria)’ (L5)</span>
 
 출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zMVRDanlsa2VmRjdBb2JlUHBvNXQyeHVydXRnZjZvZkFUdFJ0M1l2cWZSODJ1aDJqYVJUUEgxaEMzVFd2SVBvaWR0bzNOQy0wc3paWmVNNnYzS0J0X19LY2lHQXF2ZVVTWXBJMU1wZ29fYUVrcW5TM09FTmc3Zw?oc=5)
-
----
-
-### [탄자니아에서 돌아온 세 명이 말라리아에 감염되었으며, 그중 한 명은 악성으로 진행되었습니다.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1dZdHVqbGduMFJPNUJXQ2ZPQjRnTVlOdnVYc2JiQURiUC1yZll1VHZQZ0hCaWpWZ2xoaWQwelh6cV9HeVNSVDlvS2V0OHJ5d2thamhWNTdxVTJNMFJfUUR3bDFTZUFuaTlRY1I3U2duZEh6dE91eXRuOGZkVTFvalZEbUhDckZVMHg3OXp6eWFTaDRlUXRKQW5WY0NVOXRn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">말라리아</span>
-
-<span class="news-basis">연결 근거: “말라리아” → 예측 적응증 ‘말라리아 (malaria)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1dZdHVqbGduMFJPNUJXQ2ZPQjRnTVlOdnVYc2JiQURiUC1yZll1VHZQZ0hCaWpWZ2xoaWQwelh6cV9HeVNSVDlvS2V0OHJ5d2thamhWNTdxVTJNMFJfUUR3bDFTZUFuaTlRY1I3U2duZEh6dE91eXRuOGZkVTFvalZEbUhDckZVMHg3OXp6eWFTaDRlUXRKQW5WY0NVOXRn?oc=5)
 
 ---
 

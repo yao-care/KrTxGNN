@@ -3,9 +3,9 @@ layout: default
 title: "정신증 (psychotic disorder) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "정신증 (psychotic disorder) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 5개."
+description: "정신증 (psychotic disorder) 관련 건강 뉴스. 뉴스 13건, 관련 의약품 5개."
 permalink: /news/psychotic-disorder/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 정신증 (psychotic disorder) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="정신증 (psychotic disorder) 관련 뉴스는 무엇인가요?">
-<strong>정신증 (psychotic disorder)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 5개입니다.
+<strong>정신증 (psychotic disorder)</strong> 관련 뉴스는 현재 <strong>13건</strong>이며, 관련 의약품은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (13건)
 
 ### [청년 여성 10명 중 3명 우울 증상… 조기정신증 추가 진단 비율도 남성의 2배](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wZFh5ZktZcGJpN3pNMXA4OUJUVW5kNm5BYlpVSE5MSkp1T3UwYUpWR3ROZlgwT2pvcGRMa2M3bktlU3FFWVhRV0lldVFodw?oc=5)
 
 2026-12-31
 
 출처: [www.dt.co.kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wZFh5ZktZcGJpN3pNMXA4OUJUVW5kNm5BYlpVSE5MSkp1T3UwYUpWR3ROZlgwT2pvcGRMa2M3bktlU3FFWVhRV0lldVFodw?oc=5)
+
+---
+
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
+
+2026-12-30
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
 
 ---
 

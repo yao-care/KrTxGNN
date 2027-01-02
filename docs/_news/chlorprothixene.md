@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Chlorprothixene 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/chlorprothixene/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Chlorprothixene 관련 뉴스
@@ -51,6 +51,26 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
 
 출처: [www.dt.co.kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wZFh5ZktZcGJpN3pNMXA4OUJUVW5kNm5BYlpVSE5MSkp1T3UwYUpWR3ROZlgwT2pvcGRMa2M3bktlU3FFWVhRV0lldVFodw?oc=5)
+
+---
+
+### ["운동하는 사람, 우울·불안 위험 낮았다"…51만명 유전 분석 결과](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TS2ZSc2JFcVNucVZweDNCWEpOWnJlVW44a3BZRlJSaktWTkkzRkVQNnBfNGhtLTFQMnhKUzh0d0xVZmJRUkNERGI5LXNzdFh1MW1qQ2pMRjBWLUhfejlCMk1YZVpRdk9KQmhEUg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TS2ZSc2JFcVNucVZweDNCWEpOWnJlVW44a3BZRlJSaktWTkkzRkVQNnBfNGhtLTFQMnhKUzh0d0xVZmJRUkNERGI5LXNzdFh1MW1qQ2pMRjBWLUhfejlCMk1YZVpRdk9KQmhEUg?oc=5)
+
+---
+
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “정신증” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
 
 출처: [캐어유 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE44LVhBdVBwTkQ1RGJPMG5MMzl6YktRVmVJSGVxeUduLXU0UHBrQVNSdTEzc3ZUREhJNVVsQThZYldCX2dwMEljNHJsbnpDeFlGUFB0TW9iVWlXVnhrdFFBbGpuMmN2cFlLcF9HRmNR?oc=5)
-
----
-
-### [마그네슘 보충제, 수면·불안 개선 효과 근거 제한적](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFAyWW1LLXVveEU2SGN1ZmY5dUhpNktRbUhIVldYam5yYWdFUFVuc01ScWZ0N1JfNG9xeWdvUlpOZFJRZkVWUjJ6MzNCWVZkNzVrWDA2RTZkQUNIRzR1QlFKbnR2WnZGeUFHQW5DUg?oc=5)
-
----
-
-### [‘대한불안의학회 학술상’ 수상](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
-
-2026-12-08 <span class="news-indication-tag">불안</span>
-
-<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
-
-출처: [병원신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b183Z21MdFRuN1RiYUxvUThPU19ORG5MTVVMYnRwazZrLUx5TnFBNWdJN09PSVJoZ2s1bnVBbHJDRU04UnFUVU5nQWVfSzFpVEZTRllRN0Z6N1FBeHdycDN3RUN3SmlJN1E?oc=5)
 
 ---
 

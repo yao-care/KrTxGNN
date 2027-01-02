@@ -3,9 +3,9 @@ layout: default
 title: "HIV 감염 (hiv infectious disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 8건, 관련 의약품 27개."
+description: "HIV 감염 (hiv infectious disease) 관련 건강 뉴스. 뉴스 7건, 관련 의약품 27개."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # HIV 감염 (hiv infectious disease) 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="HIV 감염 (hiv infectious disease) 관련 뉴스는 무엇인가요?">
-<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>8건</strong>이며, 관련 의약품은 27개입니다.
+<strong>HIV 감염 (hiv infectious disease)</strong> 관련 뉴스는 현재 <strong>7건</strong>이며, 관련 의약품은 27개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 관련 뉴스 (8건)
+## 관련 뉴스 (7건)
 
 ### [HIV 감염인 689명 분석, 염증 지표와 임상 결과는 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1qY2RzdTlKSTFsOE85V2xhWDdGT2tTTlpydHhmM0JxZHdVSUJNdHhSSllxOFFFTE4zUnhIakFfUHh6OG5rVGdLTVY2Q2F2ZThDbmRXZ0hBY3ptdE9LRHd0ZEVlTWNNd21HUUdoaGlR?oc=5)
 
@@ -104,14 +104,6 @@ last_modified_at: 2027-01-01
 2026-12-07
 
 출처: [약업닷컴](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
-
----
-
-### [유엔은 HIV 감염 위험이 다시 증가할 수 있다고 경고했습니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
-
-2026-12-03
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
 
 ---
 

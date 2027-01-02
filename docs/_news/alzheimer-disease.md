@@ -50,6 +50,14 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [치매 혈액검사 프리시비티AD2 양성 적중률 94.3%… 알츠하이머 진단 오진 75% 바로잡아](https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMnNRVzdVRmZBZU5VUnh4eTAxQ0huTzI2UnE4Y1NldWRLNVphUWhFZ1BjR0VXLU92U1gzd1g1UjBxMXduSnRFeEo3TjloTnNLWUtaT2Nkd1IyY2dGQmtSTy1fUlk3VjFPRVRNMkhCYi3SAXRBVV95cUxNNm5ZLW9UQTRwTHdpZTNSdU9qRlRtcm9vMEFxVkhtSzJQT2l3UVZhYmtlT1VGU0syVEZ5eGQweEZPWkVBUzhWWlpwRVFzbDFLTkZuSWktNklLOTI3OFdDSC1peW9pcFJyaTZiVXRib2pBWmUxWQ?oc=5)
+
+2027-01-01
+
+출처: [뉴스클레임](https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMnNRVzdVRmZBZU5VUnh4eTAxQ0huTzI2UnE4Y1NldWRLNVphUWhFZ1BjR0VXLU92U1gzd1g1UjBxMXduSnRFeEo3TjloTnNLWUtaT2Nkd1IyY2dGQmtSTy1fUlk3VjFPRVRNMkhCYi3SAXRBVV95cUxNNm5ZLW9UQTRwTHdpZTNSdU9qRlRtcm9vMEFxVkhtSzJQT2l3UVZhYmtlT1VGU0syVEZ5eGQweEZPWkVBUzhWWlpwRVFzbDFLTkZuSWktNklLOTI3OFdDSC1peW9pcFJyaTZiVXRib2pBWmUxWQ?oc=5)
+
+---
+
 ### [비싼 뇌검사 하지마세요…의사도 틀리는 치매 진단, 피한번 뽑았더니 [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncVpyTmpfT2kxSV96bGVPMUpnb2NmWFhYMGs0aWVBODJqSUhBOHRWdm9kZ1ZEdThXWWlHbHR4VzJsVjBSMHE4UmJWamFtVG9TMUtPaXl5SmNjd1hUcDd1eTl3?oc=5)
 
 2027-01-01
@@ -423,14 +431,6 @@ last_modified_at: 2027-01-02
 2026-12-24
 
 출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lQzE1SFhMQmFxRlZFY3JveF9GN195OU9oZFlqRGZ5X0c2TExGVkFpQVpWY0lwWFF5cFNFb1BleXN2b2ptdTdZbU1ucllFb0E?oc=5)
-
----
-
-### ["혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속"](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5)
-
-2026-12-24
-
-출처: [연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5)
 
 ---
 

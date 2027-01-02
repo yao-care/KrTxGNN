@@ -3,7 +3,7 @@ layout: default
 title: "난소암 (ovarian cancer) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 7개."
+description: "난소암 (ovarian cancer) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 7개."
 permalink: /news/ovarian-cancer/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="난소암 (ovarian cancer) 관련 뉴스는 무엇인가요?">
-<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 7개입니다.
+<strong>난소암 (ovarian cancer)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 7개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2027-01-02
 </ul>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (18건)
+
+### [암 환자 6명 중 1명 유전성 변이 확인…관리·가족 검사는 ‘제자리’](https://news.google.com/rss/articles/CBMickFVX3lxTE5mNTVwYnVIV2ktb2VSSTNWcmItZlkxbm4wWF9TWUNSY09FM3YwNnNBanBrQ2cwNnZjbG81YnFNLWxGcEdtQXM2eFpzd1RvdjM0T3hmSVNBMHhnTlZHSFFEWUUwRFZ5VmliUGk4dmpXZF8wQdIBdkFVX3lxTE9PV0V4emxzZXZGM0NBSHU3VjYzWDZLVWZOMlc1c05nU1g5aEw2bk9pZl9IVkV5M0l5YWNKbFF4ZnJmQlBWMldDSjk0RlN4S0U1X2lvQU14VGZROEkzY1h1M1c1bHdUcTc2My0teHNnZlRfV2VtQ0E?oc=5)
+
+2027-01-02
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5mNTVwYnVIV2ktb2VSSTNWcmItZlkxbm4wWF9TWUNSY09FM3YwNnNBanBrQ2cwNnZjbG81YnFNLWxGcEdtQXM2eFpzd1RvdjM0T3hmSVNBMHhnTlZHSFFEWUUwRFZ5VmliUGk4dmpXZF8wQdIBdkFVX3lxTE9PV0V4emxzZXZGM0NBSHU3VjYzWDZLVWZOMlc1c05nU1g5aEw2bk9pZl9IVkV5M0l5YWNKbFF4ZnJmQlBWMldDSjk0RlN4S0U1X2lvQU14VGZROEkzY1h1M1c1bHdUcTc2My0teHNnZlRfV2VtQ0E?oc=5)
+
+---
 
 ### [암 환자 6명 중 1명에게서 유전성 암 관련 유전자 변이 확인](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmxCT1FxTklfRjBzaDRtZktNU0xuek9MckZVWnFEVm81OEdUMGZfb2kySVlNbm1hbFNRN2Y0Z1djQ0VCVTNRYUt6RldERGJoYXV4b2MyaHlPM281cnJTNVI5Zkg3SUtWTE9yaXg0c2szMV9wWXhGeFRubFMtQW1JajdXdS11RUhJTFg1eWVfS044OTJKX0pWeVFXZGVfSWt5YWhLVndlU2VRQQ?oc=5)
 

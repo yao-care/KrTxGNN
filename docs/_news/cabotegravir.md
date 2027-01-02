@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Cabotegravir 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Cabotegravir 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Cabotegravir 관련 뉴스는 무엇인가요?">
-<strong>Cabotegravir</strong> 관련 뉴스는 현재 <strong>27건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Cabotegravir</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (27건)
+## 관련 뉴스 (28건)
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘경화성 담관염 (sclerosing cholangitis)’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+---
 
 ### [류마티스관절염 치료, 전문성 강화·산정특례 개선 시급](https://news.google.com/rss/articles/CBMiREFVX3lxTFBHbHhINEtkV0F2dlBrWFFDQjlhQWk0MWI5T0M1bEZ6NVBxaXpLMllTRERCTzBWdlFwM3Q4TUxxOElxYW5Y?oc=5)
 

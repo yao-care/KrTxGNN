@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "L-Carnitine 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/l-carnitine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # L-Carnitine 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="L-Carnitine 관련 뉴스는 무엇인가요?">
-<strong>L-Carnitine</strong> 관련 뉴스는 현재 <strong>33건</strong>이며, 예측 적응증은 10개입니다.
+<strong>L-Carnitine</strong> 관련 뉴스는 현재 <strong>34건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/l-carnitine/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (33건)
+## 관련 뉴스 (34건)
+
+### [원발성 경화성 담관염 치료제 EU서 승인 성큼](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">원발성 경화성 담관염</span>
+
+<span class="news-basis">연결 근거: “원발성 경화성 담관염” → 예측 적응증 ‘sclerosing cholangitis’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVVmS3J0MjEweDkwYnBONTQ2ZW9NTTNuZHZPZjd5WnJ1WS1Ec0h6Y0huSTVjU0NHenB0V3hRZ1dXcEZDbUp0VDc4NVVnZllBUlhQYTZFUGR5dFUyM2ZaQk1DQUU0eWYtZjhyWnZaU2FaelRacU1tdWlfQ3dneEFWbUdEY09ibmJBZUZhS3pZUjJhS094blBndDZyTUU?oc=5)
+
+---
 
 ### [LG화학 통풍 신약, 中 3상 모집 완료](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Estramustine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/estramustine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Estramustine 관련 뉴스
@@ -49,6 +49,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1qY2RzdTlKSTFsOE85V2xhWDdGT2tTTlpydHhmM0JxZHdVSUJNdHhSSllxOFFFTE4zUnhIakFfUHh6OG5rVGdLTVY2Q2F2ZThDbmRXZ0hBY3ptdE9LRHd0ZEVlTWNNd21HUUdoaGlR?oc=5)
+
+---
+
+### [여성 유방암·자궁내막암 발생률 25년새 3배 이상 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTFBlaWo5UDRYazZ2TGJ4SzQ4aUtpTU1tNW5UZ3dwNGxRSWVZcUs5ckljd2lobFBxWUNqU1VXQUc5THFsdzBnTGN3ZFFFeUdILUt3OFlxTEkwVlp1WEdCbDBKbzJ3bkxja1dfelE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여성 유방암</span>
+
+<span class="news-basis">연결 근거: “여성 유방암” → 예측 적응증 ‘여성 유방암 (female breast carcinoma)’ (L5)</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBlaWo5UDRYazZ2TGJ4SzQ4aUtpTU1tNW5UZ3dwNGxRSWVZcUs5ckljd2lobFBxWUNqU1VXQUc5THFsdzBnTGN3ZFFFeUdILUt3OFlxTEkwVlp1WEdCbDBKbzJ3bkxja1dfelE?oc=5)
 
 ---
 
@@ -119,16 +129,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [약업닷컴](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
-
----
-
-### [유엔은 HIV 감염 위험이 다시 증가할 수 있다고 경고했습니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">HIV 감염</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYk15cnZrYzVBaDI5ZVhiQXdUdXFkaDN4MWprc3hWOUFaZUhOOVhvaVY3Y2twUzZKamY0TVdVZnltenlNT1I5LTlvc2NZaWVQbFVzSS1HdWFWWGllOW9yYmZ5emFVYk9sYWlQR21pWk5OQXQwOXBRbU9kZnU0Nk40M0J3VQ?oc=5)
 
 ---
 

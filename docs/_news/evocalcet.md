@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Evocalcet 관련 뉴스는 무엇인가요?">
-<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>25건</strong>이며, 예측 적응증은 8개입니다.
+<strong>Evocalcet</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 예측 적응증은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/evocalcet/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (25건)
+## 관련 뉴스 (24건)
 
 ### [29세 남성이 신부전으로 사망했는데, 이는 흔히 "맛있는" 습관으로 여겨지는 질병이다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjA3TmV5eHJqTUFWYkdyX1QzWUsxdzVlbFE4T2RrclpkS1ZEa3RYenlVWTBnOGdoVFVLLVFTUmR3aWwzSTk5aC1QbGItNVRQZ2QwLXdWM1BoSjB5OTk2MHhLanE2N19uX0VOYzJ0Rkh2dmR3SDVrYnlTZjhIc2dIYkNnZGY5eFRETF9STng1YUlrYWtYdjhwbGwwV0ZQMkVCWGV5d3U1V1A?oc=5)
 
@@ -279,16 +279,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “췌장염” → 예측 적응증 ‘췌장염 (pancreatitis)’ (L5)</span>
 
 출처: [Queen 이코노미퀸](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWUFNINnFlMld5eGZVRzcyM1ZYTmIySzd5SWhnOFAtUzk1aDV0VzU3LVlvTzlyTnM3NTNfeDhTTVJ4bWRkaDhGN0ZoOFNENFdjejdpcG9PRTdlVGtkWFZnVzZnYlg2LVpa?oc=5)
-
----
-
-### [바이오젠, 피부 루푸스 임상 성과·신장질환 사업 확대 강조 - Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">신장질환</span>
-
-<span class="news-basis">연결 근거: “신장질환” → 기존 적응증</span>
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
 
 ---
 

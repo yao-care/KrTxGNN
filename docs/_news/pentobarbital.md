@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Pentobarbital 관련 뉴스는 무엇인가요?">
-<strong>Pentobarbital</strong> 관련 뉴스는 현재 <strong>38건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Pentobarbital</strong> 관련 뉴스는 현재 <strong>39건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/pentobarbital/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (38건)
+## 관련 뉴스 (39건)
+
+### ["운동하는 사람, 우울·불안 위험 낮았다"…51만명 유전 분석 결과](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TS2ZSc2JFcVNucVZweDNCWEpOWnJlVW44a3BZRlJSaktWTkkzRkVQNnBfNGhtLTFQMnhKUzh0d0xVZmJRUkNERGI5LXNzdFh1MW1qQ2pMRjBWLUhfejlCMk1YZVpRdk9KQmhEUg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">불안</span>
+
+<span class="news-basis">연결 근거: “불안” → 기존 적응증</span>
+
+출처: [약사공론](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TS2ZSc2JFcVNucVZweDNCWEpOWnJlVW44a3BZRlJSaktWTkkzRkVQNnBfNGhtLTFQMnhKUzh0d0xVZmJRUkNERGI5LXNzdFh1MW1qQ2pMRjBWLUhfejlCMk1YZVpRdk9KQmhEUg?oc=5)
+
+---
 
 ### [틱장애 및 불안장애·강박증, 동반 증상과 반복 행동 원인까지 살펴서 치료해야](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tOTAxNzdMWktHYy0zcTV1QjRwVXI5Qmg2enhtOWIwMjk1VEhBOGtRSHBjOGFPS3l3Qm05T1loR0lVa2lzbmltMWhRZFVjWHJlOVhFUTdnOXlQbEhjV1RhUzAzMUo?oc=5)
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desogestrel 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/desogestrel/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Desogestrel 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Desogestrel 관련 뉴스는 무엇인가요?">
-<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>41건</strong>이며, 예측 적응증은 10개입니다.
+<strong>Desogestrel</strong> 관련 뉴스는 현재 <strong>45건</strong>이며, 예측 적응증은 10개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (41건)
+## 관련 뉴스 (45건)
+
+### [새해 여드름 크림 10%부터 발랐다면 이미 늦었다…기준은 '2.5%·하루 1번'이었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtekFCd2U2YzJJbGZpaFlzQmRaY2p6a296QWJuUDhNNy1zR0R2bzhrbTZpb3FqY0g4NS1ic1Y5cEo2TFFVMlZ4QlBONHJIaVEwSW5RSDhjal9FQ0Y1YmNvVjEtNkhYN28?oc=5)
+
+2027-01-02 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtekFCd2U2YzJJbGZpaFlzQmRaY2p6a296QWJuUDhNNy1zR0R2bzhrbTZpb3FqY0g4NS1ic1Y5cEo2TFFVMlZ4QlBONHJIaVEwSW5RSDhjal9FQ0Y1YmNvVjEtNkhYN28?oc=5)
+
+---
+
+### [센토 프라임 보타니컬 시카 여드름케어 약산성 바디워시, 티트리 포레스트향, 1.1L, 1개](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ia2JHdXpfc1E0VHhCNHJwand3VmhraDF3bDVNdE51SXFGLXV0eUFibmdzVDBoWnUyLUwweC1MU3g?oc=5)
+
+2027-01-01 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [toss.im](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ia2JHdXpfc1E0VHhCNHJwand3VmhraDF3bDVNdE51SXFGLXV0eUFibmdzVDBoWnUyLUwweC1MU3g?oc=5)
+
+---
 
 ### [MIT·아이비 출신 서동주 “공부 너무 열심히 하면 난임에 조기폐경” 날벼락, 후회 막심](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTnplYXJFV20xQ1JFTmhnV1F2MHM5X1oyRGZ3eFRzUlJ0cW0yTXpTNmx2RHlmU0ZCNlJqZlRNNHN5Zk9PV0lDbDdVVUFfcXp6WUpUWmd3UjRZNVVjc3luQUdYOFRyQQ?oc=5)
 
@@ -54,6 +74,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [애드바이오텍, 여드름 완화 차세대 바이오 액티브 플랫폼 개발](https://news.google.com/rss/articles/CBMipgFBVV95cUxQajh2b1l4N1ZNRFo5R2xqMTBGdTUwbnZuWGZGS2VuNWl5RTQ1WGFibGx2MTRaZXZ5OERzUkJSbWJLb0JVcVFaeXBWWHpoeElxS2tNZnE5dVg4OXZXOHdRSHIyazZPSGZlUXJ5aVVjWnRucHdSd25pSkRGTkJYQmlBdTBwX0dad2lPbGItUTM4d3U1cU1ueksyaHJ5VHlUMnBYSWJUSXZB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMipgFBVV95cUxQajh2b1l4N1ZNRFo5R2xqMTBGdTUwbnZuWGZGS2VuNWl5RTQ1WGFibGx2MTRaZXZ5OERzUkJSbWJLb0JVcVFaeXBWWHpoeElxS2tNZnE5dVg4OXZXOHdRSHIyazZPSGZlUXJ5aVVjWnRucHdSd25pSkRGTkJYQmlBdTBwX0dad2lPbGItUTM4d3U1cU1ueksyaHJ5VHlUMnBYSWJUSXZB?oc=5)
+
+---
+
 ### ["공부 너무 열심히 하면 난임에 조기폐경"…서동주, 한의원서 `청천벽력`](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IMTY5ekJoUGEydEUtc1U0Rk5POWdqMWh4TGVUQjg4TEFycHJRbWJKb1M1VVdUSUMtMlpzakljdTRsZ21vWXg4N2ZOcFVCa0JMd0ZqSlNBYV9ZRnB5RDdGWQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">조기폐경</span>
@@ -61,6 +91,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “조기폐경” → 예측 적응증 ‘primary ovarian failure’ (L5)</span>
 
 출처: [마이데일리](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IMTY5ekJoUGEydEUtc1U0Rk5POWdqMWh4TGVUQjg4TEFycHJRbWJKb1M1VVdUSUMtMlpzakljdTRsZ21vWXg4N2ZOcFVCa0JMd0ZqSlNBYV9ZRnB5RDdGWQ?oc=5)
+
+---
+
+### [오프온 등드름 쿨바디워시 퍼퓸샤워 올인원샴푸 등여드름 남자체취 살리실산 올리브영 젤클렌져](https://news.google.com/rss/articles/CBMiR0FVX3lxTE55WHR1MjhiMkpNZEJzWFVxOENQeDlWVWNLLXJWZE1FYU9NUXBjQk03SWtmczE0OGpRS0hGc2J3cnVsbTBrTUtR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE55WHR1MjhiMkpNZEJzWFVxOENQeDlWVWNLLXJWZE1FYU9NUXBjQk03SWtmczE0OGpRS0hGc2J3cnVsbTBrTUtR?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "신부전 (kidney disease) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "신부전 (kidney disease) 관련 건강 뉴스. 뉴스 12건, 관련 의약품 8개."
+description: "신부전 (kidney disease) 관련 건강 뉴스. 뉴스 11건, 관련 의약품 8개."
 permalink: /news/kidney-disease/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="신부전 (kidney disease) 관련 뉴스는 무엇인가요?">
-<strong>신부전 (kidney disease)</strong> 관련 뉴스는 현재 <strong>12건</strong>이며, 관련 의약품은 8개입니다.
+<strong>신부전 (kidney disease)</strong> 관련 뉴스는 현재 <strong>11건</strong>이며, 관련 의약품은 8개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2027-01-02
 </ul>
 </div>
 
-## 관련 뉴스 (12건)
+## 관련 뉴스 (11건)
 
 ### [29세 남성이 신부전으로 사망했는데, 이는 흔히 "맛있는" 습관으로 여겨지는 질병이다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjA3TmV5eHJqTUFWYkdyX1QzWUsxdzVlbFE4T2RrclpkS1ZEa3RYenlVWTBnOGdoVFVLLVFTUmR3aWwzSTk5aC1QbGItNVRQZ2QwLXdWM1BoSjB5OTk2MHhLanE2N19uX0VOYzJ0Rkh2dmR3SDVrYnlTZjhIc2dIYkNnZGY5eFRETF9STng1YUlrYWtYdjhwbGwwV0ZQMkVCWGV5d3U1V1A?oc=5)
 
@@ -121,14 +121,6 @@ last_modified_at: 2027-01-02
 2026-12-06
 
 출처: [코메디닷컴](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aRjUyUGkzTUVfQVM5MWxwX0g4cjViU3lRYk1mZ0s1V1dRNGpPcXphVGdGX2o5dFRkU1RpZ2RFRERTQQ?oc=5)
-
----
-
-### [바이오젠, 피부 루푸스 임상 성과·신장질환 사업 확대 강조 - Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
-
-2026-12-03
-
-출처: [Investing.com 한국어](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3YU1WNXlWRmxaeXJ5V3V5UlJpWEt2QW1zbzNoX2tfcG5qZDJpakM0cDdKMnRza1VWS2dWT00yQjJ0VEFTSDZQSW9Dcy1JbndEdnhOZl95bFVKRnVkMklYM0ExYi1RWncwYkJiblNuSQ?oc=5)
 
 ---
 

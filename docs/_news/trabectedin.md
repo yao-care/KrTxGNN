@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Trabectedin 관련 건강 뉴스. 예측 적응증 1개."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Trabectedin 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Trabectedin 관련 뉴스는 무엇인가요?">
-<strong>Trabectedin</strong> 관련 뉴스는 현재 <strong>1건</strong>이며, 예측 적응증은 1개입니다.
+<strong>Trabectedin</strong> 관련 뉴스는 현재 <strong>2건</strong>이며, 예측 적응증은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (1건)
+## 관련 뉴스 (2건)
+
+### [여성 유방암·자궁내막암 발생률 25년새 3배 이상 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTFBlaWo5UDRYazZ2TGJ4SzQ4aUtpTU1tNW5UZ3dwNGxRSWVZcUs5ckljd2lobFBxWUNqU1VXQUc5THFsdzBnTGN3ZFFFeUdILUt3OFlxTEkwVlp1WEdCbDBKbzJ3bkxja1dfelE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여성 유방암</span>
+
+<span class="news-basis">연결 근거: “여성 유방암” → 예측 적응증 ‘여성 유방암 (female breast carcinoma)’ (L5)</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBlaWo5UDRYazZ2TGJ4SzQ4aUtpTU1tNW5UZ3dwNGxRSWVZcUs5ckljd2lobFBxWUNqU1VXQUc5THFsdzBnTGN3ZFFFeUdILUt3OFlxTEkwVlp1WEdCbDBKbzJ3bkxja1dfelE?oc=5)
+
+---
 
 ### [남성 전립선암·여성 유방암 1위…20년새 달라진 암 발생 지형](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yY2RxWk9TX0w4T3U4UDlpazBhX1MyRnpzM2hfSW5xRGVrXzlIM001ZHpudS1WZ3B0VjdmbEVLZUR6Z25lUjRsLS1xTVVWZk01WUZpSDFEREJRX3pBYnViQlRGS19GR2M0RXlr?oc=5)
 

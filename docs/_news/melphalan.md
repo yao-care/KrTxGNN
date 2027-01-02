@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Melphalan 관련 건강 뉴스. 예측 적응증 5개."
 permalink: /news/melphalan/
-last_modified_at: 2026-12-17
+last_modified_at: 2027-01-02
 ---
 
 # Melphalan 관련 뉴스
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Melphalan 관련 뉴스는 무엇인가요?">
-<strong>Melphalan</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 예측 적응증은 5개입니다.
+<strong>Melphalan</strong> 관련 뉴스는 현재 <strong>22건</strong>이며, 예측 적응증은 5개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/melphalan/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (23건)
+## 관련 뉴스 (22건)
 
 ### [Tempest, 다발성 골수종 CAR-T 임상서 평가 가능 환자 전원 반응 - Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heno5NDA1ZjIxck1jTTNadnF6MDRNakJyTWo2aW40WFRrWDZwbEl1YlJOZ21tV1AzSWhWWGx5R1ZPQk9tRzdJTHdEMTNyUjlFalA2anMwaEJJQkhrclZTZW81Tl94MnlUNDI0cTQ2bDY?oc=5)
 
@@ -256,16 +256,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">연결 근거: “다발성 골수종” → 기존 적응증</span>
 
 출처: [팜뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE5YWWY5RzJWVXR5V3pFRG5sSWVxNE1tZjJKSlNxSmh3Z3JQSXZ1WmJtdldxVnVGa1VoX2Q1cGl6STNjNFdTUDVLcVNFRkpSeXNVUTRzcFhUaEhVQ3dxOXdONnhWLVZDM3RodzdRdw?oc=5)
-
----
-
-### [희귀 질환 및 암 치료 목록에 새로운 약물이 계속 추가되고 있습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">암</span> <span class="news-indication-tag">다발골수종</span>
-
-<span class="news-basis">연결 근거: “다발골수종” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcE1nMFc3ZkgwU1dHUnNPX2Q5MVZkMTFXS2o2aUFxb1dSTHJzN1BfWG41Ylk5NHV3YUdHNmRMZW5JZnJBdEdwTldQNU1CRzBXbXowYlozNk5yckRKSUNnZGtYVGJPa080dEtkb1k2bDk5bG1WbTVkaHRxUk9DUWtkNzQzWGMyQWR0ejc2ejNyUQ?oc=5)
 
 ---
 

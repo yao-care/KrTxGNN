@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Pancreatin 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/pancreatin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Pancreatin 관련 뉴스
@@ -61,6 +61,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
 
 출처: [한국인포맥스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VWkI4MnNtM1ZpcXRqVE1tc1daQ2huM255UVV3ZmpaUEZRQ2pPZWRXM1V5SFpiM3ZUZmYwNThmTFdIVEpsdGpnMzVmMmttSktxVEFfajlMWTdOcER4cWhmR1BOcjNXdjk2MnJrOA?oc=5)
+
+---
+
+### [안양 나비한의원, 기능성 소화불량 첩약 보험 연 20일분 30% 본인부담 적용](https://news.google.com/rss/articles/CBMic0FVX3lxTE14Nm9xYlpmVlRLV29Pa0lmZEFfUVZLc1duRWthVUVXN2xvNVJnLTVTcHUyMERYZExIajMxVTRwLTBhNHV6Uld6MUl0NGQ4NkxOQURhbHBCQzJtSGlDWGVLaUNRZ01wc3BTMTNlbjZubzdPNDg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">소화불량</span>
+
+<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
+
+출처: [스페셜타임스](https://news.google.com/rss/articles/CBMic0FVX3lxTE14Nm9xYlpmVlRLV29Pa0lmZEFfUVZLc1duRWthVUVXN2xvNVJnLTVTcHUyMERYZExIajMxVTRwLTBhNHV6Uld6MUl0NGQ4NkxOQURhbHBCQzJtSGlDWGVLaUNRZ01wc3BTMTNlbjZubzdPNDg?oc=5)
 
 ---
 
@@ -121,16 +131,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
 
 출처: [하이닥](https://news.google.com/rss/articles/CBMiakFVX3lxTE1taXJIVGY5dFg4NVpzdEtacXBQT0tpMTdZeng2cC0tbDNZZDEyYnZ1VW9maWlQa25ob1BUcEk5Q3RSRExzR0g5eHFOZGQ0clNTZjFkbnVGMkxSM3RGU2ZyMEQyemttejRpVGc?oc=5)
-
----
-
-### [[ 건강칼럼-담적 ] 내시경검사에도 이상이 없다는데 소화불량이 계속되는 이유..](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5keVZDOWlnTkhYbXNMYmpXZDVhanlvVkEyaElfWnIwQ0tHRWJuNlRkWDNORVg2d0dIbG1zUWJ5eng1WW1mMmtFRHBxTHUxZnpWR0ZB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">소화불량</span>
-
-<span class="news-basis">연결 근거: “소화불량” → 기존 적응증</span>
-
-출처: [유스연합](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5keVZDOWlnTkhYbXNMYmpXZDVhanlvVkEyaElfWnIwQ0tHRWJuNlRkWDNORVg2d0dIbG1zUWJ5eng1WW1mMmtFRHBxTHUxZnpWR0ZB?oc=5)
 
 ---
 

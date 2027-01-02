@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Fulvestrant 관련 건강 뉴스. 예측 적응증 10개."
 permalink: /news/fulvestrant/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Fulvestrant 관련 뉴스
@@ -44,6 +44,36 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [새해 여드름 크림 10%부터 발랐다면 이미 늦었다…기준은 '2.5%·하루 1번'이었다](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtekFCd2U2YzJJbGZpaFlzQmRaY2p6a296QWJuUDhNNy1zR0R2bzhrbTZpb3FqY0g4NS1ic1Y5cEo2TFFVMlZ4QlBONHJIaVEwSW5RSDhjal9FQ0Y1YmNvVjEtNkhYN28?oc=5)
+
+2027-01-02 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtekFCd2U2YzJJbGZpaFlzQmRaY2p6a296QWJuUDhNNy1zR0R2bzhrbTZpb3FqY0g4NS1ic1Y5cEo2TFFVMlZ4QlBONHJIaVEwSW5RSDhjal9FQ0Y1YmNvVjEtNkhYN28?oc=5)
+
+---
+
+### [센토 프라임 보타니컬 시카 여드름케어 약산성 바디워시, 티트리 포레스트향, 1.1L, 1개](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ia2JHdXpfc1E0VHhCNHJwand3VmhraDF3bDVNdE51SXFGLXV0eUFibmdzVDBoWnUyLUwweC1MU3g?oc=5)
+
+2027-01-01 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [toss.im](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ia2JHdXpfc1E0VHhCNHJwand3VmhraDF3bDVNdE51SXFGLXV0eUFibmdzVDBoWnUyLUwweC1MU3g?oc=5)
+
+---
+
+### [애드바이오텍, 여드름 완화 차세대 바이오 액티브 플랫폼 개발](https://news.google.com/rss/articles/CBMipgFBVV95cUxQajh2b1l4N1ZNRFo5R2xqMTBGdTUwbnZuWGZGS2VuNWl5RTQ1WGFibGx2MTRaZXZ5OERzUkJSbWJLb0JVcVFaeXBWWHpoeElxS2tNZnE5dVg4OXZXOHdRSHIyazZPSGZlUXJ5aVVjWnRucHdSd25pSkRGTkJYQmlBdTBwX0dad2lPbGItUTM4d3U1cU1ueksyaHJ5VHlUMnBYSWJUSXZB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMipgFBVV95cUxQajh2b1l4N1ZNRFo5R2xqMTBGdTUwbnZuWGZGS2VuNWl5RTQ1WGFibGx2MTRaZXZ5OERzUkJSbWJLb0JVcVFaeXBWWHpoeElxS2tNZnE5dVg4OXZXOHdRSHIyazZPSGZlUXJ5aVVjWnRucHdSd25pSkRGTkJYQmlBdTBwX0dad2lPbGItUTM4d3U1cU1ueksyaHJ5VHlUMnBYSWJUSXZB?oc=5)
+
+---
+
 ### [HIV 감염인 689명 분석, 염증 지표와 임상 결과는 - 팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1qY2RzdTlKSTFsOE85V2xhWDdGT2tTTlpydHhmM0JxZHdVSUJNdHhSSllxOFFFTE4zUnhIakFfUHh6OG5rVGdLTVY2Q2F2ZThDbmRXZ0hBY3ptdE9LRHd0ZEVlTWNNd21HUUdoaGlR?oc=5)
 
 2027-01-01 <span class="news-indication-tag">HIV 감염</span>
@@ -51,6 +81,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
 
 출처: [팸타임스 FAM Times](https://news.google.com/rss/articles/CBMibkFVX3lxTE1qY2RzdTlKSTFsOE85V2xhWDdGT2tTTlpydHhmM0JxZHdVSUJNdHhSSllxOFFFTE4zUnhIakFfUHh6OG5rVGdLTVY2Q2F2ZThDbmRXZ0hBY3ptdE9LRHd0ZEVlTWNNd21HUUdoaGlR?oc=5)
+
+---
+
+### [오프온 등드름 쿨바디워시 퍼퓸샤워 올인원샴푸 등여드름 남자체취 살리실산 올리브영 젤클렌져](https://news.google.com/rss/articles/CBMiR0FVX3lxTE55WHR1MjhiMkpNZEJzWFVxOENQeDlWVWNLLXJWZE1FYU9NUXBjQk03SWtmczE0OGpRS0hGc2J3cnVsbTBrTUtR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">여드름</span>
+
+<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
+
+출처: [판다랭크](https://news.google.com/rss/articles/CBMiR0FVX3lxTE55WHR1MjhiMkpNZEJzWFVxOENQeDlWVWNLLXJWZE1FYU9NUXBjQk03SWtmczE0OGpRS0hGc2J3cnVsbTBrTUtR?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “류마티스관절염” → 예측 적응증 ‘류마티스 관절염 (rheumatoid arthritis)’ (L5)</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM2w3ME8wcV9nOXNISWFsQWJ0NGZ0Rm0tLWdlclgwXzNlZk9Gd0tmS0FZVHVEOVZJV05Jb1luLUpsT2J6VG85VXZzcUhGZHViMTJCQTFzamFDSmhzOXdUdWtqWFlBMkZEcnJRNA?oc=5)
-
----
-
-### [[홍남수 피부]여드름, 나이에 맞는 맞춤치료가 답이다](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eEw3dExIMHFJT1lmak1jNWYtZ0FuOE9pdldiYnF3czE3Tk9lVFN3ZmxqR0hYOGxHdjJVSkNmeEFpNmtMYUtPMlBGb09yejVfWlJPSVM3MkVxNnU1aTJ1R3ZQRXB3S01pdUdBMmlR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [더리포트](https://news.google.com/rss/articles/CBMibkFVX3lxTE13eEw3dExIMHFJT1lmak1jNWYtZ0FuOE9pdldiYnF3czE3Tk9lVFN3ZmxqR0hYOGxHdjJVSkNmeEFpNmtMYUtPMlBGb09yejVfWlJPSVM3MkVxNnU1aTJ1R3ZQRXB3S01pdUdBMmlR?oc=5)
-
----
-
-### [다낭성난소증후군 환자 4년 새 33% 증가…생리불순 반복 땐 진료 필요](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVBoVjRvUjYwZFFBd1FSQzRKbkVpb3loSFBMcEU0WUNYVG5WTkRYR0pRTGhVc08zTjZUUTJnS29vMDlwclVsS25Va2pDZDYwZXNoNU94MGFPcmtMc2M1eDBxeFgweXlvcmloTDVTd3pNVTdXLU1RLVFEc1hheHdPNQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여드름</span>
-
-<span class="news-basis">연결 근거: “여드름” → 예측 적응증 ‘여드름 (acne) (acne (disease))’ (L5)</span>
-
-출처: [이데일리](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVBoVjRvUjYwZFFBd1FSQzRKbkVpb3loSFBMcEU0WUNYVG5WTkRYR0pRTGhVc08zTjZUUTJnS29vMDlwclVsS25Va2pDZDYwZXNoNU94MGFPcmtMc2M1eDBxeFgweXlvcmloTDVTd3pNVTdXLU1RLVFEc1hheHdPNQ?oc=5)
-
----
-
-### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [약업신문](https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJxeDBfZUoxdURNeTJQNW90RHhIT1p5ZUk3VFZNOUZPV0lyenRRdTB5N2tTejNDVUw1cHRSVHl2dXZZYzd3NTQtMXEtZ09BUXpPd2ozX2szaC1VcUNWX2s5cktJUkNPTnV3aU1sdWdLaHRmdWtNS2FwdDdzdXZSZlFSbExUVmh3dnlueFVQX2V2R29Zc0M4TEVtLWg?oc=5)
-
----
-
-### [예방‧치료제 공평한 접근성 장벽..AIDS 종식 위협](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">HIV 감염</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">연결 근거: “HIV 감염” → 예측 적응증 ‘HIV 감염 (HIV infectious disease)’ (L5)</span>
-
-출처: [약업닷컴](https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHF5Z3lzMGNHMzJhNlJETU0tSEdGYTIyRU5JTGJkelVQc3hKUmUxTE91UFI0TW96ZFNZbGM1STFWTnRMNnlnQXR6b21SS0duZ3BETFRLZnl2aXp1RXdfLUpZUFo3U2ctYU1CdWdiVEtmaUNNeG1ORFFtTHFVZ2tDNVVSeG1vaXRnMDhFaktjU3RXZzg?oc=5)
 
 ---
 

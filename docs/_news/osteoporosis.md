@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "골밀도 (osteoporosis) 관련 뉴스"
+title: "골다공증 (osteoporosis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "골밀도 (osteoporosis) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 2개."
+description: "골다공증 (osteoporosis) 관련 건강 뉴스. 뉴스 18건, 관련 의약품 2개."
 permalink: /news/osteoporosis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# 골밀도 (osteoporosis) 관련 뉴스
+# 골다공증 (osteoporosis) 관련 뉴스
 
 [← 뉴스 전체 보기로 돌아가기]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="골밀도 (osteoporosis) 관련 뉴스는 무엇인가요?">
-<strong>골밀도 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 2개입니다.
+<p class="key-answer" data-question="골다공증 (osteoporosis) 관련 뉴스는 무엇인가요?">
+<strong>골다공증 (osteoporosis)</strong> 관련 뉴스는 현재 <strong>18건</strong>이며, 관련 의약품은 2개입니다.
 </p>
 
 <div class="key-takeaway">
-이 페이지는 ‘골밀도’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
+이 페이지는 ‘골다공증’ 관련 최신 건강 뉴스를 모으고, KrTxGNN 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.
 </div>
 
 <div class="related-drugs-card">

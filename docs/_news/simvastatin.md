@@ -39,6 +39,26 @@ last_modified_at: 2027-01-02
 
 ## 관련 뉴스 (50건)
 
+### [“의외로 혈당 확 올린다”… 의사가 꼽은 ‘전분 폭탄’ 음식](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jR0VyZkdCNmYwVGFjVUVVVWdRUEFNaG1HdVU3bWZBUzJ6UjQwUXEzSFd5M0FPaUFOeGRPU1c5WmdYM0x4Q2d4elRCekxkUGdWaVM5aW9uWGdub1l5TmhhRTQyb1dEbUtqZHBBdXhsWmVPaldFaXVEN1RXS2ppUHc?oc=5)
+
+2027-01-02 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [헬스조선](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jR0VyZkdCNmYwVGFjVUVVVWdRUEFNaG1HdVU3bWZBUzJ6UjQwUXEzSFd5M0FPaUFOeGRPU1c5WmdYM0x4Q2d4elRCekxkUGdWaVM5aW9uWGdub1l5TmhhRTQyb1dEbUtqZHBBdXhsWmVPaldFaXVEN1RXS2ppUHc?oc=5)
+
+---
+
+### [고혈압 10,057명 10년 추적, 당뇨 누적 25.1% 대조군 14.3%](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">당뇨</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “당뇨” → 기존 적응증</span>
+
+출처: [이뉴스코리아](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WS3BZeXl4LUp4Q0xJcWI3ckgyT2JEekZLLXU0cnNtSTZta3Q4REJtS0VhZThoWUpYa1hDY0s3UFFPQXh6dU1PaEtOZ2Q1Uzg?oc=5)
+
+---
+
 ### [당뇨발, 작은 상처도 신경 손상·혈류 부족 겹치면 악화](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUHZaWm5YS0tNSnpRR0xYM0c0TTU1dzVIN2dpUWF1dGdkdk10YjBBWUp4NGd1WGxzVkxneHBob3NEdnYtcWhXQXFPMjRtVXQ4U1VfNnlYcXFOUWF0VXliWnRkQXY0eXRCSFoyUVF4NmZkakJIYzg5Rk52YUtidmdiNg?oc=5)
 
 2027-01-01 <span class="news-indication-tag">당뇨병</span>
@@ -159,6 +179,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [여성 고혈압·당뇨병 유병률 중년 이후 급증…노년기 고혈압, 남성 추월](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">당뇨병</span> <span class="news-indication-tag">고혈압</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejBNUzVGa3ByeWpYTzI3TVU5bU1uaFNqMHd4bGQ3bnVtT01ydlZOcWhmYzVuQzd4cm1oN0d1ek5fdFJSSHJWSmtCcDdXWWoyd0xOZ2hLRHRDb3BDNHRVbjdXekJobUR0VFHSAW9BVV95cUxQSUNfQTAtS1RaVnBObm1FemxtUW56aG9wZE9XV0hTUUxLRXpnNDlWalpxdmtLbVVSaHhGMmJUUG5ZMmN0T0dtTXN6UHFMd3pERkFaSldrNkt2TGZrZ2hFSWgxQ2QxbjQ5WF9IcE5DV0E?oc=5)
+
+---
+
 ### [당뇨병약 2가지 ‘이렇게’ 조합했더니, 심장 건강도 지킨다?](https://news.google.com/rss/articles/CBMiakFVX3lxTE1IWUxqRi1hNlpkdzRYOUZEYkhDVGJLSndaVEtDZkE1dEZSOFlURVhmZ2gtb2t2dTZOcFZBM1RVcVY0d2FQS1VqVFdiN2tTalljUzRkSFNaQ0NPQjV2R1E3YWFzdlpvYXNsLXc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">당뇨병</span>
@@ -236,6 +266,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디포뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wTjNuQVpSV3B0LVRkLTlDM2dDTHVDZkxtVkYyNDUtRlVySndkcHBnU2tfZV9fdXdwRnhQTHRKckxXVi1icWFlVHRaTVBvSGpEcENyNEpWSnVwY1BQLU1zQXdjazc?oc=5)
+
+---
+
+### [공복혈당은 정상인데 당화혈색소는 '전단계'?…새해엔 식후 10분 걷기부터](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NczVuSnQ1cEpkNHRRbjJPOE9UUnp5SGh0RmhvbUVBbWhyWDUySDZ3Z05ZbXc3TWk5SE1lMnpVOGNldkRraklpQTFzcC1XSnhIOTlaTE1YQ0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">당뇨병</span>
+
+<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
+
+출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NczVuSnQ1cEpkNHRRbjJPOE9UUnp5SGh0RmhvbUVBbWhyWDUySDZ3Z05ZbXc3TWk5SE1lMnpVOGNldkRraklpQTFzcC1XSnhIOTlaTE1YQ0E?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1oOFIxdlVPdFFLR2ZtX3FfME1RRWZxOUx5NzdyUGVrSnVTZnlqc01DeG8yQW1laTVKOTRPdGZqOGJqZk1DbzZXbl9zWHVfS2IwUlAzdWVmcGd3X29JR1N2aUp1VjFmOG5yclFmNQ?oc=5)
-
----
-
-### [이 `장수 식단`에 두가지 더했더니…당뇨병 위험 31% `뚝` [매일비타민]](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S0hZU3RVQWJvLWVCc2xuX2JYM1NvXzh1elhtVTVHM09tZUdaYUhVcFV2ZHFibnFqdWt3SDhfUUJwUXVyX1pmbWdfZEVIVWQ2S3YydGxQczM0Y1lCWHlVMnBR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S0hZU3RVQWJvLWVCc2xuX2JYM1NvXzh1elhtVTVHM09tZUdaYUhVcFV2ZHFibnFqdWt3SDhfUUJwUXVyX1pmbWdfZEVIVWQ2S3YydGxQczM0Y1lCWHlVMnBR?oc=5)
-
----
-
-### [‘1234공식’ 기억하면 혈당이 점점 안정된다!--건강](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib1NLY01uUFpYUW5IMEM0ZU9mVEpuVGE0X3NUUU1BYmV0cjZKWHFmZlNtZFNSZXFvTzFYUTJTX3hlZFJJS1RWVzFQOEpRT1RjRC1JbVpxNTY1ZmlabHR6aWxDbFJhVkk2MkhXVXhR?oc=5)
-
-2026-12-25 <span class="news-indication-tag">혈당</span>
-
-<span class="news-basis">연결 근거: “혈당” → 기존 적응증</span>
-
-출처: [인민넷](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ib1NLY01uUFpYUW5IMEM0ZU9mVEpuVGE0X3NUUU1BYmV0cjZKWHFmZlNtZFNSZXFvTzFYUTJTX3hlZFJJS1RWVzFQOEpRT1RjRC1JbVpxNTY1ZmlabHR6aWxDbFJhVkk2MkhXVXhR?oc=5)
-
----
-
-### [대학 연구를 통해 당뇨병 치료에 대한 새로운 접근법이 제시되었습니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxORDNmblY3Zko3WW5NSVY4UGRjRW1SdVo4MUpaWi0zNFp1a0R0TlNpbHhtYXg0Qnk5Tmx1Q1p0R3VPcm5qMnNSN3dIQjVGcUlLd2xsczQ4QUQ5aXlKanNYYjcyMUtBZ1k2Y0VyS0xOYVB1WTQwamNkWnhaOG80TU1OXzgzaG9OOHdJbnJySGhJN2g4aVZEVWZHMQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxORDNmblY3Zko3WW5NSVY4UGRjRW1SdVo4MUpaWi0zNFp1a0R0TlNpbHhtYXg0Qnk5Tmx1Q1p0R3VPcm5qMnNSN3dIQjVGcUlLd2xsczQ4QUQ5aXlKanNYYjcyMUtBZ1k2Y0VyS0xOYVB1WTQwamNkWnhaOG80TU1OXzgzaG9OOHdJbnJySGhJN2g4aVZEVWZHMQ?oc=5)
-
----
-
-### [[의사들의 건강습관85] 발바닥이 화끈거리는 이유](https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdnJ4VzB5TC0wR1EwcXFvUW1ySWU3UXp3VEMzTFY4RVRwYVRXa1JTTGRMMVltSWVaQXl5RXFETENnc2JKdExSZnJxREFoRUFTUTRoRklsRDRrektjeVZoVXA0MlZncXgybF9kZl9sMDQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">당뇨병</span>
-
-<span class="news-basis">연결 근거: “당뇨병” → 기존 적응증</span>
-
-출처: [전국뉴스](https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdnJ4VzB5TC0wR1EwcXFvUW1ySWU3UXp3VEMzTFY4RVRwYVRXa1JTTGRMMVltSWVaQXl5RXFETENnc2JKdExSZnJxREFoRUFTUTRoRklsRDRrektjeVZoVXA0MlZncXgybF9kZl9sMDQ?oc=5)
 
 ---
 

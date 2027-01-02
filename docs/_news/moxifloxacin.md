@@ -103,16 +103,6 @@ last_modified_at: 2027-01-02
 
 ---
 
-### [림프종 진단 후 뇌졸중 겹치면 암 사망 위험 2배 이상 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTFBmM25TaThPM2liOGt5dFNRUGJQOWVKaHYyV0paY0h3MnpYNm1RWlVwb1BhMlNQOGdoQnczVnRWYTd3UTMwZWtMYXoyMHIyR2ZnZ29FekpCU3RhejQzQkhBaWFWMHRGU3d3clE?oc=5)
-
-2026-12-31 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
-
-<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
-
-출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBmM25TaThPM2liOGt5dFNRUGJQOWVKaHYyV0paY0h3MnpYNm1RWlVwb1BhMlNQOGdoQnczVnRWYTd3UTMwZWtMYXoyMHIyR2ZnZ29FekpCU3RhejQzQkhBaWFWMHRGU3d3clE?oc=5)
-
----
-
 ### [림프종 진단 후 6개월 내 ‘이 합병증’ 주의··· 사망 위험 2배 이상 높았다](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGTG0wbDQzczRQZXctTVdfWG5HdW44bjRwWHpIRmVSSjhlMklWTERfcUxUTWtaZkwzOER6eDRSdGdOX3c3SkpabjNfZnkzVUtBZm9sVHJUXzEzZ9IBX0FVX3lxTFB6NE1lSDMtMUFBeDE5M2k5eTFVQmh3UkpKNEhSMWp3dHo3NXlvaVI2bVI5QWdUdWpGRFJ6cnMyVVpnMWR1LWR1dU9TeVg5eU1HWEdpSFNvUl9PX1hXV3dv?oc=5)
 
 2026-12-31 <span class="news-indication-tag">혈액암</span>
@@ -143,16 +133,6 @@ last_modified_at: 2027-01-02
 
 ---
 
-### [림프종 진단 후 뇌졸중 겪으면 암 사망 위험 2배 이상 높아](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43YXNYb0RzaWotNXE0bS1vZ2F3VlM3UDhnX1U5NnYyNmJRZDF2anFJbW56YUtMWXczdEhNWDBpVXI0Sy1sWndGMVljTVNCQUVXZ3dteC1JTzFIeFZVeElXc3pNT3Q?oc=5)
-
-2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
-
-<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
-
-출처: [서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43YXNYb0RzaWotNXE0bS1vZ2F3VlM3UDhnX1U5NnYyNmJRZDF2anFJbW56YUtMWXczdEhNWDBpVXI0Sy1sWndGMVljTVNCQUVXZ3dteC1JTzFIeFZVeElXc3pNT3Q?oc=5)
-
----
-
 ### ["혈액암에 뇌졸중까지 겹치면"…사망 위험 2배](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VTW1SRzhPdy1Ob2ZwbjJxcXk4aUZWNHIybTdkRTNSaXBhdy1feVZHa3BzX3E3SXpOWTkyUXhyQjlCVVRMUHpVNkZscnVwdUFjcEhBNVctVUkxNEdJWVl1VtIBeEFVX3lxTE1vVmpBclZMMGlBc0VhLVJMVkZGcE5GVjhSZlkyY2VHa1NGZWZqUEFqSS1ya3hTZ000dXFDUHU2ZFFBc1h6cE1kS3liVVdPVG9LQ3dQM1ZPVkVPb3ZRcDFzby1mMi1TaUlSY3JMVXZ4azB4WkN5TVVHaw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">혈액암</span>
@@ -180,6 +160,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
 
 출처: [재활뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE5idXBwdmZzVG03RWlnUVFMX21kY25OcGNCakQ0eUlYZnQ5cmQ0MTg1VVB1dUVCRW1RaEcxQVlOWGd2Zy1XM3QzSy1iOFhta3BLWlFZWVJ4dzJjMC1vNDJ1SDdEckNEZEo1QjB3?oc=5)
+
+---
+
+### [림프종 진단 후 뇌졸중 발생하면 암 사망 위험 2배…첫 6개월 집중 관리해야 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE94Znl5YkFhSFFfVjVCdER4LXpaY0JqWV8wbDdPRmpUWXpYMzlaSWhyaWRjS3Rhc1N6UUFjQ2M5akZwMzRINHZUWnNXaTNldGtUaF9faFU0RQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE94Znl5YkFhSFFfVjVCdER4LXpaY0JqWV8wbDdPRmpUWXpYMzlaSWhyaWRjS3Rhc1N6UUFjQ2M5akZwMzRINHZUWnNXaTNldGtUaF9faFU0RQ?oc=5)
 
 ---
 
@@ -219,7 +209,7 @@ last_modified_at: 2027-01-02
 
 <span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
 
-출처: [아시아투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BTEVFRDhKdFVaRFhwZHVQNnJmUTZnYmt6Vml3WjMtUk9JOWJyZUFkZ1h0NUpIdGVMN05IYXZOZDhxUG53WF80VUhLUW8tRi1ZVEZ4RmFGQ2pWbUs0aEtpQWxiektBOXIycmdKRjJR?oc=5) · [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeThVcXV2d21kbHZlb3NBd181YjVIX3JvTi1ETE5WS1F3eGFvczdnVzVyZmVkOEdmVXRDcHZqQ1pzSDlQY3NsQ2lKSW5oWVpTamlXbXBKTWpsMVZHVzJWZtIBeEFVX3lxTE4wZm90c3A5c3NRRFZaRVRid0hxR2RMS0FiZW5YY2p3aDFsTDFqWUlFQng5TmZmb2g0Tm1DS3J6YnVZekJqZlU0bjUzY3JtOE9SN1FEV0YycW9ERUJoQVFUUTdsanNqNFUwMHRzcVlRMUs2RXpBQU8xaw?oc=5)
+출처: [아시아투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BTEVFRDhKdFVaRFhwZHVQNnJmUTZnYmt6Vml3WjMtUk9JOWJyZUFkZ1h0NUpIdGVMN05IYXZOZDhxUG53WF80VUhLUW8tRi1ZVEZ4RmFGQ2pWbUs0aEtpQWxiektBOXIycmdKRjJR?oc=5) · [뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeThVcXV2d21kbHZlb3NBd181YjVIX3JvTi1ETE5WS1F3eGFvczdnVzVyZmVkOEdmVXRDcHZqQ1pzSDlQY3NsQ2lKSW5oWVpTamlXbXBKTWpsMVZHVzJWZtIBeEFVX3lxTE4wZm90c3A5c3NRRFZaRVRid0hxR2RMS0FiZW5YY2p3aDFsTDFqWUlFQng5TmZmb2g0Tm1DS3J6YnVZekJqZlU0bjUzY3JtOE9SN1FEV0YycW9ERUJoQVFUUTdsanNqNFUwMHRzcVlRMUs2RXpBQU8xaw?oc=5) · [전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xQ2hDUnFuS3M1ZDd0T2g4RE9SRnFjeGkwcjh3YkQwRGkza0pkcUZ2blA5a2g5c1dTdnBIS2laN3hHaVVYOFlTb2hCbEJmdw?oc=5)
 
 ---
 
@@ -230,6 +220,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
 
 출처: [PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE15UkNwQWp2OUEyVlZzaUVRbGE5R0pvZTlJTFJjcEExbTZsT2tVbkRQcnZzTVRiMmVZN19jT1pVOVhaTlF6TklENzZoU2JfWUxzX1hhZVdLaTFYUE00SlBJWFhGaWN5UQ?oc=5)
+
+---
+
+### [셀트리온 ‘트룩시마’ 日 품목허가 획득…고형암 이어 혈액암까지 포트폴리오 확장](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wZ1BTYjZoTDQ4TTh3S0o5LVNlZ3NVd3lVdlVvNVBrQXg3THR0bWlQNjEzQU9za1hJWGJ1Rk1JYTNOTERtcVB4LWdYdXRoQ3pteVlNeXNB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">암</span> <span class="news-indication-tag">혈액암</span>
+
+<span class="news-basis">연결 근거: “혈액암” → 예측 적응증 ‘hematopoietic and lymphoid system neoplasm’ (L5)</span>
+
+출처: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wZ1BTYjZoTDQ4TTh3S0o5LVNlZ3NVd3lVdlVvNVBrQXg3THR0bWlQNjEzQU9za1hJWGJ1Rk1JYTNOTERtcVB4LWdYdXRoQ3pteVlNeXNB?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Famciclovir 관련 뉴스는 무엇인가요?">
-<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>29건</strong>이며, 예측 적응증은 9개입니다.
+<strong>Famciclovir</strong> 관련 뉴스는 현재 <strong>28건</strong>이며, 예측 적응증은 9개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (29건)
+## 관련 뉴스 (28건)
 
 ### [수두 면역 공백, 영유아 넘어 학령기까지…예방접종 전략 재점검해야](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFRSR0ZSUTdvZzFHQy1mdlZ2TDdTZ2NraUFMQzZQSWd6WjhlTWhjcUd4ZDBtWExoeGhSRFlGSG8td24tMGQtNmRuZG1oaE9seGlYMlNTV2g0aW85MGI3dVZwRVZYeWdBWGpVZXdkb2k0c0hYYnczOTdhWGNLRi12UUtQUQ?oc=5)
 
@@ -320,16 +320,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
 
 출처: [懂球帝](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02ZWJkajI1b003X2dXaXlxYVJaUWJoaVQ1OGlldmVkY3UyWEZGb0pHLVdlZWVtMmNEV095TXNERWhMaTlNVGREa0pfRy1CZWRfeDIxdVEyMWRkTWpMV3JB?oc=5)
-
----
-
-### [성인 수두: 심각한 합병증의 위험을 과소평가하지 마십시오.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXVrbktoSllTX25XNHBRSXVXMkk4VlZKT1FJejJYbHNkQndiQWVQRExlaTE3UHc1QjhCeFh0NlBXRGNhZE1IUU0tOWpZZVpualA5ay14YWZIZ3FOaXVsaWlpVG1vekhVeWtxRkNKN3diMVVMQW11N0VYRTVSYkxwRlJaMmZQOFctdGg0RzJQQXdKOGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">수두</span>
-
-<span class="news-basis">연결 근거: “수두” → 예측 적응증 ‘수두 (chickenpox)’ (L5)</span>
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXVrbktoSllTX25XNHBRSXVXMkk4VlZKT1FJejJYbHNkQndiQWVQRExlaTE3UHc1QjhCeFh0NlBXRGNhZE1IUU0tOWpZZVpualA5ay14YWZIZ3FOaXVsaWlpVG1vekhVeWtxRkNKN3diMVVMQW11N0VYRTVSYkxwRlJaMmZQOFctdGg0RzJQQXdKOGc?oc=5)
 
 ---
 

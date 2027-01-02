@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Denosumab 관련 건강 뉴스. 예측 적응증 2개."
 permalink: /news/denosumab/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Denosumab 관련 뉴스
@@ -38,9 +38,9 @@ last_modified_at: 2027-01-01
 
 ### ["증상 없어 더 무섭다"… 50대 이상 2명 중 1명 앓는 `골감소증` 경고등 [헬스&라이프]](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PSGNPeWdrNk1INnViWDhHS05LSWptRS1tLWU0NUg5NDhZZ3FXOVNFYUJxc05jcE1PVmFyaEZnY2o3V1BFeExPR3dTbEdCV2RTS1pFRXFUQjBERlVZV1M5eUNn?oc=5)
 
-2027-01-01 <span class="news-indication-tag">골밀도</span>
+2027-01-01 <span class="news-indication-tag">골다공증</span>
 
-<span class="news-basis">연결 근거: “골밀도” → 기존 적응증</span>
+<span class="news-basis">연결 근거: “골다공증” → 기존 적응증</span>
 
 출처: [디지털데일리](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PSGNPeWdrNk1INnViWDhHS05LSWptRS1tLWU0NUg5NDhZZ3FXOVNFYUJxc05jcE1PVmFyaEZnY2o3V1BFeExPR3dTbEdCV2RTS1pFRXFUQjBERlVZV1M5eUNn?oc=5)
 

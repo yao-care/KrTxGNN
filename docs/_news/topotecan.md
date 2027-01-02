@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Topotecan 관련 뉴스는 무엇인가요?">
-<strong>Topotecan</strong> 관련 뉴스는 현재 <strong>35건</strong>이며, 예측 적응증은 2개입니다.
+<strong>Topotecan</strong> 관련 뉴스는 현재 <strong>37건</strong>이며, 예측 적응증은 2개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">전체 의약품 보고서 보기 →</a></p>
 </div>
 
-## 관련 뉴스 (35건)
+## 관련 뉴스 (37건)
+
+### [암 환자 6명 중 1명 유전성 변이 확인…관리·가족 검사는 ‘제자리’](https://news.google.com/rss/articles/CBMickFVX3lxTE5mNTVwYnVIV2ktb2VSSTNWcmItZlkxbm4wWF9TWUNSY09FM3YwNnNBanBrQ2cwNnZjbG81YnFNLWxGcEdtQXM2eFpzd1RvdjM0T3hmSVNBMHhnTlZHSFFEWUUwRFZ5VmliUGk4dmpXZF8wQdIBdkFVX3lxTE9PV0V4emxzZXZGM0NBSHU3VjYzWDZLVWZOMlc1c05nU1g5aEw2bk9pZl9IVkV5M0l5YWNKbFF4ZnJmQlBWMldDSjk0RlN4S0U1X2lvQU14VGZROEkzY1h1M1c1bHdUcTc2My0teHNnZlRfV2VtQ0E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">암</span> <span class="news-indication-tag">난소암</span>
+
+<span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
+
+출처: [코리아헬스로그](https://news.google.com/rss/articles/CBMickFVX3lxTE5mNTVwYnVIV2ktb2VSSTNWcmItZlkxbm4wWF9TWUNSY09FM3YwNnNBanBrQ2cwNnZjbG81YnFNLWxGcEdtQXM2eFpzd1RvdjM0T3hmSVNBMHhnTlZHSFFEWUUwRFZ5VmliUGk4dmpXZF8wQdIBdkFVX3lxTE9PV0V4emxzZXZGM0NBSHU3VjYzWDZLVWZOMlc1c05nU1g5aEw2bk9pZl9IVkV5M0l5YWNKbFF4ZnJmQlBWMldDSjk0RlN4S0U1X2lvQU14VGZROEkzY1h1M1c1bHdUcTc2My0teHNnZlRfV2VtQ0E?oc=5)
+
+---
 
 ### [암 환자 6명 중 1명에게서 유전성 암 관련 유전자 변이 확인](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmxCT1FxTklfRjBzaDRtZktNU0xuek9MckZVWnFEVm81OEdUMGZfb2kySVlNbm1hbFNRN2Y0Z1djQ0VCVTNRYUt6RldERGJoYXV4b2MyaHlPM281cnJTNVI5Zkg3SUtWTE9yaXg0c2szMV9wWXhGeFRubFMtQW1JajdXdS11RUhJTFg1eWVfS044OTJKX0pWeVFXZGVfSWt5YWhLVndlU2VRQQ?oc=5)
 
@@ -83,6 +93,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">연결 근거: “난소암” → 기존 적응증</span>
 
 출처: [Chosunbiz](https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVCejBoaDNMbjJtUy1qUE1qbkRoZVZUdzN3RjQ1SjJRLTVFYmdxYWdIZkNrcDBDS19DaGZzZlJaVTlLMnRIMWM2QVZETGJqVGZpaXVtcmY2eUFkQmh6V25JZV9OTzI2bzh4RVF5V0Nvc2VDNjZpMlZTbmlLdGo1NjByUXlUbTdTOUpnStIBoAFBVV95cUxOdXg2NkZ3d0NJTHhRenkzNjJSOEZveURacnZDOEt2dzBWT3kzLUo0T3FfaWk3al9TV3J0WDlxT2RseTROWjlncGk5MGRic2hfSDJnWTFhMlMxVWk3djNvWFNVWG42TXhHcGlhRjFzOFhfcVNZWGROX0xqWWtCYlZ0OEI0cjdJaThjVUhBdGNJTklxQnloOU92aHhQR2UyQXM4?oc=5)
+
+---
+
+### [여성 유방암·자궁내막암 발생률 25년새 3배 이상 증가](https://news.google.com/rss/articles/CBMiakFVX3lxTFBlaWo5UDRYazZ2TGJ4SzQ4aUtpTU1tNW5UZ3dwNGxRSWVZcUs5ckljd2lobFBxWUNqU1VXQUc5THFsdzBnTGN3ZFFFeUdILUt3OFlxTEkwVlp1WEdCbDBKbzJ3bkxja1dfelE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">암</span> <span class="news-indication-tag">여성 유방암</span>
+
+<span class="news-basis">연결 근거: “여성 유방암” → 예측 적응증 ‘여성 유방암 (female breast carcinoma)’ (L5)</span>
+
+출처: [의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBlaWo5UDRYazZ2TGJ4SzQ4aUtpTU1tNW5UZ3dwNGxRSWVZcUs5ckljd2lobFBxWUNqU1VXQUc5THFsdzBnTGN3ZFFFeUdILUt3OFlxTEkwVlp1WEdCbDBKbzJ3bkxja1dfelE?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "수두 (chickenpox) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 24건, 관련 의약품 1개."
+description: "수두 (chickenpox) 관련 건강 뉴스. 뉴스 23건, 관련 의약품 1개."
 permalink: /news/chickenpox/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="수두 (chickenpox) 관련 뉴스는 무엇인가요?">
-<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>24건</strong>이며, 관련 의약품은 1개입니다.
+<strong>수두 (chickenpox)</strong> 관련 뉴스는 현재 <strong>23건</strong>이며, 관련 의약품은 1개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2027-01-02
 </ul>
 </div>
 
-## 관련 뉴스 (24건)
+## 관련 뉴스 (23건)
 
 ### [수두 면역 공백, 영유아 넘어 학령기까지…예방접종 전략 재점검해야](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFRSR0ZSUTdvZzFHQy1mdlZ2TDdTZ2NraUFMQzZQSWd6WjhlTWhjcUd4ZDBtWExoeGhSRFlGSG8td24tMGQtNmRuZG1oaE9seGlYMlNTV2g0aW85MGI3dVZwRVZYeWdBWGpVZXdkb2k0c0hYYnczOTdhWGNLRi12UUtQUQ?oc=5)
 
@@ -213,14 +213,6 @@ last_modified_at: 2027-01-02
 2026-12-04
 
 출처: [懂球帝](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02ZWJkajI1b003X2dXaXlxYVJaUWJoaVQ1OGlldmVkY3UyWEZGb0pHLVdlZWVtMmNEV095TXNERWhMaTlNVGREa0pfRy1CZWRfeDIxdVEyMWRkTWpMV3JB?oc=5)
-
----
-
-### [성인 수두: 심각한 합병증의 위험을 과소평가하지 마십시오.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXVrbktoSllTX25XNHBRSXVXMkk4VlZKT1FJejJYbHNkQndiQWVQRExlaTE3UHc1QjhCeFh0NlBXRGNhZE1IUU0tOWpZZVpualA5ay14YWZIZ3FOaXVsaWlpVG1vekhVeWtxRkNKN3diMVVMQW11N0VYRTVSYkxwRlJaMmZQOFctdGg0RzJQQXdKOGc?oc=5)
-
-2026-12-03
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXVrbktoSllTX25XNHBRSXVXMkk4VlZKT1FJejJYbHNkQndiQWVQRExlaTE3UHc1QjhCeFh0NlBXRGNhZE1IUU0tOWpZZVpualA5ay14YWZIZ3FOaXVsaWlpVG1vekhVeWtxRkNKN3diMVVMQW11N0VYRTVSYkxwRlJaMmZQOFctdGg0RzJQQXdKOGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 건강 뉴스
 nav_exclude: true
 description: "Desvenlafaxine 관련 건강 뉴스. 예측 적응증 8개."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Desvenlafaxine 관련 뉴스
@@ -42,6 +42,86 @@ last_modified_at: 2027-01-01
 
 ## 관련 뉴스 (50건)
 
+### [로버트 다우니 주니어는 7년간의 우울증을 극복했습니다.](https://news.google.com/rss/articles/CBMidEFVX3lxTFB4TzA1ZHNDdTV2N3RBdVdIOTc4YjQycE43bjBrNVJVX0UtR0ZwX2tBUndJanhUNXBQakV2b1VUU3h3T3BiUmhQb1J2Z0pXZUlSWGEwN0w3TDQtNHpvZzdJbUJlZWhaMkphQVdKRmo0cFFRTEE0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFB4TzA1ZHNDdTV2N3RBdVdIOTc4YjQycE43bjBrNVJVX0UtR0ZwX2tBUndJanhUNXBQakV2b1VUU3h3T3BiUmhQb1J2Z0pXZUlSWGEwN0w3TDQtNHpvZzdJbUJlZWhaMkphQVdKRmo0cFFRTEE0?oc=5)
+
+---
+
+### [“혹시 나도 성인 ADHD? 50%는 번아웃-우울증”[베스트 닥터의 베스트 건강법]](https://news.google.com/rss/articles/CBMib0FVX3lxTE1oZzJTWVVZTWppREEzQkN0Z256Q2VYZ2s2TzBGMVc4Z3IyWTNlc1UzQjdSN1FGbEMxWkpkYktDZ29kTGsydW1FNlFJQmJTSGNBbGhzR1k0ZlE2NTF0U0dFVjhfZ1pmdlhWdEgtN042TdIBZkFVX3lxTE1NLXhiU1l2Yk0yeHl1X3V6b29td18zcFFnTmI3T1hXcmVqQXZxeTEyU2hwUDJ2Y0llODV1NldEM1VFVGlGdGZua1FSVkVXcklwYVctUWpyZ1F4eTY1M1NGMHdEVDFBUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1oZzJTWVVZTWppREEzQkN0Z256Q2VYZ2s2TzBGMVc4Z3IyWTNlc1UzQjdSN1FGbEMxWkpkYktDZ29kTGsydW1FNlFJQmJTSGNBbGhzR1k0ZlE2NTF0U0dFVjhfZ1pmdlhWdEgtN042TdIBZkFVX3lxTE1NLXhiU1l2Yk0yeHl1X3V6b29td18zcFFnTmI3T1hXcmVqQXZxeTEyU2hwUDJ2Y0llODV1NldEM1VFVGlGdGZua1FSVkVXcklwYVctUWpyZ1F4eTY1M1NGMHdEVDFBUQ?oc=5)
+
+---
+
+### [부광약품, 주요우울장애 치료제 3상 임상시험 첫 환자 등록](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ2QwbXIyMjFpOVRQRmtMeXk2c3RsNng0SFVaMDNtdFp4NzRsMVpIS2RhR2NRNzFsZGV2NmhDdUN4akFyb254ZTh6eTc5UmVYRUctRjMzZ3pvU3hmTDYtN1pQWXBfVDk5QVJ3V1Nrb1lGTEhQZUFwT3pvMVk0djNwb2VodjdLbXYwcVBSZS1QV2lJcWsxSHk1LVBING42aDBlajkyTnllTmtHRk1pRnNNb1YwYS01NmthUlJ0cjlPM0N0VzJWeEstSEJ3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">우울장애</span>
+
+<span class="news-basis">연결 근거: “우울장애” → 기존 적응증</span>
+
+출처: [약업닷컴](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ2QwbXIyMjFpOVRQRmtMeXk2c3RsNng0SFVaMDNtdFp4NzRsMVpIS2RhR2NRNzFsZGV2NmhDdUN4akFyb254ZTh6eTc5UmVYRUctRjMzZ3pvU3hmTDYtN1pQWXBfVDk5QVJ3V1Nrb1lGTEhQZUFwT3pvMVk0djNwb2VodjdLbXYwcVBSZS1QV2lJcWsxSHk1LVBING42aDBlajkyTnllTmtHRk1pRnNNb1YwYS01NmthUlJ0cjlPM0N0VzJWeEstSEJ3?oc=5)
+
+---
+
+### [난치성 우울증에 AI 발굴 한약·초음파 약침 접목으로 새 치료법 탐색 > 뉴스](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZTJ6Ui1kanJCZzZoWDhtS1U2d2IyeDJ1eE9HMmxSRlc2RFFsMGFnVmdMVFJQaEZsZ3Y4WGZUS25JMG5yVmhFWmdLU3RaaXBsMmdGXzQ1aWtRMjNRcE1sVTVPZE1vdm16bzRoOGlQNkJRVUNOM0RfeUtzeHMtR0ZfTjlERUdlcXVtZ29tSXJQY3c4TjJoOTh0MGljclUtYVdiYnVPNHh2Q0pKbmJpRl9PSDR6bFZFTHZLMFk3ZmM1eG1Ua0piR2laRWhFa1VKV1Q0OEh6c3A3bE4zYTdnT0FzVkRZcGU3dw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [한의신문](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZTJ6Ui1kanJCZzZoWDhtS1U2d2IyeDJ1eE9HMmxSRlc2RFFsMGFnVmdMVFJQaEZsZ3Y4WGZUS25JMG5yVmhFWmdLU3RaaXBsMmdGXzQ1aWtRMjNRcE1sVTVPZE1vdm16bzRoOGlQNkJRVUNOM0RfeUtzeHMtR0ZfTjlERUdlcXVtZ29tSXJQY3c4TjJoOTh0MGljclUtYVdiYnVPNHh2Q0pKbmJpRl9PSDR6bFZFTHZLMFk3ZmM1eG1Ua0piR2laRWhFa1VKV1Q0OEh6c3A3bE4zYTdnT0FzVkRZcGU3dw?oc=5)
+
+---
+
+### [육아 우울증에서 남편의 역할이 중요한 이유.jpg - 네이트 판](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JTFZCVjF2cktGWE1OVUNmNG1qenlFRGFobW5nLV9tOWtDWW81d0ppTHktUGJZRDVDRHZCeW9mTG5sSkdpVXlWaWpjS1Q?oc=5)
+
+2026-12-31 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [네이트 판](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JTFZCVjF2cktGWE1OVUNmNG1qenlFRGFobW5nLV9tOWtDWW81d0ppTHktUGJZRDVDRHZCeW9mTG5sSkdpVXlWaWpjS1Q?oc=5)
+
+---
+
+### ["우울증이 올 수도 있다"...관상가가 나영석 PD 눈동자 짚어 낸 충격 이유](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yaUhKajhBM2lFOWhpSnd5TEo2amFOVjZra2tDR1FrdjFiNVlnelNkVFo1U2hxMUFNQkxsQUVhdVZEbElrU19WNWIyMWVJWUNwYTJ5aDVHZHJkQ3ZYTFZ3N1l2RkxQMUo4ZjJGQ9IBcEFVX3lxTE5vUEFlMk9qSnN0T1pLMjZMaWZpVjNwckZiRGRNdW1ScmFUampnbmNHMUVBWU02V2tNWUd5VXdFMUtleXBTem9sS2lyeDFRMnpQR3F1Y2xYVUdXaUIwdGxzV3lJd295WG9RamRfamEwZHI?oc=5)
+
+2026-12-31 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [살구뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yaUhKajhBM2lFOWhpSnd5TEo2amFOVjZra2tDR1FrdjFiNVlnelNkVFo1U2hxMUFNQkxsQUVhdVZEbElrU19WNWIyMWVJWUNwYTJ5aDVHZHJkQ3ZYTFZ3N1l2RkxQMUo4ZjJGQ9IBcEFVX3lxTE5vUEFlMk9qSnN0T1pLMjZMaWZpVjNwckZiRGRNdW1ScmFUampnbmNHMUVBWU02V2tNWUd5VXdFMUtleXBTem9sS2lyeDFRMnpQR3F1Y2xYVUdXaUIwdGxzV3lJd295WG9RamRfamEwZHI?oc=5)
+
+---
+
+### ["우울증·번아웃 심각하게 고민" 나영석 PD, 방송 중 병원행 고백](https://news.google.com/rss/articles/CBMia0FVX3lxTFBRWm1sMkxQSDZSbUlySUZkeE5ZLVNZbUxlUkpzeEdmM0o5dm01TERjX1dITm5Ecl80ZjR0M2Z2RXpCYjh0N0RYdnM1WUJxNWZNNG1fS21SWHlvaUF5RmpZSjJmRVM5N2hVM0dZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [1분뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTFBRWm1sMkxQSDZSbUlySUZkeE5ZLVNZbUxlUkpzeEdmM0o5dm01TERjX1dITm5Ecl80ZjR0M2Z2RXpCYjh0N0RYdnM1WUJxNWZNNG1fS21SWHlvaUF5RmpZSjJmRVM5N2hVM0dZ?oc=5)
+
+---
+
+### [우울증 약 2년 먹고 오늘 끊어도 된다는 말 들음 - 네이트 판](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYRkRKQ3J1enFyZkk0SXBnb21aNW8wb3RwMGZzNXpXR3E0S1NjRTJBQWJ3STh2czJ1UGs3UnVFSm15QnljRDhNRGowLXA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">우울증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [네이트 판](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYRkRKQ3J1enFyZkk0SXBnb21aNW8wb3RwMGZzNXpXR3E0S1NjRTJBQWJ3STh2czJ1UGs3UnVFSm15QnljRDhNRGowLXA?oc=5)
+
+---
+
 ### [10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증·비타민 부족 의심](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
 
 2026-12-30 <span class="news-indication-tag">우울증</span>
@@ -49,6 +129,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [메디컬투데이](https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcHFiT01pOEJlREh1M2Vaall0T0drY0lkVUxCOXV4UTAtejNoNkY2QzU3Q2NTSm40ZUttRmo1Ym40ZzdDbTZCTXVTS3pwdW5DRWtwdlM0MkV1UlVEMFg5ckZKbmRIbHFTdDNWWg?oc=5)
+
+---
+
+### [조기정신증 첫 국가검진서 청년 16만명 ‘전문의 진단 필요’···우울증 의심 비율도 전 연령대서 최고](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">우울증</span> <span class="news-indication-tag">정신증</span>
+
+<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
+
+출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sR09nN28zbWgwRGdTakJLcjBkMENqOTBrQ2RBZmRfR0YwdFowVEM3bTZxN2J1NFR3bzVNNmMtUTNoQnhqQ18yWHNjYlFmZmVqU1hUeGFvbHdod9IBX0FVX3lxTE9BQzdZNWg0Q0daUnJSb29fSXhENmFmd3d4LWNpSWxCRUY2SWFTVnJqbVBMem1Lb01XR1dTM1BvRjVXcEk1cjM5ZDZZeUFnTE83LTl6WFJpeV9Vbk9Db3RF?oc=5)
 
 ---
 
@@ -449,96 +539,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
 
 출처: [울산매일 - 울산최초, 최고의 조간신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5RS1B3dEtYal9LMHBUbjJlTFhjQlpjc0d4WjNTRG5IX1NGV3lNRjR0SWczaUN2QmZCTWZ1S2o5bDViZVYxWEJTb0VmaWRYbXJDb2pVZzVvbThaOVNpQ2J4OEVKQVFYSU43WVHSAW5BVV95cUxQWnpYdC1lU0VLYm9CbDJLejNaNm5udFNEcWlzVkxWbi12VVBRN3dSQ1NBTGpYYnNySmRRNy01NVl1NnBUN3Q2R3hma3YxNm4wYmJ6cjEtMm5fMHZWYnhTQ3laWHhRXzdNMUZ4S0tlQQ?oc=5)
-
----
-
-### ["퇴근 뒤 TV 보는 시간 일부를 '이렇게' 써보세요" 중년의 우울증 위험이 더 낮았습니다](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFanRFam5fbE10TUFFMk5XWmJFR2JRVnRBSTZDQ0VmYk1tTllIVUdWZkRJdmE4QzJkVDFOdVpJM29jY2wwZHhvWW9BM3FBQmJQQ3liSHhLT3RZSzlkQlZWQ2JvMURCY25y0gFsQVVfeXFMTmk1ZTlGVFBZZGZzbjNaNjBaNlp4NDZiOUN1Nl9ZYnRzdWpGVkJtRDVOTW1lNjNsUERtQ3Y2YmEzUElQRUcyVS1YbnNIMWZlVVk0d0gwVG1WOUV2bEIzUmlYbElmMnZYOHhaX3Ri?oc=5)
-
-2026-12-20 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [뉴스클립](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFanRFam5fbE10TUFFMk5XWmJFR2JRVnRBSTZDQ0VmYk1tTllIVUdWZkRJdmE4QzJkVDFOdVpJM29jY2wwZHhvWW9BM3FBQmJQQ3liSHhLT3RZSzlkQlZWQ2JvMURCY25y0gFsQVVfeXFMTmk1ZTlGVFBZZGZzbjNaNjBaNlp4NDZiOUN1Nl9ZYnRzdWpGVkJtRDVOTW1lNjNsUERtQ3Y2YmEzUElQRUcyVS1YbnNIMWZlVVk0d0gwVG1WOUV2bEIzUmlYbElmMnZYOHhaX3Ri?oc=5)
-
----
-
-### [‘투투’ 출신 김지훈 사망…"우울증 인한 자살 추정"](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [JTBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TendzRm1wNDNBakJfWGtDV2Zna0xoWkFneEIwMHNQNG9ISG8zVG94Ui1vX1hmZFJ2X0h6Zk9UTzNTYnY0ejl4dHRhTTZjZl9vU1VYcw?oc=5)
-
----
-
-### [“2027년 모든 일이 잘 풀리길”…우울증 이겨낸 7호선 기관사의 따뜻한 응원](https://news.google.com/rss/articles/CBMidkFVX3lxTE02VlJKVUhURm96VDFBeXcyeldoeklkYXJfN25IbWh0QnR1eXBFSk9vNkJjQXFKTjdMQU5Xc0JUUDFIM1g4cGJfdE53d1NqNEQxYkdSY2dXZmZkNlFZMy0xR0R0OG1hX0lpYlRxZHdybUNwX1A1M1HSAWZBVV95cUxPbV9MSGlpWHpvRjcwN2s0R201ZE1yUTZ0RUEzNFNkTFNLdXlVZGxCYXR6TDdmZFFYaThRY29haURCT2x2ckpwcWsteTF4dS01SnB2WUhCMU9fcEVkUmdsbjNWY3Fscmc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE02VlJKVUhURm96VDFBeXcyeldoeklkYXJfN25IbWh0QnR1eXBFSk9vNkJjQXFKTjdMQU5Xc0JUUDFIM1g4cGJfdE53d1NqNEQxYkdSY2dXZmZkNlFZMy0xR0R0OG1hX0lpYlRxZHdybUNwX1A1M1HSAWZBVV95cUxPbV9MSGlpWHpvRjcwN2s0R201ZE1yUTZ0RUEzNFNkTFNLdXlVZGxCYXR6TDdmZFFYaThRY29haURCT2x2ckpwcWsteTF4dS01SnB2WUhCMU9fcEVkUmdsbjNWY3Fscmc?oc=5)
-
----
-
-### [김경아, 권재관 ’10개월 무직’에 생활고→산후우울증까지…”너무 외로웠다” 고백](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sdHl6ZHAtNVJObUV0LXdRTHFKS3BicnRTZHVrRG8wUmRQejdxRFUzSEI2UUJiZW5vUUQ5VlVXLWlhY1hHMEpDRk93NE1rdmZZelR3VzU5azVqZWtBNlJTcXV1MNIBaEFVX3lxTE55NTAxY0pOUnNBb25qbGwtT0twN3FFd0NDZ2Uza2pDM0JISEkwNVRvX1RRamhRcExFOTNaeVdwQllGZ0Vxak16VjlXSHdSZUFPa0pjM0wtTGIzbHlOMWxWVkhfVEE4Z2NT?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [TV리포트](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sdHl6ZHAtNVJObUV0LXdRTHFKS3BicnRTZHVrRG8wUmRQejdxRFUzSEI2UUJiZW5vUUQ5VlVXLWlhY1hHMEpDRk93NE1rdmZZelR3VzU5azVqZWtBNlJTcXV1MNIBaEFVX3lxTE55NTAxY0pOUnNBb25qbGwtT0twN3FFd0NDZ2Uza2pDM0JISEkwNVRvX1RRamhRcExFOTNaeVdwQllGZ0Vxak16VjlXSHdSZUFPa0pjM0wtTGIzbHlOMWxWVkhfVEE4Z2NT?oc=5)
-
----
-
-### [‘산후우울증 고백’ 트루디, 이대은과 5번째 ‘결기’에 활짝! 입맞춤까지 “내 사랑”](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZN19oLWhfRGx3OFlUSHFJc2tNZF9iclNJa0ZiaGRWczNXOUdOcEprMExxSVRoM3FSOE82VHJTcFM5NkJKS1c1a005SEE5eGtyVmdZUg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [OSEN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZN19oLWhfRGx3OFlUSHFJc2tNZF9iclNJa0ZiaGRWczNXOUdOcEprMExxSVRoM3FSOE82VHJTcFM5NkJKS1c1a005SEE5eGtyVmdZUg?oc=5)
-
----
-
-### [평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtN1ctUFRHU0RZbHV0QXpaX3hkellLWnZra25OWXZqSGlER0pBN3o0LXU0RW02cTg4Nkd3Q29iN3E3Q2RqYWdjZVVCT1FzcVR1Wl9xRkh3QVRBZHlIQmdqckpvRzhHTTJ0am13?oc=5)
-
----
-
-### [[논문 읽기]우울증 치료 결심, 질환의 심각성보다 ‘치료 효과에 대한 믿음’이 중요](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MR2x3NVN3QkF3TmptUkF3cUFaYm5uZnVXUzV6NWxUaUpGLWl1SnFaaXVxY2xQMGtTdFB5cmx6TkdkOTF0S0tsM2laa1JhZ0F3cndyUEFHUU4?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [안티에이징뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MR2x3NVN3QkF3TmptUkF3cUFaYm5uZnVXUzV6NWxUaUpGLWl1SnFaaXVxY2xQMGtTdFB5cmx6TkdkOTF0S0tsM2laa1JhZ0F3cndyUEFHUU4?oc=5)
-
----
-
-### ['500만닉스' 전망에 몰빵했다가 '120만닉스' 공포에 팔고 우울증 걸린 김부장...수백년 전 이 투자서적 읽었더라면[인치범의 주식투자 부트캠프]](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdGs4VXMzNW5ncG9qblRGTHJlQjYzX0E5Z3gzQS1BZW1TYkJqV0dTUk5VaGN1OHJaQ19meHZ5WEpjTUJxay1FLTVSS1BsMzJrZDV4bWppNVZpUQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdGs4VXMzNW5ncG9qblRGTHJlQjYzX0E5Z3gzQS1BZW1TYkJqV0dTUk5VaGN1OHJaQ19meHZ5WEpjTUJxay1FLTVSS1BsMzJrZDV4bWppNVZpUQ?oc=5)
-
----
-
-### [죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZnE5RWRkR2lHREFUaVNJVk8tYmxPNXZsNUVEbTJOWVdNaFNyMUVKSnVVTXRiWENwTHZ0MURlbEYzYmR0M2NUTU84Y2djZTBlNURwQW9SR0JGZWprN09tdkVpNUR6OHlMbU5n?oc=5)
-
-2026-12-18 <span class="news-indication-tag">우울증</span>
-
-<span class="news-basis">연결 근거: “우울증” → 기존 적응증</span>
-
-출처: [히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZnE5RWRkR2lHREFUaVNJVk8tYmxPNXZsNUVEbTJOWVdNaFNyMUVKSnVVTXRiWENwTHZ0MURlbEYzYmR0M2NUTU84Y2djZTBlNURwQW9SR0JGZWprN09tdkVpNUR6OHlMbU5n?oc=5)
 
 ---
 

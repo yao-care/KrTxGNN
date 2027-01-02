@@ -3,7 +3,7 @@ layout: default
 title: "피부염 (dermatitis) 관련 뉴스"
 parent: 건강 뉴스
 nav_exclude: true
-description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 17건, 관련 의약품 25개."
+description: "피부염 (dermatitis) 관련 건강 뉴스. 뉴스 16건, 관련 의약품 25개."
 permalink: /news/dermatitis/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="피부염 (dermatitis) 관련 뉴스는 무엇인가요?">
-<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>17건</strong>이며, 관련 의약품은 25개입니다.
+<strong>피부염 (dermatitis)</strong> 관련 뉴스는 현재 <strong>16건</strong>이며, 관련 의약품은 25개입니다.
 </p>
 
 <div class="key-takeaway">
@@ -58,7 +58,7 @@ last_modified_at: 2027-01-02
 </ul>
 </div>
 
-## 관련 뉴스 (17건)
+## 관련 뉴스 (16건)
 
 ### [[전문의 칼럼] 아토피 피부염, 이젠 개인 유전자에 맞는 치료를 선택하는 시대](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVlzTmwwcDlXQTJoaDNrQTc1eFk4V1VKVFVnTjhlVmczb0JpRzJhYWp2cW1IeEg2NnRVMG53aEdFNTVveTgxUXdpZFNha0tVQ2hMOUxQNHlkMEtKUDFfM2ZFU0c5c0lQanZHbFVRSzloV2lYNEdHMGF2eHhmZnVHeQ?oc=5)
 
@@ -185,14 +185,6 @@ last_modified_at: 2027-01-02
 2026-12-05
 
 출처: [경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xcXhEbEprNWF5cTA5bGVSYWkyenl3b1psZjR5SGtWcXo0NWlLQ0psSXhPUW1ZQnhKLTZVQXpaSDM0M3lROFB6Vzl1SGZGMlo1QVZKajE4OV8wd9IBX0FVX3lxTE1TZHBUeXNCcDczaDg0dV93Z05IVzIzMXZjaklGak5GZlh2R25teVVCejBUZUc4c1AtTmw1WTh2WVVyREZlVFBHeTFVT3hlWkhmcHB5UWNhaHlvTEJVc2JR?oc=5)
-
----
-
-### [나병은 완전히 사라지지 않았으며, 피부염으로 오인되기 쉽습니다.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
-
-2026-12-03
-
-출처: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2t4SFYyQnRpclZFWEVTMjk3LUgxX2NpNjJYOWhuT2VXUmlKMGE0SkVnX3NQcEw0YWowZlBxOWVIaVhTcXMwQWJMRzBwQVBlR3VXYzFHMnFiVEpQYTFsMkRIdWRjZFJYZUpTY2ZrVU84eDZGOXpzaDFqMDRKVDdUcy1BcEUzQ2s?oc=5)
 
 ---
 
